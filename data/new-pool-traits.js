@@ -39,7 +39,7 @@
  women:{
    dc:"Talia al Ghul",
    mcu:"Cosmo the Spacedog|Proxima Midnight|Cassandra Nova|Katy|Kitty Pryde|Miek|Mystique|Rogue|Storm|The Ancient One|Valentina Allegra de Fontaine",
-   harrypotter:"Hedwig|Norbert (Norberta)",
+   harrypotter:"Hedwig|Norbert (Norberta)|Hungarian Horntail",
    lotr:"Shelob",
    muppets:"Miss Piggy|Camilla the Chicken|Janice|Hilda|Annie Sue|Gladys the Cow|Abby Cadabby|Zoe|Rosita|Prairie Dawn|Curly Bear|Bernice|Ji-Young|Grundgetta|Mokey Fraggle|Red Fraggle|Ma Gorg|Cotterpin Doozer|Ma Otter",
    games:"Princess Peach|Zelda|Samus Aran|Amy Rose|Cortana|Ellie|Aloy|Lara Croft|Yennefer|Ciri|Jill Valentine|Tifa Lockhart|Aerith Gainsborough|Chun-Li|Cammy|Sakura Kasugano|Kitana|Sonya Blade|Ms. Pac-Man|Bayonetta|Isabelle|Jinx|Tracer|Widowmaker|Sarah Kerrigan|Chell|Alyx Vance|GLaDOS",
@@ -48,6 +48,7 @@
    starwars:"Leia Organa|Padmé Amidala|Rey|Ahsoka Tano|Aayla Secura|Asajj Ventress|Reva|Jyn Erso|Mon Mothma|Hera Syndulla|Sabine Wren|Rose Tico|Admiral Holdo|Maz Kanata|Bo-Katan Kryze|Fennec Shand|Aurra Sing|Cara Dune|Captain Phasma|Omega|Qi'ra|Enfys Nest|Abeloth|The Daughter"
  },
  kids:{
+   harrypotter:"Percy Weasley|Fleur Delacour|Viktor Krum|Moaning Myrtle",
    dc:"Starfire",
    mcu:"Miles Morales|Groot|Kitty Pryde",
    muppets:"Elmo|Abby Cadabby|Zoe|Baby Bear|Robin the Frog|Curly Bear|Ji-Young|Little Bird",
@@ -95,6 +96,11 @@
  ]));
 
  const sourceNotes=Object.freeze({
+   "kids:harrypotter:Percy Weasley":{reason:"He is a Hogwarts prefect and then Head Boy in the first three books.",url:"https://harrypotter.fandom.com/wiki/Percy_Weasley"},
+   "kids:harrypotter:Fleur Delacour":{reason:"She is a student of Beauxbatons and its school champion when she arrives.",url:"https://en.wikipedia.org/wiki/Harry_Potter_and_the_Goblet_of_Fire"},
+   "kids:harrypotter:Viktor Krum":{reason:"He is a student of Durmstrang and turns eighteen during the year of the tournament.",url:"https://harrypotter.fandom.com/wiki/Viktor_Krum"},
+   "kids:harrypotter:Moaning Myrtle":{reason:"She died as a fourteen-year-old Hogwarts student and stays that age for ever.",url:"https://harrypotter.fandom.com/wiki/Myrtle_Warren"},
+   "women:harrypotter:Hungarian Horntail":{reason:"The Horntail of the first task is a mother dragon who guards her eggs and is called she.",url:"https://harrypotter.fandom.com/wiki/Hungarian_Horntail"},
    "mortal:toons:Lucy van Pelt":{reason:"She is an ordinary child who runs a psychiatric booth for five cents.",url:"https://en.wikipedia.org/wiki/Lucy_van_Pelt"},
    "mortal:toons:Master Shifu":{reason:"He is a teacher who mastered kung fu by a lifetime of practice, not by a power he was born with.",url:"https://en.wikipedia.org/wiki/Master_Shifu"},
    "kids:toons:Michelangelo":{reason:"He is the youngest of the four teenage brothers in every version.",url:"https://en.wikipedia.org/wiki/Michelangelo_(Teenage_Mutant_Ninja_Turtles)"},

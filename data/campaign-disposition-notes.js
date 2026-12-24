@@ -27867,6 +27867,6314 @@ const notes={
    "Sheik (Princess Zelda) is a princess with sacred power, with magic, psychic, teleport, stealth powers beyond an ordinary human, so No Powers does not apply."
   ]
  },
+ "harrypotter:Aberforth Dumbledore": {
+  "flight": [
+   "no",
+   "Aberforth Dumbledore works with both feet on the ground; he is not a Quidditch player, broom fighter or rider of flying beasts."
+  ],
+  "psychic": [
+   "no",
+   "Aberforth Dumbledore beats opponents with stubborn duelling and a goat Patronus; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Aberforth Dumbledore fights on land with stubborn duelling and a goat Patronus; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Aberforth Dumbledore's attacks are stubborn duelling and a goat Patronus; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Aberforth Dumbledore's attacks are stubborn duelling and a goat Patronus; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Aberforth Dumbledore's attacks are stubborn duelling and a goat Patronus; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Aberforth Dumbledore relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "stealth": [
+   "no",
+   "Aberforth hides Harry under his roof and lies to the Death Eaters at his door; he stays in plain sight as a barman himself."
+  ],
+  "teleport": [
+   "no",
+   "Aberforth Dumbledore is met in offices, classrooms and halls and arrives there on foot; vanishing and reappearing plays no part in what he does."
+  ],
+  "healing": [
+   "no",
+   "Aberforth Dumbledore survives through shield charms and quick reactions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Aberforth Dumbledore is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Aberforth Dumbledore is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Aberforth Dumbledore's signature look is a brown barman's apron and a gray beard; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Aberforth Dumbledore is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Aberforth Dumbledore is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Alastor Moody": {
+  "aquatic": [
+   "no",
+   "Alastor Moody fights on land with constant vigilance and hard Auror spells; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Alastor Moody's attacks are constant vigilance and hard Auror spells; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Alastor Moody's attacks are constant vigilance and hard Auror spells; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Alastor Moody's attacks are constant vigilance and hard Auror spells; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Moody has a magical eye that sees through walls and a carved wooden leg; the eye is enchanted, not mechanical."
+  ],
+  "teleport": [
+   "no",
+   "Moody plans journeys by broom and Portkey and takes part in them that way; his biography names Apparition only in passing, without a scene."
+  ],
+  "healing": [
+   "no",
+   "Alastor Moody survives through shield charms and quick reactions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Alastor Moody is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Alastor Moody is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Alastor Moody's signature look is a scarred face, a brown traveling cloak and an electric blue magical eye; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Alastor Moody is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Alastor Moody is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Albus Dumbledore": {
+  "ice": [
+   "no",
+   "Albus Dumbledore's attacks are fire, water, transfigured statues and unmatched wand skill; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Dumbledore duels with fire, water, glass and moving statues; bolts of lightning are not among his attacks."
+  ],
+  "tech": [
+   "no",
+   "Albus Dumbledore relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "healing": [
+   "no",
+   "Dumbledore calls on Snape, Madam Pomfrey and Fawkes when someone is hurt, and he cannot cure his own cursed hand."
+  ],
+  "giants": [
+   "no",
+   "Albus Dumbledore is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Albus Dumbledore is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Albus Dumbledore's signature look is long silver hair and beard with purple robes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Albus Dumbledore is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Albus Dumbledore is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Albus Dumbledore|Dumbledore with Elder Wand": {
+  "ice": [
+   "no",
+   "Dumbledore with Elder Wand's attacks are fire, water, transfigured statues and unmatched wand skill; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Dumbledore with Elder Wand's attacks are fire, water, transfigured statues and unmatched wand skill; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Dumbledore with Elder Wand relies on wand magic rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "healing": [
+   "no",
+   "Dumbledore with Elder Wand survives through shield charms and quick reactions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Dumbledore with Elder Wand is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Dumbledore with Elder Wand is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Dumbledore with Elder Wand's signature look is long silver hair and beard with purple robes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Dumbledore with Elder Wand is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Dumbledore with Elder Wand is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Amelia Bones": {
+  "flight": [
+   "no",
+   "Amelia Bones works with both feet on the ground; she is not a Quidditch player, broom fighter or rider of flying beasts."
+  ],
+  "psychic": [
+   "no",
+   "Amelia Bones beats opponents with law, fairness and strong duelling; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Amelia Bones fights on land with law, fairness and strong duelling; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Amelia Bones's attacks are law, fairness and strong duelling; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Amelia Bones's attacks are law, fairness and strong duelling; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Amelia Bones's attacks are law, fairness and strong duelling; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Amelia Bones relies on a wand and enchantment; machines, robotics and powered armor have no place in her magic."
+  ],
+  "stealth": [
+   "no",
+   "Amelia Bones confronts opponents openly with law, fairness and strong duelling; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Amelia Bones is met in offices, classrooms and halls and arrives there on foot; vanishing and reappearing plays no part in what she does."
+  ],
+  "healing": [
+   "no",
+   "Amelia Bones survives through shield charms and quick reactions; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Amelia Bones is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Amelia Bones's signature look is gray hair, a monocle and plum Ministry robes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Amelia Bones is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Amelia Bones is a witch, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Aragog": {
+  "flight": [
+   "no",
+   "Aragog gets around on eight legs; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Aragog's abilities come from being a magical beast, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Aragog beats opponents with venomous pincers and a colony of children; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Aragog fights on land with venomous pincers and a colony of children; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Aragog's attacks are venomous pincers and a colony of children; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Aragog's attacks are venomous pincers and a colony of children; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Aragog's attacks are venomous pincers and a colony of children; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Aragog relies on being a magical beast rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Aragog lives openly in a hollow of the forest, old and blind, and lets his children do the hunting."
+  ],
+  "teleport": [
+   "no",
+   "Aragog crosses the distance on eight legs; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Aragog survives through his many children; he does not regenerate wounds or heal other people."
+  ],
+  "women": [
+   "no",
+   "Aragog is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Aragog's signature look is black and gray hair; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Aragog is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Aragog is a giant talking spider, with venom and enormous size beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Argus Filch": {
+  "flight": [
+   "no",
+   "Argus Filch gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Filch is a Squib who takes a correspondence course called Kwikspell and gets nowhere with it."
+  ],
+  "psychic": [
+   "no",
+   "Argus Filch beats opponents with chains, a lantern and his cat; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Argus Filch fights on land with chains, a lantern and his cat; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Argus Filch's attacks are chains, a lantern and his cat; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Argus Filch's attacks are chains, a lantern and his cat; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Argus Filch's attacks are chains, a lantern and his cat; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Argus Filch relies on spite and knowledge of the castle rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Filch creeps along the corridors in search of students, wheezing and with a lantern; everyone hears him coming."
+  ],
+  "teleport": [
+   "no",
+   "Argus Filch crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Argus Filch survives through secret passages and complaints; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Argus Filch is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Argus Filch is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Argus Filch's signature look is a brown caretaker's coat; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Argus Filch is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ]
+ },
+ "harrypotter:Arthur Weasley": {
+  "psychic": [
+   "no",
+   "Arthur does tidy up after enchanted objects at work, memory charms included, and he never fights by touching a mind."
+  ],
+  "aquatic": [
+   "no",
+   "Arthur Weasley fights on land with solid duelling spells and enchanted Muggle objects; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Arthur Weasley's attacks are solid duelling spells and enchanted Muggle objects; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Arthur Weasley's attacks are solid duelling spells and enchanted Muggle objects; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Arthur Weasley's attacks are solid duelling spells and enchanted Muggle objects; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Arthur collects plugs and batteries without understanding them; his flying car works by charms he put on it."
+  ],
+  "stealth": [
+   "no",
+   "Arthur stands guard for the Order and is found and bitten by Nagini; hiding is not his strength."
+  ],
+  "healing": [
+   "no",
+   "Arthur Weasley survives through shield charms and quick reactions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Arthur Weasley is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Arthur Weasley is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Arthur Weasley's signature look is thinning red hair and shabby robes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Arthur Weasley is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Arthur Weasley is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Barty Crouch Jr.": {
+  "flight": [
+   "no",
+   "Barty Crouch Jr. works with both feet on the ground; he is not a Quidditch player, broom fighter or rider of flying beasts."
+  ],
+  "aquatic": [
+   "no",
+   "Barty Crouch Jr. fights on land with the Unforgivable Curses and a perfect disguise; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Barty Crouch Jr.'s attacks are the Unforgivable Curses and a perfect disguise; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Barty Crouch Jr.'s attacks are the Unforgivable Curses and a perfect disguise; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Barty Crouch Jr.'s attacks are the Unforgivable Curses and a perfect disguise; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Barty Crouch Jr. relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "teleport": [
+   "no",
+   "Barty Crouch Jr. is met in offices, classrooms and halls and arrives there on foot; vanishing and reappearing plays no part in what he does."
+  ],
+  "healing": [
+   "no",
+   "Barty Crouch Jr. survives through shield charms and quick reactions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Barty Crouch Jr. is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Barty Crouch Jr. is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Barty Crouch Jr.'s signature look is straw-colored hair and black robes, or the scarred face of Moody; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Barty Crouch Jr. is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Barty Crouch Jr. is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Basilisk": {
+  "flight": [
+   "no",
+   "Basilisk gets around by slithering through the pipes; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "The Basilisk kills with its eyes and its venom by nature; it casts no spells."
+  ],
+  "psychic": [
+   "no",
+   "The Basilisk petrifies by its look and obeys a speaker of Parseltongue; it does not touch the mind."
+  ],
+  "aquatic": [
+   "no",
+   "The Basilisk uses the pipes of the school as a road and lives in a damp chamber; it hunts on dry ground."
+  ],
+  "fire": [
+   "no",
+   "Basilisk's attacks are a killing gaze and venomous fangs; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Basilisk's attacks are a killing gaze and venomous fangs; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Basilisk's attacks are a killing gaze and venomous fangs; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Basilisk relies on being a magical beast rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "teleport": [
+   "no",
+   "Basilisk crosses the distance by slithering through the pipes; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Basilisk survives through armored scales; he does not regenerate wounds or heal other people."
+  ],
+  "women": [
+   "no",
+   "Basilisk is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Basilisk's signature look is vivid green scales; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Basilisk is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Basilisk is a giant serpent, with a deadly gaze and venom beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Bellatrix Lestrange": {
+  "psychic": [
+   "no",
+   "Bellatrix teaches Draco Occlumency, which only shields a mind; torture and killing are her own weapons."
+  ],
+  "aquatic": [
+   "no",
+   "Bellatrix Lestrange fights on land with the Cruciatus Curse, the Killing Curse and wild duelling; she is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Bellatrix Lestrange's attacks are the Cruciatus Curse, the Killing Curse and wild duelling; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Bellatrix Lestrange's attacks are the Cruciatus Curse, the Killing Curse and wild duelling; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Bellatrix Lestrange relies on a wand and enchantment; machines, robotics and powered armor have no place in her magic."
+  ],
+  "stealth": [
+   "no",
+   "Bellatrix laughs and shouts her way into battle; the famous disguise at Gringotts is Hermione pretending to be her."
+  ],
+  "healing": [
+   "no",
+   "Bellatrix Lestrange survives through shield charms and quick reactions; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Bellatrix Lestrange is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Bellatrix Lestrange's signature look is a black dress and wild black hair; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Bellatrix Lestrange is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Bellatrix Lestrange is a witch, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Bill Weasley": {
+  "psychic": [
+   "no",
+   "Bill Weasley beats opponents with curse-breaking and duelling; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Bill Weasley fights on land with curse-breaking and duelling; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Bill Weasley's attacks are curse-breaking and duelling; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Bill Weasley's attacks are curse-breaking and duelling; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Bill Weasley relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "stealth": [
+   "no",
+   "Bill Weasley confronts opponents openly with curse-breaking and duelling; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "healing": [
+   "no",
+   "Bill is scarred by Greyback and has to live with the wounds; he neither heals quickly nor treats others."
+  ],
+  "giants": [
+   "no",
+   "Bill Weasley is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Bill Weasley is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Bill Weasley's signature look is long red hair and a fang earring; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Bill Weasley is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Bill Weasley is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Bloody Baron": {
+  "magic": [
+   "no",
+   "The Baron was a wizard in life; as a ghost he holds no wand and casts no spells."
+  ],
+  "psychic": [
+   "no",
+   "Bloody Baron beats opponents with fear and rattling chains; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Bloody Baron fights on land with fear and rattling chains; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Bloody Baron's attacks are fear and rattling chains; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Bloody Baron's attacks are fear and rattling chains; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Bloody Baron's attacks are fear and rattling chains; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Bloody Baron relies on being the imprint of a dead person rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "teleport": [
+   "no",
+   "The Baron drifts through walls from room to room, which is slow gliding rather than vanishing."
+  ],
+  "healing": [
+   "no",
+   "Bloody Baron survives through an untouchable body; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Bloody Baron is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Bloody Baron is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Bloody Baron's signature look is pearly gray with stains of silver blood; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Bloody Baron is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Bloody Baron is a ghost, with the body of a ghost beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Bowtruckle (Pickett)": {
+  "flight": [
+   "no",
+   "Bowtruckle (Pickett) gets around by climbing; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Pickett picks locks with his fingers and guards trees by nature; he works no spells."
+  ],
+  "psychic": [
+   "no",
+   "Bowtruckle (Pickett) beats opponents with sharp fingers and lock picking; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Bowtruckle (Pickett) fights on land with sharp fingers and lock picking; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Bowtruckle (Pickett)'s attacks are sharp fingers and lock picking; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Bowtruckle (Pickett)'s attacks are sharp fingers and lock picking; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Bowtruckle (Pickett)'s attacks are sharp fingers and lock picking; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Bowtruckle (Pickett) relies on being a magical beast rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "teleport": [
+   "no",
+   "Bowtruckle (Pickett) crosses the distance by climbing; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Bowtruckle (Pickett) survives through hiding in Newt's pocket; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Bowtruckle (Pickett) is the size of a hand, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Bowtruckle (Pickett) is male and is written as he throughout Harry Potter and Fantastic Beasts, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Bowtruckle (Pickett)'s signature look is green bark and leaves; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Bowtruckle (Pickett) is an adult in Harry Potter and Fantastic Beasts, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Bowtruckle (Pickett) is a tiny tree guardian, with the body of a living twig beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Buckbeak": {
+  "magic": [
+   "no",
+   "Buckbeak is a living creature with wings and talons; his power is in his body and he works no enchantment."
+  ],
+  "psychic": [
+   "no",
+   "Buckbeak beats opponents with talons and beak; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Buckbeak fights on land with talons and beak; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Buckbeak's attacks are talons and beak; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Buckbeak's attacks are talons and beak; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Buckbeak's attacks are talons and beak; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Buckbeak relies on being a magical beast rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Buckbeak is a proud animal the size of a horse and has to be hidden by others under a new name."
+  ],
+  "teleport": [
+   "no",
+   "Buckbeak crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Buckbeak survives through speed and strong wings; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Buckbeak is about the size of a horse, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Buckbeak is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Buckbeak's signature look is gray feathers; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Buckbeak is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Buckbeak is a hippogriff, with wings and talons beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Cedric Diggory": {
+  "psychic": [
+   "no",
+   "Cedric Diggory beats opponents with fair, skilled spellwork and flying; he does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Cedric Diggory's attacks are fair, skilled spellwork and flying; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Cedric Diggory's attacks are fair, skilled spellwork and flying; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Cedric Diggory's attacks are fair, skilled spellwork and flying; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Cedric Diggory relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "stealth": [
+   "no",
+   "Cedric Diggory confronts opponents openly with fair, skilled spellwork and flying; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Cedric is carried to the graveyard by the Triwizard Cup, a Portkey set as a trap for Harry."
+  ],
+  "healing": [
+   "no",
+   "Cedric Diggory survives through shield charms and quick reactions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Cedric Diggory is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Cedric Diggory is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Cedric Diggory's signature look is yellow and black Hufflepuff colors; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Cedric Diggory is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Charlie Weasley": {
+  "psychic": [
+   "no",
+   "Charlie Weasley beats opponents with dragon handling and strength; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Charlie Weasley fights on land with dragon handling and strength; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Charlie works with dragons in Romania; the fire is theirs, and he has the burns to show for it."
+  ],
+  "ice": [
+   "no",
+   "Charlie Weasley's attacks are dragon handling and strength; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Charlie Weasley's attacks are dragon handling and strength; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Charlie Weasley relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "stealth": [
+   "no",
+   "Charlie Weasley confronts opponents openly with dragon handling and strength; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "healing": [
+   "no",
+   "Charlie Weasley survives through shield charms and quick reactions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Charlie Weasley is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Charlie Weasley is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Charlie Weasley's signature look is red hair, freckles and burn scars; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Charlie Weasley is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Charlie Weasley is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Cho Chang": {
+  "psychic": [
+   "no",
+   "Cho Chang beats opponents with a swan Patronus and fast flying; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Cho is one of the sleeping hostages in the lake during the second task and is brought up by Cedric."
+  ],
+  "fire": [
+   "no",
+   "Cho Chang's attacks are a swan Patronus and fast flying; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Cho Chang's attacks are a swan Patronus and fast flying; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Cho Chang's attacks are a swan Patronus and fast flying; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Cho Chang relies on a wand and enchantment; machines, robotics and powered armor have no place in her magic."
+  ],
+  "stealth": [
+   "no",
+   "Cho Chang confronts opponents openly with a swan Patronus and fast flying; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Cho Chang is shown as a student, and Hogwarts blocks Apparition for its pupils; she travels on foot, by train or with an adult."
+  ],
+  "healing": [
+   "no",
+   "Cho Chang survives through shield charms and quick reactions; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Cho Chang is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Cho Chang's signature look is long black hair and Ravenclaw blue; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Cho Chang is a witch, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Cornelius Fudge": {
+  "flight": [
+   "no",
+   "Cornelius Fudge works with both feet on the ground; he is not a Quidditch player, broom fighter or rider of flying beasts."
+  ],
+  "psychic": [
+   "no",
+   "Cornelius Fudge beats opponents with politics and denial; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Cornelius Fudge fights on land with politics and denial; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Cornelius Fudge's attacks are politics and denial; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Cornelius Fudge's attacks are politics and denial; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Cornelius Fudge's attacks are politics and denial; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Cornelius Fudge relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "stealth": [
+   "no",
+   "Cornelius Fudge confronts opponents openly with politics and denial; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "healing": [
+   "no",
+   "Cornelius Fudge survives through shield charms and quick reactions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Cornelius Fudge is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Cornelius Fudge is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Cornelius Fudge's signature look is a pinstriped cloak and a lime green bowler hat; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Cornelius Fudge is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Cornelius Fudge is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Credence Barebone": {
+  "flight": [
+   "no",
+   "Credence walks the streets in his own body; he takes to the air only as the black cloud, which is his separate Obscurial form."
+  ],
+  "psychic": [
+   "no",
+   "Credence Barebone beats opponents with raw magical force and grief; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Credence Barebone fights on land with raw magical force and grief; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Credence has a phoenix that follows him, and the flames belong to the bird; his own magic is a dark crushing force."
+  ],
+  "ice": [
+   "no",
+   "Credence Barebone's attacks are raw magical force and grief; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Credence Barebone's attacks are raw magical force and grief; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Credence Barebone relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "stealth": [
+   "no",
+   "Credence Barebone confronts opponents openly with raw magical force and grief; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Credence Barebone is met in offices, classrooms and halls and arrives there on foot; vanishing and reappearing plays no part in what he does."
+  ],
+  "healing": [
+   "no",
+   "Credence is dying slowly from the Obscurus inside him, and neither he nor the phoenix cures it."
+  ],
+  "giants": [
+   "no",
+   "Credence Barebone is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Credence Barebone is male and is written as he throughout the Fantastic Beasts films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Credence Barebone's signature look is black clothes and a pale face; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Credence is a grown young man, which is why everyone is surprised that an Obscurial could live so long."
+  ],
+  "mortal": [
+   "no",
+   "Credence Barebone is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Credence Barebone|Obscurial Credence": {
+  "psychic": [
+   "no",
+   "Obscurial Credence beats opponents with raw magical force and grief; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Obscurial Credence fights on land with raw magical force and grief; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Obscurial Credence's attacks are raw magical force and grief; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Obscurial Credence's attacks are raw magical force and grief; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Obscurial Credence's attacks are raw magical force and grief; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Obscurial Credence relies on wand magic rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "teleport": [
+   "no",
+   "Obscurial Credence crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Obscurial Credence survives through sheer magical strength; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "The Obscurus is a shapeless cloud that swells and shrinks; it has no body whose height could be measured."
+  ],
+  "women": [
+   "no",
+   "Obscurial Credence is male and is written as he throughout the Fantastic Beasts films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Obscurial Credence's signature look is black clothes and a pale face; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Obscurial Credence is an adult in the Fantastic Beasts films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "The Obscurial form is a cloud of magical force, nothing like an ordinary human."
+  ]
+ },
+ "harrypotter:Crookshanks": {
+  "flight": [
+   "no",
+   "Crookshanks gets around on four paws; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Crookshanks's abilities come from being half Kneazle, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Crookshanks senses who is not to be trusted, as Kneazles do; it is an instinct and he does not read thoughts."
+  ],
+  "aquatic": [
+   "no",
+   "Crookshanks fights on land with claws and an eye for liars; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Crookshanks's attacks are claws and an eye for liars; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Crookshanks's attacks are claws and an eye for liars; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Crookshanks's attacks are claws and an eye for liars; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Crookshanks relies on being half Kneazle rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Crookshanks chases Scabbers openly through the common room, to everyone's annoyance."
+  ],
+  "teleport": [
+   "no",
+   "Crookshanks crosses the distance on four paws; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Crookshanks survives through quick reflexes; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Crookshanks is the size of a large cat, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Crookshanks is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Crookshanks's signature look is ginger fur; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Crookshanks is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Crookshanks is a pet cat, half Kneazle, with the instincts of a Kneazle beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Dean Thomas": {
+  "psychic": [
+   "no",
+   "Dean Thomas beats opponents with charms, drawing and quick wits; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Dean Thomas fights on land with charms, drawing and quick wits; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Dean Thomas's attacks are charms, drawing and quick wits; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Dean Thomas's attacks are charms, drawing and quick wits; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Dean Thomas's attacks are charms, drawing and quick wits; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Dean Thomas relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "stealth": [
+   "no",
+   "Dean Thomas confronts opponents openly with charms, drawing and quick wits; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Dean is brought from Malfoy Manor to Shell Cottage by Dobby and does not Apparate on his own."
+  ],
+  "healing": [
+   "no",
+   "Dean Thomas survives through shield charms and quick reactions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Dean Thomas is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Dean Thomas is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Dean Thomas's signature look is school robes and a West Ham scarf; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Dean Thomas is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Dementor": {
+  "magic": [
+   "no",
+   "A Dementor feeds by its nature and is driven off by magic; it carries no wand and casts no spells."
+  ],
+  "aquatic": [
+   "no",
+   "Dementor fights on land with cold, despair and the Kiss; it is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Dementor's attacks are cold, despair and the Kiss; none of them is flame, and it does not command fire."
+  ],
+  "electric": [
+   "no",
+   "Dementor's attacks are cold, despair and the Kiss; it does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Dementor relies on being a dark creature that feeds on joy rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "teleport": [
+   "no",
+   "Dementor crosses the distance on foot and by ordinary vehicles; it does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Dementor survives through being beyond the reach of most spells; it does not regenerate wounds or heal other people."
+  ],
+  "women": [
+   "no",
+   "Dementor is not presented as a woman throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Dementor's signature look is a tattered black cloak; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Dementor is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Dementor is a soul-sucking dark creature, with draining souls and joy beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Dobby": {
+  "flight": [
+   "no",
+   "Dobby gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "psychic": [
+   "no",
+   "Dobby makes objects hover and fly with elf magic, a spell-like charm; his mind neither reads nor rules others."
+  ],
+  "aquatic": [
+   "no",
+   "Dobby brings Harry the gillyweed for the lake and does not go into the water himself."
+  ],
+  "fire": [
+   "no",
+   "Dobby's attacks are wandless elf magic with a snap of the fingers; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Dobby's attacks are wandless elf magic with a snap of the fingers; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Dobby's attacks are wandless elf magic with a snap of the fingers; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Dobby relies on elf magic rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "healing": [
+   "no",
+   "Dobby survives through vanishing in time; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Dobby is about the height of a small child, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Dobby is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Dobby's signature look is brown skin with a tea towel or odd socks; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Dobby is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Dobby is a house-elf, with elf magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Dolores Umbridge": {
+  "flight": [
+   "no",
+   "Dolores Umbridge works with both feet on the ground; she is not a Quidditch player, broom fighter or rider of flying beasts."
+  ],
+  "psychic": [
+   "no",
+   "Umbridge gets at the truth with Veritaserum and threats; she reads no thoughts and has to ask Snape for help."
+  ],
+  "aquatic": [
+   "no",
+   "Dolores Umbridge fights on land with decrees, cruelty and a blood quill; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Umbridge can light a fire like any trained witch, and she rules by decree and detention rather than by flames."
+  ],
+  "ice": [
+   "no",
+   "Dolores Umbridge's attacks are decrees, cruelty and a blood quill; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Dolores Umbridge's attacks are decrees, cruelty and a blood quill; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Dolores Umbridge relies on a wand and enchantment; machines, robotics and powered armor have no place in her magic."
+  ],
+  "stealth": [
+   "no",
+   "Umbridge tries to sneak out of Hogwarts after her suspension and is caught by Peeves on the way."
+  ],
+  "teleport": [
+   "no",
+   "Dolores Umbridge is met in offices, classrooms and halls and arrives there on foot; vanishing and reappearing plays no part in what she does."
+  ],
+  "healing": [
+   "no",
+   "Dolores Umbridge survives through shield charms and quick reactions; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Dolores Umbridge is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Dolores Umbridge's signature look is pink cardigans and bows; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Dolores Umbridge is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Dolores Umbridge is a witch, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Draco Malfoy": {
+  "aquatic": [
+   "no",
+   "Draco Malfoy fights on land with hexes, sneers and the Dark Arts he is taught; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Draco nearly burns in the Room of Requirement, in flames set by his friend; he never masters fire."
+  ],
+  "ice": [
+   "no",
+   "Draco Malfoy's attacks are hexes, sneers and the Dark Arts he is taught; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Draco Malfoy's attacks are hexes, sneers and the Dark Arts he is taught; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Draco Malfoy relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "teleport": [
+   "no",
+   "Draco Malfoy is shown as a student, and Hogwarts blocks Apparition for its pupils; he travels on foot, by train or with an adult."
+  ],
+  "healing": [
+   "no",
+   "Draco Malfoy survives through shield charms and quick reactions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Draco Malfoy is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Draco Malfoy is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Draco Malfoy's signature look is white-blond hair and Slytherin green; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Draco Malfoy is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Fawkes": {
+  "magic": [
+   "no",
+   "Fawkes has the gifts of a phoenix by birth; he casts no spells and serves as a companion to a wizard."
+  ],
+  "psychic": [
+   "no",
+   "Fawkes gives courage to friends and fear to enemies by his song, which is music and not mind control."
+  ],
+  "aquatic": [
+   "no",
+   "Fawkes fights on land with talons, tears and song; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Fawkes bursts into flame when he is reborn and travels in a flash of fire; he never turns that fire on anyone."
+  ],
+  "ice": [
+   "no",
+   "Fawkes's attacks are talons, tears and song; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Fawkes's attacks are talons, tears and song; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Fawkes relies on being a magical beast rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Fawkes confronts opponents openly with talons, tears and song; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "giants": [
+   "no",
+   "Fawkes is about the size of a swan, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Fawkes is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Fawkes is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Fawkes is a phoenix, with the powers of a phoenix beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Filius Flitwick": {
+  "flight": [
+   "no",
+   "Filius Flitwick works with both feet on the ground; he is not a Quidditch player, broom fighter or rider of flying beasts."
+  ],
+  "psychic": [
+   "no",
+   "Filius Flitwick beats opponents with masterful charms and quick duelling; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Filius Flitwick fights on land with masterful charms and quick duelling; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Filius Flitwick's attacks are masterful charms and quick duelling; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Filius Flitwick's attacks are masterful charms and quick duelling; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Filius Flitwick relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "stealth": [
+   "no",
+   "Filius Flitwick confronts opponents openly with masterful charms and quick duelling; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Filius Flitwick is met in offices, classrooms and halls and arrives there on foot; vanishing and reappearing plays no part in what he does."
+  ],
+  "healing": [
+   "no",
+   "Filius Flitwick survives through shield charms and quick reactions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Filius Flitwick is tiny, standing on a pile of books to see over his desk, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Filius Flitwick is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Filius Flitwick's signature look is blue robes and a white beard or dark mustache; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Filius Flitwick is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Filius Flitwick is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Fleur Delacour": {
+  "flight": [
+   "no",
+   "Fleur sits behind Bill on his Thestral as a passenger in the Battle of the Seven Potters."
+  ],
+  "psychic": [
+   "no",
+   "Fleur is one quarter Veela and boys stare at her; it is an allure she can hardly switch off, and she gives nobody orders."
+  ],
+  "fire": [
+   "no",
+   "Fleur does not turn into a Veela that throws balls of fire; she has only a quarter of that blood."
+  ],
+  "ice": [
+   "no",
+   "Fleur Delacour's attacks are elegant charms and an enchanting presence; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Fleur Delacour's attacks are elegant charms and an enchanting presence; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Fleur Delacour relies on a wand and enchantment; machines, robotics and powered armor have no place in her magic."
+  ],
+  "stealth": [
+   "no",
+   "Fleur Delacour confronts opponents openly with elegant charms and an enchanting presence; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Fleur comes to Hogwarts in a flying carriage as a school champion and competes on foot."
+  ],
+  "healing": [
+   "no",
+   "Fleur nurses Griphook and the other prisoners with Skele-Gro from a bottle; the potion does the healing."
+  ],
+  "giants": [
+   "no",
+   "Fleur Delacour is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Fleur Delacour's signature look is silver-blonde hair and powder blue silk robes; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Fleur Delacour is a witch, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Fluffy": {
+  "flight": [
+   "no",
+   "Fluffy gets around on four paws; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Fluffy's abilities come from being a magical beast, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Fluffy beats opponents with three sets of teeth; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Fluffy fights on land with three sets of teeth; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Fluffy's attacks are three sets of teeth; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Fluffy's attacks are three sets of teeth; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Fluffy's attacks are three sets of teeth; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Fluffy relies on being a magical beast rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Fluffy guards a trapdoor by growling at everyone who opens the door, and music puts him to sleep."
+  ],
+  "teleport": [
+   "no",
+   "Fluffy crosses the distance on four paws; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Fluffy survives through three watchful heads; he does not regenerate wounds or heal other people."
+  ],
+  "women": [
+   "no",
+   "Fluffy is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Fluffy's signature look is brown fur; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Fluffy is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Fluffy is a giant three-headed dog, with three heads and enormous size beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Fred Weasley": {
+  "psychic": [
+   "no",
+   "Fred Weasley beats opponents with joke products, fireworks and Bludgers; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Fred Weasley fights on land with joke products, fireworks and Bludgers; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Fred Weasley's attacks are joke products, fireworks and Bludgers; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Fred Weasley's attacks are joke products, fireworks and Bludgers; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "The twins invent joke sweets, hats and fireworks for their shop; all of them work by enchantment and not by machinery."
+  ],
+  "healing": [
+   "no",
+   "The twins sell bruise remover in their joke shop, and a shop product is as far as their medicine goes."
+  ],
+  "giants": [
+   "no",
+   "Fred Weasley is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Fred Weasley is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Fred Weasley's signature look is red hair and flashy suits or school robes; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Fred Weasley is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Gellert Grindelwald": {
+  "flight": [
+   "no",
+   "Grindelwald escapes once in a stolen carriage pulled by Thestrals; he fights on foot and never flies in a duel."
+  ],
+  "aquatic": [
+   "no",
+   "Gellert Grindelwald fights on land with blue and black fire, lightning and persuasion; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Gellert Grindelwald's attacks are blue and black fire, lightning and persuasion; none of them freezes a target, and he does not command cold."
+  ],
+  "tech": [
+   "no",
+   "Gellert Grindelwald relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "healing": [
+   "no",
+   "Grindelwald closes the cuts on Credence's hand once to win his trust; it is a gesture, and he is no healer."
+  ],
+  "giants": [
+   "no",
+   "Gellert Grindelwald is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Gellert Grindelwald is male and is written as he throughout Harry Potter and Fantastic Beasts, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Gellert Grindelwald's signature look is white-blond hair, mismatched eyes and dark coats; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Gellert Grindelwald is an adult in Harry Potter and Fantastic Beasts, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Gellert Grindelwald is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Gellert Grindelwald|Grindelwald with Elder Wand": {
+  "flight": [
+   "no",
+   "Grindelwald with Elder Wand gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "aquatic": [
+   "no",
+   "Grindelwald with Elder Wand fights on land with blue and black fire, lightning and persuasion; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Grindelwald with Elder Wand's attacks are blue and black fire, lightning and persuasion; none of them freezes a target, and he does not command cold."
+  ],
+  "tech": [
+   "no",
+   "Grindelwald with Elder Wand relies on wand magic rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "healing": [
+   "no",
+   "Grindelwald with Elder Wand survives through shield charms and quick reactions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Grindelwald with Elder Wand is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Grindelwald with Elder Wand is male and is written as he throughout Harry Potter and Fantastic Beasts, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Grindelwald with Elder Wand's signature look is white-blond hair, mismatched eyes and dark coats; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Grindelwald with Elder Wand is an adult in Harry Potter and Fantastic Beasts, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Grindelwald with Elder Wand is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:George Weasley": {
+  "psychic": [
+   "no",
+   "George Weasley beats opponents with joke products, fireworks and Bludgers; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "George Weasley fights on land with joke products, fireworks and Bludgers; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "George Weasley's attacks are joke products, fireworks and Bludgers; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "George Weasley's attacks are joke products, fireworks and Bludgers; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "The twins invent joke sweets, hats and fireworks for their shop; all of them work by enchantment and not by machinery."
+  ],
+  "healing": [
+   "no",
+   "The twins sell bruise remover in their joke shop, and a shop product is as far as their medicine goes."
+  ],
+  "giants": [
+   "no",
+   "George Weasley is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "George Weasley is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "George Weasley's signature look is red hair and flashy suits or school robes; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "George Weasley is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Gilderoy Lockhart": {
+  "flight": [
+   "no",
+   "Lockhart poses for photographs with a broom and boasts of having been a Seeker, and it is all invented."
+  ],
+  "aquatic": [
+   "no",
+   "Gilderoy Lockhart fights on land with Memory Charms and self-promotion; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Gilderoy Lockhart's attacks are Memory Charms and self-promotion; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Gilderoy Lockhart's attacks are Memory Charms and self-promotion; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Gilderoy Lockhart's attacks are Memory Charms and self-promotion; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Gilderoy Lockhart relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "stealth": [
+   "no",
+   "Lockhart cannot bear to be overlooked; he wants a crowd and a camera wherever he goes."
+  ],
+  "healing": [
+   "no",
+   "Lockhart tries to mend Harry's broken arm and removes every bone in it instead."
+  ],
+  "giants": [
+   "no",
+   "Gilderoy Lockhart is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Gilderoy Lockhart is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Gilderoy Lockhart's signature look is forget-me-not blue robes and a dazzling smile; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Gilderoy Lockhart is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Gilderoy Lockhart is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Ginny Weasley": {
+  "psychic": [
+   "no",
+   "Ginny is possessed by the diary of Tom Riddle in her first year; she is the victim of that magic and does not wield it."
+  ],
+  "aquatic": [
+   "no",
+   "Ginny Weasley fights on land with the Bat-Bogey Hex and fast flying; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Ginny Weasley's attacks are the Bat-Bogey Hex and fast flying; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Ginny Weasley's attacks are the Bat-Bogey Hex and fast flying; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Ginny Weasley's attacks are the Bat-Bogey Hex and fast flying; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Ginny Weasley relies on a wand and enchantment; machines, robotics and powered armor have no place in her magic."
+  ],
+  "stealth": [
+   "no",
+   "Ginny used to borrow the family brooms at night as a child, and in battle she meets opponents face to face."
+  ],
+  "teleport": [
+   "no",
+   "Ginny Weasley is shown as a student, and Hogwarts blocks Apparition for its pupils; she travels on foot, by train or with an adult."
+  ],
+  "healing": [
+   "no",
+   "Ginny Weasley survives through shield charms and quick reactions; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Ginny Weasley is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Ginny Weasley's signature look is long red hair and school robes; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Ginny Weasley is a witch, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Godric Gryffindor": {
+  "flight": [
+   "no",
+   "Godric Gryffindor works with both feet on the ground; he is not a Quidditch player, broom fighter or rider of flying beasts."
+  ],
+  "psychic": [
+   "no",
+   "Godric Gryffindor beats opponents with the best duelling of his age and a goblin-made sword; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Godric Gryffindor fights on land with the best duelling of his age and a goblin-made sword; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Godric Gryffindor's attacks are the best duelling of his age and a goblin-made sword; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Godric Gryffindor's attacks are the best duelling of his age and a goblin-made sword; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Godric Gryffindor's attacks are the best duelling of his age and a goblin-made sword; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Godric Gryffindor relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "stealth": [
+   "no",
+   "Godric Gryffindor confronts opponents openly with the best duelling of his age and a goblin-made sword; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Godric Gryffindor is met in offices, classrooms and halls and arrives there on foot; vanishing and reappearing plays no part in what he does."
+  ],
+  "healing": [
+   "no",
+   "Godric Gryffindor survives through shield charms and quick reactions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Godric Gryffindor is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Godric Gryffindor is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Godric Gryffindor's signature look is scarlet and gold trim and a red beard; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Godric Gryffindor is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Godric Gryffindor is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Gregory Goyle": {
+  "psychic": [
+   "no",
+   "Gregory Goyle beats opponents with his fists and simple curses; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Gregory Goyle fights on land with his fists and simple curses; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Goyle sets off the cursed fire in the last film and falls to his death in it; he never has it under control."
+  ],
+  "ice": [
+   "no",
+   "Gregory Goyle's attacks are his fists and simple curses; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Gregory Goyle's attacks are his fists and simple curses; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Gregory Goyle relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "teleport": [
+   "no",
+   "Gregory Goyle is shown as a student, and Hogwarts blocks Apparition for its pupils; he travels on foot, by train or with an adult."
+  ],
+  "healing": [
+   "no",
+   "Gregory Goyle survives through shield charms and quick reactions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Gregory Goyle is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Gregory Goyle is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Gregory Goyle's signature look is a heavy build and Slytherin green; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Gregory Goyle is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Griphook": {
+  "flight": [
+   "no",
+   "Griphook gets around on foot and by Gringotts cart; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Griphook opens a vault with a stroke of his finger, a privilege of bank goblins; he never casts or fights with magic."
+  ],
+  "psychic": [
+   "no",
+   "Griphook beats opponents with cunning and a grip on the sword of Gryffindor; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Griphook fights on land with cunning and a grip on the sword of Gryffindor; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Griphook's attacks are cunning and a grip on the sword of Gryffindor; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Griphook's attacks are cunning and a grip on the sword of Gryffindor; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Griphook's attacks are cunning and a grip on the sword of Gryffindor; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Griphook relies on cunning and knowledge of Gringotts rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Griphook helps with the Gringotts break-in from under Harry's cloak and cries thief as soon as he has the sword."
+  ],
+  "teleport": [
+   "no",
+   "Griphook is taken out of Malfoy Manor by Dobby and Harry; he cannot vanish on his own."
+  ],
+  "healing": [
+   "no",
+   "Griphook has his broken legs mended by Fleur with Skele-Gro, so the healing is hers."
+  ],
+  "giants": [
+   "no",
+   "Griphook is shorter than Harry, about the height of a child, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Griphook is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Griphook's signature look is gray skin and a dark bank uniform; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Griphook is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Griphook is a goblin, with the nature of a magical goblin beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Harry Potter": {
+  "aquatic": [
+   "no",
+   "Harry breathes under the lake for one hour because he ate gillyweed; the plant did it, and the effect wears off."
+  ],
+  "fire": [
+   "no",
+   "Harry fights with disarming, stunning and Patronus spells; the flames around him are set by Hermione, by dragons or by Crabbe."
+  ],
+  "ice": [
+   "no",
+   "Harry Potter's attacks are the Disarming Charm, the Patronus Charm and fast flying; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "The lightning bolt on Harry is only the shape of his scar; he throws no lightning at anyone."
+  ],
+  "tech": [
+   "no",
+   "Harry Potter relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "healing": [
+   "no",
+   "Harry once mends a teammate's split lip with Episkey, a first-aid charm; serious wounds are left to Hermione and Madam Pomfrey."
+  ],
+  "giants": [
+   "no",
+   "Harry Potter is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Harry Potter is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Harry Potter's signature look is black hair, round glasses and school robes with scarlet trim; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Harry Potter is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Harry Potter|Harry Potter with Elder Wand": {
+  "aquatic": [
+   "no",
+   "Harry Potter with Elder Wand fights on land with the Disarming Charm, the Patronus Charm and fast flying; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Harry Potter with Elder Wand's attacks are the Disarming Charm, the Patronus Charm and fast flying; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Harry Potter with Elder Wand's attacks are the Disarming Charm, the Patronus Charm and fast flying; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Harry Potter with Elder Wand's attacks are the Disarming Charm, the Patronus Charm and fast flying; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Harry Potter with Elder Wand relies on wand magic rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "healing": [
+   "no",
+   "Harry Potter with Elder Wand survives through shield charms and quick reactions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "The Elder Wand strengthens the spells of Harry and leaves his ordinary height exactly as it was."
+  ],
+  "women": [
+   "no",
+   "Harry Potter with Elder Wand is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Harry Potter with Elder Wand's signature look is black hair, round glasses and school robes with scarlet trim; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Harry Potter with Elder Wand is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Hedwig": {
+  "magic": [
+   "no",
+   "Hedwig's abilities come from being a very clever owl, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Hedwig beats opponents with beak and talons; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Hedwig fights on land with beak and talons; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Hedwig's attacks are beak and talons; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Hedwig's attacks are beak and talons; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Hedwig's attacks are beak and talons; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Hedwig relies on being a very clever owl rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Hedwig is a bright white owl that Harry has to keep caged because everyone recognizes her."
+  ],
+  "teleport": [
+   "no",
+   "Hedwig crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Hedwig survives through swift wings; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Hedwig is the size of an owl, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Hedwig's signature look is white feathers; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Hedwig is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Hedwig is a pet snowy owl, with wings and talons beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Helga Hufflepuff": {
+  "flight": [
+   "no",
+   "Helga Hufflepuff works with both feet on the ground; she is not a Quidditch player, broom fighter or rider of flying beasts."
+  ],
+  "psychic": [
+   "no",
+   "Helga Hufflepuff beats opponents with food charms, patience and a golden cup; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Helga Hufflepuff fights on land with food charms, patience and a golden cup; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Helga Hufflepuff's attacks are food charms, patience and a golden cup; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Helga Hufflepuff's attacks are food charms, patience and a golden cup; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Helga Hufflepuff's attacks are food charms, patience and a golden cup; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Helga Hufflepuff relies on a wand and enchantment; machines, robotics and powered armor have no place in her magic."
+  ],
+  "stealth": [
+   "no",
+   "Helga Hufflepuff confronts opponents openly with food charms, patience and a golden cup; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Helga Hufflepuff is met in offices, classrooms and halls and arrives there on foot; vanishing and reappearing plays no part in what she does."
+  ],
+  "healing": [
+   "no",
+   "Helga Hufflepuff survives through shield charms and quick reactions; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Helga Hufflepuff is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Helga Hufflepuff's signature look is yellow and black robes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Helga Hufflepuff is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Helga Hufflepuff is a witch, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Hermione Granger": {
+  "aquatic": [
+   "no",
+   "Hermione spends the second task asleep at the bottom of the lake as the person to be rescued, under a charm cast by teachers."
+  ],
+  "ice": [
+   "no",
+   "Hermione Granger's attacks are a huge range of charms, hexes and conjured flames; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Hermione Granger's attacks are a huge range of charms, hexes and conjured flames; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Hermione Granger relies on a wand and enchantment; machines, robotics and powered armor have no place in her magic."
+  ],
+  "giants": [
+   "no",
+   "Hermione Granger is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Hermione Granger's signature look is bushy brown hair and school robes with scarlet trim; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Hermione Granger is a witch, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Horace Slughorn": {
+  "flight": [
+   "no",
+   "Horace Slughorn works with both feet on the ground; he is not a Quidditch player, broom fighter or rider of flying beasts."
+  ],
+  "psychic": [
+   "no",
+   "Slughorn is skilled in Occlumency and tampers with his own memory; he shields a mind, his own, and enters none."
+  ],
+  "aquatic": [
+   "no",
+   "Horace Slughorn fights on land with potions and solid duelling; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Horace Slughorn's attacks are potions and solid duelling; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Horace Slughorn's attacks are potions and solid duelling; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Horace Slughorn's attacks are potions and solid duelling; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Horace Slughorn relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "teleport": [
+   "no",
+   "Horace Slughorn is met in offices, classrooms and halls and arrives there on foot; vanishing and reappearing plays no part in what he does."
+  ],
+  "healing": [
+   "no",
+   "Slughorn is a master of antidotes in the classroom, and when Ron is poisoned it is Harry who saves him with a bezoar."
+  ],
+  "giants": [
+   "no",
+   "Horace Slughorn is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Horace Slughorn is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Horace Slughorn's signature look is a velvet waistcoat and Slytherin green; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Horace Slughorn is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Horace Slughorn is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Hungarian Horntail": {
+  "magic": [
+   "no",
+   "Hungarian Horntail's abilities come from being a magical beast, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Hungarian Horntail beats opponents with fire breath and a spiked tail; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Hungarian Horntail fights on land with fire breath and a spiked tail; she is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Hungarian Horntail's attacks are fire breath and a spiked tail; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Hungarian Horntail's attacks are fire breath and a spiked tail; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Hungarian Horntail relies on being a magical beast rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Hungarian Horntail confronts opponents openly with fire breath and a spiked tail; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Hungarian Horntail crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Hungarian Horntail survives through thick dragon hide; she does not regenerate wounds or heal other people."
+  ],
+  "red": [
+   "no",
+   "Hungarian Horntail's signature look is black scales and bronze horns; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Hungarian Horntail is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Hungarian Horntail is a dragon, with fire breath and flight beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Jacob Kowalski": {
+  "flight": [
+   "no",
+   "Jacob Kowalski gets around on foot or as a passenger of his friends; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Jacob carries a wand of snakewood without a core in the third film; it is a prop, and he remains a man without magic."
+  ],
+  "psychic": [
+   "no",
+   "Jacob Kowalski beats opponents with his fists and a good heart; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Jacob Kowalski fights on land with his fists and a good heart; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Jacob Kowalski's attacks are his fists and a good heart; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Jacob Kowalski's attacks are his fists and a good heart; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Jacob Kowalski's attacks are his fists and a good heart; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Jacob Kowalski relies on courage and good humor rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Jacob Kowalski confronts opponents openly with his fists and a good heart; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Jacob is carried along by Newt and Tina when they Apparate, and it makes him feel sick."
+  ],
+  "healing": [
+   "no",
+   "Jacob Kowalski survives through an honest punch and loyal friends; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Jacob Kowalski is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Jacob Kowalski is male and is written as he throughout the Fantastic Beasts films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Jacob Kowalski's signature look is a brown suit; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Jacob Kowalski is an adult in the Fantastic Beasts films, not a child, teenager or student hero."
+  ]
+ },
+ "harrypotter:James Potter": {
+  "psychic": [
+   "no",
+   "James Potter beats opponents with clever hexes and sporting talent; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "James Potter fights on land with clever hexes and sporting talent; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "James Potter's attacks are clever hexes and sporting talent; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "James Potter's attacks are clever hexes and sporting talent; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "James Potter's attacks are clever hexes and sporting talent; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "James Potter relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "stealth": [
+   "no",
+   "James owned the Invisibility Cloak as a family heirloom; the hiding comes from the equipment, as already ruled for him."
+  ],
+  "teleport": [
+   "no",
+   "James Potter is met in offices, classrooms and halls and arrives there on foot; vanishing and reappearing plays no part in what he does."
+  ],
+  "healing": [
+   "no",
+   "James Potter survives through shield charms and quick reactions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "James Potter is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "James Potter is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "James Potter's signature look is untidy black hair and glasses; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "James appears as a student only in memories; the character is a husband and father in the Order of the Phoenix."
+  ],
+  "mortal": [
+   "no",
+   "James Potter is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Karkaroff": {
+  "flight": [
+   "no",
+   "Karkaroff works with both feet on the ground; he is not a Quidditch player, broom fighter or rider of flying beasts."
+  ],
+  "psychic": [
+   "no",
+   "Karkaroff beats opponents with dark magic and self-preservation; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Karkaroff fights on land with dark magic and self-preservation; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Karkaroff's attacks are dark magic and self-preservation; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Karkaroff comes from a cold northern school and has eyes like chips of ice; his magic does not freeze anyone."
+  ],
+  "electric": [
+   "no",
+   "Karkaroff's attacks are dark magic and self-preservation; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Karkaroff relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "stealth": [
+   "no",
+   "Karkaroff runs from the Death Eaters and hides in a shack until they find him; it is flight in fear and no mission."
+  ],
+  "teleport": [
+   "no",
+   "Karkaroff is met in offices, classrooms and halls and arrives there on foot; vanishing and reappearing plays no part in what he does."
+  ],
+  "healing": [
+   "no",
+   "Karkaroff survives through shield charms and quick reactions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Karkaroff is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Karkaroff is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Karkaroff's signature look is silver furs, a goatee and a dark cloak; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Karkaroff is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Karkaroff is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Kingsley Shacklebolt": {
+  "aquatic": [
+   "no",
+   "Kingsley Shacklebolt fights on land with calm, powerful Auror duelling; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Kingsley Shacklebolt's attacks are calm, powerful Auror duelling; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Kingsley Shacklebolt's attacks are calm, powerful Auror duelling; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Kingsley Shacklebolt's attacks are calm, powerful Auror duelling; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Kingsley Shacklebolt relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "healing": [
+   "no",
+   "Kingsley Shacklebolt survives through shield charms and quick reactions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Kingsley Shacklebolt is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Kingsley Shacklebolt is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Kingsley Shacklebolt's signature look is purple and gold robes and a gold earring; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Kingsley Shacklebolt is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Kingsley Shacklebolt is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Kreacher": {
+  "flight": [
+   "no",
+   "Kreacher gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "psychic": [
+   "no",
+   "Kreacher beats opponents with elf magic and a sharp tongue; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Kreacher is nearly drowned by the Inferi in the cave lake and escapes only by vanishing."
+  ],
+  "fire": [
+   "no",
+   "Kreacher's attacks are elf magic and a sharp tongue; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Kreacher's attacks are elf magic and a sharp tongue; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Kreacher's attacks are elf magic and a sharp tongue; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Kreacher relies on elf magic rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "healing": [
+   "no",
+   "Kreacher survives through vanishing in time; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Kreacher is about the height of a small child, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Kreacher is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Kreacher's signature look is gray wrinkled skin and a dirty loincloth; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Kreacher is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Kreacher is a house-elf, with elf magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Lavender Brown": {
+  "flight": [
+   "no",
+   "Lavender Brown works with both feet on the ground; she is not a Quidditch player, broom fighter or rider of flying beasts."
+  ],
+  "psychic": [
+   "no",
+   "Lavender adores Divination lessons and tea leaves; she has no true sight and reads no minds."
+  ],
+  "aquatic": [
+   "no",
+   "Lavender Brown fights on land with the spells she learned in Dumbledore's Army; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Lavender Brown's attacks are the spells she learned in Dumbledore's Army; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Lavender Brown's attacks are the spells she learned in Dumbledore's Army; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Lavender Brown's attacks are the spells she learned in Dumbledore's Army; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Lavender Brown relies on a wand and enchantment; machines, robotics and powered armor have no place in her magic."
+  ],
+  "stealth": [
+   "no",
+   "Lavender Brown confronts opponents openly with the spells she learned in Dumbledore's Army; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Lavender Brown is shown as a student, and Hogwarts blocks Apparition for its pupils; she travels on foot, by train or with an adult."
+  ],
+  "healing": [
+   "no",
+   "Lavender Brown survives through shield charms and quick reactions; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Lavender Brown is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Lavender Brown's signature look is curly hair and school robes with bows; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Lavender Brown is a witch, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Lee Jordan": {
+  "flight": [
+   "no",
+   "Lee commentates on the Quidditch matches from the stand with a microphone, and never plays in them."
+  ],
+  "psychic": [
+   "no",
+   "Lee Jordan beats opponents with jokes, commentary and Nifflers in offices; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Lee Jordan fights on land with jokes, commentary and Nifflers in offices; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Lee Jordan's attacks are jokes, commentary and Nifflers in offices; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Lee Jordan's attacks are jokes, commentary and Nifflers in offices; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Lee Jordan's attacks are jokes, commentary and Nifflers in offices; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Lee runs the secret radio show Potterwatch with a wizarding wireless, which is broadcasting and not a gadget fighter's kit."
+  ],
+  "stealth": [
+   "no",
+   "Lee broadcasts Potterwatch from changing hiding places, and his gift is a loud voice rather than sneaking."
+  ],
+  "teleport": [
+   "no",
+   "Lee Jordan is shown as a student, and Hogwarts blocks Apparition for its pupils; he travels on foot, by train or with an adult."
+  ],
+  "healing": [
+   "no",
+   "Lee Jordan survives through shield charms and quick reactions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Lee Jordan is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Lee Jordan is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Lee Jordan's signature look is dreadlocks and school robes; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Lee Jordan is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Leta Lestrange": {
+  "flight": [
+   "no",
+   "Leta Lestrange works with both feet on the ground; she is not a Quidditch player, broom fighter or rider of flying beasts."
+  ],
+  "psychic": [
+   "no",
+   "Leta Lestrange beats opponents with precise spells and courage; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Leta Lestrange fights on land with precise spells and courage; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Leta blows up Grindelwald's skull pipe and dies in his blue flames; the fire is the thing that kills her."
+  ],
+  "ice": [
+   "no",
+   "Leta Lestrange's attacks are precise spells and courage; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Leta Lestrange's attacks are precise spells and courage; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Leta Lestrange relies on a wand and enchantment; machines, robotics and powered armor have no place in her magic."
+  ],
+  "stealth": [
+   "no",
+   "Leta Lestrange confronts opponents openly with precise spells and courage; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Leta stays behind at the rally to hold Grindelwald back so that the others can Apparate to safety."
+  ],
+  "healing": [
+   "no",
+   "Leta Lestrange survives through shield charms and quick reactions; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Leta Lestrange is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Leta Lestrange's signature look is elegant dark dresses; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Leta is seen as a schoolgirl only in flashbacks; the character is a grown woman engaged to Theseus."
+  ],
+  "mortal": [
+   "no",
+   "Leta Lestrange is a witch, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Lily Potter": {
+  "flight": [
+   "no",
+   "Lily Potter works with both feet on the ground; she is not a Quidditch player, broom fighter or rider of flying beasts."
+  ],
+  "psychic": [
+   "no",
+   "Lily Potter beats opponents with charms and the protection of her sacrifice; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Lily Potter fights on land with charms and the protection of her sacrifice; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Lily Potter's attacks are charms and the protection of her sacrifice; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Lily Potter's attacks are charms and the protection of her sacrifice; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Lily Potter's attacks are charms and the protection of her sacrifice; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Lily Potter relies on a wand and enchantment; machines, robotics and powered armor have no place in her magic."
+  ],
+  "stealth": [
+   "no",
+   "Lily Potter confronts opponents openly with charms and the protection of her sacrifice; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Lily Potter is met in offices, classrooms and halls and arrives there on foot; vanishing and reappearing plays no part in what she does."
+  ],
+  "healing": [
+   "no",
+   "Lily protects her son by dying for him; that shield stops a curse and does not mend wounds."
+  ],
+  "giants": [
+   "no",
+   "Lily Potter is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Lily Potter's signature look is dark red hair and green eyes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Lily appears as a girl only in Snape's memories; the character is a wife and mother in the Order of the Phoenix."
+  ],
+  "mortal": [
+   "no",
+   "Lily Potter is a witch, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Lord Voldemort": {
+  "aquatic": [
+   "no",
+   "Voldemort hides a Horcrux in a lake cave and fills the water with Inferi, and he crosses it by boat; the water does not obey him in a fight."
+  ],
+  "ice": [
+   "no",
+   "Lord Voldemort's attacks are the Killing Curse, Fiendfyre and mental attacks; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Lord Voldemort's attacks are the Killing Curse, Fiendfyre and mental attacks; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Lord Voldemort relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "healing": [
+   "no",
+   "Voldemort is kept alive by Horcruxes and needs a potion made by a servant to regain a body; his flesh does not mend itself."
+  ],
+  "giants": [
+   "no",
+   "Lord Voldemort is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Lord Voldemort is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Lord Voldemort's signature look is pale skin and black robes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Lord Voldemort is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Lord Voldemort is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Lord Voldemort|Voldemort with Elder Wand": {
+  "aquatic": [
+   "no",
+   "Voldemort with Elder Wand fights on land with the Killing Curse, Fiendfyre and mental attacks; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Voldemort with Elder Wand's attacks are the Killing Curse, Fiendfyre and mental attacks; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Voldemort with Elder Wand's attacks are the Killing Curse, Fiendfyre and mental attacks; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Voldemort with Elder Wand relies on wand magic rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "healing": [
+   "no",
+   "Voldemort with Elder Wand survives through shield charms and quick reactions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Voldemort with Elder Wand is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Voldemort with Elder Wand is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Voldemort with Elder Wand's signature look is pale skin and black robes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Voldemort with Elder Wand is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Voldemort with Elder Wand is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Lucius Malfoy": {
+  "flight": [
+   "no",
+   "Lucius Malfoy works with both feet on the ground; he is not a Quidditch player, broom fighter or rider of flying beasts."
+  ],
+  "aquatic": [
+   "no",
+   "Lucius Malfoy fights on land with curses, influence and money; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Lucius Malfoy's attacks are curses, influence and money; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Lucius Malfoy's attacks are curses, influence and money; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Lucius Malfoy's attacks are curses, influence and money; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Lucius Malfoy relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "stealth": [
+   "no",
+   "Lucius works through bribes, threats and a respectable name; he acts in the open or leaves the hiding to others."
+  ],
+  "healing": [
+   "no",
+   "Lucius Malfoy survives through shield charms and quick reactions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Lucius Malfoy is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Lucius Malfoy is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Lucius Malfoy's signature look is long pale hair, black robes and a snake-headed cane; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Lucius Malfoy is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Lucius Malfoy is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Luna Lovegood": {
+  "psychic": [
+   "no",
+   "Luna understands people unusually well and believes in creatures that muddle the brain; she does not enter minds."
+  ],
+  "aquatic": [
+   "no",
+   "Luna Lovegood fights on land with a hare Patronus, stunning spells and calm courage; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Luna Lovegood's attacks are a hare Patronus, stunning spells and calm courage; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Luna Lovegood's attacks are a hare Patronus, stunning spells and calm courage; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Luna Lovegood's attacks are a hare Patronus, stunning spells and calm courage; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Luna Lovegood relies on a wand and enchantment; machines, robotics and powered armor have no place in her magic."
+  ],
+  "stealth": [
+   "no",
+   "Luna Lovegood confronts opponents openly with a hare Patronus, stunning spells and calm courage; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "healing": [
+   "no",
+   "Luna straightens Harry's broken nose once in a film with Episkey, a first-aid charm that every student learns."
+  ],
+  "giants": [
+   "no",
+   "Luna Lovegood is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Luna Lovegood's signature look is long blonde hair and Ravenclaw blue; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Luna Lovegood is a witch, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Madam Hooch": {
+  "psychic": [
+   "no",
+   "Madam Hooch beats opponents with expert flying and a whistle; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Madam Hooch fights on land with expert flying and a whistle; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Madam Hooch's attacks are expert flying and a whistle; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Madam Hooch's attacks are expert flying and a whistle; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Madam Hooch's attacks are expert flying and a whistle; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Madam Hooch relies on a wand and enchantment; machines, robotics and powered armor have no place in her magic."
+  ],
+  "stealth": [
+   "no",
+   "Madam Hooch confronts opponents openly with expert flying and a whistle; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Madam Hooch is met in offices, classrooms and halls and arrives there on foot; vanishing and reappearing plays no part in what she does."
+  ],
+  "healing": [
+   "no",
+   "Madam Hooch survives through shield charms and quick reactions; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Madam Hooch is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Madam Hooch's signature look is spiky gray hair, yellow eyes and referee robes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Madam Hooch is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Madam Hooch is a witch, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Madam Poppy Pomfrey": {
+  "flight": [
+   "no",
+   "Madam Poppy Pomfrey works with both feet on the ground; she is not a Quidditch player, broom fighter or rider of flying beasts."
+  ],
+  "psychic": [
+   "no",
+   "Madam Poppy Pomfrey beats opponents with medicine and strict orders; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Madam Poppy Pomfrey fights on land with medicine and strict orders; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Madam Poppy Pomfrey's attacks are medicine and strict orders; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Madam Poppy Pomfrey's attacks are medicine and strict orders; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Madam Poppy Pomfrey's attacks are medicine and strict orders; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Madam Poppy Pomfrey relies on a wand and enchantment; machines, robotics and powered armor have no place in her magic."
+  ],
+  "stealth": [
+   "no",
+   "Madam Poppy Pomfrey confronts opponents openly with medicine and strict orders; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Madam Poppy Pomfrey is met in offices, classrooms and halls and arrives there on foot; vanishing and reappearing plays no part in what she does."
+  ],
+  "giants": [
+   "no",
+   "Madam Poppy Pomfrey is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Madam Poppy Pomfrey's signature look is a white apron and nurse's cap; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Madam Poppy Pomfrey is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Madam Poppy Pomfrey is a witch, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Madame Maxime": {
+  "flight": [
+   "no",
+   "Maxime arrives in a flying carriage pulled by winged horses as its passenger; she does not fight from the air."
+  ],
+  "psychic": [
+   "no",
+   "Madame Maxime beats opponents with half-giant strength and strong spells; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Madame Maxime fights on land with half-giant strength and strong spells; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Madame Maxime's attacks are half-giant strength and strong spells; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Madame Maxime's attacks are half-giant strength and strong spells; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Madame Maxime's attacks are half-giant strength and strong spells; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Madame Maxime relies on a wand and enchantment; machines, robotics and powered armor have no place in her magic."
+  ],
+  "stealth": [
+   "no",
+   "Madame Maxime confronts opponents openly with half-giant strength and strong spells; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Madame Maxime is met in offices, classrooms and halls and arrives there on foot; vanishing and reappearing plays no part in what she does."
+  ],
+  "healing": [
+   "no",
+   "Madame Maxime survives through thick half-giant skin; she does not regenerate wounds or heal other people."
+  ],
+  "red": [
+   "no",
+   "Madame Maxime's signature look is black satin and opals; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Madame Maxime is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Madame Maxime is a witch, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Minerva McGonagall": {
+  "aquatic": [
+   "no",
+   "Minerva McGonagall fights on land with transfiguration, animated statues and fast duelling; she is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Minerva McGonagall's attacks are transfiguration, animated statues and fast duelling; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Minerva McGonagall's attacks are transfiguration, animated statues and fast duelling; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Minerva McGonagall relies on a wand and enchantment; machines, robotics and powered armor have no place in her magic."
+  ],
+  "teleport": [
+   "no",
+   "Minerva McGonagall is met in offices, classrooms and halls and arrives there on foot; vanishing and reappearing plays no part in what she does."
+  ],
+  "healing": [
+   "no",
+   "McGonagall is the one who ends up in hospital after four Stunning Spells; mending people is left to Madam Pomfrey."
+  ],
+  "giants": [
+   "no",
+   "Minerva McGonagall is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Minerva McGonagall's signature look is emerald green robes and a pointed hat; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Minerva McGonagall is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Minerva McGonagall is a witch, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Minerva McGonagall|McGonagall (Animagus Cat)": {
+  "flight": [
+   "no",
+   "As a tabby cat she walks, climbs and sits on walls; a cat does not ride a broom."
+  ],
+  "psychic": [
+   "no",
+   "As a tabby cat she only watches and listens; the Imperius Curse needs her wand."
+  ],
+  "aquatic": [
+   "no",
+   "McGonagall (Animagus Cat) fights on land with transfiguration, animated statues and fast duelling; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "As a tabby cat she has no wand in hand, so the flames of her duel with Snape are out of reach."
+  ],
+  "ice": [
+   "no",
+   "McGonagall (Animagus Cat)'s attacks are transfiguration, animated statues and fast duelling; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "McGonagall (Animagus Cat)'s attacks are transfiguration, animated statues and fast duelling; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "McGonagall (Animagus Cat) relies on wand magic rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "teleport": [
+   "no",
+   "McGonagall (Animagus Cat) crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "McGonagall (Animagus Cat) survives through shield charms and quick reactions; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "McGonagall (Animagus Cat) is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "McGonagall (Animagus Cat)'s signature look is emerald green robes and a pointed hat; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "McGonagall (Animagus Cat) is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "McGonagall (Animagus Cat) is a witch, with Animagus magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Moaning Myrtle": {
+  "magic": [
+   "no",
+   "Myrtle died as a student witch; as a ghost she holds no wand and casts no spells."
+  ],
+  "psychic": [
+   "no",
+   "Moaning Myrtle beats opponents with wailing and flooded bathrooms; she does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Moaning Myrtle's attacks are wailing and flooded bathrooms; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Moaning Myrtle's attacks are wailing and flooded bathrooms; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Moaning Myrtle's attacks are wailing and flooded bathrooms; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Moaning Myrtle relies on being the imprint of a dead person rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Myrtle spies on boys in the bath now and then, and she wails so loudly that everyone knows where she is."
+  ],
+  "teleport": [
+   "no",
+   "Myrtle travels by pipe from bathroom to bathroom, which takes time and is not vanishing."
+  ],
+  "healing": [
+   "no",
+   "Moaning Myrtle survives through an untouchable body; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Moaning Myrtle is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Moaning Myrtle's signature look is pearly gray with thick glasses and pigtails; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Moaning Myrtle is a ghost, with the body of a ghost beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Molly Weasley": {
+  "flight": [
+   "no",
+   "Molly Weasley works with both feet on the ground; she is not a Quidditch player, broom fighter or rider of flying beasts."
+  ],
+  "psychic": [
+   "no",
+   "Molly Weasley beats opponents with fierce curses and household spells; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Molly Weasley fights on land with fierce curses and household spells; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Molly Weasley's attacks are fierce curses and household spells; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Molly Weasley's attacks are fierce curses and household spells; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Molly Weasley's attacks are fierce curses and household spells; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Molly Weasley relies on a wand and enchantment; machines, robotics and powered armor have no place in her magic."
+  ],
+  "stealth": [
+   "no",
+   "Molly Weasley confronts opponents openly with fierce curses and household spells; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "giants": [
+   "no",
+   "Molly Weasley is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Molly Weasley's signature look is red hair, aprons and hand-knitted clothes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Molly Weasley is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Molly Weasley is a witch, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Nagini": {
+  "flight": [
+   "no",
+   "Nagini gets around by slithering; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "magic": [
+   "no",
+   "Nagini is a snake that bites and coils; she casts no spells, and the magic around her is Voldemort's."
+  ],
+  "psychic": [
+   "no",
+   "Nagini shares Voldemort's thoughts because a piece of his soul lives in her; the link is his doing and she controls nobody."
+  ],
+  "aquatic": [
+   "no",
+   "Nagini fights on land with venomous bites and crushing coils; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Nagini's attacks are venomous bites and crushing coils; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Nagini's attacks are venomous bites and crushing coils; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Nagini's attacks are venomous bites and crushing coils; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Nagini relies on a blood curse rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "teleport": [
+   "no",
+   "Nagini crosses the distance by slithering; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Nagini survives through Voldemort's protective enchantments; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Nagini is a snake about twelve feet long and as thick as a thigh, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Nagini's signature look is green scales; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Nagini is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Nagini is a huge snake under a blood curse, with the body and venom of a giant snake beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Nagini|Nagini (Human Maledictus)": {
+  "flight": [
+   "no",
+   "Nagini (Human Maledictus) gets around on foot; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "magic": [
+   "no",
+   "A Maledictus carries a curse in the blood; Nagini is no witch with a wand and casts nothing."
+  ],
+  "psychic": [
+   "no",
+   "Nagini (Human Maledictus) beats opponents with the bite of the snake she turns into; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Nagini (Human Maledictus) fights on land with the bite of the snake she turns into; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Nagini (Human Maledictus)'s attacks are the bite of the snake she turns into; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Nagini (Human Maledictus)'s attacks are the bite of the snake she turns into; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Nagini (Human Maledictus)'s attacks are the bite of the snake she turns into; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Nagini (Human Maledictus) relies on a blood curse rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "In human shape she is a circus star on a stage; the ambush in Bathilda's body is many years later."
+  ],
+  "teleport": [
+   "no",
+   "Nagini (Human Maledictus) crosses the distance on foot; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Nagini (Human Maledictus) survives through turning into a snake; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Nagini (Human Maledictus) is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Nagini (Human Maledictus)'s signature look is dark clothes and long black hair; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Nagini (Human Maledictus) is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Her blood curse turns her into a great snake, so she is not an ordinary human even in human shape."
+  ]
+ },
+ "harrypotter:Narcissa Malfoy": {
+  "flight": [
+   "no",
+   "Narcissa Malfoy works with both feet on the ground; she is not a Quidditch player, broom fighter or rider of flying beasts."
+  ],
+  "psychic": [
+   "no",
+   "Narcissa lies to Voldemort's face in the forest and is believed; it takes nerve, and she reads and controls no one."
+  ],
+  "aquatic": [
+   "no",
+   "Narcissa Malfoy fights on land with nerve, a wand and a steady lie; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Narcissa Malfoy's attacks are nerve, a wand and a steady lie; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Narcissa Malfoy's attacks are nerve, a wand and a steady lie; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Narcissa Malfoy's attacks are nerve, a wand and a steady lie; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Narcissa Malfoy relies on a wand and enchantment; machines, robotics and powered armor have no place in her magic."
+  ],
+  "stealth": [
+   "no",
+   "Narcissa Malfoy confronts opponents openly with nerve, a wand and a steady lie; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "healing": [
+   "no",
+   "Narcissa Malfoy survives through shield charms and quick reactions; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Narcissa Malfoy is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Narcissa Malfoy's signature look is black and silver robes and pale hair; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Narcissa Malfoy is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Narcissa Malfoy is a witch, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Nearly Headless Nick": {
+  "magic": [
+   "no",
+   "Nick was a wizard at court in life; as a ghost he holds no wand and casts no spells."
+  ],
+  "psychic": [
+   "no",
+   "Nearly Headless Nick beats opponents with good manners and a badly cut neck; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Nearly Headless Nick fights on land with good manners and a badly cut neck; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Nearly Headless Nick's attacks are good manners and a badly cut neck; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Nearly Headless Nick's attacks are good manners and a badly cut neck; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Nearly Headless Nick's attacks are good manners and a badly cut neck; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Nearly Headless Nick relies on being the imprint of a dead person rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Nick is visible to all, loves company and keeps announcing himself."
+  ],
+  "teleport": [
+   "no",
+   "Nick floats through walls from room to room, which is slow gliding rather than vanishing."
+  ],
+  "healing": [
+   "no",
+   "Nearly Headless Nick survives through an untouchable body; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Nearly Headless Nick is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Nearly Headless Nick is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Nearly Headless Nick's signature look is pearly gray with a ruff and tights; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Nearly Headless Nick is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Nearly Headless Nick is a ghost, with the body of a ghost beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Neville Longbottom": {
+  "psychic": [
+   "no",
+   "Neville Longbottom beats opponents with Herbology, stunning spells and the sword of Gryffindor; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Neville gives Harry gillyweed in the film of Goblet of Fire and stays dry on the shore himself."
+  ],
+  "fire": [
+   "no",
+   "Neville Longbottom's attacks are Herbology, stunning spells and the sword of Gryffindor; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Neville Longbottom's attacks are Herbology, stunning spells and the sword of Gryffindor; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Neville Longbottom's attacks are Herbology, stunning spells and the sword of Gryffindor; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Neville Longbottom relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "stealth": [
+   "no",
+   "Neville Longbottom confronts opponents openly with Herbology, stunning spells and the sword of Gryffindor; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Neville Longbottom is shown as a student, and Hogwarts blocks Apparition for its pupils; he travels on foot, by train or with an adult."
+  ],
+  "healing": [
+   "no",
+   "Neville is a gifted grower of magical plants, and he is more often the patient than the healer."
+  ],
+  "giants": [
+   "no",
+   "Neville Longbottom is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Neville Longbottom is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Neville Longbottom's signature look is a round face and school robes; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Neville Longbottom is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Newt Scamander": {
+  "flight": [
+   "no",
+   "Newt is picked up by a Wyvern that carries him and his suitcase, as a passenger; his rides on the Zouwu and the Kelpie stay on the ground and in the water."
+  ],
+  "aquatic": [
+   "no",
+   "Newt rides a Kelpie in a tank at his home to put a bridle on it; it is animal handling, and he needs air like anyone else."
+  ],
+  "fire": [
+   "no",
+   "Newt helps to put out Grindelwald's fire with a counter-spell, which ends flames and does not throw them."
+  ],
+  "ice": [
+   "no",
+   "Newt Scamander's attacks are magical creatures, a wand and an enchanted suitcase; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Newt Scamander's attacks are magical creatures, a wand and an enchanted suitcase; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Newt Scamander relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "giants": [
+   "no",
+   "Newt Scamander is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Newt Scamander is male and is written as he throughout the Fantastic Beasts films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Newt Scamander's signature look is a peacock blue coat and a yellow and gray scarf; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Newt Scamander is an adult in the Fantastic Beasts films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Newt Scamander is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Niffler": {
+  "flight": [
+   "no",
+   "Niffler gets around by scurrying and digging; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "The Niffler finds shiny things by instinct and stuffs them in a pouch; it casts no spells."
+  ],
+  "psychic": [
+   "no",
+   "Niffler beats opponents with quick paws and a bottomless pouch; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Niffler fights on land with quick paws and a bottomless pouch; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Niffler's attacks are quick paws and a bottomless pouch; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Niffler's attacks are quick paws and a bottomless pouch; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Niffler's attacks are quick paws and a bottomless pouch; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Niffler relies on being a magical beast rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "teleport": [
+   "no",
+   "Niffler crosses the distance by scurrying and digging; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Niffler survives through slipping away; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Niffler is the size of a mole, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Niffler is male and is written as he throughout Harry Potter and Fantastic Beasts, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Niffler's signature look is black fur; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Niffler is an adult in Harry Potter and Fantastic Beasts, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Niffler is a small burrowing beast, with a bottomless pouch and a nose for treasure beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Norbert (Norberta)": {
+  "flight": [
+   "no",
+   "Norbert is a hatchling who leaves Hogwarts in a crate carried by broomsticks; she is not flying yet."
+  ],
+  "magic": [
+   "no",
+   "Norbert (Norberta)'s abilities come from being a magical beast, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Norbert (Norberta) beats opponents with needle teeth, venom and small bursts of flame; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Norbert (Norberta) fights on land with needle teeth, venom and small bursts of flame; she is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Norbert (Norberta)'s attacks are needle teeth, venom and small bursts of flame; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Norbert (Norberta)'s attacks are needle teeth, venom and small bursts of flame; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Norbert (Norberta) relies on being a magical beast rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Norbert (Norberta) confronts opponents openly with needle teeth, venom and small bursts of flame; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Norbert (Norberta) crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Norbert (Norberta) survives through tough dragon hide; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Norbert is a hatchling small enough for a crate; a full-grown Ridgeback would be another matter."
+  ],
+  "red": [
+   "no",
+   "Norbert (Norberta)'s signature look is black scales; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Norbert is a newborn animal, and the challenge is meant for children and students who live as people."
+  ],
+  "mortal": [
+   "no",
+   "Norbert (Norberta) is a baby dragon, with fire breath beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Nymphadora Tonks": {
+  "psychic": [
+   "no",
+   "Nymphadora Tonks beats opponents with Auror spells and changing her face at will; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Nymphadora Tonks fights on land with Auror spells and changing her face at will; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Nymphadora Tonks's attacks are Auror spells and changing her face at will; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Nymphadora Tonks's attacks are Auror spells and changing her face at will; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Nymphadora Tonks's attacks are Auror spells and changing her face at will; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Nymphadora Tonks relies on a wand and enchantment; machines, robotics and powered armor have no place in her magic."
+  ],
+  "healing": [
+   "no",
+   "Tonks fixes Harry's broken nose once with Episkey, a first-aid charm; she is a fighter and spy, not a healer."
+  ],
+  "giants": [
+   "no",
+   "Tonks changes her hair, nose and apparent age; she does not grow beyond the height of a person."
+  ],
+  "red": [
+   "no",
+   "Nymphadora Tonks's signature look is bubblegum pink hair; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Nymphadora Tonks is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Nymphadora Tonks is a witch, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Obscurus": {
+  "magic": [
+   "no",
+   "An Obscurus is raw dark magic without a caster: it uses no spells, wand or enchanted item. The owner has the final word on it."
+  ],
+  "psychic": [
+   "no",
+   "Obscurus beats opponents with crushing, tearing force; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Obscurus fights on land with crushing, tearing force; it is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "The Obscurus glows reddish at its core at times, and it destroys by crushing force rather than by flame."
+  ],
+  "ice": [
+   "no",
+   "Obscurus's attacks are crushing, tearing force; none of them freezes a target, and it does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Obscurus's attacks are crushing, tearing force; it does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Obscurus relies on the suppressed magic of a child rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "teleport": [
+   "no",
+   "Obscurus crosses the distance on foot and by ordinary vehicles; it does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Obscurus survives through having no solid body; it does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "The Obscurus is a cloud that swells and shrinks with the feelings of its host; it has no body whose height could be measured."
+  ],
+  "women": [
+   "no",
+   "Obscurus is not presented as a woman throughout the Fantastic Beasts films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Obscurus's signature look is a black swirling cloud; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "The Obscurus lives inside a child and is not the child; it is a force without an age of its own."
+  ],
+  "mortal": [
+   "no",
+   "Obscurus is a parasitic magical force, with dark destructive magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Oliver Wood": {
+  "psychic": [
+   "no",
+   "Oliver Wood beats opponents with Quidditch tactics and endless training; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Oliver Wood fights on land with Quidditch tactics and endless training; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Oliver Wood's attacks are Quidditch tactics and endless training; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Oliver Wood's attacks are Quidditch tactics and endless training; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Oliver Wood's attacks are Quidditch tactics and endless training; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Oliver Wood relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "stealth": [
+   "no",
+   "Oliver Wood confronts opponents openly with Quidditch tactics and endless training; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Oliver Wood is shown as a student, and Hogwarts blocks Apparition for its pupils; he travels on foot, by train or with an adult."
+  ],
+  "healing": [
+   "no",
+   "Oliver Wood survives through shield charms and quick reactions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Oliver Wood is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Oliver Wood is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Oliver Wood's signature look is Quidditch robes and muddy boots; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Oliver Wood is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Ollivander": {
+  "flight": [
+   "no",
+   "Ollivander works with both feet on the ground; he is not a Quidditch player, broom fighter or rider of flying beasts."
+  ],
+  "psychic": [
+   "no",
+   "Ollivander beats opponents with knowledge of every wand he ever sold; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Ollivander fights on land with knowledge of every wand he ever sold; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Ollivander's attacks are knowledge of every wand he ever sold; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Ollivander's attacks are knowledge of every wand he ever sold; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Ollivander's attacks are knowledge of every wand he ever sold; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Ollivander relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "stealth": [
+   "no",
+   "Ollivander confronts opponents openly with knowledge of every wand he ever sold; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Ollivander is carried out of the cellar of Malfoy Manor by Dobby; he does not vanish by himself."
+  ],
+  "healing": [
+   "no",
+   "Ollivander survives through shield charms and quick reactions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Ollivander is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Ollivander is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Ollivander's signature look is silvery hair and dusty gray clothes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Ollivander is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Ollivander is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Padma Patil": {
+  "flight": [
+   "no",
+   "Padma Patil works with both feet on the ground; she is not a Quidditch player, broom fighter or rider of flying beasts."
+  ],
+  "psychic": [
+   "no",
+   "Padma Patil beats opponents with the spells she learned in Dumbledore's Army; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Padma Patil fights on land with the spells she learned in Dumbledore's Army; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Padma Patil's attacks are the spells she learned in Dumbledore's Army; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Padma Patil's attacks are the spells she learned in Dumbledore's Army; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Padma Patil's attacks are the spells she learned in Dumbledore's Army; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Padma Patil relies on a wand and enchantment; machines, robotics and powered armor have no place in her magic."
+  ],
+  "stealth": [
+   "no",
+   "Padma Patil confronts opponents openly with the spells she learned in Dumbledore's Army; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Padma Patil is shown as a student, and Hogwarts blocks Apparition for its pupils; she travels on foot, by train or with an adult."
+  ],
+  "healing": [
+   "no",
+   "Padma Patil survives through shield charms and quick reactions; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Padma Patil is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Padma Patil's signature look is long dark hair and Ravenclaw blue; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Padma Patil is a witch, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Pansy Parkinson": {
+  "flight": [
+   "no",
+   "Pansy Parkinson works with both feet on the ground; she is not a Quidditch player, broom fighter or rider of flying beasts."
+  ],
+  "psychic": [
+   "no",
+   "Pansy Parkinson beats opponents with insults and simple hexes; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Pansy Parkinson fights on land with insults and simple hexes; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Pansy Parkinson's attacks are insults and simple hexes; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Pansy Parkinson's attacks are insults and simple hexes; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Pansy Parkinson's attacks are insults and simple hexes; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Pansy Parkinson relies on a wand and enchantment; machines, robotics and powered armor have no place in her magic."
+  ],
+  "stealth": [
+   "no",
+   "Pansy Parkinson confronts opponents openly with insults and simple hexes; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Pansy Parkinson is shown as a student, and Hogwarts blocks Apparition for its pupils; she travels on foot, by train or with an adult."
+  ],
+  "healing": [
+   "no",
+   "Pansy Parkinson survives through shield charms and quick reactions; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Pansy Parkinson is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Pansy Parkinson's signature look is dark hair and Slytherin green; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Pansy Parkinson is a witch, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Parvati Patil": {
+  "flight": [
+   "no",
+   "Parvati Patil works with both feet on the ground; she is not a Quidditch player, broom fighter or rider of flying beasts."
+  ],
+  "psychic": [
+   "no",
+   "Parvati loves Divination and Professor Trelawney; reading palms for fun is as far as her sight goes."
+  ],
+  "aquatic": [
+   "no",
+   "Parvati Patil fights on land with the spells she learned in Dumbledore's Army; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Parvati Patil's attacks are the spells she learned in Dumbledore's Army; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Parvati Patil's attacks are the spells she learned in Dumbledore's Army; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Parvati Patil's attacks are the spells she learned in Dumbledore's Army; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Parvati Patil relies on a wand and enchantment; machines, robotics and powered armor have no place in her magic."
+  ],
+  "stealth": [
+   "no",
+   "Parvati Patil confronts opponents openly with the spells she learned in Dumbledore's Army; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Parvati Patil is shown as a student, and Hogwarts blocks Apparition for its pupils; she travels on foot, by train or with an adult."
+  ],
+  "healing": [
+   "no",
+   "Parvati Patil survives through shield charms and quick reactions; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Parvati Patil is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Parvati Patil's signature look is long dark plaits and school robes; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Parvati Patil is a witch, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Peeves": {
+  "magic": [
+   "no",
+   "Peeves is a poltergeist who plays tricks with his hands; he casts no spells and carries no wand."
+  ],
+  "psychic": [
+   "no",
+   "Peeves throws chalk, ink and water balloons with his own hands, not by the power of thought."
+  ],
+  "aquatic": [
+   "no",
+   "Peeves drops water balloons and won a weekly swim in a toilet by contract, which is only mischief."
+  ],
+  "fire": [
+   "no",
+   "Peeves juggles burning torches to frighten students and did not make the flames himself."
+  ],
+  "ice": [
+   "no",
+   "Peeves's attacks are thrown objects, water balloons and chaos; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Peeves's attacks are thrown objects, water balloons and chaos; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Peeves relies on being a spirit of chaos rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "teleport": [
+   "no",
+   "Peeves crosses the distance by floating; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Peeves survives through turning invisible; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Peeves is a small man, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Peeves is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Peeves's signature look is an orange bow tie and a bell-covered hat; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Peeves is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Peeves is a poltergeist, with the powers of a poltergeist beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Percy Weasley": {
+  "flight": [
+   "no",
+   "Percy Weasley works with both feet on the ground; he is not a Quidditch player, broom fighter or rider of flying beasts."
+  ],
+  "psychic": [
+   "no",
+   "Percy Weasley beats opponents with correct spellwork and Ministry rules; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Percy Weasley fights on land with correct spellwork and Ministry rules; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Percy Weasley's attacks are correct spellwork and Ministry rules; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Percy Weasley's attacks are correct spellwork and Ministry rules; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Percy Weasley's attacks are correct spellwork and Ministry rules; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Percy Weasley relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "stealth": [
+   "no",
+   "Percy Weasley confronts opponents openly with correct spellwork and Ministry rules; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "healing": [
+   "no",
+   "Percy Weasley survives through shield charms and quick reactions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Percy Weasley is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Percy Weasley is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Percy Weasley's signature look is red hair, horn-rimmed glasses and a prefect badge; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Percy Weasley is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Peter Pettigrew": {
+  "flight": [
+   "no",
+   "Peter Pettigrew works with both feet on the ground; he is not a Quidditch player, broom fighter or rider of flying beasts."
+  ],
+  "aquatic": [
+   "no",
+   "Peter Pettigrew fights on land with betrayal, curses from behind and a silver hand; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Pettigrew lights a fire under a cauldron for Voldemort's potion; that is a servant's chore and not an attack."
+  ],
+  "ice": [
+   "no",
+   "Peter Pettigrew's attacks are betrayal, curses from behind and a silver hand; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Peter Pettigrew's attacks are betrayal, curses from behind and a silver hand; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Pettigrew has a silver hand conjured by Voldemort; it is living magic that ends up strangling him, not a machine."
+  ],
+  "teleport": [
+   "no",
+   "Peter Pettigrew is met in offices, classrooms and halls and arrives there on foot; vanishing and reappearing plays no part in what he does."
+  ],
+  "healing": [
+   "no",
+   "Pettigrew brews the potion that gives Voldemort a body under strict orders, and his own cut hand has to be replaced by his master."
+  ],
+  "giants": [
+   "no",
+   "Peter Pettigrew is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Peter Pettigrew is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Peter Pettigrew's signature look is grayish skin, thin hair and shabby clothes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Peter Pettigrew is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Peter Pettigrew is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Peter Pettigrew|Scabbers (Animagus Rat)": {
+  "flight": [
+   "no",
+   "Scabbers (Animagus Rat) gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "psychic": [
+   "no",
+   "As a rat he has no wand, so the Memory Charm he knows as a man is out of reach."
+  ],
+  "aquatic": [
+   "no",
+   "Scabbers (Animagus Rat) fights on land with betrayal, curses from behind and a silver hand; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Scabbers (Animagus Rat)'s attacks are betrayal, curses from behind and a silver hand; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Scabbers (Animagus Rat)'s attacks are betrayal, curses from behind and a silver hand; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Scabbers (Animagus Rat)'s attacks are betrayal, curses from behind and a silver hand; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Scabbers (Animagus Rat) relies on wand magic rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "teleport": [
+   "no",
+   "Scabbers (Animagus Rat) crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Scabbers (Animagus Rat) survives through shield charms and quick reactions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Scabbers is a pet rat small enough to sleep in a pocket, the reverse of a giant."
+  ],
+  "women": [
+   "no",
+   "Scabbers (Animagus Rat) is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Scabbers (Animagus Rat)'s signature look is grayish skin, thin hair and shabby clothes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Scabbers (Animagus Rat) is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Scabbers (Animagus Rat) is a wizard, with Animagus magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Pius Thicknesse": {
+  "flight": [
+   "no",
+   "Pius Thicknesse works with both feet on the ground; he is not a Quidditch player, broom fighter or rider of flying beasts."
+  ],
+  "psychic": [
+   "no",
+   "Thicknesse is himself under the Imperius Curse, a puppet Minister who controls no one."
+  ],
+  "aquatic": [
+   "no",
+   "Pius Thicknesse fights on land with curses thrown on Voldemort's orders; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Pius Thicknesse's attacks are curses thrown on Voldemort's orders; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Pius Thicknesse's attacks are curses thrown on Voldemort's orders; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Pius Thicknesse's attacks are curses thrown on Voldemort's orders; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Pius Thicknesse relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "stealth": [
+   "no",
+   "Pius Thicknesse confronts opponents openly with curses thrown on Voldemort's orders; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Thicknesse is known for making it a crime to Apparate at Privet Drive; that is a law he signed, not a power."
+  ],
+  "healing": [
+   "no",
+   "Pius Thicknesse survives through shield charms and quick reactions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Pius Thicknesse is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Pius Thicknesse is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Pius Thicknesse's signature look is long black hair and black Ministry robes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Pius Thicknesse is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Pius Thicknesse is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Pomona Sprout": {
+  "flight": [
+   "no",
+   "Pomona Sprout works with both feet on the ground; she is not a Quidditch player, broom fighter or rider of flying beasts."
+  ],
+  "psychic": [
+   "no",
+   "Pomona Sprout beats opponents with dangerous magical plants; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Pomona Sprout fights on land with dangerous magical plants; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Pomona Sprout's attacks are dangerous magical plants; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Pomona Sprout's attacks are dangerous magical plants; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Pomona Sprout's attacks are dangerous magical plants; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Pomona Sprout relies on a wand and enchantment; machines, robotics and powered armor have no place in her magic."
+  ],
+  "stealth": [
+   "no",
+   "Pomona Sprout confronts opponents openly with dangerous magical plants; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Pomona Sprout is met in offices, classrooms and halls and arrives there on foot; vanishing and reappearing plays no part in what she does."
+  ],
+  "healing": [
+   "no",
+   "Sprout grows the Mandrakes that cure the Petrified, and Madam Pomfrey is the one who treats them."
+  ],
+  "giants": [
+   "no",
+   "Pomona Sprout is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Pomona Sprout's signature look is patched earthy robes and a flyaway hat; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Pomona Sprout is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Pomona Sprout is a witch, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Queenie Goldstein": {
+  "flight": [
+   "no",
+   "Queenie Goldstein works with both feet on the ground; she is not a Quidditch player, broom fighter or rider of flying beasts."
+  ],
+  "aquatic": [
+   "no",
+   "Queenie Goldstein fights on land with mind reading and charm; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Queenie Goldstein's attacks are mind reading and charm; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Queenie Goldstein's attacks are mind reading and charm; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Queenie Goldstein's attacks are mind reading and charm; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Queenie Goldstein relies on a wand and enchantment; machines, robotics and powered armor have no place in her magic."
+  ],
+  "stealth": [
+   "no",
+   "Queenie talks her way past guards with a smile and a coat over the suitcase; it is charm and quick wits, once."
+  ],
+  "healing": [
+   "no",
+   "Queenie Goldstein survives through shield charms and quick reactions; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Queenie Goldstein is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Queenie Goldstein's signature look is pink dresses and golden curls; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Queenie Goldstein is an adult in the Fantastic Beasts films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Queenie Goldstein is a witch, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Quirinus Quirrell": {
+  "psychic": [
+   "no",
+   "Quirrell shares his body with Voldemort, who gives the orders; the mind that dominates is his master's."
+  ],
+  "aquatic": [
+   "no",
+   "Quirinus Quirrell fights on land with dark magic guided by the face on the back of his head; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Quirinus Quirrell's attacks are dark magic guided by the face on the back of his head; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Quirinus Quirrell's attacks are dark magic guided by the face on the back of his head; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Quirinus Quirrell relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "teleport": [
+   "no",
+   "Quirinus Quirrell is met in offices, classrooms and halls and arrives there on foot; vanishing and reappearing plays no part in what he does."
+  ],
+  "healing": [
+   "no",
+   "Quirrell drinks unicorn blood to keep Voldemort alive, and his own skin burns away at Harry's touch."
+  ],
+  "giants": [
+   "no",
+   "Quirinus Quirrell is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Quirinus Quirrell is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Quirinus Quirrell's signature look is a purple turban; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Quirinus Quirrell is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Quirinus Quirrell is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Regulus Black": {
+  "psychic": [
+   "no",
+   "Regulus Black beats opponents with dark magic learned as a Death Eater, and a change of heart; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Regulus is dragged under the lake by the Inferi and drowns there."
+  ],
+  "fire": [
+   "no",
+   "Regulus Black's attacks are dark magic learned as a Death Eater, and a change of heart; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Regulus Black's attacks are dark magic learned as a Death Eater, and a change of heart; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Regulus Black's attacks are dark magic learned as a Death Eater, and a change of heart; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Regulus Black relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "teleport": [
+   "no",
+   "Regulus reaches the cave with Kreacher, and it is the house-elf who Apparates in and out of it."
+  ],
+  "healing": [
+   "no",
+   "Regulus Black survives through shield charms and quick reactions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Regulus Black is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Regulus Black is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Regulus Black's signature look is black hair and Slytherin green; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Regulus Black is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Remus Lupin": {
+  "psychic": [
+   "no",
+   "Remus Lupin beats opponents with defensive spells, the Patronus Charm and calm teaching; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Remus Lupin fights on land with defensive spells, the Patronus Charm and calm teaching; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Lupin holds a handful of flames to light a train compartment; it is a lamp, and he duels with other spells."
+  ],
+  "ice": [
+   "no",
+   "Remus Lupin's attacks are defensive spells, the Patronus Charm and calm teaching; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Remus Lupin's attacks are defensive spells, the Patronus Charm and calm teaching; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Remus Lupin relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "healing": [
+   "no",
+   "Lupin splints Ron's broken leg and hands out chocolate after Dementors, which is first aid rather than healing magic."
+  ],
+  "giants": [
+   "no",
+   "Remus Lupin is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Remus Lupin is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Remus Lupin's signature look is shabby brown robes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Remus Lupin is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Remus Lupin is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Remus Lupin|Werewolf Remus Lupin": {
+  "flight": [
+   "no",
+   "As a werewolf he runs on the ground through the forest and has no hands for a broom."
+  ],
+  "magic": [
+   "no",
+   "As a werewolf he loses his reason and cannot cast; the change is a curse he suffers rather than a spell he controls."
+  ],
+  "psychic": [
+   "no",
+   "Werewolf Remus Lupin beats opponents with claws, teeth and animal strength; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Werewolf Remus Lupin fights on land with claws, teeth and animal strength; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Werewolf Remus Lupin's attacks are claws, teeth and animal strength; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Werewolf Remus Lupin's attacks are claws, teeth and animal strength; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Werewolf Remus Lupin's attacks are claws, teeth and animal strength; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Werewolf Remus Lupin relies on the bite of Fenrir Greyback rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "As a werewolf he howls and attacks anyone nearby; his spying is done as a man."
+  ],
+  "teleport": [
+   "no",
+   "As a werewolf he has no wand and no human mind, so Apparition is beyond him."
+  ],
+  "healing": [
+   "no",
+   "Werewolf Remus Lupin survives through shield charms and quick reactions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "A werewolf in this series is about as large as a tall man, well below the Giants line."
+  ],
+  "women": [
+   "no",
+   "Werewolf Remus Lupin is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Werewolf Remus Lupin's signature look is shabby brown robes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Werewolf Remus Lupin is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Werewolf Remus Lupin is a wizard, with the strength of a werewolf beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Rita Skeeter": {
+  "flight": [
+   "no",
+   "Rita flies only when she is a beetle, and that is her separate Animagus form."
+  ],
+  "psychic": [
+   "no",
+   "Rita gets Bathilda Bagshot to talk with Veritaserum; a truth potion does the work and she enters no mind."
+  ],
+  "aquatic": [
+   "no",
+   "Rita Skeeter fights on land with a poisonous quill and spying; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Rita lights a few candles from her handbag for an interview, which is lighting and not a weapon."
+  ],
+  "ice": [
+   "no",
+   "Rita Skeeter's attacks are a poisonous quill and spying; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Rita Skeeter's attacks are a poisonous quill and spying; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Rita Skeeter relies on a wand and enchantment; machines, robotics and powered armor have no place in her magic."
+  ],
+  "teleport": [
+   "no",
+   "Rita Skeeter is met in offices, classrooms and halls and arrives there on foot; vanishing and reappearing plays no part in what she does."
+  ],
+  "healing": [
+   "no",
+   "Rita Skeeter survives through shield charms and quick reactions; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Rita Skeeter is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Rita Skeeter's signature look is acid green or magenta robes and jewelled glasses; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Rita Skeeter is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Rita Skeeter is a witch, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Rita Skeeter|Rita Skeeter (Beetle Animagus)": {
+  "psychic": [
+   "no",
+   "Rita Skeeter (Beetle Animagus) beats opponents with a poisonous quill and spying; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Rita Skeeter (Beetle Animagus) fights on land with a poisonous quill and spying; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Rita Skeeter (Beetle Animagus)'s attacks are a poisonous quill and spying; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Rita Skeeter (Beetle Animagus)'s attacks are a poisonous quill and spying; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Rita Skeeter (Beetle Animagus)'s attacks are a poisonous quill and spying; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Rita Skeeter (Beetle Animagus) relies on wand magic rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "teleport": [
+   "no",
+   "Rita Skeeter (Beetle Animagus) crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Rita Skeeter (Beetle Animagus) survives through shield charms and quick reactions; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Rita Skeeter (Beetle Animagus) is the size of a beetle, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Rita Skeeter (Beetle Animagus)'s signature look is acid green or magenta robes and jewelled glasses; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Rita Skeeter (Beetle Animagus) is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Rita Skeeter (Beetle Animagus) is a witch, with Animagus magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Rodolphus Lestrange": {
+  "psychic": [
+   "no",
+   "Rodolphus Lestrange beats opponents with curses, the Cruciatus Curse above all; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Rodolphus Lestrange fights on land with curses, the Cruciatus Curse above all; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Rodolphus Lestrange's attacks are curses, the Cruciatus Curse above all; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Rodolphus Lestrange's attacks are curses, the Cruciatus Curse above all; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Rodolphus Lestrange's attacks are curses, the Cruciatus Curse above all; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Rodolphus Lestrange relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "stealth": [
+   "no",
+   "Rodolphus Lestrange confronts opponents openly with curses, the Cruciatus Curse above all; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Rodolphus Lestrange is met in offices, classrooms and halls and arrives there on foot; vanishing and reappearing plays no part in what he does."
+  ],
+  "healing": [
+   "no",
+   "Rodolphus Lestrange survives through shield charms and quick reactions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Rodolphus Lestrange is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Rodolphus Lestrange is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Rodolphus Lestrange's signature look is black Death Eater robes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Rodolphus Lestrange is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Rodolphus Lestrange is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Ron Weasley": {
+  "psychic": [
+   "no",
+   "Ron once confuses a driving examiner with a Confundus Charm; that muddles a man for a moment and neither reads nor steers his mind."
+  ],
+  "aquatic": [
+   "no",
+   "Ron Weasley fights on land with stunning spells, stubborn courage and wizard chess tactics; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Ron Weasley's attacks are stunning spells, stubborn courage and wizard chess tactics; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Ron Weasley's attacks are stunning spells, stubborn courage and wizard chess tactics; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Ron Weasley's attacks are stunning spells, stubborn courage and wizard chess tactics; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Ron Weasley relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "healing": [
+   "no",
+   "Ron Weasley survives through shield charms and quick reactions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Ron Weasley is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Ron Weasley is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Ron Weasley's signature look is red hair, hand-me-down clothes and school robes; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Ron Weasley is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Rowena Ravenclaw": {
+  "flight": [
+   "no",
+   "Rowena Ravenclaw works with both feet on the ground; she is not a Quidditch player, broom fighter or rider of flying beasts."
+  ],
+  "psychic": [
+   "no",
+   "Ravenclaw made a diadem that sharpens the wearer's wits; it makes people cleverer and reads or controls no one."
+  ],
+  "aquatic": [
+   "no",
+   "Rowena Ravenclaw fights on land with brilliance and inventive charms; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Rowena Ravenclaw's attacks are brilliance and inventive charms; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Rowena Ravenclaw's attacks are brilliance and inventive charms; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Rowena Ravenclaw's attacks are brilliance and inventive charms; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Rowena Ravenclaw relies on a wand and enchantment; machines, robotics and powered armor have no place in her magic."
+  ],
+  "stealth": [
+   "no",
+   "Rowena Ravenclaw confronts opponents openly with brilliance and inventive charms; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Rowena Ravenclaw is met in offices, classrooms and halls and arrives there on foot; vanishing and reappearing plays no part in what she does."
+  ],
+  "healing": [
+   "no",
+   "Rowena Ravenclaw survives through shield charms and quick reactions; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Rowena Ravenclaw is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Rowena Ravenclaw's signature look is blue robes and a silver diadem; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Rowena Ravenclaw is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Rowena Ravenclaw is a witch, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Rubeus Hagrid": {
+  "psychic": [
+   "no",
+   "Rubeus Hagrid beats opponents with enormous strength, a crossbow and a pink umbrella; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Rubeus Hagrid fights on land with enormous strength, a crossbow and a pink umbrella; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Hagrid lights his hearth with his umbrella and raises creatures that breathe fire; the dragon fire from the motorbike comes from the machine."
+  ],
+  "ice": [
+   "no",
+   "Rubeus Hagrid's attacks are enormous strength, a crossbow and a pink umbrella; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Rubeus Hagrid's attacks are enormous strength, a crossbow and a pink umbrella; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Hagrid rides a motorbike enchanted by Sirius; the bike flies by charms, and he is no mechanic."
+  ],
+  "stealth": [
+   "no",
+   "Hagrid is too large and too fond of talking to hide; he lets slip nearly every secret he is told."
+  ],
+  "teleport": [
+   "no",
+   "Rubeus Hagrid is met in offices, classrooms and halls and arrives there on foot; vanishing and reappearing plays no part in what he does."
+  ],
+  "healing": [
+   "no",
+   "Rubeus Hagrid survives through thick half-giant skin that shrugs off spells; he does not regenerate wounds or heal other people."
+  ],
+  "women": [
+   "no",
+   "Rubeus Hagrid is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Rubeus Hagrid's signature look is a brown moleskin overcoat and a wild beard; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Rubeus Hagrid is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Rubeus Hagrid is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Rufus Scrimgeour": {
+  "flight": [
+   "no",
+   "Rufus Scrimgeour works with both feet on the ground; he is not a Quidditch player, broom fighter or rider of flying beasts."
+  ],
+  "psychic": [
+   "no",
+   "Rufus Scrimgeour beats opponents with hard Auror duelling; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Rufus Scrimgeour fights on land with hard Auror duelling; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Rufus Scrimgeour's attacks are hard Auror duelling; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Rufus Scrimgeour's attacks are hard Auror duelling; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Rufus Scrimgeour's attacks are hard Auror duelling; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Rufus Scrimgeour relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "stealth": [
+   "no",
+   "Rufus Scrimgeour confronts opponents openly with hard Auror duelling; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "healing": [
+   "no",
+   "Rufus Scrimgeour survives through shield charms and quick reactions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Rufus Scrimgeour is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Rufus Scrimgeour is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Rufus Scrimgeour's signature look is tawny hair like a lion's mane; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Rufus Scrimgeour is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Rufus Scrimgeour is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Salazar Slytherin": {
+  "flight": [
+   "no",
+   "Salazar Slytherin works with both feet on the ground; he is not a Quidditch player, broom fighter or rider of flying beasts."
+  ],
+  "aquatic": [
+   "no",
+   "Salazar Slytherin fights on land with dark magic, Parseltongue and a basilisk; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Salazar Slytherin's attacks are dark magic, Parseltongue and a basilisk; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Salazar Slytherin's attacks are dark magic, Parseltongue and a basilisk; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Salazar Slytherin's attacks are dark magic, Parseltongue and a basilisk; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Salazar Slytherin relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "stealth": [
+   "no",
+   "Slytherin builds a hidden chamber under the school; the hiding place is architecture, and he himself quarrels and leaves openly."
+  ],
+  "teleport": [
+   "no",
+   "Salazar Slytherin is met in offices, classrooms and halls and arrives there on foot; vanishing and reappearing plays no part in what he does."
+  ],
+  "healing": [
+   "no",
+   "Salazar Slytherin survives through shield charms and quick reactions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Salazar Slytherin is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Salazar Slytherin is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Salazar Slytherin's signature look is green and silver robes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Salazar Slytherin is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Salazar Slytherin is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Seamus Finnigan": {
+  "flight": [
+   "no",
+   "Seamus tries out for the Quidditch team in his sixth year and does not make it."
+  ],
+  "psychic": [
+   "no",
+   "Seamus Finnigan beats opponents with spells that tend to explode; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Seamus Finnigan fights on land with spells that tend to explode; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Seamus sets a feather on fire by mistake and blows up a bridge on orders; explosions happen to him, and he does not command flame."
+  ],
+  "ice": [
+   "no",
+   "Seamus Finnigan's attacks are spells that tend to explode; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Seamus Finnigan's attacks are spells that tend to explode; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Seamus Finnigan relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "stealth": [
+   "no",
+   "Seamus Finnigan confronts opponents openly with spells that tend to explode; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Seamus Finnigan is shown as a student, and Hogwarts blocks Apparition for its pupils; he travels on foot, by train or with an adult."
+  ],
+  "healing": [
+   "no",
+   "Seamus Finnigan survives through shield charms and quick reactions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Seamus Finnigan is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Seamus Finnigan is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Seamus Finnigan's signature look is sandy hair and school robes; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Seamus Finnigan is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Seraphina Picquery": {
+  "flight": [
+   "no",
+   "Seraphina Picquery works with both feet on the ground; she is not a Quidditch player, broom fighter or rider of flying beasts."
+  ],
+  "psychic": [
+   "no",
+   "Seraphina Picquery beats opponents with authority and strong spells; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Seraphina Picquery fights on land with authority and strong spells; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Seraphina Picquery's attacks are authority and strong spells; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Seraphina Picquery's attacks are authority and strong spells; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Picquery orders her Aurors to destroy the Obscurus with a volley of spells; it is wand fire and not lightning."
+  ],
+  "tech": [
+   "no",
+   "Seraphina Picquery relies on a wand and enchantment; machines, robotics and powered armor have no place in her magic."
+  ],
+  "stealth": [
+   "no",
+   "Seraphina Picquery confronts opponents openly with authority and strong spells; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "healing": [
+   "no",
+   "Seraphina Picquery survives through shield charms and quick reactions; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Seraphina Picquery is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Seraphina Picquery's signature look is gold robes and a tall gold headdress; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Seraphina Picquery is an adult in the Fantastic Beasts films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Seraphina Picquery is a witch, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Severus Snape": {
+  "aquatic": [
+   "no",
+   "Severus Snape fights on land with nonverbal curses, potions and Sectumsempra; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Snape turns aside the ring of fire McGonagall sends at him in their duel; the flames are hers, and his own weapons are curses."
+  ],
+  "ice": [
+   "no",
+   "Severus Snape's attacks are nonverbal curses, potions and Sectumsempra; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Severus Snape's attacks are nonverbal curses, potions and Sectumsempra; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Severus Snape relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "giants": [
+   "no",
+   "Severus Snape is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Severus Snape is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Severus Snape's signature look is black robes and greasy black hair; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Severus Snape is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Severus Snape is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Severus Snape|Snape as Half-Blood Prince": {
+  "aquatic": [
+   "no",
+   "Snape as Half-Blood Prince fights on land with nonverbal curses, potions and Sectumsempra; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Snape as Half-Blood Prince's attacks are nonverbal curses, potions and Sectumsempra; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Snape as Half-Blood Prince's attacks are nonverbal curses, potions and Sectumsempra; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Snape as Half-Blood Prince's attacks are nonverbal curses, potions and Sectumsempra; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Snape as Half-Blood Prince relies on wand magic rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "giants": [
+   "no",
+   "The Half-Blood Prince is Snape at his normal height, whether as a student or as a teacher."
+  ],
+  "women": [
+   "no",
+   "Snape as Half-Blood Prince is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Snape as Half-Blood Prince's signature look is black robes and greasy black hair; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Snape coined the name as a student, and it is the grown teacher who claims it and uses the spells in the story."
+  ],
+  "mortal": [
+   "no",
+   "Snape as Half-Blood Prince is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Sirius Black": {
+  "psychic": [
+   "no",
+   "Sirius Black beats opponents with quick duelling spells and his dog form; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Sirius Black fights on land with quick duelling spells and his dog form; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Sirius Black's attacks are quick duelling spells and his dog form; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Sirius Black's attacks are quick duelling spells and his dog form; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Sirius Black's attacks are quick duelling spells and his dog form; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Sirius made his motorbike fly by enchantment; the machine is an ordinary one, and he builds no devices."
+  ],
+  "healing": [
+   "no",
+   "Sirius once mends a snuffbox bite on his own hand while cleaning house, which is a household charm rather than a healing gift."
+  ],
+  "giants": [
+   "no",
+   "Sirius Black is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Sirius Black is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Sirius Black's signature look is black hair and dark coats; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Sirius Black is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Sirius Black is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Sirius Black|Sirius (Animagus Dog)": {
+  "flight": [
+   "no",
+   "As a dog he runs and swims; the motorbike and the hippogriff carry Sirius in human shape."
+  ],
+  "psychic": [
+   "no",
+   "Sirius (Animagus Dog) beats opponents with quick duelling spells and his dog form; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Sirius (Animagus Dog) fights on land with quick duelling spells and his dog form; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Sirius (Animagus Dog)'s attacks are quick duelling spells and his dog form; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Sirius (Animagus Dog)'s attacks are quick duelling spells and his dog form; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Sirius (Animagus Dog)'s attacks are quick duelling spells and his dog form; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Sirius (Animagus Dog) relies on wand magic rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "teleport": [
+   "no",
+   "As a dog he covers the ground on four paws; Apparition is something Sirius does as a wizard."
+  ],
+  "healing": [
+   "no",
+   "Sirius (Animagus Dog) survives through shield charms and quick reactions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Sirius (Animagus Dog) is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Sirius (Animagus Dog) is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Sirius (Animagus Dog)'s signature look is black hair and dark coats; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Sirius (Animagus Dog) is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Sirius (Animagus Dog) is a wizard, with Animagus magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Sybill Trelawney": {
+  "flight": [
+   "no",
+   "Sybill Trelawney works with both feet on the ground; she is not a Quidditch player, broom fighter or rider of flying beasts."
+  ],
+  "psychic": [
+   "no",
+   "Trelawney makes two true prophecies in a trance she cannot control or remember; she reads no minds and moves nothing by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Sybill Trelawney fights on land with prophecies and heavy crystal balls; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Sybill Trelawney's attacks are prophecies and heavy crystal balls; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Sybill Trelawney's attacks are prophecies and heavy crystal balls; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Sybill Trelawney's attacks are prophecies and heavy crystal balls; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Sybill Trelawney relies on a wand and enchantment; machines, robotics and powered armor have no place in her magic."
+  ],
+  "stealth": [
+   "no",
+   "Sybill Trelawney confronts opponents openly with prophecies and heavy crystal balls; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Sybill Trelawney is met in offices, classrooms and halls and arrives there on foot; vanishing and reappearing plays no part in what she does."
+  ],
+  "healing": [
+   "no",
+   "Sybill Trelawney survives through shield charms and quick reactions; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Sybill Trelawney is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Sybill Trelawney's signature look is shawls, beads and huge glasses; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Sybill Trelawney is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Sybill Trelawney is a witch, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:The Grey Lady (Helena Ravenclaw)": {
+  "magic": [
+   "no",
+   "The Grey Lady was a witch in life; as a ghost she holds no wand and casts no spells."
+  ],
+  "psychic": [
+   "no",
+   "The Grey Lady (Helena Ravenclaw) beats opponents with silence and a cold touch; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "The Grey Lady (Helena Ravenclaw) fights on land with silence and a cold touch; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "The Grey Lady (Helena Ravenclaw)'s attacks are silence and a cold touch; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "The Grey Lady (Helena Ravenclaw)'s attacks are silence and a cold touch; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "The Grey Lady (Helena Ravenclaw)'s attacks are silence and a cold touch; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "The Grey Lady (Helena Ravenclaw) relies on being the imprint of a dead person rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "The Grey Lady keeps to herself out of pride and shame; she is always visible and does no spying."
+  ],
+  "teleport": [
+   "no",
+   "The Grey Lady drifts through walls from room to room, which is slow gliding rather than vanishing."
+  ],
+  "healing": [
+   "no",
+   "The Grey Lady (Helena Ravenclaw) survives through an untouchable body; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "The Grey Lady (Helena Ravenclaw) is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "The Grey Lady (Helena Ravenclaw)'s signature look is pearly gray and see-through; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "The Grey Lady (Helena Ravenclaw) is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "The Grey Lady (Helena Ravenclaw) is a ghost, with the body of a ghost beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Theseus Scamander": {
+  "flight": [
+   "no",
+   "Theseus Scamander works with both feet on the ground; he is not a Quidditch player, broom fighter or rider of flying beasts."
+  ],
+  "psychic": [
+   "no",
+   "Theseus Scamander beats opponents with disciplined Auror duelling; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Theseus Scamander fights on land with disciplined Auror duelling; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Theseus plants his wand in the ground to help end Grindelwald's fire; a counter-spell stops flames and makes none."
+  ],
+  "ice": [
+   "no",
+   "Theseus Scamander's attacks are disciplined Auror duelling; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Theseus Scamander's attacks are disciplined Auror duelling; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Theseus Scamander relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "stealth": [
+   "no",
+   "Theseus leads raids at the head of a troop of Aurors, and his presence is announced well in advance."
+  ],
+  "healing": [
+   "no",
+   "Theseus Scamander survives through shield charms and quick reactions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Theseus Scamander is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Theseus Scamander is male and is written as he throughout the Fantastic Beasts films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Theseus Scamander's signature look is smart gray suits; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Theseus Scamander is an adult in the Fantastic Beasts films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Theseus Scamander is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Thestral": {
+  "magic": [
+   "no",
+   "A Thestral has wings and invisibility by nature; its tail hair can go into a wand, but it casts nothing itself."
+  ],
+  "psychic": [
+   "no",
+   "Thestral beats opponents with hooves and a sharp beak; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Thestral fights on land with hooves and a sharp beak; it is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Thestral's attacks are hooves and a sharp beak; none of them is flame, and it does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Thestral's attacks are hooves and a sharp beak; none of them freezes a target, and it does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Thestral's attacks are hooves and a sharp beak; it does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Thestral relies on being a magical beast rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "teleport": [
+   "no",
+   "Thestral crosses the distance on foot and by ordinary vehicles; it does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Thestral survives through being unseen; it does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Thestral is about the size of a horse, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Thestral is not presented as a woman throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Thestral's signature look is black skin over bones; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Thestral is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Thestral is a winged horse, with wings and invisibility beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Thunderbird (Frank)": {
+  "magic": [
+   "no",
+   "Frank makes storms by nature as a Thunderbird does; no spell is involved."
+  ],
+  "psychic": [
+   "no",
+   "Frank spreads rain that makes a city forget, and the forgetting comes from the venom Newt gave him."
+  ],
+  "aquatic": [
+   "no",
+   "Frank brings rain by the beating of his wings; it falls from his storm, and he neither swims nor shapes water in a fight."
+  ],
+  "fire": [
+   "no",
+   "Thunderbird (Frank)'s attacks are storm, lightning and talons; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Thunderbird (Frank)'s attacks are storm, lightning and talons; none of them freezes a target, and he does not command cold."
+  ],
+  "tech": [
+   "no",
+   "Thunderbird (Frank) relies on being a magical beast rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Thunderbird (Frank) confronts opponents openly with storm, lightning and talons; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Thunderbird (Frank) crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Thunderbird (Frank) survives through a sense of danger and great wings; he does not regenerate wounds or heal other people."
+  ],
+  "women": [
+   "no",
+   "Thunderbird (Frank) is male and is written as he throughout the Fantastic Beasts films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Thunderbird (Frank)'s signature look is gold and white feathers; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Thunderbird (Frank) is an adult in the Fantastic Beasts films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Thunderbird (Frank) is a giant magical bird, with storms and flight beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Tina Goldstein": {
+  "flight": [
+   "no",
+   "Tina Goldstein works with both feet on the ground; she is not a Quidditch player, broom fighter or rider of flying beasts."
+  ],
+  "psychic": [
+   "no",
+   "Tina Goldstein beats opponents with quick Auror spells; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Tina Goldstein fights on land with quick Auror spells; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Tina Goldstein's attacks are quick Auror spells; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Tina Goldstein's attacks are quick Auror spells; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Tina Goldstein's attacks are quick Auror spells; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Tina Goldstein relies on a wand and enchantment; machines, robotics and powered armor have no place in her magic."
+  ],
+  "healing": [
+   "no",
+   "Tina Goldstein survives through shield charms and quick reactions; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Tina Goldstein is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Tina Goldstein's signature look is a navy blue coat; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Tina Goldstein is an adult in the Fantastic Beasts films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Tina Goldstein is a witch, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Viktor Krum": {
+  "psychic": [
+   "no",
+   "Krum attacks Fleur and Cedric in the maze because he is under the Imperius Curse himself."
+  ],
+  "fire": [
+   "no",
+   "Viktor Krum's attacks are world-class flying and blunt, strong spells; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Viktor Krum's attacks are world-class flying and blunt, strong spells; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Viktor Krum's attacks are world-class flying and blunt, strong spells; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Viktor Krum relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "stealth": [
+   "no",
+   "Viktor Krum confronts opponents openly with world-class flying and blunt, strong spells; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Viktor Krum is shown as a student, and Hogwarts blocks Apparition for its pupils; he travels on foot, by train or with an adult."
+  ],
+  "healing": [
+   "no",
+   "Viktor Krum survives through shield charms and quick reactions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Viktor Krum is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Viktor Krum is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "mortal": [
+   "no",
+   "Viktor Krum is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Vincent Crabbe": {
+  "psychic": [
+   "no",
+   "Vincent Crabbe beats opponents with his fists and dark curses he cannot control; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Vincent Crabbe fights on land with his fists and dark curses he cannot control; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Crabbe casts Fiendfyre once, cannot control it and dies in it, which is the opposite of commanding fire."
+  ],
+  "ice": [
+   "no",
+   "Vincent Crabbe's attacks are his fists and dark curses he cannot control; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Vincent Crabbe's attacks are his fists and dark curses he cannot control; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Vincent Crabbe relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "teleport": [
+   "no",
+   "Vincent Crabbe is shown as a student, and Hogwarts blocks Apparition for its pupils; he travels on foot, by train or with an adult."
+  ],
+  "healing": [
+   "no",
+   "Vincent Crabbe survives through shield charms and quick reactions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Vincent Crabbe is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Vincent Crabbe is male and is written as he throughout the Harry Potter series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Vincent Crabbe's signature look is a heavy build and Slytherin green; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Vincent Crabbe is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Winky": {
+  "flight": [
+   "no",
+   "Winky gets around on foot and by ordinary vehicles; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "psychic": [
+   "no",
+   "Winky beats opponents with elf magic and loyalty; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Winky fights on land with elf magic and loyalty; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Winky's attacks are elf magic and loyalty; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Winky's attacks are elf magic and loyalty; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Winky's attacks are elf magic and loyalty; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Winky relies on elf magic rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Winky sits beside an invisible Barty and guards him; the cloak that hides him is not hers."
+  ],
+  "healing": [
+   "no",
+   "Winky nurses young Barty Crouch back to health with patience and care, not with a healing spell."
+  ],
+  "giants": [
+   "no",
+   "Winky is about the height of a small child, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Winky's signature look is a brown tea towel or a blouse and skirt; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Winky is an adult in the Harry Potter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Winky is a house-elf, with elf magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Yusuf Kama": {
+  "flight": [
+   "no",
+   "Yusuf Kama works with both feet on the ground; he is not a Quidditch player, broom fighter or rider of flying beasts."
+  ],
+  "psychic": [
+   "no",
+   "Yusuf has his mind read by Queenie and a memory taken by Grindelwald, so he is on the receiving end."
+  ],
+  "aquatic": [
+   "no",
+   "Yusuf Kama fights on land with determined duelling; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Yusuf helps hold back the black fire in Paris with a counter-spell taught by Flamel; ending a fire is not commanding one."
+  ],
+  "ice": [
+   "no",
+   "Yusuf Kama's attacks are determined duelling; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Yusuf Kama's attacks are determined duelling; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Yusuf Kama relies on a wand and enchantment; machines, robotics and powered armor have no place in his magic."
+  ],
+  "healing": [
+   "no",
+   "Yusuf Kama survives through shield charms and quick reactions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Yusuf Kama is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Yusuf Kama is male and is written as he throughout the Fantastic Beasts films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Yusuf Kama's signature look is a brown coat and hat; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Yusuf Kama is an adult in the Fantastic Beasts films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Yusuf Kama is a wizard, with magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "harrypotter:Zouwu": {
+  "flight": [
+   "no",
+   "The Zouwu leaps over rooftops and lands again; it has no wings."
+  ],
+  "psychic": [
+   "no",
+   "Zouwu beats opponents with claws, teeth and a whipping tail; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Zouwu fights on land with claws, teeth and a whipping tail; it is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Zouwu's attacks are claws, teeth and a whipping tail; none of them is flame, and it does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Zouwu's attacks are claws, teeth and a whipping tail; none of them freezes a target, and it does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Zouwu's attacks are claws, teeth and a whipping tail; it does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Zouwu relies on being a magical beast rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Zouwu confronts opponents openly with claws, teeth and a whipping tail; it has no signature sneaking, invisibility or undercover feat."
+  ],
+  "healing": [
+   "no",
+   "Zouwu survives through speed; it does not regenerate wounds or heal other people."
+  ],
+  "women": [
+   "no",
+   "Zouwu is not presented as a woman throughout the Fantastic Beasts films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Zouwu's signature look is an orange and purple striped body with a many-colored mane; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Zouwu is an adult in the Fantastic Beasts films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Zouwu is a giant magical cat, with speed and vanishing beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
  "invincible:Allen the Alien": {
   "magic": [
    "no",

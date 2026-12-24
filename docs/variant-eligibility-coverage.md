@@ -14,7 +14,7 @@ and need no record.
 | --- | ---: |
 | Catalog forms | 327 |
 | Forms with at least one reviewed decision | 327 |
-| Reviewed form decisions | 3271 |
+| Reviewed form decisions | 3430 |
 | Forms with no reviewed decision (follow-up) | 0 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -177,18 +177,18 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | games:Winston → Primal Rage Winston | — | tech, flight, magic, psychic, aquatic, fire, ice, electric, stealth, teleport, healing, giants, red, kids, mortal |
 | games:Zelda → Light Dragon Zelda | flight, giants, magic, psychic, teleport | aquatic, fire, ice, electric, tech, stealth, healing, red, kids, mortal |
 | games:Zelda → Sheik (Princess Zelda) | stealth, magic, psychic, teleport | flight, aquatic, fire, ice, electric, tech, healing, giants, red, kids, mortal |
-| harrypotter:Albus Dumbledore → Dumbledore with Elder Wand | magic | — |
-| harrypotter:Credence Barebone → Obscurial Credence | flight | mortal |
-| harrypotter:Gellert Grindelwald → Grindelwald with Elder Wand | fire, magic | — |
-| harrypotter:Harry Potter → Harry Potter with Elder Wand | magic | giants |
-| harrypotter:Lord Voldemort → Voldemort with Elder Wand | magic | — |
-| harrypotter:Minerva McGonagall → McGonagall (Animagus Cat) | magic | — |
-| harrypotter:Nagini → Nagini (Human Maledictus) | — | magic, mortal |
-| harrypotter:Peter Pettigrew → Scabbers (Animagus Rat) | stealth, magic | giants |
-| harrypotter:Remus Lupin → Werewolf Remus Lupin | — | magic, giants |
-| harrypotter:Rita Skeeter → Rita Skeeter (Beetle Animagus) | stealth | — |
-| harrypotter:Severus Snape → Snape as Half-Blood Prince | magic | giants |
-| harrypotter:Sirius Black → Sirius (Animagus Dog) | stealth, magic | — |
+| harrypotter:Albus Dumbledore → Dumbledore with Elder Wand | magic, flight, psychic, aquatic, fire, stealth, teleport | ice, electric, tech, healing, giants, red, kids, mortal |
+| harrypotter:Credence Barebone → Obscurial Credence | flight, magic, stealth | mortal, psychic, aquatic, fire, ice, electric, tech, teleport, healing, giants, red, kids |
+| harrypotter:Gellert Grindelwald → Grindelwald with Elder Wand | fire, magic, psychic, electric, stealth, teleport | flight, aquatic, ice, tech, healing, giants, red, kids, mortal |
+| harrypotter:Harry Potter → Harry Potter with Elder Wand | magic, flight, psychic, stealth, teleport, kids | giants, aquatic, fire, ice, electric, tech, healing, red, mortal |
+| harrypotter:Lord Voldemort → Voldemort with Elder Wand | magic, flight, psychic, fire, stealth, teleport | aquatic, ice, electric, tech, healing, giants, red, kids, mortal |
+| harrypotter:Minerva McGonagall → McGonagall (Animagus Cat) | magic, stealth | flight, psychic, aquatic, fire, ice, electric, tech, teleport, healing, giants, red, kids, mortal |
+| harrypotter:Nagini → Nagini (Human Maledictus) | — | magic, mortal, flight, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, healing, giants, red, kids |
+| harrypotter:Peter Pettigrew → Scabbers (Animagus Rat) | stealth, magic | giants, flight, psychic, aquatic, fire, ice, electric, tech, teleport, healing, red, kids, mortal |
+| harrypotter:Remus Lupin → Werewolf Remus Lupin | — | magic, giants, flight, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, healing, red, kids, mortal |
+| harrypotter:Rita Skeeter → Rita Skeeter (Beetle Animagus) | stealth, flight, magic | psychic, aquatic, fire, ice, electric, tech, teleport, healing, giants, red, kids, mortal |
+| harrypotter:Severus Snape → Snape as Half-Blood Prince | magic, flight, psychic, stealth, teleport, healing | giants, aquatic, fire, ice, electric, tech, red, kids, mortal |
+| harrypotter:Sirius Black → Sirius (Animagus Dog) | stealth, magic | flight, psychic, aquatic, fire, ice, electric, tech, teleport, healing, giants, red, kids, mortal |
 | invincible:Invincible → Emperor Mark | flight | red, kids, mortal |
 | lotr:Beorn → Beorn (Bear Form) | — | mortal, flight |
 | lotr:Gandalf → Gandalf the White | magic | — |

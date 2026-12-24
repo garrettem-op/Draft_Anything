@@ -1,20 +1,20 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "2728f0af9a65138eda0fb426411141c9feb0f23ca67a7d0786da577562afe7ae",
- "grants": 2301,
+ "indexDigest": "3f785a94e6c1b68a41f51f6ba72916a7b335b71b9cd3c1524916224832ed8b85",
+ "grants": 2398,
  "totals": {
   "owner-ruling": 38,
   "corroborated": 11,
-  "credible": 1390,
-  "needs-review": 607,
+  "credible": 1407,
+  "needs-review": 687,
   "investigate": 0,
   "unsourced": 255
  },
  "checkedBy": {
   "owner": 38,
   "review": 449,
-  "automated": 1559,
+  "automated": 1656,
   "none": 255
  },
  "byPool": {
@@ -93,8 +93,8 @@
   "harrypotter": {
    "owner-ruling": 6,
    "corroborated": 0,
-   "credible": 153,
-   "needs-review": 2,
+   "credible": 170,
+   "needs-review": 82,
    "investigate": 0,
    "unsourced": 0
   },
@@ -127,40 +127,40 @@
   "flight": {
    "owner-ruling": 6,
    "corroborated": 0,
-   "credible": 219,
-   "needs-review": 108,
+   "credible": 225,
+   "needs-review": 124,
    "investigate": 0,
    "unsourced": 73
   },
   "magic": {
    "owner-ruling": 5,
    "corroborated": 2,
-   "credible": 177,
-   "needs-review": 42,
+   "credible": 178,
+   "needs-review": 45,
    "investigate": 0,
    "unsourced": 14
   },
   "psychic": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 125,
-   "needs-review": 49,
+   "credible": 128,
+   "needs-review": 61,
    "investigate": 0,
    "unsourced": 21
   },
   "aquatic": {
    "owner-ruling": 1,
    "corroborated": 4,
-   "credible": 34,
-   "needs-review": 27,
+   "credible": 35,
+   "needs-review": 31,
    "investigate": 0,
    "unsourced": 38
   },
   "fire": {
    "owner-ruling": 1,
    "corroborated": 3,
-   "credible": 108,
-   "needs-review": 19,
+   "credible": 109,
+   "needs-review": 26,
    "investigate": 0,
    "unsourced": 15
   },
@@ -168,15 +168,15 @@
    "owner-ruling": 1,
    "corroborated": 0,
    "credible": 81,
-   "needs-review": 14,
+   "needs-review": 15,
    "investigate": 0,
    "unsourced": 9
   },
   "electric": {
    "owner-ruling": 2,
    "corroborated": 0,
-   "credible": 93,
-   "needs-review": 43,
+   "credible": 94,
+   "needs-review": 44,
    "investigate": 0,
    "unsourced": 17
   },
@@ -191,16 +191,16 @@
   "stealth": {
    "owner-ruling": 8,
    "corroborated": 0,
-   "credible": 143,
-   "needs-review": 58,
+   "credible": 144,
+   "needs-review": 81,
    "investigate": 0,
    "unsourced": 4
   },
   "teleport": {
    "owner-ruling": 7,
    "corroborated": 0,
-   "credible": 129,
-   "needs-review": 41,
+   "credible": 132,
+   "needs-review": 49,
    "investigate": 0,
    "unsourced": 13
   },
@@ -208,7 +208,7 @@
    "owner-ruling": 1,
    "corroborated": 0,
    "credible": 102,
-   "needs-review": 96,
+   "needs-review": 99,
    "investigate": 0,
    "unsourced": 12
   },
@@ -216,7 +216,7 @@
    "owner-ruling": 6,
    "corroborated": 2,
    "credible": 68,
-   "needs-review": 19,
+   "needs-review": 21,
    "investigate": 0,
    "unsourced": 7
   }
@@ -224,16 +224,16 @@
  "communityOnly": {
   "owner-ruling": 31,
   "corroborated": 1,
-  "credible": 1094,
-  "needs-review": 580,
+  "credible": 1111,
+  "needs-review": 660,
   "investigate": 0,
   "unsourced": 0
  },
  "hosts": {
   "community\tminecraft.wiki": 7,
-  "community\ten.wikipedia.org": 659,
+  "community\ten.wikipedia.org": 665,
   "official\ttombraider.com": 1,
-  "community\t*.fandom.com": 872,
+  "community\t*.fandom.com": 960,
   "official\tstarwars.com": 33,
   "official\tmarvel.com": 13,
   "community\tvimeo.com": 1,
@@ -290,7 +290,7 @@
   "community\tcomics.org": 1,
   "official\tnetflix.com": 1,
   "community\tmartijn.coppoolse.com": 1,
-  "community\thp-lexicon.org": 1,
+  "community\thp-lexicon.org": 4,
   "editorial\tsparknotes.com": 3,
   "community\tharrypotterstats.com": 1,
   "dialogue\tassets.scriptslug.com": 1,
@@ -1696,6 +1696,156 @@
    "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
    "proposedHandling": "variant-only",
    "handlingBasis": "The power belongs to a form granted by someone else (a wish, a Vala) or to a later form, so the base character does not hold it.",
+   "eligibility": "granted: owner ruling 2026-11-10"
+  },
+  {
+   "conditionId": "condition:harrypotter:Albus Dumbledore:flight",
+   "id": "harrypotter:Albus Dumbledore",
+   "character": "Albus Dumbledore",
+   "tag": "flight",
+   "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+   "dependencyType": "equipment",
+   "dependency": "Needs a broom",
+   "typed": false,
+   "handling": "count-base",
+   "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
+   "proposedHandling": "count-base",
+   "handlingBasis": "Signature gear the character carries in normal play; follows the ruling that armor counts for tech.",
+   "eligibility": "granted: owner ruling 2026-11-10"
+  },
+  {
+   "conditionId": "condition:harrypotter:Minerva McGonagall:flight",
+   "id": "harrypotter:Minerva McGonagall",
+   "character": "Minerva McGonagall",
+   "tag": "flight",
+   "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+   "dependencyType": "equipment",
+   "dependency": "Needs a broom",
+   "typed": false,
+   "handling": "count-base",
+   "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
+   "proposedHandling": "count-base",
+   "handlingBasis": "Signature gear the character carries in normal play; follows the ruling that armor counts for tech.",
+   "eligibility": "granted: owner ruling 2026-11-10"
+  },
+  {
+   "conditionId": "condition:harrypotter:Sirius Black:flight",
+   "id": "harrypotter:Sirius Black",
+   "character": "Sirius Black",
+   "tag": "flight",
+   "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+   "dependencyType": "equipment",
+   "dependency": "Needs the motorbike or a hippogriff",
+   "typed": false,
+   "handling": "count-base",
+   "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
+   "proposedHandling": "count-base",
+   "handlingBasis": "Signature gear the character carries in normal play; follows the ruling that armor counts for tech.",
+   "eligibility": "granted: owner ruling 2026-11-10"
+  },
+  {
+   "conditionId": "condition:harrypotter:Remus Lupin:flight",
+   "id": "harrypotter:Remus Lupin",
+   "character": "Remus Lupin",
+   "tag": "flight",
+   "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+   "dependencyType": "equipment",
+   "dependency": "Needs a broom",
+   "typed": false,
+   "handling": "count-base",
+   "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
+   "proposedHandling": "count-base",
+   "handlingBasis": "Signature gear the character carries in normal play; follows the ruling that armor counts for tech.",
+   "eligibility": "granted: owner ruling 2026-11-10"
+  },
+  {
+   "conditionId": "condition:harrypotter:Arthur Weasley:flight",
+   "id": "harrypotter:Arthur Weasley",
+   "character": "Arthur Weasley",
+   "tag": "flight",
+   "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+   "dependencyType": "equipment",
+   "dependency": "Needs a broom",
+   "typed": false,
+   "handling": "count-base",
+   "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
+   "proposedHandling": "count-base",
+   "handlingBasis": "Signature gear the character carries in normal play; follows the ruling that armor counts for tech.",
+   "eligibility": "granted: owner ruling 2026-11-10"
+  },
+  {
+   "conditionId": "condition:harrypotter:Bellatrix Lestrange:flight",
+   "id": "harrypotter:Bellatrix Lestrange",
+   "character": "Bellatrix Lestrange",
+   "tag": "flight",
+   "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+   "dependencyType": "equipment",
+   "dependency": "Needs a broom",
+   "typed": false,
+   "handling": "count-base",
+   "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
+   "proposedHandling": "count-base",
+   "handlingBasis": "Signature gear the character carries in normal play; follows the ruling that armor counts for tech.",
+   "eligibility": "granted: owner ruling 2026-11-10"
+  },
+  {
+   "conditionId": "condition:harrypotter:Rodolphus Lestrange:flight",
+   "id": "harrypotter:Rodolphus Lestrange",
+   "character": "Rodolphus Lestrange",
+   "tag": "flight",
+   "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+   "dependencyType": "equipment",
+   "dependency": "Needs a broom",
+   "typed": false,
+   "handling": "count-base",
+   "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
+   "proposedHandling": "count-base",
+   "handlingBasis": "Signature gear the character carries in normal play; follows the ruling that armor counts for tech.",
+   "eligibility": "granted: owner ruling 2026-11-10"
+  },
+  {
+   "conditionId": "condition:harrypotter:Regulus Black:flight",
+   "id": "harrypotter:Regulus Black",
+   "character": "Regulus Black",
+   "tag": "flight",
+   "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+   "dependencyType": "equipment",
+   "dependency": "Needs a broom",
+   "typed": false,
+   "handling": "count-base",
+   "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
+   "proposedHandling": "count-base",
+   "handlingBasis": "Signature gear the character carries in normal play; follows the ruling that armor counts for tech.",
+   "eligibility": "granted: owner ruling 2026-11-10"
+  },
+  {
+   "conditionId": "condition:harrypotter:Vincent Crabbe:flight",
+   "id": "harrypotter:Vincent Crabbe",
+   "character": "Vincent Crabbe",
+   "tag": "flight",
+   "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+   "dependencyType": "equipment",
+   "dependency": "Needs a broom",
+   "typed": false,
+   "handling": "count-base",
+   "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
+   "proposedHandling": "count-base",
+   "handlingBasis": "Signature gear the character carries in normal play; follows the ruling that armor counts for tech.",
+   "eligibility": "granted: owner ruling 2026-11-10"
+  },
+  {
+   "conditionId": "condition:harrypotter:Gregory Goyle:flight",
+   "id": "harrypotter:Gregory Goyle",
+   "character": "Gregory Goyle",
+   "tag": "flight",
+   "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
+   "dependencyType": "equipment",
+   "dependency": "Needs a broom",
+   "typed": false,
+   "handling": "count-base",
+   "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
+   "proposedHandling": "count-base",
+   "handlingBasis": "Signature gear the character carries in normal play; follows the ruling that armor counts for tech.",
    "eligibility": "granted: owner ruling 2026-11-10"
   }
  ],
@@ -28194,6 +28344,19 @@
    "id": "harrypotter:Harry Potter",
    "pool": "harrypotter",
    "character": "Harry Potter",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Harry_Potter"
+  },
+  {
+   "id": "harrypotter:Harry Potter",
+   "pool": "harrypotter",
+   "character": "Harry Potter",
    "tag": "stealth",
    "status": "credible",
    "checkedBy": "automated",
@@ -28246,6 +28409,20 @@
    "id": "harrypotter:Hermione Granger",
    "pool": "harrypotter",
    "character": "Hermione Granger",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Hermione_Granger"
+  },
+  {
+   "id": "harrypotter:Hermione Granger",
+   "pool": "harrypotter",
+   "character": "Hermione Granger",
    "tag": "fire",
    "status": "credible",
    "checkedBy": "automated",
@@ -28282,6 +28459,20 @@
    "source": "https://harrypotter.fandom.com/wiki/Hermione_Granger"
   },
   {
+   "id": "harrypotter:Hermione Granger",
+   "pool": "harrypotter",
+   "character": "Hermione Granger",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Hermione_Granger"
+  },
+  {
    "id": "harrypotter:Ron Weasley",
    "pool": "harrypotter",
    "character": "Ron Weasley",
@@ -28311,6 +28502,20 @@
    "id": "harrypotter:Ron Weasley",
    "pool": "harrypotter",
    "character": "Ron Weasley",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Ronald_Weasley"
+  },
+  {
+   "id": "harrypotter:Ron Weasley",
+   "pool": "harrypotter",
+   "character": "Ron Weasley",
    "tag": "teleport",
    "status": "credible",
    "checkedBy": "automated",
@@ -28324,7 +28529,50 @@
    "id": "harrypotter:Albus Dumbledore",
    "pool": "harrypotter",
    "character": "Albus Dumbledore",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Albus_Dumbledore",
+   "gate": "candidate",
+   "gateNote": "Needs a broom"
+  },
+  {
+   "id": "harrypotter:Albus Dumbledore",
+   "pool": "harrypotter",
+   "character": "Albus Dumbledore",
    "tag": "magic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Albus_Dumbledore"
+  },
+  {
+   "id": "harrypotter:Albus Dumbledore",
+   "pool": "harrypotter",
+   "character": "Albus Dumbledore",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Legilimency"
+  },
+  {
+   "id": "harrypotter:Albus Dumbledore",
+   "pool": "harrypotter",
+   "character": "Albus Dumbledore",
+   "tag": "aquatic",
    "status": "credible",
    "checkedBy": "automated",
    "priority": 2,
@@ -28410,6 +28658,20 @@
     "community"
    ],
    "source": "https://harrypotter.fandom.com/wiki/Tom_Riddle"
+  },
+  {
+   "id": "harrypotter:Lord Voldemort",
+   "pool": "harrypotter",
+   "character": "Lord Voldemort",
+   "tag": "fire",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Fiendfyre"
   },
   {
    "id": "harrypotter:Lord Voldemort",
@@ -28519,10 +28781,66 @@
    "id": "harrypotter:Minerva McGonagall",
    "pool": "harrypotter",
    "character": "Minerva McGonagall",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Minerva_McGonagall",
+   "gate": "candidate",
+   "gateNote": "Needs a broom"
+  },
+  {
+   "id": "harrypotter:Minerva McGonagall",
+   "pool": "harrypotter",
+   "character": "Minerva McGonagall",
    "tag": "magic",
    "status": "credible",
    "checkedBy": "automated",
    "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Minerva_McGonagall"
+  },
+  {
+   "id": "harrypotter:Minerva McGonagall",
+   "pool": "harrypotter",
+   "character": "Minerva McGonagall",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Imperius_Curse"
+  },
+  {
+   "id": "harrypotter:Minerva McGonagall",
+   "pool": "harrypotter",
+   "character": "Minerva McGonagall",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Minerva_McGonagall"
+  },
+  {
+   "id": "harrypotter:Minerva McGonagall",
+   "pool": "harrypotter",
+   "character": "Minerva McGonagall",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
    "sourceTypes": [
     "community"
    ],
@@ -28571,10 +28889,40 @@
    "id": "harrypotter:Sirius Black",
    "pool": "harrypotter",
    "character": "Sirius Black",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Sirius_Black",
+   "gate": "candidate",
+   "gateNote": "Needs the motorbike or a hippogriff"
+  },
+  {
+   "id": "harrypotter:Sirius Black",
+   "pool": "harrypotter",
+   "character": "Sirius Black",
    "tag": "magic",
    "status": "credible",
    "checkedBy": "automated",
    "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Sirius_Black"
+  },
+  {
+   "id": "harrypotter:Sirius Black",
+   "pool": "harrypotter",
+   "character": "Sirius Black",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
    "sourceTypes": [
     "community"
    ],
@@ -28597,10 +28945,39 @@
    "id": "harrypotter:Remus Lupin",
    "pool": "harrypotter",
    "character": "Remus Lupin",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Deathly_Hallows",
+   "gate": "candidate",
+   "gateNote": "Needs a broom"
+  },
+  {
+   "id": "harrypotter:Remus Lupin",
+   "pool": "harrypotter",
+   "character": "Remus Lupin",
    "tag": "magic",
    "status": "credible",
    "checkedBy": "automated",
    "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Remus_Lupin"
+  },
+  {
+   "id": "harrypotter:Remus Lupin",
+   "pool": "harrypotter",
+   "character": "Remus Lupin",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
    "sourceTypes": [
     "community"
    ],
@@ -28662,6 +29039,19 @@
    "id": "harrypotter:Neville Longbottom",
    "pool": "harrypotter",
    "character": "Neville Longbottom",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Neville_Longbottom"
+  },
+  {
+   "id": "harrypotter:Neville Longbottom",
+   "pool": "harrypotter",
+   "character": "Neville Longbottom",
    "tag": "magic",
    "status": "credible",
    "checkedBy": "automated",
@@ -28675,10 +29065,38 @@
    "id": "harrypotter:Luna Lovegood",
    "pool": "harrypotter",
    "character": "Luna Lovegood",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Luna_Lovegood"
+  },
+  {
+   "id": "harrypotter:Luna Lovegood",
+   "pool": "harrypotter",
+   "character": "Luna Lovegood",
    "tag": "magic",
    "status": "credible",
    "checkedBy": "automated",
    "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Luna_Lovegood"
+  },
+  {
+   "id": "harrypotter:Luna Lovegood",
+   "pool": "harrypotter",
+   "character": "Luna Lovegood",
+   "tag": "teleport",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
    "sourceTypes": [
     "community"
    ],
@@ -28740,6 +29158,34 @@
    "id": "harrypotter:Fred Weasley",
    "pool": "harrypotter",
    "character": "Fred Weasley",
+   "tag": "fire",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Fred_Weasley"
+  },
+  {
+   "id": "harrypotter:Fred Weasley",
+   "pool": "harrypotter",
+   "character": "Fred Weasley",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Fred_Weasley"
+  },
+  {
+   "id": "harrypotter:Fred Weasley",
+   "pool": "harrypotter",
+   "character": "Fred Weasley",
    "tag": "teleport",
    "status": "credible",
    "checkedBy": "automated",
@@ -28779,6 +29225,34 @@
    "id": "harrypotter:George Weasley",
    "pool": "harrypotter",
    "character": "George Weasley",
+   "tag": "fire",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Fred_Weasley"
+  },
+  {
+   "id": "harrypotter:George Weasley",
+   "pool": "harrypotter",
+   "character": "George Weasley",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Fred_Weasley"
+  },
+  {
+   "id": "harrypotter:George Weasley",
+   "pool": "harrypotter",
+   "character": "George Weasley",
    "tag": "teleport",
    "status": "credible",
    "checkedBy": "automated",
@@ -28802,6 +29276,50 @@
    "source": "https://harrypotter.fandom.com/wiki/Molly_Weasley"
   },
   {
+   "id": "harrypotter:Molly Weasley",
+   "pool": "harrypotter",
+   "character": "Molly Weasley",
+   "tag": "teleport",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Molly_Weasley"
+  },
+  {
+   "id": "harrypotter:Molly Weasley",
+   "pool": "harrypotter",
+   "character": "Molly Weasley",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Molly_Weasley"
+  },
+  {
+   "id": "harrypotter:Arthur Weasley",
+   "pool": "harrypotter",
+   "character": "Arthur Weasley",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Arthur_Weasley",
+   "gate": "candidate",
+   "gateNote": "Needs a broom"
+  },
+  {
    "id": "harrypotter:Arthur Weasley",
    "pool": "harrypotter",
    "character": "Arthur Weasley",
@@ -28809,6 +29327,20 @@
    "status": "credible",
    "checkedBy": "automated",
    "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Arthur_Weasley"
+  },
+  {
+   "id": "harrypotter:Arthur Weasley",
+   "pool": "harrypotter",
+   "character": "Arthur Weasley",
+   "tag": "teleport",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
    "sourceTypes": [
     "community"
    ],
@@ -28844,9 +29376,36 @@
    "id": "harrypotter:Bill Weasley",
    "pool": "harrypotter",
    "character": "Bill Weasley",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/William_Weasley"
+  },
+  {
+   "id": "harrypotter:Bill Weasley",
+   "pool": "harrypotter",
+   "character": "Bill Weasley",
    "tag": "magic",
    "status": "credible",
    "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/William_Weasley"
+  },
+  {
+   "id": "harrypotter:Bill Weasley",
+   "pool": "harrypotter",
+   "character": "Bill Weasley",
+   "tag": "fire",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
    "priority": 2,
    "sourceTypes": [
     "community"
@@ -28932,6 +29491,34 @@
    "source": "https://en.wikipedia.org/wiki/Draco_Malfoy"
   },
   {
+   "id": "harrypotter:Draco Malfoy",
+   "pool": "harrypotter",
+   "character": "Draco Malfoy",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Imperius_Curse"
+  },
+  {
+   "id": "harrypotter:Draco Malfoy",
+   "pool": "harrypotter",
+   "character": "Draco Malfoy",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Half-Blood_Prince_(film)"
+  },
+  {
    "id": "harrypotter:Lucius Malfoy",
    "pool": "harrypotter",
    "character": "Lucius Malfoy",
@@ -28943,6 +29530,20 @@
     "community"
    ],
    "source": "https://harrypotter.fandom.com/wiki/Lucius_Malfoy"
+  },
+  {
+   "id": "harrypotter:Lucius Malfoy",
+   "pool": "harrypotter",
+   "character": "Lucius Malfoy",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Imperius_Curse"
   },
   {
    "id": "harrypotter:Lucius Malfoy",
@@ -28987,9 +29588,39 @@
    "id": "harrypotter:Bellatrix Lestrange",
    "pool": "harrypotter",
    "character": "Bellatrix Lestrange",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Bellatrix_Lestrange",
+   "gate": "candidate",
+   "gateNote": "Needs a broom"
+  },
+  {
+   "id": "harrypotter:Bellatrix Lestrange",
+   "pool": "harrypotter",
+   "character": "Bellatrix Lestrange",
    "tag": "magic",
    "status": "credible",
    "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Bellatrix_Lestrange"
+  },
+  {
+   "id": "harrypotter:Bellatrix Lestrange",
+   "pool": "harrypotter",
+   "character": "Bellatrix Lestrange",
+   "tag": "fire",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
    "priority": 2,
    "sourceTypes": [
     "community"
@@ -29008,6 +29639,22 @@
     "community"
    ],
    "source": "https://www.harrypotterstats.com/books/harry-potter-and-the-half-blood-prince/chapters/spinners-end/"
+  },
+  {
+   "id": "harrypotter:Rodolphus Lestrange",
+   "pool": "harrypotter",
+   "character": "Rodolphus Lestrange",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Deathly_Hallows",
+   "gate": "candidate",
+   "gateNote": "Needs a broom"
   },
   {
    "id": "harrypotter:Rodolphus Lestrange",
@@ -29039,6 +29686,20 @@
    "id": "harrypotter:Barty Crouch Jr.",
    "pool": "harrypotter",
    "character": "Barty Crouch Jr.",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Bartemius_Crouch_Junior"
+  },
+  {
+   "id": "harrypotter:Barty Crouch Jr.",
+   "pool": "harrypotter",
+   "character": "Barty Crouch Jr.",
    "tag": "stealth",
    "status": "credible",
    "checkedBy": "automated",
@@ -29065,6 +29726,20 @@
    "id": "harrypotter:Peter Pettigrew",
    "pool": "harrypotter",
    "character": "Peter Pettigrew",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Peter_Pettigrew"
+  },
+  {
+   "id": "harrypotter:Peter Pettigrew",
+   "pool": "harrypotter",
+   "character": "Peter Pettigrew",
    "tag": "stealth",
    "status": "credible",
    "checkedBy": "automated",
@@ -29078,10 +29753,40 @@
    "id": "harrypotter:Regulus Black",
    "pool": "harrypotter",
    "character": "Regulus Black",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Regulus_Black",
+   "gate": "candidate",
+   "gateNote": "Needs a broom"
+  },
+  {
+   "id": "harrypotter:Regulus Black",
+   "pool": "harrypotter",
+   "character": "Regulus Black",
    "tag": "magic",
    "status": "credible",
    "checkedBy": "automated",
    "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Regulus_Black"
+  },
+  {
+   "id": "harrypotter:Regulus Black",
+   "pool": "harrypotter",
+   "character": "Regulus Black",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
    "sourceTypes": [
     "community"
    ],
@@ -29104,10 +29809,52 @@
    "id": "harrypotter:Kingsley Shacklebolt",
    "pool": "harrypotter",
    "character": "Kingsley Shacklebolt",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Kingsley_Shacklebolt"
+  },
+  {
+   "id": "harrypotter:Kingsley Shacklebolt",
+   "pool": "harrypotter",
+   "character": "Kingsley Shacklebolt",
    "tag": "magic",
    "status": "credible",
    "checkedBy": "automated",
    "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Kingsley_Shacklebolt"
+  },
+  {
+   "id": "harrypotter:Kingsley Shacklebolt",
+   "pool": "harrypotter",
+   "character": "Kingsley Shacklebolt",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Kingsley_Shacklebolt"
+  },
+  {
+   "id": "harrypotter:Kingsley Shacklebolt",
+   "pool": "harrypotter",
+   "character": "Kingsley Shacklebolt",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
    "sourceTypes": [
     "community"
    ],
@@ -29154,6 +29901,34 @@
    "source": "https://harrypotter.fandom.com/wiki/Alastor_Moody"
   },
   {
+   "id": "harrypotter:Alastor Moody",
+   "pool": "harrypotter",
+   "character": "Alastor Moody",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Alastor_Moody"
+  },
+  {
+   "id": "harrypotter:Alastor Moody",
+   "pool": "harrypotter",
+   "character": "Alastor Moody",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Disillusionment_Charm"
+  },
+  {
    "id": "harrypotter:Nymphadora Tonks",
    "pool": "harrypotter",
    "character": "Nymphadora Tonks",
@@ -29193,6 +29968,20 @@
    "source": "https://harrypotter.fandom.com/wiki/Nymphadora_Tonks"
   },
   {
+   "id": "harrypotter:Nymphadora Tonks",
+   "pool": "harrypotter",
+   "character": "Nymphadora Tonks",
+   "tag": "teleport",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Nymphadora_Tonks"
+  },
+  {
    "id": "harrypotter:Aberforth Dumbledore",
    "pool": "harrypotter",
    "character": "Aberforth Dumbledore",
@@ -29222,7 +30011,34 @@
    "id": "harrypotter:Gellert Grindelwald",
    "pool": "harrypotter",
    "character": "Gellert Grindelwald",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Yusuf_Kama"
+  },
+  {
+   "id": "harrypotter:Gellert Grindelwald",
+   "pool": "harrypotter",
+   "character": "Gellert Grindelwald",
    "tag": "fire",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Gellert_Grindelwald"
+  },
+  {
+   "id": "harrypotter:Gellert Grindelwald",
+   "pool": "harrypotter",
+   "character": "Gellert Grindelwald",
+   "tag": "electric",
    "status": "credible",
    "checkedBy": "automated",
    "priority": 2,
@@ -29274,9 +30090,50 @@
    "id": "harrypotter:Newt Scamander",
    "pool": "harrypotter",
    "character": "Newt Scamander",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Newton_Scamander"
+  },
+  {
+   "id": "harrypotter:Newt Scamander",
+   "pool": "harrypotter",
+   "character": "Newt Scamander",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Newton_Scamander"
+  },
+  {
+   "id": "harrypotter:Newt Scamander",
+   "pool": "harrypotter",
+   "character": "Newt Scamander",
    "tag": "teleport",
    "status": "credible",
    "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Newton_Scamander"
+  },
+  {
+   "id": "harrypotter:Newt Scamander",
+   "pool": "harrypotter",
+   "character": "Newt Scamander",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
    "priority": 1,
    "sourceTypes": [
     "community"
@@ -29291,6 +30148,20 @@
    "status": "credible",
    "checkedBy": "automated",
    "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Porpentina_Goldstein"
+  },
+  {
+   "id": "harrypotter:Tina Goldstein",
+   "pool": "harrypotter",
+   "character": "Tina Goldstein",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
    "sourceTypes": [
     "community"
    ],
@@ -29327,6 +30198,19 @@
    "pool": "harrypotter",
    "character": "Queenie Goldstein",
    "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Queenie_Goldstein"
+  },
+  {
+   "id": "harrypotter:Queenie Goldstein",
+   "pool": "harrypotter",
+   "character": "Queenie Goldstein",
+   "tag": "teleport",
    "status": "credible",
    "checkedBy": "automated",
    "priority": 1,
@@ -29375,6 +30259,19 @@
    "source": "https://harrypotter.fandom.com/wiki/Theseus_Scamander"
   },
   {
+   "id": "harrypotter:Theseus Scamander",
+   "pool": "harrypotter",
+   "character": "Theseus Scamander",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Theseus_Scamander"
+  },
+  {
    "id": "harrypotter:Yusuf Kama",
    "pool": "harrypotter",
    "character": "Yusuf Kama",
@@ -29382,6 +30279,20 @@
    "status": "credible",
    "checkedBy": "automated",
    "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Yusuf_Kama"
+  },
+  {
+   "id": "harrypotter:Yusuf Kama",
+   "pool": "harrypotter",
+   "character": "Yusuf Kama",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
    "sourceTypes": [
     "community"
    ],
@@ -29399,6 +30310,48 @@
     "community"
    ],
    "source": "https://harrypotter.fandom.com/wiki/Yusuf_Kama"
+  },
+  {
+   "id": "harrypotter:Seraphina Picquery",
+   "pool": "harrypotter",
+   "character": "Seraphina Picquery",
+   "tag": "magic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Seraphina_Picquery"
+  },
+  {
+   "id": "harrypotter:Seraphina Picquery",
+   "pool": "harrypotter",
+   "character": "Seraphina Picquery",
+   "tag": "teleport",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Seraphina_Picquery"
+  },
+  {
+   "id": "harrypotter:Nagini",
+   "pool": "harrypotter",
+   "character": "Nagini",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.hp-lexicon.org/character/nagini/"
   },
   {
    "id": "harrypotter:Dobby",
@@ -29482,6 +30435,19 @@
    "id": "harrypotter:Winky",
    "pool": "harrypotter",
    "character": "Winky",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Goblet_of_Fire"
+  },
+  {
+   "id": "harrypotter:Winky",
+   "pool": "harrypotter",
+   "character": "Winky",
    "tag": "teleport",
    "status": "needs-review",
    "checkedBy": "review",
@@ -29499,6 +30465,20 @@
    "tag": "magic",
    "status": "credible",
    "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Filius_Flitwick"
+  },
+  {
+   "id": "harrypotter:Filius Flitwick",
+   "pool": "harrypotter",
+   "character": "Filius Flitwick",
+   "tag": "fire",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
    "priority": 2,
    "sourceTypes": [
     "community"
@@ -29532,6 +30512,19 @@
    "source": "https://harrypotter.fandom.com/wiki/Horace_Slughorn"
   },
   {
+   "id": "harrypotter:Horace Slughorn",
+   "pool": "harrypotter",
+   "character": "Horace Slughorn",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Horace_Slughorn"
+  },
+  {
    "id": "harrypotter:Sybill Trelawney",
    "pool": "harrypotter",
    "character": "Sybill Trelawney",
@@ -29558,6 +30551,47 @@
    "source": "https://harrypotter.fandom.com/wiki/Gilderoy_Lockhart"
   },
   {
+   "id": "harrypotter:Gilderoy Lockhart",
+   "pool": "harrypotter",
+   "character": "Gilderoy Lockhart",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Memory_Charm"
+  },
+  {
+   "id": "harrypotter:Gilderoy Lockhart",
+   "pool": "harrypotter",
+   "character": "Gilderoy Lockhart",
+   "tag": "teleport",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Gilderoy_Lockhart"
+  },
+  {
+   "id": "harrypotter:Quirinus Quirrell",
+   "pool": "harrypotter",
+   "character": "Quirinus Quirrell",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Quirinus_Quirrell"
+  },
+  {
    "id": "harrypotter:Quirinus Quirrell",
    "pool": "harrypotter",
    "character": "Quirinus Quirrell",
@@ -29565,6 +30599,34 @@
    "status": "credible",
    "checkedBy": "automated",
    "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Quirinus_Quirrell"
+  },
+  {
+   "id": "harrypotter:Quirinus Quirrell",
+   "pool": "harrypotter",
+   "character": "Quirinus Quirrell",
+   "tag": "fire",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Quirinus_Quirrell"
+  },
+  {
+   "id": "harrypotter:Quirinus Quirrell",
+   "pool": "harrypotter",
+   "character": "Quirinus Quirrell",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
    "sourceTypes": [
     "community"
    ],
@@ -29675,6 +30737,20 @@
    "source": "https://harrypotter.fandom.com/wiki/Cornelius_Fudge"
   },
   {
+   "id": "harrypotter:Cornelius Fudge",
+   "pool": "harrypotter",
+   "character": "Cornelius Fudge",
+   "tag": "teleport",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Apparition"
+  },
+  {
    "id": "harrypotter:Rufus Scrimgeour",
    "pool": "harrypotter",
    "character": "Rufus Scrimgeour",
@@ -29682,6 +30758,19 @@
    "status": "credible",
    "checkedBy": "automated",
    "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Rufus_Scrimgeour"
+  },
+  {
+   "id": "harrypotter:Rufus Scrimgeour",
+   "pool": "harrypotter",
+   "character": "Rufus Scrimgeour",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
    "sourceTypes": [
     "community"
    ],
@@ -29766,6 +30855,20 @@
    "source": "https://harrypotter.fandom.com/wiki/Cedric_Diggory"
   },
   {
+   "id": "harrypotter:Cedric Diggory",
+   "pool": "harrypotter",
+   "character": "Cedric Diggory",
+   "tag": "aquatic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Cedric_Diggory"
+  },
+  {
    "id": "harrypotter:Fleur Delacour",
    "pool": "harrypotter",
    "character": "Fleur Delacour",
@@ -29779,12 +30882,54 @@
    "source": "https://en.wikipedia.org/wiki/List_of_Harry_Potter_characters"
   },
   {
+   "id": "harrypotter:Fleur Delacour",
+   "pool": "harrypotter",
+   "character": "Fleur Delacour",
+   "tag": "aquatic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Goblet_of_Fire"
+  },
+  {
    "id": "harrypotter:Viktor Krum",
    "pool": "harrypotter",
    "character": "Viktor Krum",
    "tag": "flight",
    "status": "credible",
    "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Viktor_Krum"
+  },
+  {
+   "id": "harrypotter:Viktor Krum",
+   "pool": "harrypotter",
+   "character": "Viktor Krum",
+   "tag": "magic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Viktor_Krum"
+  },
+  {
+   "id": "harrypotter:Viktor Krum",
+   "pool": "harrypotter",
+   "character": "Viktor Krum",
+   "tag": "aquatic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
    "priority": 2,
    "sourceTypes": [
     "community"
@@ -29837,6 +30982,20 @@
    "tag": "flight",
    "status": "credible",
    "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Oliver_Wood"
+  },
+  {
+   "id": "harrypotter:Oliver Wood",
+   "pool": "harrypotter",
+   "character": "Oliver Wood",
+   "tag": "magic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
    "priority": 2,
    "sourceTypes": [
     "community"
@@ -29951,6 +31110,21 @@
    "id": "harrypotter:Vincent Crabbe",
    "pool": "harrypotter",
    "character": "Vincent Crabbe",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Vincent_Crabbe",
+   "gate": "candidate",
+   "gateNote": "Needs a broom"
+  },
+  {
+   "id": "harrypotter:Vincent Crabbe",
+   "pool": "harrypotter",
+   "character": "Vincent Crabbe",
    "tag": "magic",
    "status": "credible",
    "checkedBy": "automated",
@@ -29959,6 +31133,36 @@
     "community"
    ],
    "source": "https://harrypotter.fandom.com/wiki/Vincent_Crabbe"
+  },
+  {
+   "id": "harrypotter:Vincent Crabbe",
+   "pool": "harrypotter",
+   "character": "Vincent Crabbe",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Disillusionment_Charm"
+  },
+  {
+   "id": "harrypotter:Gregory Goyle",
+   "pool": "harrypotter",
+   "character": "Gregory Goyle",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Gregory_Goyle",
+   "gate": "candidate",
+   "gateNote": "Needs a broom"
   },
   {
    "id": "harrypotter:Gregory Goyle",
@@ -29974,6 +31178,20 @@
    "source": "https://harrypotter.fandom.com/wiki/Gregory_Goyle"
   },
   {
+   "id": "harrypotter:Gregory Goyle",
+   "pool": "harrypotter",
+   "character": "Gregory Goyle",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Gregory_Goyle"
+  },
+  {
    "id": "harrypotter:Salazar Slytherin",
    "pool": "harrypotter",
    "character": "Salazar Slytherin",
@@ -29981,6 +31199,20 @@
    "status": "credible",
    "checkedBy": "automated",
    "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Salazar_Slytherin"
+  },
+  {
+   "id": "harrypotter:Salazar Slytherin",
+   "pool": "harrypotter",
+   "character": "Salazar Slytherin",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
    "sourceTypes": [
     "community"
    ],
@@ -30026,6 +31258,48 @@
    "source": "https://harrypotter.fandom.com/wiki/Helga_Hufflepuff"
   },
   {
+   "id": "harrypotter:The Grey Lady (Helena Ravenclaw)",
+   "pool": "harrypotter",
+   "character": "The Grey Lady (Helena Ravenclaw)",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Ghost"
+  },
+  {
+   "id": "harrypotter:Nearly Headless Nick",
+   "pool": "harrypotter",
+   "character": "Nearly Headless Nick",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Ghost"
+  },
+  {
+   "id": "harrypotter:Bloody Baron",
+   "pool": "harrypotter",
+   "character": "Bloody Baron",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Ghost"
+  },
+  {
    "id": "harrypotter:Bloody Baron",
    "pool": "harrypotter",
    "character": "Bloody Baron",
@@ -30039,6 +31313,48 @@
    "source": "https://harrypotter.fandom.com/wiki/Bloody_Baron"
   },
   {
+   "id": "harrypotter:Moaning Myrtle",
+   "pool": "harrypotter",
+   "character": "Moaning Myrtle",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Ghost"
+  },
+  {
+   "id": "harrypotter:Moaning Myrtle",
+   "pool": "harrypotter",
+   "character": "Moaning Myrtle",
+   "tag": "aquatic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Myrtle_Warren"
+  },
+  {
+   "id": "harrypotter:Peeves",
+   "pool": "harrypotter",
+   "character": "Peeves",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Peeves"
+  },
+  {
    "id": "harrypotter:Peeves",
    "pool": "harrypotter",
    "character": "Peeves",
@@ -30050,6 +31366,20 @@
     "community"
    ],
    "source": "https://harrypotter.fandom.com/wiki/Peeves"
+  },
+  {
+   "id": "harrypotter:Basilisk",
+   "pool": "harrypotter",
+   "character": "Basilisk",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Serpent_of_Slytherin"
   },
   {
    "id": "harrypotter:Basilisk",
@@ -30195,6 +31525,89 @@
    "source": "https://harrypotter.fandom.com/wiki/Thestral"
   },
   {
+   "id": "harrypotter:Thestral",
+   "pool": "harrypotter",
+   "character": "Thestral",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Thestral"
+  },
+  {
+   "id": "harrypotter:Dementor",
+   "pool": "harrypotter",
+   "character": "Dementor",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Dementor"
+  },
+  {
+   "id": "harrypotter:Dementor",
+   "pool": "harrypotter",
+   "character": "Dementor",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Dementor"
+  },
+  {
+   "id": "harrypotter:Dementor",
+   "pool": "harrypotter",
+   "character": "Dementor",
+   "tag": "ice",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Dementor"
+  },
+  {
+   "id": "harrypotter:Dementor",
+   "pool": "harrypotter",
+   "character": "Dementor",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Dementor"
+  },
+  {
+   "id": "harrypotter:Dementor",
+   "pool": "harrypotter",
+   "character": "Dementor",
+   "tag": "giants",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Dementor"
+  },
+  {
    "id": "harrypotter:Hedwig",
    "pool": "harrypotter",
    "character": "Hedwig",
@@ -30208,6 +31621,34 @@
    "source": "https://harrypotter.fandom.com/wiki/Hedwig"
   },
   {
+   "id": "harrypotter:Niffler",
+   "pool": "harrypotter",
+   "character": "Niffler",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Niffler"
+  },
+  {
+   "id": "harrypotter:Bowtruckle (Pickett)",
+   "pool": "harrypotter",
+   "character": "Bowtruckle (Pickett)",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Bowtruckle"
+  },
+  {
    "id": "harrypotter:Thunderbird (Frank)",
    "pool": "harrypotter",
    "character": "Thunderbird (Frank)",
@@ -30219,6 +31660,34 @@
     "community"
    ],
    "source": "https://harrypotter.fandom.com/wiki/Thunderbird"
+  },
+  {
+   "id": "harrypotter:Thunderbird (Frank)",
+   "pool": "harrypotter",
+   "character": "Thunderbird (Frank)",
+   "tag": "electric",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.hp-lexicon.org/?p=28100"
+  },
+  {
+   "id": "harrypotter:Thunderbird (Frank)",
+   "pool": "harrypotter",
+   "character": "Thunderbird (Frank)",
+   "tag": "giants",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.hp-lexicon.org/?p=28100"
   },
   {
    "id": "harrypotter:Zouwu",
@@ -30237,6 +31706,20 @@
    "id": "harrypotter:Zouwu",
    "pool": "harrypotter",
    "character": "Zouwu",
+   "tag": "teleport",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Zouwu"
+  },
+  {
+   "id": "harrypotter:Zouwu",
+   "pool": "harrypotter",
+   "character": "Zouwu",
    "tag": "giants",
    "status": "credible",
    "checkedBy": "automated",
@@ -30245,6 +31728,34 @@
     "community"
    ],
    "source": "https://harrypotter.fandom.com/wiki/Zouwu"
+  },
+  {
+   "id": "harrypotter:Obscurus",
+   "pool": "harrypotter",
+   "character": "Obscurus",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Obscurus"
+  },
+  {
+   "id": "harrypotter:Obscurus",
+   "pool": "harrypotter",
+   "character": "Obscurus",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://harrypotter.fandom.com/wiki/Obscurus"
   },
   {
    "id": "harrypotter:Fluffy",
