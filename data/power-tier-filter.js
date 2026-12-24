@@ -61,7 +61,7 @@
   // stay under "No powers" with Batman; the Campaign check of 2026-12-23/24 added those tags.
   const NOT_POWERS = new Set(['muppets:animal', 'games:sly-cooper',
     'mcu:black-widow', 'mcu:ayo', 'mcu:darcy-lewis', 'mcu:erik-selvig',
-    'mcu:hawkeye', 'mcu:hank-pym', 'mcu:happy-hogan', 'mcu:mole-man', 'mcu:mysterio', 'mcu:okoye', 'mcu:rocket',
+    'mcu:hawkeye', 'mcu:hank-pym', 'mcu:happy-hogan', 'mcu:mole-man', 'mcu:mysterio', 'mcu:okoye', 'mcu:rocket', 'mcu:the-punisher', 'mcu:yelena-belova', 'mcu:zemo',
     'dc:nightwing', 'dc:red-robin-tim-drake', 'dc:red-hood', 'dc:batwoman', 'dc:commissioner-james-gordon']);
   const UNSIGNED_POWERS = Object.freeze({
     'anime:shenron': 'super', // wish-granting eternal dragon

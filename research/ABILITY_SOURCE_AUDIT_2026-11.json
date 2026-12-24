@@ -1,20 +1,20 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "13043074738f93d08f32efebb7fe496d6c2962e2326f7de8beae7f45e54b034a",
- "grants": 2115,
+ "indexDigest": "62768a282c10fcafc2cf0a75d045d89cc754f22f298ca1dff1a755869ed3810a",
+ "grants": 2193,
  "totals": {
   "owner-ruling": 38,
   "corroborated": 11,
-  "credible": 1337,
-  "needs-review": 474,
+  "credible": 1344,
+  "needs-review": 545,
   "investigate": 0,
   "unsourced": 255
  },
  "checkedBy": {
   "owner": 38,
   "review": 441,
-  "automated": 1381,
+  "automated": 1459,
   "none": 255
  },
  "byPool": {
@@ -29,8 +29,8 @@
   "mcu": {
    "owner-ruling": 4,
    "corroborated": 0,
-   "credible": 181,
-   "needs-review": 228,
+   "credible": 188,
+   "needs-review": 299,
    "investigate": 0,
    "unsourced": 91
   },
@@ -127,16 +127,16 @@
   "flight": {
    "owner-ruling": 6,
    "corroborated": 0,
-   "credible": 212,
-   "needs-review": 92,
+   "credible": 215,
+   "needs-review": 99,
    "investigate": 0,
    "unsourced": 73
   },
   "magic": {
    "owner-ruling": 5,
    "corroborated": 2,
-   "credible": 174,
-   "needs-review": 35,
+   "credible": 175,
+   "needs-review": 42,
    "investigate": 0,
    "unsourced": 14
   },
@@ -144,7 +144,7 @@
    "owner-ruling": 0,
    "corroborated": 0,
    "credible": 121,
-   "needs-review": 42,
+   "needs-review": 50,
    "investigate": 0,
    "unsourced": 21
   },
@@ -152,7 +152,7 @@
    "owner-ruling": 1,
    "corroborated": 4,
    "credible": 30,
-   "needs-review": 13,
+   "needs-review": 16,
    "investigate": 0,
    "unsourced": 38
   },
@@ -160,7 +160,7 @@
    "owner-ruling": 1,
    "corroborated": 3,
    "credible": 100,
-   "needs-review": 15,
+   "needs-review": 16,
    "investigate": 0,
    "unsourced": 15
   },
@@ -168,31 +168,31 @@
    "owner-ruling": 1,
    "corroborated": 0,
    "credible": 77,
-   "needs-review": 10,
+   "needs-review": 11,
    "investigate": 0,
    "unsourced": 9
   },
   "electric": {
    "owner-ruling": 2,
    "corroborated": 0,
-   "credible": 86,
-   "needs-review": 33,
+   "credible": 87,
+   "needs-review": 37,
    "investigate": 0,
    "unsourced": 17
   },
   "tech": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 107,
-   "needs-review": 75,
+   "credible": 108,
+   "needs-review": 84,
    "investigate": 0,
    "unsourced": 32
   },
   "stealth": {
    "owner-ruling": 8,
    "corroborated": 0,
-   "credible": 136,
-   "needs-review": 34,
+   "credible": 137,
+   "needs-review": 47,
    "investigate": 0,
    "unsourced": 4
   },
@@ -200,7 +200,7 @@
    "owner-ruling": 7,
    "corroborated": 0,
    "credible": 128,
-   "needs-review": 31,
+   "needs-review": 37,
    "investigate": 0,
    "unsourced": 13
   },
@@ -208,7 +208,7 @@
    "owner-ruling": 1,
    "corroborated": 0,
    "credible": 100,
-   "needs-review": 79,
+   "needs-review": 89,
    "investigate": 0,
    "unsourced": 12
   },
@@ -216,7 +216,7 @@
    "owner-ruling": 6,
    "corroborated": 2,
    "credible": 66,
-   "needs-review": 15,
+   "needs-review": 17,
    "investigate": 0,
    "unsourced": 7
   }
@@ -224,17 +224,17 @@
  "communityOnly": {
   "owner-ruling": 31,
   "corroborated": 1,
-  "credible": 1050,
-  "needs-review": 455,
+  "credible": 1057,
+  "needs-review": 525,
   "investigate": 0,
   "unsourced": 0
  },
  "hosts": {
   "community\tminecraft.wiki": 1,
-  "community\ten.wikipedia.org": 615,
-  "community\t*.fandom.com": 785,
+  "community\ten.wikipedia.org": 652,
+  "community\t*.fandom.com": 822,
   "official\tstarwars.com": 33,
-  "official\tmarvel.com": 12,
+  "official\tmarvel.com": 13,
   "community\tvimeo.com": 1,
   "community\tsilmarillionwritersguild.org": 2,
   "official\tin.portal-pokemon.com": 3,
@@ -250,10 +250,12 @@
   "editorial\tsideshow.com": 1,
   "editorial\tthemarysue.com": 1,
   "editorial\tfxguide.com": 1,
-  "community\ttvtropes.org": 7,
+  "community\ttvtropes.org": 8,
   "editorial\tthewrap.com": 1,
   "community\tcomicbasics.com": 1,
   "community\tfortressofsolitude.co.za": 1,
+  "community\tcomicvine.gamespot.com": 22,
+  "community\tmarvelcodex.com": 1,
   "community\tautoassembly.org.uk": 1,
   "editorial\tjournals.le.ac.uk": 1,
   "community\tlooneytuneswiki.com": 1,
@@ -283,7 +285,6 @@
   "game-data\tbulbapedia.bulbagarden.net": 2,
   "community\tstarwars.archivum.wiki": 1,
   "community\tranker.com": 3,
-  "community\tcomicvine.gamespot.com": 21,
   "community\tcomics.org": 1,
   "official\tnetflix.com": 1,
   "community\tmartijn.coppoolse.com": 1,
@@ -351,6 +352,36 @@
    "continuity": "MCU: Ant-Man (2015) & Ant-Man and the Wasp (2018) flashbacks",
    "dependencyType": "equipment",
    "dependency": "Wasp suit; not able to fly after returning from the Quantum Realm",
+   "typed": false,
+   "handling": "count-base",
+   "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
+   "proposedHandling": "count-base",
+   "handlingBasis": "Signature gear the character carries in normal play; follows the ruling that armor counts for tech.",
+   "eligibility": "granted: owner ruling 2026-11-10"
+  },
+  {
+   "conditionId": "condition:mcu:War Machine:aquatic",
+   "id": "mcu:War Machine",
+   "character": "War Machine",
+   "tag": "aquatic",
+   "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+   "dependencyType": "equipment",
+   "dependency": "Inside the sealed armor",
+   "typed": false,
+   "handling": "count-base",
+   "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
+   "proposedHandling": "count-base",
+   "handlingBasis": "Signature gear the character carries in normal play; follows the ruling that armor counts for tech.",
+   "eligibility": "granted: owner ruling 2026-11-10"
+  },
+  {
+   "conditionId": "condition:mcu:War Machine:stealth",
+   "id": "mcu:War Machine",
+   "character": "War Machine",
+   "tag": "stealth",
+   "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+   "dependencyType": "equipment",
+   "dependency": "In the upgraded comics armor",
    "typed": false,
    "handling": "count-base",
    "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
@@ -561,6 +592,21 @@
    "continuity": "Deadpool & Wolverine (2024)",
    "dependencyType": "equipment",
    "dependency": "Requires acquired sling ring; no innate teleportation claimed.",
+   "typed": false,
+   "handling": "count-base",
+   "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
+   "proposedHandling": "count-base",
+   "handlingBasis": "Signature gear the character carries in normal play; follows the ruling that armor counts for tech.",
+   "eligibility": "granted: owner ruling 2026-11-10"
+  },
+  {
+   "conditionId": "condition:mcu:Storm:teleport",
+   "id": "mcu:Storm",
+   "character": "Storm",
+   "tag": "teleport",
+   "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+   "dependencyType": "equipment",
+   "dependency": "Needs the ancestral ruby",
    "typed": false,
    "handling": "count-base",
    "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
@@ -2204,6 +2250,34 @@
    "basis": "Synthezoid android created from Ultron's design and J.A.R.V.I.S."
   },
   {
+   "id": "mcu:Vision",
+   "pool": "mcu",
+   "character": "Vision",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Vision_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Vision",
+   "pool": "mcu",
+   "character": "Vision",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Vision_(Marvel_Comics)"
+  },
+  {
    "id": "mcu:Ant-Man",
    "pool": "mcu",
    "character": "Ant-Man",
@@ -2301,6 +2375,20 @@
    "id": "mcu:The Wasp",
    "pool": "mcu",
    "character": "The Wasp",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/Wasp"
+  },
+  {
+   "id": "mcu:The Wasp",
+   "pool": "mcu",
+   "character": "The Wasp",
    "tag": "tech",
    "status": "credible",
    "checkedBy": "automated",
@@ -2309,6 +2397,20 @@
     "community"
    ],
    "source": "https://marvelcinematicuniverse.fandom.com/wiki/Wasp_Suit"
+  },
+  {
+   "id": "mcu:The Wasp",
+   "pool": "mcu",
+   "character": "The Wasp",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/Wasp"
   },
   {
    "id": "mcu:Janet van Dyne",
@@ -2506,6 +2608,48 @@
    "id": "mcu:Winter Soldier",
    "pool": "mcu",
    "character": "Winter Soldier",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/Winter_Soldier"
+  },
+  {
+   "id": "mcu:Winter Soldier",
+   "pool": "mcu",
+   "character": "Winter Soldier",
+   "tag": "aquatic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/Winter_Soldier"
+  },
+  {
+   "id": "mcu:Winter Soldier",
+   "pool": "mcu",
+   "character": "Winter Soldier",
+   "tag": "electric",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/James_Barnes_(Earth-616)"
+  },
+  {
+   "id": "mcu:Winter Soldier",
+   "pool": "mcu",
+   "character": "Winter Soldier",
    "tag": "tech",
    "status": "credible",
    "checkedBy": "automated",
@@ -2529,6 +2673,20 @@
    "source": "https://marvel.fandom.com/wiki/James_Barnes_(Earth-199999)"
   },
   {
+   "id": "mcu:Winter Soldier",
+   "pool": "mcu",
+   "character": "Winter Soldier",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/James_Barnes_(Earth-616)"
+  },
+  {
    "id": "mcu:War Machine",
    "pool": "mcu",
    "character": "War Machine",
@@ -2545,6 +2703,35 @@
    "id": "mcu:War Machine",
    "pool": "mcu",
    "character": "War Machine",
+   "tag": "aquatic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/James_Rhodes_(Earth-616)",
+   "gate": "candidate",
+   "gateNote": "Inside the sealed armor"
+  },
+  {
+   "id": "mcu:War Machine",
+   "pool": "mcu",
+   "character": "War Machine",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/MCUWarMachine"
+  },
+  {
+   "id": "mcu:War Machine",
+   "pool": "mcu",
+   "character": "War Machine",
    "tag": "tech",
    "status": "unsourced",
    "checkedBy": "none",
@@ -2553,6 +2740,22 @@
    "sourceTypes": [],
    "source": null,
    "basis": "Wears the War Machine powered armor"
+  },
+  {
+   "id": "mcu:War Machine",
+   "pool": "mcu",
+   "character": "War Machine",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/James_Rhodes_(Earth-616)",
+   "gate": "candidate",
+   "gateNote": "In the upgraded comics armor"
   },
   {
    "id": "mcu:Pepper Potts",
@@ -2652,10 +2855,66 @@
    "id": "mcu:Star-Lord",
    "pool": "mcu",
    "character": "Star-Lord",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Star-Lord"
+  },
+  {
+   "id": "mcu:Star-Lord",
+   "pool": "mcu",
+   "character": "Star-Lord",
+   "tag": "fire",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Star-Lord"
+  },
+  {
+   "id": "mcu:Star-Lord",
+   "pool": "mcu",
+   "character": "Star-Lord",
+   "tag": "electric",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://comicvine.gamespot.com/element-gun/4055-57725/"
+  },
+  {
+   "id": "mcu:Star-Lord",
+   "pool": "mcu",
+   "character": "Star-Lord",
    "tag": "tech",
    "status": "credible",
    "checkedBy": "automated",
    "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/Star-Lord"
+  },
+  {
+   "id": "mcu:Star-Lord",
+   "pool": "mcu",
+   "character": "Star-Lord",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
    "sourceTypes": [
     "community"
    ],
@@ -3001,6 +3260,20 @@
    "source": "https://en.wikipedia.org/wiki/Adam_Warlock"
   },
   {
+   "id": "mcu:Taserface",
+   "pool": "mcu",
+   "character": "Taserface",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Taserface"
+  },
+  {
    "id": "mcu:Okoye",
    "pool": "mcu",
    "character": "Okoye",
@@ -3311,6 +3584,76 @@
    "status": "credible",
    "checkedBy": "automated",
    "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/Valkyrie"
+  },
+  {
+   "id": "mcu:Valkyrie",
+   "pool": "mcu",
+   "character": "Valkyrie",
+   "tag": "magic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Thor:_Love_and_Thunder"
+  },
+  {
+   "id": "mcu:Valkyrie",
+   "pool": "mcu",
+   "character": "Valkyrie",
+   "tag": "electric",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/Valkyrie"
+  },
+  {
+   "id": "mcu:Valkyrie",
+   "pool": "mcu",
+   "character": "Valkyrie",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/Valkyrie"
+  },
+  {
+   "id": "mcu:Valkyrie",
+   "pool": "mcu",
+   "character": "Valkyrie",
+   "tag": "teleport",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Valkyrie_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Valkyrie",
+   "pool": "mcu",
+   "character": "Valkyrie",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
    "sourceTypes": [
     "community"
    ],
@@ -3664,6 +4007,33 @@
    "id": "mcu:Zeus",
    "pool": "mcu",
    "character": "Zeus",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Zeus_Panhellenios_(Earth-616)"
+  },
+  {
+   "id": "mcu:Zeus",
+   "pool": "mcu",
+   "character": "Zeus",
+   "tag": "magic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Zeus_Panhellenios_(Earth-616)"
+  },
+  {
+   "id": "mcu:Zeus",
+   "pool": "mcu",
+   "character": "Zeus",
    "tag": "electric",
    "status": "unsourced",
    "checkedBy": "none",
@@ -3672,6 +4042,48 @@
    "sourceTypes": [],
    "source": null,
    "basis": "God of Thunder (the other one)"
+  },
+  {
+   "id": "mcu:Zeus",
+   "pool": "mcu",
+   "character": "Zeus",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Zeus_Panhellenios_(Earth-616)"
+  },
+  {
+   "id": "mcu:Zeus",
+   "pool": "mcu",
+   "character": "Zeus",
+   "tag": "teleport",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Zeus_Panhellenios_(Earth-616)"
+  },
+  {
+   "id": "mcu:Zeus",
+   "pool": "mcu",
+   "character": "Zeus",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Zeus_Panhellenios_(Earth-616)"
   },
   {
    "id": "mcu:Gorr the God Butcher",
@@ -3722,6 +4134,62 @@
    "id": "mcu:Thanos",
    "pool": "mcu",
    "character": "Thanos",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Thanos_(Earth-616)"
+  },
+  {
+   "id": "mcu:Thanos",
+   "pool": "mcu",
+   "character": "Thanos",
+   "tag": "magic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Thanos"
+  },
+  {
+   "id": "mcu:Thanos",
+   "pool": "mcu",
+   "character": "Thanos",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Thanos"
+  },
+  {
+   "id": "mcu:Thanos",
+   "pool": "mcu",
+   "character": "Thanos",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Thanos"
+  },
+  {
+   "id": "mcu:Thanos",
+   "pool": "mcu",
+   "character": "Thanos",
    "tag": "teleport",
    "status": "credible",
    "checkedBy": "automated",
@@ -3732,6 +4200,61 @@
    "source": "https://marvelcinematicuniverse.fandom.com/wiki/Space_Stone",
    "gate": "candidate",
    "gateNote": "Requires the Space Stone / Infinity Gauntlet"
+  },
+  {
+   "id": "mcu:Thanos",
+   "pool": "mcu",
+   "character": "Thanos",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Thanos_(Earth-616)"
+  },
+  {
+   "id": "mcu:Thanos",
+   "pool": "mcu",
+   "character": "Thanos",
+   "tag": "giants",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Thanos_(Marvel_Cinematic_Universe)"
+  },
+  {
+   "id": "mcu:Ultron",
+   "pool": "mcu",
+   "character": "Ultron",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ultron"
+  },
+  {
+   "id": "mcu:Ultron",
+   "pool": "mcu",
+   "character": "Ultron",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ultron"
   },
   {
    "id": "mcu:Ultron",
@@ -3745,6 +4268,20 @@
    "sourceTypes": [],
    "source": null,
    "basis": "Artificial intelligence in robotic bodies (Avengers: Age of Ultron)"
+  },
+  {
+   "id": "mcu:Ultron",
+   "pool": "mcu",
+   "character": "Ultron",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ultron"
   },
   {
    "id": "mcu:Red Skull",
@@ -3828,6 +4365,34 @@
    "sourceTypes": [],
    "source": null,
    "basis": "Winged salvage boss"
+  },
+  {
+   "id": "mcu:Vulture",
+   "pool": "mcu",
+   "character": "Vulture",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Vulture_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Vulture",
+   "pool": "mcu",
+   "character": "Vulture",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/Vulture"
   },
   {
    "id": "mcu:Mysterio",
@@ -4320,6 +4885,20 @@
    "basis": "Electric-whip engineer"
   },
   {
+   "id": "mcu:Whiplash",
+   "pool": "mcu",
+   "character": "Whiplash",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://ironman.fandom.com/wiki/Ivan_Vanko_(film)"
+  },
+  {
    "id": "mcu:Obadiah Stane",
    "pool": "mcu",
    "character": "Obadiah Stane",
@@ -4344,6 +4923,90 @@
     "community"
    ],
    "source": "https://marvelcinematicuniverse.fandom.com/wiki/Iron_Monger_Armor"
+  },
+  {
+   "id": "mcu:The Collector",
+   "pool": "mcu",
+   "character": "The Collector",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Collector_(character)"
+  },
+  {
+   "id": "mcu:The Collector",
+   "pool": "mcu",
+   "character": "The Collector",
+   "tag": "magic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Collector_(character)"
+  },
+  {
+   "id": "mcu:The Collector",
+   "pool": "mcu",
+   "character": "The Collector",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Collector_(character)"
+  },
+  {
+   "id": "mcu:The Collector",
+   "pool": "mcu",
+   "character": "The Collector",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Collector_(character)"
+  },
+  {
+   "id": "mcu:The Collector",
+   "pool": "mcu",
+   "character": "The Collector",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Collector_(character)"
+  },
+  {
+   "id": "mcu:The Collector",
+   "pool": "mcu",
+   "character": "The Collector",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Taneleer_Tivan_(Earth-616)"
   },
   {
    "id": "mcu:Grandmaster",
@@ -4453,6 +5116,34 @@
    "basis": "Portal creation"
   },
   {
+   "id": "mcu:Wong",
+   "pool": "mcu",
+   "character": "Wong",
+   "tag": "giants",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Wong_(Earth-616)"
+  },
+  {
+   "id": "mcu:The Ancient One",
+   "pool": "mcu",
+   "character": "The Ancient One",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ancient_One"
+  },
+  {
    "id": "mcu:The Ancient One",
    "pool": "mcu",
    "character": "The Ancient One",
@@ -4464,6 +5155,20 @@
    "sourceTypes": [],
    "source": null,
    "basis": "Former Sorcerer Supreme"
+  },
+  {
+   "id": "mcu:The Ancient One",
+   "pool": "mcu",
+   "character": "The Ancient One",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "official"
+   ],
+   "source": "https://www.marvel.com/characters/ancient-one"
   },
   {
    "id": "mcu:The Ancient One",
@@ -4616,6 +5321,20 @@
    "sourceTypes": [],
    "source": null,
    "basis": "aerial propulsion"
+  },
+  {
+   "id": "mcu:Xu Wenwu",
+   "pool": "mcu",
+   "character": "Xu Wenwu",
+   "tag": "magic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/Xu_Wenwu"
   },
   {
    "id": "mcu:Ms. Marvel",
@@ -4772,6 +5491,48 @@
    "id": "mcu:Yelena Belova",
    "pool": "mcu",
    "character": "Yelena Belova",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/Yelena_Belova"
+  },
+  {
+   "id": "mcu:Yelena Belova",
+   "pool": "mcu",
+   "character": "Yelena Belova",
+   "tag": "electric",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcodex.com/yelena_belova"
+  },
+  {
+   "id": "mcu:Yelena Belova",
+   "pool": "mcu",
+   "character": "Yelena Belova",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Yelena_Belova_(Earth-616)"
+  },
+  {
+   "id": "mcu:Yelena Belova",
+   "pool": "mcu",
+   "character": "Yelena Belova",
    "tag": "stealth",
    "status": "credible",
    "checkedBy": "automated",
@@ -4837,6 +5598,34 @@
    "source": "https://marvelcinematicuniverse.fandom.com/wiki/Red_Guardian"
   },
   {
+   "id": "mcu:Taskmaster",
+   "pool": "mcu",
+   "character": "Taskmaster",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Taskmaster_(character)"
+  },
+  {
+   "id": "mcu:Taskmaster",
+   "pool": "mcu",
+   "character": "Taskmaster",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Taskmaster_(character)"
+  },
+  {
    "id": "mcu:John Walker",
    "pool": "mcu",
    "character": "John Walker",
@@ -4854,6 +5643,34 @@
    "id": "mcu:Zemo",
    "pool": "mcu",
    "character": "Zemo",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Helmut_Zemo_(Earth-616)"
+  },
+  {
+   "id": "mcu:Zemo",
+   "pool": "mcu",
+   "character": "Zemo",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Helmut_Zemo_(Earth-616)"
+  },
+  {
+   "id": "mcu:Zemo",
+   "pool": "mcu",
+   "character": "Zemo",
    "tag": "stealth",
    "status": "credible",
    "checkedBy": "automated",
@@ -4862,6 +5679,20 @@
     "community"
    ],
    "source": "https://marvelcinematicuniverse.fandom.com/wiki/Helmut_Zemo"
+  },
+  {
+   "id": "mcu:Zemo",
+   "pool": "mcu",
+   "character": "Zemo",
+   "tag": "teleport",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Helmut_Zemo_(Earth-616)"
   },
   {
    "id": "mcu:Sharon Carter",
@@ -5274,6 +6105,76 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Ikaris"
+  },
+  {
+   "id": "mcu:Thena",
+   "pool": "mcu",
+   "character": "Thena",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Thena"
+  },
+  {
+   "id": "mcu:Thena",
+   "pool": "mcu",
+   "character": "Thena",
+   "tag": "ice",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Thena"
+  },
+  {
+   "id": "mcu:Thena",
+   "pool": "mcu",
+   "character": "Thena",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Thena"
+  },
+  {
+   "id": "mcu:Thena",
+   "pool": "mcu",
+   "character": "Thena",
+   "tag": "teleport",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Thena"
+  },
+  {
+   "id": "mcu:Thena",
+   "pool": "mcu",
+   "character": "Thena",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/Thena"
   },
   {
    "id": "mcu:Makkari",
@@ -5859,6 +6760,89 @@
    "source": "https://www.thewrap.com/iron-fist-danny-rand-superpowers/"
   },
   {
+   "id": "mcu:The Punisher",
+   "pool": "mcu",
+   "character": "The Punisher",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Francis_Castle_(Earth-616)"
+  },
+  {
+   "id": "mcu:The Punisher",
+   "pool": "mcu",
+   "character": "The Punisher",
+   "tag": "magic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Francis_Castle_(Earth-616)"
+  },
+  {
+   "id": "mcu:The Punisher",
+   "pool": "mcu",
+   "character": "The Punisher",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Punisher"
+  },
+  {
+   "id": "mcu:The Punisher",
+   "pool": "mcu",
+   "character": "The Punisher",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Punisher"
+  },
+  {
+   "id": "mcu:The Punisher",
+   "pool": "mcu",
+   "character": "The Punisher",
+   "tag": "teleport",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Francis_Castle_(Earth-616)"
+  },
+  {
+   "id": "mcu:The Punisher",
+   "pool": "mcu",
+   "character": "The Punisher",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Francis_Castle_(Earth-616)"
+  },
+  {
    "id": "mcu:Deadpool",
    "pool": "mcu",
    "character": "Deadpool",
@@ -5897,6 +6881,20 @@
    "sourceTypes": [],
    "source": null,
    "basis": "Healing factor regenerates even severed limbs"
+  },
+  {
+   "id": "mcu:Wolverine",
+   "pool": "mcu",
+   "character": "Wolverine",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Wolverine_(character)"
   },
   {
    "id": "mcu:Wolverine",
@@ -6345,6 +7343,47 @@
    "basis": "Rock-skinned brawler and ace pilot"
   },
   {
+   "id": "mcu:The Thing",
+   "pool": "mcu",
+   "character": "The Thing",
+   "tag": "magic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Thing_(comics)"
+  },
+  {
+   "id": "mcu:The Thing",
+   "pool": "mcu",
+   "character": "The Thing",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Thing_(comics)"
+  },
+  {
+   "id": "mcu:The Thing",
+   "pool": "mcu",
+   "character": "The Thing",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Benjamin_Grimm_(Earth-616)"
+  },
+  {
    "id": "mcu:H.E.R.B.I.E.",
    "pool": "mcu",
    "character": "H.E.R.B.I.E.",
@@ -6520,6 +7559,48 @@
    "sourceTypes": [],
    "source": null,
    "basis": "spontaneous resurrection/healing"
+  },
+  {
+   "id": "mcu:Stick",
+   "pool": "mcu",
+   "character": "Stick",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Stick_(Earth-616)"
+  },
+  {
+   "id": "mcu:Stick",
+   "pool": "mcu",
+   "character": "Stick",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Stick_(Earth-616)"
+  },
+  {
+   "id": "mcu:The Watcher",
+   "pool": "mcu",
+   "character": "The Watcher",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Uatu"
   },
   {
    "id": "mcu:The Watcher",
@@ -7047,6 +8128,33 @@
    "id": "mcu:Storm",
    "pool": "mcu",
    "character": "Storm",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Storm_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Storm",
+   "pool": "mcu",
+   "character": "Storm",
+   "tag": "aquatic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Storm_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Storm",
+   "pool": "mcu",
+   "character": "Storm",
    "tag": "ice",
    "status": "credible",
    "checkedBy": "review",
@@ -7068,6 +8176,35 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Storm_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Storm",
+   "pool": "mcu",
+   "character": "Storm",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Storm_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Storm",
+   "pool": "mcu",
+   "character": "Storm",
+   "tag": "teleport",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Storm_(Marvel_Comics)",
+   "gate": "candidate",
+   "gateNote": "Needs the ancestral ruby"
   },
   {
    "id": "mcu:Rogue",

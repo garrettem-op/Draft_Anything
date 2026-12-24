@@ -926,11 +926,11 @@
   "totals": {
     "characters": 1456,
     "forms": 317,
-    "abilityGranted": 2115,
-    "abilityMissing": 15357,
-    "traitGranted": 948,
+    "abilityGranted": 2193,
+    "abilityMissing": 15279,
+    "traitGranted": 957,
     "traitRejected": 167,
-    "traitUnreviewed": 4709,
+    "traitUnreviewed": 4700,
     "formTagsPending": 5072
   },
   "byPool": {
@@ -6557,7 +6557,9 @@
         "abilities": {
           "granted": [
             "flight",
-            "tech"
+            "tech",
+            "stealth",
+            "healing"
           ],
           "notGranted": [
             "magic",
@@ -6566,9 +6568,7 @@
             "fire",
             "ice",
             "electric",
-            "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -6633,16 +6633,16 @@
         "abilities": {
           "granted": [
             "flight",
-            "tech"
+            "psychic",
+            "tech",
+            "stealth"
           ],
           "notGranted": [
             "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -6662,7 +6662,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp",
+            "reason": "Hope van Dyne is an ordinary human; her powers come from the suit."
           }
         }
       },
@@ -6784,19 +6786,19 @@
       "Winter Soldier": {
         "abilities": {
           "granted": [
+            "flight",
+            "aquatic",
+            "electric",
             "tech",
-            "stealth"
+            "stealth",
+            "healing"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
-            "aquatic",
             "fire",
             "ice",
-            "electric",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -6820,16 +6822,16 @@
         "abilities": {
           "granted": [
             "flight",
-            "tech"
+            "aquatic",
+            "electric",
+            "tech",
+            "stealth"
           ],
           "notGranted": [
             "magic",
             "psychic",
-            "aquatic",
             "fire",
             "ice",
-            "electric",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -6847,7 +6849,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/MCUWarMachine",
+            "reason": "James Rhodes has no superpowers; he is a trained officer in a suit."
           }
         }
       },
@@ -6966,16 +6970,16 @@
         "abilities": {
           "granted": [
             "flight",
-            "tech"
+            "psychic",
+            "fire",
+            "electric",
+            "tech",
+            "stealth"
           ],
           "notGranted": [
             "magic",
-            "psychic",
             "aquatic",
-            "fire",
             "ice",
-            "electric",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -7242,7 +7246,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://www.sideshow.com/collectibles/marvel-yondu-hot-toys-903168",
+            "reason": "He wears a long burgundy red leather Ravager coat in the films."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -7328,7 +7334,9 @@
       },
       "Taserface": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "tech"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -7337,7 +7345,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -7704,19 +7711,19 @@
       "Valkyrie": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "magic",
+            "electric",
+            "tech",
+            "teleport",
+            "healing"
           ],
           "notGranted": [
-            "magic",
             "psychic",
             "aquatic",
             "fire",
             "ice",
-            "electric",
-            "tech",
             "stealth",
-            "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -7989,19 +7996,19 @@
       "Zeus": {
         "abilities": {
           "granted": [
-            "electric"
-          ],
-          "notGranted": [
             "flight",
             "magic",
+            "electric",
+            "stealth",
+            "teleport",
+            "healing"
+          ],
+          "notGranted": [
             "psychic",
             "aquatic",
             "fire",
             "ice",
             "tech",
-            "stealth",
-            "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -8059,20 +8066,20 @@
       "Thanos": {
         "abilities": {
           "granted": [
-            "teleport"
-          ],
-          "notGranted": [
             "flight",
             "magic",
             "psychic",
+            "tech",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "notGranted": [
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
-            "stealth",
-            "healing",
-            "giants"
+            "stealth"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -8094,19 +8101,19 @@
       "Ultron": {
         "abilities": {
           "granted": [
-            "tech"
+            "flight",
+            "psychic",
+            "tech",
+            "healing"
           ],
           "notGranted": [
-            "flight",
             "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -8166,7 +8173,9 @@
       "Vulture": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "tech",
+            "stealth"
           ],
           "notGranted": [
             "magic",
@@ -8175,8 +8184,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -8194,7 +8201,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://marvelcinematicuniverse.fandom.com/wiki/Vulture",
+            "reason": "Adrian Toomes has no superpowers of his own; the suit does the work."
           }
         }
       },
@@ -8523,7 +8532,8 @@
         "abilities": {
           "granted": [
             "electric",
-            "tech"
+            "tech",
+            "stealth"
           ],
           "notGranted": [
             "flight",
@@ -8532,7 +8542,6 @@
             "aquatic",
             "fire",
             "ice",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -8550,7 +8559,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Whiplash_(Marvel_Comics)",
+            "reason": "Ivan Vanko is an ordinary human, a strong man and a brilliant physicist."
           }
         }
       },
@@ -8593,19 +8604,20 @@
       },
       "The Collector": {
         "abilities": {
-          "granted": [],
-          "notGranted": [
+          "granted": [
             "flight",
             "magic",
             "psychic",
+            "tech",
+            "stealth",
+            "healing"
+          ],
+          "notGranted": [
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
-            "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -8699,7 +8711,8 @@
         "abilities": {
           "granted": [
             "magic",
-            "teleport"
+            "teleport",
+            "giants"
           ],
           "notGranted": [
             "flight",
@@ -8710,8 +8723,7 @@
             "electric",
             "tech",
             "stealth",
-            "healing",
-            "giants"
+            "healing"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -8733,12 +8745,12 @@
       "The Ancient One": {
         "abilities": {
           "granted": [
+            "flight",
             "magic",
+            "psychic",
             "teleport"
           ],
           "notGranted": [
-            "flight",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
@@ -8752,7 +8764,9 @@
         },
         "traits": {
           "women": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://marvelcinematicuniverse.fandom.com/wiki/Ancient_One",
+            "reason": "The Ancient One of the films is a woman, played by Tilda Swinton."
           },
           "red": {
             "decision": "needs-individual-review"
@@ -8840,10 +8854,10 @@
       "Xu Wenwu": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "magic"
           ],
           "notGranted": [
-            "magic",
             "psychic",
             "aquatic",
             "fire",
@@ -9026,17 +9040,17 @@
       "Yelena Belova": {
         "abilities": {
           "granted": [
+            "flight",
+            "electric",
+            "tech",
             "stealth"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
             "fire",
             "ice",
-            "electric",
-            "tech",
             "teleport",
             "healing",
             "giants"
@@ -9101,7 +9115,10 @@
       },
       "Taskmaster": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "tech",
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -9110,8 +9127,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -9173,18 +9188,18 @@
       "Zemo": {
         "abilities": {
           "granted": [
-            "stealth"
+            "psychic",
+            "tech",
+            "stealth",
+            "teleport"
           ],
           "notGranted": [
             "flight",
             "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
-            "teleport",
             "healing",
             "giants"
           ],
@@ -9705,19 +9720,20 @@
       },
       "Thena": {
         "abilities": {
-          "granted": [],
-          "notGranted": [
+          "granted": [
             "flight",
+            "ice",
+            "stealth",
+            "teleport",
+            "healing"
+          ],
+          "notGranted": [
             "magic",
             "psychic",
             "aquatic",
             "fire",
-            "ice",
             "electric",
             "tech",
-            "stealth",
-            "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -10327,19 +10343,20 @@
       },
       "The Punisher": {
         "abilities": {
-          "granted": [],
-          "notGranted": [
+          "granted": [
             "flight",
             "magic",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing"
+          ],
+          "notGranted": [
             "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
-            "stealth",
-            "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -10403,6 +10420,7 @@
       "Wolverine": {
         "abilities": {
           "granted": [
+            "stealth",
             "healing"
           ],
           "notGranted": [
@@ -10414,7 +10432,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "giants"
           ],
@@ -10639,7 +10656,9 @@
         },
         "traits": {
           "women": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Valentina_Allegra_de_Fontaine",
+            "reason": "Valentina Allegra de Fontaine is a woman, played by Julia Louis-Dreyfus."
           },
           "red": {
             "decision": "needs-individual-review"
@@ -10648,7 +10667,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Valentina_Allegra_de_Fontaine",
+            "reason": "She is an ordinary human whose strength is influence, planning and training."
           }
         }
       },
@@ -10871,19 +10892,19 @@
       "The Thing": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "magic",
+            "tech",
+            "healing"
           ],
           "notGranted": [
-            "magic",
             "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -11086,17 +11107,18 @@
       },
       "Stick": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "psychic",
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -11121,13 +11143,13 @@
       "The Watcher": {
         "abilities": {
           "granted": [
+            "flight",
             "magic",
             "psychic",
             "stealth",
             "teleport"
           ],
           "notGranted": [
-            "flight",
             "aquatic",
             "fire",
             "ice",
@@ -11579,17 +11601,17 @@
         "abilities": {
           "granted": [
             "flight",
+            "magic",
+            "aquatic",
             "ice",
-            "electric"
+            "electric",
+            "stealth",
+            "teleport"
           ],
           "notGranted": [
-            "magic",
             "psychic",
-            "aquatic",
             "fire",
             "tech",
-            "stealth",
-            "teleport",
             "healing",
             "giants"
           ],
@@ -11597,7 +11619,9 @@
         },
         "traits": {
           "women": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Storm_(Marvel_Comics)",
+            "reason": "Ororo Munroe is a woman and one of the leaders of the X-Men."
           },
           "red": {
             "decision": "needs-individual-review"

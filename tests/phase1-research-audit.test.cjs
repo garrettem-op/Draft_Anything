@@ -37,7 +37,9 @@ test('specific ability evidence and researched negative disputes are distinct fr
  assert.equal(base('mcu','Doctor Strange','magic').decision,'yes');
  assert.equal(base('mcu','Hawkeye','stealth').decision,'no');
  assert.equal(base('pokemon','Snorlax','giants').decision,'no');
- assert.equal(base('mcu','The Watcher','flight').decision,'needs-review');
+ // The Watcher was this example until his flight was sourced on 2026-12-24; Silver Surfer is held for review.
+ assert.equal(base('mcu','Silver Surfer','aquatic').decision,'needs-review');
+ assert.equal(base('mcu','The Watcher','flight').decision,'yes');
  assert.equal(base('games','Blinky','red').decision,'yes');
  assert.equal(base('mcu','Cosmo the Spacedog','women').decision,'yes');
  assert.equal(base('harrypotter','Hedwig','women').decision,'yes');
@@ -150,7 +152,8 @@ test('Star Wars source-linked #82 batch documents individual visual, age and syn
  // 13714 -> 12894 on 2026-12-24: hourly campaign check, Marvel, first 43 characters and 21 forms.
  // 12894 -> 12077 on 2026-12-24: hourly campaign check, Marvel, 43 more characters and 20 forms.
  // 12077 -> 11382 on 2026-12-24: hourly campaign check, Marvel, 39 characters and 15 forms (Mole Man to Sprite).
- assert.equal(load().summary.needsReview,11382);
+ // 11382 -> 10880 on 2026-12-24: hourly campaign check, Marvel, 28 characters and 11 forms (Star-Lord to Zeus).
+ assert.equal(load().summary.needsReview,10880);
 });
 
 test('issue #646: Supergirl teenage classification is source-linked',()=>{

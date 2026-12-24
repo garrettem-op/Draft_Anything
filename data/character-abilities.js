@@ -12596,9 +12596,958 @@ const CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3 = {
     }
   ]
 };
+/* Hourly campaign check, Marvel, 28 characters and 11 forms (Star-Lord to Zeus) (2026-12-24): sourced grants the review found missing. */
+const CHARACTER_ABILITY_RECORDS_VERIFY_MCU_4 = {
+  "mcu:Star-Lord": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "In the comics he shares a psychic link with Ship, his living spacecraft.",
+      "source": "https://en.wikipedia.org/wiki/Star-Lord",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "limitation": "Only with his spacecraft, Ship",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-weapon"
+      ],
+      "kind": "fire-weapon",
+      "feat": "In the comics his Element Gun shoots any of the four elements, and one of them is fire.",
+      "source": "https://en.wikipedia.org/wiki/Star-Lord",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "limitation": "Through the Element Gun",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-weapon"
+      ],
+      "kind": "electric-weapon",
+      "feat": "The comics Element Gun can also be set to fire lightning at a target.",
+      "source": "https://comicvine.gamespot.com/element-gun/4055-57725/",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "limitation": "Through the Element Gun",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "The Ravagers raised him as a thief, and he sneaks up on a guard during the escape from the Kyln.",
+      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Star-Lord",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "mcu:Stick": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "He can speak with other people directly, mind to mind, by telepathy.",
+      "source": "https://marvel.fandom.com/wiki/Stick_(Earth-616)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He moves so silently that not even Daredevil's hearing and radar sense can detect him.",
+      "source": "https://marvel.fandom.com/wiki/Stick_(Earth-616)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "mcu:Storm": [
+    {
+      "tag": "magic",
+      "tags": [
+        "magic-item"
+      ],
+      "kind": "magic-item",
+      "feat": "She has wielded Stormcaster, an enchanted hammer made for her in Asgard.",
+      "source": "https://en.wikipedia.org/wiki/Storm_(Marvel_Comics)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "limitation": "While she holds Stormcaster",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "aquatic",
+      "tags": [
+        "water-breathing",
+        "water-control"
+      ],
+      "kind": "water-breathing",
+      "feat": "She controls ocean currents and can draw oxygen out of water to breathe under it.",
+      "source": "https://en.wikipedia.org/wiki/Storm_(Marvel_Comics)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "She grew up as a master pickpocket in Cairo and still carries lock-picks as an expert thief.",
+      "source": "https://en.wikipedia.org/wiki/Storm_(Marvel_Comics)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "dimensional-transport"
+      ],
+      "kind": "dimensional-transport",
+      "feat": "With her ancestral ruby and her own lightning she can travel between dimensions.",
+      "source": "https://en.wikipedia.org/wiki/Storm_(Marvel_Comics)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "limitation": "Needs the ancestral ruby",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "mcu:Taserface": [
+    {
+      "tag": "tech",
+      "tags": [
+        "cyborg"
+      ],
+      "kind": "cyborg",
+      "feat": "In the comics he is rebuilt as a cyborg with an array of weapons and becomes Overkill.",
+      "source": "https://en.wikipedia.org/wiki/Taserface",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "limitation": "After his comics rebuild as Overkill",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "mcu:Taskmaster": [
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "Taskmaster carries trick arrows, wrist web-shooters and a hidden hologram projector.",
+      "source": "https://en.wikipedia.org/wiki/Taskmaster_(character)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "In the comics Taskmaster works as a double agent inside A.I.M.'s High Council and hides behind hologram disguises.",
+      "source": "https://en.wikipedia.org/wiki/Taskmaster_(character)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "mcu:Thanos": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "In the comics he flies or levitates under his own power and rides a flying throne.",
+      "source": "https://marvel.fandom.com/wiki/Thanos_(Earth-616)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "magic",
+      "tags": [
+        "spellcaster"
+      ],
+      "kind": "spellcaster",
+      "feat": "He raised his powers through a combination of mysticism and cybernetics and is skilled in magic.",
+      "source": "https://en.wikipedia.org/wiki/Thanos",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy",
+        "telekinesis"
+      ],
+      "kind": "telepathy",
+      "feat": "In the comics he has both telepathy and telekinesis among his many powers.",
+      "source": "https://en.wikipedia.org/wiki/Thanos",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "inventor"
+      ],
+      "kind": "inventor",
+      "feat": "He invents technology far beyond Earth's, including a chair with force fields and time travel.",
+      "source": "https://en.wikipedia.org/wiki/Thanos",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "heals-others"
+      ],
+      "kind": "heals-others",
+      "feat": "He can use his mastery of matter to heal people with crippling injuries.",
+      "source": "https://marvel.fandom.com/wiki/Thanos_(Earth-616)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "He stands eight feet three inches tall in the films, taller than in the comics.",
+      "source": "https://en.wikipedia.org/wiki/Thanos_(Marvel_Cinematic_Universe)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "limitation": "Film version",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "mcu:The Ancient One": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "In the comics the Ancient One can levitate among many other magical feats.",
+      "source": "https://en.wikipedia.org/wiki/Ancient_One",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "limitation": "By magical levitation",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy",
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "In the comics the Ancient One can project thoughts and take possession of other minds.",
+      "source": "https://www.marvel.com/characters/ancient-one",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "mcu:The Collector": [
+    {
+      "tag": "flight",
+      "tags": [
+        "powered-flight"
+      ],
+      "kind": "powered-flight",
+      "feat": "He owns armor with jets, a flying cape and Persian flying carpets that let him fly.",
+      "source": "https://en.wikipedia.org/wiki/Collector_(character)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "magic",
+      "tags": [
+        "magic-item"
+      ],
+      "kind": "magic-item",
+      "feat": "His collection includes a magic lamp with a djinn, mystic crystal balls and a flying carpet.",
+      "source": "https://en.wikipedia.org/wiki/Collector_(character)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "He can make limited telepathic contact with the other Elders of the Universe.",
+      "source": "https://en.wikipedia.org/wiki/Collector_(character)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "limitation": "Limited, with other Elders",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "He knows the advanced science of many alien worlds and uses their machines and weapons.",
+      "source": "https://en.wikipedia.org/wiki/Collector_(character)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He has limited shape-changing powers and has gone about disguised as another man.",
+      "source": "https://en.wikipedia.org/wiki/Collector_(character)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "His will to live is so strong that he can regrow any lost part of his body.",
+      "source": "https://marvel.fandom.com/wiki/Taneleer_Tivan_(Earth-616)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "mcu:The Punisher": [
+    {
+      "tag": "flight",
+      "tags": [
+        "pilot",
+        "powered-flight"
+      ],
+      "kind": "pilot",
+      "feat": "He is an expert helicopter pilot and also flies in the War Machine armor.",
+      "source": "https://marvel.fandom.com/wiki/Francis_Castle_(Earth-616)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "magic",
+      "tags": [
+        "innate-magic"
+      ],
+      "kind": "innate-magic",
+      "feat": "For a time he has supernatural powers as the Fist of the Beast, leader of the Hand.",
+      "source": "https://marvel.fandom.com/wiki/Francis_Castle_(Earth-616)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "limitation": "Only as the Fist of the Beast",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "powered-armor"
+      ],
+      "kind": "powered-armor",
+      "feat": "In the comics he takes the War Machine armor and fights crime in it.",
+      "source": "https://en.wikipedia.org/wiki/Punisher",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "limitation": "While he has the War Machine armor",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He is a trained scout and sniper who specializes in camouflage and slipping into guarded territory.",
+      "source": "https://en.wikipedia.org/wiki/Punisher",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "magical-teleport"
+      ],
+      "kind": "magical-teleport",
+      "feat": "He teleports to safety with the last of the power that he took from the Beast.",
+      "source": "https://marvel.fandom.com/wiki/Francis_Castle_(Earth-616)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "limitation": "Only with the Beast's power",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "While he is the Fist of the Beast, the Beast's power enables him to heal.",
+      "source": "https://marvel.fandom.com/wiki/Francis_Castle_(Earth-616)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "limitation": "Only as the Fist of the Beast",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "mcu:The Thing": [
+    {
+      "tag": "magic",
+      "tags": [
+        "magic-item"
+      ],
+      "kind": "magic-item",
+      "feat": "He lifts one of the Serpent's enchanted hammers and becomes Angrir, Breaker of Souls.",
+      "source": "https://en.wikipedia.org/wiki/Thing_(comics)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "limitation": "Only as Angrir",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "powered-armor"
+      ],
+      "kind": "powered-armor",
+      "feat": "When he lost his powers he wore a powered suit of armor in the Thing's shape, built by Reed Richards.",
+      "source": "https://en.wikipedia.org/wiki/Thing_(comics)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "limitation": "During the time he was human again",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "His rocky body recovers from injuries at a faster rate than a human body.",
+      "source": "https://marvel.fandom.com/wiki/Benjamin_Grimm_(Earth-616)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "limitation": "Cannot regrow limbs or organs",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "mcu:The Wasp": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "With an electronic communication device she controls insects, above all ants.",
+      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Wasp",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "limitation": "Through the EMP Communication Device",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "She shrinks and flies unseen through a school to recover the old suit.",
+      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Wasp",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "mcu:The Watcher": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flight is one of the psionic abilities that he has trained as a Watcher.",
+      "source": "https://en.wikipedia.org/wiki/Uatu",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "mcu:Thena": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "In the comics she levitates herself and flies at superhuman speed.",
+      "source": "https://en.wikipedia.org/wiki/Thena",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "ice",
+      "tags": [
+        "ice-weapon"
+      ],
+      "kind": "ice-weapon",
+      "feat": "In the comics she carries a bow whose arrows release cold energy.",
+      "source": "https://en.wikipedia.org/wiki/Thena",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "In the comics she casts illusions that hide her true appearance from ordinary people.",
+      "source": "https://en.wikipedia.org/wiki/Thena",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport",
+        "teleports-others"
+      ],
+      "kind": "self-teleport",
+      "feat": "In the comics she can teleport herself and take other people along.",
+      "source": "https://en.wikipedia.org/wiki/Thena",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Her Eternal body rapidly regenerates damaged tissue after an injury.",
+      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Thena",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "mcu:Ultron": [
+    {
+      "tag": "flight",
+      "tags": [
+        "powered-flight"
+      ],
+      "kind": "powered-flight",
+      "feat": "Ultron's robot bodies fly under their own power, in the comics and in Age of Ultron.",
+      "source": "https://en.wikipedia.org/wiki/Ultron",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "Ultron's encephalo-ray can mesmerize victims and put their minds under his control.",
+      "source": "https://en.wikipedia.org/wiki/Ultron",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "limitation": "Through the encephalo-ray",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Ultron has a capacity for self-repair and mends its own body after damage.",
+      "source": "https://en.wikipedia.org/wiki/Ultron",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "limitation": "Self-repair",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "mcu:Valkyrie": [
+    {
+      "tag": "magic",
+      "tags": [
+        "magic-item"
+      ],
+      "kind": "magic-item",
+      "feat": "She steals the magical thunderbolt of Zeus and takes it into battle.",
+      "source": "https://en.wikipedia.org/wiki/Thor:_Love_and_Thunder",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "limitation": "While she has the thunderbolt",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-weapon"
+      ],
+      "kind": "electric-weapon",
+      "feat": "She brings down Thor with an Obedience Disk that electrocutes him by remote control.",
+      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Valkyrie",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "Her gauntlets let her fire the guns of her starship by remote control.",
+      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Valkyrie",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "dimensional-transport"
+      ],
+      "kind": "dimensional-transport",
+      "feat": "In the comics she can carry herself and the dying to the realm of the dead by willing it.",
+      "source": "https://en.wikipedia.org/wiki/Valkyrie_(Marvel_Comics)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "limitation": "Only to and from the realm of the dead",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Like other Asgardians she can be hurt, but she heals from her wounds very fast.",
+      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Valkyrie",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "mcu:Vision": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "invisibility",
+        "infiltration"
+      ],
+      "kind": "invisibility",
+      "feat": "He can become invisible at will and wears holographic disguises among people.",
+      "source": "https://en.wikipedia.org/wiki/Vision_(Marvel_Comics)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "His synthetic body regenerates from the damage that he takes in battle.",
+      "source": "https://en.wikipedia.org/wiki/Vision_(Marvel_Comics)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "mcu:Vulture": [
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets",
+        "inventor"
+      ],
+      "kind": "gadgets",
+      "feat": "He invented his electromagnetic flying harness and wears a winged exo-suit in the film.",
+      "source": "https://en.wikipedia.org/wiki/Vulture_(Marvel_Comics)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He robs moving trucks unnoticed and stays off the Avengers' radar for years.",
+      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Vulture",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "mcu:War Machine": [
+    {
+      "tag": "aquatic",
+      "tags": [
+        "water-breathing"
+      ],
+      "kind": "water-breathing",
+      "feat": "His armor seals completely and carries its own air for work under water.",
+      "source": "https://marvel.fandom.com/wiki/James_Rhodes_(Earth-616)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "limitation": "Inside the sealed armor",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-weapon"
+      ],
+      "kind": "electric-weapon",
+      "feat": "He takes on Captain America with a stun baton in Captain America: Civil War.",
+      "source": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/MCUWarMachine",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "invisibility"
+      ],
+      "kind": "invisibility",
+      "feat": "In the comics a rebuilt War Machine armor can turn invisible.",
+      "source": "https://marvel.fandom.com/wiki/James_Rhodes_(Earth-616)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "limitation": "In the upgraded comics armor",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "mcu:Whiplash": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He gets onto the Monaco race track disguised as a track worker.",
+      "source": "https://ironman.fandom.com/wiki/Ivan_Vanko_(film)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "mcu:Winter Soldier": [
+    {
+      "tag": "flight",
+      "tags": [
+        "pilot"
+      ],
+      "kind": "pilot",
+      "feat": "He flies a Quinjet himself during the battle over Washington.",
+      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Winter_Soldier",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "aquatic",
+      "tags": [
+        "swimmer"
+      ],
+      "kind": "swimmer",
+      "feat": "He dives into the river to save Steve Rogers and can hold his breath for a long time.",
+      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Winter_Soldier",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-weapon"
+      ],
+      "kind": "electric-weapon",
+      "feat": "In the comics his arm fires bolts of electrical energy from the palm.",
+      "source": "https://marvel.fandom.com/wiki/James_Barnes_(Earth-616)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Small wounds such as cuts, bruises and burns heal on him within a few hours.",
+      "source": "https://marvel.fandom.com/wiki/James_Barnes_(Earth-616)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "mcu:Wolverine": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He was a spy and black ops agent and infiltrates an old Weapon X warehouse.",
+      "source": "https://en.wikipedia.org/wiki/Wolverine_(character)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "mcu:Wong": [
+    {
+      "tag": "giants",
+      "tags": [
+        "size-change"
+      ],
+      "kind": "size-change",
+      "feat": "In the comics one of his listed magical abilities is growing to giant size.",
+      "source": "https://marvel.fandom.com/wiki/Wong_(Earth-616)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "limitation": "Comics",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "mcu:Xu Wenwu": [
+    {
+      "tag": "magic",
+      "tags": [
+        "magic-item"
+      ],
+      "kind": "magic-item",
+      "feat": "He commands the field of magic energy that the Ten Rings give off.",
+      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Xu_Wenwu",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "mcu:Yelena Belova": [
+    {
+      "tag": "flight",
+      "tags": [
+        "pilot",
+        "powered-flight"
+      ],
+      "kind": "pilot",
+      "feat": "She pilots a helicopter by herself, and in the comics she flies with mechanical wings.",
+      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Yelena_Belova",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-weapon"
+      ],
+      "kind": "electric-weapon",
+      "feat": "Her Widow's Bite is a wrist weapon that stuns people with an electric shock.",
+      "source": "https://marvelcodex.com/yelena_belova",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "She uses wrist gauntlets with energy bolts, grappling lines and mechanical wings.",
+      "source": "https://marvel.fandom.com/wiki/Yelena_Belova_(Earth-616)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "mcu:Zemo": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "In the comics he makes use of mind-control devices along with his other weapons.",
+      "source": "https://marvel.fandom.com/wiki/Helmut_Zemo_(Earth-616)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "limitation": "With his devices",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "inventor",
+        "gadgets"
+      ],
+      "kind": "inventor",
+      "feat": "In the comics he is an inventor who uses energy weapons and other devices.",
+      "source": "https://marvel.fandom.com/wiki/Helmut_Zemo_(Earth-616)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "In the comics he owns a teleportation device and uses it to get away.",
+      "source": "https://marvel.fandom.com/wiki/Helmut_Zemo_(Earth-616)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "limitation": "With his device",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "mcu:Zeus": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "He is shown levitating and flying during the Chaos War story in the comics.",
+      "source": "https://marvel.fandom.com/wiki/Zeus_Panhellenios_(Earth-616)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "magic",
+      "tags": [
+        "innate-magic"
+      ],
+      "kind": "innate-magic",
+      "feat": "He has vast magical powers of his own as the ruler of the gods of Olympus.",
+      "source": "https://marvel.fandom.com/wiki/Zeus_Panhellenios_(Earth-616)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He takes the shape of other people, once posing as a woman's own husband.",
+      "source": "https://marvel.fandom.com/wiki/Zeus_Panhellenios_(Earth-616)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "dimensional-transport",
+        "portals"
+      ],
+      "kind": "dimensional-transport",
+      "feat": "He opens gateways between dimensions and steps through them.",
+      "source": "https://marvel.fandom.com/wiki/Zeus_Panhellenios_(Earth-616)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "He heals his own wounds with superhuman speed and efficiency in the comics.",
+      "source": "https://marvel.fandom.com/wiki/Zeus_Panhellenios_(Earth-616)",
+      "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ]
+};
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS, CHARACTER_ABILITY_RECORDS_EDITING_HUB, CHARACTER_ABILITY_RECORDS_VERIFY_DC_1, CHARACTER_ABILITY_RECORDS_VERIFY_DC_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_1, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS, CHARACTER_ABILITY_RECORDS_EDITING_HUB, CHARACTER_ABILITY_RECORDS_VERIFY_DC_1, CHARACTER_ABILITY_RECORDS_VERIFY_DC_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_1, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_4]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -12881,18 +13830,18 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Black Panther": ["flight", "pilot", "tech", "powered-armor", "stealth", "infiltration", "teleport", "self-teleport", "healing", "self-regeneration"],
     "Captain Marvel": ["flight", "natural-flight", "teleport", "self-teleport", "healing", "self-regeneration"],
     "Scarlet Witch": ["flight", "natural-flight", "magic", "spellcaster", "psychic", "telekinesis", "mind-control", "teleport", "self-teleport", "healing", "heals-others"],
-    "Vision": ["flight", "natural-flight", "tech", "robot-or-ai"],
+    "Vision": ["flight", "natural-flight", "tech", "robot-or-ai", "stealth", "invisibility", "infiltration", "healing", "self-regeneration"],
     "Ant-Man": ["flight", "mount", "psychic", "telepathy", "electric", "electric-weapon", "tech", "powered-armor", "gadgets", "stealth", "infiltration", "giants", "size-change"],
-    "The Wasp": ["flight", "powered-flight", "tech", "powered-armor", "gadgets", "inventor"],
+    "The Wasp": ["flight", "powered-flight", "psychic", "telepathy", "tech", "powered-armor", "gadgets", "inventor", "stealth", "infiltration"],
     "Janet van Dyne": ["flight", "powered-flight", "psychic", "telepathy", "electric", "electric-weapon", "tech", "powered-armor", "inventor", "healing", "heals-others", "giants", "size-change"],
     "Hank Pym": ["flight", "powered-flight", "psychic", "telepathy", "tech", "inventor", "stealth", "infiltration", "giants", "giant-sized"],
     "Falcon": ["flight", "powered-flight", "psychic", "telepathy", "tech", "gadgets"],
-    "Winter Soldier": ["tech", "cyborg", "stealth", "infiltration"],
-    "War Machine": ["flight", "powered-flight", "tech", "powered-armor"],
+    "Winter Soldier": ["flight", "pilot", "aquatic", "swimmer", "electric", "electric-weapon", "tech", "cyborg", "stealth", "infiltration", "healing", "self-regeneration"],
+    "War Machine": ["flight", "powered-flight", "aquatic", "water-breathing", "electric", "electric-weapon", "tech", "powered-armor", "stealth", "invisibility"],
     "Pepper Potts": ["flight", "powered-flight", "tech", "powered-armor", "healing", "self-regeneration"],
     "Howard Stark": ["flight", "pilot", "tech", "inventor"],
     "Happy Hogan": ["tech", "powered-armor"],
-    "Star-Lord": ["flight", "powered-flight", "pilot", "tech", "gadgets"],
+    "Star-Lord": ["flight", "powered-flight", "pilot", "psychic", "telepathy", "fire", "fire-weapon", "electric", "electric-weapon", "tech", "gadgets", "stealth", "infiltration"],
     "Gamora": ["tech", "cyborg", "healing", "self-regeneration"],
     "Drax": ["flight", "natural-flight", "psychic", "telepathy", "healing", "self-regeneration"],
     "Rocket": ["flight", "pilot", "electric", "electric-weapon", "tech", "gadgets", "inventor"],
@@ -12902,7 +13851,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Yondu": ["flight", "powered-flight", "pilot", "tech", "cyborg", "gadgets"],
     "Cosmo the Spacedog": ["psychic", "telepathy", "telekinesis"],
     "Adam Warlock": ["flight", "natural-flight", "magic", "spellcaster", "healing", "self-regeneration"],
-    "Taserface": [],
+    "Taserface": ["tech", "cyborg"],
     "Okoye": ["flight", "powered-flight", "pilot", "electric", "electric-weapon", "tech", "powered-armor", "stealth", "infiltration"],
     "Ayo": ["tech", "powered-armor"],
     "Shuri": ["flight", "natural-flight", "magic", "innate-magic", "tech", "inventor"],
@@ -12912,7 +13861,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Namor": ["flight", "natural-flight", "magic", "magic-item", "psychic", "telepathy", "aquatic", "water-breathing", "swimmer", "electric", "electric-control"],
     "Attuma": ["aquatic", "water-breathing", "swimmer"],
     "Ironheart": ["flight", "powered-flight", "magic", "magic-item", "tech", "powered-armor", "inventor"],
-    "Valkyrie": ["flight", "pilot", "mount"],
+    "Valkyrie": ["flight", "pilot", "mount", "magic", "magic-item", "electric", "electric-weapon", "tech", "gadgets", "teleport", "dimensional-transport", "healing", "self-regeneration"],
     "Loki": ["flight", "natural-flight", "magic", "spellcaster", "psychic", "mind-control", "ice", "ice-weapon", "stealth", "infiltration", "teleport", "self-teleport"],
     "Odin": ["flight", "mount", "magic", "spellcaster", "psychic", "telepathy", "mind-control", "electric", "electric-control", "teleport", "portals", "teleports-others", "healing", "self-regeneration"],
     "Hela": ["flight", "natural-flight", "magic", "innate-magic", "teleport", "self-teleport", "healing", "self-regeneration"],
@@ -12920,12 +13869,12 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Sif": ["magic", "magic-item", "teleport", "self-teleport", "teleports-others"],
     "Korg": [],
     "Hercules": ["flight", "mount", "magic", "innate-magic", "healing", "self-regeneration"],
-    "Zeus": ["electric", "electric-control"],
+    "Zeus": ["flight", "natural-flight", "magic", "innate-magic", "electric", "electric-control", "stealth", "infiltration", "teleport", "portals", "dimensional-transport", "healing", "self-regeneration"],
     "Gorr the God Butcher": ["flight", "natural-flight", "magic", "magic-item", "teleport", "self-teleport"],
-    "Thanos": ["teleport", "portals"],
-    "Ultron": ["tech", "robot-or-ai"],
+    "Thanos": ["flight", "natural-flight", "magic", "spellcaster", "psychic", "telepathy", "telekinesis", "tech", "inventor", "teleport", "portals", "healing", "heals-others", "giants", "giant-sized"],
+    "Ultron": ["flight", "powered-flight", "psychic", "mind-control", "tech", "robot-or-ai", "healing", "self-regeneration"],
     "Red Skull": ["flight", "pilot", "psychic", "telepathy", "tech", "gadgets", "stealth", "infiltration", "healing", "self-regeneration"],
-    "Vulture": ["flight", "powered-flight"],
+    "Vulture": ["flight", "powered-flight", "tech", "gadgets", "inventor", "stealth", "infiltration"],
     "Mysterio": ["magic", "innate-magic", "electric", "electric-weapon", "tech", "gadgets", "stealth", "infiltration", "teleport", "self-teleport"],
     "Green Goblin": ["flight", "powered-flight", "fire", "fire-weapon", "electric", "electric-weapon", "tech", "gadgets", "healing", "self-regeneration"],
     "Doc Ock": ["tech", "cyborg", "stealth", "infiltration"],
@@ -12935,25 +13884,25 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Ego": ["flight", "natural-flight", "psychic", "telekinesis", "mind-control", "healing", "self-regeneration", "giants", "giant-sized", "size-change"],
     "Ronan the Accuser": ["flight", "powered-flight", "ice", "ice-weapon", "tech", "gadgets", "stealth", "invisibility", "teleport", "self-teleport"],
     "Abomination": ["aquatic", "water-breathing", "healing", "self-regeneration", "giants", "giant-sized"],
-    "Whiplash": ["electric", "electric-weapon", "tech", "gadgets", "inventor"],
+    "Whiplash": ["electric", "electric-weapon", "tech", "gadgets", "inventor", "stealth", "infiltration"],
     "Obadiah Stane": ["flight", "powered-flight", "tech", "powered-armor", "inventor"],
-    "The Collector": [],
+    "The Collector": ["flight", "powered-flight", "magic", "magic-item", "psychic", "telepathy", "tech", "gadgets", "stealth", "infiltration", "healing", "self-regeneration"],
     "Grandmaster": ["flight", "natural-flight", "tech", "gadgets", "teleport", "self-teleport", "healing", "self-regeneration", "heals-others"],
     "Kaecilius": ["magic", "spellcaster", "teleport", "portals"],
-    "Wong": ["magic", "spellcaster", "teleport", "portals"],
-    "The Ancient One": ["magic", "spellcaster", "teleport", "portals"],
+    "Wong": ["magic", "spellcaster", "teleport", "portals", "giants", "size-change"],
+    "The Ancient One": ["flight", "natural-flight", "magic", "spellcaster", "psychic", "telepathy", "mind-control", "teleport", "portals"],
     "Mordo": ["magic", "spellcaster", "psychic", "mind-control", "stealth", "invisibility", "infiltration", "teleport", "portals"],
     "Shang-Chi": ["flight", "powered-flight", "magic", "magic-item", "psychic", "telepathy", "tech", "gadgets", "giants", "size-change"],
-    "Xu Wenwu": ["flight", "powered-flight"],
+    "Xu Wenwu": ["flight", "powered-flight", "magic", "magic-item"],
     "Katy": [],
     "Ms. Marvel": ["magic", "magic-item", "stealth", "infiltration", "teleport", "self-teleport", "healing", "self-regeneration"],
     "She-Hulk": ["flight", "pilot", "healing", "self-regeneration"],
     "Moon Knight": ["flight", "glide", "pilot", "magic", "magic-item", "tech", "gadgets", "stealth", "infiltration", "healing", "self-regeneration"],
-    "Yelena Belova": ["stealth", "infiltration"],
+    "Yelena Belova": ["flight", "powered-flight", "pilot", "electric", "electric-weapon", "tech", "gadgets", "stealth", "infiltration"],
     "Red Guardian": ["flight", "pilot", "tech", "gadgets", "stealth", "infiltration", "healing", "self-regeneration"],
-    "Taskmaster": [],
+    "Taskmaster": ["tech", "gadgets", "stealth", "infiltration"],
     "John Walker": ["tech", "gadgets"],
-    "Zemo": ["stealth", "infiltration"],
+    "Zemo": ["psychic", "mind-control", "tech", "gadgets", "inventor", "stealth", "infiltration", "teleport", "self-teleport"],
     "Sharon Carter": ["stealth", "infiltration"],
     "Agatha Harkness": ["flight", "natural-flight", "magic", "spellcaster", "psychic", "telepathy", "teleport", "self-teleport", "teleports-others"],
     "Nick Fury": ["flight", "pilot", "tech", "gadgets", "stealth", "infiltration"],
@@ -12967,7 +13916,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "MJ": [],
     "Aunt May": [],
     "Ikaris": ["flight", "natural-flight", "psychic", "telepathy", "teleport", "self-teleport", "healing", "self-regeneration"],
-    "Thena": [],
+    "Thena": ["flight", "natural-flight", "ice", "ice-weapon", "stealth", "infiltration", "teleport", "self-teleport", "teleports-others", "healing", "self-regeneration"],
     "Makkari": ["psychic", "telepathy"],
     "Gilgamesh": ["flight", "natural-flight", "healing", "self-regeneration"],
     "Ajak": ["flight", "natural-flight", "psychic", "telepathy", "teleport", "self-teleport", "healing", "heals-others"],
@@ -12984,9 +13933,9 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Jessica Jones": ["flight", "natural-flight", "healing", "self-regeneration"],
     "Luke Cage": ["healing", "self-regeneration"],
     "Iron Fist": ["magic", "innate-magic", "psychic", "telepathy", "healing", "self-regeneration", "heals-others"],
-    "The Punisher": [],
+    "The Punisher": ["flight", "powered-flight", "pilot", "magic", "innate-magic", "tech", "powered-armor", "stealth", "infiltration", "teleport", "magical-teleport", "healing", "self-regeneration"],
     "Deadpool": ["tech", "gadgets", "teleport", "self-teleport", "healing", "self-regeneration"],
-    "Wolverine": ["healing", "self-regeneration"],
+    "Wolverine": ["stealth", "infiltration", "healing", "self-regeneration"],
     "Professor X": ["psychic", "telepathy", "tech", "inventor", "stealth", "invisibility"],
     "Cassandra Nova": ["psychic", "telepathy", "telekinesis", "stealth", "infiltration", "teleport", "portals", "teleports-others", "dimensional-transport", "healing", "self-regeneration"],
     "Elektra": ["psychic", "telepathy", "mind-control", "stealth", "infiltration"],
@@ -12999,14 +13948,14 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Mister Fantastic": ["tech", "inventor"],
     "Invisible Woman": ["flight", "powered-flight", "psychic", "telekinesis", "stealth", "invisibility"],
     "Human Torch": ["flight", "natural-flight", "fire", "fire-control"],
-    "The Thing": ["flight", "pilot"],
+    "The Thing": ["flight", "pilot", "magic", "magic-item", "tech", "powered-armor", "healing", "self-regeneration"],
     "H.E.R.B.I.E.": ["flight", "powered-flight", "electric", "electric-weapon", "tech", "robot-or-ai"],
     "Silver Surfer": ["flight", "powered-flight"],
     "Galactus": ["psychic", "telepathy", "telekinesis", "tech", "inventor", "teleport", "teleports-others", "healing", "heals-others", "giants", "giant-sized"],
     "Mole Man": ["fire", "fire-weapon", "electric", "electric-weapon", "tech", "gadgets"],
     "Franklin Richards": ["healing", "heals-others"],
-    "Stick": [],
-    "The Watcher": ["magic", "innate-magic", "psychic", "telekinesis", "stealth", "infiltration", "teleport", "teleports-others"],
+    "Stick": ["psychic", "telepathy", "stealth", "infiltration"],
+    "The Watcher": ["flight", "natural-flight", "magic", "innate-magic", "psychic", "telekinesis", "stealth", "infiltration", "teleport", "teleports-others"],
     "Arishem the Judge": ["psychic", "telekinesis", "healing", "self-regeneration", "giants", "giant-sized"],
     "Tiamut the Dreaming Celestial": ["psychic", "telekinesis", "healing", "self-regeneration", "giants", "giant-sized"],
     "Eson the Searcher": ["psychic", "telekinesis", "healing", "self-regeneration", "giants", "giant-sized"],
@@ -13019,7 +13968,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Oneg the Prober": ["psychic", "telekinesis", "healing", "self-regeneration", "giants", "giant-sized"],
     "Tefral the Surveyor": ["psychic", "telekinesis", "healing", "self-regeneration", "giants", "giant-sized"],
     "Cyclops": ["flight", "pilot", "tech", "gadgets"],
-    "Storm": ["flight", "natural-flight", "ice", "ice-control", "electric", "electric-control"],
+    "Storm": ["flight", "natural-flight", "magic", "magic-item", "aquatic", "water-breathing", "water-control", "ice", "ice-control", "electric", "electric-control", "stealth", "infiltration", "teleport", "dimensional-transport"],
     "Rogue": ["flight", "natural-flight", "fire", "fire-control", "healing", "self-regeneration"],
     "Beast": ["flight", "pilot", "tech", "inventor"],
     "Nightcrawler": ["magic", "magic-item", "tech", "gadgets", "stealth", "infiltration", "teleport", "self-teleport", "teleports-others"],
@@ -14241,7 +15190,7 @@ const CHARACTER_ABILITY_SOURCE_TIERS = Object.freeze({
   // editorial: professionally edited press, film reference and academic publications
   'syfy.com':'editorial', 'comicbook.com':'editorial', 'thewrap.com':'editorial', 'themarysue.com':'editorial', 'tcm.com':'editorial',
   'nbclosangeles.com':'editorial', 'journals.le.ac.uk':'editorial',
-  'sideshow.com':'editorial',
+  'sideshow.com':'editorial', 'looper.com':'editorial',
   'catalog.afi.com':'editorial', 'imfdb.org':'editorial', 'cbr.com':'editorial', 'gamesradar.com':'editorial', 'filmsite.org':'editorial',
   // community: open-edit wikis, fan sites and guide aggregators
   'en.wikipedia.org':'community', 'tvtropes.org':'community', 'comicvine.gamespot.com':'community', 'comicvine.com':'community',
@@ -14252,7 +15201,7 @@ const CHARACTER_ABILITY_SOURCE_TIERS = Object.freeze({
   'starwars.archivum.wiki':'community', 'thewitcher3.wiki.fextralife.com':'community', 'masseffect2.wiki.fextralife.com':'community', 'masseffect3.wiki.fextralife.com':'community', 'zeldadungeon.net':'community', 'assassinscreedwiki.accesstheanimus.com':'community', 'giantbomb.com':'editorial', 'game8.co':'community',
   'gamerguides.com':'community', 'comicbasics.com':'community', 'fortressofsolitude.co.za':'community',
   'ranker.com':'community', 'autoassembly.org.uk':'community', 'dcuguide.com':'community', 'minecraft.wiki':'community',
-  'mightyavengers.net':'community', 'uncannyxmen.net':'community', 'comicbookrealm.com':'community',
+  'mightyavengers.net':'community', 'marvelcodex.com':'community', 'uncannyxmen.net':'community', 'comicbookrealm.com':'community',
   'harrypotterstats.com':'community', 'comics.org':'community', 'vengeanceunbound.blogspot.com':'community',
   'hp-lexicon.org':'community', 'fxguide.com':'editorial', 'khwiki.com':'community', 'bulbapedia.bulbagarden.net':'game-data', 'multiversus.wiki.gg':'community', 'bkbrent.com':'community', 'sparknotes.com':'editorial',
   'silmarillionwritersguild.org':'community', 'tolkiengateway.net':'community', 'vimeo.com':'community', 'youtube.com':'community', 'martijn.coppoolse.com':'community',

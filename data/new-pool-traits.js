@@ -38,7 +38,7 @@
  const expanded={
  women:{
    dc:"Talia al Ghul",
-   mcu:"Cosmo the Spacedog|Proxima Midnight|Cassandra Nova|Katy|Kitty Pryde|Miek|Mystique|Rogue",
+   mcu:"Cosmo the Spacedog|Proxima Midnight|Cassandra Nova|Katy|Kitty Pryde|Miek|Mystique|Rogue|Storm|The Ancient One|Valentina Allegra de Fontaine",
    harrypotter:"Hedwig|Norbert (Norberta)",
    lotr:"Shelob",
    muppets:"Miss Piggy|Camilla the Chicken|Janice|Hilda|Annie Sue|Gladys the Cow|Abby Cadabby|Zoe|Rosita|Prairie Dawn|Curly Bear|Bernice|Ji-Young|Grundgetta|Mokey Fraggle|Red Fraggle|Ma Gorg|Cotterpin Doozer|Ma Otter",
@@ -56,14 +56,14 @@
    starwars:"Grogu|Omega|Ezra Bridger|Wicket"
  },
  mortal:{
-   mcu:"Ant-Man|Ayo|Bullseye|Doc Ock|Erik Selvig|Hank Pym|Iron Man|Ironheart|Kang the Conqueror|Mole Man|Mysterio|Obadiah Stane|Okoye",
+   mcu:"Ant-Man|Ayo|Bullseye|Doc Ock|Erik Selvig|Hank Pym|Iron Man|Ironheart|Kang the Conqueror|Mole Man|Mysterio|Obadiah Stane|Okoye|The Wasp|Valentina Allegra de Fontaine|Vulture|War Machine|Whiplash",
    dc:"Black Manta|Booster Gold|The Atom (Ray Palmer)",
    games:"Nathan Drake|Sully|Joel Miller|Ellie|Lara Croft|Sam Fisher|Ezio Auditore|Altaïr|Leon S. Kennedy|Jill Valentine|Aloy|Chell|Alyx Vance|Zangief|Ash Ketchum|Big Boss|Dr. Eggman|Dr. Light|Dr. Neo Cortex|Dr. Wily|Duke Nukem|Falco Lombardi|Fox McCloud|Garrus Vakarian|Gordon Freeman|Isabelle|Jim Raynor|Jinx",
    toons:"Mulan|Moana|Phil|Tarzan|Shaggy|Velma|Fred Jones|Hank Hill|Bob Belcher|Sokka|Marge Simpson|Lisa Simpson|Bart Simpson|Charlie Brown|Peppermint Patty|Anna|Lilo|Aladdin|Jasmine|Belle|Gaston|Frollo|Phoebus|Cinderella|Snow White|Captain Hook",
    starwars:"Han Solo|Lando Calrissian|Wedge Antilles|Nien Nunb|Admiral Ackbar|Mon Mothma|Bail Organa|Padmé Amidala|Jyn Erso|Cassian Andor|Saw Gerrera|Baze Malbus|Hera Syndulla|Sabine Wren|Poe Dameron|Finn|Rose Tico|Admiral Holdo|Grand Moff Tarkin|Grand Admiral Thrawn|Director Krennic|Moff Gideon|Stormtrooper|Death Trooper|Captain Phasma|General Hux|Boba Fett|Jango Fett|The Mandalorian|Bo-Katan Kryze|Cad Bane|Fennec Shand|Aurra Sing|Greedo|Cara Dune|Cobb Vanth|Greef Karga|Kuiil|Migs Mayfeld|Captain Rex|Commander Cody|Qi'ra|Tobias Beckett|Enfys Nest|Dryden Vos|Omega|Wicket|Jar Jar Binks"
  },
  red:{
-   mcu:"Iron Man|Spider-Man|Scarlet Witch|Vision|Red Guardian|Red Skull|Daredevil|Deadpool|Human Torch|Star-Lord|Arishem the Judge|Ghost Rider (Johnny Blaze)|Vulcan|Surtur|Gladiator (Marvel)|Wonder Man|Carnage|Red Hulk|Mephisto|Miles Morales|Magneto|Captain Marvel|Hank Pym|Taserface|Okoye|Ayo|Ironheart|Shang-Chi|Elektra|Juggernaut|Adam Warlock|Nightcrawler",
+   mcu:"Iron Man|Spider-Man|Scarlet Witch|Vision|Red Guardian|Red Skull|Daredevil|Deadpool|Human Torch|Star-Lord|Arishem the Judge|Ghost Rider (Johnny Blaze)|Vulcan|Surtur|Gladiator (Marvel)|Wonder Man|Carnage|Red Hulk|Mephisto|Miles Morales|Magneto|Captain Marvel|Hank Pym|Taserface|Okoye|Ayo|Ironheart|Shang-Chi|Elektra|Juggernaut|Adam Warlock|Nightcrawler|Yondu",
    toons:"Lightning McQueen|Mr. Incredible|Elastigirl|Blossom|Optimus Prime|Raphael|Mickey Mouse|Minnie Mouse|Yosemite Sam|Mr. Krabs|Mushu|Sebastian|Ariel|Lisa Simpson|Moana|Gaston|Lilo|Dash|Violet|Bart Simpson|Uncle Iroh",
    muppets:"Animal|Elmo|Red Fraggle|Frazzle",
    games:"Mario|Knuckles|Diddy Kong|Amy Rose|Blinky|Dante|M. Bison|Shao Kahn|Wreck-It Ralph|Ken Masters|Shang Tsung|Zangief|Spawn|Dr. Eggman|Liu Kang|Sora|Pyramid Head",
@@ -95,6 +95,15 @@
  ]));
 
  const sourceNotes=Object.freeze({
+   "women:mcu:Storm":{reason:"Ororo Munroe is a woman and one of the leaders of the X-Men.",url:"https://en.wikipedia.org/wiki/Storm_(Marvel_Comics)"},
+   "women:mcu:The Ancient One":{reason:"The Ancient One of the films is a woman, played by Tilda Swinton.",url:"https://marvelcinematicuniverse.fandom.com/wiki/Ancient_One"},
+   "mortal:mcu:The Wasp":{reason:"Hope van Dyne is an ordinary human; her powers come from the suit.",url:"https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp"},
+   "women:mcu:Valentina Allegra de Fontaine":{reason:"Valentina Allegra de Fontaine is a woman, played by Julia Louis-Dreyfus.",url:"https://en.wikipedia.org/wiki/Valentina_Allegra_de_Fontaine"},
+   "mortal:mcu:Valentina Allegra de Fontaine":{reason:"She is an ordinary human whose strength is influence, planning and training.",url:"https://en.wikipedia.org/wiki/Valentina_Allegra_de_Fontaine"},
+   "mortal:mcu:Vulture":{reason:"Adrian Toomes has no superpowers of his own; the suit does the work.",url:"https://marvelcinematicuniverse.fandom.com/wiki/Vulture"},
+   "mortal:mcu:War Machine":{reason:"James Rhodes has no superpowers; he is a trained officer in a suit.",url:"https://tvtropes.org/pmwiki/pmwiki.php/Characters/MCUWarMachine"},
+   "mortal:mcu:Whiplash":{reason:"Ivan Vanko is an ordinary human, a strong man and a brilliant physicist.",url:"https://en.wikipedia.org/wiki/Whiplash_(Marvel_Comics)"},
+   "red:mcu:Yondu":{reason:"He wears a long burgundy red leather Ravager coat in the films.",url:"https://www.sideshow.com/collectibles/marvel-yondu-hot-toys-903168"},
    "mortal:mcu:Mole Man":{reason:"He has no true superhuman abilities; monsters and machines do the heavy work.",url:"https://en.wikipedia.org/wiki/Mole_Man"},
    "mortal:mcu:Mysterio":{reason:"Quentin Beck has no superhuman abilities; everything he does is a trick or a machine.",url:"https://en.wikipedia.org/wiki/Mysterio"},
    "women:mcu:Mystique":{reason:"Mystique is a woman in the comics and in all of the X-Men films.",url:"https://en.wikipedia.org/wiki/Mystique_(character)"},
