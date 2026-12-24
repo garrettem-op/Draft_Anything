@@ -156,7 +156,8 @@ test('Star Wars source-linked #82 batch documents individual visual, age and syn
  // 10880 -> 10740 on 2026-12-24: hourly campaign check, The two Flashes, Thor and their eight forms.
  // 10740 -> 10025 on 2026-12-24: hourly campaign check, Video Games, King Dedede to Ratchet.
  // 10025 -> 9410 on 2026-12-24: hourly campaign check, Video Games, Rayman to Zelda.
- assert.equal(load().summary.needsReview,9410);
+ // 9410 -> 8658 on 2026-12-24: hourly campaign check, Cartoons, Aang to Leonardo.
+ assert.equal(load().summary.needsReview,8658);
 });
 
 test('issue #646: Supergirl teenage classification is source-linked',()=>{

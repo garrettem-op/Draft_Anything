@@ -78,7 +78,7 @@ const fight=`(seed,items,pool='toons',armies=['rebel-troopers','gungan-grand-arm
     moves:g.combat.sides.map(s=>s.fighters.map(f=>[f.id,f.powerMove,f.item||''])),army:g.combat.army.states.map(s=>s.casualties)};
 }`;
 test('seeded fight: Mulan with the Power Stone turns a loss into a win, and the report says how',()=>{
-  const seed='v3-item-flip-555'; // re-picked 2026-12-14: the Toons top-45 adds reshuffle seeded toons rosters
+  const seed='v3-item-flip-2015'; // re-picked 2026-12-24: Cartoons Campaign rulings changed the old seed's fight (before: 2026-12-14, roster adds)
   const base=app.run(`(${fight})(${JSON.stringify(seed)},[null,null])`);
   const hero='toons:mulan';
   assert.ok(base.ids[0].includes(hero));

@@ -57881,6 +57881,144 @@ const notes={
    "Zeb is a Lasat whose species strength outmatches human troopers, and in Rebels 'Legends of the Lasat' he guides the Ghost by the Ashla, so he is not a No Powers pick."
   ]
  },
+ "toons:Aang": {
+  "magic": [
+   "no",
+   "Aang bends the elements through martial arts and spiritual balance, which his world treats as a natural art and not as spells."
+  ],
+  "psychic": [
+   "no",
+   "Aang can visit the Spirit World and bend energy to take bending away, but he reads and controls no minds."
+  ],
+  "electric": [
+   "no",
+   "Aang is struck down by lightning from Azula; lightning is something he survives and turns aside, not a power he throws."
+  ],
+  "tech": [
+   "no",
+   "Aang relies on bending and his bond with the spirits rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Aang puts on a wig or a headband to pass in the Fire Nation now and then, but he wins by bending in the open."
+  ],
+  "teleport": [
+   "no",
+   "Aang crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Aang relies on Katara for healing; she is the one who brings him back with water from the Spirit Oasis."
+  ],
+  "women": [
+   "no",
+   "Aang is male and is written as he throughout the Avatar series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Aang wears orange and yellow robes; a red Fire Nation outfit is only a disguise for part of the story."
+  ],
+  "mortal": [
+   "no",
+   "Aang is the Avatar, master of all four elements, with flight, aquatic, fire, ice, giants powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "toons:Aang|Avatar State Aang": {
+  "magic": [
+   "no",
+   "Avatar State Aang's abilities come from bending and his bond with the spirits, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Avatar State Aang beats opponents with bending of air, water, earth and fire; he does not read minds, control them or move objects by thought."
+  ],
+  "electric": [
+   "no",
+   "Avatar State Aang's attacks are bending of air, water, earth and fire; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Avatar State Aang relies on bending and his bond with the spirits rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Avatar State Aang confronts opponents openly with bending of air, water, earth and fire; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Avatar State Aang crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Avatar State Aang survives through dodging on currents of air; he does not regenerate wounds or heal other people."
+  ],
+  "women": [
+   "no",
+   "Avatar State Aang is male and is written as he throughout the Avatar series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Avatar State Aang's signature look is orange and yellow Air Nomad robes; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Avatar State Aang is the Avatar, master of all four elements, with flight, aquatic, fire, ice, giants powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "toons:Aladdin": {
+  "magic": [
+   "no",
+   "Aladdin rubs the lamp and makes wishes, but it is the Genie who works the magic; he fights with a sword and tricks."
+  ],
+  "psychic": [
+   "no",
+   "Aladdin beats opponents with a scimitar, quick feet and tricks; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Aladdin fights on land with a scimitar, quick feet and tricks; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Aladdin's attacks are a scimitar, quick feet and tricks; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Aladdin's attacks are a scimitar, quick feet and tricks; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Aladdin's attacks are a scimitar, quick feet and tricks; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Aladdin relies on wits and street skills rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "teleport": [
+   "no",
+   "Aladdin is once sent to the end of the world by Jafar's magic and has to ride the carpet to get back."
+  ],
+  "healing": [
+   "no",
+   "Aladdin survives through dodging and climbing; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Aladdin is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Aladdin is male and is written as he throughout the Disney Aladdin series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Aladdin's signature look is a purple vest and white trousers; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Aladdin is a young man of about eighteen who marries at the end of the series, not a child or student."
+  ]
+ },
  "toons:Amethyst": {
   "flight": [
    "no",
@@ -57943,6 +58081,1046 @@ const notes={
    "An alien Gem who shapeshifts, not a human (Amethyst, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
   ]
  },
+ "toons:Anna": {
+  "flight": [
+   "no",
+   "Anna gets around on foot, by horse and by sled; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "magic": [
+   "no",
+   "Anna was struck by Elsa's magic as a child and cured by trolls, and she never casts anything herself."
+  ],
+  "psychic": [
+   "no",
+   "Anna beats opponents with punches and whatever is at hand; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Anna fights on land with punches and whatever is at hand; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Anna's attacks are punches and whatever is at hand; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Anna is hit by Elsa's ice and turns to solid ice for a moment; the power belongs to her sister."
+  ],
+  "electric": [
+   "no",
+   "Anna's attacks are punches and whatever is at hand; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Anna relies on courage and stubbornness rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Anna confronts opponents openly with punches and whatever is at hand; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Anna crosses the distance on foot, by horse and by sled; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Anna survives through endurance and warm clothes; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Anna is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Anna's signature look is a green and black dress with a magenta cape; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Anna is a child only in the opening scenes; she is eighteen when the story starts and becomes queen."
+  ]
+ },
+ "toons:Ariel": {
+  "flight": [
+   "no",
+   "Ariel gets around on foot and by ordinary vehicles; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "magic": [
+   "no",
+   "Ariel is changed by Ursula's contract and by her father's trident; the magic is done to her by others."
+  ],
+  "psychic": [
+   "no",
+   "Ariel talks with fish and gulls because merfolk can speak with them, not by reaching into minds."
+  ],
+  "fire": [
+   "no",
+   "Ariel's attacks are fast swimming and a powerful voice; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Ariel's attacks are fast swimming and a powerful voice; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Ariel's attacks are fast swimming and a powerful voice; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Ariel relies on her nature as a mermaid rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Ariel confronts opponents openly with fast swimming and a powerful voice; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Ariel crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Ariel saves Eric by carrying him to shore and singing to him, which is a rescue and not a healing power."
+  ],
+  "giants": [
+   "no",
+   "Ariel is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "mortal": [
+   "no",
+   "Ariel is a mermaid princess, with a tail and breath under water beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "toons:Baloo": {
+  "magic": [
+   "no",
+   "Baloo's abilities come from the strength of a bear, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Baloo beats opponents with bear hugs and heavy swats; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Baloo floats lazily down the river with Mowgli on his belly, the way any bear can swim."
+  ],
+  "fire": [
+   "no",
+   "Baloo's attacks are bear hugs and heavy swats; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Baloo's attacks are bear hugs and heavy swats; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Baloo's attacks are bear hugs and heavy swats; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Baloo relies on the strength of a bear rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Baloo confronts opponents openly with bear hugs and heavy swats; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Baloo crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Baloo survives through thick fur and a big body; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Baloo is a large bear, but no height near the eight-foot line is given for him in the films or TaleSpin."
+  ],
+  "women": [
+   "no",
+   "Baloo is male and is written as he throughout The Jungle Book films and TaleSpin, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Baloo has gray or blue-gray fur and at most a pilot's cap and yellow shirt."
+  ],
+  "kids": [
+   "no",
+   "Baloo is an adult in The Jungle Book films and TaleSpin, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Baloo is a big talking bear, with the strength of a bear beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "toons:Bandit": {
+  "flight": [
+   "no",
+   "Bandit gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Bandit plays along when the girls use a pretend magic xylophone or asparagus, and all of it is make-believe."
+  ],
+  "psychic": [
+   "no",
+   "Bandit beats opponents with games and playful tackles; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Bandit fights on land with games and playful tackles; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Bandit's attacks are games and playful tackles; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Bandit's attacks are games and playful tackles; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Bandit's attacks are games and playful tackles; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Bandit relies on patience and imagination rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Bandit confronts opponents openly with games and playful tackles; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Bandit crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Bandit survives through good humor and stamina; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Bandit is the size of the other parents, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Bandit is male and is written as he throughout the Bluey series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Bandit's signature look is blue and dark blue fur; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Bandit is the father of the family; the children are his daughters Bluey and Bingo."
+  ]
+ },
+ "toons:Barney Rubble": {
+  "flight": [
+   "no",
+   "Barney invented a pedal-driven flying machine in the first episode, a one-time contraption that is not part of his usual act."
+  ],
+  "magic": [
+   "no",
+   "Barney Rubble's abilities come from everyday Stone Age life, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Barney Rubble beats opponents with a club, a boulder and his fists; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Barney Rubble fights on land with a club, a boulder and his fists; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Barney Rubble's attacks are a club, a boulder and his fists; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Barney Rubble's attacks are a club, a boulder and his fists; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Barney Rubble's attacks are a club, a boulder and his fists; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Barney uses Stone Age gadgets powered by animals, as everyone in Bedrock does, and they are not his weapons."
+  ],
+  "stealth": [
+   "no",
+   "Barney Rubble confronts opponents openly with a club, a boulder and his fists; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Barney Rubble crosses the distance on foot and in a foot-powered car; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Barney Rubble survives through a sturdy build; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Barney Rubble is shorter than Fred, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Barney Rubble is male and is written as he throughout the Flintstones series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Barney Rubble's signature look is a brown tunic and blond hair; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Barney Rubble is an adult in the Flintstones series, not a child, teenager or student hero."
+  ]
+ },
+ "toons:Bart Simpson": {
+  "flight": [
+   "no",
+   "Bart Simpson gets around by skateboard and bicycle; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Bart Simpson's abilities come from mischief, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Bart gets mind powers only in a Halloween special, a story outside the real events of the series."
+  ],
+  "aquatic": [
+   "no",
+   "Bart Simpson fights on land with a slingshot, a skateboard and pranks; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Bart Simpson's attacks are a slingshot, a skateboard and pranks; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Bart Simpson's attacks are a slingshot, a skateboard and pranks; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Bart Simpson's attacks are a slingshot, a skateboard and pranks; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Bart fights with a slingshot and firecrackers, toys that any child could buy."
+  ],
+  "stealth": [
+   "no",
+   "Bart sneaks out to play pranks like any boy, and he is usually caught by Skinner or Homer soon after."
+  ],
+  "teleport": [
+   "no",
+   "Bart Simpson crosses the distance by skateboard and bicycle; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Bart Simpson survives through running away; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Bart Simpson is the height of a ten-year-old, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Bart Simpson is male and is written as he throughout the Simpsons series, so the women challenge does not apply."
+  ]
+ },
+ "toons:Beast": {
+  "flight": [
+   "no",
+   "Beast gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "The Beast lives under an enchantress's curse and owns a magic mirror that only shows pictures; he casts no spells."
+  ],
+  "psychic": [
+   "no",
+   "Beast beats opponents with claws, teeth and brute strength; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Beast fights on land with claws, teeth and brute strength; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Beast's attacks are claws, teeth and brute strength; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Beast's attacks are claws, teeth and brute strength; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Beast's attacks are claws, teeth and brute strength; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Beast relies on the curse on his body rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Beast confronts opponents openly with claws, teeth and brute strength; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "The Beast runs on all fours and climbs the castle walls to reach his enemies."
+  ],
+  "healing": [
+   "no",
+   "The Beast is nursed by Belle after the wolves wound him, and it is the breaking of the curse that saves his life."
+  ],
+  "women": [
+   "no",
+   "Beast is male and is written as he throughout the Disney Beauty and the Beast series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "The Beast has brown fur and wears blue and purple; a torn red-purple cape is only part of the look."
+  ],
+  "kids": [
+   "no",
+   "Beast is a young man turning twenty-one in the Disney Beauty and the Beast series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Beast is a prince cursed into a huge beast, with the strength and size of a beast beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "toons:Belle": {
+  "flight": [
+   "no",
+   "Belle gets around on foot and on horseback; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "magic": [
+   "no",
+   "Belle borrows the Beast's magic mirror to show him to the villagers, but the magic is not hers."
+  ],
+  "psychic": [
+   "no",
+   "Belle beats opponents with quick thinking and whatever is at hand; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Belle fights on land with quick thinking and whatever is at hand; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Belle's attacks are quick thinking and whatever is at hand; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Belle's attacks are quick thinking and whatever is at hand; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Belle's attacks are quick thinking and whatever is at hand; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Belle is the daughter of an inventor; the machines are her father's work in the main film."
+  ],
+  "stealth": [
+   "no",
+   "Belle confronts opponents openly with quick thinking and whatever is at hand; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Belle crosses the distance on foot and on horseback; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Belle survives through cleverness and good friends; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Belle is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Belle's signature look is a golden ball gown or a blue dress; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Belle is a young woman in the Disney Beauty and the Beast series, not a child, teenager or student hero."
+  ]
+ },
+ "toons:Blossom": {
+  "magic": [
+   "no",
+   "Blossom's abilities come from Chemical X, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Blossom beats opponents with punches, eye beams and ice breath; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Blossom fights in the sky and on the streets of Townsville, and water is not part of the power set."
+  ],
+  "fire": [
+   "no",
+   "Blossom has heat vision, which burns through targets as a beam; the ruling for this challenge is that heat alone is not flame."
+  ],
+  "electric": [
+   "no",
+   "Blossom fires beams of energy, and energy blasts are not lightning for this challenge."
+  ],
+  "tech": [
+   "no",
+   "Blossom was created by a scientist, but fights with fists and beams and leaves the inventions to the Professor."
+  ],
+  "stealth": [
+   "no",
+   "Blossom confronts opponents openly with punches, eye beams and ice breath; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Blossom crosses the distance by flying; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Blossom can take a terrible beating and keep going; that is toughness, and closing wounds is not among the powers."
+  ],
+  "giants": [
+   "no",
+   "Blossom is the height of a small child, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "mortal": [
+   "no",
+   "Blossom was made in a laboratory with Chemical X, which gave the girl superpowers no ordinary child has."
+  ]
+ },
+ "toons:Bluey": {
+  "flight": [
+   "no",
+   "Bluey gets around on foot and by ordinary vehicles; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "magic": [
+   "no",
+   "Bluey freezes her father with a toy xylophone in a game of pretend, and he only plays along."
+  ],
+  "psychic": [
+   "no",
+   "Bluey beats opponents with games and imagination; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Bluey fights on land with games and imagination; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Bluey's attacks are games and imagination; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Bluey's attacks are games and imagination; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Bluey's attacks are games and imagination; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Bluey relies on imagination rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Bluey confronts opponents openly with games and imagination; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Bluey crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Bluey survives through running and laughing; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Bluey is the size of a small child, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Bluey's signature look is blue fur; red is not the main color of the costume or body."
+  ]
+ },
+ "toons:Bluto": {
+  "flight": [
+   "no",
+   "Bluto gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Bluto once plays the role of Sindbad on an island of monsters, and even there he fights with his fists."
+  ],
+  "psychic": [
+   "no",
+   "Bluto beats opponents with heavy fists and dirty tricks; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Bluto is a sailor who works on ships, and he is no better in the water than any other seaman."
+  ],
+  "fire": [
+   "no",
+   "Bluto's attacks are heavy fists and dirty tricks; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Bluto's attacks are heavy fists and dirty tricks; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Bluto's attacks are heavy fists and dirty tricks; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Bluto relies on sheer muscle rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Bluto confronts opponents openly with heavy fists and dirty tricks; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Bluto crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Bluto survives through a thick body; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Bluto is big and broad next to Popeye, but he is drawn as a large man who fits through ordinary doors."
+  ],
+  "women": [
+   "no",
+   "Bluto is male and is written as he throughout the Popeye series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Bluto's signature look is a black beard and dark clothes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Bluto is an adult in the Popeye series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Bluto is a huge sailor and bully, with cartoon strength that matches Popeye's beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "toons:Bob Belcher": {
+  "flight": [
+   "no",
+   "Bob Belcher gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Bob Belcher's abilities come from cooking, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Bob Belcher beats opponents with a spatula and complaints; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Bob Belcher fights on land with a spatula and complaints; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Bob Belcher's attacks are a spatula and complaints; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Bob Belcher's attacks are a spatula and complaints; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Bob Belcher's attacks are a spatula and complaints; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Bob Belcher relies on cooking rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Bob gets drawn into his family's schemes and is found out almost every time."
+  ],
+  "teleport": [
+   "no",
+   "Bob Belcher crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Bob Belcher survives through stubbornness; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Bob Belcher is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Bob Belcher is male and is written as he throughout the Bob's Burgers series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Bob Belcher's signature look is a white T-shirt and apron; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Bob Belcher is an adult in the Bob's Burgers series, not a child, teenager or student hero."
+  ]
+ },
+ "toons:Bubbles": {
+  "magic": [
+   "no",
+   "Bubbles's abilities come from Chemical X, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Bubbles understands what animals say because she knows their languages, not because she reads their minds."
+  ],
+  "aquatic": [
+   "no",
+   "Bubbles fights in the sky and on the streets of Townsville, and water is not part of the power set."
+  ],
+  "fire": [
+   "no",
+   "Bubbles has heat vision, which burns through targets as a beam; the ruling for this challenge is that heat alone is not flame."
+  ],
+  "ice": [
+   "no",
+   "Bubbles screams with great force and speaks with animals; ice breath belongs to her sister Blossom."
+  ],
+  "electric": [
+   "no",
+   "Bubbles fires beams of energy, and energy blasts are not lightning for this challenge."
+  ],
+  "tech": [
+   "no",
+   "Bubbles was created by a scientist, but fights with fists and beams and leaves the inventions to the Professor."
+  ],
+  "stealth": [
+   "no",
+   "Bubbles confronts opponents openly with punches, eye beams and a sonic scream; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Bubbles crosses the distance by flying; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Bubbles can take a terrible beating and keep going; that is toughness, and closing wounds is not among the powers."
+  ],
+  "giants": [
+   "no",
+   "Bubbles is the height of a small child, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Bubbles's signature look is a blue dress and blond pigtails; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Bubbles was made in a laboratory with Chemical X, which gave the girl superpowers no ordinary child has."
+  ]
+ },
+ "toons:Bugs Bunny": {
+  "flight": [
+   "no",
+   "Bugs falls, tunnels and strolls through the air for a joke, but he travels by digging and by walking."
+  ],
+  "magic": [
+   "no",
+   "Bugs beats Count Bloodcount with magic words in one short, Transylvania 6-5000, and his usual tricks need no spells."
+  ],
+  "psychic": [
+   "no",
+   "Bugs Bunny beats opponents with disguises, mallets and trickery; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Bugs Bunny fights on land with disguises, mallets and trickery; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Bugs Bunny's attacks are disguises, mallets and trickery; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Bugs Bunny's attacks are disguises, mallets and trickery; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Bugs Bunny's attacks are disguises, mallets and trickery; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Bugs pulls mallets and dynamite out of nowhere for a joke; none of it is advanced technology."
+  ],
+  "healing": [
+   "no",
+   "Bugs is hardly ever hurt in the first place, since the trap nearly always springs on the hunter."
+  ],
+  "giants": [
+   "no",
+   "Bugs Bunny is about the height of a person with his ears up, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Bugs often dresses up as a woman to fool Elmer, but he is a male character under every wig."
+  ],
+  "red": [
+   "no",
+   "Bugs Bunny's signature look is gray and white fur; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Bugs Bunny is an adult in Looney Tunes and its games, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Bugs Bunny is a cartoon rabbit who bends the rules of his world, with cartoon tricks beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "toons:Bugs Bunny|Big Chungus (Bugs Bunny)": {
+  "flight": [
+   "no",
+   "Big Chungus (Bugs Bunny) gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Big Chungus (Bugs Bunny)'s abilities come from cartoon trickery, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Big Chungus (Bugs Bunny) beats opponents with disguises, mallets and trickery; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Big Chungus (Bugs Bunny) fights on land with disguises, mallets and trickery; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Big Chungus (Bugs Bunny)'s attacks are disguises, mallets and trickery; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Big Chungus (Bugs Bunny)'s attacks are disguises, mallets and trickery; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Big Chungus (Bugs Bunny)'s attacks are disguises, mallets and trickery; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Big Chungus (Bugs Bunny) relies on cartoon trickery rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Big Chungus is Bugs making himself as big and visible as he can, the reverse of a disguise."
+  ],
+  "healing": [
+   "no",
+   "Big Chungus (Bugs Bunny) survives through cartoon resilience and quick wits; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Big Chungus (Bugs Bunny) is about the height of a person with his ears up, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Big Chungus (Bugs Bunny) is male and is written as he throughout Looney Tunes and its games, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Big Chungus (Bugs Bunny)'s signature look is gray and white fur on a very round body; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Big Chungus (Bugs Bunny) is an adult in Looney Tunes and its games, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Big Chungus (Bugs Bunny) is a cartoon rabbit who bends the rules of his world, with cartoon tricks beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "toons:Buttercup": {
+  "magic": [
+   "no",
+   "Buttercup's abilities come from Chemical X, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Buttercup beats opponents with hard punches, kicks and eye beams; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Buttercup fights in the sky and on the streets of Townsville, and water is not part of the power set."
+  ],
+  "fire": [
+   "no",
+   "Buttercup has heat vision, which burns through targets as a beam; the ruling for this challenge is that heat alone is not flame."
+  ],
+  "ice": [
+   "no",
+   "Buttercup is known for fighting hardest of the three; ice breath belongs to her sister Blossom."
+  ],
+  "electric": [
+   "no",
+   "Buttercup fires beams of energy, and energy blasts are not lightning for this challenge."
+  ],
+  "tech": [
+   "no",
+   "Buttercup was created by a scientist, but fights with fists and beams and leaves the inventions to the Professor."
+  ],
+  "stealth": [
+   "no",
+   "Buttercup confronts opponents openly with hard punches, kicks and eye beams; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Buttercup crosses the distance by flying; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Buttercup can take a terrible beating and keep going; that is toughness, and closing wounds is not among the powers."
+  ],
+  "giants": [
+   "no",
+   "Buttercup is the height of a small child, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Buttercup's signature look is a green dress and short black hair; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Buttercup was made in a laboratory with Chemical X, which gave the girl superpowers no ordinary child has."
+  ]
+ },
+ "toons:Buzz Lightyear": {
+  "magic": [
+   "no",
+   "Buzz Lightyear's abilities come from space ranger gear, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Buzz Lightyear beats opponents with karate chops and a wrist laser; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Buzz Lightyear fights on land with karate chops and a wrist laser; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Buzz Lightyear's attacks are karate chops and a wrist laser; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Buzz Lightyear's attacks are karate chops and a wrist laser; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Buzz has a wrist laser that is a small light bulb on the toy and a beam in his own adventures, never lightning."
+  ],
+  "stealth": [
+   "no",
+   "Buzz freezes and plays an ordinary toy when people come in, as every toy does, and otherwise charges ahead."
+  ],
+  "teleport": [
+   "no",
+   "Buzz Lightyear crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Buzz loses an arm and has it put back by the other toys; he does not mend by himself."
+  ],
+  "giants": [
+   "no",
+   "Buzz Lightyear is about a foot tall as a toy, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Buzz Lightyear is male and is written as he throughout the Toy Story series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Buzz Lightyear's signature look is a white space suit with green and purple; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Buzz Lightyear is an adult in the Toy Story series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Buzz Lightyear is a living space ranger toy, with the body of a toy that needs no food or air beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "toons:Captain Hook": {
+  "flight": [
+   "no",
+   "Captain Hook sails the Jolly Roger; it is Peter Pan and his pixie dust that make people and ships fly."
+  ],
+  "magic": [
+   "no",
+   "Captain Hook's abilities come from swordsmanship and his crew, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Captain Hook beats opponents with a rapier and an iron hook; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Captain Hook spends his life at sea in terror of a crocodile that wants to eat the rest of him."
+  ],
+  "fire": [
+   "no",
+   "Captain Hook's attacks are a rapier and an iron hook; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Captain Hook's attacks are a rapier and an iron hook; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Captain Hook's attacks are a rapier and an iron hook; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Captain Hook has a plain iron hook in place of his hand, which is no machine."
+  ],
+  "stealth": [
+   "no",
+   "Captain Hook leaves a bomb and sets ambushes with his crew, but he loves a grand entrance too much to sneak."
+  ],
+  "teleport": [
+   "no",
+   "Captain Hook crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Captain Hook survives through fencing and his crew; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Captain Hook is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Captain Hook is male and is written as he throughout the Peter Pan series, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Captain Hook is an adult in the Peter Pan series, not a child, teenager or student hero."
+  ]
+ },
  "toons:Captain Planet": {
   "magic": [
    "no",
@@ -57997,6 +59175,516 @@ const notes={
    "An elemental superhero created from the rings, not a human (Captain Planet, Captain Planet and the Planeteers (1990-1996))."
   ]
  },
+ "toons:Charlie Brown": {
+  "flight": [
+   "no",
+   "Charlie Brown fights a losing battle with the Kite-Eating Tree, and the pilot of the family is Snoopy."
+  ],
+  "magic": [
+   "no",
+   "Charlie Brown's abilities come from never giving up, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Charlie Brown beats opponents with baseball pitches and good intentions; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Charlie Brown fights on land with baseball pitches and good intentions; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Charlie Brown's attacks are baseball pitches and good intentions; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Charlie Brown's attacks are baseball pitches and good intentions; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Charlie Brown's attacks are baseball pitches and good intentions; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Charlie Brown relies on never giving up rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Charlie Brown confronts opponents openly with baseball pitches and good intentions; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Charlie Brown crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Charlie Brown survives through taking every defeat in stride; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Charlie Brown is the height of an eight-year-old, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Charlie Brown is male and is written as he throughout the Peanuts series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Charlie Brown's signature look is a yellow shirt with a black zigzag; red is not the main color of the costume or body."
+  ]
+ },
+ "toons:Cinderella": {
+  "flight": [
+   "no",
+   "Cinderella gets around on foot and by carriage; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "magic": [
+   "no",
+   "Cinderella is helped by her fairy godmother's wand for one night; every spell is cast by someone else."
+  ],
+  "psychic": [
+   "no",
+   "Cinderella has mice and birds for friends who talk with her, and no power over anyone's mind."
+  ],
+  "aquatic": [
+   "no",
+   "Cinderella fights on land with kindness, patience and animal friends; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Cinderella's attacks are kindness, patience and animal friends; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Cinderella's attacks are kindness, patience and animal friends; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Cinderella's attacks are kindness, patience and animal friends; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Cinderella relies on a good heart rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Cinderella confronts opponents openly with kindness, patience and animal friends; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Cinderella crosses the distance on foot and by carriage; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Cinderella survives through patience and helpful friends; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Cinderella is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Cinderella's signature look is a silver-blue ball gown; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Cinderella is a young woman of nineteen in the Disney Cinderella series, not a child, teenager or student hero."
+  ]
+ },
+ "toons:Courage the Cowardly Dog": {
+  "flight": [
+   "no",
+   "Courage the Cowardly Dog gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Courage is the target of curses and spells cast by the villains, and he answers them with courage and tricks."
+  ],
+  "psychic": [
+   "no",
+   "Courage the Cowardly Dog beats opponents with desperate schemes and wild shape changes; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Courage survives under water or in space when a joke needs it, but he is a land dog from the middle of Nowhere."
+  ],
+  "fire": [
+   "no",
+   "Courage the Cowardly Dog's attacks are desperate schemes and wild shape changes; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Courage the Cowardly Dog's attacks are desperate schemes and wild shape changes; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Courage the Cowardly Dog's attacks are desperate schemes and wild shape changes; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Courage asks a sarcastic computer in the attic for advice; the machine gives answers and is not a weapon or gadget he carries."
+  ],
+  "stealth": [
+   "no",
+   "Courage puts on a costume in many episodes to fool a villain, but he screams far too loudly to be a sneak."
+  ],
+  "teleport": [
+   "no",
+   "Courage the Cowardly Dog crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Courage shakes off crushing injuries between scenes as a running gag; that is cartoon toughness and not a healing power."
+  ],
+  "giants": [
+   "no",
+   "Courage swells and stretches for a moment to act out his fear, and goes right back to being a small dog."
+  ],
+  "women": [
+   "no",
+   "Courage the Cowardly Dog is male and is written as he throughout the Courage the Cowardly Dog series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Courage the Cowardly Dog's signature look is pink fur with black spots; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Courage the Cowardly Dog is an adult in the Courage the Cowardly Dog series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Courage the Cowardly Dog is a cartoon dog who stretches and changes shape in fright, with cartoon shape changing beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "toons:Daffy Duck": {
+  "magic": [
+   "no",
+   "Daffy is redrawn and erased by an animator in Duck Amuck, and the power there belongs to the one with the pencil."
+  ],
+  "psychic": [
+   "no",
+   "Daffy Duck beats opponents with slapstick blows, props and ray guns; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Daffy hops about on a pond in his early shorts, which is what any duck does."
+  ],
+  "fire": [
+   "no",
+   "Daffy Duck's attacks are slapstick blows, props and ray guns; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Daffy Duck's attacks are slapstick blows, props and ray guns; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Daffy Duck's attacks are slapstick blows, props and ray guns; he does not throw lightning or carry a shock weapon."
+  ],
+  "stealth": [
+   "no",
+   "Daffy shouts, brags and bounces off the scenery, and every ambush of his ends in his own face."
+  ],
+  "teleport": [
+   "no",
+   "Daffy Duck crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Daffy puts his beak back in place after every shotgun blast; that is the joke of the shorts and not a healing power."
+  ],
+  "giants": [
+   "no",
+   "Daffy Duck is the size of a small person, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Daffy Duck is male and is written as he throughout Looney Tunes and Duck Dodgers, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Daffy Duck's signature look is black feathers; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Daffy Duck is an adult in Looney Tunes and Duck Dodgers, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Daffy Duck is a cartoon duck, with wings and cartoon resilience beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "toons:Dash": {
+  "flight": [
+   "no",
+   "Dash gets around at super speed; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Dash's abilities come from his inborn super speed, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Dash beats opponents with high-speed punches; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Dash runs so fast that he crosses the top of the water, which is speed; he does not live or fight in it."
+  ],
+  "fire": [
+   "no",
+   "Dash's attacks are high-speed punches; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Dash's attacks are high-speed punches; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Dash's attacks are high-speed punches; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Dash wears a tough suit made by Edna, and the speed under it is his own."
+  ],
+  "stealth": [
+   "no",
+   "Dash puts a tack on his teacher's chair too fast for the eye, which is super speed used for a prank."
+  ],
+  "teleport": [
+   "no",
+   "Dash moves almost too fast to see, but he covers every step of the way on his feet."
+  ],
+  "healing": [
+   "no",
+   "Dash survives through speed; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Dash is the height of a ten-year-old, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Dash is male and is written as he throughout the Incredibles series, so the women challenge does not apply."
+  ],
+  "mortal": [
+   "no",
+   "Dash is a superhuman boy, with super speed beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "toons:Dexter": {
+  "flight": [
+   "no",
+   "Dexter has built about every kind of machine for an episode, and the robot he walks into battle is what he is known for."
+  ],
+  "magic": [
+   "no",
+   "Dexter believes in science alone and looks down on anything that smells of magic."
+  ],
+  "psychic": [
+   "no",
+   "Dexter has built a ray that erases memories, a machine for one plot and no power of his own mind."
+  ],
+  "aquatic": [
+   "no",
+   "Dexter fights on land with robots and inventions; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Dexter's attacks are robots and inventions; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Dexter's attacks are robots and inventions; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Dexter used electrodes once to bring stone presidents to life; his usual weapons are robots."
+  ],
+  "stealth": [
+   "no",
+   "Dexter keeps his laboratory hidden behind a bookcase, but Dee Dee walks in whenever she wants."
+  ],
+  "teleport": [
+   "no",
+   "Dexter owns a time machine, which sends him through the years and not from place to place in a fight."
+  ],
+  "healing": [
+   "no",
+   "Dexter survives through his robots and machines; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Dexter pilots giant robots, but he himself is a very small boy."
+  ],
+  "women": [
+   "no",
+   "Dexter is male and is written as he throughout the Dexter's Laboratory series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Dexter's signature look is a white lab coat and purple gloves; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Dexter is a boy genius with a secret laboratory, with giant robots and impossible inventions beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "toons:Donald Duck": {
+  "flight": [
+   "no",
+   "Donald is a duck who does not fly; his car can take to the air as the Duck Avenger, and he is best known on foot."
+  ],
+  "psychic": [
+   "no",
+   "Donald Duck beats opponents with magic, fists and a bad temper; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Donald wears a sailor suit and likes boats, but he floats on the water like any duck."
+  ],
+  "teleport": [
+   "no",
+   "Donald Duck crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Donald Duck is about three feet tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Donald Duck is male and is written as he throughout the Donald Duck shorts, comics and Kingdom Hearts, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Donald Duck's signature look is a blue sailor shirt and cap; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Donald is the uncle who raises Huey, Dewey and Louie, so the children are his nephews."
+  ],
+  "mortal": [
+   "no",
+   "Donald has a wizard's staff in one series and a superhero identity in another, so he is more than an ordinary person."
+  ]
+ },
+ "toons:Donatello": {
+  "flight": [
+   "no",
+   "Donatello built the Turtle Blimp for the whole team; it is their shared transport and not a way he fights."
+  ],
+  "magic": [
+   "no",
+   "Donatello's abilities come from ninja training and inventions, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Donatello meditates with his brothers like any pupil of Splinter, and his gift is engineering."
+  ],
+  "fire": [
+   "no",
+   "Donatello's attacks are a bo staff and inventions; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Donatello's attacks are a bo staff and inventions; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Donatello tinkers with electronics all day, yet the weapon in his hands is a wooden staff."
+  ],
+  "teleport": [
+   "no",
+   "Donatello once built a portal machine; stepping through a machine in a plot is not how he moves in a fight."
+  ],
+  "healing": [
+   "no",
+   "Donatello mends a little faster than a human, too slowly to matter in a fight, and patches up others with tools."
+  ],
+  "giants": [
+   "no",
+   "Donatello is about five feet tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Donatello is male and is written as he throughout the Teenage Mutant Ninja Turtles series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Donatello's signature look is green skin with a purple mask; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Donatello is a mutant turtle with a shell and strength beyond a human, so No Powers does not apply."
+  ]
+ },
+ "toons:Donkey": {
+  "flight": [
+   "no",
+   "Donkey rides on Dragon's back when she carries him somewhere; the wings and the choice of course are hers."
+  ],
+  "magic": [
+   "no",
+   "Donkey can talk and once turns into a white stallion after drinking a potion, magic that comes from a bottle."
+  ],
+  "psychic": [
+   "no",
+   "Donkey beats opponents with kicks and endless talk; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Donkey fights on land with kicks and endless talk; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Donkey is married to Dragon, and the fire in the family comes from her and their children."
+  ],
+  "ice": [
+   "no",
+   "Donkey's attacks are kicks and endless talk; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Donkey's attacks are kicks and endless talk; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Donkey relies on his big mouth rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Donkey confronts opponents openly with kicks and endless talk; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Donkey crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Donkey survives through running and hiding behind Shrek; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Donkey is the size of a small donkey, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Donkey is male and is written as he throughout the Shrek series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Donkey's signature look is gray fur; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Donkey is an adult in the Shrek series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Donkey is a magical talking animal and not an ordinary person, so No Powers does not apply."
+  ]
+ },
  "toons:Dragon (Shrek)": {
   "magic": [
    "no",
@@ -58045,6 +59733,338 @@ const notes={
   "mortal": [
    "no",
    "A huge fire-breathing dragon, not a human (Dragon (Shrek), Shrek films (2001-2010))."
+  ]
+ },
+ "toons:Edna Mode": {
+  "flight": [
+   "no",
+   "Edna Mode gets around on foot and by ordinary vehicles; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "magic": [
+   "no",
+   "Edna Mode's abilities come from design genius, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Edna Mode beats opponents with sharp words and sharper designs; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Edna Mode fights on land with sharp words and sharper designs; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Edna Mode's attacks are sharp words and sharper designs; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Edna Mode's attacks are sharp words and sharper designs; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Edna Mode's attacks are sharp words and sharper designs; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Edna makes high-tech suits for other people to wear and does not rely on gadgets or armor herself."
+  ],
+  "stealth": [
+   "no",
+   "Edna keeps her clients' secrets very well, but she never sneaks anywhere and hates capes as much as modesty."
+  ],
+  "teleport": [
+   "no",
+   "Edna Mode crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Edna Mode survives through a house full of security systems; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Edna Mode is very short, well under four feet, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Edna Mode's signature look is a black dress and black bob; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Edna Mode is an adult in the Incredibles series, not a child, teenager or student hero."
+  ]
+ },
+ "toons:Elastigirl": {
+  "magic": [
+   "no",
+   "Elastigirl's abilities come from her elastic body, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Elastigirl beats opponents with stretching punches and grabs; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Elastigirl fights on land with stretching punches and grabs; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Elastigirl's attacks are stretching punches and grabs; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Elastigirl's attacks are stretching punches and grabs; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Elastigirl's attacks are stretching punches and grabs; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Elastigirl rides a special motorcycle in the second film, while her fighting is all in her own stretching body."
+  ],
+  "teleport": [
+   "no",
+   "Elastigirl crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Elastigirl is hard to injure because she bends with every blow, which is not the same as healing."
+  ],
+  "giants": [
+   "no",
+   "Elastigirl can stretch up to a hundred feet long, but she gets thinner and not bigger, and stands at an ordinary height."
+  ],
+  "kids": [
+   "no",
+   "Elastigirl is an adult in the Incredibles series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Elastigirl is a superhuman hero with an elastic body, with a body that stretches beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "toons:Elmer Fudd": {
+  "flight": [
+   "no",
+   "Elmer Fudd gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Elmer waves a spear and a magic helmet and commands storms in one opera spoof, What's Opera, Doc?."
+  ],
+  "psychic": [
+   "no",
+   "Elmer Fudd beats opponents with a shotgun; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Elmer Fudd fights on land with a shotgun; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Elmer fires buckshot; the fiery descendant in Loonatics Unleashed is another character."
+  ],
+  "ice": [
+   "no",
+   "Elmer Fudd's attacks are a shotgun; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Elmer fires buckshot, and Electro J. Fudd of a far future series is his descendant and not him."
+  ],
+  "tech": [
+   "no",
+   "Elmer Fudd relies on a shotgun and poor judgment rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Elmer tells the audience to be very quiet while he hunts, and the rabbit is always standing right behind him."
+  ],
+  "teleport": [
+   "no",
+   "Elmer Fudd crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Elmer Fudd survives through stubbornness; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Elmer Fudd is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Elmer Fudd is male and is written as he throughout Looney Tunes, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Elmer Fudd's signature look is a brown hunting outfit; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Elmer Fudd is an adult in Looney Tunes, not a child, teenager or student hero."
+  ]
+ },
+ "toons:Elsa": {
+  "flight": [
+   "no",
+   "Elsa climbs on stairs and bridges of ice and never leaves the ground without them."
+  ],
+  "psychic": [
+   "no",
+   "Elsa follows a mysterious voice that calls her north, and hearing it is a message from Ahtohallan and not mind reading."
+  ],
+  "aquatic": [
+   "no",
+   "Elsa freezes the sea to run across it and rides the water horse Nokk after taming it; the water is not hers to command."
+  ],
+  "fire": [
+   "no",
+   "Elsa's attacks are blasts of ice, walls of ice and snow monsters; none of them is flame, and she does not command fire."
+  ],
+  "electric": [
+   "no",
+   "Elsa's attacks are blasts of ice, walls of ice and snow monsters; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Elsa relies on inborn ice magic rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Elsa confronts opponents openly with blasts of ice, walls of ice and snow monsters; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Elsa crosses the distance on foot, by bridges of ice and on the water horse Nokk; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Elsa freezes Anna's heart by accident and cannot undo it by herself; an act of true love does that."
+  ],
+  "giants": [
+   "no",
+   "Elsa builds a giant snowman to guard her palace, while she herself is of ordinary height."
+  ],
+  "red": [
+   "no",
+   "Elsa's signature look is an ice-blue gown; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Elsa is twenty-one or older in the main story in the Frozen series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Elsa was born with magic that can bury a kingdom in snow, so she is no ordinary human."
+  ]
+ },
+ "toons:Elsa|Fifth Spirit Elsa": {
+  "flight": [
+   "no",
+   "Fifth Spirit Elsa gets around on foot, by bridges of ice and on the water horse Nokk; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "psychic": [
+   "no",
+   "Fifth Spirit Elsa beats opponents with blasts of ice, walls of ice and snow monsters; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Fifth Spirit Elsa tames the Nokk and rides it over the waves, but she commands ice and the horse commands the water."
+  ],
+  "fire": [
+   "no",
+   "Fifth Spirit Elsa calms the fire spirit Bruni with snow, and he keeps his flames to himself."
+  ],
+  "electric": [
+   "no",
+   "Fifth Spirit Elsa's attacks are blasts of ice, walls of ice and snow monsters; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Fifth Spirit Elsa relies on inborn ice magic rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Fifth Spirit Elsa confronts opponents openly with blasts of ice, walls of ice and snow monsters; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Fifth Spirit Elsa crosses the distance on foot, by bridges of ice and on the water horse Nokk; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Fifth Spirit Elsa survives through walls of ice; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Fifth Spirit Elsa is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Fifth Spirit Elsa's signature look is a white gown; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Fifth Spirit Elsa is twenty-one or older in the main story in the Frozen series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Fifth Spirit Elsa is a queen born with ice magic, with ice magic beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "toons:Esmeralda": {
+  "flight": [
+   "no",
+   "Esmeralda gets around on foot and by ordinary vehicles; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "magic": [
+   "no",
+   "Esmeralda disappears in a puff of smoke powder, a stage trick that Frollo chooses to call witchcraft."
+  ],
+  "psychic": [
+   "no",
+   "Esmeralda beats opponents with acrobatic kicks and whatever is at hand; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Esmeralda fights on land with acrobatic kicks and whatever is at hand; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Esmeralda is tied to a stake to be burned by Frollo, so she is the victim of fire and not its master."
+  ],
+  "ice": [
+   "no",
+   "Esmeralda's attacks are acrobatic kicks and whatever is at hand; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Esmeralda's attacks are acrobatic kicks and whatever is at hand; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Esmeralda relies on dancing and street sense rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "teleport": [
+   "no",
+   "Esmeralda seems to vanish in smoke at the festival, and then turns up in a disguise a few steps away."
+  ],
+  "healing": [
+   "no",
+   "Esmeralda survives through agility and disguise; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Esmeralda is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Esmeralda's signature look is a purple skirt and white blouse; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Esmeralda is an adult in the Disney Hunchback of Notre Dame films, not a child, teenager or student hero."
   ]
  },
  "toons:Flame Princess": {
@@ -58097,6 +60117,780 @@ const notes={
    "A fire elemental made of living flame, not an ordinary human."
   ]
  },
+ "toons:Foghorn Leghorn": {
+  "flight": [
+   "no",
+   "Foghorn is a heavy rooster who struts around the farm and leaves the sky to other birds."
+  ],
+  "magic": [
+   "no",
+   "Foghorn Leghorn's abilities come from a loud voice and pranks, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Foghorn Leghorn beats opponents with a plank and practical jokes; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Foghorn Leghorn fights on land with a plank and practical jokes; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Foghorn Leghorn's attacks are a plank and practical jokes; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Foghorn Leghorn's attacks are a plank and practical jokes; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Foghorn Leghorn's attacks are a plank and practical jokes; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Foghorn Leghorn relies on a loud voice and pranks rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Foghorn Leghorn confronts opponents openly with a plank and practical jokes; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Foghorn Leghorn crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Foghorn Leghorn survives through thick skin; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Foghorn Leghorn is large for a rooster and about as tall as a person, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Foghorn Leghorn is male and is written as he throughout Looney Tunes, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Foghorn has a red head and comb on a large white body, so white is the main color."
+  ],
+  "kids": [
+   "no",
+   "Foghorn Leghorn is an adult in Looney Tunes, not a child, teenager or student hero."
+  ]
+ },
+ "toons:Fred Flintstone": {
+  "flight": [
+   "no",
+   "Fred Flintstone gets around on foot and in a foot-powered car; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Fred Flintstone's abilities come from hard work at the quarry, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Fred Flintstone beats opponents with a club and a bowling ball; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Fred Flintstone fights on land with a club and a bowling ball; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Fred Flintstone's attacks are a club and a bowling ball; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Fred Flintstone's attacks are a club and a bowling ball; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Fred Flintstone's attacks are a club and a bowling ball; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Fred uses Stone Age appliances run by animals, as all of Bedrock does, and none is his weapon."
+  ],
+  "stealth": [
+   "no",
+   "Fred Flintstone confronts opponents openly with a club and a bowling ball; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Fred Flintstone crosses the distance on foot and in a foot-powered car; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Fred Flintstone survives through a sturdy build; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Fred is a big loud man of ordinary height who works next to dinosaurs that dwarf him."
+  ],
+  "women": [
+   "no",
+   "Fred Flintstone is male and is written as he throughout the Flintstones series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Fred wears an orange tunic with black spots and a blue tie, and nothing red."
+  ],
+  "kids": [
+   "no",
+   "Fred Flintstone is an adult in the Flintstones series, not a child, teenager or student hero."
+  ]
+ },
+ "toons:Fred Jones": {
+  "flight": [
+   "no",
+   "Fred Jones gets around on foot and in the Mystery Machine; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Fred unmasks people who only pretend to be ghosts and has no magic of his own."
+  ],
+  "psychic": [
+   "no",
+   "Fred Jones beats opponents with traps made of nets and ropes; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Fred Jones fights on land with traps made of nets and ropes; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Fred Jones's attacks are traps made of nets and ropes; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Fred Jones's attacks are traps made of nets and ropes; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Fred Jones's attacks are traps made of nets and ropes; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Fred builds traps in the style of Rube Goldberg from nets, ropes and buckets, not advanced technology."
+  ],
+  "stealth": [
+   "no",
+   "Fred plans traps that need bait to run and scream, and the culprit is caught in plain view."
+  ],
+  "teleport": [
+   "no",
+   "Fred Jones crosses the distance on foot and in the Mystery Machine; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Fred Jones survives through fitness and team work; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Fred Jones is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Fred Jones is male and is written as he throughout the Scooby-Doo series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Fred Jones's signature look is a white shirt, blue trousers and an orange ascot; red is not the main color of the costume or body."
+  ]
+ },
+ "toons:Frollo": {
+  "flight": [
+   "no",
+   "Frollo gets around on foot and on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Frollo condemns magic as witchcraft and sees visions in his own fireplace that come from guilt."
+  ],
+  "psychic": [
+   "no",
+   "Frollo beats opponents with a sword, soldiers and the law; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Frollo fights on land with a sword, soldiers and the law; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Frollo sings of hellfire and has houses set on fire with torches; it is arson by order and not a fire power or weapon."
+  ],
+  "ice": [
+   "no",
+   "Frollo's attacks are a sword, soldiers and the law; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Frollo's attacks are a sword, soldiers and the law; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Frollo relies on the power of his office rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Frollo sets a trap by having Quasimodo followed to the Court of Miracles, then marches in with an army."
+  ],
+  "teleport": [
+   "no",
+   "Frollo crosses the distance on foot and on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Frollo survives through soldiers around him; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Frollo is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Frollo is male and is written as he throughout the Disney Hunchback of Notre Dame films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Frollo wears black and purple, and only the ribbon on his hat and small trims are red."
+  ],
+  "kids": [
+   "no",
+   "Frollo is an old man in the Disney Hunchback of Notre Dame films, not a child, teenager or student hero."
+  ]
+ },
+ "toons:Frozone": {
+  "magic": [
+   "no",
+   "Frozone's abilities come from his inborn power over ice, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Frozone beats opponents with streams of ice; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Frozone needs moisture to work with and turns it straight to ice; he does not move water or live in it."
+  ],
+  "fire": [
+   "no",
+   "Frozone's attacks are streams of ice; none of them is flame, and he does not command fire."
+  ],
+  "electric": [
+   "no",
+   "Frozone's attacks are streams of ice; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Frozone has a super suit and boots that become skates, but the ice is a power he was born with."
+  ],
+  "stealth": [
+   "no",
+   "Frozone listens to the police radio with Bob in a parked car, a night out rather than a feat of sneaking."
+  ],
+  "teleport": [
+   "no",
+   "Frozone crosses the distance on slides of ice; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Frozone survives through walls of ice; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Frozone is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Frozone is male and is written as he throughout the Incredibles series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Frozone's signature look is a white and blue suit; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Frozone is an adult in the Incredibles series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Frozone freezes whole streets with his bare hands, so he is not an ordinary human."
+  ]
+ },
+ "toons:Garfield": {
+  "flight": [
+   "no",
+   "Garfield gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Garfield's abilities come from laziness and wit, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Garfield beats opponents with claws, kicks and sarcasm; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Garfield fights on land with claws, kicks and sarcasm; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Garfield's attacks are claws, kicks and sarcasm; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Garfield's attacks are claws, kicks and sarcasm; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Garfield's attacks are claws, kicks and sarcasm; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Garfield relies on laziness and wit rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Garfield steals lasagna in plain sight and rarely bothers to sneak; the sneaking cat is a stereotype he is too lazy to live up to."
+  ],
+  "teleport": [
+   "no",
+   "Garfield crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Garfield survives through staying in bed; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Garfield is the size of a fat house cat, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Garfield is male and is written as he throughout the Garfield comics, series and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Garfield is orange with black stripes, a color that does not count as red."
+  ],
+  "kids": [
+   "no",
+   "Garfield is a grown cat who celebrates a birthday every year and complains about it."
+  ],
+  "mortal": [
+   "no",
+   "Garfield is a pet cat and not a person, so a challenge about ordinary people without powers does not fit him."
+  ]
+ },
+ "toons:Gaston": {
+  "flight": [
+   "no",
+   "Gaston gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Gaston's abilities come from hunting and muscle, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Gaston beats opponents with a bow, a gun, a knife and his fists; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Gaston fights on land with a bow, a gun, a knife and his fists; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Gaston leads a mob with torches to the castle and then fights with a bow and a club."
+  ],
+  "ice": [
+   "no",
+   "Gaston's attacks are a bow, a gun, a knife and his fists; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Gaston's attacks are a bow, a gun, a knife and his fists; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Gaston hunts with a blunderbuss and a bow, ordinary weapons of his time."
+  ],
+  "stealth": [
+   "no",
+   "Gaston stabs the Beast in the back at the end, a cowardly blow after a loud attack on the castle."
+  ],
+  "teleport": [
+   "no",
+   "Gaston crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Gaston survives through muscle and brawling; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Gaston boasts that he is roughly the size of a barge, which is a line in a song; he is a big man of human height."
+  ],
+  "women": [
+   "no",
+   "Gaston is male and is written as he throughout the Disney Beauty and the Beast series, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Gaston is an adult in the Disney Beauty and the Beast series, not a child, teenager or student hero."
+  ]
+ },
+ "toons:Genie": {
+  "psychic": [
+   "no",
+   "The Genie cannot make anyone fall in love, one of the fixed limits on his magic, and he does not control minds."
+  ],
+  "aquatic": [
+   "no",
+   "The Genie pulls Aladdin out of the sea in the shape of a submarine, one gag in a very long line of them."
+  ],
+  "fire": [
+   "no",
+   "The Genie turns into whatever a joke needs for a second; flame is not an attack he is known for."
+  ],
+  "ice": [
+   "no",
+   "The Genie can dress as a skier or a snowman for a joke, and freezing an enemy is not part of his act."
+  ],
+  "electric": [
+   "no",
+   "The Genie shoots magic from his fingers with sparkles and smoke, and it is not lightning."
+  ],
+  "tech": [
+   "no",
+   "The Genie jokes with television sets and alarm systems made out of magic, so there is no real technology."
+  ],
+  "stealth": [
+   "no",
+   "The Genie is the loudest person in any room and takes disguises for laughs."
+  ],
+  "healing": [
+   "no",
+   "The Genie does not raise the dead, one of his fixed rules, and he entertains rather than heals."
+  ],
+  "women": [
+   "no",
+   "Genie is male and is written as he throughout the Disney Aladdin series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Genie's signature look is blue skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Genie is ten thousand years old in the Disney Aladdin series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Genie is an all-powerful spirit of the lamp, with magic, flight, giants, teleport powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "toons:Goofy": {
+  "magic": [
+   "no",
+   "Goofy uses a shield in Kingdom Hearts and has no spells there; Donald is the magician of the pair."
+  ],
+  "psychic": [
+   "no",
+   "Goofy beats opponents with a shield and lucky accidents; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Goofy fights on land with a shield and lucky accidents; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Goofy's attacks are a shield and lucky accidents; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Goofy's attacks are a shield and lucky accidents; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Goofy's attacks are a shield and lucky accidents; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Goofy relies on luck and super goobers rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Goofy trips over everything in his way, which makes sneaking impossible."
+  ],
+  "teleport": [
+   "no",
+   "Goofy crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Goofy gets up after every fall as part of the comedy, and his sturdiness is not a healing power."
+  ],
+  "giants": [
+   "no",
+   "Goofy is tall and lanky, but of human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Goofy is male and is written as he throughout the Goofy shorts, comics and games, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Goofy wears an orange turtleneck and a green hat; the red long johns belong to Super Goof only."
+  ],
+  "kids": [
+   "no",
+   "Goofy is an adult in the Goofy shorts, comics and games, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Goofy turns into the superhuman Super Goof when he eats his special peanuts, so he is more than an ordinary person."
+  ]
+ },
+ "toons:Hades": {
+  "flight": [
+   "no",
+   "Hades moves in puffs of smoke; on the rare occasions he takes a chariot a winged beast pulls it."
+  ],
+  "aquatic": [
+   "no",
+   "Hades rules over the River Styx, but it is the souls who swim in it while he travels by boat."
+  ],
+  "ice": [
+   "no",
+   "Hades's attacks are fireballs and dark bargains; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Hades fears the lightning bolts of Zeus; lightning is his brother's weapon."
+  ],
+  "tech": [
+   "no",
+   "Hades relies on the power of a god rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Hades works through bargains and through his helpers Pain and Panic, who do the sneaking in disguise."
+  ],
+  "healing": [
+   "no",
+   "Hades cannot die because he is a god, and that is not the same as healing wounds."
+  ],
+  "giants": [
+   "no",
+   "Hades frees the Titans to do the giant-sized work and stays the size of the other gods himself."
+  ],
+  "women": [
+   "no",
+   "Hades is male and is written as he throughout the Disney Hercules series and Kingdom Hearts, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Hades turns red only when he loses his temper; his normal colors are gray, black and blue."
+  ],
+  "kids": [
+   "no",
+   "Hades is an ageless god in the Disney Hercules series and Kingdom Hearts, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Hades is the god of the Underworld, with fire, teleport, magic, psychic powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "toons:Hank Hill": {
+  "flight": [
+   "no",
+   "Hank Hill gets around on foot and in his pickup truck; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Hank Hill's abilities come from hard work, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Hank Hill beats opponents with his fists and plain good sense; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Hank Hill fights on land with his fists and plain good sense; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Hank sells propane for grills and insists on safety; he would never use it as a weapon."
+  ],
+  "ice": [
+   "no",
+   "Hank Hill's attacks are his fists and plain good sense; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Hank Hill's attacks are his fists and plain good sense; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Hank has a garage full of ordinary tools and a lawn mower that he loves."
+  ],
+  "stealth": [
+   "no",
+   "Hank Hill confronts opponents openly with his fists and plain good sense; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Hank Hill crosses the distance on foot and in his pickup truck; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Hank Hill survives through stubbornness; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Hank Hill is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Hank Hill is male and is written as he throughout the King of the Hill series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Hank Hill's signature look is a white T-shirt and blue jeans; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Hank Hill is an adult in the King of the Hill series, not a child, teenager or student hero."
+  ]
+ },
+ "toons:Hercules": {
+  "magic": [
+   "no",
+   "Hercules has strength from the gods in his blood, and he solves problems with muscle and not with magic."
+  ],
+  "psychic": [
+   "no",
+   "Hercules beats opponents with godlike strength and a sword; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Hercules dives into the River Styx once to save Meg, an act of love that almost kills him."
+  ],
+  "fire": [
+   "no",
+   "Hercules's attacks are godlike strength and a sword; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Hercules's attacks are godlike strength and a sword; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Hercules wears his father's lightning bolt as a sign, while Zeus is the one who throws them."
+  ],
+  "tech": [
+   "no",
+   "Hercules relies on his birth as a god rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Hercules confronts opponents openly with godlike strength and a sword; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Hercules crosses the distance on foot and on the back of Pegasus; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Hercules becomes immortal when he proves himself a true hero; until then he can be hurt like others and simply endures."
+  ],
+  "giants": [
+   "no",
+   "Hercules wrestles giants and Titans who tower over him, and is a man of human size himself."
+  ],
+  "women": [
+   "no",
+   "Hercules is male and is written as he throughout the Disney Hercules series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Hercules's signature look is a brown tunic and blue cape; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Hercules is a teenager in the early scenes and the prequel series; the hero of this pick is a grown man of eighteen."
+  ],
+  "mortal": [
+   "no",
+   "Hercules is the son of Zeus with the strength of a god, with godlike strength beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "toons:Homer Simpson": {
+  "flight": [
+   "no",
+   "Homer flew into space once as a passenger and nearly destroyed the ship; he is no pilot."
+  ],
+  "magic": [
+   "no",
+   "Homer Simpson's abilities come from luck and appetite, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Homer Simpson beats opponents with clumsy punches; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Homer Simpson fights on land with clumsy punches; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Homer Simpson's attacks are clumsy punches; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Homer Simpson's attacks are clumsy punches; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Homer Simpson's attacks are clumsy punches; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Homer pushes buttons at a nuclear plant and is the last person who should be trusted with technology."
+  ],
+  "stealth": [
+   "no",
+   "Homer cannot sneak past an open donut box, let alone a guard."
+  ],
+  "teleport": [
+   "no",
+   "Homer Simpson crosses the distance on foot and in the family car; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Homer survives falls and blows because the show laughs at them, not because his body mends itself."
+  ],
+  "giants": [
+   "no",
+   "Homer Simpson is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Homer Simpson is male and is written as he throughout the Simpsons series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Homer Simpson's signature look is a white shirt and blue trousers; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Homer Simpson is a man in his late thirties in the Simpsons series, not a child, teenager or student hero."
+  ]
+ },
  "toons:Ice King": {
   "psychic": [
    "no",
@@ -58147,6 +60941,56 @@ const notes={
    "The crown makes him an immortal ice wizard, not an ordinary human."
   ]
  },
+ "toons:Jafar": {
+  "flight": [
+   "no",
+   "Jafar stands on the ground as vizier and sorcerer; floating through the air comes only as a genie, a separate form."
+  ],
+  "aquatic": [
+   "no",
+   "Jafar fights in the palace and the desert, and drowning Aladdin is a job he gives to the guards."
+  ],
+  "ice": [
+   "no",
+   "Jafar banishes Aladdin to a place of snow and ice, while his own attacks are fire and hypnosis."
+  ],
+  "electric": [
+   "no",
+   "Jafar strikes with beams of red magic and flame; lightning is not among his spells in the film."
+  ],
+  "tech": [
+   "no",
+   "Jafar relies on sorcery rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Jafar dresses up as an old prisoner once to trick Aladdin; otherwise he rules by hypnosis and high office."
+  ],
+  "teleport": [
+   "no",
+   "Jafar sends Aladdin away to a frozen wasteland by magic once, but he walks through the palace on his own feet."
+  ],
+  "healing": [
+   "no",
+   "Jafar uses magic to rule, to transform and to destroy, and has no interest in mending anyone."
+  ],
+  "women": [
+   "no",
+   "Jafar is male and is written as he throughout the Disney Aladdin series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Jafar wears black robes with dark red lining, so black is the main color."
+  ],
+  "kids": [
+   "no",
+   "Jafar is an adult in the Disney Aladdin series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Jafar is a royal vizier and sorcerer, with magic, psychic, fire, giants powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
  "toons:Jafar|Genie Jafar": {
   "psychic": [
    "no",
@@ -58187,6 +61031,296 @@ const notes={
   "mortal": [
    "no",
    "A genie with phenomenal cosmic power who can be killed only by destroying his lamp is not an ordinary human."
+  ]
+ },
+ "toons:Jasmine": {
+  "flight": [
+   "no",
+   "Jasmine is a passenger on the Magic Carpet, and it is Aladdin who usually rides it into action."
+  ],
+  "magic": [
+   "no",
+   "Jasmine calls up winds in one toy-based game only, and in the films all the magic comes from others."
+  ],
+  "psychic": [
+   "no",
+   "Jasmine beats opponents with quick wits and her tiger Rajah; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Jasmine fights on land with quick wits and her tiger Rajah; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Jasmine's attacks are quick wits and her tiger Rajah; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Jasmine's attacks are quick wits and her tiger Rajah; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Jasmine's attacks are quick wits and her tiger Rajah; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Jasmine relies on courage and wits rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Jasmine leaves the palace dressed as a peasant and gets into trouble in the market within minutes."
+  ],
+  "teleport": [
+   "no",
+   "Jasmine crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Jasmine survives through quick wits and loyal friends; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Jasmine is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Jasmine's signature look is a turquoise outfit; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Jasmine is old enough that the law presses her to marry, and she is written as a young woman rather than a child."
+  ]
+ },
+ "toons:Jerry": {
+  "flight": [
+   "no",
+   "Jerry gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Jerry's abilities come from cleverness, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Jerry beats opponents with traps, tricks and heavy objects; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Jerry fights on land with traps, tricks and heavy objects; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Jerry's attacks are traps, tricks and heavy objects; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Jerry's attacks are traps, tricks and heavy objects; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Jerry sticks Tom's tail into a wall socket for a joke, which takes a house with wiring and no power of his own."
+  ],
+  "tech": [
+   "no",
+   "Jerry uses mousetraps, irons and hammers found around the house, not advanced gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Jerry takes cheese from under Tom's nose, but the fun of every short is that Tom sees him and the chase begins."
+  ],
+  "teleport": [
+   "no",
+   "Jerry crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Jerry survives through speed and mouse holes; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Jerry grows huge in a short or two after a magic potion, and he is a tiny mouse in all the others."
+  ],
+  "women": [
+   "no",
+   "Jerry is male and is written as he throughout the Tom and Jerry series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Jerry's signature look is brown fur; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Jerry is a grown mouse who sometimes looks after the little one, Nibbles."
+  ],
+  "mortal": [
+   "no",
+   "Jerry is a mouse who swings anvils and irons many times his own size, so he is no ordinary creature."
+  ]
+ },
+ "toons:Johnny Bravo": {
+  "flight": [
+   "no",
+   "Johnny Bravo gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Johnny Bravo's abilities come from the gym, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Johnny Bravo beats opponents with karate chops and poses; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Johnny Bravo fights on land with karate chops and poses; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Johnny Bravo's attacks are karate chops and poses; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Johnny Bravo's attacks are karate chops and poses; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Johnny Bravo's attacks are karate chops and poses; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Johnny Bravo relies on the gym rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Johnny announces himself with poses and pickup lines wherever he goes."
+  ],
+  "teleport": [
+   "no",
+   "Johnny Bravo crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Johnny Bravo survives through a high opinion of himself; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Johnny Bravo is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Johnny Bravo is male and is written as he throughout the Johnny Bravo series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Johnny Bravo's signature look is a black T-shirt and blond hair; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Johnny is a grown man who still lives with his mother; the child next door is Little Suzy."
+  ]
+ },
+ "toons:Katara": {
+  "flight": [
+   "no",
+   "Katara rides on Appa or holds on to Aang's glider, so others do the flying."
+  ],
+  "magic": [
+   "no",
+   "Katara jokes with Sokka that waterbending is not magic, and the series treats it as a trained art."
+  ],
+  "psychic": [
+   "no",
+   "Katara learns bloodbending, which moves the water in a body by force and leaves the mind untouched."
+  ],
+  "fire": [
+   "no",
+   "Katara's attacks are water whips, waves and ice; none of them is flame, and she does not command fire."
+  ],
+  "electric": [
+   "no",
+   "Katara's attacks are water whips, waves and ice; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Katara relies on waterbending rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Katara plays the Painted Lady in one town for a few nights; the disguise belongs to a single story."
+  ],
+  "teleport": [
+   "no",
+   "Katara crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Katara is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Katara's signature look is blue Water Tribe clothes; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Katara controls water, ice and even blood, so she is far beyond an ordinary human."
+  ]
+ },
+ "toons:King Triton": {
+  "flight": [
+   "no",
+   "King Triton rides the waves in a chariot and makes his home on the sea floor."
+  ],
+  "psychic": [
+   "no",
+   "King Triton beats opponents with the trident and its bolts of power; he does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "King Triton's attacks are the trident and its bolts of power; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "King Triton freezes Morgana into a block of ice at the end of one sequel, a single use of the trident."
+  ],
+  "electric": [
+   "no",
+   "King Triton fires bolts of magic energy from the trident, which his source sets apart from lightning."
+  ],
+  "tech": [
+   "no",
+   "King Triton relies on the magic trident rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "King Triton confronts opponents openly with the trident and its bolts of power; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "King Triton swims or rides a chariot drawn by dolphins when he has somewhere to be."
+  ],
+  "healing": [
+   "no",
+   "King Triton can change a body from fin to legs with the trident, but he is not shown closing wounds."
+  ],
+  "giants": [
+   "no",
+   "King Triton is a large and muscular merman; the one who grows to giant size with the trident is Ursula."
+  ],
+  "women": [
+   "no",
+   "King Triton is male and is written as he throughout The Little Mermaid series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "King Triton's signature look is a blue-green tail and white beard; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "King Triton is an adult in The Little Mermaid series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "King Triton is a merman with a trident of nearly unlimited power, so he is no ordinary human."
   ]
  },
  "toons:Lapis Lazuli": {
@@ -58241,6 +61375,52 @@ const notes={
   "mortal": [
    "no",
    "An alien Gem who controls water, not a human (Lapis Lazuli, Steven Universe (2013-2019), Steven Universe: The Movie (2019) and Steven Universe Future (2019-2020))."
+  ]
+ },
+ "toons:Leonardo": {
+  "flight": [
+   "no",
+   "Leonardo leaps over rooftops, and any flying machine of the team is the work of Donatello."
+  ],
+  "magic": [
+   "no",
+   "Leonardo has mystic swords in one series only, and their portals are counted under teleporting; he casts no spells."
+  ],
+  "psychic": [
+   "no",
+   "Leonardo hears Splinter's thoughts in the 1990 film while his captive master is reaching out; the gift is Splinter's."
+  ],
+  "fire": [
+   "no",
+   "Leonardo's attacks are two swords; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Leonardo's attacks are two swords; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Leonardo's attacks are two swords; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Leonardo fights with a pair of swords and leaves machines to Donatello."
+  ],
+  "giants": [
+   "no",
+   "Leonardo is about five feet tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Leonardo is male and is written as he throughout the Teenage Mutant Ninja Turtles series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Leonardo's signature look is green skin with a blue mask; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Leonardo is a mutant turtle with a shell and more than human strength, so No Powers does not apply."
   ]
  },
  "toons:Light Fury": {

@@ -14661,9 +14661,246 @@ const CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_2 = {
     }
   ]
 };
+/* Hourly campaign check, Cartoons, Aang to Leonardo (2026-12-24): sourced grants the review found missing. */
+const CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_1 = {
+  "toons:Baloo": [
+    {
+      "tag": "flight",
+      "tags": [
+        "pilot"
+      ],
+      "kind": "pilot",
+      "feat": "In TaleSpin and its comics he is an excellent pilot who flies the cargo plane Sea Duck.",
+      "source": "https://en.wikipedia.org/wiki/Baloo",
+      "continuity": "Every film, series, short, game and comic in The Jungle Book films and TaleSpin, counted the same",
+      "limitation": "As the pilot of TaleSpin",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "toons:Bugs Bunny": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He can put on any disguise he wants, and his enemies fall for it every time.",
+      "source": "https://looneytunes.fandom.com/wiki/Bugs_Bunny",
+      "continuity": "Every film, series, short, game and comic in Looney Tunes and its games, counted the same",
+      "limitation": "Through disguises",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "toons:Buzz Lightyear": [
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "He is an electronic space ranger with pop-out wings, a wrist laser and a wrist communicator.",
+      "source": "https://pixar.fandom.com/wiki/Buzz_Lightyear",
+      "continuity": "Every film, series, short, game and comic in the Toy Story series, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "toons:Daffy Duck": [
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "As Duck Dodgers he fights with space weapons, ship lasers and jet packs, most of which backfire on him.",
+      "source": "https://en.wikipedia.org/wiki/Duck_Dodgers",
+      "continuity": "Every film, series, short, game and comic in Looney Tunes and Duck Dodgers, counted the same",
+      "limitation": "As Duck Dodgers",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "toons:Donald Duck": [
+    {
+      "tag": "magic",
+      "tags": [
+        "spellcaster"
+      ],
+      "kind": "spellcaster",
+      "feat": "In the Kingdom Hearts games he is the court magician who fights with a staff and spells.",
+      "source": "https://www.khwiki.com/Donald_Duck",
+      "continuity": "Every film, series, short, game and comic in the Donald Duck shorts, comics and Kingdom Hearts, counted the same",
+      "limitation": "In the Kingdom Hearts games",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "His Fire spell in Kingdom Hearts throws flames at nearby enemies.",
+      "source": "https://www.khwiki.com/Donald_Duck",
+      "continuity": "Every film, series, short, game and comic in the Donald Duck shorts, comics and Kingdom Hearts, counted the same",
+      "limitation": "In the Kingdom Hearts games",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "ice",
+      "tags": [
+        "ice-control"
+      ],
+      "kind": "ice-control",
+      "feat": "His Blizzard spell in Kingdom Hearts hurls a barrage of ice at enemies.",
+      "source": "https://www.khwiki.com/Donald_Duck",
+      "continuity": "Every film, series, short, game and comic in the Donald Duck shorts, comics and Kingdom Hearts, counted the same",
+      "limitation": "In the Kingdom Hearts games",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-control"
+      ],
+      "kind": "electric-control",
+      "feat": "His Thunder spell in Kingdom Hearts calls lightning bolts down on enemies.",
+      "source": "https://www.khwiki.com/Donald_Duck",
+      "continuity": "Every film, series, short, game and comic in the Donald Duck shorts, comics and Kingdom Hearts, counted the same",
+      "limitation": "In the Kingdom Hearts games",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "As the Duck Avenger in the comics he uses high-tech gear, hidden weapons and an armed car.",
+      "source": "https://en.wikipedia.org/wiki/Paperinik",
+      "continuity": "Every film, series, short, game and comic in the Donald Duck shorts, comics and Kingdom Hearts, counted the same",
+      "limitation": "As the Duck Avenger",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "As the Duck Avenger he is a master of disguise who keeps his identity secret from everyone.",
+      "source": "https://en.wikipedia.org/wiki/Paperinik",
+      "continuity": "Every film, series, short, game and comic in the Donald Duck shorts, comics and Kingdom Hearts, counted the same",
+      "limitation": "As the Duck Avenger",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "heals-others"
+      ],
+      "kind": "heals-others",
+      "feat": "His Cure spell in Kingdom Hearts restores the health of his party.",
+      "source": "https://www.khwiki.com/Donald_Duck",
+      "continuity": "Every film, series, short, game and comic in the Donald Duck shorts, comics and Kingdom Hearts, counted the same",
+      "limitation": "In the Kingdom Hearts games",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "toons:Donatello": [
+    {
+      "tag": "aquatic",
+      "tags": [
+        "swimmer"
+      ],
+      "kind": "swimmer",
+      "feat": "He swims long distances, dives deep and holds his breath under water for a long time.",
+      "source": "https://turtlepedia.fandom.com/wiki/Donatello_(2003_TV_series)",
+      "continuity": "Every film, series, short, game and comic in the Teenage Mutant Ninja Turtles series, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "toons:Elastigirl": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "She infiltrates Syndrome's island base on her own to find her husband.",
+      "source": "https://en.wikipedia.org/wiki/Elastigirl",
+      "continuity": "Every film, series, short, game and comic in the Incredibles series, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "toons:Goofy": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "As Super Goof, hero of his own comic for 74 issues, he flies after eating a super goober.",
+      "source": "https://disney.fandom.com/wiki/Super_Goof",
+      "continuity": "Every film, series, short, game and comic in the Goofy shorts, comics and games, counted the same",
+      "limitation": "As Super Goof, until the peanuts wear off",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "toons:Hades": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "telekinesis"
+      ],
+      "kind": "telekinesis",
+      "feat": "He moves objects and people with his mind and threw a large dumbbell at Hercules that way.",
+      "source": "https://disney.fandom.com/wiki/Hades",
+      "continuity": "Every film, series, short, game and comic in the Disney Hercules series and Kingdom Hearts, counted the same",
+      "scene": "Hercules (1997): the large dumbbell he throws at Hercules with his mind (the source names the feat, not the exact scene).",
+      "verification": "credible",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "toons:Leonardo": [
+    {
+      "tag": "aquatic",
+      "tags": [
+        "swimmer"
+      ],
+      "kind": "swimmer",
+      "feat": "Like his brothers he is a semi-aquatic turtle who swims far and holds his breath for a long time.",
+      "source": "https://turtlepedia.fandom.com/wiki/Donatello_(2003_TV_series)",
+      "continuity": "Every film, series, short, game and comic in the Teenage Mutant Ninja Turtles series, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "portals",
+        "self-teleport"
+      ],
+      "kind": "portals",
+      "feat": "In Rise of the TMNT his mystic swords cut portals and carry him from blade to blade.",
+      "source": "https://turtlepedia.fandom.com/wiki/Leonardo_(Rise_of_the_TMNT)",
+      "continuity": "Every film, series, short, game and comic in the Teenage Mutant Ninja Turtles series, counted the same",
+      "limitation": "Rise of the TMNT",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "heals-others"
+      ],
+      "kind": "heals-others",
+      "feat": "Splinter teaches him the healing hands, a mantra that mends wounds, in the 2012 series.",
+      "source": "https://en.wikipedia.org/wiki/Leonardo_(Teenage_Mutant_Ninja_Turtles)",
+      "continuity": "Every film, series, short, game and comic in the Teenage Mutant Ninja Turtles series, counted the same",
+      "limitation": "2012 series",
+      "audit": "2026-12-24-verify"
+    }
+  ]
+};
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS, CHARACTER_ABILITY_RECORDS_EDITING_HUB, CHARACTER_ABILITY_RECORDS_VERIFY_DC_1, CHARACTER_ABILITY_RECORDS_VERIFY_DC_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_1, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_4, CHARACTER_ABILITY_RECORDS_VERIFY_FLASH_THOR, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_1, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_2]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS, CHARACTER_ABILITY_RECORDS_EDITING_HUB, CHARACTER_ABILITY_RECORDS_VERIFY_DC_1, CHARACTER_ABILITY_RECORDS_VERIFY_DC_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_1, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_4, CHARACTER_ABILITY_RECORDS_VERIFY_FLASH_THOR, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_1, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_2, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_1]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -15118,8 +15355,8 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Cull Obsidian": [],
   }),
   toons: Object.freeze({
-    "Bugs Bunny": ["teleport", "self-teleport", "portals", "teleports-others"],
-    "Daffy Duck": ["flight", "pilot"],
+    "Bugs Bunny": ["stealth", "infiltration", "teleport", "self-teleport", "portals", "teleports-others"],
+    "Daffy Duck": ["flight", "pilot", "tech", "gadgets"],
     "Road Runner": [],
     "Wile E. Coyote": ["tech", "gadgets"],
     "Tasmanian Devil": [],
@@ -15136,14 +15373,14 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Michigan J. Frog": [],
     "Mickey Mouse": ["magic", "spellcaster"],
     "Minnie Mouse": [],
-    "Donald Duck": [],
-    "Goofy": [],
+    "Donald Duck": ["magic", "spellcaster", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control", "tech", "gadgets", "stealth", "infiltration", "healing", "heals-others"],
+    "Goofy": ["flight", "natural-flight"],
     "Pluto": [],
     "Hercules": ["flight", "mount"],
     "Phil": [],
     "Mulan": ["stealth", "infiltration"],
     "Simba": [],
-    "Baloo": [],
+    "Baloo": ["flight", "pilot"],
     "Tarzan": [],
     "Moana": ["aquatic", "swimmer"],
     "Maui": ["flight", "natural-flight", "magic", "magic-item", "aquatic", "swimmer"],
@@ -15171,7 +15408,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Pumbaa": [],
     "Mushu": ["fire", "fire-control"],
     "Shan Yu": [],
-    "Hades": ["magic", "spellcaster", "fire", "fire-control", "teleport", "self-teleport"],
+    "Hades": ["magic", "spellcaster", "psychic", "telekinesis", "fire", "fire-control", "teleport", "self-teleport"],
     "Anna": [],
     "Olaf": [],
     "Lilo": [],
@@ -15180,10 +15417,10 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Maleficent": ["magic", "spellcaster", "fire", "fire-control", "teleport", "self-teleport", "giants", "size-change"],
     "Snow White": [],
     "Cinderella": [],
-    "Buzz Lightyear": ["flight", "glide"],
+    "Buzz Lightyear": ["flight", "glide", "tech", "gadgets"],
     "Woody": [],
     "Mr. Incredible": [],
-    "Elastigirl": ["flight", "pilot"],
+    "Elastigirl": ["flight", "pilot", "stealth", "infiltration"],
     "Dash": [],
     "Violet": ["stealth", "invisibility"],
     "Frozone": ["flight", "glide", "ice", "ice-control"],
@@ -15220,10 +15457,10 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Bluto": [],
     "Optimus Prime": ["tech", "robot-or-ai"],
     "Megatron": ["flight", "natural-flight", "tech", "robot-or-ai"],
-    "Leonardo": ["stealth", "infiltration"],
+    "Leonardo": ["aquatic", "swimmer", "stealth", "infiltration", "teleport", "self-teleport", "portals", "healing", "heals-others"],
     "Raphael": ["stealth", "infiltration"],
     "Michelangelo": ["stealth", "infiltration"],
-    "Donatello": ["tech", "inventor", "stealth", "infiltration"],
+    "Donatello": ["aquatic", "swimmer", "tech", "inventor", "stealth", "infiltration"],
     "Master Splinter": [],
     "Aang": ["flight", "glide", "aquatic", "swimmer", "water-control", "fire", "fire-control", "ice", "ice-control", "giants", "size-change"],
     "Toph Beifong": [],
