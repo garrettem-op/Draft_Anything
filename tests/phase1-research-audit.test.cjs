@@ -149,7 +149,8 @@ test('Star Wars source-linked #82 batch documents individual visual, age and syn
  // 14549 -> 13714 on 2026-12-24: hourly campaign check, DC, 50 more characters and 18 forms.
  // 13714 -> 12894 on 2026-12-24: hourly campaign check, Marvel, first 43 characters and 21 forms.
  // 12894 -> 12077 on 2026-12-24: hourly campaign check, Marvel, 43 more characters and 20 forms.
- assert.equal(load().summary.needsReview,12077);
+ // 12077 -> 11382 on 2026-12-24: hourly campaign check, Marvel, 39 characters and 15 forms (Mole Man to Sprite).
+ assert.equal(load().summary.needsReview,11382);
 });
 
 test('issue #646: Supergirl teenage classification is source-linked',()=>{

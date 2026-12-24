@@ -926,11 +926,11 @@
   "totals": {
     "characters": 1456,
     "forms": 317,
-    "abilityGranted": 2019,
-    "abilityMissing": 15453,
-    "traitGranted": 941,
+    "abilityGranted": 2115,
+    "abilityMissing": 15357,
+    "traitGranted": 948,
     "traitRejected": 167,
-    "traitUnreviewed": 4716,
+    "traitUnreviewed": 4709,
     "formTagsPending": 5072
   },
   "byPool": {
@@ -6213,6 +6213,7 @@
       "Smart Hulk": {
         "abilities": {
           "granted": [
+            "tech",
             "giants"
           ],
           "notGranted": [
@@ -6223,7 +6224,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing"
@@ -6365,19 +6365,19 @@
       "Spider-Man": {
         "abilities": {
           "granted": [
-            "tech"
+            "flight",
+            "electric",
+            "tech",
+            "stealth",
+            "healing"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
             "fire",
             "ice",
-            "electric",
-            "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -6520,7 +6520,8 @@
             "flight",
             "magic",
             "psychic",
-            "teleport"
+            "teleport",
+            "healing"
           ],
           "notGranted": [
             "aquatic",
@@ -6529,7 +6530,6 @@
             "electric",
             "tech",
             "stealth",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -6855,7 +6855,8 @@
         "abilities": {
           "granted": [
             "flight",
-            "tech"
+            "tech",
+            "healing"
           ],
           "notGranted": [
             "magic",
@@ -6866,7 +6867,6 @@
             "electric",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -7075,6 +7075,7 @@
         "abilities": {
           "granted": [
             "flight",
+            "electric",
             "tech"
           ],
           "notGranted": [
@@ -7083,7 +7084,6 @@
             "aquatic",
             "fire",
             "ice",
-            "electric",
             "stealth",
             "teleport",
             "healing",
@@ -7186,7 +7186,9 @@
             "flight",
             "electric",
             "tech",
-            "stealth"
+            "stealth",
+            "teleport",
+            "healing"
           ],
           "notGranted": [
             "magic",
@@ -7194,8 +7196,6 @@
             "aquatic",
             "fire",
             "ice",
-            "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -7365,17 +7365,17 @@
       "Okoye": {
         "abilities": {
           "granted": [
+            "flight",
+            "electric",
+            "tech",
             "stealth"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
             "fire",
             "ice",
-            "electric",
-            "tech",
             "teleport",
             "healing",
             "giants"
@@ -7397,7 +7397,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Okoye_(character)",
+            "reason": "She is an ordinary human whose skill comes from a lifetime of training."
           }
         }
       },
@@ -7445,11 +7447,11 @@
       "Shuri": {
         "abilities": {
           "granted": [
+            "flight",
+            "magic",
             "tech"
           ],
           "notGranted": [
-            "flight",
-            "magic",
             "psychic",
             "aquatic",
             "fire",
@@ -7517,11 +7519,11 @@
       "Nakia": {
         "abilities": {
           "granted": [
+            "magic",
             "stealth"
           ],
           "notGranted": [
             "flight",
-            "magic",
             "psychic",
             "aquatic",
             "fire",
@@ -7590,14 +7592,14 @@
         "abilities": {
           "granted": [
             "flight",
-            "aquatic"
-          ],
-          "notGranted": [
             "magic",
             "psychic",
+            "aquatic",
+            "electric"
+          ],
+          "notGranted": [
             "fire",
             "ice",
-            "electric",
             "tech",
             "stealth",
             "teleport",
@@ -7774,19 +7776,19 @@
       "Odin": {
         "abilities": {
           "granted": [
+            "flight",
             "magic",
+            "psychic",
             "electric",
-            "teleport"
+            "teleport",
+            "healing"
           ],
           "notGranted": [
-            "flight",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
             "tech",
             "stealth",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -7880,10 +7882,12 @@
       },
       "Sif": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "magic",
+            "teleport"
+          ],
           "notGranted": [
             "flight",
-            "magic",
             "psychic",
             "aquatic",
             "fire",
@@ -7891,7 +7895,6 @@
             "electric",
             "tech",
             "stealth",
-            "teleport",
             "healing",
             "giants"
           ],
@@ -8125,19 +8128,20 @@
       },
       "Red Skull": {
         "abilities": {
-          "granted": [],
-          "notGranted": [
+          "granted": [
             "flight",
-            "magic",
             "psychic",
+            "tech",
+            "stealth",
+            "healing"
+          ],
+          "notGranted": [
+            "magic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
-            "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -8197,18 +8201,18 @@
       "Mysterio": {
         "abilities": {
           "granted": [
-            "tech"
+            "magic",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport"
           ],
           "notGranted": [
             "flight",
-            "magic",
             "psychic",
             "aquatic",
             "fire",
             "ice",
-            "electric",
-            "stealth",
-            "teleport",
             "healing",
             "giants"
           ],
@@ -8225,7 +8229,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Mysterio",
+            "reason": "Quentin Beck has no superhuman abilities; everything he does is a trick or a machine."
           }
         }
       },
@@ -8445,18 +8451,19 @@
       },
       "Ronan the Accuser": {
         "abilities": {
-          "granted": [],
-          "notGranted": [
+          "granted": [
             "flight",
+            "ice",
+            "tech",
+            "stealth",
+            "teleport"
+          ],
+          "notGranted": [
             "magic",
             "psychic",
             "aquatic",
             "fire",
-            "ice",
             "electric",
-            "tech",
-            "stealth",
-            "teleport",
             "healing",
             "giants"
           ],
@@ -8578,7 +8585,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Obadiah_Stane",
+            "reason": "He is an ordinary human businessman; his strength and flight come only from the armor."
           }
         }
       },
@@ -8760,17 +8769,17 @@
         "abilities": {
           "granted": [
             "magic",
+            "psychic",
+            "stealth",
             "teleport"
           ],
           "notGranted": [
             "flight",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
             "tech",
-            "stealth",
             "healing",
             "giants"
           ],
@@ -8793,20 +8802,21 @@
       },
       "Shang-Chi": {
         "abilities": {
-          "granted": [],
-          "notGranted": [
+          "granted": [
             "flight",
             "magic",
             "psychic",
+            "tech",
+            "giants"
+          ],
+          "notGranted": [
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
-            "healing",
-            "giants"
+            "healing"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -8903,19 +8913,19 @@
       "Ms. Marvel": {
         "abilities": {
           "granted": [
-            "teleport"
+            "magic",
+            "stealth",
+            "teleport",
+            "healing"
           ],
           "notGranted": [
             "flight",
-            "magic",
             "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
             "tech",
-            "stealth",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -8944,10 +8954,10 @@
       "She-Hulk": {
         "abilities": {
           "granted": [
+            "flight",
             "healing"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
@@ -8981,18 +8991,18 @@
       "Moon Knight": {
         "abilities": {
           "granted": [
+            "flight",
+            "magic",
+            "tech",
+            "stealth",
             "healing"
           ],
           "notGranted": [
-            "flight",
-            "magic",
             "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
-            "stealth",
             "teleport",
             "giants"
           ],
@@ -9054,19 +9064,20 @@
       },
       "Red Guardian": {
         "abilities": {
-          "granted": [],
-          "notGranted": [
+          "granted": [
             "flight",
+            "tech",
+            "stealth",
+            "healing"
+          ],
+          "notGranted": [
             "magic",
             "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
-            "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -9275,17 +9286,17 @@
       "Nick Fury": {
         "abilities": {
           "granted": [
+            "flight",
+            "tech",
             "stealth"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
             "teleport",
             "healing",
             "giants"
@@ -9350,17 +9361,18 @@
       },
       "Phil Coulson": {
         "abilities": {
-          "granted": [],
-          "notGranted": [
+          "granted": [
             "flight",
+            "tech",
+            "stealth"
+          ],
+          "notGranted": [
             "magic",
             "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -9389,6 +9401,7 @@
       "Peggy Carter": {
         "abilities": {
           "granted": [
+            "tech",
             "stealth"
           ],
           "notGranted": [
@@ -9399,7 +9412,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "teleport",
             "healing",
             "giants"
@@ -9542,19 +9554,19 @@
       "Ned Leeds": {
         "abilities": {
           "granted": [
-            "teleport"
-          ],
-          "notGranted": [
             "flight",
             "magic",
+            "electric",
+            "tech",
+            "teleport",
+            "healing"
+          ],
+          "notGranted": [
             "psychic",
             "aquatic",
             "fire",
             "ice",
-            "electric",
-            "tech",
             "stealth",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -9909,10 +9921,12 @@
       "Phastos": {
         "abilities": {
           "granted": [
-            "tech"
+            "flight",
+            "tech",
+            "teleport",
+            "healing"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
@@ -9920,8 +9934,6 @@
             "ice",
             "electric",
             "stealth",
-            "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -9943,19 +9955,20 @@
       },
       "Sersi": {
         "abilities": {
-          "granted": [],
-          "notGranted": [
+          "granted": [
             "flight",
-            "magic",
             "psychic",
+            "teleport",
+            "healing"
+          ],
+          "notGranted": [
+            "magic",
             "aquatic",
             "fire",
             "ice",
             "electric",
             "tech",
             "stealth",
-            "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -9980,12 +9993,12 @@
       "Sprite": {
         "abilities": {
           "granted": [
+            "flight",
+            "psychic",
             "stealth"
           ],
           "notGranted": [
-            "flight",
             "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
@@ -10020,17 +10033,17 @@
         "abilities": {
           "granted": [
             "flight",
+            "aquatic",
+            "electric",
+            "stealth",
             "teleport"
           ],
           "notGranted": [
             "magic",
             "psychic",
-            "aquatic",
             "fire",
             "ice",
-            "electric",
             "tech",
-            "stealth",
             "healing",
             "giants"
           ],
@@ -10425,7 +10438,9 @@
       "Professor X": {
         "abilities": {
           "granted": [
-            "psychic"
+            "psychic",
+            "tech",
+            "stealth"
           ],
           "notGranted": [
             "flight",
@@ -10434,8 +10449,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -10573,19 +10586,19 @@
       "Sentry": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "psychic",
+            "teleport",
+            "healing"
           ],
           "notGranted": [
             "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
             "tech",
             "stealth",
-            "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -10999,16 +11012,17 @@
       },
       "Mole Man": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "fire",
+            "electric",
+            "tech"
+          ],
           "notGranted": [
             "flight",
             "magic",
             "psychic",
             "aquatic",
-            "fire",
             "ice",
-            "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -11027,7 +11041,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Mole_Man",
+            "reason": "He has no true superhuman abilities; monsters and machines do the heavy work."
           }
         }
       },
@@ -11597,26 +11613,28 @@
       "Rogue": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "fire",
+            "healing"
           ],
           "notGranted": [
             "magic",
             "psychic",
             "aquatic",
-            "fire",
             "ice",
             "electric",
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
         "traits": {
           "women": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Rogue_(Marvel_Comics)",
+            "reason": "Rogue is a woman in the comics, in the X-Men cartoons and in the X-Men films."
           },
           "red": {
             "decision": "needs-individual-review"
@@ -11667,18 +11685,18 @@
       "Nightcrawler": {
         "abilities": {
           "granted": [
+            "magic",
+            "tech",
             "stealth",
             "teleport"
           ],
           "notGranted": [
             "flight",
-            "magic",
             "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
             "healing",
             "giants"
           ],
@@ -11689,7 +11707,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://www.cbr.com/xmen-every-nightcrawler-costume-ranked/",
+            "reason": "His classic costume is red and black, with red over the chest and shoulders."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -11813,18 +11833,18 @@
       "Mystique": {
         "abilities": {
           "granted": [
+            "flight",
+            "electric",
+            "tech",
             "stealth",
             "healing"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
             "fire",
             "ice",
-            "electric",
-            "tech",
             "teleport",
             "giants"
           ],
@@ -11832,7 +11852,9 @@
         },
         "traits": {
           "women": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Mystique_(character)",
+            "reason": "Mystique is a woman in the comics and in all of the X-Men films."
           },
           "red": {
             "decision": "needs-individual-review"
@@ -11848,6 +11870,7 @@
       "Sabretooth": {
         "abilities": {
           "granted": [
+            "stealth",
             "healing"
           ],
           "notGranted": [
@@ -11859,7 +11882,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "giants"
           ],
