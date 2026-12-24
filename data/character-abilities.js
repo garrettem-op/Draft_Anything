@@ -14604,9 +14604,363 @@ const CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_1 = {
     }
   ]
 };
+/* Hourly campaign check, Cartoons, Lightning McQueen to Zuko (2026-12-24): sourced grants the review found missing. */
+const CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_2 = {
+  "toons:Maleficent": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "She flies through the air by turning herself into a whirl of energy from her staff.",
+      "source": "https://disney.fandom.com/wiki/Maleficent",
+      "continuity": "Every film, series, short, game and comic in the Sleeping Beauty and Maleficent films and Kingdom Hearts, counted the same",
+      "audit": "2026-12-24-verify",
+      "scene": "Sleeping Beauty (1959): she flies to the castle as a whirl of energy",
+      "verification": "credible"
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "She puts Aurora into a trance and leads her up the tower to touch the spindle.",
+      "source": "https://disney.fandom.com/wiki/Maleficent",
+      "continuity": "Every film, series, short, game and comic in the Sleeping Beauty and Maleficent films and Kingdom Hearts, counted the same",
+      "audit": "2026-12-24-verify",
+      "scene": "Sleeping Beauty (1959): the entranced Aurora walks to the spindle",
+      "verification": "credible"
+    },
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-control"
+      ],
+      "kind": "electric-control",
+      "feat": "She throws bolts of lightning, both around her castle in anger and at the fleeing Prince Phillip.",
+      "source": "https://disney.fandom.com/wiki/Maleficent",
+      "continuity": "Every film, series, short, game and comic in the Sleeping Beauty and Maleficent films and Kingdom Hearts, counted the same",
+      "audit": "2026-12-24-verify",
+      "scene": "Sleeping Beauty (1959): she throws lightning at the fleeing Prince Phillip",
+      "verification": "credible"
+    }
+  ],
+  "toons:Master Splinter": [
+    {
+      "tag": "healing",
+      "tags": [
+        "heals-others"
+      ],
+      "kind": "heals-others",
+      "feat": "He draws the poison out of April with a healing mantra after Karai bites her in the 2012 series.",
+      "source": "https://turtlepedia.fandom.com/wiki/Hamato_Yoshi_(2012_TV_series)",
+      "continuity": "Every film, series, short, game and comic in the Teenage Mutant Ninja Turtles series, counted the same",
+      "limitation": "2012 series",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "toons:Maui": [
+    {
+      "tag": "giants",
+      "tags": [
+        "size-change"
+      ],
+      "kind": "size-change",
+      "feat": "With his hook he takes the shape of huge creatures, up to a whale.",
+      "source": "https://disney.fandom.com/wiki/Maui",
+      "continuity": "Every film, series, short, game and comic in the Moana films, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "toons:Megatron": [
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "He is a towering robot, listed at 35 feet for the 2007 film and taller than Optimus Prime.",
+      "source": "https://www.seibertron.com/energonpub/movie-character-height-andamp-weight-reference-here-t11829.php",
+      "continuity": "Every film, series, short, game and comic in the Transformers series, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "toons:Michelangelo": [
+    {
+      "tag": "aquatic",
+      "tags": [
+        "swimmer"
+      ],
+      "kind": "swimmer",
+      "feat": "Like his brothers he is a semi-aquatic turtle who swims far and holds his breath for a long time.",
+      "source": "https://turtlepedia.fandom.com/wiki/Donatello_(2003_TV_series)",
+      "continuity": "Every film, series, short, game and comic in the Teenage Mutant Ninja Turtles series, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-weapon"
+      ],
+      "kind": "fire-weapon",
+      "feat": "In Rise of the TMNT the weight on his mystic chain turns into a flaming head at his will.",
+      "source": "https://turtlepedia.fandom.com/wiki/Michelangelo_(Rise_of_the_TMNT)",
+      "continuity": "Every film, series, short, game and comic in the Teenage Mutant Ninja Turtles series, counted the same",
+      "limitation": "Rise of the TMNT",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "toons:Mickey Mouse": [
+    {
+      "tag": "flight",
+      "tags": [
+        "pilot"
+      ],
+      "kind": "pilot",
+      "feat": "He is the daring pilot of the short The Mail Pilot and takes off in Plane Crazy.",
+      "source": "https://d23.com/this-day/mail-pilot-is-released/",
+      "continuity": "Every film, series, short, game and comic in the Mickey Mouse shorts, comics and Kingdom Hearts, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "heals-others"
+      ],
+      "kind": "heals-others",
+      "feat": "In Birth by Sleep he saves the wounded Ventus with the healing spell Cure.",
+      "source": "https://www.khwiki.com/Mickey_Mouse",
+      "continuity": "Every film, series, short, game and comic in the Mickey Mouse shorts, comics and Kingdom Hearts, counted the same",
+      "limitation": "In the Kingdom Hearts games",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "toons:Morty": [
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "He handles many of Rick's devices and fights in power armor in Look Who's Purging Now.",
+      "source": "https://tvtropes.org/Characters/RickAndMortyMortySmith",
+      "continuity": "Every film, series, short, game and comic in the Rick and Morty series, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "toons:Optimus Prime": [
+    {
+      "tag": "flight",
+      "tags": [
+        "powered-flight"
+      ],
+      "kind": "powered-flight",
+      "feat": "He flies off into space under his own power at the end of Age of Extinction.",
+      "source": "https://en.wikipedia.org/wiki/Transformers:_Age_of_Extinction",
+      "continuity": "Every film, series, short, game and comic in the Transformers series, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "He is a robot of around twenty feet or more, listed at 28 feet for the 2007 film.",
+      "source": "https://en.wikipedia.org/wiki/Transformers_(film)",
+      "continuity": "Every film, series, short, game and comic in the Transformers series, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "toons:Raphael": [
+    {
+      "tag": "aquatic",
+      "tags": [
+        "swimmer"
+      ],
+      "kind": "swimmer",
+      "feat": "Like his brothers he is a semi-aquatic turtle who swims far and holds his breath for a long time.",
+      "source": "https://turtlepedia.fandom.com/wiki/Donatello_(2003_TV_series)",
+      "continuity": "Every film, series, short, game and comic in the Teenage Mutant Ninja Turtles series, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "toons:Rick Sanchez": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "The cybernetics in his body let him recover quickly from almost any injury.",
+      "source": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/RickAndMortyRickSanchez",
+      "continuity": "Every film, series, short, game and comic in the Rick and Morty series, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "toons:Sandy Cheeks": [
+    {
+      "tag": "flight",
+      "tags": [
+        "pilot"
+      ],
+      "kind": "pilot",
+      "feat": "She builds her own rocket and flies it on trips to the moon.",
+      "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Recap/SpongeBobSquarePantsS1E8SandysRocketSqueakyBoots",
+      "continuity": "Every film, series, short, game and comic in the SpongeBob SquarePants series, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "toons:Shan Yu": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He slips into the palace unseen with his last men and waits on the roof to seize the Emperor.",
+      "source": "https://disney.fandom.com/wiki/Shan_Yu",
+      "continuity": "Every film, series, short, game and comic in the Disney Mulan films, counted the same",
+      "audit": "2026-12-24-verify",
+      "scene": "Mulan (1998): the ambush at the Imperial Palace in the last act",
+      "verification": "credible"
+    }
+  ],
+  "toons:Sokka": [
+    {
+      "tag": "flight",
+      "tags": [
+        "pilot"
+      ],
+      "kind": "pilot",
+      "feat": "He flies a war balloon to the Boiling Rock with Zuko and helps hijack an airship in the last battle.",
+      "source": "https://avatar.fandom.com/wiki/Hot_air_balloon",
+      "continuity": "Every film, series, short, game and comic in the Avatar series, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He sneaks into the Boiling Rock prison to find his father and lives in the Fire Nation under a false name.",
+      "source": "https://avatar.fandom.com/wiki/Sokka",
+      "continuity": "Every film, series, short, game and comic in the Avatar series, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "toons:Tarzan": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He drops without a sound into a village of enemies, takes their arrows and is gone before anyone sees him.",
+      "source": "https://americanliterature.com/author/edgar-rice-burroughs/book/tarzan-of-the-apes/chapter-x-the-fear-phantom",
+      "continuity": "Every film, series, short, game and comic in the Tarzan books, films and comics, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "toons:Ursula": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "As Vanessa she puts Prince Eric under a trance with the stolen voice of Ariel.",
+      "source": "https://disneyvillains.fandom.com/wiki/Ursula",
+      "continuity": "Every film, series, short, game and comic in The Little Mermaid series and Kingdom Hearts, counted the same",
+      "audit": "2026-12-24-verify",
+      "scene": "The Little Mermaid (1989): Vanessa entrances Eric on the beach and until the wedding ship",
+      "verification": "credible"
+    },
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-control"
+      ],
+      "kind": "electric-control",
+      "feat": "She throws bolts of lightning with the trident and uses strong thunder magic in Kingdom Hearts.",
+      "source": "https://disneyvillains.fandom.com/wiki/Ursula",
+      "continuity": "Every film, series, short, game and comic in The Little Mermaid series and Kingdom Hearts, counted the same",
+      "audit": "2026-12-24-verify",
+      "scene": "The Little Mermaid (1989): the giant Ursula attacks with the trident; Kingdom Hearts boss fight",
+      "verification": "credible"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "She takes the shape of the young woman Vanessa and nearly marries the prince before anyone knows.",
+      "source": "https://disneyvillains.fandom.com/wiki/Ursula",
+      "continuity": "Every film, series, short, game and comic in The Little Mermaid series and Kingdom Hearts, counted the same",
+      "audit": "2026-12-24-verify",
+      "scene": "The Little Mermaid (1989): Ursula as Vanessa, from the beach to the wedding ship",
+      "verification": "credible"
+    }
+  ],
+  "toons:Wile E. Coyote": [
+    {
+      "tag": "flight",
+      "tags": [
+        "powered-flight"
+      ],
+      "kind": "powered-flight",
+      "feat": "He chases the Road Runner through the air on rockets and in a bat suit with wings.",
+      "source": "https://looneytunes.fandom.com/wiki/Wile_E._Coyote",
+      "continuity": "Every film, series, short, game and comic in the Looney Tunes shorts, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "toons:Woody": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "He is a bird, and in the 2017 film he flies with great agility.",
+      "source": "https://tvtropes.org/pmwiki/pmwiki.php/Film/WoodyWoodpecker",
+      "continuity": "Every film, series, short, game and comic in the Woody Woodpecker shorts and films, counted the same",
+      "limitation": "He flies rarely in the classic shorts",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "toons:Zuko": [
+    {
+      "tag": "flight",
+      "tags": [
+        "pilot"
+      ],
+      "kind": "pilot",
+      "feat": "He takes a war balloon to follow Aang and flies it to the Boiling Rock with Sokka.",
+      "source": "https://avatar.fandom.com/wiki/Hot_air_balloon",
+      "continuity": "Every film, series, short, game and comic in the Avatar series, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He breaks into a fortress as the Blue Spirit and takes Aang out of the North Pole.",
+      "source": "https://avatar.fandom.com/wiki/Zuko",
+      "continuity": "Every film, series, short, game and comic in the Avatar series, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ]
+};
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS, CHARACTER_ABILITY_RECORDS_EDITING_HUB, CHARACTER_ABILITY_RECORDS_VERIFY_DC_1, CHARACTER_ABILITY_RECORDS_VERIFY_DC_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_1, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_4, CHARACTER_ABILITY_RECORDS_VERIFY_FLASH_THOR, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_1, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_2, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_1]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS, CHARACTER_ABILITY_RECORDS_EDITING_HUB, CHARACTER_ABILITY_RECORDS_VERIFY_DC_1, CHARACTER_ABILITY_RECORDS_VERIFY_DC_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_1, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_4, CHARACTER_ABILITY_RECORDS_VERIFY_FLASH_THOR, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_1, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_2, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_1, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_2]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -15064,7 +15418,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Bugs Bunny": ["stealth", "infiltration", "teleport", "self-teleport", "portals", "teleports-others"],
     "Daffy Duck": ["flight", "pilot", "tech", "gadgets"],
     "Road Runner": [],
-    "Wile E. Coyote": ["tech", "gadgets"],
+    "Wile E. Coyote": ["flight", "powered-flight", "tech", "gadgets"],
     "Tasmanian Devil": [],
     "Lola Bunny": [],
     "Porky Pig": [],
@@ -15077,7 +15431,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Pepé Le Pew": [],
     "Elmer Fudd": [],
     "Michigan J. Frog": [],
-    "Mickey Mouse": ["magic", "spellcaster"],
+    "Mickey Mouse": ["flight", "pilot", "magic", "spellcaster", "healing", "heals-others"],
     "Minnie Mouse": [],
     "Donald Duck": ["magic", "spellcaster", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control", "tech", "gadgets", "stealth", "infiltration", "healing", "heals-others"],
     "Goofy": ["flight", "natural-flight"],
@@ -15087,9 +15441,9 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Mulan": ["stealth", "infiltration"],
     "Simba": [],
     "Baloo": ["flight", "pilot"],
-    "Tarzan": [],
+    "Tarzan": ["stealth", "infiltration"],
     "Moana": ["aquatic", "swimmer"],
-    "Maui": ["flight", "natural-flight", "magic", "magic-item", "aquatic", "swimmer"],
+    "Maui": ["flight", "natural-flight", "magic", "magic-item", "aquatic", "swimmer", "giants", "size-change"],
     "Elsa": ["magic", "spellcaster", "ice", "ice-control"],
     "Stitch": ["flight", "pilot", "tech", "gadgets"],
     "Aladdin": ["flight", "mount", "stealth", "infiltration"],
@@ -15097,7 +15451,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Genie": ["flight", "natural-flight", "magic", "spellcaster", "teleport", "self-teleport", "giants", "size-change"],
     "Jafar": ["magic", "spellcaster", "magic-item", "psychic", "mind-control", "fire", "fire-control", "giants", "size-change"],
     "Ariel": ["aquatic", "water-breathing", "swimmer"],
-    "Ursula": ["magic", "spellcaster", "aquatic", "water-breathing", "swimmer", "water-control", "giants", "size-change"],
+    "Ursula": ["magic", "spellcaster", "psychic", "mind-control", "aquatic", "water-breathing", "swimmer", "water-control", "electric", "electric-control", "stealth", "infiltration", "giants", "size-change"],
     "King Triton": ["magic", "magic-item", "aquatic", "water-breathing", "swimmer"],
     "Sebastian": ["aquatic", "water-breathing", "swimmer"],
     "Belle": [],
@@ -15113,18 +15467,18 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Timon": [],
     "Pumbaa": [],
     "Mushu": ["fire", "fire-control"],
-    "Shan Yu": [],
+    "Shan Yu": ["stealth", "infiltration"],
     "Hades": ["magic", "spellcaster", "psychic", "telekinesis", "fire", "fire-control", "teleport", "self-teleport"],
     "Anna": [],
     "Olaf": [],
     "Lilo": [],
     "Peter Pan": ["flight", "natural-flight"],
     "Captain Hook": [],
-    "Maleficent": ["magic", "spellcaster", "fire", "fire-control", "teleport", "self-teleport", "giants", "size-change"],
+    "Maleficent": ["flight", "natural-flight", "magic", "spellcaster", "psychic", "mind-control", "fire", "fire-control", "electric", "electric-control", "teleport", "self-teleport", "giants", "size-change"],
     "Snow White": [],
     "Cinderella": [],
     "Buzz Lightyear": ["flight", "glide", "tech", "gadgets"],
-    "Woody": [],
+    "Woody": ["flight", "natural-flight"],
     "Mr. Incredible": [],
     "Elastigirl": ["flight", "pilot", "stealth", "infiltration"],
     "Dash": [],
@@ -15144,7 +15498,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Tigress": [],
     "SpongeBob SquarePants": ["aquatic", "water-breathing", "swimmer", "healing", "self-regeneration"],
     "Patrick Star": ["aquatic", "water-breathing", "swimmer", "healing", "self-regeneration"],
-    "Sandy Cheeks": ["aquatic", "swimmer", "tech", "gadgets", "inventor"],
+    "Sandy Cheeks": ["flight", "pilot", "aquatic", "swimmer", "tech", "gadgets", "inventor"],
     "Squidward": ["aquatic", "swimmer"],
     "Mr. Krabs": ["aquatic", "water-breathing", "swimmer"],
     "Plankton": ["aquatic", "swimmer", "tech", "gadgets", "inventor"],
@@ -15161,19 +15515,19 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Yogi Bear": [],
     "Popeye": [],
     "Bluto": [],
-    "Optimus Prime": ["tech", "robot-or-ai"],
-    "Megatron": ["flight", "natural-flight", "tech", "robot-or-ai"],
+    "Optimus Prime": ["flight", "powered-flight", "tech", "robot-or-ai", "giants", "giant-sized"],
+    "Megatron": ["flight", "natural-flight", "tech", "robot-or-ai", "giants", "giant-sized"],
     "Leonardo": ["aquatic", "swimmer", "stealth", "infiltration", "teleport", "self-teleport", "portals", "healing", "heals-others"],
-    "Raphael": ["stealth", "infiltration"],
-    "Michelangelo": ["stealth", "infiltration"],
+    "Raphael": ["aquatic", "swimmer", "stealth", "infiltration"],
+    "Michelangelo": ["aquatic", "swimmer", "fire", "fire-weapon", "stealth", "infiltration"],
     "Donatello": ["aquatic", "swimmer", "tech", "inventor", "stealth", "infiltration"],
-    "Master Splinter": [],
+    "Master Splinter": ["healing", "heals-others"],
     "Aang": ["flight", "glide", "aquatic", "swimmer", "water-control", "fire", "fire-control", "ice", "ice-control", "giants", "size-change"],
     "Toph Beifong": [],
-    "Zuko": ["fire", "fire-control", "electric", "electric-control"],
+    "Zuko": ["flight", "pilot", "fire", "fire-control", "electric", "electric-control", "stealth", "infiltration"],
     "Uncle Iroh": ["fire", "fire-control", "electric", "electric-control"],
     "Katara": ["aquatic", "water-control", "ice", "ice-control", "healing", "self-regeneration", "heals-others"],
-    "Sokka": [],
+    "Sokka": ["flight", "pilot", "stealth", "infiltration"],
     "Blossom": ["flight", "natural-flight", "ice", "ice-control"],
     "Bubbles": ["flight", "natural-flight"],
     "Buttercup": ["flight", "natural-flight"],
@@ -15193,8 +15547,8 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Bluey": [],
     "Hank Hill": [],
     "Bob Belcher": [],
-    "Rick Sanchez": ["flight", "pilot", "tech", "gadgets", "inventor", "teleport", "portals", "teleports-others"],
-    "Morty": ["teleport", "portals"],
+    "Rick Sanchez": ["flight", "pilot", "tech", "gadgets", "inventor", "teleport", "portals", "teleports-others", "healing", "self-regeneration"],
+    "Morty": ["tech", "gadgets", "teleport", "portals"],
     "Twilight Sparkle": ["flight", "natural-flight", "magic", "spellcaster", "teleport", "self-teleport"],
     "Rainbow Dash": ["flight", "natural-flight"],
     "Pinkie Pie": [],
@@ -16249,7 +16603,7 @@ const CHARACTER_ABILITY_SOURCE_TIERS = Object.freeze({
   // editorial: professionally edited press, film reference and academic publications
   'syfy.com':'editorial', 'comicbook.com':'editorial', 'thewrap.com':'editorial', 'themarysue.com':'editorial', 'tcm.com':'editorial',
   'nbclosangeles.com':'editorial', 'journals.le.ac.uk':'editorial',
-  'sideshow.com':'editorial', 'looper.com':'editorial',
+  'sideshow.com':'editorial', 'looper.com':'editorial', 'seibertron.com':'community', 'americanliterature.com':'community',
   'catalog.afi.com':'editorial', 'imfdb.org':'editorial', 'cbr.com':'editorial', 'gamerant.com':'editorial', 'gamesradar.com':'editorial', 'filmsite.org':'editorial',
   // community: open-edit wikis, fan sites and guide aggregators
   'en.wikipedia.org':'community', 'tvtropes.org':'community', 'comicvine.gamespot.com':'community', 'comicvine.com':'community',

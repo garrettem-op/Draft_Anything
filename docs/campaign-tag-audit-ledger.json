@@ -926,11 +926,11 @@
   "totals": {
     "characters": 1456,
     "forms": 327,
-    "abilityGranted": 2274,
-    "abilityMissing": 15198,
-    "traitGranted": 982,
+    "abilityGranted": 2301,
+    "abilityMissing": 15171,
+    "traitGranted": 998,
     "traitRejected": 167,
-    "traitUnreviewed": 4675,
+    "traitUnreviewed": 4659,
     "formTagsPending": 5232
   },
   "byPool": {
@@ -12864,10 +12864,10 @@
       "Wile E. Coyote": {
         "abilities": {
           "granted": [
+            "flight",
             "tech"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
@@ -13175,7 +13175,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Yosemite_Sam",
+            "reason": "He is a human cowboy or pirate with pistols, a bad temper and no powers."
           }
         }
       },
@@ -13321,10 +13323,11 @@
       "Mickey Mouse": {
         "abilities": {
           "granted": [
-            "magic"
+            "flight",
+            "magic",
+            "healing"
           ],
           "notGranted": [
-            "flight",
             "psychic",
             "aquatic",
             "fire",
@@ -13333,7 +13336,6 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -13602,7 +13604,9 @@
             "reason": "Her outfits change through Mulan (1998), from green and blue dress to army armor; red appears mainly in sashes and trim."
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://screenrant.com/disney-princesses-ages-how-old",
+            "reason": "She is sixteen years old in the animated film and so still a teenager."
           },
           "mortal": {
             "decision": "yes",
@@ -13638,7 +13642,9 @@
             "decision": "needs-individual-review"
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Simba",
+            "reason": "He is a playful cub for the first half of the film, the son of the king."
           },
           "mortal": {
             "decision": "needs-individual-review"
@@ -13682,7 +13688,9 @@
       },
       "Tarzan": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -13692,7 +13700,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -13748,7 +13755,9 @@
             "reason": "Her main outfit in Moana (2016) is red, a color the film's artists chose to signify royalty."
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Moana_(character)",
+            "reason": "She is sixteen years old in the first film, still a teenager."
           },
           "mortal": {
             "decision": "yes",
@@ -13762,7 +13771,8 @@
           "granted": [
             "flight",
             "magic",
-            "aquatic"
+            "aquatic",
+            "giants"
           ],
           "notGranted": [
             "psychic",
@@ -13772,8 +13782,7 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
-            "giants"
+            "healing"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -14056,17 +14065,17 @@
         "abilities": {
           "granted": [
             "magic",
+            "psychic",
             "aquatic",
+            "electric",
+            "stealth",
             "giants"
           ],
           "notGranted": [
             "flight",
-            "psychic",
             "fire",
             "ice",
-            "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing"
           ],
@@ -14629,7 +14638,9 @@
       },
       "Shan Yu": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -14639,7 +14650,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -14890,17 +14900,17 @@
       "Maleficent": {
         "abilities": {
           "granted": [
+            "flight",
             "magic",
+            "psychic",
             "fire",
+            "electric",
             "teleport",
             "giants"
           ],
           "notGranted": [
-            "flight",
-            "psychic",
             "aquatic",
             "ice",
-            "electric",
             "tech",
             "stealth",
             "healing"
@@ -14953,7 +14963,9 @@
             "decision": "needs-individual-review"
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://screenrant.com/disney-princesses-ages-how-old",
+            "reason": "She is fourteen years old in the original film, the youngest of the princesses."
           },
           "mortal": {
             "decision": "yes",
@@ -15037,9 +15049,10 @@
       },
       "Woody": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "flight"
+          ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
@@ -15568,7 +15581,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Puss_in_Boots_(franchise)",
+            "reason": "He is a swordsman who wins by skill and boldness, and his nine lives run out like a joke."
           }
         }
       },
@@ -15638,7 +15653,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Master_Shifu",
+            "reason": "He is a teacher who mastered kung fu by a lifetime of practice, not by a power he was born with."
           }
         }
       },
@@ -15674,7 +15691,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Tigress_(Kung_Fu_Panda)",
+            "reason": "She earned all her strength by twenty years of training and has no powers."
           }
         }
       },
@@ -15751,11 +15770,11 @@
       "Sandy Cheeks": {
         "abilities": {
           "granted": [
+            "flight",
             "aquatic",
             "tech"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "fire",
@@ -15781,7 +15800,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Sandy_Cheeks",
+            "reason": "She has no powers and gets by on science, fitness and karate."
           }
         }
       },
@@ -16181,7 +16202,9 @@
             "decision": "needs-individual-review"
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://scooby-doo.fandom.com/wiki/Shaggy_Rogers",
+            "reason": "He is a teenager, given as seventeen years old in the original material."
           },
           "mortal": {
             "decision": "yes",
@@ -16219,7 +16242,9 @@
             "decision": "needs-individual-review"
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Velma_Dinkley",
+            "reason": "She goes to high school with the rest of the gang in the original series."
           },
           "mortal": {
             "decision": "yes",
@@ -16371,10 +16396,11 @@
       "Optimus Prime": {
         "abilities": {
           "granted": [
-            "tech"
+            "flight",
+            "tech",
+            "giants"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
@@ -16383,8 +16409,7 @@
             "electric",
             "stealth",
             "teleport",
-            "healing",
-            "giants"
+            "healing"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -16409,7 +16434,8 @@
         "abilities": {
           "granted": [
             "flight",
-            "tech"
+            "tech",
+            "giants"
           ],
           "notGranted": [
             "magic",
@@ -16420,8 +16446,7 @@
             "electric",
             "stealth",
             "teleport",
-            "healing",
-            "giants"
+            "healing"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -16480,13 +16505,13 @@
       "Raphael": {
         "abilities": {
           "granted": [
+            "aquatic",
             "stealth"
           ],
           "notGranted": [
             "flight",
             "magic",
             "psychic",
-            "aquatic",
             "fire",
             "ice",
             "electric",
@@ -16507,7 +16532,9 @@
             "reason": "Curated red classification for this universe."
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://turtlepedia.fandom.com/wiki/Raphael_(Rise_of_the_TMNT)",
+            "reason": "He is one of the teenage brothers, fifteen years old in Rise of the TMNT."
           },
           "mortal": {
             "decision": "needs-individual-review"
@@ -16517,14 +16544,14 @@
       "Michelangelo": {
         "abilities": {
           "granted": [
+            "aquatic",
+            "fire",
             "stealth"
           ],
           "notGranted": [
             "flight",
             "magic",
             "psychic",
-            "aquatic",
-            "fire",
             "ice",
             "electric",
             "tech",
@@ -16542,7 +16569,9 @@
             "decision": "needs-individual-review"
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Michelangelo_(Teenage_Mutant_Ninja_Turtles)",
+            "reason": "He is the youngest of the four teenage brothers in every version."
           },
           "mortal": {
             "decision": "needs-individual-review"
@@ -16588,7 +16617,9 @@
       },
       "Master Splinter": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "healing"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -16600,7 +16631,6 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -16698,17 +16728,17 @@
       "Zuko": {
         "abilities": {
           "granted": [
+            "flight",
             "fire",
-            "electric"
+            "electric",
+            "stealth"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
             "ice",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -16812,9 +16842,11 @@
       },
       "Sokka": {
         "abilities": {
-          "granted": [],
-          "notGranted": [
+          "granted": [
             "flight",
+            "stealth"
+          ],
+          "notGranted": [
             "magic",
             "psychic",
             "aquatic",
@@ -16822,7 +16854,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -16998,7 +17029,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Professor_Utonium",
+            "reason": "He is a human scientist and a caring father without powers of his own."
           }
         }
       },
@@ -17251,7 +17284,9 @@
             "reason": "Curated kids classification for this universe."
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Lucy_van_Pelt",
+            "reason": "She is an ordinary child who runs a psychiatric booth for five cents."
           }
         }
       },
@@ -17550,7 +17585,8 @@
           "granted": [
             "flight",
             "tech",
-            "teleport"
+            "teleport",
+            "healing"
           ],
           "notGranted": [
             "magic",
@@ -17560,7 +17596,6 @@
             "ice",
             "electric",
             "stealth",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -17583,6 +17618,7 @@
       "Morty": {
         "abilities": {
           "granted": [
+            "tech",
             "teleport"
           ],
           "notGranted": [
@@ -17593,7 +17629,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "healing",
             "giants"
@@ -17613,7 +17648,9 @@
             "reason": "Curated kids classification for this universe."
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Morty_Smith",
+            "reason": "He is an ordinary human boy, and everything he does beyond that comes from gadgets."
           }
         }
       },

@@ -52,14 +52,14 @@
    mcu:"Miles Morales|Groot|Kitty Pryde",
    muppets:"Elmo|Abby Cadabby|Zoe|Baby Bear|Robin the Frog|Curly Bear|Ji-Young|Little Bird",
    games:"Atreus|Ellie|Ness|Ash Ketchum|Link|Amy Rose|Chrono|Kirby|Knuckles|Mega Man|Sonic the Hedgehog|Sora|Spyro|Tails",
-   toons:"Dash|Violet|Bluey|Bart Simpson|Lisa Simpson|Morty|Blossom|Bubbles|Buttercup|Aang|Katara|Toph Beifong|Sokka|Zuko|Lilo|Charlie Brown|Lucy van Pelt|Peppermint Patty|Peter Pan|Dexter|Flame Princess|Donatello|Fred Jones|Leonardo",
+   toons:"Dash|Violet|Bluey|Bart Simpson|Lisa Simpson|Morty|Blossom|Bubbles|Buttercup|Aang|Katara|Toph Beifong|Sokka|Zuko|Lilo|Charlie Brown|Lucy van Pelt|Peppermint Patty|Peter Pan|Dexter|Flame Princess|Donatello|Fred Jones|Leonardo|Michelangelo|Moana|Mulan|Raphael|Shaggy|Simba|Snow White|Velma",
    starwars:"Grogu|Omega|Ezra Bridger|Wicket"
  },
  mortal:{
    mcu:"Ant-Man|Ayo|Bullseye|Doc Ock|Erik Selvig|Hank Pym|Iron Man|Ironheart|Kang the Conqueror|Mole Man|Mysterio|Obadiah Stane|Okoye|The Wasp|Valentina Allegra de Fontaine|Vulture|War Machine|Whiplash",
    dc:"Black Manta|Booster Gold|The Atom (Ray Palmer)",
    games:"Nathan Drake|Sully|Joel Miller|Ellie|Lara Croft|Sam Fisher|Ezio Auditore|Altaïr|Leon S. Kennedy|Jill Valentine|Aloy|Chell|Alyx Vance|Zangief|Ash Ketchum|Big Boss|Dr. Eggman|Dr. Light|Dr. Neo Cortex|Dr. Wily|Duke Nukem|Falco Lombardi|Fox McCloud|Garrus Vakarian|Gordon Freeman|Isabelle|Jim Raynor|Jinx|Marcus Fenix|Marth|Professor Oak|Reinhardt|Solid Snake|Tifa Lockhart|Tom Nook",
-   toons:"Mulan|Moana|Phil|Tarzan|Shaggy|Velma|Fred Jones|Hank Hill|Bob Belcher|Sokka|Marge Simpson|Lisa Simpson|Bart Simpson|Charlie Brown|Peppermint Patty|Anna|Lilo|Aladdin|Jasmine|Belle|Gaston|Frollo|Phoebus|Cinderella|Snow White|Captain Hook|Bandit|Barney Rubble|Bluey|Elmer Fudd|Foghorn Leghorn|Fred Flintstone|Homer Simpson|Johnny Bravo",
+   toons:"Mulan|Moana|Phil|Tarzan|Shaggy|Velma|Fred Jones|Hank Hill|Bob Belcher|Sokka|Marge Simpson|Lisa Simpson|Bart Simpson|Charlie Brown|Peppermint Patty|Anna|Lilo|Aladdin|Jasmine|Belle|Gaston|Frollo|Phoebus|Cinderella|Snow White|Captain Hook|Bandit|Barney Rubble|Bluey|Elmer Fudd|Foghorn Leghorn|Fred Flintstone|Homer Simpson|Johnny Bravo|Lucy van Pelt|Master Shifu|Morty|Professor Utonium|Puss in Boots|Sandy Cheeks|Tigress|Yosemite Sam",
    starwars:"Han Solo|Lando Calrissian|Wedge Antilles|Nien Nunb|Admiral Ackbar|Mon Mothma|Bail Organa|Padmé Amidala|Jyn Erso|Cassian Andor|Saw Gerrera|Baze Malbus|Hera Syndulla|Sabine Wren|Poe Dameron|Finn|Rose Tico|Admiral Holdo|Grand Moff Tarkin|Grand Admiral Thrawn|Director Krennic|Moff Gideon|Stormtrooper|Death Trooper|Captain Phasma|General Hux|Boba Fett|Jango Fett|The Mandalorian|Bo-Katan Kryze|Cad Bane|Fennec Shand|Aurra Sing|Greedo|Cara Dune|Cobb Vanth|Greef Karga|Kuiil|Migs Mayfeld|Captain Rex|Commander Cody|Qi'ra|Tobias Beckett|Enfys Nest|Dryden Vos|Omega|Wicket|Jar Jar Binks"
  },
  red:{
@@ -95,6 +95,22 @@
  ]));
 
  const sourceNotes=Object.freeze({
+   "mortal:toons:Lucy van Pelt":{reason:"She is an ordinary child who runs a psychiatric booth for five cents.",url:"https://en.wikipedia.org/wiki/Lucy_van_Pelt"},
+   "mortal:toons:Master Shifu":{reason:"He is a teacher who mastered kung fu by a lifetime of practice, not by a power he was born with.",url:"https://en.wikipedia.org/wiki/Master_Shifu"},
+   "kids:toons:Michelangelo":{reason:"He is the youngest of the four teenage brothers in every version.",url:"https://en.wikipedia.org/wiki/Michelangelo_(Teenage_Mutant_Ninja_Turtles)"},
+   "kids:toons:Moana":{reason:"She is sixteen years old in the first film, still a teenager.",url:"https://en.wikipedia.org/wiki/Moana_(character)"},
+   "mortal:toons:Morty":{reason:"He is an ordinary human boy, and everything he does beyond that comes from gadgets.",url:"https://en.wikipedia.org/wiki/Morty_Smith"},
+   "kids:toons:Mulan":{reason:"She is sixteen years old in the animated film and so still a teenager.",url:"https://screenrant.com/disney-princesses-ages-how-old"},
+   "mortal:toons:Professor Utonium":{reason:"He is a human scientist and a caring father without powers of his own.",url:"https://en.wikipedia.org/wiki/Professor_Utonium"},
+   "mortal:toons:Puss in Boots":{reason:"He is a swordsman who wins by skill and boldness, and his nine lives run out like a joke.",url:"https://en.wikipedia.org/wiki/Puss_in_Boots_(franchise)"},
+   "kids:toons:Raphael":{reason:"He is one of the teenage brothers, fifteen years old in Rise of the TMNT.",url:"https://turtlepedia.fandom.com/wiki/Raphael_(Rise_of_the_TMNT)"},
+   "mortal:toons:Sandy Cheeks":{reason:"She has no powers and gets by on science, fitness and karate.",url:"https://en.wikipedia.org/wiki/Sandy_Cheeks"},
+   "kids:toons:Shaggy":{reason:"He is a teenager, given as seventeen years old in the original material.",url:"https://scooby-doo.fandom.com/wiki/Shaggy_Rogers"},
+   "kids:toons:Simba":{reason:"He is a playful cub for the first half of the film, the son of the king.",url:"https://en.wikipedia.org/wiki/Simba"},
+   "kids:toons:Snow White":{reason:"She is fourteen years old in the original film, the youngest of the princesses.",url:"https://screenrant.com/disney-princesses-ages-how-old"},
+   "mortal:toons:Tigress":{reason:"She earned all her strength by twenty years of training and has no powers.",url:"https://en.wikipedia.org/wiki/Tigress_(Kung_Fu_Panda)"},
+   "kids:toons:Velma":{reason:"She goes to high school with the rest of the gang in the original series.",url:"https://en.wikipedia.org/wiki/Velma_Dinkley"},
+   "mortal:toons:Yosemite Sam":{reason:"He is a human cowboy or pirate with pistols, a bad temper and no powers.",url:"https://en.wikipedia.org/wiki/Yosemite_Sam"},
    "mortal:toons:Bandit":{reason:"He is an ordinary working father in a town of dog families, with no powers.",url:"https://en.wikipedia.org/wiki/Bluey_(2018_TV_series)"},
    "mortal:toons:Barney Rubble":{reason:"He is an ordinary Stone Age husband, father and quarry worker with no powers.",url:"https://en.wikipedia.org/wiki/Barney_Rubble"},
    "mortal:toons:Bluey":{reason:"She is an ordinary child in a town of dog families, with no powers.",url:"https://en.wikipedia.org/wiki/Bluey_(2018_TV_series)"},

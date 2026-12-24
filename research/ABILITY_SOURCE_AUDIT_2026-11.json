@@ -1,20 +1,20 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "8ab80e138412f6a3c16177e58aaa5d1a8cc2c99b0763981334051eb65c226b68",
- "grants": 2274,
+ "indexDigest": "2728f0af9a65138eda0fb426411141c9feb0f23ca67a7d0786da577562afe7ae",
+ "grants": 2301,
  "totals": {
   "owner-ruling": 38,
   "corroborated": 11,
-  "credible": 1378,
-  "needs-review": 592,
+  "credible": 1390,
+  "needs-review": 607,
   "investigate": 0,
   "unsourced": 255
  },
  "checkedBy": {
   "owner": 38,
-  "review": 442,
-  "automated": 1539,
+  "review": 449,
+  "automated": 1559,
   "none": 255
  },
  "byPool": {
@@ -37,8 +37,8 @@
   "toons": {
    "owner-ruling": 9,
    "corroborated": 11,
-   "credible": 94,
-   "needs-review": 14,
+   "credible": 106,
+   "needs-review": 29,
    "investigate": 0,
    "unsourced": 25
   },
@@ -127,8 +127,8 @@
   "flight": {
    "owner-ruling": 6,
    "corroborated": 0,
-   "credible": 217,
-   "needs-review": 102,
+   "credible": 219,
+   "needs-review": 108,
    "investigate": 0,
    "unsourced": 73
   },
@@ -143,7 +143,7 @@
   "psychic": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 123,
+   "credible": 125,
    "needs-review": 49,
    "investigate": 0,
    "unsourced": 21
@@ -152,14 +152,14 @@
    "owner-ruling": 1,
    "corroborated": 4,
    "credible": 34,
-   "needs-review": 25,
+   "needs-review": 27,
    "investigate": 0,
    "unsourced": 38
   },
   "fire": {
    "owner-ruling": 1,
    "corroborated": 3,
-   "credible": 107,
+   "credible": 108,
    "needs-review": 19,
    "investigate": 0,
    "unsourced": 15
@@ -175,7 +175,7 @@
   "electric": {
    "owner-ruling": 2,
    "corroborated": 0,
-   "credible": 91,
+   "credible": 93,
    "needs-review": 43,
    "investigate": 0,
    "unsourced": 17
@@ -183,7 +183,7 @@
   "tech": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 110,
+   "credible": 111,
    "needs-review": 91,
    "investigate": 0,
    "unsourced": 32
@@ -191,8 +191,8 @@
   "stealth": {
    "owner-ruling": 8,
    "corroborated": 0,
-   "credible": 140,
-   "needs-review": 56,
+   "credible": 143,
+   "needs-review": 58,
    "investigate": 0,
    "unsourced": 4
   },
@@ -207,8 +207,8 @@
   "healing": {
    "owner-ruling": 1,
    "corroborated": 0,
-   "credible": 101,
-   "needs-review": 94,
+   "credible": 102,
+   "needs-review": 96,
    "investigate": 0,
    "unsourced": 12
   },
@@ -216,7 +216,7 @@
    "owner-ruling": 6,
    "corroborated": 2,
    "credible": 68,
-   "needs-review": 16,
+   "needs-review": 19,
    "investigate": 0,
    "unsourced": 7
   }
@@ -224,16 +224,16 @@
  "communityOnly": {
   "owner-ruling": 31,
   "corroborated": 1,
-  "credible": 1083,
-  "needs-review": 565,
+  "credible": 1094,
+  "needs-review": 580,
   "investigate": 0,
   "unsourced": 0
  },
  "hosts": {
   "community\tminecraft.wiki": 7,
-  "community\ten.wikipedia.org": 657,
+  "community\ten.wikipedia.org": 659,
   "official\ttombraider.com": 1,
-  "community\t*.fandom.com": 855,
+  "community\t*.fandom.com": 872,
   "official\tstarwars.com": 33,
   "official\tmarvel.com": 13,
   "community\tvimeo.com": 1,
@@ -245,19 +245,21 @@
   "dialogue\tsellingyourscreenplay.com": 2,
   "game-data\tpokemondb.net": 227,
   "community\tzeldawiki.wiki": 12,
-  "official\td23.com": 7,
+  "official\td23.com": 8,
   "official\tpixar.com": 1,
   "editorial\tsyfy.com": 1,
   "editorial\tsideshow.com": 1,
   "editorial\tthemarysue.com": 1,
   "editorial\tfxguide.com": 1,
-  "community\ttvtropes.org": 8,
+  "community\ttvtropes.org": 12,
   "editorial\tthewrap.com": 1,
   "community\tcomicbasics.com": 1,
   "community\tfortressofsolitude.co.za": 1,
   "community\tcomicvine.gamespot.com": 22,
   "community\tmarvelcodex.com": 1,
   "community\tautoassembly.org.uk": 1,
+  "community\tseibertron.com": 1,
+  "community\tkhwiki.com": 8,
   "editorial\tjournals.le.ac.uk": 1,
   "community\tlooneytuneswiki.com": 1,
   "community\tyoutube.com": 1,
@@ -282,7 +284,6 @@
   "community\twikibound.info": 2,
   "community\traymanpc.com": 2,
   "official\tcsassets.nintendo.com": 1,
-  "community\tkhwiki.com": 7,
   "game-data\tbulbapedia.bulbagarden.net": 4,
   "community\tstarwars.archivum.wiki": 1,
   "community\tranker.com": 3,
@@ -313,7 +314,8 @@
   "editorial\tfilmsite.org": 6,
   "dialogue\tthinkmovies.it": 1,
   "community\ttolkiengateway.net": 1,
-  "editorial\tgamerant.com": 3
+  "editorial\tgamerant.com": 3,
+  "community\tamericanliterature.com": 1
  },
  "conditions": [
   {
@@ -9427,6 +9429,20 @@
    "id": "toons:Wile E. Coyote",
    "pool": "toons",
    "character": "Wile E. Coyote",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://looneytunes.fandom.com/wiki/Wile_E._Coyote"
+  },
+  {
+   "id": "toons:Wile E. Coyote",
+   "pool": "toons",
+   "character": "Wile E. Coyote",
    "tag": "tech",
    "status": "credible",
    "checkedBy": "automated",
@@ -9479,6 +9495,19 @@
    "id": "toons:Mickey Mouse",
    "pool": "toons",
    "character": "Mickey Mouse",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "official"
+   ],
+   "source": "https://d23.com/this-day/mail-pilot-is-released/"
+  },
+  {
+   "id": "toons:Mickey Mouse",
+   "pool": "toons",
+   "character": "Mickey Mouse",
    "tag": "magic",
    "status": "credible",
    "checkedBy": "automated",
@@ -9489,6 +9518,19 @@
    "source": "https://en.wikipedia.org/wiki/Fantasia_(1940_film)",
    "gate": "candidate",
    "gateNote": "Borrowed sorcerer's magic; uncontrolled; one segment"
+  },
+  {
+   "id": "toons:Mickey Mouse",
+   "pool": "toons",
+   "character": "Mickey Mouse",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.khwiki.com/Mickey_Mouse"
   },
   {
    "id": "toons:Donald Duck",
@@ -9637,6 +9679,20 @@
    "source": "https://en.wikipedia.org/wiki/Baloo"
   },
   {
+   "id": "toons:Tarzan",
+   "pool": "toons",
+   "character": "Tarzan",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://americanliterature.com/author/edgar-rice-burroughs/book/tarzan-of-the-apes/chapter-x-the-fear-phantom"
+  },
+  {
    "id": "toons:Moana",
    "pool": "toons",
    "character": "Moana",
@@ -9687,6 +9743,20 @@
     "dialogue"
    ],
    "source": "https://www.thinkmovies.it/wp-content/uploads/2024/12/moana-2-read-the-screenplay.pdf"
+  },
+  {
+   "id": "toons:Maui",
+   "pool": "toons",
+   "character": "Maui",
+   "tag": "giants",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://disney.fandom.com/wiki/Maui"
   },
   {
    "id": "toons:Elsa",
@@ -9911,6 +9981,19 @@
    "id": "toons:Ursula",
    "pool": "toons",
    "character": "Ursula",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://disneyvillains.fandom.com/wiki/Ursula"
+  },
+  {
+   "id": "toons:Ursula",
+   "pool": "toons",
+   "character": "Ursula",
    "tag": "aquatic",
    "status": "corroborated",
    "checkedBy": "review",
@@ -9922,6 +10005,32 @@
    "source": "https://disneyvillains.fandom.com/wiki/Ursula",
    "gate": "stolen-item",
    "gateNote": "Water-breathing and swimming are her own; water control needs Triton's stolen trident."
+  },
+  {
+   "id": "toons:Ursula",
+   "pool": "toons",
+   "character": "Ursula",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://disneyvillains.fandom.com/wiki/Ursula"
+  },
+  {
+   "id": "toons:Ursula",
+   "pool": "toons",
+   "character": "Ursula",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://disneyvillains.fandom.com/wiki/Ursula"
   },
   {
    "id": "toons:Ursula",
@@ -10034,6 +10143,19 @@
    "source": "https://en.wikipedia.org/wiki/Mushu"
   },
   {
+   "id": "toons:Shan Yu",
+   "pool": "toons",
+   "character": "Shan Yu",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://disney.fandom.com/wiki/Shan_Yu"
+  },
+  {
    "id": "toons:Hades",
    "pool": "toons",
    "character": "Hades",
@@ -10103,6 +10225,19 @@
    "id": "toons:Maleficent",
    "pool": "toons",
    "character": "Maleficent",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://disney.fandom.com/wiki/Maleficent"
+  },
+  {
+   "id": "toons:Maleficent",
+   "pool": "toons",
+   "character": "Maleficent",
    "tag": "magic",
    "status": "corroborated",
    "checkedBy": "review",
@@ -10112,6 +10247,19 @@
     "editorial"
    ],
    "source": "https://en.wikipedia.org/wiki/Maleficent"
+  },
+  {
+   "id": "toons:Maleficent",
+   "pool": "toons",
+   "character": "Maleficent",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://disney.fandom.com/wiki/Maleficent"
   },
   {
    "id": "toons:Maleficent",
@@ -10128,6 +10276,19 @@
    "source": "https://en.wikipedia.org/wiki/Maleficent",
    "gate": "self-transformation",
    "gateNote": "Fire breath belongs to the dragon form she takes by her own magic."
+  },
+  {
+   "id": "toons:Maleficent",
+   "pool": "toons",
+   "character": "Maleficent",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://disney.fandom.com/wiki/Maleficent"
   },
   {
    "id": "toons:Maleficent",
@@ -10184,6 +10345,20 @@
     "community"
    ],
    "source": "https://pixar.fandom.com/wiki/Buzz_Lightyear"
+  },
+  {
+   "id": "toons:Woody",
+   "pool": "toons",
+   "character": "Woody",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://tvtropes.org/pmwiki/pmwiki.php/Film/WoodyWoodpecker"
   },
   {
    "id": "toons:Elastigirl",
@@ -10347,6 +10522,20 @@
    "id": "toons:Sandy Cheeks",
    "pool": "toons",
    "character": "Sandy Cheeks",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Recap/SpongeBobSquarePantsS1E8SandysRocketSqueakyBoots"
+  },
+  {
+   "id": "toons:Sandy Cheeks",
+   "pool": "toons",
+   "character": "Sandy Cheeks",
    "tag": "aquatic",
    "status": "unsourced",
    "checkedBy": "none",
@@ -10426,6 +10615,20 @@
    "id": "toons:Optimus Prime",
    "pool": "toons",
    "character": "Optimus Prime",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Transformers:_Age_of_Extinction"
+  },
+  {
+   "id": "toons:Optimus Prime",
+   "pool": "toons",
+   "character": "Optimus Prime",
    "tag": "tech",
    "status": "unsourced",
    "checkedBy": "none",
@@ -10434,6 +10637,20 @@
    "sourceTypes": [],
    "source": null,
    "basis": "Cybertronian robot strength"
+  },
+  {
+   "id": "toons:Optimus Prime",
+   "pool": "toons",
+   "character": "Optimus Prime",
+   "tag": "giants",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Transformers_(film)"
   },
   {
    "id": "toons:Megatron",
@@ -10460,6 +10677,20 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Megatron"
+  },
+  {
+   "id": "toons:Megatron",
+   "pool": "toons",
+   "character": "Megatron",
+   "tag": "giants",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.seibertron.com/energonpub/movie-character-height-andamp-weight-reference-here-t11829.php"
   },
   {
    "id": "toons:Leonardo",
@@ -10519,6 +10750,20 @@
    "id": "toons:Raphael",
    "pool": "toons",
    "character": "Raphael",
+   "tag": "aquatic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://turtlepedia.fandom.com/wiki/Donatello_(2003_TV_series)"
+  },
+  {
+   "id": "toons:Raphael",
+   "pool": "toons",
+   "character": "Raphael",
    "tag": "stealth",
    "status": "credible",
    "checkedBy": "automated",
@@ -10527,6 +10772,33 @@
     "community"
    ],
    "source": "https://turtlepedia.fandom.com/wiki/Raphael_(1987_TV_series)"
+  },
+  {
+   "id": "toons:Michelangelo",
+   "pool": "toons",
+   "character": "Michelangelo",
+   "tag": "aquatic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://turtlepedia.fandom.com/wiki/Donatello_(2003_TV_series)"
+  },
+  {
+   "id": "toons:Michelangelo",
+   "pool": "toons",
+   "character": "Michelangelo",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://turtlepedia.fandom.com/wiki/Michelangelo_(Rise_of_the_TMNT)"
   },
   {
    "id": "toons:Michelangelo",
@@ -10580,6 +10852,20 @@
     "community"
    ],
    "source": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/TeenageMutantNinjaTurtles2012S1E21KaraisVendetta"
+  },
+  {
+   "id": "toons:Master Splinter",
+   "pool": "toons",
+   "character": "Master Splinter",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://turtlepedia.fandom.com/wiki/Hamato_Yoshi_(2012_TV_series)"
   },
   {
    "id": "toons:Aang",
@@ -10650,6 +10936,20 @@
    "id": "toons:Zuko",
    "pool": "toons",
    "character": "Zuko",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://avatar.fandom.com/wiki/Hot_air_balloon"
+  },
+  {
+   "id": "toons:Zuko",
+   "pool": "toons",
+   "character": "Zuko",
    "tag": "fire",
    "status": "unsourced",
    "checkedBy": "none",
@@ -10671,6 +10971,20 @@
    "sourceTypes": [],
    "source": null,
    "basis": "lightning redirection"
+  },
+  {
+   "id": "toons:Zuko",
+   "pool": "toons",
+   "character": "Zuko",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://avatar.fandom.com/wiki/Zuko"
   },
   {
    "id": "toons:Uncle Iroh",
@@ -10738,6 +11052,33 @@
     "community"
    ],
    "source": "https://avatar.fandom.com/wiki/Healing"
+  },
+  {
+   "id": "toons:Sokka",
+   "pool": "toons",
+   "character": "Sokka",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://avatar.fandom.com/wiki/Hot_air_balloon"
+  },
+  {
+   "id": "toons:Sokka",
+   "pool": "toons",
+   "character": "Sokka",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://avatar.fandom.com/wiki/Sokka"
   },
   {
    "id": "toons:Blossom",
@@ -10881,6 +11222,33 @@
    "sourceTypes": [],
    "source": null,
    "basis": "Portal gun"
+  },
+  {
+   "id": "toons:Rick Sanchez",
+   "pool": "toons",
+   "character": "Rick Sanchez",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/RickAndMortyRickSanchez"
+  },
+  {
+   "id": "toons:Morty",
+   "pool": "toons",
+   "character": "Morty",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://tvtropes.org/Characters/RickAndMortyMortySmith"
   },
   {
    "id": "toons:Morty",
