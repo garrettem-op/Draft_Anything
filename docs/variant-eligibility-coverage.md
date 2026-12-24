@@ -14,7 +14,7 @@ and need no record.
 | --- | ---: |
 | Catalog forms | 327 |
 | Forms with at least one reviewed decision | 327 |
-| Reviewed form decisions | 3430 |
+| Reviewed form decisions | 3536 |
 | Forms with no reviewed decision (follow-up) | 0 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -190,14 +190,14 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | harrypotter:Severus Snape → Snape as Half-Blood Prince | magic, flight, psychic, stealth, teleport, healing | giants, aquatic, fire, ice, electric, tech, red, kids, mortal |
 | harrypotter:Sirius Black → Sirius (Animagus Dog) | stealth, magic | flight, psychic, aquatic, fire, ice, electric, tech, teleport, healing, giants, red, kids, mortal |
 | invincible:Invincible → Emperor Mark | flight | red, kids, mortal |
-| lotr:Beorn → Beorn (Bear Form) | — | mortal, flight |
-| lotr:Gandalf → Gandalf the White | magic | — |
-| lotr:Gandalf → Olórin (Uncloaked Maia) | magic | — |
-| lotr:Gollum (Sméagol) → Sméagol (Before the Ring) | — | stealth, flight |
-| lotr:Morgoth (Melkor) → Melkor Unbound | magic | mortal |
-| lotr:Saruman → Saruman of Many Colours | magic | mortal |
-| lotr:Sauron → Annatar, Lord of Gifts | stealth | mortal |
-| lotr:Sauron → Sauron with the One Ring | magic | mortal |
+| lotr:Beorn → Beorn (Bear Form) | magic, giants | mortal, flight, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, healing, red, kids |
+| lotr:Gandalf → Gandalf the White | magic, psychic, fire, healing | flight, aquatic, ice, electric, tech, stealth, teleport, giants, red, kids, mortal |
+| lotr:Gandalf → Olórin (Uncloaked Maia) | magic, psychic, fire, stealth | flight, aquatic, ice, electric, tech, teleport, healing, giants, red, kids, mortal |
+| lotr:Gollum (Sméagol) → Sméagol (Before the Ring) | aquatic, mortal | stealth, flight, magic, psychic, fire, ice, electric, tech, teleport, healing, giants, red, kids |
+| lotr:Morgoth (Melkor) → Melkor Unbound | magic, psychic, fire, ice, giants | mortal, flight, aquatic, electric, tech, stealth, teleport, healing, red, kids |
+| lotr:Saruman → Saruman of Many Colours | magic, psychic, fire, electric, tech | mortal, flight, aquatic, ice, stealth, teleport, healing, giants, red, kids |
+| lotr:Sauron → Annatar, Lord of Gifts | stealth, magic, psychic | mortal, flight, aquatic, fire, ice, electric, tech, teleport, healing, giants, red, kids |
+| lotr:Sauron → Sauron with the One Ring | magic, psychic, fire | mortal, flight, aquatic, ice, electric, tech, stealth, teleport, healing, giants, red, kids |
 | mcu:Adam Warlock → Magus (Corrupted Warlock) | flight, magic, healing | mortal, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, giants, red, kids |
 | mcu:Beast → Cat-Beast | flight, tech, healing | mortal, magic, psychic, aquatic, fire, ice, electric, stealth, teleport, giants, red, kids |
 | mcu:Black Panther → Black Panther with Infinity Gauntlet | teleport, tech, flight, stealth, healing | magic, psychic, aquatic, fire, ice, electric, giants, red, kids, mortal |

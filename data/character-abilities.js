@@ -16210,9 +16210,533 @@ const CHARACTER_ABILITY_RECORDS_VERIFY_HARRYPOTTER_1 = {
     }
   ]
 };
+/* Hourly campaign check, Middle-earth (2026-12-24): sourced grants the review found missing. */
+const CHARACTER_ABILITY_RECORDS_VERIFY_LOTR_1 = {
+  "lotr:Aragorn": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He serves two kingdoms under the false name Thorongil and burns the fleet of Umbar in a surprise raid by night.",
+      "source": "https://tolkiengateway.net/wiki/Aragorn",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "lotr:Beren Erchamion": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He enters enemy land in the shape of an Orc with Finrod and later reaches the throne of Angband disguised as one of Sauron's beasts.",
+      "source": "https://tolkiengateway.net/wiki/Beren",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "limitation": "The disguises are worked by Finrod and Lúthien",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "lotr:Isildur": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "invisibility"
+      ],
+      "kind": "infiltration",
+      "feat": "He goes in disguise to steal a fruit of the White Tree under guard, and he later vanishes from the Gladden Fields by putting on the Ring.",
+      "source": "https://tolkiengateway.net/wiki/Isildur",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "limitation": "Invisible only with the Ring",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "lotr:Tuor": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He travels past roads held by Orcs to hidden Gondolin under a cloak that hides him from foes.",
+      "source": "https://tolkiengateway.net/wiki/Tuor",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "limitation": "Needs the cloak of Ulmo",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "lotr:Éowyn": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "She rides to war in the ranks of Rohan disguised as the soldier Dernhelm, against the order of the king, and unmasks only before the Witch-king.",
+      "source": "https://tolkiengateway.net/wiki/%C3%89owyn",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "lotr:Samwise Gamgee": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "invisibility",
+      "feat": "He wears the Ring to pass unseen by Orcs at Cirith Ungol, and he crosses Mordor with Frodo in Orc gear.",
+      "source": "https://en.wikipedia.org/wiki/The_Return_of_the_King",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "limitation": "Invisible only with the Ring",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "lotr:Arwen Undómiel": [
+    {
+      "tag": "magic",
+      "tags": [
+        "spellcaster"
+      ],
+      "kind": "spellcaster",
+      "feat": "She calls the river down on the Nazgûl with an Elvish incantation at the ford in the 2001 film.",
+      "source": "https://tolkiengateway.net/wiki/Arwen",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "limitation": "Film version",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "aquatic",
+      "tags": [
+        "water-control"
+      ],
+      "kind": "water-control",
+      "feat": "She raises the Bruinen in a flood with horses of foam that sweeps nine Black Riders away in the 2001 film.",
+      "source": "https://tolkiengateway.net/wiki/Arwen",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "limitation": "Controls water; does not breathe it",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "lotr:Beleg Cúthalion": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He creeps by night into an Orc camp, shoots the wolf sentinels one by one and carries Túrin out.",
+      "source": "https://tolkiengateway.net/wiki/Beleg",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "lotr:Celebrimbor": [
+    {
+      "tag": "magic",
+      "tags": [
+        "magic-item"
+      ],
+      "kind": "magic-item",
+      "feat": "He forges the Three Rings, the greatest enchanted works of the Elves, and in Shadow of War he makes a new Ring of Power and wears it.",
+      "source": "https://en.wikipedia.org/wiki/Celebrimbor",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "He bends Orcs to his will by branding them and leads an army of them against Sauron in Shadow of Mordor and Shadow of War.",
+      "source": "https://lotr.fandom.com/wiki/Celebrimbor",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "limitation": "Game version",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "lotr:Elrond": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "He talks with Galadriel by thought over a great distance in the 2002 film and with her and Gandalf in the last book.",
+      "source": "https://tolkiengateway.net/wiki/Elrond",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "aquatic",
+      "tags": [
+        "water-control"
+      ],
+      "kind": "water-control",
+      "feat": "He commands the river at Rivendell and floods the Bruinen to sweep the Nazgûl away.",
+      "source": "https://lotr.fandom.com/wiki/Elrond",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "limitation": "Controls water; does not breathe it",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "lotr:Finrod Felagund": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "He finds that he can read in the minds of Men the thoughts they wish to speak when he first meets the people of Bëor.",
+      "source": "https://en.wikipedia.org/wiki/The_Silmarillion",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "limitation": "Reads only what others are willing to share",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He leads Beren and ten Elves north in the shape and gear of Orcs, changed by his own arts.",
+      "source": "https://tolkiengateway.net/wiki/Finrod",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "lotr:Fëanor": [
+    {
+      "tag": "magic",
+      "tags": [
+        "magic-item"
+      ],
+      "kind": "magic-item",
+      "feat": "He captures the light of the Two Trees in the Silmarils, the most powerful enchanted jewels ever made, and also creates the palantíri.",
+      "source": "https://tolkiengateway.net/wiki/F%C3%ABanor",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "limitation": "His magic lies in what he makes",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "lotr:Thranduil": [
+    {
+      "tag": "magic",
+      "tags": [
+        "innate-magic"
+      ],
+      "kind": "innate-magic",
+      "feat": "He throws enchanted sleep over anyone who breaks into his forest feasts, and in the films he shows Thorin an illusion of his own burned face.",
+      "source": "https://lotr.fandom.com/wiki/Thranduil",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "lotr:Irmo (Lórien)": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "He is the master of visions and dreams and guides the sleeping minds of the Elves with them.",
+      "source": "https://tolkiengateway.net/wiki/Irmo",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "limitation": "Works through dreams",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "lotr:Ulmo": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "He sends Turgon and Finrod dreams that tell them to look for hidden strongholds.",
+      "source": "https://tolkiengateway.net/wiki/Turgon",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "limitation": "Works through dreams and water",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "lotr:Gandalf": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "He talks with Galadriel by thought during the White Council in the film and with her and Elrond on the road home in the last book.",
+      "source": "https://tolkiengateway.net/wiki/%C3%93sanwe",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-control"
+      ],
+      "kind": "electric-control",
+      "feat": "He kills goblins with a flash like lightning in the cave and hurls lightning and fire at the Nazgûl on Weathertop.",
+      "source": "https://lotr.fandom.com/wiki/Gandalf",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He enters the fortress of Dol Guldur twice in secret and comes out with the map and key of Thráin.",
+      "source": "https://tolkiengateway.net/wiki/Gandalf",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "heals-others"
+      ],
+      "kind": "heals-others",
+      "feat": "He once healed the Lord of the Eagles of an arrow wound, and he brings Thorin round with a spell after the fight with Azog in the film.",
+      "source": "https://lotr.fandom.com/wiki/Gandalf",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "lotr:Radagast": [
+    {
+      "tag": "healing",
+      "tags": [
+        "heals-others"
+      ],
+      "kind": "heals-others",
+      "feat": "He saves the poisoned hedgehog Sebastian with a healing spell in An Unexpected Journey.",
+      "source": "https://lotr.fandom.com/wiki/Radagast",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "lotr:Saruman": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "He sways hearts with his voice, and in the film he possesses Théoden from afar until Gandalf drives him out.",
+      "source": "https://tolkiengateway.net/wiki/Saruman",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "He sends a stream of magical fire against the walls of Helm's Deep in the 1978 film and throws a fireball as a game power.",
+      "source": "https://lotr.fandom.com/wiki/Saruman",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-control"
+      ],
+      "kind": "electric-control",
+      "feat": "He strikes with a Lightning Blast in the Battle for Middle-earth games, one of his standard powers there.",
+      "source": "https://lotr.fandom.com/wiki/Saruman",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "limitation": "Game version",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "inventor"
+      ],
+      "kind": "inventor",
+      "feat": "He builds the forges and machines of Isengard and the blasting powder that breaches the wall at Helm's Deep.",
+      "source": "https://tolkiengateway.net/wiki/Saruman",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "lotr:Sauron": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "He takes the form of a huge vampire bat and flies from Huan to Taur-nu-Fuin.",
+      "source": "https://en.wikipedia.org/wiki/The_Silmarillion",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "limitation": "Only in vampire shape",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "He throws flames around himself in the Hobbit films, and his bare hand burns like fire.",
+      "source": "https://tolkiengateway.net/wiki/Sauron",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He lives among the Elven smiths under the name Annatar and learns their craft before they know who he is.",
+      "source": "https://en.wikipedia.org/wiki/Sauron",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "lotr:Morgoth (Melkor)": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "He chains the wills of captives by the dread of his eyes, so that even after release they do his will.",
+      "source": "https://en.wikipedia.org/wiki/The_Silmarillion",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "ice",
+      "tags": [
+        "ice-control"
+      ],
+      "kind": "ice-control",
+      "feat": "He comes to Middle-earth armed with cold and fire, clad in ice, and spreads endless winter from Utumno.",
+      "source": "https://tolkiengateway.net/wiki/Morgoth",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "lotr:Durin's Bane": [
+    {
+      "tag": "magic",
+      "tags": [
+        "spellcaster"
+      ],
+      "kind": "spellcaster",
+      "feat": "It breaks the shutting spell of Gandalf with a counter-spell of its own at the door of the Chamber of Mazarbul.",
+      "source": "https://lotr.fandom.com/wiki/Durin%27s_Bane",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "lotr:Witch-king of Angmar": [
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-weapon"
+      ],
+      "kind": "fire-weapon",
+      "feat": "He lifts his sword before the gate of Minas Tirith and flames run down the blade.",
+      "source": "https://tolkiengateway.net/wiki/Witch-king",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "lotr:Gwaihir": [
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "He is an eagle so large that he flies with a grown man on his back, far beyond the scale of any real bird.",
+      "source": "https://tolkiengateway.net/wiki/Great_Eagles",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "lotr:Landroval": [
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "He is one of the Great Eagles, big enough to bear a rider through the smoke of Mount Doom and to fight the flying mounts of the Nazgûl.",
+      "source": "https://tolkiengateway.net/wiki/Great_Eagles",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "lotr:Thorondor": [
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "He has wings that span thirty fathoms, about one hundred and eighty feet.",
+      "source": "https://tolkiengateway.net/wiki/Thorondor",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "lotr:Shelob": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "She pursues prey without a sound through the dark of her tunnels and takes Frodo from behind at the exit.",
+      "source": "https://lotr.fandom.com/wiki/Shelob",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "lotr:Troll Chieftain": [
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "He is one of the great trolls of Mordor, a race of twelve feet or more in the books and ten to fifteen feet in the film.",
+      "source": "https://tolkiengateway.net/wiki/Trolls",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "lotr:Beorn": [
+    {
+      "tag": "magic",
+      "tags": [
+        "innate-magic"
+      ],
+      "kind": "innate-magic",
+      "feat": "He changes into a great black bear at will, a shape-changing enchantment that runs in his family.",
+      "source": "https://en.wikipedia.org/wiki/Beorn",
+      "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ]
+};
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS, CHARACTER_ABILITY_RECORDS_EDITING_HUB, CHARACTER_ABILITY_RECORDS_VERIFY_DC_1, CHARACTER_ABILITY_RECORDS_VERIFY_DC_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_1, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_4, CHARACTER_ABILITY_RECORDS_VERIFY_FLASH_THOR, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_1, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_2, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_1, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_2, CHARACTER_ABILITY_RECORDS_VERIFY_HARRYPOTTER_1]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS, CHARACTER_ABILITY_RECORDS_EDITING_HUB, CHARACTER_ABILITY_RECORDS_VERIFY_DC_1, CHARACTER_ABILITY_RECORDS_VERIFY_DC_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_1, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_4, CHARACTER_ABILITY_RECORDS_VERIFY_FLASH_THOR, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_1, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_2, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_1, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_2, CHARACTER_ABILITY_RECORDS_VERIFY_HARRYPOTTER_1, CHARACTER_ABILITY_RECORDS_VERIFY_LOTR_1]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -17430,64 +17954,64 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
   }),
   lotr: Object.freeze({
     "Frodo Baggins": ["stealth", "invisibility"],
-    "Samwise Gamgee": [],
+    "Samwise Gamgee": ["stealth", "infiltration"],
     "Meriadoc Brandybuck": [],
     "Peregrin Took": [],
     "Bilbo Baggins": ["stealth", "invisibility"],
     "Gollum (Sméagol)": ["aquatic", "swimmer", "stealth", "infiltration"],
-    "Gandalf": ["magic", "spellcaster", "magic-item", "fire", "fire-control"],
-    "Saruman": ["magic", "spellcaster"],
-    "Radagast": ["magic", "spellcaster"],
-    "Aragorn": ["healing", "heals-others"],
+    "Gandalf": ["magic", "spellcaster", "magic-item", "psychic", "telepathy", "fire", "fire-control", "electric", "electric-control", "stealth", "infiltration", "healing", "heals-others"],
+    "Saruman": ["magic", "spellcaster", "psychic", "mind-control", "fire", "fire-control", "electric", "electric-control", "tech", "inventor"],
+    "Radagast": ["magic", "spellcaster", "healing", "heals-others"],
+    "Aragorn": ["stealth", "infiltration", "healing", "heals-others"],
     "Boromir": [],
     "Faramir": ["stealth", "infiltration"],
     "Denethor II": [],
-    "Arwen Undómiel": [],
-    "Elrond": ["magic", "magic-item", "healing", "heals-others"],
+    "Arwen Undómiel": ["magic", "spellcaster", "aquatic", "water-control"],
+    "Elrond": ["magic", "magic-item", "psychic", "telepathy", "aquatic", "water-control", "healing", "heals-others"],
     "Galadriel": ["magic", "magic-item", "psychic", "telepathy"],
     "Celeborn": [],
     "Legolas": [],
     "Gimli": [],
-    "Thranduil": [],
+    "Thranduil": ["magic", "innate-magic"],
     "Glorfindel": [],
     "Círdan the Shipwright": [],
     "Gil-galad": [],
-    "Celebrimbor": [],
-    "Isildur": [],
+    "Celebrimbor": ["magic", "magic-item", "psychic", "mind-control"],
+    "Isildur": ["stealth", "invisibility"],
     "Elendil": [],
     "Anárion": [],
     "Théoden": [],
-    "Éowyn": [],
+    "Éowyn": ["stealth", "infiltration"],
     "Éomer": [],
     "Gríma Wormtongue": [],
     "Treebeard": ["giants", "giant-sized"],
     "Quickbeam": [],
-    "Sauron": ["magic", "spellcaster", "psychic", "telepathy"],
-    "Witch-king of Angmar": ["flight", "mount", "magic", "spellcaster", "stealth", "invisibility"],
+    "Sauron": ["flight", "natural-flight", "magic", "spellcaster", "psychic", "telepathy", "fire", "fire-control", "stealth", "infiltration"],
+    "Witch-king of Angmar": ["flight", "mount", "magic", "spellcaster", "fire", "fire-weapon", "stealth", "invisibility"],
     "Khamûl the Easterling": ["flight", "mount", "stealth", "invisibility"],
     "Mouth of Sauron": ["magic", "spellcaster"],
-    "Shelob": ["giants", "giant-sized"],
-    "Durin's Bane": ["fire", "fire-control", "giants", "giant-sized"],
+    "Shelob": ["stealth", "infiltration", "giants", "giant-sized"],
+    "Durin's Bane": ["magic", "spellcaster", "fire", "fire-control", "giants", "giant-sized"],
     "Smaug": ["flight", "natural-flight", "fire", "fire-control", "giants", "giant-sized"],
-    "Gwaihir": ["flight", "natural-flight"],
-    "Thorondor": ["flight", "natural-flight"],
-    "Landroval": ["flight", "natural-flight"],
+    "Gwaihir": ["flight", "natural-flight", "giants", "giant-sized"],
+    "Thorondor": ["flight", "natural-flight", "giants", "giant-sized"],
+    "Landroval": ["flight", "natural-flight", "giants", "giant-sized"],
     "Thorin Oakenshield": [],
     "Balin": [],
     "Dwalin": [],
     "Dáin II Ironfoot": [],
     "Glóin": [],
     "Bard the Bowman": [],
-    "Beorn": ["giants", "size-change"],
+    "Beorn": ["magic", "innate-magic", "giants", "size-change"],
     "Azog": [],
     "Bolg": [],
     "Uglúk": [],
     "Shagrat": [],
     "Gorbag": [],
-    "Troll Chieftain": [],
-    "Morgoth (Melkor)": ["magic", "spellcaster", "fire", "fire-control", "giants", "giant-sized"],
+    "Troll Chieftain": ["giants", "giant-sized"],
+    "Morgoth (Melkor)": ["magic", "spellcaster", "psychic", "mind-control", "fire", "fire-control", "ice", "ice-control", "giants", "giant-sized"],
     "Ungoliant": ["stealth", "infiltration", "giants", "size-change"],
-    "Fëanor": [],
+    "Fëanor": ["magic", "magic-item"],
     "Fingolfin": [],
     "Finwë": [],
     "Finarfin": [],
@@ -17498,22 +18022,22 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Curufin": [],
     "Amrod": [],
     "Amras": [],
-    "Finrod Felagund": ["magic", "spellcaster"],
+    "Finrod Felagund": ["magic", "spellcaster", "psychic", "telepathy", "stealth", "infiltration"],
     "Turgon": [],
     "Aredhel": [],
     "Idril Celebrindal": [],
-    "Tuor": [],
+    "Tuor": ["stealth", "infiltration"],
     "Eärendil": ["flight", "pilot"],
     "Elwing": ["flight", "natural-flight"],
     "Dior Eluchíl": [],
     "Lúthien Tinúviel": ["magic", "spellcaster", "stealth", "infiltration", "healing", "heals-others"],
-    "Beren Erchamion": [],
+    "Beren Erchamion": ["stealth", "infiltration"],
     "Húrin Thalion": [],
     "Túrin Turambar": [],
     "Nienor Níniel": [],
     "Thingol": [],
     "Melian": ["magic", "spellcaster"],
-    "Beleg Cúthalion": [],
+    "Beleg Cúthalion": ["stealth", "infiltration"],
     "Mablung": [],
     "Huan the Hound": [],
     "Carcharoth": ["giants", "giant-sized"],
@@ -17528,12 +18052,12 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Tar-Aldarion": [],
     "Manwë": ["magic", "spellcaster"],
     "Varda (Elbereth)": ["magic", "spellcaster"],
-    "Ulmo": ["magic", "spellcaster", "aquatic", "water-control"],
+    "Ulmo": ["magic", "spellcaster", "psychic", "telepathy", "aquatic", "water-control"],
     "Aulë": ["magic", "spellcaster"],
     "Yavanna": ["magic", "spellcaster"],
     "Námo (Mandos)": ["magic", "spellcaster"],
     "Vairë": ["magic", "spellcaster"],
-    "Irmo (Lórien)": ["magic", "spellcaster"],
+    "Irmo (Lórien)": ["magic", "spellcaster", "psychic", "telepathy"],
     "Estë": ["magic", "spellcaster", "healing", "heals-others"],
     "Nienna": ["magic", "spellcaster", "healing", "heals-others"],
     "Oromë": ["magic", "magic-item"],

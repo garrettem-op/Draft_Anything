@@ -926,11 +926,11 @@
   "totals": {
     "characters": 1456,
     "forms": 327,
-    "abilityGranted": 2398,
-    "abilityMissing": 15074,
-    "traitGranted": 1003,
+    "abilityGranted": 2439,
+    "abilityMissing": 15033,
+    "traitGranted": 1012,
     "traitRejected": 167,
-    "traitUnreviewed": 4654,
+    "traitUnreviewed": 4645,
     "formTagsPending": 5232
   },
   "byPool": {
@@ -39900,7 +39900,9 @@
       },
       "Samwise Gamgee": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -39910,7 +39912,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -40082,18 +40083,18 @@
         "abilities": {
           "granted": [
             "magic",
-            "fire"
+            "psychic",
+            "fire",
+            "electric",
+            "stealth",
+            "healing"
           ],
           "notGranted": [
             "flight",
-            "psychic",
             "aquatic",
             "ice",
-            "electric",
             "tech",
-            "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -40116,16 +40117,16 @@
       "Saruman": {
         "abilities": {
           "granted": [
-            "magic"
+            "magic",
+            "psychic",
+            "fire",
+            "electric",
+            "tech"
           ],
           "notGranted": [
             "flight",
-            "psychic",
             "aquatic",
-            "fire",
             "ice",
-            "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -40151,7 +40152,8 @@
       "Radagast": {
         "abilities": {
           "granted": [
-            "magic"
+            "magic",
+            "healing"
           ],
           "notGranted": [
             "flight",
@@ -40163,7 +40165,6 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -40186,6 +40187,7 @@
       "Aragorn": {
         "abilities": {
           "granted": [
+            "stealth",
             "healing"
           ],
           "notGranted": [
@@ -40197,7 +40199,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "giants"
           ],
@@ -40333,12 +40334,13 @@
       },
       "Arwen Undómiel": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "magic",
+            "aquatic"
+          ],
           "notGranted": [
             "flight",
-            "magic",
             "psychic",
-            "aquatic",
             "fire",
             "ice",
             "electric",
@@ -40371,12 +40373,12 @@
         "abilities": {
           "granted": [
             "magic",
+            "psychic",
+            "aquatic",
             "healing"
           ],
           "notGranted": [
             "flight",
-            "psychic",
-            "aquatic",
             "fire",
             "ice",
             "electric",
@@ -40547,10 +40549,11 @@
       },
       "Thranduil": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "magic"
+          ],
           "notGranted": [
             "flight",
-            "magic",
             "psychic",
             "aquatic",
             "fire",
@@ -40683,11 +40686,12 @@
       },
       "Celebrimbor": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "magic",
+            "psychic"
+          ],
           "notGranted": [
             "flight",
-            "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
@@ -40717,7 +40721,9 @@
       },
       "Isildur": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -40727,7 +40733,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -40861,7 +40866,9 @@
       },
       "Éowyn": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -40871,7 +40878,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -41041,17 +41047,17 @@
       "Sauron": {
         "abilities": {
           "granted": [
+            "flight",
             "magic",
-            "psychic"
+            "psychic",
+            "fire",
+            "stealth"
           ],
           "notGranted": [
-            "flight",
             "aquatic",
-            "fire",
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -41078,12 +41084,12 @@
           "granted": [
             "flight",
             "magic",
+            "fire",
             "stealth"
           ],
           "notGranted": [
             "psychic",
             "aquatic",
-            "fire",
             "ice",
             "electric",
             "tech",
@@ -41181,6 +41187,7 @@
       "Shelob": {
         "abilities": {
           "granted": [
+            "stealth",
             "giants"
           ],
           "notGranted": [
@@ -41192,7 +41199,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing"
           ],
@@ -41218,12 +41224,12 @@
       "Durin's Bane": {
         "abilities": {
           "granted": [
+            "magic",
             "fire",
             "giants"
           ],
           "notGranted": [
             "flight",
-            "magic",
             "psychic",
             "aquatic",
             "ice",
@@ -41292,7 +41298,8 @@
       "Gwaihir": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "giants"
           ],
           "notGranted": [
             "magic",
@@ -41304,8 +41311,7 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
-            "giants"
+            "healing"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -41327,7 +41333,8 @@
       "Thorondor": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "giants"
           ],
           "notGranted": [
             "magic",
@@ -41339,8 +41346,7 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
-            "giants"
+            "healing"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -41362,7 +41368,8 @@
       "Landroval": {
         "abilities": {
           "granted": [
-            "flight"
+            "flight",
+            "giants"
           ],
           "notGranted": [
             "magic",
@@ -41374,8 +41381,7 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
-            "giants"
+            "healing"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -41617,11 +41623,11 @@
       "Beorn": {
         "abilities": {
           "granted": [
+            "magic",
             "giants"
           ],
           "notGranted": [
             "flight",
-            "magic",
             "psychic",
             "aquatic",
             "fire",
@@ -41679,7 +41685,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Azog",
+            "reason": "Azog is an ordinary Orc soldier who bleeds and dies like any trooper and has no special power."
           }
         }
       },
@@ -41713,7 +41721,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Bolg",
+            "reason": "Bolg is an ordinary Orc soldier who bleeds and dies like any trooper and has no special power."
           }
         }
       },
@@ -41747,7 +41757,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Ugl%C3%BAk",
+            "reason": "Uglúk is an Uruk captain who marches hard and fights well, and he is killed sword to sword by Éomer; he has no special power."
           }
         }
       },
@@ -41781,7 +41793,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Shagrat",
+            "reason": "Shagrat is an ordinary Orc soldier who bleeds and dies like any trooper and has no special power."
           }
         }
       },
@@ -41815,13 +41829,17 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Gorbag",
+            "reason": "Gorbag is an ordinary Orc soldier who bleeds and dies like any trooper and has no special power."
           }
         }
       },
       "Troll Chieftain": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "giants"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -41833,8 +41851,7 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
-            "giants"
+            "healing"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -41859,14 +41876,14 @@
         "abilities": {
           "granted": [
             "magic",
+            "psychic",
             "fire",
+            "ice",
             "giants"
           ],
           "notGranted": [
             "flight",
-            "psychic",
             "aquatic",
-            "ice",
             "electric",
             "tech",
             "stealth",
@@ -41929,10 +41946,11 @@
       },
       "Fëanor": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "magic"
+          ],
           "notGranted": [
             "flight",
-            "magic",
             "psychic",
             "aquatic",
             "fire",
@@ -42316,17 +42334,17 @@
       "Finrod Felagund": {
         "abilities": {
           "granted": [
-            "magic"
+            "magic",
+            "psychic",
+            "stealth"
           ],
           "notGranted": [
             "flight",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -42456,7 +42474,9 @@
       },
       "Tuor": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -42466,7 +42486,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -42484,7 +42503,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Tuor",
+            "reason": "Tuor is a mortal Man who wins fights with an axe and courage; only after his last voyage do the Elves count him among their own."
           }
         }
       },
@@ -42633,7 +42654,9 @@
       },
       "Beren Erchamion": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -42643,7 +42666,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -42850,7 +42872,9 @@
       },
       "Beleg Cúthalion": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -42860,7 +42884,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -43198,7 +43221,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/N%C3%BAmenor#Tar-M%C3%ADriel",
+            "reason": "Tar-Míriel is a mortal queen of Númenor who loses her sight in the series and leads by will alone, without powers."
           }
         }
       },
@@ -43268,7 +43293,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/N%C3%BAmenor#Tar-Palantir",
+            "reason": "Tar-Palantir is a mortal king of Númenor, known for far sight and piety, with no fighting power."
           }
         }
       },
@@ -43302,7 +43329,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Tar-Aldarion",
+            "reason": "Tar-Aldarion is a mortal Man of long-lived Númenor, a sailor and shipbuilder with no power beyond skill."
           }
         }
       },
@@ -43382,11 +43411,11 @@
         "abilities": {
           "granted": [
             "magic",
+            "psychic",
             "aquatic"
           ],
           "notGranted": [
             "flight",
-            "psychic",
             "fire",
             "ice",
             "electric",
@@ -43560,11 +43589,11 @@
       "Irmo (Lórien)": {
         "abilities": {
           "granted": [
-            "magic"
+            "magic",
+            "psychic"
           ],
           "notGranted": [
             "flight",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
