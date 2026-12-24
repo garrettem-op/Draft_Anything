@@ -21913,6 +21913,216 @@ const notes={
    "He teleports and finishes with a fiery Shoryuken, both documented superhuman abilities."
   ]
  },
+ "games:King Dedede": {
+  "magic": [
+   "no",
+   "King Dedede's abilities come from his own bulk and a wooden hammer, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "King Dedede beats opponents with a giant hammer and heavy jumps; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "King Dedede can paddle through water stages like everyone in Dream Land, but he does his fighting on land with a hammer."
+  ],
+  "fire": [
+   "no",
+   "King Dedede shows flames on one hammer spin and can borrow a friend's fire in Star Allies; neither gives him command of fire."
+  ],
+  "ice": [
+   "no",
+   "King Dedede can only swing a frozen hammer in Star Allies when an ice friend lends the power, so the cold is not his own."
+  ],
+  "electric": [
+   "no",
+   "King Dedede can have his hammer charged by an electric friend in Star Allies, which is that friend's power rather than his."
+  ],
+  "stealth": [
+   "no",
+   "King Dedede confronts opponents openly with a giant hammer and heavy jumps; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "King Dedede crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "King Dedede survives through sheer weight and stamina; he does not regenerate wounds or heal other people."
+  ],
+  "women": [
+   "no",
+   "King Dedede is male and is written as he throughout the Kirby series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "King Dedede has a blue body as his largest area of color; the red robe and hat are trim over it, and the game lists him as blue."
+  ],
+  "kids": [
+   "no",
+   "King Dedede is an adult in the Kirby series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "King Dedede is the self-made king of Dream Land, with a cartoon body that inhales, floats and swells beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Kirby": {
+  "magic": [
+   "no",
+   "Kirby copies what he swallows; the Star Rod, a magic scepter, belongs to his separate Star Rod form."
+  ],
+  "tech": [
+   "no",
+   "Kirby pilots the Robobot Armor in one game, Planet Robobot; it stays behind when that story ends and is not his usual gear."
+  ],
+  "stealth": [
+   "no",
+   "Kirby may blink out of sight for a moment with ESP, but it is a dodge in a fight and he sneaks past no one."
+  ],
+  "healing": [
+   "no",
+   "Kirby gets his health back by eating food he finds along the way; the healing is in the food, not in a power of his."
+  ],
+  "giants": [
+   "no",
+   "Kirby is about eight inches tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Kirby is male and is written as he throughout the Kirby series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Kirby's signature look is a round pink body; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Kirby is a small pink being from the stars, with inhaling and copying powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Kirby|Hypernova Kirby": {
+  "magic": [
+   "no",
+   "Hypernova Kirby is powered by eating a Miracle Fruit, which strengthens his inhale; he casts no spell."
+  ],
+  "psychic": [
+   "no",
+   "Hypernova Kirby is busy with a different power, so the ESP Copy Ability and its psychokinesis are not in play."
+  ],
+  "tech": [
+   "no",
+   "Hypernova Kirby uses a power of Dream Land, not a machine; the Robobot Armor belongs to another adventure."
+  ],
+  "stealth": [
+   "no",
+   "Hypernova Kirby charges in openly and never tries to hide from or sneak past an enemy."
+  ],
+  "teleport": [
+   "no",
+   "Hypernova Kirby is busy with a different power, so the vanishing step of the ESP Copy Ability is not in play."
+  ],
+  "healing": [
+   "no",
+   "Hypernova Kirby still depends on food for health and has no healing power added by this form."
+  ],
+  "giants": [
+   "no",
+   "Hypernova Kirby pulls in giant enemies and objects, but he himself stays about eight inches tall."
+  ],
+  "women": [
+   "no",
+   "Hypernova Kirby is male and is written as he throughout the Kirby series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Hypernova Kirby's signature look is a round pink body; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Hypernova Kirby is a small pink being from the stars, with inhaling and copying powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Kirby|Star Rod Kirby": {
+  "psychic": [
+   "no",
+   "Star Rod Kirby is busy with a different power, so the ESP Copy Ability and its psychokinesis are not in play."
+  ],
+  "tech": [
+   "no",
+   "Star Rod Kirby carries the treasure of the Fountain of Dreams, a magical scepter and not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Star Rod Kirby charges in openly and never tries to hide from or sneak past an enemy."
+  ],
+  "teleport": [
+   "no",
+   "Star Rod Kirby is busy with a different power, so the vanishing step of the ESP Copy Ability is not in play."
+  ],
+  "healing": [
+   "no",
+   "Star Rod Kirby still depends on food for health and has no healing power added by this form."
+  ],
+  "giants": [
+   "no",
+   "Star Rod Kirby is about eight inches tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Star Rod Kirby is male and is written as he throughout the Kirby series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Star Rod Kirby's signature look is a round pink body; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Star Rod Kirby is a small pink being from the stars, with inhaling and copying powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Kirby|Ultra Sword Kirby": {
+  "magic": [
+   "no",
+   "Ultra Sword Kirby uses a stronger copied Sword ability, taken from a glowing enemy, and not a spell or an enchanted relic."
+  ],
+  "psychic": [
+   "no",
+   "Ultra Sword Kirby is busy with a different power, so the ESP Copy Ability and its psychokinesis are not in play."
+  ],
+  "tech": [
+   "no",
+   "Ultra Sword Kirby uses a power of Dream Land, not a machine; the Robobot Armor belongs to another adventure."
+  ],
+  "stealth": [
+   "no",
+   "Ultra Sword Kirby charges in openly and never tries to hide from or sneak past an enemy."
+  ],
+  "teleport": [
+   "no",
+   "Ultra Sword Kirby is busy with a different power, so the vanishing step of the ESP Copy Ability is not in play."
+  ],
+  "healing": [
+   "no",
+   "Ultra Sword Kirby still depends on food for health and has no healing power added by this form."
+  ],
+  "giants": [
+   "no",
+   "Ultra Sword Kirby swings a blade as wide as the screen, but his own body keeps its usual height of about eight inches."
+  ],
+  "women": [
+   "no",
+   "Ultra Sword Kirby is male and is written as he throughout the Kirby series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Ultra Sword Kirby's signature look is a round pink body; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Ultra Sword Kirby is a small pink being from the stars, with inhaling and copying powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
  "games:Kitana": {
   "psychic": [
    "unresolved",
@@ -22071,6 +22281,1578 @@ const notes={
    "She is an undead revenant raised by Quan Chi, in addition to her Edenian magic and long life."
   ]
  },
+ "games:Knuckles": {
+  "magic": [
+   "no",
+   "Knuckles guards the Master Emerald and can call on it, but he wins his fights with fists, not spells."
+  ],
+  "psychic": [
+   "no",
+   "Knuckles beats opponents with his spiked fists; he does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Knuckles's attacks are his spiked fists; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Knuckles's attacks are his spiked fists; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Knuckles is credited with a lightning move in a side game, but his regular fighting style is punching, gliding and digging."
+  ],
+  "tech": [
+   "no",
+   "Knuckles relies on his own strength and training rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Knuckles confronts opponents openly with his spiked fists; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Knuckles crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Knuckles draws healing energy from the ground in the Sonic Battle spin-off only; elsewhere he has to rest like anyone else."
+  ],
+  "giants": [
+   "no",
+   "Knuckles is under four feet tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Knuckles is male and is written as he throughout the Sonic the Hedgehog series, so the women challenge does not apply."
+  ],
+  "mortal": [
+   "no",
+   "Knuckles is an anthropomorphic echidna, with gliding, digging and boulder-breaking strength beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Knuckles|Hyper Knuckles": {
+  "magic": [
+   "no",
+   "Hyper Knuckles is charged by the Super Emeralds and simply becomes faster and invincible; he casts nothing."
+  ],
+  "psychic": [
+   "no",
+   "Hyper Knuckles beats opponents with invincible charges and quake-making glides; he does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Hyper Knuckles's attacks are invincible charges and quake-making glides; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Hyper Knuckles's attacks are invincible charges and quake-making glides; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Hyper Knuckles's attacks are invincible charges and quake-making glides; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Hyper Knuckles relies on his own strength and training rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Hyper Knuckles confronts opponents openly with invincible charges and quake-making glides; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Hyper Knuckles crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Hyper Knuckles takes no damage while the form lasts, which is invincibility and not the mending of wounds."
+  ],
+  "giants": [
+   "no",
+   "Hyper Knuckles is under four feet tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Hyper Knuckles is male and is written as he throughout the Sonic the Hedgehog series, so the women challenge does not apply."
+  ],
+  "mortal": [
+   "no",
+   "Hyper Knuckles is an anthropomorphic echidna, with gliding, digging and boulder-breaking strength beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Kratos": {
+  "psychic": [
+   "no",
+   "Kratos beats opponents with the Blades of Chaos and the Leviathan Axe; he does not read minds, control them or move objects by thought."
+  ],
+  "tech": [
+   "no",
+   "Kratos relies on godhood and enchanted weapons rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Kratos confronts opponents openly with the Blades of Chaos and the Leviathan Axe; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Kratos uses the Hyperion Gates and the realm travel temple, which are places built by others that move whoever walks in."
+  ],
+  "healing": [
+   "no",
+   "Kratos regains strength from orbs, chests and stones that he finds; mending wounds is not a gift he shows in the story."
+  ],
+  "giants": [
+   "no",
+   "Kratos grows huge once, to fight Ares with the power of Pandora's Box; otherwise he stands six feet four."
+  ],
+  "women": [
+   "no",
+   "Kratos is male and is written as he throughout the God of War series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Kratos has ash-white skin with a single red tattoo, so white is the main color of the design."
+  ],
+  "kids": [
+   "no",
+   "Kratos is an adult in the God of War series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Kratos is a demigod son of Zeus and later a god of war, with flight, magic, fire, ice, electric, aquatic powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Lara Croft": {
+  "flight": [
+   "no",
+   "Lara Croft climbs, swings and zip-lines across ruins, and rides in aircraft that other people fly."
+  ],
+  "magic": [
+   "no",
+   "Lara Croft picks up Excalibur in one game and Thor's hammer in another, then leaves each behind; relics are what she hunts, not her usual power."
+  ],
+  "psychic": [
+   "no",
+   "Lara Croft beats opponents with twin pistols, a bow and a climbing axe; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Lara Croft swims and dives as a trained human and uses scuba gear for long dives, which is ordinary human swimming."
+  ],
+  "ice": [
+   "no",
+   "Lara Croft's attacks are twin pistols, a bow and a climbing axe; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Lara Croft holds Thor's hammer only at the end of Underworld; her regular weapons are guns and a bow."
+  ],
+  "tech": [
+   "no",
+   "Lara Croft uses a grapple, a torch and a headset, which is explorer's equipment rather than advanced technology."
+  ],
+  "teleport": [
+   "no",
+   "Lara Croft crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Lara Croft survives through cover, agility and first aid; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Lara Croft is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Lara Croft's signature look is a teal tank top and brown shorts; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Lara Croft is an adult in the Tomb Raider series, not a child, teenager or student hero."
+  ]
+ },
+ "games:Leon S. Kennedy": {
+  "flight": [
+   "no",
+   "Leon grabs the controls of one failing helicopter in Resident Evil 6 to survive; he is not a pilot by trade or habit."
+  ],
+  "magic": [
+   "no",
+   "Leon S. Kennedy's abilities come from police and agent training, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Leon S. Kennedy beats opponents with handguns, a knife and roundhouse kicks; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Leon S. Kennedy fights on land with handguns, a knife and roundhouse kicks; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Leon S. Kennedy's attacks are handguns, a knife and roundhouse kicks; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Leon S. Kennedy's attacks are handguns, a knife and roundhouse kicks; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Leon S. Kennedy's attacks are handguns, a knife and roundhouse kicks; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Leon carries service pistols, a knife and grenades, which are standard weapons rather than advanced technology."
+  ],
+  "teleport": [
+   "no",
+   "Leon S. Kennedy crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Leon uses first-aid sprays and herbs that anyone in Resident Evil can use; the medicine heals him, not a power."
+  ],
+  "giants": [
+   "no",
+   "Leon S. Kennedy is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Leon S. Kennedy is male and is written as he throughout the Resident Evil series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Leon S. Kennedy's signature look is a brown leather jacket; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Leon S. Kennedy is an adult in the Resident Evil series, not a child, teenager or student hero."
+  ]
+ },
+ "games:Link": {
+  "psychic": [
+   "no",
+   "Link moves metal with a rune on the Sheikah Slate and hears others call to him, but he has no power over minds."
+  ],
+  "healing": [
+   "no",
+   "Link restores his hearts with potions, fairies and food, so the healing belongs to those things and not to him."
+  ],
+  "giants": [
+   "no",
+   "Link becomes a giant only while he wears the Giant's Mask in one boss fight of Majora's Mask; his usual trick is shrinking."
+  ],
+  "women": [
+   "no",
+   "Link is male and is written as he throughout the Legend of Zelda series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Link's signature look is a green tunic and cap; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Link is a chosen hero with sacred and magical gear, with flight, magic, aquatic, fire, ice, electric, teleport, tech, stealth powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Link|Ancient Hero's Aspect Link": {
+  "psychic": [
+   "no",
+   "Ancient Hero's Aspect Link beats opponents with the Master Sword, bombs, a bow and many magic items; he does not read minds, control them or move objects by thought."
+  ],
+  "stealth": [
+   "no",
+   "Ancient Hero's Aspect Link wears a full armor set, so he cannot also wear a cape or suit made for sneaking."
+  ],
+  "healing": [
+   "no",
+   "Ancient Hero's Aspect Link survives through his shield, fairies and potions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Ancient Hero's Aspect Link looks like someone else, but the armor does not make him any taller than Link."
+  ],
+  "women": [
+   "no",
+   "Ancient Hero's Aspect Link is male and is written as he throughout the Legend of Zelda series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Ancient Hero's Aspect Link has red only in the mane; the rest of the body is dark and the pick keeps Link's green as its main color."
+  ],
+  "mortal": [
+   "no",
+   "Ancient Hero's Aspect Link is a chosen hero with sacred and magical gear, with flight, magic, aquatic, fire, ice, electric, teleport, tech powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Link|Fierce Deity Link": {
+  "psychic": [
+   "no",
+   "Fierce Deity Link beats opponents with sword beams from the Double Helix Sword; he does not read minds, control them or move objects by thought."
+  ],
+  "tech": [
+   "no",
+   "Fierce Deity Link puts gadgets away and fights with the Double Helix Sword and its beams."
+  ],
+  "stealth": [
+   "no",
+   "Fierce Deity Link walks straight at a boss with a two-handed sword; the mask is used for nothing else."
+  ],
+  "healing": [
+   "no",
+   "Fierce Deity Link survives through his shield, fairies and potions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Fierce Deity Link is a tall adult next to child Link, but no height near eight feet is given for him."
+  ],
+  "women": [
+   "no",
+   "Fierce Deity Link is male and is written as he throughout the Legend of Zelda series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Fierce Deity Link's signature look is a white tunic and white hair; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Fierce Deity Link is a tall adult warrior; the mask takes the boy away for as long as it is worn."
+  ],
+  "mortal": [
+   "no",
+   "Fierce Deity Link is a chosen hero with sacred and magical gear, with flight, magic, aquatic, fire, ice, electric, teleport powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Link|Wolf Link": {
+  "psychic": [
+   "no",
+   "Wolf Link can talk with animals and see spirits through his sharpened senses; he does not reach into minds."
+  ],
+  "tech": [
+   "no",
+   "Wolf Link fights with fangs, claws and senses and cannot hold a slate, a hookshot or any other gear."
+  ],
+  "stealth": [
+   "no",
+   "Wolf Link digs under walls and tracks scents, yet people see him, scream and call the guards."
+  ],
+  "healing": [
+   "no",
+   "Wolf Link survives through his shield, fairies and potions; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Wolf Link is the size of a large wolf with Midna riding on his back, nowhere near eight feet tall."
+  ],
+  "women": [
+   "no",
+   "Wolf Link is male and is written as he throughout the Legend of Zelda series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Wolf Link's signature look is gray-black fur with pale markings; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Wolf Link is a chosen hero with sacred and magical gear, with flight, magic, aquatic, fire, ice, electric, teleport powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Liu Kang": {
+  "flight": [
+   "no",
+   "Liu Kang crosses the screen with a flying kick, which is a long jump attack and not flight."
+  ],
+  "magic": [
+   "no",
+   "Liu Kang draws his fire from Shaolin training and inner energy rather than from spells or enchanted items."
+  ],
+  "psychic": [
+   "no",
+   "Liu Kang beats opponents with fireballs, flying kicks and the bicycle kick; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Liu Kang fights on land with fireballs, flying kicks and the bicycle kick; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Liu Kang's attacks are fireballs, flying kicks and the bicycle kick; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Liu Kang's attacks are fireballs, flying kicks and the bicycle kick; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Liu Kang relies on Shaolin training and an inner dragon fire rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Liu Kang confronts opponents openly with fireballs, flying kicks and the bicycle kick; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "healing": [
+   "no",
+   "Liu Kang restores some health only in the Dualist variation of Mortal Kombat X, one optional style in one game."
+  ],
+  "giants": [
+   "no",
+   "Liu Kang turns into a dragon as a finishing move; no height is stated for it, and he fights at human size."
+  ],
+  "women": [
+   "no",
+   "Liu Kang is male and is written as he throughout the Mortal Kombat series, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Liu Kang is an adult in the Mortal Kombat series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Liu Kang throws fire from his hands and can turn into a dragon, so he is more than an ordinary human."
+  ]
+ },
+ "games:Liu Kang|Fire God Liu Kang": {
+  "magic": [
+   "no",
+   "Fire God Liu Kang has a god's own power over fire, thunder and time and does not cast it as spells."
+  ],
+  "psychic": [
+   "no",
+   "Fire God Liu Kang beats opponents with fireballs, flying kicks and the bicycle kick; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Fire God Liu Kang fights on land with fireballs, flying kicks and the bicycle kick; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Fire God Liu Kang's attacks are fireballs, flying kicks and the bicycle kick; none of them freezes a target, and he does not command cold."
+  ],
+  "tech": [
+   "no",
+   "Fire God Liu Kang relies on godhood rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Fire God Liu Kang confronts opponents openly with fireballs, flying kicks and the bicycle kick; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "healing": [
+   "no",
+   "Fire God Liu Kang can remake a whole timeline with the Hourglass, which is not the same as healing the wounded."
+  ],
+  "giants": [
+   "no",
+   "Fire God Liu Kang is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Fire God Liu Kang is male and is written as he throughout the Mortal Kombat series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Fire God Liu Kang wears white with white hair as the keeper of time, without the red trousers of his younger self."
+  ],
+  "kids": [
+   "no",
+   "Fire God Liu Kang is an adult in the Mortal Kombat series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Fire God Liu Kang is a god who rewrote history, with fire, teleport, flight, electric powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Luigi": {
+  "flight": [
+   "no",
+   "Luigi is known for the highest jump in the family and a scuttling fall; the leap ends back on the ground."
+  ],
+  "magic": [
+   "no",
+   "Luigi gets his abilities from flowers, suits and a ghost vacuum, not from casting spells."
+  ],
+  "psychic": [
+   "no",
+   "Luigi beats opponents with high jumps, green fireballs and the Poltergust; he does not read minds, control them or move objects by thought."
+  ],
+  "electric": [
+   "no",
+   "Luigi throws electricity with the Thunderhand in Superstar Saga and its remake only, one story rather than a regular power."
+  ],
+  "stealth": [
+   "no",
+   "Luigi turns ghostly with one power-up in Super Mario 64 DS; in his own mansion games he shakes with fear and every ghost sees him."
+  ],
+  "teleport": [
+   "no",
+   "Luigi crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Luigi recovers with mushrooms and items that anyone in the Mushroom Kingdom can use."
+  ],
+  "women": [
+   "no",
+   "Luigi is male and is written as he throughout the Super Mario series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Luigi's signature look is a green cap and shirt; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Luigi is an adult in the Super Mario series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Luigi leaps over buildings, throws fire and grows with mushrooms, which no ordinary person can do."
+  ]
+ },
+ "games:Luigi|Ice Luigi": {
+  "flight": [
+   "no",
+   "Ice Luigi jumps high and skates well on ice, but he always comes down again."
+  ],
+  "magic": [
+   "no",
+   "Ice Luigi owes the change to a power-up picked off the ground, not to a spell."
+  ],
+  "psychic": [
+   "no",
+   "Ice Luigi beats opponents with freezing ice balls; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Ice Luigi holds one power-up at a time, so the Frog Suit that helps Luigi swim is not active."
+  ],
+  "electric": [
+   "no",
+   "Ice Luigi has the power of this one item, and lightning is not part of it."
+  ],
+  "stealth": [
+   "no",
+   "Ice Luigi throws ice balls in plain view; the form does nothing to hide him."
+  ],
+  "teleport": [
+   "no",
+   "Ice Luigi crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Ice Luigi freezes enemies, and nothing about the Ice Flower mends an injury."
+  ],
+  "giants": [
+   "no",
+   "Ice Luigi holds one power-up at a time, so the Mega Mushroom that makes Luigi giant is not active."
+  ],
+  "women": [
+   "no",
+   "Ice Luigi is male and is written as he throughout the Super Mario series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Ice Luigi's signature look is a light blue and white ice outfit; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Ice Luigi is an adult in the Super Mario series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Ice Luigi is a plumber turned hero, with super jumps and power-up abilities beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Luigi|Super Star Luigi": {
+  "flight": [
+   "no",
+   "Super Star Luigi runs faster and jumps high, but he stays bound to the ground."
+  ],
+  "magic": [
+   "no",
+   "Super Star Luigi owes the change to a power-up picked off the ground, not to a spell."
+  ],
+  "psychic": [
+   "no",
+   "Super Star Luigi beats opponents with an invincible charge; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Super Star Luigi holds one power-up at a time, so the Frog Suit that helps Luigi swim is not active."
+  ],
+  "fire": [
+   "no",
+   "Super Star Luigi defeats enemies by touching them; fireballs come from the Fire Flower, which he is not using."
+  ],
+  "ice": [
+   "no",
+   "Super Star Luigi is invincible for a few seconds and carries no Ice Flower, so he freezes nothing."
+  ],
+  "electric": [
+   "no",
+   "Super Star Luigi has the power of this one item, and lightning is not part of it."
+  ],
+  "stealth": [
+   "no",
+   "Super Star Luigi flashes with bright light and music, the opposite of sneaking."
+  ],
+  "teleport": [
+   "no",
+   "Super Star Luigi crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Super Star Luigi takes no damage for a short time, which prevents wounds rather than closing them."
+  ],
+  "giants": [
+   "no",
+   "Super Star Luigi holds one power-up at a time, so the Mega Mushroom that makes Luigi giant is not active."
+  ],
+  "women": [
+   "no",
+   "Super Star Luigi is male and is written as he throughout the Super Mario series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Super Star Luigi's signature look is a flashing golden glow over green clothes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Super Star Luigi is an adult in the Super Mario series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Super Star Luigi is a plumber turned hero, with super jumps and power-up abilities beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:M. Bison": {
+  "magic": [
+   "no",
+   "M. Bison learned to command Psycho Power, an energy born from dark emotion, and uses it as psychic force."
+  ],
+  "aquatic": [
+   "no",
+   "M. Bison fights on land with Psycho Power, the Psycho Crusher and head stomps; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "M. Bison surrounds himself with purple or blue Psycho Power that looks like flame but is psychic energy."
+  ],
+  "ice": [
+   "no",
+   "M. Bison's attacks are Psycho Power, the Psycho Crusher and head stomps; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "M. Bison uses an electric suit only in the 1994 film; in the games his energy is Psycho Power, not electricity."
+  ],
+  "tech": [
+   "no",
+   "M. Bison owns the Psycho Drive and has scientists to build for him, but he fights with his own Psycho Power."
+  ],
+  "stealth": [
+   "no",
+   "M. Bison confronts opponents openly with Psycho Power, the Psycho Crusher and head stomps; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "healing": [
+   "no",
+   "M. Bison rebuilds himself with the Psycho Drive machine or moves his soul to a new body, so his wounds are left behind, not healed."
+  ],
+  "giants": [
+   "no",
+   "M. Bison is six feet tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "M. Bison is male and is written as he throughout the Street Fighter series, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "M. Bison is an adult in the Street Fighter series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "M. Bison is the dictator who leads Shadaloo, with flight, psychic, teleport powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Marcus Fenix": {
+  "flight": [
+   "no",
+   "Marcus Fenix gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Marcus Fenix's abilities come from army training and standard weapons, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Marcus Fenix beats opponents with the Lancer rifle, its chainsaw bayonet and grenades; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Marcus Fenix fights on land with the Lancer rifle, its chainsaw bayonet and grenades; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Marcus Fenix can pick up a flamethrower from the battlefield, but the Lancer rifle is the weapon he is known for."
+  ],
+  "ice": [
+   "no",
+   "Marcus Fenix's attacks are the Lancer rifle, its chainsaw bayonet and grenades; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Marcus Fenix's attacks are the Lancer rifle, its chainsaw bayonet and grenades; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Marcus Fenix wears COG armor, which is standard-issue body protection, and carries a rifle with a chainsaw on it."
+  ],
+  "stealth": [
+   "no",
+   "Marcus Fenix fights from cover with a roaring chainsaw rifle and goes through enemies rather than past them."
+  ],
+  "teleport": [
+   "no",
+   "Marcus Fenix crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Marcus Fenix survives through thick armor and cover; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Marcus Fenix is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Marcus Fenix is male and is written as he throughout the Gears of War series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Marcus Fenix's signature look is gray-blue COG armor; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Marcus Fenix is an adult in the Gears of War series, not a child, teenager or student hero."
+  ]
+ },
+ "games:Mario": {
+  "magic": [
+   "no",
+   "Mario gets every ability from an item he touches; he does not cast spells himself."
+  ],
+  "psychic": [
+   "no",
+   "Mario beats opponents with jumps, a hammer and power-ups; he does not read minds, control them or move objects by thought."
+  ],
+  "electric": [
+   "no",
+   "Mario leaves the lightning to Luigi in Superstar Saga, where the brothers split fire and thunder between them."
+  ],
+  "tech": [
+   "no",
+   "Mario wears the talking water pack F.L.U.D.D. through one adventure, Super Mario Sunshine; his regular tools are power-ups."
+  ],
+  "stealth": [
+   "no",
+   "Mario can walk through walls with the Vanish Cap in Super Mario 64; it lets him pass barriers and is not used to sneak."
+  ],
+  "teleport": [
+   "no",
+   "Mario travels through warp pipes and paintings that are part of the world and carry anyone who enters."
+  ],
+  "healing": [
+   "no",
+   "Mario recovers by touching mushrooms and coins; the doctor who hands out vitamins is a separate pick, Dr. Mario."
+  ],
+  "women": [
+   "no",
+   "Mario is male and is written as he throughout the Super Mario series, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Mario is an adult in the Super Mario series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Mario jumps several times his own height, survives lava and changes shape with power-ups, so he is no ordinary human."
+  ]
+ },
+ "games:Mario|Cat Mario": {
+  "magic": [
+   "no",
+   "Cat Mario is the result of an item that Mario touched, not of a spell."
+  ],
+  "psychic": [
+   "no",
+   "Cat Mario beats opponents with claw swipes and diving pounces; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Cat Mario holds one power-up at a time, so the Frog Suit and Penguin Suit that help Mario swim are not on."
+  ],
+  "electric": [
+   "no",
+   "Cat Mario's attacks are claw swipes and diving pounces; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Cat Mario uses the power of an item from the Mushroom Kingdom; there is no machine in it."
+  ],
+  "stealth": [
+   "no",
+   "Cat Mario climbs walls and pounces on enemies in the open; he meows rather than hides."
+  ],
+  "teleport": [
+   "no",
+   "Cat Mario crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Cat Mario protects Mario from one hit or more, but it does not heal wounds."
+  ],
+  "women": [
+   "no",
+   "Cat Mario is male and is written as he throughout the Super Mario series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Cat Mario wears a yellow cat suit from ears to tail, so red is no longer the main color."
+  ],
+  "kids": [
+   "no",
+   "Cat Mario is an adult in the Super Mario series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Cat Mario is a plumber turned hero, with super jumps and power-up abilities beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Mario|Fire Mario": {
+  "magic": [
+   "no",
+   "Fire Mario is the result of an item that Mario touched, not of a spell."
+  ],
+  "psychic": [
+   "no",
+   "Fire Mario beats opponents with bouncing fireballs; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Fire Mario holds one power-up at a time, so the Frog Suit and Penguin Suit that help Mario swim are not on."
+  ],
+  "electric": [
+   "no",
+   "Fire Mario's attacks are bouncing fireballs; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Fire Mario uses the power of an item from the Mushroom Kingdom; there is no machine in it."
+  ],
+  "stealth": [
+   "no",
+   "Fire Mario confronts opponents openly with bouncing fireballs; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Fire Mario crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Fire Mario protects Mario from one hit or more, but it does not heal wounds."
+  ],
+  "women": [
+   "no",
+   "Fire Mario is male and is written as he throughout the Super Mario series, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Fire Mario is an adult in the Super Mario series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Fire Mario is a plumber turned hero, with super jumps and power-up abilities beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Mario|Ice Mario": {
+  "magic": [
+   "no",
+   "Ice Mario is the result of an item that Mario touched, not of a spell."
+  ],
+  "psychic": [
+   "no",
+   "Ice Mario beats opponents with freezing ice balls; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Ice Mario holds one power-up at a time, so the Frog Suit and Penguin Suit that help Mario swim are not on."
+  ],
+  "electric": [
+   "no",
+   "Ice Mario's attacks are freezing ice balls; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Ice Mario uses the power of an item from the Mushroom Kingdom; there is no machine in it."
+  ],
+  "stealth": [
+   "no",
+   "Ice Mario confronts opponents openly with freezing ice balls; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Ice Mario crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Ice Mario protects Mario from one hit or more, but it does not heal wounds."
+  ],
+  "women": [
+   "no",
+   "Ice Mario is male and is written as he throughout the Super Mario series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Ice Mario wears white and light blue, so red is no longer the main color."
+  ],
+  "kids": [
+   "no",
+   "Ice Mario is an adult in the Super Mario series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Ice Mario is a plumber turned hero, with super jumps and power-up abilities beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Mario|Mega Mario": {
+  "magic": [
+   "no",
+   "Mega Mario is the result of an item that Mario touched, not of a spell."
+  ],
+  "psychic": [
+   "no",
+   "Mega Mario beats opponents with giant steps that crush everything; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Mega Mario holds one power-up at a time, so the Frog Suit and Penguin Suit that help Mario swim are not on."
+  ],
+  "electric": [
+   "no",
+   "Mega Mario's attacks are giant steps that crush everything; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Mega Mario uses the power of an item from the Mushroom Kingdom; there is no machine in it."
+  ],
+  "stealth": [
+   "no",
+   "Mega Mario confronts opponents openly with giant steps that crush everything; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Mega Mario crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Mega Mario protects Mario from one hit or more, but it does not heal wounds."
+  ],
+  "women": [
+   "no",
+   "Mega Mario is male and is written as he throughout the Super Mario series, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Mega Mario is an adult in the Super Mario series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Mega Mario is a plumber turned hero, with super jumps and power-up abilities beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Mario|Metal Mario": {
+  "magic": [
+   "no",
+   "Metal Mario is the result of an item that Mario touched, not of a spell."
+  ],
+  "psychic": [
+   "no",
+   "Metal Mario beats opponents with heavy metal punches; he does not read minds, control them or move objects by thought."
+  ],
+  "electric": [
+   "no",
+   "Metal Mario's attacks are heavy metal punches; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Metal Mario is turned to metal by a cap; he is not a robot and has no moving machinery."
+  ],
+  "stealth": [
+   "no",
+   "Metal Mario confronts opponents openly with heavy metal punches; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Metal Mario crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Metal Mario shrugs off blows because he is made of metal, not because wounds close."
+  ],
+  "women": [
+   "no",
+   "Metal Mario is male and is written as he throughout the Super Mario series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Metal Mario is silver all over, with the red of the cap and shirt gone."
+  ],
+  "kids": [
+   "no",
+   "Metal Mario is an adult in the Super Mario series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Metal Mario is a plumber turned hero, with super jumps and power-up abilities beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Mario|Starman Mario": {
+  "magic": [
+   "no",
+   "Starman Mario is the result of an item that Mario touched, not of a spell."
+  ],
+  "psychic": [
+   "no",
+   "Starman Mario beats opponents with an invincible charge; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Starman Mario holds one power-up at a time, so the Frog Suit and Penguin Suit that help Mario swim are not on."
+  ],
+  "fire": [
+   "no",
+   "Starman Mario defeats enemies by touching them; the Super Star gives him no fireballs, which come from a Fire Flower."
+  ],
+  "electric": [
+   "no",
+   "Starman Mario's attacks are an invincible charge; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Starman Mario uses the power of an item from the Mushroom Kingdom; there is no machine in it."
+  ],
+  "stealth": [
+   "no",
+   "Starman Mario flashes in bright colors to loud music, so nobody could miss him."
+  ],
+  "teleport": [
+   "no",
+   "Starman Mario crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Starman Mario takes no damage for a short time, which prevents wounds rather than closing them."
+  ],
+  "women": [
+   "no",
+   "Starman Mario is male and is written as he throughout the Super Mario series, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Starman Mario is an adult in the Super Mario series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Starman Mario is a plumber turned hero, with super jumps and power-up abilities beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Mario|Tanooki Mario": {
+  "magic": [
+   "no",
+   "Tanooki Mario is the result of an item that Mario touched, not of a spell."
+  ],
+  "psychic": [
+   "no",
+   "Tanooki Mario beats opponents with tail swipes; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Tanooki Mario holds one power-up at a time, so the Frog Suit and Penguin Suit that help Mario swim are not on."
+  ],
+  "electric": [
+   "no",
+   "Tanooki Mario's attacks are tail swipes; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Tanooki Mario uses the power of an item from the Mushroom Kingdom; there is no machine in it."
+  ],
+  "stealth": [
+   "no",
+   "Tanooki Mario confronts opponents openly with tail swipes; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Tanooki Mario crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Tanooki Mario protects Mario from one hit or more, but it does not heal wounds."
+  ],
+  "women": [
+   "no",
+   "Tanooki Mario is male and is written as he throughout the Super Mario series, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Tanooki Mario is an adult in the Super Mario series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Tanooki Mario is a plumber turned hero, with super jumps and power-up abilities beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Marth": {
+  "flight": [
+   "no",
+   "Marth gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "psychic": [
+   "no",
+   "Marth beats opponents with the sword Falchion; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Marth fights on land with the sword Falchion; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Marth is the hero of a series called Fire Emblem, but the Emblem is a shield and he uses no flames."
+  ],
+  "ice": [
+   "no",
+   "Marth's attacks are the sword Falchion; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Marth's attacks are the sword Falchion; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Marth relies on the blade Falchion and the Fire Emblem rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Marth leads armies in open battle; the hero who hides behind a mask using his name is Lucina."
+  ],
+  "teleport": [
+   "no",
+   "Marth crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Marth can restore a little health in battle with some versions of Falchion; that is a rule of the weapon in play, not a gift of his."
+  ],
+  "giants": [
+   "no",
+   "Marth is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Marth is male and is written as he throughout the Fire Emblem series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Marth's signature look is a blue tunic, cape and hair; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Marth starts his exile as a boy, but the games are about the young man who returns to lead an army and take his throne."
+  ]
+ },
+ "games:Master Chief": {
+  "magic": [
+   "no",
+   "Master Chief's abilities come from augmentation and armor, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Master Chief hears Cortana because her chip sits in his helmet, which is a machine link and not telepathy."
+  ],
+  "aquatic": [
+   "no",
+   "Master Chief fights on land, in the air or in space with rifles, grenades and an energy shield; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Master Chief can pick up a flamethrower in one campaign, but it is a found weapon and not part of his kit."
+  ],
+  "ice": [
+   "no",
+   "Master Chief's attacks are rifles, grenades and an energy shield; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Master Chief's attacks are rifles, grenades and an energy shield; he does not throw lightning or carry a shock weapon."
+  ],
+  "teleport": [
+   "no",
+   "Master Chief crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Master Chief relies on armor that recharges its shield and injects foam into wounds; the suit does it, not his body."
+  ],
+  "giants": [
+   "no",
+   "Master Chief is about seven feet tall in armor, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Master Chief is male and is written as he throughout the Halo series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Master Chief's signature look is green MJOLNIR armor; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Master Chief was taken as a six-year-old, but the hero of the games is a soldier in his forties."
+  ],
+  "mortal": [
+   "no",
+   "Master Chief had his bones, muscles and reflexes rebuilt as a child and fights in powered armor, so he is beyond an ordinary human."
+  ]
+ },
+ "games:Mega Man": {
+  "magic": [
+   "no",
+   "Mega Man's abilities come from his robot body, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Mega Man beats opponents with the Mega Buster and copied Robot Master weapons; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Mega Man crosses water inside Rush Marine, a small submarine; the craft does the swimming for him."
+  ],
+  "stealth": [
+   "no",
+   "Mega Man runs straight at a fortress with his arm cannon blazing and hides from nobody."
+  ],
+  "healing": [
+   "no",
+   "Mega Man refills with energy capsules and tanks, which are supplies rather than a power to heal."
+  ],
+  "giants": [
+   "no",
+   "Mega Man is about four feet four inches tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Mega Man is male and is written as he throughout the Mega Man series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Mega Man's signature look is blue armor; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Mega Man is a robot built by Dr. Light, with fire, ice, electric, tech, teleport, flight powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Mega Man|Super Adapter Mega Man": {
+  "magic": [
+   "no",
+   "Super Adapter Mega Man's abilities come from his robot body, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Super Adapter Mega Man beats opponents with a homing rocket punch; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Super Adapter Mega Man has Rush on as armor, so Rush cannot be a submarine at the same time."
+  ],
+  "stealth": [
+   "no",
+   "Super Adapter Mega Man fires a rocket fist and a noisy jet, and makes no attempt to hide."
+  ],
+  "healing": [
+   "no",
+   "Super Adapter Mega Man trades in some weapons for armor and strength; nothing in it repairs damage."
+  ],
+  "giants": [
+   "no",
+   "Super Adapter Mega Man is about four feet four inches tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Super Adapter Mega Man is male and is written as he throughout the Mega Man series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Super Adapter Mega Man has red parts from Rush at the chest and limbs, but his armor underneath stays mainly blue."
+  ],
+  "mortal": [
+   "no",
+   "Super Adapter Mega Man is a robot built by Dr. Light, with fire, ice, electric, tech, teleport, flight powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Meta Knight": {
+  "magic": [
+   "no",
+   "Meta Knight carries Galaxia, a legendary blade that only the worthy can lift, but he wins with swordsmanship rather than sorcery."
+  ],
+  "psychic": [
+   "no",
+   "Meta Knight beats opponents with fast sword work with Galaxia; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Meta Knight can spin his sword under water like other swordsmen of the series, but he is a knight of the sky."
+  ],
+  "fire": [
+   "no",
+   "Meta Knight has a burning slash in Squeak Squad only; his regular style is plain, fast sword strokes."
+  ],
+  "ice": [
+   "no",
+   "Meta Knight's attacks are fast sword work with Galaxia; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Meta Knight fights with blade strokes and whirlwinds; the shocks in his series belong to Kirby's Spark and to machines."
+  ],
+  "stealth": [
+   "no",
+   "Meta Knight uses the cape to vanish for a surprise strike, but he announces a duel and hands his rival a sword first."
+  ],
+  "giants": [
+   "no",
+   "Meta Knight is about as small as Kirby, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Meta Knight is male and is written as he throughout the Kirby series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Meta Knight's signature look is a dark blue body, cape and mask; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Meta Knight is an adult in the Kirby series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Meta Knight is a masked knight of Dream Land, with flight, teleport, healing, tech powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Mewtwo": {
+  "magic": [
+   "no",
+   "Mewtwo's abilities come from its genes and mind, not from spells, sorcery or an enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Mewtwo fights on land with psychic blasts and Shadow Ball; it is not a water fighter and does not breathe or control water."
+  ],
+  "tech": [
+   "no",
+   "Mewtwo was made in a laboratory from living genes, so it is a creature of flesh and not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Mewtwo wears a cloak in one film, yet it meets challengers face to face with overwhelming power."
+  ],
+  "giants": [
+   "no",
+   "Mewtwo is six feet seven inches tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Mewtwo has no gender in the games, and its best-known voices are male, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Mewtwo's signature look is pale gray with a purple tail; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Mewtwo is a fully grown Legendary Pokémon; the young clone of the anime special is a brief flashback."
+  ],
+  "mortal": [
+   "no",
+   "Mewtwo is a Pokémon created by gene splicing, with flight, psychic, teleport, healing, fire, ice, electric powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Mewtwo|Armored Mewtwo": {
+  "magic": [
+   "no",
+   "Armored Mewtwo's abilities come from its genes and mind, not from spells, sorcery or an enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Armored Mewtwo fights on land with psychic blasts and Shadow Ball; it is not a water fighter and does not breathe or control water."
+  ],
+  "stealth": [
+   "no",
+   "Armored Mewtwo is sent out to crush opponents in a gym, in bulky armor and in plain view."
+  ],
+  "giants": [
+   "no",
+   "Armored Mewtwo is about the height of Mewtwo itself, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Armored Mewtwo has no gender in the games or film, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Armored Mewtwo's signature look is gray metal armor; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Armored Mewtwo is a fully grown Legendary Pokémon, not a child."
+  ],
+  "mortal": [
+   "no",
+   "Armored Mewtwo is a Pokémon created by gene splicing, with flight, psychic, teleport, healing, fire, ice, electric, tech powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Mewtwo|Mega Mewtwo X": {
+  "magic": [
+   "no",
+   "Mega Mewtwo X's abilities come from its genes and mind, not from spells, sorcery or an enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Mega Mewtwo X fights on land with psychic blasts and Shadow Ball; it is not a water fighter and does not breathe or control water."
+  ],
+  "tech": [
+   "no",
+   "Mega Mewtwo X changes by Mega Evolution, triggered by a Mega Stone, and wears no armor or machinery."
+  ],
+  "stealth": [
+   "no",
+   "Mega Mewtwo X becomes a brawler that meets enemies with its fists."
+  ],
+  "giants": [
+   "no",
+   "Mega Mewtwo X is seven feet seven inches tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Mega Mewtwo X has no gender in the games or film, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Mega Mewtwo X's signature look is pale gray with a purple tail; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Mega Mewtwo X is a fully grown Legendary Pokémon, not a child."
+  ],
+  "mortal": [
+   "no",
+   "Mega Mewtwo X is a Pokémon created by gene splicing, with flight, psychic, teleport, healing, fire, ice, electric powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Mewtwo|Mega Mewtwo Y": {
+  "magic": [
+   "no",
+   "Mega Mewtwo Y's abilities come from its genes and mind, not from spells, sorcery or an enchanted item."
+  ],
+  "aquatic": [
+   "no",
+   "Mega Mewtwo Y fights on land with psychic blasts and Shadow Ball; it is not a water fighter and does not breathe or control water."
+  ],
+  "tech": [
+   "no",
+   "Mega Mewtwo Y changes by Mega Evolution, triggered by a Mega Stone, and wears no armor or machinery."
+  ],
+  "stealth": [
+   "no",
+   "Mega Mewtwo Y hovers in the open and overwhelms enemies with its mind."
+  ],
+  "giants": [
+   "no",
+   "Mega Mewtwo Y is four feet eleven inches tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Mega Mewtwo Y has no gender in the games or film, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Mega Mewtwo Y's signature look is pale gray with a purple tail; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Mega Mewtwo Y is a fully grown Legendary Pokémon, not a child."
+  ],
+  "mortal": [
+   "no",
+   "Mega Mewtwo Y is a Pokémon created by gene splicing, with flight, psychic, teleport, healing, fire, ice, electric powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Mordin Solus": {
+  "flight": [
+   "no",
+   "Mordin Solus gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Mordin Solus's abilities come from science and an omni-tool, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Mordin Solus beats opponents with Incinerate, Cryo Blast and a light gun; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Mordin Solus fights on land with Incinerate, Cryo Blast and a light gun; he is not a water fighter and does not breathe or control water."
+  ],
+  "electric": [
+   "no",
+   "Mordin has a power named Neural Shock, but it stuns the nerves of living targets and is not lightning or a shock weapon."
+  ],
+  "stealth": [
+   "no",
+   "Mordin served in the Special Tasks Group, but the games show him as the scientist who led a team, not sneaking past anyone."
+  ],
+  "teleport": [
+   "no",
+   "Mordin Solus crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Mordin runs a clinic and cures a plague with medicine and research, which is a doctor's skill rather than a healing power."
+  ],
+  "giants": [
+   "no",
+   "Mordin Solus is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Mordin Solus is male and is written as he throughout the Mass Effect trilogy, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Mordin is a gray-skinned salarian in a pale suit; the red on it is trim and not the main color."
+  ],
+  "kids": [
+   "no",
+   "Mordin Solus is an elderly salarian in the Mass Effect trilogy, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Mordin is an alien, a salarian, and fights with fire and ice from an omni-tool, so he is not an ordinary human."
+  ]
+ },
  "games:Motaro": {
   "flight": [
    "no",
@@ -22193,6 +23975,800 @@ const notes={
   "mortal": [
    "no",
    "He is a cursed minotaur with a teleport, so he is not an ordinary human."
+  ]
+ },
+ "games:Ms. Pac-Man": {
+  "flight": [
+   "no",
+   "Ms. Pac-Man gets around through the maze and its side tunnels; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "magic": [
+   "no",
+   "Ms. Pac-Man's abilities come from Power Pellets, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Ms. Pac-Man beats opponents with chomping ghosts after a Power Pellet; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Ms. Pac-Man fights on land with chomping ghosts after a Power Pellet; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Ms. Pac-Man's attacks are chomping ghosts after a Power Pellet; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Ms. Pac-Man's attacks are chomping ghosts after a Power Pellet; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Ms. Pac-Man's attacks are chomping ghosts after a Power Pellet; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Ms. Pac-Man relies on Power Pellets rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Ms. Pac-Man confronts opponents openly with chomping ghosts after a Power Pellet; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Ms. Pac-Man crosses the distance through the maze and its side tunnels; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Ms. Pac-Man survives through quick turns in a maze; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Ms. Pac-Man is about the size of a ghost in a maze, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Ms. Pac-Man is yellow all over; the red bow, lips and boots are small touches."
+  ],
+  "kids": [
+   "no",
+   "Ms. Pac-Man is a grown woman whose game ends with a stork bringing a baby to her and Pac-Man."
+  ],
+  "mortal": [
+   "no",
+   "Ms. Pac-Man is a living yellow disc who eats ghosts, so she is nothing like an ordinary human."
+  ]
+ },
+ "games:Nathan Drake": {
+  "flight": [
+   "no",
+   "Nathan Drake is forced to handle a plane in an emergency and mostly falls out of them; he is no pilot."
+  ],
+  "magic": [
+   "no",
+   "Nathan Drake finds cursed and strange relics and leaves them where they are; he never uses one as a weapon."
+  ],
+  "psychic": [
+   "no",
+   "Nathan Drake beats opponents with pistols, fists and quick climbing; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Nathan Drake worked as a salvage diver and swims well, but it is ordinary human swimming with diving gear."
+  ],
+  "fire": [
+   "no",
+   "Nathan Drake's attacks are pistols, fists and quick climbing; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Nathan Drake's attacks are pistols, fists and quick climbing; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Nathan Drake's attacks are pistols, fists and quick climbing; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Nathan Drake relies on experience, luck and firearms rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "teleport": [
+   "no",
+   "Nathan Drake crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Nathan Drake survives through cover and luck; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Nathan Drake is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Nathan Drake is male and is written as he throughout the Uncharted series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Nathan Drake's signature look is a white henley shirt; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Nathan Drake is seen as a boy in flashbacks, but he is a grown man in every game."
+  ]
+ },
+ "games:Ness": {
+  "flight": [
+   "no",
+   "Ness gets around on foot, by bus and by PSI Teleport, and Jeff's father owns the flying machines."
+  ],
+  "magic": [
+   "no",
+   "Ness uses PSI, which the game treats as a power of the mind and not as magic."
+  ],
+  "aquatic": [
+   "no",
+   "Ness fights on land with PSI and a baseball bat; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Ness leaves PSI Freeze to his friend Paula, who is the one with the ice attack in EarthBound."
+  ],
+  "tech": [
+   "no",
+   "Ness has his mind placed in a robot body for the last battle only; the gadgets of the group are built by Jeff."
+  ],
+  "stealth": [
+   "no",
+   "Ness confronts opponents openly with PSI and a baseball bat; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "giants": [
+   "no",
+   "Ness is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Ness is male and is written as he throughout EarthBound and Super Smash Bros., so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Ness has a red cap, but his shirt is striped yellow and blue and his shorts are blue, so red is an accent."
+  ],
+  "mortal": [
+   "no",
+   "Ness is a boy with PSI powers, with psychic, fire, electric, teleport, healing powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Pac-Man": {
+  "magic": [
+   "no",
+   "Pac-Man's abilities come from Power Pellets and Power Berries, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Pac-Man beats opponents with chomping ghosts after a Power Pellet; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Pac-Man fights on land with chomping ghosts after a Power Pellet; he is not a water fighter and does not breathe or control water."
+  ],
+  "electric": [
+   "no",
+   "Pac-Man's attacks are chomping ghosts after a Power Pellet; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Pac-Man turns into living metal as Metal Pac by eating a berry; there is no machine in the change."
+  ],
+  "stealth": [
+   "no",
+   "Pac-Man becomes a chameleon in Ghostly Adventures to swing and grab with a long tongue, not to hide."
+  ],
+  "teleport": [
+   "no",
+   "Pac-Man leaves the maze by one side tunnel and returns by the other, a feature that the ghosts use too."
+  ],
+  "healing": [
+   "no",
+   "Pac-Man survives through quick turns in a maze; he does not regenerate wounds or heal other people."
+  ],
+  "women": [
+   "no",
+   "Pac-Man is male and is written as he throughout the Pac-Man series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Pac-Man's signature look is a yellow body; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Pac-Man was redrawn as a teenager for one cartoon, but in the main series he is a husband and father."
+  ],
+  "mortal": [
+   "no",
+   "Pac-Man is a living yellow disc who eats ghosts, so he is nothing like an ordinary human."
+  ]
+ },
+ "games:Pikachu": {
+  "flight": [
+   "no",
+   "Pikachu knows Fly only as a special event gift and otherwise rides balloons, so flying is not something the species learns."
+  ],
+  "magic": [
+   "no",
+   "Pikachu's abilities come from the electric sacs in its cheeks, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Pikachu beats opponents with Thunderbolt, Volt Tackle and Quick Attack; it does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Pikachu's attacks are Thunderbolt, Volt Tackle and Quick Attack; none of them is flame, and it does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Pikachu's attacks are Thunderbolt, Volt Tackle and Quick Attack; none of them freezes a target, and it does not command cold."
+  ],
+  "tech": [
+   "no",
+   "Pikachu makes its own electricity in its cheeks and uses no machine."
+  ],
+  "stealth": [
+   "no",
+   "Pikachu confronts opponents openly with Thunderbolt, Volt Tackle and Quick Attack; it has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Pikachu crosses the distance on foot and by ordinary vehicles; it does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Pikachu can share its charge to perk up another tired Pikachu, which is recharging and not healing wounds."
+  ],
+  "giants": [
+   "no",
+   "Pikachu grows giant only through Gigantamax in the Galar region of one game; the species stands one foot four."
+  ],
+  "women": [
+   "no",
+   "Pikachu is a species with both sexes, and the famous one of the series is male."
+  ],
+  "red": [
+   "no",
+   "Pikachu's signature look is yellow fur with brown stripes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Pikachu is an evolved Pokémon rather than a child; its baby stage is a separate species, Pichu."
+  ],
+  "mortal": [
+   "no",
+   "Pikachu is an Electric-type Pokémon, with electric, aquatic powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Princess Peach": {
+  "aquatic": [
+   "no",
+   "Princess Peach fights on land with heart magic, a parasol and turnips; she is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Princess Peach's attacks are heart magic, a parasol and turnips; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Princess Peach's attacks are heart magic, a parasol and turnips; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Princess Peach carries a parasol that is alive and magical in her own game, and she uses no advanced machines."
+  ],
+  "stealth": [
+   "no",
+   "Princess Peach drinks an invisibility potion once in The Thousand-Year Door to look around the enemy base; it is one scene."
+  ],
+  "teleport": [
+   "no",
+   "Princess Peach crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Princess Peach can touch a Mega Mushroom in Super Mario 3D World, but growing is not one of the powers she is known for."
+  ],
+  "red": [
+   "no",
+   "Princess Peach's signature look is a pink gown; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Princess Peach is an adult in the Super Mario series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Princess Peach floats, heals with magic and calls to others by thought, so she is more than an ordinary human."
+  ]
+ },
+ "games:Princess Peach|Elephant Peach": {
+  "magic": [
+   "no",
+   "Elephant Peach owes her shape to a fruit and fights with her trunk, not with heart magic."
+  ],
+  "psychic": [
+   "no",
+   "Elephant Peach fights with the talents of this one costume, and thought powers are not among them."
+  ],
+  "aquatic": [
+   "no",
+   "Elephant Peach carries a trunkful of water to spray on flowers and rocks, which is squirting rather than control of water."
+  ],
+  "fire": [
+   "no",
+   "Elephant Peach has traded other abilities for this transformation and does not burn anything with it."
+  ],
+  "ice": [
+   "no",
+   "Elephant Peach's attacks are trunk swings and sprays of water; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Elephant Peach's attacks are trunk swings and sprays of water; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Elephant Peach relies on her own royal magic rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Elephant Peach is dressed to stand out on a bright stage, not to sneak past anyone."
+  ],
+  "teleport": [
+   "no",
+   "Elephant Peach crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Elephant Peach stays far below eight feet and does not use a Mega Mushroom."
+  ],
+  "red": [
+   "no",
+   "Elephant Peach's signature look is a pink gown; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Elephant Peach is an adult in the Super Mario series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Elephant Peach is the ruler of the Mushroom Kingdom, with magical and floating abilities beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Princess Peach|Radiant Peach": {
+  "psychic": [
+   "no",
+   "Radiant Peach fights with the talents of this one costume, and thought powers are not among them."
+  ],
+  "aquatic": [
+   "no",
+   "Radiant Peach fights on land with beams of radiant light; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Radiant Peach has traded other abilities for this transformation and does not burn anything with it."
+  ],
+  "ice": [
+   "no",
+   "Radiant Peach's attacks are beams of radiant light; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Radiant Peach's attacks are beams of radiant light; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Radiant Peach relies on the light of the Sparkle Theater rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Radiant Peach is dressed to stand out on a bright stage, not to sneak past anyone."
+  ],
+  "teleport": [
+   "no",
+   "Radiant Peach crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Radiant Peach stays far below eight feet and does not use a Mega Mushroom."
+  ],
+  "red": [
+   "no",
+   "Radiant Peach's signature look is a pink gown; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Radiant Peach is an adult in the Super Mario series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Radiant Peach is the ruler of the Mushroom Kingdom, with magical and floating abilities beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Princess Peach|Swordfighter Peach": {
+  "magic": [
+   "no",
+   "Swordfighter Peach wins with a rapier and well-timed dodges; the costume gives her fencing skill, not spells."
+  ],
+  "psychic": [
+   "no",
+   "Swordfighter Peach fights with the talents of this one costume, and thought powers are not among them."
+  ],
+  "aquatic": [
+   "no",
+   "Swordfighter Peach fights on land with a rapier and quick dodges; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Swordfighter Peach has traded other abilities for this transformation and does not burn anything with it."
+  ],
+  "ice": [
+   "no",
+   "Swordfighter Peach's attacks are a rapier and quick dodges; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Swordfighter Peach's attacks are a rapier and quick dodges; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Swordfighter Peach relies on her own royal magic rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Swordfighter Peach is dressed to stand out on a bright stage, not to sneak past anyone."
+  ],
+  "teleport": [
+   "no",
+   "Swordfighter Peach crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Swordfighter Peach stays far below eight feet and does not use a Mega Mushroom."
+  ],
+  "red": [
+   "no",
+   "Swordfighter Peach's signature look is a pink gown; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Swordfighter Peach is an adult in the Super Mario series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Swordfighter Peach is the ruler of the Mushroom Kingdom, with magical and floating abilities beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "games:Professor Oak": {
+  "flight": [
+   "no",
+   "Professor Oak gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Professor Oak's abilities come from science and his Pokémon, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Professor Oak beats opponents with a team of trained Pokémon; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Professor Oak fights on land with a team of trained Pokémon; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Professor Oak can send out an Arcanine that breathes fire, but the flames are the Pokémon's and not his."
+  ],
+  "ice": [
+   "no",
+   "Professor Oak's attacks are a team of trained Pokémon; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Professor Oak's attacks are a team of trained Pokémon; he does not throw lightning or carry a shock weapon."
+  ],
+  "stealth": [
+   "no",
+   "Professor Oak confronts opponents openly with a team of trained Pokémon; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Professor Oak travelled through time once, carried by Celebi, and has no such ability himself."
+  ],
+  "healing": [
+   "no",
+   "Professor Oak survives through staying behind his Pokémon; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Professor Oak is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Professor Oak is male and is written as he throughout the Pokémon series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Professor Oak's signature look is a white lab coat; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Professor Oak is a grandfather; only one film shows him as a boy, under the name Sammy."
+  ]
+ },
+ "games:Pyramid Head": {
+  "flight": [
+   "no",
+   "Pyramid Head gets around with slow, heavy steps; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Pyramid Head is himself a product of the town's power, but he casts nothing and fights with a blade."
+  ],
+  "psychic": [
+   "no",
+   "Pyramid Head beats opponents with the Great Knife and a spear; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Pyramid Head fights on land with the Great Knife and a spear; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Pyramid Head's attacks are the Great Knife and a spear; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Pyramid Head's attacks are the Great Knife and a spear; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Pyramid Head's attacks are the Great Knife and a spear; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Pyramid Head relies on the guilt of the man he hunts rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Pyramid Head drags a screeching blade along the floor, and that sound tells everyone that he is near."
+  ],
+  "teleport": [
+   "no",
+   "Pyramid Head crosses the distance with slow, heavy steps; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Pyramid Head survives gunfire because he cannot be killed that way, and he dies by his own spear; no wound is seen closing."
+  ],
+  "giants": [
+   "no",
+   "Pyramid Head has shoulders about level with those of James, so only the helmet makes him look so large."
+  ],
+  "women": [
+   "no",
+   "Pyramid Head is male and is written as he throughout the Silent Hill series, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Pyramid Head is an adult in the Silent Hill series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Pyramid Head is a monster given shape by guilt and cannot be killed by gunfire."
+  ]
+ },
+ "games:Q*bert": {
+  "flight": [
+   "no",
+   "Q*bert steps on a floating disc that carries him back to the top; the disc flies, and it vanishes after one ride."
+  ],
+  "magic": [
+   "no",
+   "Q*bert's abilities come from quick hops and good timing, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Q*bert beats opponents with hopping, and luring enemies over the edge; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Q*bert fights on land with hopping, and luring enemies over the edge; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Q*bert's attacks are hopping, and luring enemies over the edge; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Q*bert stops every enemy for a moment by catching a green ball, which freezes time on the board and not with cold."
+  ],
+  "electric": [
+   "no",
+   "Q*bert's attacks are hopping, and luring enemies over the edge; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Q*bert relies on quick hops and good timing rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Q*bert confronts opponents openly with hopping, and luring enemies over the edge; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Q*bert rides a disc in full view from the side of the pyramid to the top, so nothing about it is a jump through space."
+  ],
+  "healing": [
+   "no",
+   "Q*bert survives through hopping out of reach; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Q*bert is about as big as a cube on the pyramid, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Q*bert is male and is written as he throughout the Q*bert games, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Q*bert's signature look is an orange body; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Q*bert is an adult in the Q*bert games, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Q*bert is an orange creature with no arms who hops around a pyramid of cubes, so he is no ordinary human."
+  ]
+ },
+ "games:Raiden": {
+  "flight": [
+   "no",
+   "Raiden runs up falling missiles and leaps between them, which is running and jumping and not flight."
+  ],
+  "magic": [
+   "no",
+   "Raiden's abilities come from his cyborg body, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Raiden beats opponents with a high-frequency blade; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Raiden is too heavy to swim in his cyborg body and would sink, so water is a danger to him."
+  ],
+  "fire": [
+   "no",
+   "Raiden's attacks are a high-frequency blade; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Raiden's attacks are a high-frequency blade; none of them freezes a target, and he does not command cold."
+  ],
+  "teleport": [
+   "no",
+   "Raiden crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Raiden is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Raiden is male and is written as he throughout the Metal Gear series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Raiden's signature look is a white and black cyborg body; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Raiden was a child soldier in Liberia, but he is a grown man in every game."
+  ],
+  "mortal": [
+   "no",
+   "Raiden keeps little more than his head and spine; the rest is a cyborg body that can lift a Metal Gear."
+  ]
+ },
+ "games:Raiden (MK)": {
+  "magic": [
+   "no",
+   "Raiden wields lightning because he is a god of thunder; it is his nature and not a learned spell."
+  ],
+  "psychic": [
+   "no",
+   "Raiden receives visions from his own future self, a message through time and not a power over other minds."
+  ],
+  "aquatic": [
+   "no",
+   "Raiden (MK) fights on land with lightning bolts and a flying torpedo charge; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Raiden (MK)'s attacks are lightning bolts and a flying torpedo charge; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Raiden (MK)'s attacks are lightning bolts and a flying torpedo charge; none of them freezes a target, and he does not command cold."
+  ],
+  "tech": [
+   "no",
+   "Raiden (MK) relies on his divine nature rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Raiden (MK) confronts opponents openly with lightning bolts and a flying torpedo charge; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "giants": [
+   "no",
+   "Raiden (MK) is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Raiden (MK) is male and is written as he throughout the Mortal Kombat series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Raiden wears white and blue, apart from the dark, angry version of him whose lightning turns red."
+  ],
+  "kids": [
+   "no",
+   "Raiden (MK) is an ageless god in the Mortal Kombat series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Raiden is a god who has guarded the realm for ages, so No Powers does not fit him."
+  ]
+ },
+ "games:Ratchet": {
+  "magic": [
+   "no",
+   "Ratchet's abilities come from machines and gadgets, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Ratchet beats opponents with the OmniWrench and an arsenal of odd guns; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Ratchet dives with an O2 Mask and Clank as a motor, so he depends on breathing gear like any other diver."
+  ],
+  "healing": [
+   "no",
+   "Ratchet picks up nanotech from crates to recover, which is a supply that works for anyone."
+  ],
+  "giants": [
+   "no",
+   "Ratchet is about four feet eleven inches tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Ratchet is male and is written as he throughout the Ratchet & Clank series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Ratchet has orange-yellow fur with brown stripes, and red is only a color of some gear."
+  ],
+  "kids": [
+   "no",
+   "Ratchet is a teenager when the first game begins, but he grows up over the series and is an adult in most of it."
+  ],
+  "mortal": [
+   "no",
+   "Ratchet is an alien with an arsenal of impossible machines, so he is not an ordinary human."
   ]
  },
  "games:Sagat": {

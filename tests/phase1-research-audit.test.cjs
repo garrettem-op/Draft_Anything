@@ -154,7 +154,8 @@ test('Star Wars source-linked #82 batch documents individual visual, age and syn
  // 12077 -> 11382 on 2026-12-24: hourly campaign check, Marvel, 39 characters and 15 forms (Mole Man to Sprite).
  // 11382 -> 10880 on 2026-12-24: hourly campaign check, Marvel, 28 characters and 11 forms (Star-Lord to Zeus).
  // 10880 -> 10740 on 2026-12-24: hourly campaign check, The two Flashes, Thor and their eight forms.
- assert.equal(load().summary.needsReview,10740);
+ // 10740 -> 10025 on 2026-12-24: hourly campaign check, Video Games, King Dedede to Ratchet.
+ assert.equal(load().summary.needsReview,10025);
 });
 
 test('issue #646: Supergirl teenage classification is source-linked',()=>{

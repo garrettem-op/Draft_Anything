@@ -1,20 +1,20 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "59288b045801204afbca53e7da133a5de2abebf69d3ad4077c6e7b95020a8cf1",
- "grants": 2199,
+ "indexDigest": "bb5f18b0f664501df74b78caf40b37262738777b27aa8aeb086f436afecc3072",
+ "grants": 2244,
  "totals": {
   "owner-ruling": 38,
   "corroborated": 11,
-  "credible": 1344,
-  "needs-review": 551,
+  "credible": 1359,
+  "needs-review": 581,
   "investigate": 0,
   "unsourced": 255
  },
  "checkedBy": {
   "owner": 38,
   "review": 441,
-  "automated": 1465,
+  "automated": 1510,
   "none": 255
  },
  "byPool": {
@@ -53,8 +53,8 @@
   "games": {
    "owner-ruling": 2,
    "corroborated": 0,
-   "credible": 216,
-   "needs-review": 27,
+   "credible": 231,
+   "needs-review": 57,
    "investigate": 0,
    "unsourced": 17
   },
@@ -127,8 +127,8 @@
   "flight": {
    "owner-ruling": 6,
    "corroborated": 0,
-   "credible": 215,
-   "needs-review": 99,
+   "credible": 216,
+   "needs-review": 100,
    "investigate": 0,
    "unsourced": 73
   },
@@ -136,71 +136,71 @@
    "owner-ruling": 5,
    "corroborated": 2,
    "credible": 175,
-   "needs-review": 43,
+   "needs-review": 45,
    "investigate": 0,
    "unsourced": 14
   },
   "psychic": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 121,
-   "needs-review": 49,
+   "credible": 122,
+   "needs-review": 50,
    "investigate": 0,
    "unsourced": 21
   },
   "aquatic": {
    "owner-ruling": 1,
    "corroborated": 4,
-   "credible": 30,
-   "needs-review": 16,
+   "credible": 31,
+   "needs-review": 21,
    "investigate": 0,
    "unsourced": 38
   },
   "fire": {
    "owner-ruling": 1,
    "corroborated": 3,
-   "credible": 100,
-   "needs-review": 16,
+   "credible": 103,
+   "needs-review": 19,
    "investigate": 0,
    "unsourced": 15
   },
   "ice": {
    "owner-ruling": 1,
    "corroborated": 0,
-   "credible": 77,
-   "needs-review": 11,
+   "credible": 79,
+   "needs-review": 14,
    "investigate": 0,
    "unsourced": 9
   },
   "electric": {
    "owner-ruling": 2,
    "corroborated": 0,
-   "credible": 87,
-   "needs-review": 39,
+   "credible": 88,
+   "needs-review": 41,
    "investigate": 0,
    "unsourced": 17
   },
   "tech": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 108,
-   "needs-review": 85,
+   "credible": 109,
+   "needs-review": 89,
    "investigate": 0,
    "unsourced": 32
   },
   "stealth": {
    "owner-ruling": 8,
    "corroborated": 0,
-   "credible": 137,
-   "needs-review": 49,
+   "credible": 139,
+   "needs-review": 52,
    "investigate": 0,
    "unsourced": 4
   },
   "teleport": {
    "owner-ruling": 7,
    "corroborated": 0,
-   "credible": 128,
-   "needs-review": 37,
+   "credible": 129,
+   "needs-review": 40,
    "investigate": 0,
    "unsourced": 13
   },
@@ -208,14 +208,14 @@
    "owner-ruling": 1,
    "corroborated": 0,
    "credible": 100,
-   "needs-review": 90,
+   "needs-review": 93,
    "investigate": 0,
    "unsourced": 12
   },
   "giants": {
    "owner-ruling": 6,
    "corroborated": 2,
-   "credible": 66,
+   "credible": 68,
    "needs-review": 17,
    "investigate": 0,
    "unsourced": 7
@@ -224,15 +224,16 @@
  "communityOnly": {
   "owner-ruling": 31,
   "corroborated": 1,
-  "credible": 1057,
-  "needs-review": 531,
+  "credible": 1064,
+  "needs-review": 554,
   "investigate": 0,
   "unsourced": 0
  },
  "hosts": {
   "community\tminecraft.wiki": 1,
-  "community\ten.wikipedia.org": 657,
-  "community\t*.fandom.com": 823,
+  "community\ten.wikipedia.org": 664,
+  "official\ttombraider.com": 1,
+  "community\t*.fandom.com": 832,
   "official\tstarwars.com": 33,
   "official\tmarvel.com": 13,
   "community\tvimeo.com": 1,
@@ -242,7 +243,7 @@
   "community\ten.uesp.net": 4,
   "dialogue\timsdb.com": 1,
   "dialogue\tsellingyourscreenplay.com": 2,
-  "game-data\tpokemondb.net": 224,
+  "game-data\tpokemondb.net": 227,
   "community\tzeldawiki.wiki": 12,
   "official\td23.com": 7,
   "official\tpixar.com": 1,
@@ -260,29 +261,29 @@
   "editorial\tjournals.le.ac.uk": 1,
   "community\tlooneytuneswiki.com": 1,
   "community\tyoutube.com": 1,
-  "community\thalopedia.org": 3,
+  "community\thalopedia.org": 4,
   "community\twarcraft.wiki.gg": 3,
   "official\tclassic.battle.net": 1,
-  "community\tmariowiki.com": 19,
+  "community\tmariowiki.com": 26,
   "community\tzeldadungeon.net": 3,
   "community\ttheportalwiki.com": 3,
   "community\tmasseffect3.wiki.fextralife.com": 2,
   "community\tbkbrent.com": 1,
   "community\tdoomwiki.org": 2,
-  "community\tstrategywiki.org": 9,
-  "editorial\tgiantbomb.com": 1,
+  "community\tstrategywiki.org": 10,
+  "editorial\tgiantbomb.com": 7,
   "community\tassassinscreedwiki.accesstheanimus.com": 1,
   "community\twiki.leagueoflegends.com": 3,
   "community\tssbwiki.com": 4,
   "community\tthewitcher3.wiki.fextralife.com": 2,
-  "community\twikirby.com": 8,
+  "community\twikirby.com": 13,
   "community\tgame8.co": 1,
   "community\tgamerguides.com": 1,
   "community\twikibound.info": 2,
   "community\traymanpc.com": 1,
   "official\tcsassets.nintendo.com": 1,
   "community\tkhwiki.com": 1,
-  "game-data\tbulbapedia.bulbagarden.net": 2,
+  "game-data\tbulbapedia.bulbagarden.net": 4,
   "community\tstarwars.archivum.wiki": 1,
   "community\tranker.com": 3,
   "community\tcomics.org": 1,
@@ -311,7 +312,8 @@
   "community\tmasseffect2.wiki.fextralife.com": 1,
   "editorial\tfilmsite.org": 6,
   "dialogue\tthinkmovies.it": 1,
-  "community\ttolkiengateway.net": 1
+  "community\ttolkiengateway.net": 1,
+  "editorial\tgamerant.com": 3
  },
  "conditions": [
   {
@@ -825,6 +827,21 @@
    "eligibility": "granted: owner ruling 2026-11-10"
   },
   {
+   "conditionId": "condition:games:Mario:aquatic",
+   "id": "games:Mario",
+   "character": "Mario",
+   "tag": "aquatic",
+   "continuity": "Every game, series, film and comic in the Super Mario series, counted the same",
+   "dependencyType": "equipment",
+   "dependency": "With a Frog Suit or Penguin Suit",
+   "typed": false,
+   "handling": "count-base",
+   "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
+   "proposedHandling": "count-base",
+   "handlingBasis": "Signature gear the character carries in normal play; follows the ruling that armor counts for tech.",
+   "eligibility": "granted: owner ruling 2026-11-10"
+  },
+  {
    "conditionId": "condition:games:Mario:fire",
    "id": "games:Mario",
    "character": "Mario",
@@ -870,6 +887,21 @@
    "eligibility": "granted: owner ruling 2026-11-10"
   },
   {
+   "conditionId": "condition:games:Luigi:aquatic",
+   "id": "games:Luigi",
+   "character": "Luigi",
+   "tag": "aquatic",
+   "continuity": "Every game, series, film and comic in the Super Mario series, counted the same",
+   "dependencyType": "equipment",
+   "dependency": "With a Frog Suit or Penguin Suit",
+   "typed": false,
+   "handling": "count-base",
+   "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
+   "proposedHandling": "count-base",
+   "handlingBasis": "Signature gear the character carries in normal play; follows the ruling that armor counts for tech.",
+   "eligibility": "granted: owner ruling 2026-11-10"
+  },
+  {
    "conditionId": "condition:games:Luigi:fire",
    "id": "games:Luigi",
    "character": "Luigi",
@@ -877,6 +909,21 @@
    "continuity": "Super Mario Bros. (1985); Super Smash Bros. series (green Fireball)",
    "dependencyType": "power-up",
    "dependency": "Fire Flower power-up in Mario games; innate Smash special move",
+   "typed": false,
+   "handling": "count-base",
+   "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
+   "proposedHandling": "owner-ruling-needed",
+   "handlingBasis": "A temporary pickup or consumable. Either count it as a signature move, or move it to a variant.",
+   "eligibility": "granted: owner ruling 2026-11-10"
+  },
+  {
+   "conditionId": "condition:games:Luigi:ice",
+   "id": "games:Luigi",
+   "character": "Luigi",
+   "tag": "ice",
+   "continuity": "Every game, series, film and comic in the Super Mario series, counted the same",
+   "dependencyType": "power-up",
+   "dependency": "With a Penguin Suit or Ice Flower",
    "typed": false,
    "handling": "count-base",
    "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
@@ -1020,6 +1067,21 @@
    "eligibility": "granted: owner ruling 2026-11-10"
   },
   {
+   "conditionId": "condition:games:Kirby:psychic",
+   "id": "games:Kirby",
+   "character": "Kirby",
+   "tag": "psychic",
+   "continuity": "Every game, series, film and comic in the Kirby series, counted the same",
+   "dependencyType": "power-up",
+   "dependency": "With the ESP Copy Ability (Planet Robobot, Star Allies)",
+   "typed": false,
+   "handling": "count-base",
+   "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
+   "proposedHandling": "owner-ruling-needed",
+   "handlingBasis": "A temporary pickup or consumable. Either count it as a signature move, or move it to a variant.",
+   "eligibility": "granted: owner ruling 2026-11-10"
+  },
+  {
    "conditionId": "condition:games:Kirby:fire",
    "id": "games:Kirby",
    "character": "Kirby",
@@ -1057,6 +1119,21 @@
    "continuity": "Kirby's Adventure (1993) onward",
    "dependencyType": "power-up",
    "dependency": "Requires Spark Copy Ability",
+   "typed": false,
+   "handling": "count-base",
+   "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
+   "proposedHandling": "owner-ruling-needed",
+   "handlingBasis": "A temporary pickup or consumable. Either count it as a signature move, or move it to a variant.",
+   "eligibility": "granted: owner ruling 2026-11-10"
+  },
+  {
+   "conditionId": "condition:games:Kirby:teleport",
+   "id": "games:Kirby",
+   "character": "Kirby",
+   "tag": "teleport",
+   "continuity": "Every game, series, film and comic in the Kirby series, counted the same",
+   "dependencyType": "power-up",
+   "dependency": "With the ESP Copy Ability (Planet Robobot, Star Allies)",
    "typed": false,
    "handling": "count-base",
    "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
@@ -11611,6 +11688,22 @@
    "id": "games:Mario",
    "pool": "games",
    "character": "Mario",
+   "tag": "aquatic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.mariowiki.com/Frog_Suit",
+   "gate": "candidate",
+   "gateNote": "With a Frog Suit or Penguin Suit"
+  },
+  {
+   "id": "games:Mario",
+   "pool": "games",
+   "character": "Mario",
    "tag": "fire",
    "status": "credible",
    "checkedBy": "automated",
@@ -11656,6 +11749,22 @@
    "id": "games:Luigi",
    "pool": "games",
    "character": "Luigi",
+   "tag": "aquatic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.mariowiki.com/Frog_Suit",
+   "gate": "candidate",
+   "gateNote": "With a Frog Suit or Penguin Suit"
+  },
+  {
+   "id": "games:Luigi",
+   "pool": "games",
+   "character": "Luigi",
    "tag": "fire",
    "status": "credible",
    "checkedBy": "automated",
@@ -11671,6 +11780,22 @@
    "id": "games:Luigi",
    "pool": "games",
    "character": "Luigi",
+   "tag": "ice",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.mariowiki.com/Penguin_Suit",
+   "gate": "candidate",
+   "gateNote": "With a Penguin Suit or Ice Flower"
+  },
+  {
+   "id": "games:Luigi",
+   "pool": "games",
+   "character": "Luigi",
    "tag": "tech",
    "status": "credible",
    "checkedBy": "automated",
@@ -11681,12 +11806,66 @@
    "source": "https://www.mariowiki.com/Poltergust_3000"
   },
   {
+   "id": "games:Luigi",
+   "pool": "games",
+   "character": "Luigi",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.mariowiki.com/Mega_Mushroom"
+  },
+  {
    "id": "games:Princess Peach",
    "pool": "games",
    "character": "Princess Peach",
    "tag": "flight",
    "status": "credible",
    "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.mariowiki.com/Princess_Peach"
+  },
+  {
+   "id": "games:Princess Peach",
+   "pool": "games",
+   "character": "Princess Peach",
+   "tag": "magic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.mariowiki.com/Princess_Peach"
+  },
+  {
+   "id": "games:Princess Peach",
+   "pool": "games",
+   "character": "Princess Peach",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.mariowiki.com/Princess_Peach"
+  },
+  {
+   "id": "games:Princess Peach",
+   "pool": "games",
+   "character": "Princess Peach",
+   "tag": "fire",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
    "priority": 2,
    "sourceTypes": [
     "community"
@@ -11934,6 +12113,34 @@
    "id": "games:Link",
    "pool": "games",
    "character": "Link",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Link_(The_Legend_of_Zelda)"
+  },
+  {
+   "id": "games:Link",
+   "pool": "games",
+   "character": "Link",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Link_(The_Legend_of_Zelda)"
+  },
+  {
+   "id": "games:Link",
+   "pool": "games",
+   "character": "Link",
    "tag": "teleport",
    "status": "credible",
    "checkedBy": "automated",
@@ -12107,6 +12314,36 @@
    "id": "games:Kirby",
    "pool": "games",
    "character": "Kirby",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://wikirby.com/wiki/ESP",
+   "gate": "candidate",
+   "gateNote": "With the ESP Copy Ability (Planet Robobot, Star Allies)"
+  },
+  {
+   "id": "games:Kirby",
+   "pool": "games",
+   "character": "Kirby",
+   "tag": "aquatic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://wikirby.com/wiki/Kirby"
+  },
+  {
+   "id": "games:Kirby",
+   "pool": "games",
+   "character": "Kirby",
    "tag": "fire",
    "status": "credible",
    "checkedBy": "automated",
@@ -12149,6 +12386,22 @@
    "gateNote": "Requires Spark Copy Ability"
   },
   {
+   "id": "games:Kirby",
+   "pool": "games",
+   "character": "Kirby",
+   "tag": "teleport",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://wikirby.com/wiki/ESP",
+   "gate": "candidate",
+   "gateNote": "With the ESP Copy Ability (Planet Robobot, Star Allies)"
+  },
+  {
    "id": "games:King Dedede",
    "pool": "games",
    "character": "King Dedede",
@@ -12160,6 +12413,19 @@
     "community"
    ],
    "source": "https://wikirby.com/wiki/King_Dedede"
+  },
+  {
+   "id": "games:King Dedede",
+   "pool": "games",
+   "character": "King Dedede",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://kirby.fandom.com/wiki/King_Dedede"
   },
   {
    "id": "games:King Dedede",
@@ -12193,6 +12459,20 @@
    "id": "games:Meta Knight",
    "pool": "games",
    "character": "Meta Knight",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://wikirby.com/wiki/Meta_Knight"
+  },
+  {
+   "id": "games:Meta Knight",
+   "pool": "games",
+   "character": "Meta Knight",
    "tag": "teleport",
    "status": "credible",
    "checkedBy": "automated",
@@ -12201,6 +12481,33 @@
     "community"
    ],
    "source": "https://wikirby.com/wiki/Meta_Knight"
+  },
+  {
+   "id": "games:Meta Knight",
+   "pool": "games",
+   "character": "Meta Knight",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://wikirby.com/wiki/Meta_Knight"
+  },
+  {
+   "id": "games:Pikachu",
+   "pool": "games",
+   "character": "Pikachu",
+   "tag": "aquatic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://bulbapedia.bulbagarden.net/wiki/Surfing_Pikachu"
   },
   {
    "id": "games:Pikachu",
@@ -12271,6 +12578,45 @@
    "id": "games:Mewtwo",
    "pool": "games",
    "character": "Mewtwo",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/mewtwo/moves/1"
+  },
+  {
+   "id": "games:Mewtwo",
+   "pool": "games",
+   "character": "Mewtwo",
+   "tag": "ice",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/mewtwo/moves/1"
+  },
+  {
+   "id": "games:Mewtwo",
+   "pool": "games",
+   "character": "Mewtwo",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/mewtwo/moves/1"
+  },
+  {
+   "id": "games:Mewtwo",
+   "pool": "games",
+   "character": "Mewtwo",
    "tag": "teleport",
    "status": "unsourced",
    "checkedBy": "none",
@@ -12292,6 +12638,20 @@
    "sourceTypes": [],
    "source": null,
    "basis": "Learns Recover in Generation I"
+  },
+  {
+   "id": "games:Professor Oak",
+   "pool": "games",
+   "character": "Professor Oak",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://bulbapedia.bulbagarden.net/wiki/Professor_Oak"
   },
   {
    "id": "games:Fox McCloud",
@@ -12413,6 +12773,20 @@
    "source": "https://wikibound.info/wiki/Ness"
   },
   {
+   "id": "games:Marth",
+   "pool": "games",
+   "character": "Marth",
+   "tag": "magic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Marth_(Fire_Emblem)"
+  },
+  {
    "id": "games:Sonic the Hedgehog",
    "pool": "games",
    "character": "Sonic the Hedgehog",
@@ -12485,6 +12859,20 @@
    "source": "https://sonic.fandom.com/wiki/Knuckles_the_Echidna"
   },
   {
+   "id": "games:Knuckles",
+   "pool": "games",
+   "character": "Knuckles",
+   "tag": "aquatic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://sonic.fandom.com/wiki/Knuckles_the_Echidna"
+  },
+  {
    "id": "games:Dr. Eggman",
    "pool": "games",
    "character": "Dr. Eggman",
@@ -12549,6 +12937,20 @@
    "sourceTypes": [],
    "source": null,
    "basis": "Spartan-II in MJOLNIR powered armor (Halo)"
+  },
+  {
+   "id": "games:Master Chief",
+   "pool": "games",
+   "character": "Master Chief",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.halopedia.org/John-117"
   },
   {
    "id": "games:Cortana",
@@ -12623,6 +13025,20 @@
    "id": "games:Kratos",
    "pool": "games",
    "character": "Kratos",
+   "tag": "aquatic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://godofwar.fandom.com/wiki/Kratos"
+  },
+  {
+   "id": "games:Kratos",
+   "pool": "games",
+   "character": "Kratos",
    "tag": "fire",
    "status": "credible",
    "checkedBy": "automated",
@@ -12683,6 +13099,19 @@
     "community"
    ],
    "source": "https://godofwar.fandom.com/wiki/Atreus"
+  },
+  {
+   "id": "games:Nathan Drake",
+   "pool": "games",
+   "character": "Nathan Drake",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://uncharted.fandom.com/wiki/Nathan_Drake"
   },
   {
    "id": "games:Joel Miller",
@@ -12806,11 +13235,81 @@
    "id": "games:Ratchet",
    "pool": "games",
    "character": "Ratchet",
+   "tag": "fire",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://www.giantbomb.com/games/3030-18309/"
+  },
+  {
+   "id": "games:Ratchet",
+   "pool": "games",
+   "character": "Ratchet",
+   "tag": "ice",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://strategywiki.org/wiki/Ratchet_&_Clank_Future:_A_Crack_in_Time/Weapons"
+  },
+  {
+   "id": "games:Ratchet",
+   "pool": "games",
+   "character": "Ratchet",
+   "tag": "electric",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://www.giantbomb.com/games/3030-18309/"
+  },
+  {
+   "id": "games:Ratchet",
+   "pool": "games",
+   "character": "Ratchet",
    "tag": "tech",
    "status": "needs-review",
    "checkedBy": "automated",
    "reviewReason": "untraceable",
    "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://ratchetandclank.fandom.com/wiki/Ratchet"
+  },
+  {
+   "id": "games:Ratchet",
+   "pool": "games",
+   "character": "Ratchet",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://www.giantbomb.com/games/3030-18309/"
+  },
+  {
+   "id": "games:Ratchet",
+   "pool": "games",
+   "character": "Ratchet",
+   "tag": "teleport",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
    "sourceTypes": [
     "community"
    ],
@@ -12967,6 +13466,19 @@
    "id": "games:Lara Croft",
    "pool": "games",
    "character": "Lara Croft",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "official"
+   ],
+   "source": "https://www.tombraider.com/news/community/tomb-raider-franchise-feature-the-arsenal"
+  },
+  {
+   "id": "games:Lara Croft",
+   "pool": "games",
+   "character": "Lara Croft",
    "tag": "stealth",
    "status": "credible",
    "checkedBy": "automated",
@@ -13006,6 +13518,20 @@
    "id": "games:Raiden",
    "pool": "games",
    "character": "Raiden",
+   "tag": "electric",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Raiden_(Metal_Gear)"
+  },
+  {
+   "id": "games:Raiden",
+   "pool": "games",
+   "character": "Raiden",
    "tag": "tech",
    "status": "unsourced",
    "checkedBy": "none",
@@ -13027,6 +13553,20 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Metal_Gear_Solid_2:_Sons_of_Liberty"
+  },
+  {
+   "id": "games:Raiden",
+   "pool": "games",
+   "character": "Raiden",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Metal_Gear_Rising:_Revengeance"
   },
   {
    "id": "games:Sam Fisher",
@@ -13393,6 +13933,48 @@
    "source": "https://masseffect2.wiki.fextralife.com/Garrus+Vakarian"
   },
   {
+   "id": "games:Mordin Solus",
+   "pool": "games",
+   "character": "Mordin Solus",
+   "tag": "fire",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://giantbomb.com/wiki/Characters/Mordin_Solus"
+  },
+  {
+   "id": "games:Mordin Solus",
+   "pool": "games",
+   "character": "Mordin Solus",
+   "tag": "ice",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://giantbomb.com/wiki/Characters/Mordin_Solus"
+  },
+  {
+   "id": "games:Mordin Solus",
+   "pool": "games",
+   "character": "Mordin Solus",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://giantbomb.com/wiki/Characters/Mordin_Solus"
+  },
+  {
    "id": "games:GLaDOS",
    "pool": "games",
    "character": "GLaDOS",
@@ -13512,6 +14094,72 @@
    "source": "https://giantbomb.com/wiki/Games/Duke_Nukem_3D"
   },
   {
+   "id": "games:Pac-Man",
+   "pool": "games",
+   "character": "Pac-Man",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://gamerant.com/weirdest-powers-pac-man/"
+  },
+  {
+   "id": "games:Pac-Man",
+   "pool": "games",
+   "character": "Pac-Man",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://gamerant.com/weirdest-powers-pac-man/"
+  },
+  {
+   "id": "games:Pac-Man",
+   "pool": "games",
+   "character": "Pac-Man",
+   "tag": "ice",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://gamerant.com/weirdest-powers-pac-man/"
+  },
+  {
+   "id": "games:Pac-Man",
+   "pool": "games",
+   "character": "Pac-Man",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Pac-Man_(character)"
+  },
+  {
+   "id": "games:Mega Man",
+   "pool": "games",
+   "character": "Mega Man",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://megaman.fandom.com/wiki/Rush"
+  },
+  {
    "id": "games:Mega Man",
    "pool": "games",
    "character": "Mega Man",
@@ -13562,6 +14210,20 @@
    "sourceTypes": [],
    "source": null,
    "basis": "Robot built by Dr. Light"
+  },
+  {
+   "id": "games:Mega Man",
+   "pool": "games",
+   "character": "Mega Man",
+   "tag": "teleport",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://megaman.fandom.com/wiki/Mega_Man_(character)"
   },
   {
    "id": "games:Dr. Wily",
@@ -13766,6 +14428,20 @@
    "source": "https://mortalkombat.fandom.com/wiki/Raiden"
   },
   {
+   "id": "games:Raiden (MK)",
+   "pool": "games",
+   "character": "Raiden (MK)",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Raiden_(Mortal_Kombat)"
+  },
+  {
    "id": "games:Liu Kang",
    "pool": "games",
    "character": "Liu Kang",
@@ -13773,6 +14449,19 @@
    "status": "credible",
    "checkedBy": "automated",
    "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://mortalkombat.fandom.com/wiki/Liu_Kang"
+  },
+  {
+   "id": "games:Liu Kang",
+   "pool": "games",
+   "character": "Liu Kang",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
    "sourceTypes": [
     "community"
    ],
@@ -14076,6 +14765,19 @@
     "community"
    ],
    "source": "https://devilmaycry.fandom.com/wiki/Dante"
+  },
+  {
+   "id": "games:Leon S. Kennedy",
+   "pool": "games",
+   "character": "Leon S. Kennedy",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://residentevil.fandom.com/wiki/Leon_Scott_Kennedy"
   },
   {
    "id": "games:Albert Wesker",
