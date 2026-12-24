@@ -65481,6 +65481,10592 @@ const notes={
    "Zion Williamson is drafted as the adult professional of the NBA 2019– · New Orleans Pelicans career, not as a child or a high-school player."
   ]
  },
+ "pokemon:Abra": {
+  "flight": [
+   "no",
+   "Abra moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Abra fights with Teleport and quick escapes, natural Psychic-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "aquatic": [
+   "no",
+   "Abra lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Abra fights with Teleport and quick escapes; Fire Punch can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "ice": [
+   "no",
+   "Abra fights with Teleport and quick escapes; Ice Punch can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Abra is a living creature with natural Psychic-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Abra meets its opponents head on with Teleport and quick escapes; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "healing": [
+   "no",
+   "Abra can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Abra is 2 feet 11 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Abra is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Abra is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Abra is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Abra is a Psychic-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Aerodactyl": {
+  "magic": [
+   "no",
+   "Aerodactyl fights with Wing Attack, Ancient Power and Rock Slide, natural Rock and Flying-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Aerodactyl wins with Wing Attack, Ancient Power and Rock Slide; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Aerodactyl lives and fights in the air and on land; it neither learns Surf nor lives in water."
+  ],
+  "tech": [
+   "no",
+   "Aerodactyl is a living creature with natural Rock and Flying-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Aerodactyl meets its opponents head on with Wing Attack, Ancient Power and Rock Slide; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Aerodactyl has to cover the distance on the wing; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Aerodactyl relies on Wing Attack, Ancient Power and Rock Slide; Roost reaches it only by breeding or later machines, and taught moves count only from the original games."
+  ],
+  "giants": [
+   "no",
+   "Aerodactyl is 5 feet 11 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Aerodactyl is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Aerodactyl is mainly purple in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Aerodactyl is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Aerodactyl is a Rock and Flying-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Aerodactyl|Mega Aerodactyl": {
+  "magic": [
+   "no",
+   "Mega Aerodactyl fights with Wing Attack, Ancient Power and Rock Slide, natural Rock and Flying-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Mega Aerodactyl wins with Wing Attack, Ancient Power and Rock Slide; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Mega Aerodactyl lives and fights in the air and on land; it neither learns Surf nor lives in water."
+  ],
+  "tech": [
+   "no",
+   "Mega Aerodactyl is a living creature with natural Rock and Flying-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Mega Aerodactyl meets its opponents head on with Wing Attack, Ancient Power and Rock Slide; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Mega Aerodactyl has to cover the distance on the wing; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Mega Aerodactyl relies on Wing Attack, Ancient Power and Rock Slide; Roost reaches it only by breeding or later machines, and taught moves count only from the original games."
+  ],
+  "giants": [
+   "no",
+   "Mega Aerodactyl is 6 feet 11 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Mega Aerodactyl is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Mega Aerodactyl is mainly purple in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Mega Aerodactyl is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Mega Aerodactyl is a Rock and Flying-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Alakazam": {
+  "flight": [
+   "no",
+   "Alakazam moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Alakazam fights with Confusion, Psychic and Psybeam, natural Psychic-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "aquatic": [
+   "no",
+   "Alakazam lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Alakazam fights with Confusion, Psychic and Psybeam; Fire Punch can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "ice": [
+   "no",
+   "Alakazam fights with Confusion, Psychic and Psybeam; Ice Punch can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Alakazam is a living creature with natural Psychic-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Alakazam meets its opponents head on with Confusion, Psychic and Psybeam; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "giants": [
+   "no",
+   "Alakazam is 4 feet 11 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Alakazam is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Alakazam is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Alakazam is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Alakazam is a Psychic-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Alakazam|Mega Alakazam": {
+  "flight": [
+   "no",
+   "Mega Alakazam moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Mega Alakazam fights with Confusion, Psychic and Psybeam, natural Psychic-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "aquatic": [
+   "no",
+   "Mega Alakazam lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Mega Alakazam fights with Confusion, Psychic and Psybeam; Fire Punch can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "ice": [
+   "no",
+   "Mega Alakazam fights with Confusion, Psychic and Psybeam; Ice Punch can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Mega Alakazam is a living creature with natural Psychic-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Mega Alakazam meets its opponents head on with Confusion, Psychic and Psybeam; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "giants": [
+   "no",
+   "Mega Alakazam is 3 feet 11 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Mega Alakazam is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Mega Alakazam is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Mega Alakazam is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Mega Alakazam is a Psychic-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Arbok": {
+  "flight": [
+   "no",
+   "Arbok moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Arbok fights with Poison Sting, Acid and Gunk Shot, natural Poison-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Arbok wins with Poison Sting, Acid and Gunk Shot; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Arbok lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "tech": [
+   "no",
+   "Arbok is a living creature with natural Poison-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Arbok meets its opponents head on with Poison Sting, Acid and Gunk Shot; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Arbok has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Arbok can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "women": [
+   "no",
+   "Arbok is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Arbok is mainly purple in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Arbok is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Arbok is a Poison-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Arcanine": {
+  "flight": [
+   "no",
+   "Arcanine moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Arcanine fights with Fire Fang, Extreme Speed and Ember, natural Fire-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Arcanine wins with Fire Fang, Extreme Speed and Ember; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Arcanine lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "ice": [
+   "no",
+   "Arcanine is a Fire type that fights with Fire Fang, Extreme Speed and Ember, and Ice-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Arcanine is a living creature with natural Fire-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Arcanine meets its opponents head on with Fire Fang, Extreme Speed and Ember; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "healing": [
+   "no",
+   "Arcanine can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Arcanine is 6 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Arcanine is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Arcanine is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Arcanine is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Arcanine is a Fire-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Articuno": {
+  "magic": [
+   "no",
+   "Articuno fights with Blizzard, Ice Beam and Gust, natural Ice and Flying-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Articuno wins with Blizzard, Ice Beam and Gust; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Articuno lives and fights in the air and on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Articuno is an Ice and Flying type that fights with Blizzard, Ice Beam and Gust, and Fire-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Articuno is an Ice and Flying type that fights with Blizzard, Ice Beam and Gust, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Articuno is a living creature with natural Ice and Flying-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Articuno meets its opponents head on with Blizzard, Ice Beam and Gust; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Articuno has to cover the distance on the wing; it cannot learn Teleport."
+  ],
+  "giants": [
+   "no",
+   "Articuno is 5 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Articuno has no gender in the games, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Articuno is mainly blue in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Articuno is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Articuno is an Ice and Flying-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Beedrill": {
+  "magic": [
+   "no",
+   "Beedrill fights with Pin Missile, Twineedle and Poison Jab, natural Bug and Poison-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Beedrill wins with Pin Missile, Twineedle and Poison Jab; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Beedrill lives and fights in the air and on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Beedrill is a Bug and Poison type that fights with Pin Missile, Twineedle and Poison Jab, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Beedrill is a Bug and Poison type that fights with Pin Missile, Twineedle and Poison Jab, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Beedrill fights with Pin Missile, Twineedle and Poison Jab; Electroweb can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Beedrill is a living creature with natural Bug and Poison-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Beedrill meets its opponents head on with Pin Missile, Twineedle and Poison Jab; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Beedrill has to cover the distance on the wing; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Beedrill relies on Pin Missile, Twineedle and Poison Jab; Roost reaches it only by breeding or later machines, and taught moves count only from the original games."
+  ],
+  "giants": [
+   "no",
+   "Beedrill is 3 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Beedrill is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Beedrill is mainly yellow in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Beedrill is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Beedrill is a Bug and Poison-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Beedrill|Mega Beedrill": {
+  "magic": [
+   "no",
+   "Mega Beedrill fights with Pin Missile, Twineedle and Poison Jab, natural Bug and Poison-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Mega Beedrill wins with Pin Missile, Twineedle and Poison Jab; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Mega Beedrill lives and fights in the air and on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Mega Beedrill is a Bug and Poison type that fights with Pin Missile, Twineedle and Poison Jab, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Mega Beedrill is a Bug and Poison type that fights with Pin Missile, Twineedle and Poison Jab, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Mega Beedrill fights with Pin Missile, Twineedle and Poison Jab; Electroweb can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Mega Beedrill is a living creature with natural Bug and Poison-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Mega Beedrill meets its opponents head on with Pin Missile, Twineedle and Poison Jab; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Mega Beedrill has to cover the distance on the wing; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Mega Beedrill relies on Pin Missile, Twineedle and Poison Jab; Roost reaches it only by breeding or later machines, and taught moves count only from the original games."
+  ],
+  "giants": [
+   "no",
+   "Mega Beedrill is 4 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Mega Beedrill is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Mega Beedrill is mainly yellow in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Mega Beedrill is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Mega Beedrill is a Bug and Poison-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Bellsprout": {
+  "flight": [
+   "no",
+   "Bellsprout moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Bellsprout fights with Razor Leaf, Vine Whip and Acid, natural Grass and Poison-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Bellsprout wins with Razor Leaf, Vine Whip and Acid; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Bellsprout lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Bellsprout is a Grass and Poison type that fights with Razor Leaf, Vine Whip and Acid, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Bellsprout is a Grass and Poison type that fights with Razor Leaf, Vine Whip and Acid, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Bellsprout is a Grass and Poison type that fights with Razor Leaf, Vine Whip and Acid, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Bellsprout is a living creature with natural Grass and Poison-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Bellsprout meets its opponents head on with Razor Leaf, Vine Whip and Acid; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Bellsprout has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Bellsprout relies on Razor Leaf, Vine Whip and Acid; Synthesis reaches it only by breeding or later machines, and taught moves count only from the original games."
+  ],
+  "giants": [
+   "no",
+   "Bellsprout is 2 feet 4 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Bellsprout is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Bellsprout is mainly green in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Bellsprout is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Bellsprout is a Grass and Poison-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Blastoise": {
+  "flight": [
+   "no",
+   "Blastoise gets around by swimming or on the ground; it has no way to stay in the air and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Blastoise fights with Water Gun, Hydro Pump and Bubble, natural Water-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Blastoise wins with Water Gun, Hydro Pump and Bubble; it does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Blastoise is a Water type that fights with Water Gun, Hydro Pump and Bubble, and Fire-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Blastoise is a Water type that fights with Water Gun, Hydro Pump and Bubble, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Blastoise is a living creature with natural Water-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Blastoise meets its opponents head on with Water Gun, Hydro Pump and Bubble; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Blastoise has to cover the distance by swimming; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Blastoise can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Blastoise is 5 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Blastoise is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Blastoise is mainly blue in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Blastoise is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Blastoise is a Water-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Blastoise|Gigantamax Blastoise": {
+  "flight": [
+   "no",
+   "Gigantamax Blastoise gets around by swimming or on the ground; it has no way to stay in the air and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Gigantamax Blastoise fights with Water Gun, Hydro Pump and Bubble, natural Water-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Gigantamax Blastoise wins with Water Gun, Hydro Pump and Bubble; it does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Gigantamax Blastoise is a Water type that fights with Water Gun, Hydro Pump and Bubble, and Fire-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Gigantamax Blastoise is a Water type that fights with Water Gun, Hydro Pump and Bubble, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Gigantamax Blastoise is a living creature with natural Water-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Gigantamax Blastoise meets its opponents head on with Water Gun, Hydro Pump and Bubble; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Gigantamax Blastoise has to cover the distance by swimming; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Gigantamax Blastoise can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "women": [
+   "no",
+   "Gigantamax Blastoise is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Gigantamax Blastoise is mainly blue in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Gigantamax Blastoise is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Gigantamax Blastoise is a Water-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Blastoise|Mega Blastoise": {
+  "flight": [
+   "no",
+   "Mega Blastoise gets around by swimming or on the ground; it has no way to stay in the air and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Mega Blastoise fights with Water Gun, Hydro Pump and Bubble, natural Water-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Mega Blastoise wins with Water Gun, Hydro Pump and Bubble; it does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Mega Blastoise is a Water type that fights with Water Gun, Hydro Pump and Bubble, and Fire-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Mega Blastoise is a Water type that fights with Water Gun, Hydro Pump and Bubble, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Mega Blastoise is a living creature with natural Water-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Mega Blastoise meets its opponents head on with Water Gun, Hydro Pump and Bubble; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Mega Blastoise has to cover the distance by swimming; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Mega Blastoise can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Mega Blastoise is 5 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Mega Blastoise is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Mega Blastoise is mainly blue in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Mega Blastoise is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Mega Blastoise is a Water-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Bulbasaur": {
+  "flight": [
+   "no",
+   "Bulbasaur moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Bulbasaur fights with Razor Leaf, Vine Whip and Seed Bomb, natural Grass and Poison-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Bulbasaur wins with Razor Leaf, Vine Whip and Seed Bomb; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Bulbasaur lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Bulbasaur is a Grass and Poison type that fights with Razor Leaf, Vine Whip and Seed Bomb, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Bulbasaur is a Grass and Poison type that fights with Razor Leaf, Vine Whip and Seed Bomb, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Bulbasaur is a Grass and Poison type that fights with Razor Leaf, Vine Whip and Seed Bomb, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Bulbasaur is a living creature with natural Grass and Poison-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Bulbasaur meets its opponents head on with Razor Leaf, Vine Whip and Seed Bomb; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Bulbasaur has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "giants": [
+   "no",
+   "Bulbasaur is 2 feet 4 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Bulbasaur is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Bulbasaur is mainly green in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Bulbasaur is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Bulbasaur is a Grass and Poison-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Butterfree": {
+  "magic": [
+   "no",
+   "Butterfree fights with Gust, Confusion and Bug Buzz, natural Bug and Flying-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "aquatic": [
+   "no",
+   "Butterfree lives and fights in the air and on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Butterfree is a Bug and Flying type that fights with Gust, Confusion and Bug Buzz, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Butterfree is a Bug and Flying type that fights with Gust, Confusion and Bug Buzz, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Butterfree fights with Gust, Confusion and Bug Buzz; Electroweb can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Butterfree is a living creature with natural Bug and Flying-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Butterfree meets its opponents head on with Gust, Confusion and Bug Buzz; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "healing": [
+   "no",
+   "Butterfree relies on Gust, Confusion and Bug Buzz; Roost reaches it only by breeding or later machines, and taught moves count only from the original games."
+  ],
+  "giants": [
+   "no",
+   "Butterfree is 3 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Butterfree is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Butterfree is mainly white in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Butterfree is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Butterfree is a Bug and Flying-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Butterfree|Gigantamax Butterfree": {
+  "magic": [
+   "no",
+   "Gigantamax Butterfree fights with Gust, Confusion and Bug Buzz, natural Bug and Flying-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "aquatic": [
+   "no",
+   "Gigantamax Butterfree lives and fights in the air and on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Gigantamax Butterfree is a Bug and Flying type that fights with Gust, Confusion and Bug Buzz, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Gigantamax Butterfree is a Bug and Flying type that fights with Gust, Confusion and Bug Buzz, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Gigantamax Butterfree fights with Gust, Confusion and Bug Buzz; Electroweb can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Gigantamax Butterfree is a living creature with natural Bug and Flying-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Gigantamax Butterfree meets its opponents head on with Gust, Confusion and Bug Buzz; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "healing": [
+   "no",
+   "Gigantamax Butterfree relies on Gust, Confusion and Bug Buzz; Roost reaches it only by breeding or later machines, and taught moves count only from the original games."
+  ],
+  "women": [
+   "no",
+   "Gigantamax Butterfree is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Gigantamax Butterfree is mainly white in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Gigantamax Butterfree is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Gigantamax Butterfree is a Bug and Flying-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Caterpie": {
+  "flight": [
+   "no",
+   "Caterpie moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Caterpie fights with Tackle, String Shot and Bug Bite, natural Bug-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Caterpie wins with Tackle, String Shot and Bug Bite; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Caterpie lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Caterpie is a Bug type that fights with Tackle, String Shot and Bug Bite, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Caterpie is a Bug type that fights with Tackle, String Shot and Bug Bite, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Caterpie fights with Tackle, String Shot and Bug Bite; Electroweb can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Caterpie is a living creature with natural Bug-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Caterpie meets its opponents head on with Tackle, String Shot and Bug Bite; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Caterpie has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Caterpie can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Caterpie is 1 feet 0 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Caterpie is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Caterpie is mainly green in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Caterpie is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Caterpie is a Bug-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Chansey": {
+  "flight": [
+   "no",
+   "Chansey moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Chansey fights with Double-Edge, Pound and Double Slap, natural Normal-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "aquatic": [
+   "no",
+   "Chansey lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "tech": [
+   "no",
+   "Chansey is a living creature with natural Normal-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Chansey meets its opponents head on with Double-Edge, Pound and Double Slap; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "giants": [
+   "no",
+   "Chansey is 3 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "red": [
+   "no",
+   "Chansey is mainly pink in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Chansey is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Chansey is a Normal-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Charizard": {
+  "magic": [
+   "no",
+   "Charizard fights with Ember, Flamethrower and Fire Spin, natural Fire and Flying-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Charizard wins with Ember, Flamethrower and Fire Spin; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Charizard lives and fights in the air and on land; it neither learns Surf nor lives in water."
+  ],
+  "ice": [
+   "no",
+   "Charizard is a Fire and Flying type that fights with Ember, Flamethrower and Fire Spin, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Charizard fights with Ember, Flamethrower and Fire Spin; Thunder Punch can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Charizard is a living creature with natural Fire and Flying-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Charizard meets its opponents head on with Ember, Flamethrower and Fire Spin; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Charizard has to cover the distance on the wing; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Charizard relies on Ember, Flamethrower and Fire Spin; Roost reaches it only by breeding or later machines, and taught moves count only from the original games."
+  ],
+  "giants": [
+   "no",
+   "Charizard is 5 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Charizard is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Charizard is mainly orange in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Charizard is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Charizard is a Fire and Flying-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Charizard|Gigantamax Charizard": {
+  "magic": [
+   "no",
+   "Gigantamax Charizard fights with Ember, Flamethrower and Fire Spin, natural Fire and Flying-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Gigantamax Charizard wins with Ember, Flamethrower and Fire Spin; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Gigantamax Charizard lives and fights in the air and on land; it neither learns Surf nor lives in water."
+  ],
+  "ice": [
+   "no",
+   "Gigantamax Charizard is a Fire and Flying type that fights with Ember, Flamethrower and Fire Spin, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Gigantamax Charizard fights with Ember, Flamethrower and Fire Spin; Thunder Punch can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Gigantamax Charizard is a living creature with natural Fire and Flying-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Gigantamax Charizard meets its opponents head on with Ember, Flamethrower and Fire Spin; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Gigantamax Charizard has to cover the distance on the wing; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Gigantamax Charizard relies on Ember, Flamethrower and Fire Spin; Roost reaches it only by breeding or later machines, and taught moves count only from the original games."
+  ],
+  "women": [
+   "no",
+   "Gigantamax Charizard is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Gigantamax Charizard is mainly orange and glowing in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Gigantamax Charizard is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Gigantamax Charizard is a Fire and Flying-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Charizard|Mega Charizard X": {
+  "magic": [
+   "no",
+   "Mega Charizard X fights with Ember, Flamethrower and Fire Spin, natural Fire and Dragon-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Mega Charizard X wins with Ember, Flamethrower and Fire Spin; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Mega Charizard X lives and fights in the air and on land; it neither learns Surf nor lives in water."
+  ],
+  "ice": [
+   "no",
+   "Mega Charizard X is a Fire and Dragon type that fights with Ember, Flamethrower and Fire Spin, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Mega Charizard X fights with Ember, Flamethrower and Fire Spin; Thunder Punch can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Mega Charizard X is a living creature with natural Fire and Dragon-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Mega Charizard X meets its opponents head on with Ember, Flamethrower and Fire Spin; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Mega Charizard X has to cover the distance on the wing; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Mega Charizard X relies on Ember, Flamethrower and Fire Spin; Roost reaches it only by breeding or later machines, and taught moves count only from the original games."
+  ],
+  "giants": [
+   "no",
+   "Mega Charizard X is 5 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Mega Charizard X is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Mega Charizard X is mainly black with blue flames in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Mega Charizard X is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Mega Charizard X is a Fire and Dragon-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Charizard|Mega Charizard Y": {
+  "magic": [
+   "no",
+   "Mega Charizard Y fights with Ember, Flamethrower and Fire Spin, natural Fire and Flying-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Mega Charizard Y wins with Ember, Flamethrower and Fire Spin; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Mega Charizard Y lives and fights in the air and on land; it neither learns Surf nor lives in water."
+  ],
+  "ice": [
+   "no",
+   "Mega Charizard Y is a Fire and Flying type that fights with Ember, Flamethrower and Fire Spin, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Mega Charizard Y fights with Ember, Flamethrower and Fire Spin; Thunder Punch can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Mega Charizard Y is a living creature with natural Fire and Flying-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Mega Charizard Y meets its opponents head on with Ember, Flamethrower and Fire Spin; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Mega Charizard Y has to cover the distance on the wing; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Mega Charizard Y relies on Ember, Flamethrower and Fire Spin; Roost reaches it only by breeding or later machines, and taught moves count only from the original games."
+  ],
+  "giants": [
+   "no",
+   "Mega Charizard Y is 5 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Mega Charizard Y is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Mega Charizard Y is mainly orange in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Mega Charizard Y is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Mega Charizard Y is a Fire and Flying-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Charmander": {
+  "flight": [
+   "no",
+   "Charmander moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Charmander fights with Flamethrower, Ember and Fire Spin, natural Fire-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Charmander wins with Flamethrower, Ember and Fire Spin; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Charmander lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "ice": [
+   "no",
+   "Charmander is a Fire type that fights with Flamethrower, Ember and Fire Spin, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Charmander fights with Flamethrower, Ember and Fire Spin; Thunder Punch can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Charmander is a living creature with natural Fire-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Charmander meets its opponents head on with Flamethrower, Ember and Fire Spin; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Charmander has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Charmander can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Charmander is 2 feet 0 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Charmander is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Charmander is mainly orange in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Charmander is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Charmander is a Fire-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Charmeleon": {
+  "flight": [
+   "no",
+   "Charmeleon moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Charmeleon fights with Ember, Flamethrower and Fire Spin, natural Fire-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Charmeleon wins with Ember, Flamethrower and Fire Spin; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Charmeleon lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "ice": [
+   "no",
+   "Charmeleon is a Fire type that fights with Ember, Flamethrower and Fire Spin, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Charmeleon fights with Ember, Flamethrower and Fire Spin; Thunder Punch can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Charmeleon is a living creature with natural Fire-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Charmeleon meets its opponents head on with Ember, Flamethrower and Fire Spin; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Charmeleon has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Charmeleon can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Charmeleon is 3 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Charmeleon is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "kids": [
+   "no",
+   "Charmeleon is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Charmeleon is a Fire-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Clefable": {
+  "flight": [
+   "no",
+   "Clefable moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Clefable fights with Disarming Voice, Double Slap and Moonblast, natural Fairy-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "aquatic": [
+   "no",
+   "Clefable lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "tech": [
+   "no",
+   "Clefable is a living creature with natural Fairy-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Clefable meets its opponents head on with Disarming Voice, Double Slap and Moonblast; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "giants": [
+   "no",
+   "Clefable is 4 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Clefable is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Clefable is mainly pink in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Clefable is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Clefable is a Fairy-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Clefairy": {
+  "flight": [
+   "no",
+   "Clefairy moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Clefairy fights with Moonblast, Pound and Meteor Mash, natural Fairy-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "aquatic": [
+   "no",
+   "Clefairy lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "tech": [
+   "no",
+   "Clefairy is a living creature with natural Fairy-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Clefairy meets its opponents head on with Moonblast, Pound and Meteor Mash; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "giants": [
+   "no",
+   "Clefairy is 2 feet 0 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Clefairy is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Clefairy is mainly pink in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Clefairy is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Clefairy is a Fairy-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Cloyster": {
+  "flight": [
+   "no",
+   "Cloyster gets around by swimming or on the ground; it has no way to stay in the air and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Cloyster fights with Aurora Beam, Icicle Crash and Hydro Pump, natural Water and Ice-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Cloyster wins with Aurora Beam, Icicle Crash and Hydro Pump; it does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Cloyster is a Water and Ice type that fights with Aurora Beam, Icicle Crash and Hydro Pump, and Fire-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Cloyster is a Water and Ice type that fights with Aurora Beam, Icicle Crash and Hydro Pump, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Cloyster is a living creature with natural Water and Ice-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Cloyster meets its opponents head on with Aurora Beam, Icicle Crash and Hydro Pump; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "healing": [
+   "no",
+   "Cloyster can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Cloyster is 4 feet 11 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Cloyster is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Cloyster is mainly purple in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Cloyster is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Cloyster is a Water and Ice-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Cubone": {
+  "flight": [
+   "no",
+   "Cubone moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Cubone fights with Bone Club, Bonemerang and Bone Rush, natural Ground-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Cubone wins with Bone Club, Bonemerang and Bone Rush; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Cubone lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "electric": [
+   "no",
+   "Cubone fights with Bone Club, Bonemerang and Bone Rush; Thunder Punch can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Cubone is a living creature with natural Ground-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Cubone meets its opponents head on with Bone Club, Bonemerang and Bone Rush; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Cubone has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Cubone can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Cubone is 1 feet 4 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Cubone is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Cubone is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Cubone is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Cubone is a Ground-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Dewgong": {
+  "flight": [
+   "no",
+   "Dewgong gets around by swimming or on the ground; it has no way to stay in the air and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Dewgong fights with Aurora Beam, Ice Beam and Sheer Cold, natural Water and Ice-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Dewgong wins with Aurora Beam, Ice Beam and Sheer Cold; it does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Dewgong is a Water and Ice type that fights with Aurora Beam, Ice Beam and Sheer Cold, and Fire-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Dewgong is a Water and Ice type that fights with Aurora Beam, Ice Beam and Sheer Cold, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Dewgong is a living creature with natural Water and Ice-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Dewgong meets its opponents head on with Aurora Beam, Ice Beam and Sheer Cold; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Dewgong has to cover the distance by swimming; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Dewgong can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Dewgong is 5 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Dewgong is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Dewgong is mainly white in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Dewgong is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Dewgong is a Water and Ice-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Diglett": {
+  "flight": [
+   "no",
+   "Diglett moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Diglett fights with Earthquake, Dig and Fissure, natural Ground-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Diglett wins with Earthquake, Dig and Fissure; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Diglett lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Diglett fights with Earthquake, Dig and Fissure; Scorching Sands can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "ice": [
+   "no",
+   "Diglett is a Ground type that fights with Earthquake, Dig and Fissure, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Diglett is a Ground type that fights with Earthquake, Dig and Fissure, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Diglett is a living creature with natural Ground-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Diglett meets its opponents head on with Earthquake, Dig and Fissure; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Diglett has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Diglett can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Diglett is 0 feet 8 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Diglett is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Diglett is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Diglett is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Diglett is a Ground-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Ditto": {
+  "flight": [
+   "no",
+   "Ditto flies only while it wears the shape of something with wings; its own body is a blob on the ground."
+  ],
+  "magic": [
+   "no",
+   "Ditto fights with the borrowed shape and moves of whatever it faces, natural Normal-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Ditto wins with the borrowed shape and moves of whatever it faces; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Ditto lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Ditto is a Normal type that fights with the borrowed shape and moves of whatever it faces, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Ditto is a Normal type that fights with the borrowed shape and moves of whatever it faces, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Ditto is a Normal type that fights with the borrowed shape and moves of whatever it faces, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Ditto is a living creature with natural Normal-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "teleport": [
+   "no",
+   "Ditto has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Ditto copies other creatures and has no recovery move of its own; its cells rearrange to change shape, not to close wounds."
+  ],
+  "giants": [
+   "no",
+   "Ditto is 1 feet 0 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Ditto has no gender in the games, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Ditto is mainly purple in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Ditto is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Ditto is a Pokémon that can turn into anything it sees, a power no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Dodrio": {
+  "magic": [
+   "no",
+   "Dodrio fights with Fury Attack, Drill Peck and Tri Attack, natural Normal and Flying-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Dodrio wins with Fury Attack, Drill Peck and Tri Attack; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Dodrio lives and fights in the air and on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Dodrio is a Normal and Flying type that fights with Fury Attack, Drill Peck and Tri Attack, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Dodrio is a Normal and Flying type that fights with Fury Attack, Drill Peck and Tri Attack, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Dodrio is a Normal and Flying type that fights with Fury Attack, Drill Peck and Tri Attack, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Dodrio is a living creature with natural Normal and Flying-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Dodrio meets its opponents head on with Fury Attack, Drill Peck and Tri Attack; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Dodrio has to cover the distance on the wing; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Dodrio relies on Fury Attack, Drill Peck and Tri Attack; Roost reaches it only by breeding or later machines, and taught moves count only from the original games."
+  ],
+  "giants": [
+   "no",
+   "Dodrio is 5 feet 11 inches tall by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Dodrio is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Dodrio is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Dodrio is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Dodrio is a Normal and Flying-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Doduo": {
+  "magic": [
+   "no",
+   "Doduo fights with Drill Peck, Peck and Fury Attack, natural Normal and Flying-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Doduo wins with Drill Peck, Peck and Fury Attack; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Doduo lives and fights in the air and on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Doduo is a Normal and Flying type that fights with Drill Peck, Peck and Fury Attack, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Doduo is a Normal and Flying type that fights with Drill Peck, Peck and Fury Attack, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Doduo is a Normal and Flying type that fights with Drill Peck, Peck and Fury Attack, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Doduo is a living creature with natural Normal and Flying-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Doduo meets its opponents head on with Drill Peck, Peck and Fury Attack; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Doduo has to cover the distance on the wing; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Doduo relies on Drill Peck, Peck and Fury Attack; Roost reaches it only by breeding or later machines, and taught moves count only from the original games."
+  ],
+  "giants": [
+   "no",
+   "Doduo is 4 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Doduo is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Doduo is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Doduo is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Doduo is a Normal and Flying-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Dragonair": {
+  "magic": [
+   "no",
+   "Dragonair fights with Twister, Outrage and Dragon Rage, natural Dragon-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Dragonair wins with Twister, Outrage and Dragon Rage; it does not read minds, control them or move objects by thought."
+  ],
+  "tech": [
+   "no",
+   "Dragonair is a living creature with natural Dragon-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Dragonair meets its opponents head on with Twister, Outrage and Dragon Rage; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Dragonair has to cover the distance on the wing; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Dragonair can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "women": [
+   "no",
+   "Dragonair is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Dragonair is mainly blue in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Dragonair is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Dragonair is a Dragon-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Dragonite": {
+  "magic": [
+   "no",
+   "Dragonite fights with Twister, Outrage and Wing Attack, natural Dragon and Flying-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Dragonite wins with Twister, Outrage and Wing Attack; it does not read minds, control them or move objects by thought."
+  ],
+  "tech": [
+   "no",
+   "Dragonite is a living creature with natural Dragon and Flying-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Dragonite meets its opponents head on with Twister, Outrage and Wing Attack; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Dragonite has to cover the distance on the wing; it cannot learn Teleport."
+  ],
+  "giants": [
+   "no",
+   "Dragonite is 7 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Dragonite is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Dragonite is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Dragonite is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Dragonite is a Dragon and Flying-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Dratini": {
+  "flight": [
+   "no",
+   "Dratini moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Dratini fights with Outrage, Twister and Dragon Rage, natural Dragon-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Dratini wins with Outrage, Twister and Dragon Rage; it does not read minds, control them or move objects by thought."
+  ],
+  "tech": [
+   "no",
+   "Dratini is a living creature with natural Dragon-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Dratini meets its opponents head on with Outrage, Twister and Dragon Rage; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Dratini has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Dratini can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Dratini is 5 feet 11 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Dratini is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Dratini is mainly blue in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Dratini is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Dratini is a Dragon-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Drowzee": {
+  "flight": [
+   "no",
+   "Drowzee moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Drowzee fights with Psychic, Confusion and Future Sight, natural Psychic-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "aquatic": [
+   "no",
+   "Drowzee lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Drowzee fights with Psychic, Confusion and Future Sight; Fire Punch can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "ice": [
+   "no",
+   "Drowzee fights with Psychic, Confusion and Future Sight; Ice Punch can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Drowzee is a living creature with natural Psychic-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Drowzee meets its opponents head on with Psychic, Confusion and Future Sight; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "healing": [
+   "no",
+   "Drowzee can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Drowzee is 3 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Drowzee is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Drowzee is mainly yellow in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Drowzee is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Drowzee is a Psychic-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Dugtrio": {
+  "flight": [
+   "no",
+   "Dugtrio moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Dugtrio fights with Dig, Earthquake and Fissure, natural Ground-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Dugtrio wins with Dig, Earthquake and Fissure; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Dugtrio lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Dugtrio fights with Dig, Earthquake and Fissure; Scorching Sands can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "ice": [
+   "no",
+   "Dugtrio is a Ground type that fights with Dig, Earthquake and Fissure, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Dugtrio is a Ground type that fights with Dig, Earthquake and Fissure, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Dugtrio is a living creature with natural Ground-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Dugtrio meets its opponents head on with Dig, Earthquake and Fissure; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Dugtrio has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Dugtrio can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Dugtrio is 2 feet 4 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Dugtrio is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Dugtrio is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Dugtrio is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Dugtrio is a Ground-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Eevee": {
+  "flight": [
+   "no",
+   "Eevee moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Eevee fights with Take Down, Quick Attack and Tackle, natural Normal-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Eevee fights with Take Down, Quick Attack and Tackle; Stored Power reaches it only by breeding or later machines, and it reads and moves nothing by thought on its own."
+  ],
+  "aquatic": [
+   "no",
+   "Eevee lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Eevee is a Normal type that fights with Take Down, Quick Attack and Tackle, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Eevee is a Normal type that fights with Take Down, Quick Attack and Tackle, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Eevee is a Normal type that fights with Take Down, Quick Attack and Tackle, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Eevee is a living creature with natural Normal-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Eevee meets its opponents head on with Take Down, Quick Attack and Tackle; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Eevee has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Eevee relies on Take Down, Quick Attack and Tackle; Wish reaches it only by breeding or later machines, and taught moves count only from the original games."
+  ],
+  "giants": [
+   "no",
+   "Eevee is 1 feet 0 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Eevee is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Eevee is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Eevee is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Eevee is a Normal-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Eevee|Gigantamax Eevee": {
+  "flight": [
+   "no",
+   "Gigantamax Eevee moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Gigantamax Eevee fights with Take Down, Quick Attack and Tackle, natural Normal-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Gigantamax Eevee fights with Take Down, Quick Attack and Tackle; Stored Power reaches it only by breeding or later machines, and it reads and moves nothing by thought on its own."
+  ],
+  "aquatic": [
+   "no",
+   "Gigantamax Eevee lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Gigantamax Eevee is a Normal type that fights with Take Down, Quick Attack and Tackle, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Gigantamax Eevee is a Normal type that fights with Take Down, Quick Attack and Tackle, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Gigantamax Eevee is a Normal type that fights with Take Down, Quick Attack and Tackle, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Gigantamax Eevee is a living creature with natural Normal-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Gigantamax Eevee meets its opponents head on with Take Down, Quick Attack and Tackle; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Gigantamax Eevee has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Gigantamax Eevee relies on Take Down, Quick Attack and Tackle; Wish reaches it only by breeding or later machines, and taught moves count only from the original games."
+  ],
+  "women": [
+   "no",
+   "Gigantamax Eevee is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Gigantamax Eevee is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Gigantamax Eevee is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Gigantamax Eevee is a Normal-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Ekans": {
+  "flight": [
+   "no",
+   "Ekans moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Ekans fights with Acid, Poison Sting and Gunk Shot, natural Poison-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Ekans wins with Acid, Poison Sting and Gunk Shot; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Ekans lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Ekans fights with Acid, Poison Sting and Gunk Shot; Fire Fang can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "ice": [
+   "no",
+   "Ekans is a Poison type that fights with Acid, Poison Sting and Gunk Shot, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Ekans is a Poison type that fights with Acid, Poison Sting and Gunk Shot, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Ekans is a living creature with natural Poison-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "teleport": [
+   "no",
+   "Ekans has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Ekans can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Ekans is 6 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Ekans is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Ekans is mainly purple in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Ekans is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Ekans is a Poison-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Electabuzz": {
+  "flight": [
+   "no",
+   "Electabuzz moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Electabuzz fights with Thunder Punch, Thunder and Thunderbolt, natural Electric-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "aquatic": [
+   "no",
+   "Electabuzz lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Electabuzz fights with Thunder Punch, Thunder and Thunderbolt; Fire Punch can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "ice": [
+   "no",
+   "Electabuzz fights with Thunder Punch, Thunder and Thunderbolt; Ice Punch can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Electabuzz is a living creature with natural Electric-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Electabuzz meets its opponents head on with Thunder Punch, Thunder and Thunderbolt; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "healing": [
+   "no",
+   "Electabuzz can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Electabuzz is 3 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Electabuzz is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Electabuzz is mainly yellow in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Electabuzz is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Electabuzz is an Electric-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Electrode": {
+  "flight": [
+   "no",
+   "Electrode moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Electrode fights with Spark, Self-Destruct and Charge Beam, natural Electric-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Electrode fights with Spark, Self-Destruct and Charge Beam; Telekinesis reaches it only by breeding or later machines, and it reads and moves nothing by thought on its own."
+  ],
+  "aquatic": [
+   "no",
+   "Electrode lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Electrode is an Electric type that fights with Spark, Self-Destruct and Charge Beam, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Electrode is an Electric type that fights with Spark, Self-Destruct and Charge Beam, and Ice-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Electrode looks like a Poké Ball and is a living Pokémon that stores electricity, not a device anyone operates."
+  ],
+  "stealth": [
+   "no",
+   "Electrode meets its opponents head on with Spark, Self-Destruct and Charge Beam; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "healing": [
+   "no",
+   "Electrode can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Electrode is 3 feet 11 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Electrode has no gender in the games, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Electrode is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Electrode is an Electric-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Exeggcute": {
+  "flight": [
+   "no",
+   "Exeggcute moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Exeggcute fights with Solar Beam, Confusion and Bullet Seed, natural Grass and Psychic-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "aquatic": [
+   "no",
+   "Exeggcute lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Exeggcute is a Grass and Psychic type that fights with Solar Beam, Confusion and Bullet Seed, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Exeggcute is a Grass and Psychic type that fights with Solar Beam, Confusion and Bullet Seed, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Exeggcute is a Grass and Psychic type that fights with Solar Beam, Confusion and Bullet Seed, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Exeggcute is a living creature with natural Grass and Psychic-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Exeggcute meets its opponents head on with Solar Beam, Confusion and Bullet Seed; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "giants": [
+   "no",
+   "Exeggcute is 1 feet 4 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Exeggcute is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Exeggcute is mainly pink in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Exeggcute is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Exeggcute is a Grass and Psychic-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Exeggutor": {
+  "flight": [
+   "no",
+   "Exeggutor moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Exeggutor fights with Confusion, Leaf Storm and Wood Hammer, natural Grass and Psychic-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "aquatic": [
+   "no",
+   "Exeggutor lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Exeggutor is a Grass and Psychic type that fights with Confusion, Leaf Storm and Wood Hammer, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Exeggutor is a Grass and Psychic type that fights with Confusion, Leaf Storm and Wood Hammer, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Exeggutor is a Grass and Psychic type that fights with Confusion, Leaf Storm and Wood Hammer, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Exeggutor is a living creature with natural Grass and Psychic-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Exeggutor meets its opponents head on with Confusion, Leaf Storm and Wood Hammer; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "giants": [
+   "no",
+   "Exeggutor is 6 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Exeggutor is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Exeggutor is mainly yellow in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Exeggutor is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Exeggutor is a Grass and Psychic-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Exeggutor|Alolan Exeggutor": {
+  "flight": [
+   "no",
+   "Alolan Exeggutor moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Alolan Exeggutor fights with Leaf Storm, Wood Hammer and Dragon Hammer, natural Grass and Dragon-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "aquatic": [
+   "no",
+   "Alolan Exeggutor lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Alolan Exeggutor fights with Leaf Storm, Wood Hammer and Dragon Hammer; Flamethrower can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "ice": [
+   "no",
+   "Alolan Exeggutor is a Grass and Dragon type that fights with Leaf Storm, Wood Hammer and Dragon Hammer, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Alolan Exeggutor is a Grass and Dragon type that fights with Leaf Storm, Wood Hammer and Dragon Hammer, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Alolan Exeggutor is a living creature with natural Grass and Dragon-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Alolan Exeggutor meets its opponents head on with Leaf Storm, Wood Hammer and Dragon Hammer; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Alolan Exeggutor first appears in Sun and Moon and has no way to learn Teleport as the original variety could."
+  ],
+  "women": [
+   "no",
+   "Alolan Exeggutor is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Alolan Exeggutor is mainly yellow in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Alolan Exeggutor is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Alolan Exeggutor is a Grass and Dragon-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Farfetch'd": {
+  "magic": [
+   "no",
+   "Farfetch'd fights with Slash, Peck and False Swipe, natural Normal and Flying-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Farfetch'd wins with Slash, Peck and False Swipe; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Farfetch'd lives and fights in the air and on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Farfetch'd fights with Slash, Peck and False Swipe; Heat Wave can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "ice": [
+   "no",
+   "Farfetch'd is a Normal and Flying type that fights with Slash, Peck and False Swipe, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Farfetch'd is a Normal and Flying type that fights with Slash, Peck and False Swipe, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Farfetch'd is a living creature with natural Normal and Flying-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Farfetch'd meets its opponents head on with Slash, Peck and False Swipe; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Farfetch'd has to cover the distance on the wing; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Farfetch'd relies on Slash, Peck and False Swipe; Roost reaches it only by breeding or later machines, and taught moves count only from the original games."
+  ],
+  "giants": [
+   "no",
+   "Farfetch'd is 2 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Farfetch'd is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Farfetch'd is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Farfetch'd is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Farfetch'd is a Normal and Flying-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Farfetch'd|Galarian Farfetch'd": {
+  "magic": [
+   "no",
+   "Galarian Farfetch'd fights with Brick Break, Final Gambit and Brave Bird, natural Fighting-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Galarian Farfetch'd wins with Brick Break, Final Gambit and Brave Bird; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Galarian Farfetch'd lives and fights in the air and on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Galarian Farfetch'd is a Fighting type that fights with Brick Break, Final Gambit and Brave Bird, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Galarian Farfetch'd is a Fighting type that fights with Brick Break, Final Gambit and Brave Bird, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Galarian Farfetch'd is a Fighting type that fights with Brick Break, Final Gambit and Brave Bird, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Galarian Farfetch'd is a living creature with natural Fighting-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Galarian Farfetch'd meets its opponents head on with Brick Break, Final Gambit and Brave Bird; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Galarian Farfetch'd has to cover the distance on the wing; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Galarian Farfetch'd can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Galarian Farfetch'd is 2 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Galarian Farfetch'd is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Galarian Farfetch'd is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Galarian Farfetch'd is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Galarian Farfetch'd is a Fighting-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Fearow": {
+  "magic": [
+   "no",
+   "Fearow fights with Fury Attack, Drill Peck and Peck, natural Normal and Flying-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Fearow wins with Fury Attack, Drill Peck and Peck; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Fearow lives and fights in the air and on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Fearow fights with Fury Attack, Drill Peck and Peck; Heat Wave can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "ice": [
+   "no",
+   "Fearow is a Normal and Flying type that fights with Fury Attack, Drill Peck and Peck, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Fearow is a Normal and Flying type that fights with Fury Attack, Drill Peck and Peck, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Fearow is a living creature with natural Normal and Flying-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Fearow meets its opponents head on with Fury Attack, Drill Peck and Peck; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Fearow has to cover the distance on the wing; it cannot learn Teleport."
+  ],
+  "giants": [
+   "no",
+   "Fearow is 3 feet 11 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Fearow is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Fearow is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Fearow is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Fearow is a Normal and Flying-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Flareon": {
+  "flight": [
+   "no",
+   "Flareon moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Flareon fights with Ember, Fire Spin and Lava Plume, natural Fire-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Flareon fights with Ember, Fire Spin and Lava Plume; Stored Power reaches it only by breeding or later machines, and it reads and moves nothing by thought on its own."
+  ],
+  "aquatic": [
+   "no",
+   "Flareon lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "ice": [
+   "no",
+   "Flareon is a Fire type that fights with Ember, Fire Spin and Lava Plume, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Flareon fights with Ember, Fire Spin and Lava Plume; Zap Cannon can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Flareon is a living creature with natural Fire-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Flareon meets its opponents head on with Ember, Fire Spin and Lava Plume; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Flareon has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Flareon can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Flareon is 2 feet 11 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Flareon is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "kids": [
+   "no",
+   "Flareon is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Flareon is a Fire-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Gastly": {
+  "magic": [
+   "no",
+   "Gastly fights with Night Shade, Lick and Shadow Ball, natural Ghost and Poison-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "aquatic": [
+   "no",
+   "Gastly lives and fights in the air and on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Gastly fights with Night Shade, Lick and Shadow Ball; Fire Punch and Will-O-Wisp can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "ice": [
+   "no",
+   "Gastly fights with Night Shade, Lick and Shadow Ball; Ice Punch and Icy Wind can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Gastly is a living creature with natural Ghost and Poison-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "teleport": [
+   "no",
+   "Gastly has to cover the distance on the wing; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Gastly can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Gastly is 4 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Gastly is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Gastly is mainly purple in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Gastly is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Gastly is a Ghost and Poison-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Gengar": {
+  "magic": [
+   "no",
+   "Gengar lays curses in some Pokédex entries as a ghost does by nature; it casts no spells and holds no enchanted item. The owner has the final word on it."
+  ],
+  "aquatic": [
+   "no",
+   "Gengar lives and fights in the air and on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Gengar fights with Night Shade, Lick and Shadow Ball; Fire Punch and Will-O-Wisp can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "ice": [
+   "no",
+   "Gengar fights with Night Shade, Lick and Shadow Ball; Ice Punch and Icy Wind can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Gengar is a living creature with natural Ghost and Poison-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "healing": [
+   "no",
+   "Gengar can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Gengar is 4 feet 11 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Gengar is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Gengar is mainly purple in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Gengar is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Gengar is a Ghost and Poison-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Gengar|Gigantamax Gengar": {
+  "magic": [
+   "no",
+   "Gigantamax Gengar lays curses in some Pokédex entries as a ghost does by nature; it casts no spells and holds no enchanted item. The owner has the final word on it."
+  ],
+  "aquatic": [
+   "no",
+   "Gigantamax Gengar lives and fights in the air and on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Gigantamax Gengar fights with Night Shade, Lick and Shadow Ball; Fire Punch and Will-O-Wisp can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "ice": [
+   "no",
+   "Gigantamax Gengar fights with Night Shade, Lick and Shadow Ball; Ice Punch and Icy Wind can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Gigantamax Gengar is a living creature with natural Ghost and Poison-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "healing": [
+   "no",
+   "Gigantamax Gengar can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "women": [
+   "no",
+   "Gigantamax Gengar is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Gigantamax Gengar is mainly purple in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Gigantamax Gengar is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Gigantamax Gengar is a Ghost and Poison-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Gengar|Mega Gengar": {
+  "magic": [
+   "no",
+   "Mega Gengar lays curses in some Pokédex entries as a ghost does by nature; it casts no spells and holds no enchanted item. The owner has the final word on it."
+  ],
+  "aquatic": [
+   "no",
+   "Mega Gengar lives and fights in the air and on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Mega Gengar fights with Night Shade, Lick and Shadow Ball; Fire Punch and Will-O-Wisp can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "ice": [
+   "no",
+   "Mega Gengar fights with Night Shade, Lick and Shadow Ball; Ice Punch and Icy Wind can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Mega Gengar is a living creature with natural Ghost and Poison-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "healing": [
+   "no",
+   "Mega Gengar can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Mega Gengar is 4 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Mega Gengar is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Mega Gengar is mainly purple in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Mega Gengar is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Mega Gengar is a Ghost and Poison-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Geodude": {
+  "flight": [
+   "no",
+   "Geodude moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Geodude fights with Earthquake, Rock Throw and Rollout, natural Rock and Ground-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Geodude wins with Earthquake, Rock Throw and Rollout; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Geodude lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "ice": [
+   "no",
+   "Geodude is a Rock and Ground type that fights with Earthquake, Rock Throw and Rollout, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Geodude fights with Earthquake, Rock Throw and Rollout; Thunder Punch can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Geodude is a living creature with natural Rock and Ground-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Geodude meets its opponents head on with Earthquake, Rock Throw and Rollout; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Geodude has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Geodude can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Geodude is 1 feet 4 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Geodude is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Geodude is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Geodude is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Geodude is a Rock and Ground-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Gloom": {
+  "flight": [
+   "no",
+   "Gloom moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Gloom fights with Petal Dance, Acid and Absorb, natural Grass and Poison-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Gloom wins with Petal Dance, Acid and Absorb; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Gloom lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Gloom is a Grass and Poison type that fights with Petal Dance, Acid and Absorb, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Gloom is a Grass and Poison type that fights with Petal Dance, Acid and Absorb, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Gloom is a Grass and Poison type that fights with Petal Dance, Acid and Absorb, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Gloom is a living creature with natural Grass and Poison-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Gloom meets its opponents head on with Petal Dance, Acid and Absorb; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Gloom has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "giants": [
+   "no",
+   "Gloom is 2 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Gloom is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Gloom is mainly blue in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Gloom is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Gloom is a Grass and Poison-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Golbat": {
+  "magic": [
+   "no",
+   "Golbat fights with Wing Attack, Air Cutter and Poison Fang, natural Poison and Flying-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Golbat wins with Wing Attack, Air Cutter and Poison Fang; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Golbat lives and fights in the air and on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Golbat fights with Wing Attack, Air Cutter and Poison Fang; Heat Wave can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "ice": [
+   "no",
+   "Golbat is a Poison and Flying type that fights with Wing Attack, Air Cutter and Poison Fang, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Golbat is a Poison and Flying type that fights with Wing Attack, Air Cutter and Poison Fang, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Golbat is a living creature with natural Poison and Flying-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Golbat meets its opponents head on with Wing Attack, Air Cutter and Poison Fang; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Golbat has to cover the distance on the wing; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Golbat relies on Wing Attack, Air Cutter and Poison Fang; Roost reaches it only by breeding or later machines, and taught moves count only from the original games."
+  ],
+  "giants": [
+   "no",
+   "Golbat is 5 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Golbat is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Golbat is mainly purple in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Golbat is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Golbat is a Poison and Flying-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Goldeen": {
+  "flight": [
+   "no",
+   "Goldeen gets around by swimming or on the ground; it has no way to stay in the air and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Goldeen fights with Waterfall, Water Pulse and Horn Attack, natural Water-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Goldeen fights with Waterfall, Water Pulse and Horn Attack; Psybeam reaches it only by breeding or later machines, and it reads and moves nothing by thought on its own."
+  ],
+  "fire": [
+   "no",
+   "Goldeen is a Water type that fights with Waterfall, Water Pulse and Horn Attack, and Fire-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Goldeen is a Water type that fights with Waterfall, Water Pulse and Horn Attack, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Goldeen is a living creature with natural Water-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Goldeen meets its opponents head on with Waterfall, Water Pulse and Horn Attack; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Goldeen has to cover the distance by swimming; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Goldeen can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Goldeen is 2 feet 0 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Goldeen is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Goldeen is mainly white with orange markings in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Goldeen is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Goldeen is a Water-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Golduck": {
+  "flight": [
+   "no",
+   "Golduck gets around by swimming or on the ground; it has no way to stay in the air and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Golduck fights with Hydro Pump, Water Pulse and Aqua Jet, natural Water-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "fire": [
+   "no",
+   "Golduck is a Water type that fights with Hydro Pump, Water Pulse and Aqua Jet, and Fire-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Golduck is a Water type that fights with Hydro Pump, Water Pulse and Aqua Jet, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Golduck is a living creature with natural Water-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Golduck meets its opponents head on with Hydro Pump, Water Pulse and Aqua Jet; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Golduck has to cover the distance by swimming; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Golduck can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Golduck is 5 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Golduck is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Golduck is mainly blue in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Golduck is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Golduck is a Water-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Golem": {
+  "flight": [
+   "no",
+   "Golem moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Golem fights with Rock Throw, Earthquake and Magnitude, natural Rock and Ground-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Golem wins with Rock Throw, Earthquake and Magnitude; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Golem lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "ice": [
+   "no",
+   "Golem is a Rock and Ground type that fights with Rock Throw, Earthquake and Magnitude, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Golem fights with Rock Throw, Earthquake and Magnitude; Thunder Punch can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Golem is a living creature with natural Rock and Ground-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Golem meets its opponents head on with Rock Throw, Earthquake and Magnitude; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Golem has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Golem can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Golem is 4 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Golem is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Golem is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Golem is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Golem is a Rock and Ground-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Graveler": {
+  "flight": [
+   "no",
+   "Graveler moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Graveler fights with Rock Throw, Earthquake and Rollout, natural Rock and Ground-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Graveler wins with Rock Throw, Earthquake and Rollout; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Graveler lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "ice": [
+   "no",
+   "Graveler is a Rock and Ground type that fights with Rock Throw, Earthquake and Rollout, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Graveler fights with Rock Throw, Earthquake and Rollout; Thunder Punch can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Graveler is a living creature with natural Rock and Ground-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Graveler meets its opponents head on with Rock Throw, Earthquake and Rollout; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Graveler has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Graveler can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Graveler is 3 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Graveler is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Graveler is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Graveler is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Graveler is a Rock and Ground-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Grimer": {
+  "flight": [
+   "no",
+   "Grimer moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Grimer fights with Sludge, Sludge Bomb and Gunk Shot, natural Poison-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Grimer wins with Sludge, Sludge Bomb and Gunk Shot; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Grimer lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "ice": [
+   "no",
+   "Grimer fights with Sludge, Sludge Bomb and Gunk Shot; Ice Punch can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Grimer is a living creature with natural Poison-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Grimer meets its opponents head on with Sludge, Sludge Bomb and Gunk Shot; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Grimer has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Grimer can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Grimer is 2 feet 11 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Grimer is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Grimer is mainly purple in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Grimer is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Grimer is a Poison-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Growlithe": {
+  "flight": [
+   "no",
+   "Growlithe moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Growlithe fights with Flamethrower, Ember and Flame Wheel, natural Fire-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Growlithe wins with Flamethrower, Ember and Flame Wheel; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Growlithe lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "ice": [
+   "no",
+   "Growlithe is a Fire type that fights with Flamethrower, Ember and Flame Wheel, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Growlithe fights with Flamethrower, Ember and Flame Wheel; Thunder Fang and Wild Charge can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Growlithe is a living creature with natural Fire-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Growlithe meets its opponents head on with Flamethrower, Ember and Flame Wheel; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Growlithe has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Growlithe relies on Flamethrower, Ember and Flame Wheel; Morning Sun reaches it only by breeding or later machines, and taught moves count only from the original games."
+  ],
+  "giants": [
+   "no",
+   "Growlithe is 2 feet 4 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Growlithe is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Growlithe is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Growlithe is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Growlithe is a Fire-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Gyarados": {
+  "flight": [
+   "no",
+   "Gyarados gets around by swimming or on the ground; it has no way to stay in the air and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Gyarados fights with Hydro Pump, Aqua Tail and Bite, natural Water and Flying-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Gyarados wins with Hydro Pump, Aqua Tail and Bite; it does not read minds, control them or move objects by thought."
+  ],
+  "tech": [
+   "no",
+   "Gyarados is a living creature with natural Water and Flying-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Gyarados meets its opponents head on with Hydro Pump, Aqua Tail and Bite; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Gyarados has to cover the distance by swimming; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Gyarados can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "women": [
+   "no",
+   "Gyarados is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Gyarados is mainly blue in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Gyarados is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Gyarados is a Water and Flying-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Gyarados|Mega Gyarados": {
+  "flight": [
+   "no",
+   "Mega Gyarados gets around by swimming or on the ground; it has no way to stay in the air and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Mega Gyarados fights with Hydro Pump, Bite and Aqua Tail, natural Water and Dark-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Mega Gyarados wins with Hydro Pump, Bite and Aqua Tail; it does not read minds, control them or move objects by thought."
+  ],
+  "tech": [
+   "no",
+   "Mega Gyarados is a living creature with natural Water and Dark-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Mega Gyarados meets its opponents head on with Hydro Pump, Bite and Aqua Tail; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Mega Gyarados has to cover the distance by swimming; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Mega Gyarados can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "women": [
+   "no",
+   "Mega Gyarados is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Mega Gyarados is mainly blue in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Mega Gyarados is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Mega Gyarados is a Water and Dark-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Haunter": {
+  "magic": [
+   "no",
+   "Haunter fights with Night Shade, Lick and Shadow Ball, natural Ghost and Poison-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "aquatic": [
+   "no",
+   "Haunter lives and fights in the air and on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Haunter fights with Night Shade, Lick and Shadow Ball; Fire Punch and Will-O-Wisp can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "ice": [
+   "no",
+   "Haunter fights with Night Shade, Lick and Shadow Ball; Ice Punch and Icy Wind can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Haunter is a living creature with natural Ghost and Poison-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "teleport": [
+   "no",
+   "Haunter has to cover the distance on the wing; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Haunter can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Haunter is 5 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Haunter is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Haunter is mainly purple in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Haunter is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Haunter is a Ghost and Poison-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Hitmonchan": {
+  "flight": [
+   "no",
+   "Hitmonchan moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Hitmonchan fights with Counter, Mach Punch and Close Combat, natural Fighting-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Hitmonchan wins with Counter, Mach Punch and Close Combat; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Hitmonchan lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "tech": [
+   "no",
+   "Hitmonchan is a living creature with natural Fighting-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Hitmonchan meets its opponents head on with Counter, Mach Punch and Close Combat; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Hitmonchan has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Hitmonchan can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Hitmonchan is 4 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Hitmonchan belongs to an all-male species in the games, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Hitmonchan is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Hitmonchan is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Hitmonchan is a Fighting-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Hitmonlee": {
+  "flight": [
+   "no",
+   "Hitmonlee moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Hitmonlee fights with High Jump Kick, Double Kick and Reversal, natural Fighting-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Hitmonlee wins with High Jump Kick, Double Kick and Reversal; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Hitmonlee lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "ice": [
+   "no",
+   "Hitmonlee is a Fighting type that fights with High Jump Kick, Double Kick and Reversal, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Hitmonlee is a Fighting type that fights with High Jump Kick, Double Kick and Reversal, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Hitmonlee is a living creature with natural Fighting-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Hitmonlee meets its opponents head on with High Jump Kick, Double Kick and Reversal; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Hitmonlee has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Hitmonlee can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Hitmonlee is 4 feet 11 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Hitmonlee belongs to an all-male species in the games, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Hitmonlee is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Hitmonlee is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Hitmonlee is a Fighting-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Horsea": {
+  "flight": [
+   "no",
+   "Horsea gets around by swimming or on the ground; it has no way to stay in the air and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Horsea fights with Hydro Pump, Water Gun and Bubble, natural Water-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Horsea wins with Hydro Pump, Water Gun and Bubble; it does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Horsea is a Water type that fights with Hydro Pump, Water Gun and Bubble, and Fire-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Horsea is a Water type that fights with Hydro Pump, Water Gun and Bubble, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Horsea is a living creature with natural Water-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Horsea meets its opponents head on with Hydro Pump, Water Gun and Bubble; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Horsea has to cover the distance by swimming; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Horsea can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Horsea is 1 feet 4 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Horsea is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Horsea is mainly blue in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Horsea is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Horsea is a Water-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Hypno": {
+  "flight": [
+   "no",
+   "Hypno moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Hypno fights with Confusion, Psychic and Future Sight, natural Psychic-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "aquatic": [
+   "no",
+   "Hypno lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Hypno fights with Confusion, Psychic and Future Sight; Fire Punch can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "ice": [
+   "no",
+   "Hypno fights with Confusion, Psychic and Future Sight; Ice Punch can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Hypno is a living creature with natural Psychic-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Hypno meets its opponents head on with Confusion, Psychic and Future Sight; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "healing": [
+   "no",
+   "Hypno can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Hypno is 5 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Hypno is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Hypno is mainly yellow in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Hypno is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Hypno is a Psychic-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Ivysaur": {
+  "flight": [
+   "no",
+   "Ivysaur moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Ivysaur fights with Solar Beam, Razor Leaf and Vine Whip, natural Grass and Poison-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Ivysaur wins with Solar Beam, Razor Leaf and Vine Whip; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Ivysaur lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Ivysaur is a Grass and Poison type that fights with Solar Beam, Razor Leaf and Vine Whip, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Ivysaur is a Grass and Poison type that fights with Solar Beam, Razor Leaf and Vine Whip, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Ivysaur is a Grass and Poison type that fights with Solar Beam, Razor Leaf and Vine Whip, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Ivysaur is a living creature with natural Grass and Poison-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Ivysaur meets its opponents head on with Solar Beam, Razor Leaf and Vine Whip; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Ivysaur has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "giants": [
+   "no",
+   "Ivysaur is 3 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Ivysaur is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Ivysaur is mainly green in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Ivysaur is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Ivysaur is a Grass and Poison-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Jigglypuff": {
+  "flight": [
+   "no",
+   "Jigglypuff moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Jigglypuff fights with Double-Edge, Body Slam and Pound, natural Normal and Fairy-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "aquatic": [
+   "no",
+   "Jigglypuff lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "tech": [
+   "no",
+   "Jigglypuff is a living creature with natural Normal and Fairy-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Jigglypuff meets its opponents head on with Double-Edge, Body Slam and Pound; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "healing": [
+   "no",
+   "Jigglypuff can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Jigglypuff is 1 feet 8 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Jigglypuff is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Jigglypuff is mainly pink in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Jigglypuff is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Jigglypuff is a Normal and Fairy-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Jolteon": {
+  "flight": [
+   "no",
+   "Jolteon moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Jolteon fights with Thunder Shock, Thunder and Discharge, natural Electric-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Jolteon fights with Thunder Shock, Thunder and Discharge; Stored Power reaches it only by breeding or later machines, and it reads and moves nothing by thought on its own."
+  ],
+  "aquatic": [
+   "no",
+   "Jolteon lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Jolteon is an Electric type that fights with Thunder Shock, Thunder and Discharge, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Jolteon is an Electric type that fights with Thunder Shock, Thunder and Discharge, and Ice-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Jolteon is a living creature with natural Electric-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Jolteon meets its opponents head on with Thunder Shock, Thunder and Discharge; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Jolteon has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Jolteon can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Jolteon is 2 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Jolteon is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Jolteon is mainly yellow in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Jolteon is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Jolteon is an Electric-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Jynx": {
+  "flight": [
+   "no",
+   "Jynx moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Jynx fights with Blizzard, Ice Punch and Powder Snow, natural Ice and Psychic-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "aquatic": [
+   "no",
+   "Jynx lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Jynx is an Ice and Psychic type that fights with Blizzard, Ice Punch and Powder Snow, and Fire-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Jynx is an Ice and Psychic type that fights with Blizzard, Ice Punch and Powder Snow, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Jynx is a living creature with natural Ice and Psychic-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Jynx meets its opponents head on with Blizzard, Ice Punch and Powder Snow; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "healing": [
+   "no",
+   "Jynx can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Jynx is 4 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "kids": [
+   "no",
+   "Jynx is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Jynx is an Ice and Psychic-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Kabuto": {
+  "flight": [
+   "no",
+   "Kabuto gets around by swimming or on the ground; it has no way to stay in the air and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Kabuto fights with Ancient Power, Aqua Jet and Scratch, natural Rock and Water-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Kabuto wins with Ancient Power, Aqua Jet and Scratch; it does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Kabuto is a Rock and Water type that fights with Ancient Power, Aqua Jet and Scratch, and Fire-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Kabuto is a Rock and Water type that fights with Ancient Power, Aqua Jet and Scratch, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Kabuto is a living creature with natural Rock and Water-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Kabuto meets its opponents head on with Ancient Power, Aqua Jet and Scratch; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Kabuto has to cover the distance by swimming; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Kabuto can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Kabuto is 1 feet 8 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Kabuto is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Kabuto is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Kabuto is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Kabuto is a Rock and Water-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Kabutops": {
+  "flight": [
+   "no",
+   "Kabutops gets around by swimming or on the ground; it has no way to stay in the air and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Kabutops fights with Ancient Power, Aqua Jet and Absorb, natural Rock and Water-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Kabutops fights with Ancient Power, Aqua Jet and Absorb; Psycho Cut reaches it only by breeding or later machines, and it reads and moves nothing by thought on its own."
+  ],
+  "fire": [
+   "no",
+   "Kabutops is a Rock and Water type that fights with Ancient Power, Aqua Jet and Absorb, and Fire-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Kabutops is a Rock and Water type that fights with Ancient Power, Aqua Jet and Absorb, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Kabutops is a living creature with natural Rock and Water-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Kabutops meets its opponents head on with Ancient Power, Aqua Jet and Absorb; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Kabutops has to cover the distance by swimming; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Kabutops can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Kabutops is 4 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Kabutops is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Kabutops is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Kabutops is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Kabutops is a Rock and Water-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Kadabra": {
+  "flight": [
+   "no",
+   "Kadabra moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Kadabra fights with Confusion, Psychic and Psybeam, natural Psychic-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "aquatic": [
+   "no",
+   "Kadabra lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Kadabra fights with Confusion, Psychic and Psybeam; Fire Punch can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "ice": [
+   "no",
+   "Kadabra fights with Confusion, Psychic and Psybeam; Ice Punch can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Kadabra is a living creature with natural Psychic-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Kadabra meets its opponents head on with Confusion, Psychic and Psybeam; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "giants": [
+   "no",
+   "Kadabra is 4 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Kadabra is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Kadabra is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Kadabra is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Kadabra is a Psychic-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Kakuna": {
+  "flight": [
+   "no",
+   "Kakuna moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Kakuna fights with Harden and Poison Sting, natural Bug and Poison-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Kakuna wins with Harden and Poison Sting; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Kakuna lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Kakuna is a Bug and Poison type that fights with Harden and Poison Sting, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Kakuna is a Bug and Poison type that fights with Harden and Poison Sting, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Kakuna fights with Harden and Poison Sting; Electroweb can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Kakuna is a living creature with natural Bug and Poison-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Kakuna meets its opponents head on with Harden and Poison Sting; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Kakuna has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Kakuna can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Kakuna is 2 feet 0 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Kakuna is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Kakuna is mainly yellow in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Kakuna is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Kakuna is a Bug and Poison-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Kangaskhan": {
+  "flight": [
+   "no",
+   "Kangaskhan moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Kangaskhan fights with Mega Punch, Dizzy Punch and Rage, natural Normal-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Kangaskhan wins with Mega Punch, Dizzy Punch and Rage; it does not read minds, control them or move objects by thought."
+  ],
+  "tech": [
+   "no",
+   "Kangaskhan is a living creature with natural Normal-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Kangaskhan meets its opponents head on with Mega Punch, Dizzy Punch and Rage; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Kangaskhan has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Kangaskhan can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Kangaskhan is 7 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "red": [
+   "no",
+   "Kangaskhan is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Kangaskhan is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Kangaskhan is a Normal-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Kangaskhan|Mega Kangaskhan": {
+  "flight": [
+   "no",
+   "Mega Kangaskhan moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Mega Kangaskhan fights with Mega Punch, Dizzy Punch and Rage, natural Normal-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Mega Kangaskhan wins with Mega Punch, Dizzy Punch and Rage; it does not read minds, control them or move objects by thought."
+  ],
+  "tech": [
+   "no",
+   "Mega Kangaskhan is a living creature with natural Normal-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Mega Kangaskhan meets its opponents head on with Mega Punch, Dizzy Punch and Rage; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Mega Kangaskhan has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Mega Kangaskhan can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Mega Kangaskhan is 7 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "red": [
+   "no",
+   "Mega Kangaskhan is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Mega Kangaskhan is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Mega Kangaskhan is a Normal-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Kingler": {
+  "flight": [
+   "no",
+   "Kingler gets around by swimming or on the ground; it has no way to stay in the air and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Kingler fights with Crabhammer, Bubble and Bubble Beam, natural Water-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Kingler wins with Crabhammer, Bubble and Bubble Beam; it does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Kingler is a Water type that fights with Crabhammer, Bubble and Bubble Beam, and Fire-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Kingler is a Water type that fights with Crabhammer, Bubble and Bubble Beam, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Kingler is a living creature with natural Water-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Kingler meets its opponents head on with Crabhammer, Bubble and Bubble Beam; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Kingler has to cover the distance by swimming; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Kingler can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Kingler is 4 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Kingler is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "kids": [
+   "no",
+   "Kingler is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Kingler is a Water-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Kingler|Gigantamax Kingler": {
+  "flight": [
+   "no",
+   "Gigantamax Kingler gets around by swimming or on the ground; it has no way to stay in the air and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Gigantamax Kingler fights with Crabhammer, Bubble and Bubble Beam, natural Water-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Gigantamax Kingler wins with Crabhammer, Bubble and Bubble Beam; it does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Gigantamax Kingler is a Water type that fights with Crabhammer, Bubble and Bubble Beam, and Fire-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Gigantamax Kingler is a Water type that fights with Crabhammer, Bubble and Bubble Beam, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Gigantamax Kingler is a living creature with natural Water-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Gigantamax Kingler meets its opponents head on with Crabhammer, Bubble and Bubble Beam; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Gigantamax Kingler has to cover the distance by swimming; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Gigantamax Kingler can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "women": [
+   "no",
+   "Gigantamax Kingler is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "kids": [
+   "no",
+   "Gigantamax Kingler is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Gigantamax Kingler is a Water-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Koffing": {
+  "magic": [
+   "no",
+   "Koffing fights with Sludge, Smog and Sludge Bomb, natural Poison-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Koffing fights with Sludge, Smog and Sludge Bomb; Psybeam and Psywave reaches it only by breeding or later machines, and it reads and moves nothing by thought on its own."
+  ],
+  "aquatic": [
+   "no",
+   "Koffing lives and fights in the air and on land; it neither learns Surf nor lives in water."
+  ],
+  "ice": [
+   "no",
+   "Koffing is a Poison type that fights with Sludge, Smog and Sludge Bomb, and Ice-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Koffing is a living creature with natural Poison-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Koffing meets its opponents head on with Sludge, Smog and Sludge Bomb; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Koffing has to cover the distance on the wing; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Koffing can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Koffing is 2 feet 0 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Koffing is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Koffing is mainly purple in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Koffing is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Koffing is a Poison-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Krabby": {
+  "flight": [
+   "no",
+   "Krabby gets around by swimming or on the ground; it has no way to stay in the air and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Krabby fights with Crabhammer, Bubble and Bubble Beam, natural Water-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Krabby wins with Crabhammer, Bubble and Bubble Beam; it does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Krabby is a Water type that fights with Crabhammer, Bubble and Bubble Beam, and Fire-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Krabby is a Water type that fights with Crabhammer, Bubble and Bubble Beam, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Krabby is a living creature with natural Water-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Krabby meets its opponents head on with Crabhammer, Bubble and Bubble Beam; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Krabby has to cover the distance by swimming; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Krabby can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Krabby is 1 feet 4 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Krabby is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "kids": [
+   "no",
+   "Krabby is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Krabby is a Water-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Lapras": {
+  "flight": [
+   "no",
+   "Lapras gets around by swimming or on the ground; it has no way to stay in the air and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Lapras fights with Hydro Pump, Ice Beam and Water Gun, natural Water and Ice-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "fire": [
+   "no",
+   "Lapras is a Water and Ice type that fights with Hydro Pump, Ice Beam and Water Gun, and Fire-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Lapras is a living creature with natural Water and Ice-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Lapras meets its opponents head on with Hydro Pump, Ice Beam and Water Gun; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Lapras has to cover the distance by swimming; it cannot learn Teleport."
+  ],
+  "women": [
+   "no",
+   "Lapras is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Lapras is mainly blue in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Lapras is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Lapras is a Water and Ice-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Lapras|Gigantamax Lapras": {
+  "flight": [
+   "no",
+   "Gigantamax Lapras gets around by swimming or on the ground; it has no way to stay in the air and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Gigantamax Lapras fights with Hydro Pump, Ice Beam and Water Gun, natural Water and Ice-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "fire": [
+   "no",
+   "Gigantamax Lapras is a Water and Ice type that fights with Hydro Pump, Ice Beam and Water Gun, and Fire-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Gigantamax Lapras is a living creature with natural Water and Ice-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Gigantamax Lapras meets its opponents head on with Hydro Pump, Ice Beam and Water Gun; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Gigantamax Lapras has to cover the distance by swimming; it cannot learn Teleport."
+  ],
+  "women": [
+   "no",
+   "Gigantamax Lapras is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Gigantamax Lapras is mainly blue in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Gigantamax Lapras is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Gigantamax Lapras is a Water and Ice-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Lickitung": {
+  "flight": [
+   "no",
+   "Lickitung moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Lickitung fights with Slam, Stomp and Wrap, natural Normal-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Lickitung wins with Slam, Stomp and Wrap; it does not read minds, control them or move objects by thought."
+  ],
+  "tech": [
+   "no",
+   "Lickitung is a living creature with natural Normal-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Lickitung meets its opponents head on with Slam, Stomp and Wrap; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Lickitung has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Lickitung can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Lickitung is 3 feet 11 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Lickitung is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Lickitung is mainly pink in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Lickitung is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Lickitung is a Normal-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Machamp": {
+  "flight": [
+   "no",
+   "Machamp moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Machamp fights with Low Kick, Seismic Toss and Cross Chop, natural Fighting-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Machamp wins with Low Kick, Seismic Toss and Cross Chop; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Machamp lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "ice": [
+   "no",
+   "Machamp fights with Low Kick, Seismic Toss and Cross Chop; Ice Punch can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "electric": [
+   "no",
+   "Machamp fights with Low Kick, Seismic Toss and Cross Chop; Thunder Punch can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Machamp is a living creature with natural Fighting-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Machamp meets its opponents head on with Low Kick, Seismic Toss and Cross Chop; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Machamp has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Machamp can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Machamp is 5 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Machamp is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Machamp is mainly gray in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Machamp is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Machamp is a Fighting-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Machamp|Gigantamax Machamp": {
+  "flight": [
+   "no",
+   "Gigantamax Machamp moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Gigantamax Machamp fights with Low Kick, Seismic Toss and Cross Chop, natural Fighting-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Gigantamax Machamp wins with Low Kick, Seismic Toss and Cross Chop; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Gigantamax Machamp lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "ice": [
+   "no",
+   "Gigantamax Machamp fights with Low Kick, Seismic Toss and Cross Chop; Ice Punch can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "electric": [
+   "no",
+   "Gigantamax Machamp fights with Low Kick, Seismic Toss and Cross Chop; Thunder Punch can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Gigantamax Machamp is a living creature with natural Fighting-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Gigantamax Machamp meets its opponents head on with Low Kick, Seismic Toss and Cross Chop; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Gigantamax Machamp has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Gigantamax Machamp can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "women": [
+   "no",
+   "Gigantamax Machamp is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Gigantamax Machamp is mainly gray in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Gigantamax Machamp is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Gigantamax Machamp is a Fighting-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Machoke": {
+  "flight": [
+   "no",
+   "Machoke moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Machoke fights with Low Kick, Seismic Toss and Cross Chop, natural Fighting-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Machoke wins with Low Kick, Seismic Toss and Cross Chop; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Machoke lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "ice": [
+   "no",
+   "Machoke fights with Low Kick, Seismic Toss and Cross Chop; Ice Punch can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "electric": [
+   "no",
+   "Machoke fights with Low Kick, Seismic Toss and Cross Chop; Thunder Punch can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Machoke is a living creature with natural Fighting-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Machoke meets its opponents head on with Low Kick, Seismic Toss and Cross Chop; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Machoke has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Machoke can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Machoke is 4 feet 11 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Machoke is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Machoke is mainly gray in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Machoke is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Machoke is a Fighting-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Machop": {
+  "flight": [
+   "no",
+   "Machop moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Machop fights with Low Kick, Seismic Toss and Cross Chop, natural Fighting-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Machop wins with Low Kick, Seismic Toss and Cross Chop; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Machop lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "ice": [
+   "no",
+   "Machop fights with Low Kick, Seismic Toss and Cross Chop; Ice Punch can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "electric": [
+   "no",
+   "Machop fights with Low Kick, Seismic Toss and Cross Chop; Thunder Punch can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Machop is a living creature with natural Fighting-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Machop meets its opponents head on with Low Kick, Seismic Toss and Cross Chop; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Machop has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Machop can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Machop is 2 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Machop is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Machop is mainly gray in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Machop is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Machop is a Fighting-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Magikarp": {
+  "flight": [
+   "no",
+   "Magikarp gets around by swimming or on the ground; it has no way to stay in the air and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Magikarp fights with Splash, Tackle and Flail, natural Water-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Magikarp wins with Splash, Tackle and Flail; it does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Magikarp is a Water type that fights with Splash, Tackle and Flail, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Magikarp is a Water type that fights with Splash, Tackle and Flail, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Magikarp is a Water type that fights with Splash, Tackle and Flail, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Magikarp is a living creature with natural Water-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Magikarp meets its opponents head on with Splash, Tackle and Flail; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Magikarp has to cover the distance by swimming; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Magikarp can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Magikarp is 2 feet 11 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Magikarp is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "kids": [
+   "no",
+   "Magikarp is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Magikarp is a Water-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Magmar": {
+  "flight": [
+   "no",
+   "Magmar moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Magmar fights with Fire Punch, Flamethrower and Ember, natural Fire-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "aquatic": [
+   "no",
+   "Magmar lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "ice": [
+   "no",
+   "Magmar is a Fire type that fights with Fire Punch, Flamethrower and Ember, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Magmar fights with Fire Punch, Flamethrower and Ember; Thunder Punch can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Magmar is a living creature with natural Fire-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Magmar meets its opponents head on with Fire Punch, Flamethrower and Ember; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "healing": [
+   "no",
+   "Magmar can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Magmar is 4 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Magmar is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "kids": [
+   "no",
+   "Magmar is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Magmar is a Fire-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Magnemite": {
+  "magic": [
+   "no",
+   "Magnemite fights with Thunder Shock, Zap Cannon and Spark, natural Electric and Steel-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Magnemite wins with Thunder Shock, Zap Cannon and Spark; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Magnemite lives and fights in the air and on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Magnemite is an Electric and Steel type that fights with Thunder Shock, Zap Cannon and Spark, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Magnemite is an Electric and Steel type that fights with Thunder Shock, Zap Cannon and Spark, and Ice-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Magnemite looks like a gadget with screws and magnets, but it is a living Pokémon found in the wild."
+  ],
+  "stealth": [
+   "no",
+   "Magnemite meets its opponents head on with Thunder Shock, Zap Cannon and Spark; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "healing": [
+   "no",
+   "Magnemite can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Magnemite is 1 feet 0 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Magnemite has no gender in the games, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Magnemite is mainly gray in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Magnemite is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Magnemite is an Electric and Steel-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Magneton": {
+  "magic": [
+   "no",
+   "Magneton fights with Thunder Shock, Zap Cannon and Spark, natural Electric and Steel-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Magneton wins with Thunder Shock, Zap Cannon and Spark; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Magneton lives and fights in the air and on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Magneton is an Electric and Steel type that fights with Thunder Shock, Zap Cannon and Spark, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Magneton is an Electric and Steel type that fights with Thunder Shock, Zap Cannon and Spark, and Ice-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Magneton is three living Magnemite joined by magnetism; it is born that way in the wild and nobody built it."
+  ],
+  "stealth": [
+   "no",
+   "Magneton meets its opponents head on with Thunder Shock, Zap Cannon and Spark; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "healing": [
+   "no",
+   "Magneton can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Magneton is 3 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Magneton has no gender in the games, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Magneton is mainly gray in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Magneton is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Magneton is an Electric and Steel-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Mankey": {
+  "flight": [
+   "no",
+   "Mankey moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Mankey fights with Low Kick, Seismic Toss and Cross Chop, natural Fighting-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Mankey wins with Low Kick, Seismic Toss and Cross Chop; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Mankey lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Mankey fights with Low Kick, Seismic Toss and Cross Chop; Fire Punch and Overheat can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "ice": [
+   "no",
+   "Mankey fights with Low Kick, Seismic Toss and Cross Chop; Ice Punch can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Mankey is a living creature with natural Fighting-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Mankey meets its opponents head on with Low Kick, Seismic Toss and Cross Chop; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Mankey has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Mankey can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Mankey is 1 feet 8 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Mankey is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Mankey is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Mankey is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Mankey is a Fighting-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Marowak": {
+  "flight": [
+   "no",
+   "Marowak moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Marowak fights with Bone Club, Bonemerang and Bone Rush, natural Ground-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Marowak wins with Bone Club, Bonemerang and Bone Rush; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Marowak lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "electric": [
+   "no",
+   "Marowak fights with Bone Club, Bonemerang and Bone Rush; Thunder Punch can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Marowak is a living creature with natural Ground-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Marowak meets its opponents head on with Bone Club, Bonemerang and Bone Rush; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Marowak has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Marowak can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Marowak is 3 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Marowak is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Marowak is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Marowak is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Marowak is a Ground-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Marowak|Alolan Marowak": {
+  "flight": [
+   "no",
+   "Alolan Marowak moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Alolan Marowak fights with Flare Blitz, Shadow Bone and Hex, natural Fire and Ghost-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Alolan Marowak wins with Flare Blitz, Shadow Bone and Hex; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Alolan Marowak lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "electric": [
+   "no",
+   "Alolan Marowak fights with Flare Blitz, Shadow Bone and Hex; Thunder and Thunderbolt can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Alolan Marowak is a living creature with natural Fire and Ghost-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Alolan Marowak meets its opponents head on with Flare Blitz, Shadow Bone and Hex; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Alolan Marowak has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Alolan Marowak can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Alolan Marowak is 3 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Alolan Marowak is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Alolan Marowak is mainly purple in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Alolan Marowak is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Alolan Marowak is a Fire and Ghost-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Meowth": {
+  "flight": [
+   "no",
+   "Meowth moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Meowth fights with Slash, Pay Day and Scratch, natural Normal-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Meowth fights with Slash, Pay Day and Scratch; Hypnosis reaches it only by breeding or later machines, and it reads and moves nothing by thought on its own."
+  ],
+  "aquatic": [
+   "no",
+   "Meowth lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Meowth is a Normal type that fights with Slash, Pay Day and Scratch, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Meowth fights with Slash, Pay Day and Scratch; Icy Wind can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Meowth is a living creature with natural Normal-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "teleport": [
+   "no",
+   "Meowth has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Meowth can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Meowth is 1 feet 4 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Meowth is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Meowth is mainly yellow in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Meowth is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Meowth is a Normal-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Meowth|Alolan Meowth": {
+  "flight": [
+   "no",
+   "Alolan Meowth moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Alolan Meowth fights with Night Slash, Assurance and Bite, natural Dark-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Alolan Meowth fights with Night Slash, Assurance and Bite; Hypnosis reaches it only by breeding or later machines, and it reads and moves nothing by thought on its own."
+  ],
+  "aquatic": [
+   "no",
+   "Alolan Meowth lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Alolan Meowth is a Dark type that fights with Night Slash, Assurance and Bite, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Alolan Meowth fights with Night Slash, Assurance and Bite; Icy Wind can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Alolan Meowth is a living creature with natural Dark-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Alolan Meowth meets its opponents head on with Night Slash, Assurance and Bite; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Alolan Meowth has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Alolan Meowth can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Alolan Meowth is 1 feet 4 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Alolan Meowth is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Alolan Meowth is mainly blue in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Alolan Meowth is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Alolan Meowth is a Dark-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Meowth|Galarian Meowth": {
+  "flight": [
+   "no",
+   "Galarian Meowth moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Galarian Meowth fights with Metal Claw, Thrash and Slash, natural Steel-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Galarian Meowth wins with Metal Claw, Thrash and Slash; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Galarian Meowth lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Galarian Meowth is a Steel type that fights with Metal Claw, Thrash and Slash, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Galarian Meowth is a Steel type that fights with Metal Claw, Thrash and Slash, and Ice-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Galarian Meowth is a living creature with natural Steel-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Galarian Meowth meets its opponents head on with Metal Claw, Thrash and Slash; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Galarian Meowth has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Galarian Meowth can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Galarian Meowth is 1 feet 4 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Galarian Meowth is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Galarian Meowth is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Galarian Meowth is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Galarian Meowth is a Steel-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Meowth|Gigantamax Meowth": {
+  "flight": [
+   "no",
+   "Gigantamax Meowth moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Gigantamax Meowth fights with Slash, Pay Day and Scratch, natural Normal-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Gigantamax Meowth fights with Slash, Pay Day and Scratch; Hypnosis reaches it only by breeding or later machines, and it reads and moves nothing by thought on its own."
+  ],
+  "aquatic": [
+   "no",
+   "Gigantamax Meowth lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Gigantamax Meowth is a Normal type that fights with Slash, Pay Day and Scratch, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Gigantamax Meowth fights with Slash, Pay Day and Scratch; Icy Wind can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Gigantamax Meowth is a living creature with natural Normal-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "teleport": [
+   "no",
+   "Gigantamax Meowth has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Gigantamax Meowth can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "women": [
+   "no",
+   "Gigantamax Meowth is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Gigantamax Meowth is mainly yellow in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Gigantamax Meowth is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Gigantamax Meowth is a Normal-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Metapod": {
+  "flight": [
+   "no",
+   "Metapod moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Metapod fights with Harden and Tackle, natural Bug-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Metapod wins with Harden and Tackle; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Metapod lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Metapod is a Bug type that fights with Harden and Tackle, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Metapod is a Bug type that fights with Harden and Tackle, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Metapod fights with Harden and Tackle; Electroweb can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Metapod is a living creature with natural Bug-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Metapod meets its opponents head on with Harden and Tackle; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Metapod has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Metapod can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Metapod is 2 feet 4 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Metapod is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Metapod is mainly green in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Metapod is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Metapod is a Bug-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Mew": {
+  "magic": [
+   "no",
+   "Mew fights with Psychic, Pound and Ancient Power, natural Psychic-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "tech": [
+   "no",
+   "Mew is a living creature with natural Psychic-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "giants": [
+   "no",
+   "Mew is 1 feet 4 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Mew has no gender in the games, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Mew is mainly pink in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Mew is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Mew is a Psychic-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Mewtwo": {
+  "magic": [
+   "no",
+   "Mewtwo fights with Psychic, Future Sight and Confusion, natural Psychic-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "aquatic": [
+   "no",
+   "Mewtwo fights on land and in the air; Dive is taught to it by machine in two later games and it does not live in water."
+  ],
+  "tech": [
+   "no",
+   "Mewtwo was made in a laboratory from living genes, so it is a creature of flesh and not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Mewtwo meets its opponents head on with Psychic, Future Sight and Confusion; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "giants": [
+   "no",
+   "Mewtwo is 6 feet 7 inches tall, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Mewtwo has no gender in the games, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Mewtwo is mainly purple in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Mewtwo is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Mewtwo is a Pokémon created by gene splicing, with psychic power far beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Mewtwo|Mega Mewtwo X": {
+  "magic": [
+   "no",
+   "Mega Mewtwo X fights with Psychic, Future Sight and Confusion, natural Psychic and Fighting-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "aquatic": [
+   "no",
+   "Mega Mewtwo X fights on land and in the air; Dive is taught to it by machine in two later games and it does not live in water."
+  ],
+  "tech": [
+   "no",
+   "Mega Mewtwo X was made in a laboratory from living genes, so it is a creature of flesh and not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Mega Mewtwo X meets its opponents head on with Psychic, Future Sight and Confusion; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "giants": [
+   "no",
+   "Mega Mewtwo X is 7 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Mega Mewtwo X has no gender in the games, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Mega Mewtwo X is mainly purple in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Mega Mewtwo X is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Mega Mewtwo X is a Pokémon created by gene splicing, with psychic power far beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Mewtwo|Mega Mewtwo Y": {
+  "magic": [
+   "no",
+   "Mega Mewtwo Y fights with Psychic, Future Sight and Confusion, natural Psychic-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "aquatic": [
+   "no",
+   "Mega Mewtwo Y fights on land and in the air; Dive is taught to it by machine in two later games and it does not live in water."
+  ],
+  "tech": [
+   "no",
+   "Mega Mewtwo Y was made in a laboratory from living genes, so it is a creature of flesh and not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Mega Mewtwo Y meets its opponents head on with Psychic, Future Sight and Confusion; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "giants": [
+   "no",
+   "Mega Mewtwo Y is 4 feet 11 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Mega Mewtwo Y has no gender in the games, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Mega Mewtwo Y is mainly purple in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Mega Mewtwo Y is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Mega Mewtwo Y is a Pokémon created by gene splicing, with psychic power far beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Moltres": {
+  "magic": [
+   "no",
+   "Moltres fights with Sky Attack, Wing Attack and Ember, natural Fire and Flying-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Moltres wins with Sky Attack, Wing Attack and Ember; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Moltres lives and fights in the air and on land; it neither learns Surf nor lives in water."
+  ],
+  "ice": [
+   "no",
+   "Moltres is a Fire and Flying type that fights with Sky Attack, Wing Attack and Ember, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Moltres is a Fire and Flying type that fights with Sky Attack, Wing Attack and Ember, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Moltres is a living creature with natural Fire and Flying-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Moltres meets its opponents head on with Sky Attack, Wing Attack and Ember; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Moltres has to cover the distance on the wing; it cannot learn Teleport."
+  ],
+  "giants": [
+   "no",
+   "Moltres is 6 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Moltres has no gender in the games, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Moltres is mainly yellow in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Moltres is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Moltres is a Fire and Flying-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Mr. Mime": {
+  "flight": [
+   "no",
+   "Mr. Mime moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Mr. Mime fights with Confusion, Psybeam and Psychic, natural Psychic and Fairy-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "aquatic": [
+   "no",
+   "Mr. Mime lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Mr. Mime fights with Confusion, Psybeam and Psychic; Fire Punch and Mystical Fire can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "ice": [
+   "no",
+   "Mr. Mime fights with Confusion, Psybeam and Psychic; Ice Punch and Icy Wind can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Mr. Mime is a living creature with natural Psychic and Fairy-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Mr. Mime makes walls that nobody can see and stays in full view itself while it performs."
+  ],
+  "healing": [
+   "no",
+   "Mr. Mime can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Mr. Mime is 4 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Mr. Mime is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Mr. Mime is mainly pink in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Mr. Mime is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Mr. Mime is a Psychic and Fairy-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Muk": {
+  "flight": [
+   "no",
+   "Muk moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Muk fights with Sludge, Sludge Bomb and Gunk Shot, natural Poison-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Muk wins with Sludge, Sludge Bomb and Gunk Shot; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Muk lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "ice": [
+   "no",
+   "Muk fights with Sludge, Sludge Bomb and Gunk Shot; Ice Punch can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Muk is a living creature with natural Poison-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Muk meets its opponents head on with Sludge, Sludge Bomb and Gunk Shot; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Muk has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Muk can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Muk is 3 feet 11 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Muk is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Muk is mainly purple in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Muk is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Muk is a Poison-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Muk|Alolan Muk": {
+  "flight": [
+   "no",
+   "Alolan Muk moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Alolan Muk fights with Belch, Gunk Shot and Crunch, natural Poison and Dark-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Alolan Muk wins with Belch, Gunk Shot and Crunch; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Alolan Muk lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "ice": [
+   "no",
+   "Alolan Muk fights with Belch, Gunk Shot and Crunch; Ice Punch can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Alolan Muk is a living creature with natural Poison and Dark-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Alolan Muk meets its opponents head on with Belch, Gunk Shot and Crunch; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Alolan Muk has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Alolan Muk can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Alolan Muk is 3 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Alolan Muk is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Alolan Muk is mainly green in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Alolan Muk is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Alolan Muk is a Poison and Dark-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Nidoking": {
+  "flight": [
+   "no",
+   "Nidoking moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Nidoking fights with Poison Sting, Earth Power and Thrash, natural Poison and Ground-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Nidoking wins with Poison Sting, Earth Power and Thrash; it does not read minds, control them or move objects by thought."
+  ],
+  "tech": [
+   "no",
+   "Nidoking is a living creature with natural Poison and Ground-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Nidoking meets its opponents head on with Poison Sting, Earth Power and Thrash; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Nidoking has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Nidoking can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Nidoking is 4 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Nidoking belongs to an all-male species in the games, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Nidoking is mainly purple in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Nidoking is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Nidoking is a Poison and Ground-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Nidoqueen": {
+  "flight": [
+   "no",
+   "Nidoqueen moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Nidoqueen fights with Poison Sting, Earth Power and Scratch, natural Poison and Ground-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Nidoqueen wins with Poison Sting, Earth Power and Scratch; it does not read minds, control them or move objects by thought."
+  ],
+  "tech": [
+   "no",
+   "Nidoqueen is a living creature with natural Poison and Ground-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Nidoqueen meets its opponents head on with Poison Sting, Earth Power and Scratch; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Nidoqueen has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Nidoqueen can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Nidoqueen is 4 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "red": [
+   "no",
+   "Nidoqueen is mainly blue in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Nidoqueen is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Nidoqueen is a Poison and Ground-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Nidoran♀": {
+  "flight": [
+   "no",
+   "Nidoran♀ moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Nidoran♀ fights with Poison Sting, Bite and Double Kick, natural Poison-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Nidoran♀ wins with Poison Sting, Bite and Double Kick; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Nidoran♀ lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Nidoran♀ is a Poison type that fights with Poison Sting, Bite and Double Kick, and Fire-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Nidoran♀ is a living creature with natural Poison-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Nidoran♀ meets its opponents head on with Poison Sting, Bite and Double Kick; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Nidoran♀ has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Nidoran♀ can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Nidoran♀ is 1 feet 4 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "red": [
+   "no",
+   "Nidoran♀ is mainly blue in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Nidoran♀ is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Nidoran♀ is a Poison-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Nidoran♂": {
+  "flight": [
+   "no",
+   "Nidoran♂ moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Nidoran♂ fights with Poison Sting, Poison Jab and Double Kick, natural Poison-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Nidoran♂ fights with Poison Sting, Poison Jab and Double Kick; Confusion reaches it only by breeding or later machines, and it reads and moves nothing by thought on its own."
+  ],
+  "aquatic": [
+   "no",
+   "Nidoran♂ lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Nidoran♂ is a Poison type that fights with Poison Sting, Poison Jab and Double Kick, and Fire-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Nidoran♂ is a living creature with natural Poison-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Nidoran♂ meets its opponents head on with Poison Sting, Poison Jab and Double Kick; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Nidoran♂ has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Nidoran♂ can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Nidoran♂ is 1 feet 8 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Nidoran♂ belongs to an all-male species in the games, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Nidoran♂ is mainly purple in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Nidoran♂ is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Nidoran♂ is a Poison-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Nidorina": {
+  "flight": [
+   "no",
+   "Nidorina moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Nidorina fights with Poison Sting, Bite and Scratch, natural Poison-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Nidorina wins with Poison Sting, Bite and Scratch; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Nidorina lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Nidorina is a Poison type that fights with Poison Sting, Bite and Scratch, and Fire-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Nidorina is a living creature with natural Poison-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Nidorina meets its opponents head on with Poison Sting, Bite and Scratch; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Nidorina has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Nidorina can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Nidorina is 2 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "red": [
+   "no",
+   "Nidorina is mainly blue in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Nidorina is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Nidorina is a Poison-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Nidorino": {
+  "flight": [
+   "no",
+   "Nidorino moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Nidorino fights with Poison Sting, Poison Jab and Horn Attack, natural Poison-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Nidorino wins with Poison Sting, Poison Jab and Horn Attack; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Nidorino lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Nidorino is a Poison type that fights with Poison Sting, Poison Jab and Horn Attack, and Fire-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Nidorino is a living creature with natural Poison-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Nidorino meets its opponents head on with Poison Sting, Poison Jab and Horn Attack; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Nidorino has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Nidorino can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Nidorino is 2 feet 11 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Nidorino belongs to an all-male species in the games, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Nidorino is mainly purple in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Nidorino is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Nidorino is a Poison-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Ninetales": {
+  "flight": [
+   "no",
+   "Ninetales moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "aquatic": [
+   "no",
+   "Ninetales lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "ice": [
+   "no",
+   "Ninetales is a Fire type that fights with Ember, Quick Attack and Flamethrower, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Ninetales is a Fire type that fights with Ember, Quick Attack and Flamethrower, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Ninetales is a living creature with natural Fire-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Ninetales meets its opponents head on with Ember, Quick Attack and Flamethrower; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Ninetales has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Ninetales can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Ninetales is 3 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Ninetales is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Ninetales is mainly yellow in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Ninetales is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Ninetales is a Fire-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Ninetales|Alolan Ninetales": {
+  "flight": [
+   "no",
+   "Alolan Ninetales moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "aquatic": [
+   "no",
+   "Alolan Ninetales lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Alolan Ninetales is an Ice and Fairy type that fights with Ice Beam, Dazzling Gleam and Ice Shard, and Fire-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Alolan Ninetales is an Ice and Fairy type that fights with Ice Beam, Dazzling Gleam and Ice Shard, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Alolan Ninetales is a living creature with natural Ice and Fairy-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Alolan Ninetales meets its opponents head on with Ice Beam, Dazzling Gleam and Ice Shard; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Alolan Ninetales has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Alolan Ninetales can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Alolan Ninetales is 3 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Alolan Ninetales is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Alolan Ninetales is mainly blue in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Alolan Ninetales is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Alolan Ninetales is an Ice and Fairy-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Oddish": {
+  "flight": [
+   "no",
+   "Oddish moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Oddish fights with Petal Dance, Acid and Absorb, natural Grass and Poison-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Oddish wins with Petal Dance, Acid and Absorb; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Oddish lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Oddish is a Grass and Poison type that fights with Petal Dance, Acid and Absorb, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Oddish is a Grass and Poison type that fights with Petal Dance, Acid and Absorb, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Oddish is a Grass and Poison type that fights with Petal Dance, Acid and Absorb, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Oddish is a living creature with natural Grass and Poison-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Oddish meets its opponents head on with Petal Dance, Acid and Absorb; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Oddish has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "giants": [
+   "no",
+   "Oddish is 1 feet 8 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Oddish is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Oddish is mainly blue in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Oddish is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Oddish is a Grass and Poison-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Omanyte": {
+  "flight": [
+   "no",
+   "Omanyte gets around by swimming or on the ground; it has no way to stay in the air and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Omanyte fights with Hydro Pump, Water Gun and Ancient Power, natural Rock and Water-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Omanyte wins with Hydro Pump, Water Gun and Ancient Power; it does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Omanyte is a Rock and Water type that fights with Hydro Pump, Water Gun and Ancient Power, and Fire-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Omanyte is a Rock and Water type that fights with Hydro Pump, Water Gun and Ancient Power, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Omanyte is a living creature with natural Rock and Water-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Omanyte meets its opponents head on with Hydro Pump, Water Gun and Ancient Power; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Omanyte has to cover the distance by swimming; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Omanyte can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Omanyte is 1 feet 4 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Omanyte is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Omanyte is mainly blue in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Omanyte is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Omanyte is a Rock and Water-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Omastar": {
+  "flight": [
+   "no",
+   "Omastar gets around by swimming or on the ground; it has no way to stay in the air and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Omastar fights with Hydro Pump, Water Gun and Ancient Power, natural Rock and Water-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Omastar wins with Hydro Pump, Water Gun and Ancient Power; it does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Omastar is a Rock and Water type that fights with Hydro Pump, Water Gun and Ancient Power, and Fire-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Omastar is a Rock and Water type that fights with Hydro Pump, Water Gun and Ancient Power, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Omastar is a living creature with natural Rock and Water-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Omastar meets its opponents head on with Hydro Pump, Water Gun and Ancient Power; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Omastar has to cover the distance by swimming; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Omastar can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Omastar is 3 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Omastar is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Omastar is mainly blue in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Omastar is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Omastar is a Rock and Water-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Onix": {
+  "flight": [
+   "no",
+   "Onix moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Onix fights with Rock Throw, Sand Tomb and Stone Edge, natural Rock and Ground-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Onix wins with Rock Throw, Sand Tomb and Stone Edge; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Onix lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Onix fights with Rock Throw, Sand Tomb and Stone Edge; Scorching Sands can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "ice": [
+   "no",
+   "Onix is a Rock and Ground type that fights with Rock Throw, Sand Tomb and Stone Edge, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Onix is a Rock and Ground type that fights with Rock Throw, Sand Tomb and Stone Edge, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Onix is a living creature with natural Rock and Ground-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Onix meets its opponents head on with Rock Throw, Sand Tomb and Stone Edge; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Onix has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Onix can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "women": [
+   "no",
+   "Onix is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Onix is mainly gray in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Onix is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Onix is a Rock and Ground-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Paras": {
+  "flight": [
+   "no",
+   "Paras moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Paras fights with Leech Life, Giga Drain and X-Scissor, natural Bug and Grass-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Paras fights with Leech Life, Giga Drain and X-Scissor; Psybeam reaches it only by breeding or later machines, and it reads and moves nothing by thought on its own."
+  ],
+  "aquatic": [
+   "no",
+   "Paras lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Paras is a Bug and Grass type that fights with Leech Life, Giga Drain and X-Scissor, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Paras is a Bug and Grass type that fights with Leech Life, Giga Drain and X-Scissor, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Paras is a Bug and Grass type that fights with Leech Life, Giga Drain and X-Scissor, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Paras is a living creature with natural Bug and Grass-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Paras meets its opponents head on with Leech Life, Giga Drain and X-Scissor; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Paras has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Paras relies on Leech Life, Giga Drain and X-Scissor; Synthesis reaches it only by breeding or later machines, and taught moves count only from the original games."
+  ],
+  "giants": [
+   "no",
+   "Paras is 1 feet 0 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Paras is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "kids": [
+   "no",
+   "Paras is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Paras is a Bug and Grass-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Parasect": {
+  "flight": [
+   "no",
+   "Parasect moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Parasect fights with Leech Life, Giga Drain and X-Scissor, natural Bug and Grass-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Parasect wins with Leech Life, Giga Drain and X-Scissor; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Parasect lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Parasect is a Bug and Grass type that fights with Leech Life, Giga Drain and X-Scissor, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Parasect is a Bug and Grass type that fights with Leech Life, Giga Drain and X-Scissor, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Parasect is a Bug and Grass type that fights with Leech Life, Giga Drain and X-Scissor, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Parasect is a living creature with natural Bug and Grass-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Parasect meets its opponents head on with Leech Life, Giga Drain and X-Scissor; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Parasect has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Parasect relies on Leech Life, Giga Drain and X-Scissor; Synthesis reaches it only by breeding or later machines, and taught moves count only from the original games."
+  ],
+  "giants": [
+   "no",
+   "Parasect is 3 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Parasect is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "kids": [
+   "no",
+   "Parasect is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Parasect is a Bug and Grass-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Persian": {
+  "flight": [
+   "no",
+   "Persian moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Persian fights with Slash, Scratch and Fury Swipes, natural Normal-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Persian wins with Slash, Scratch and Fury Swipes; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Persian lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Persian is a Normal type that fights with Slash, Scratch and Fury Swipes, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Persian fights with Slash, Scratch and Fury Swipes; Icy Wind can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Persian is a living creature with natural Normal-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Persian meets its opponents head on with Slash, Scratch and Fury Swipes; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Persian has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Persian can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Persian is 3 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Persian is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Persian is mainly yellow in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Persian is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Persian is a Normal-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Pidgeot": {
+  "magic": [
+   "no",
+   "Pidgeot fights with Quick Attack, Gust and Wing Attack, natural Normal and Flying-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Pidgeot wins with Quick Attack, Gust and Wing Attack; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Pidgeot lives and fights in the air and on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Pidgeot fights with Quick Attack, Gust and Wing Attack; Heat Wave can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "ice": [
+   "no",
+   "Pidgeot is a Normal and Flying type that fights with Quick Attack, Gust and Wing Attack, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Pidgeot is a Normal and Flying type that fights with Quick Attack, Gust and Wing Attack, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Pidgeot is a living creature with natural Normal and Flying-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Pidgeot meets its opponents head on with Quick Attack, Gust and Wing Attack; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Pidgeot has to cover the distance on the wing; it cannot learn Teleport."
+  ],
+  "giants": [
+   "no",
+   "Pidgeot is 4 feet 11 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Pidgeot is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Pidgeot is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Pidgeot is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Pidgeot is a Normal and Flying-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Pidgeotto": {
+  "magic": [
+   "no",
+   "Pidgeotto fights with Gust, Wing Attack and Quick Attack, natural Normal and Flying-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Pidgeotto wins with Gust, Wing Attack and Quick Attack; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Pidgeotto lives and fights in the air and on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Pidgeotto fights with Gust, Wing Attack and Quick Attack; Heat Wave can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "ice": [
+   "no",
+   "Pidgeotto is a Normal and Flying type that fights with Gust, Wing Attack and Quick Attack, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Pidgeotto is a Normal and Flying type that fights with Gust, Wing Attack and Quick Attack, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Pidgeotto is a living creature with natural Normal and Flying-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Pidgeotto meets its opponents head on with Gust, Wing Attack and Quick Attack; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Pidgeotto has to cover the distance on the wing; it cannot learn Teleport."
+  ],
+  "giants": [
+   "no",
+   "Pidgeotto is 3 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Pidgeotto is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Pidgeotto is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Pidgeotto is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Pidgeotto is a Normal and Flying-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Pidgeot|Mega Pidgeot": {
+  "magic": [
+   "no",
+   "Mega Pidgeot fights with Quick Attack, Gust and Wing Attack, natural Normal and Flying-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Mega Pidgeot wins with Quick Attack, Gust and Wing Attack; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Mega Pidgeot lives and fights in the air and on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Mega Pidgeot fights with Quick Attack, Gust and Wing Attack; Heat Wave can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "ice": [
+   "no",
+   "Mega Pidgeot is a Normal and Flying type that fights with Quick Attack, Gust and Wing Attack, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Mega Pidgeot is a Normal and Flying type that fights with Quick Attack, Gust and Wing Attack, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Mega Pidgeot is a living creature with natural Normal and Flying-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Mega Pidgeot meets its opponents head on with Quick Attack, Gust and Wing Attack; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Mega Pidgeot has to cover the distance on the wing; it cannot learn Teleport."
+  ],
+  "giants": [
+   "no",
+   "Mega Pidgeot is 7 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Mega Pidgeot is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Mega Pidgeot is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Mega Pidgeot is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Mega Pidgeot is a Normal and Flying-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Pidgey": {
+  "magic": [
+   "no",
+   "Pidgey fights with Wing Attack, Gust and Quick Attack, natural Normal and Flying-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Pidgey wins with Wing Attack, Gust and Quick Attack; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Pidgey lives and fights in the air and on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Pidgey fights with Wing Attack, Gust and Quick Attack; Heat Wave can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "ice": [
+   "no",
+   "Pidgey is a Normal and Flying type that fights with Wing Attack, Gust and Quick Attack, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Pidgey is a Normal and Flying type that fights with Wing Attack, Gust and Quick Attack, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Pidgey is a living creature with natural Normal and Flying-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Pidgey meets its opponents head on with Wing Attack, Gust and Quick Attack; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Pidgey has to cover the distance on the wing; it cannot learn Teleport."
+  ],
+  "giants": [
+   "no",
+   "Pidgey is 1 feet 0 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Pidgey is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Pidgey is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Pidgey is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Pidgey is a Normal and Flying-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Pikachu": {
+  "flight": [
+   "no",
+   "Pikachu knows Fly only as a special event gift and otherwise rides balloons, so flying is not something the species learns."
+  ],
+  "magic": [
+   "no",
+   "Pikachu fights with Thunder, Thunderbolt and Thunder Shock, natural Electric-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Pikachu wins with Thunder, Thunderbolt and Thunder Shock; it does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Pikachu is an Electric type that fights with Thunder, Thunderbolt and Thunder Shock, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Pikachu is an Electric type that fights with Thunder, Thunderbolt and Thunder Shock, and Ice-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Pikachu is a living creature with natural Electric-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Pikachu meets its opponents head on with Thunder, Thunderbolt and Thunder Shock; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Pikachu has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Pikachu can share its charge to perk up another tired Pikachu, which is recharging and not healing wounds."
+  ],
+  "giants": [
+   "no",
+   "Pikachu is 1 foot 4 inches tall and grows giant only through Gigantamax, which is its own form."
+  ],
+  "women": [
+   "no",
+   "Pikachu is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Pikachu is mainly yellow in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Pikachu is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Pikachu is an Electric-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Pikachu|Gigantamax Pikachu": {
+  "flight": [
+   "no",
+   "Gigantamax Pikachu knows Fly only as a special event gift and otherwise rides balloons, so flying is not something the species learns."
+  ],
+  "magic": [
+   "no",
+   "Gigantamax Pikachu fights with Thunder, Thunderbolt and Thunder Shock, natural Electric-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Gigantamax Pikachu wins with Thunder, Thunderbolt and Thunder Shock; it does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Gigantamax Pikachu is an Electric type that fights with Thunder, Thunderbolt and Thunder Shock, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Gigantamax Pikachu is an Electric type that fights with Thunder, Thunderbolt and Thunder Shock, and Ice-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Gigantamax Pikachu is a living creature with natural Electric-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Gigantamax Pikachu meets its opponents head on with Thunder, Thunderbolt and Thunder Shock; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Gigantamax Pikachu has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Gigantamax Pikachu can share its charge to perk up another tired Pikachu, which is recharging and not healing wounds."
+  ],
+  "women": [
+   "no",
+   "Gigantamax Pikachu is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Gigantamax Pikachu is mainly yellow in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Gigantamax Pikachu is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Gigantamax Pikachu is an Electric-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Pikachu|Partner Pikachu": {
+  "magic": [
+   "no",
+   "Partner Pikachu fights with Thunder, Thunderbolt and Thunder Shock, natural Electric-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Partner Pikachu wins with Thunder, Thunderbolt and Thunder Shock; it does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Partner Pikachu is an Electric type that fights with Thunder, Thunderbolt and Thunder Shock, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Partner Pikachu is an Electric type that fights with Thunder, Thunderbolt and Thunder Shock, and Ice-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Partner Pikachu is a living creature with natural Electric-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Partner Pikachu meets its opponents head on with Thunder, Thunderbolt and Thunder Shock; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Partner Pikachu has to cover the distance on the wing; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Partner Pikachu can share its charge to perk up another tired Pikachu, which is recharging and not healing wounds."
+  ],
+  "giants": [
+   "no",
+   "Partner Pikachu is 1 feet 4 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Partner Pikachu is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Partner Pikachu is mainly yellow in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Partner Pikachu is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Partner Pikachu is an Electric-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Pinsir": {
+  "flight": [
+   "no",
+   "Pinsir moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Pinsir fights with X-Scissor, Guillotine and Seismic Toss, natural Bug-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Pinsir wins with X-Scissor, Guillotine and Seismic Toss; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Pinsir lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Pinsir is a Bug type that fights with X-Scissor, Guillotine and Seismic Toss, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Pinsir is a Bug type that fights with X-Scissor, Guillotine and Seismic Toss, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Pinsir is a Bug type that fights with X-Scissor, Guillotine and Seismic Toss, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Pinsir is a living creature with natural Bug-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Pinsir meets its opponents head on with X-Scissor, Guillotine and Seismic Toss; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Pinsir has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Pinsir can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Pinsir is 4 feet 11 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Pinsir is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Pinsir is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Pinsir is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Pinsir is a Bug-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Pinsir|Mega Pinsir": {
+  "magic": [
+   "no",
+   "Mega Pinsir fights with X-Scissor, Guillotine and Seismic Toss, natural Bug and Flying-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Mega Pinsir wins with X-Scissor, Guillotine and Seismic Toss; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Mega Pinsir lives and fights in the air and on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Mega Pinsir is a Bug and Flying type that fights with X-Scissor, Guillotine and Seismic Toss, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Mega Pinsir is a Bug and Flying type that fights with X-Scissor, Guillotine and Seismic Toss, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Mega Pinsir is a Bug and Flying type that fights with X-Scissor, Guillotine and Seismic Toss, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Mega Pinsir is a living creature with natural Bug and Flying-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Mega Pinsir meets its opponents head on with X-Scissor, Guillotine and Seismic Toss; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Mega Pinsir has to cover the distance on the wing; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Mega Pinsir can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Mega Pinsir is 5 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Mega Pinsir is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Mega Pinsir is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Mega Pinsir is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Mega Pinsir is a Bug and Flying-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Poliwag": {
+  "flight": [
+   "no",
+   "Poliwag gets around by swimming or on the ground; it has no way to stay in the air and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Poliwag fights with Hydro Pump, Water Gun and Bubble, natural Water-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "fire": [
+   "no",
+   "Poliwag is a Water type that fights with Hydro Pump, Water Gun and Bubble, and Fire-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Poliwag is a Water type that fights with Hydro Pump, Water Gun and Bubble, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Poliwag is a living creature with natural Water-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Poliwag meets its opponents head on with Hydro Pump, Water Gun and Bubble; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Poliwag has to cover the distance by swimming; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Poliwag can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Poliwag is 2 feet 0 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Poliwag is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Poliwag is mainly blue in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Poliwag is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Poliwag is a Water-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Poliwhirl": {
+  "flight": [
+   "no",
+   "Poliwhirl gets around by swimming or on the ground; it has no way to stay in the air and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Poliwhirl fights with Water Gun, Hydro Pump and Bubble, natural Water-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "fire": [
+   "no",
+   "Poliwhirl is a Water type that fights with Water Gun, Hydro Pump and Bubble, and Fire-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Poliwhirl is a Water type that fights with Water Gun, Hydro Pump and Bubble, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Poliwhirl is a living creature with natural Water-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Poliwhirl meets its opponents head on with Water Gun, Hydro Pump and Bubble; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Poliwhirl has to cover the distance by swimming; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Poliwhirl can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Poliwhirl is 3 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Poliwhirl is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Poliwhirl is mainly blue in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Poliwhirl is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Poliwhirl is a Water-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Poliwrath": {
+  "flight": [
+   "no",
+   "Poliwrath gets around by swimming or on the ground; it has no way to stay in the air and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Poliwrath fights with Submission, Dynamic Punch and Bubble Beam, natural Water and Fighting-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "fire": [
+   "no",
+   "Poliwrath is a Water and Fighting type that fights with Submission, Dynamic Punch and Bubble Beam, and Fire-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Poliwrath is a Water and Fighting type that fights with Submission, Dynamic Punch and Bubble Beam, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Poliwrath is a living creature with natural Water and Fighting-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Poliwrath meets its opponents head on with Submission, Dynamic Punch and Bubble Beam; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Poliwrath has to cover the distance by swimming; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Poliwrath can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Poliwrath is 4 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Poliwrath is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Poliwrath is mainly blue in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Poliwrath is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Poliwrath is a Water and Fighting-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Ponyta": {
+  "flight": [
+   "no",
+   "Ponyta moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Ponyta fights with Ember, Fire Spin and Fire Blast, natural Fire-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Ponyta fights with Ember, Fire Spin and Fire Blast; Hypnosis reaches it only by breeding or later machines, and it reads and moves nothing by thought on its own."
+  ],
+  "aquatic": [
+   "no",
+   "Ponyta lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "ice": [
+   "no",
+   "Ponyta is a Fire type that fights with Ember, Fire Spin and Fire Blast, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Ponyta fights with Ember, Fire Spin and Fire Blast; Wild Charge can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Ponyta is a living creature with natural Fire-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Ponyta meets its opponents head on with Ember, Fire Spin and Fire Blast; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Ponyta has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Ponyta relies on Ember, Fire Spin and Fire Blast; Morning Sun reaches it only by breeding or later machines, and taught moves count only from the original games."
+  ],
+  "giants": [
+   "no",
+   "Ponyta is 3 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Ponyta is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Ponyta is mainly yellow in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Ponyta is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Ponyta is a Fire-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Porygon": {
+  "flight": [
+   "no",
+   "Porygon moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Porygon fights with Tri Attack, Tackle and Psybeam, natural Normal-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "aquatic": [
+   "no",
+   "Porygon lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Porygon is a Normal type that fights with Tri Attack, Tackle and Psybeam, and Fire-type attacks are outside what it learns."
+  ],
+  "stealth": [
+   "no",
+   "Porygon meets its opponents head on with Tri Attack, Tackle and Psybeam; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "giants": [
+   "no",
+   "Porygon is 2 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Porygon has no gender in the games, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Porygon is mainly pink in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Porygon is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Porygon is a Normal-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Primeape": {
+  "flight": [
+   "no",
+   "Primeape moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Primeape fights with Low Kick, Seismic Toss and Karate Chop, natural Fighting-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Primeape wins with Low Kick, Seismic Toss and Karate Chop; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Primeape lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Primeape fights with Low Kick, Seismic Toss and Karate Chop; Fire Punch and Overheat can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "ice": [
+   "no",
+   "Primeape fights with Low Kick, Seismic Toss and Karate Chop; Ice Punch can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Primeape is a living creature with natural Fighting-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Primeape meets its opponents head on with Low Kick, Seismic Toss and Karate Chop; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Primeape has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Primeape can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Primeape is 3 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Primeape is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Primeape is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Primeape is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Primeape is a Fighting-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Psyduck": {
+  "flight": [
+   "no",
+   "Psyduck gets around by swimming or on the ground; it has no way to stay in the air and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Psyduck fights with Hydro Pump, Water Pulse and Water Gun, natural Water-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "fire": [
+   "no",
+   "Psyduck is a Water type that fights with Hydro Pump, Water Pulse and Water Gun, and Fire-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Psyduck is a Water type that fights with Hydro Pump, Water Pulse and Water Gun, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Psyduck is a living creature with natural Water-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Psyduck meets its opponents head on with Hydro Pump, Water Pulse and Water Gun; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Psyduck has to cover the distance by swimming; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Psyduck can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Psyduck is 2 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Psyduck is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Psyduck is mainly yellow in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Psyduck is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Psyduck is a Water-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Raichu": {
+  "flight": [
+   "no",
+   "Raichu moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Raichu fights with Thunder Shock, Thunderbolt and Quick Attack, natural Electric-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Raichu wins with Thunder Shock, Thunderbolt and Quick Attack; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Raichu lives on land; Surf is a taught move from later games only, and taught moves count only from the original ones."
+  ],
+  "fire": [
+   "no",
+   "Raichu is an Electric type that fights with Thunder Shock, Thunderbolt and Quick Attack, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Raichu is an Electric type that fights with Thunder Shock, Thunderbolt and Quick Attack, and Ice-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Raichu is a living creature with natural Electric-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Raichu meets its opponents head on with Thunder Shock, Thunderbolt and Quick Attack; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Raichu has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Raichu can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Raichu is 2 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Raichu is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Raichu is mainly yellow in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Raichu is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Raichu is an Electric-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Raichu|Alolan Raichu": {
+  "flight": [
+   "no",
+   "Alolan Raichu moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Alolan Raichu fights with Psychic, Thunderbolt and Thunder Shock, natural Electric and Psychic-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "aquatic": [
+   "no",
+   "Alolan Raichu lives on land; Surf is a taught move from later games only, and taught moves count only from the original ones."
+  ],
+  "fire": [
+   "no",
+   "Alolan Raichu is an Electric and Psychic type that fights with Psychic, Thunderbolt and Thunder Shock, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Alolan Raichu is an Electric and Psychic type that fights with Psychic, Thunderbolt and Thunder Shock, and Ice-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Alolan Raichu is a living creature with natural Electric and Psychic-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Alolan Raichu meets its opponents head on with Psychic, Thunderbolt and Thunder Shock; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Alolan Raichu has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Alolan Raichu can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Alolan Raichu is 2 feet 4 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Alolan Raichu is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Alolan Raichu is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Alolan Raichu is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Alolan Raichu is an Electric and Psychic-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Rapidash": {
+  "flight": [
+   "no",
+   "Rapidash moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Rapidash fights with Ember, Fire Spin and Fire Blast, natural Fire-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Rapidash wins with Ember, Fire Spin and Fire Blast; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Rapidash lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "ice": [
+   "no",
+   "Rapidash is a Fire type that fights with Ember, Fire Spin and Fire Blast, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Rapidash fights with Ember, Fire Spin and Fire Blast; Wild Charge can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Rapidash is a living creature with natural Fire-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Rapidash meets its opponents head on with Ember, Fire Spin and Fire Blast; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Rapidash has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Rapidash can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Rapidash is 5 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Rapidash is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Rapidash is mainly yellow in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Rapidash is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Rapidash is a Fire-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Raticate": {
+  "flight": [
+   "no",
+   "Raticate moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Raticate fights with Quick Attack, Hyper Fang and Super Fang, natural Normal-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Raticate wins with Quick Attack, Hyper Fang and Super Fang; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Raticate lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Raticate is a Normal type that fights with Quick Attack, Hyper Fang and Super Fang, and Fire-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Raticate is a living creature with natural Normal-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Raticate meets its opponents head on with Quick Attack, Hyper Fang and Super Fang; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Raticate has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Raticate can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Raticate is 2 feet 4 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Raticate is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Raticate is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Raticate is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Raticate is a Normal-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Rattata": {
+  "flight": [
+   "no",
+   "Rattata moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Rattata fights with Hyper Fang, Super Fang and Quick Attack, natural Normal-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Rattata wins with Hyper Fang, Super Fang and Quick Attack; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Rattata lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Rattata fights with Hyper Fang, Super Fang and Quick Attack; Flame Wheel can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Rattata is a living creature with natural Normal-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Rattata meets its opponents head on with Hyper Fang, Super Fang and Quick Attack; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Rattata has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Rattata can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Rattata is 1 feet 0 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Rattata is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Rattata is mainly purple in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Rattata is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Rattata is a Normal-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Rhydon": {
+  "flight": [
+   "no",
+   "Rhydon moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Rhydon fights with Earthquake, Rock Blast and Stone Edge, natural Ground and Rock-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Rhydon wins with Earthquake, Rock Blast and Stone Edge; it does not read minds, control them or move objects by thought."
+  ],
+  "tech": [
+   "no",
+   "Rhydon is a living creature with natural Ground and Rock-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Rhydon meets its opponents head on with Earthquake, Rock Blast and Stone Edge; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Rhydon has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Rhydon can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Rhydon is 6 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Rhydon is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Rhydon is mainly gray in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Rhydon is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Rhydon is a Ground and Rock-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Rhyhorn": {
+  "flight": [
+   "no",
+   "Rhyhorn moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Rhyhorn fights with Earthquake, Rock Blast and Stone Edge, natural Ground and Rock-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Rhyhorn wins with Earthquake, Rock Blast and Stone Edge; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Rhyhorn lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "ice": [
+   "no",
+   "Rhyhorn fights with Earthquake, Rock Blast and Stone Edge; Blizzard and Ice Beam can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Rhyhorn is a living creature with natural Ground and Rock-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Rhyhorn meets its opponents head on with Earthquake, Rock Blast and Stone Edge; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Rhyhorn has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Rhyhorn can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Rhyhorn is 3 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Rhyhorn is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Rhyhorn is mainly gray in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Rhyhorn is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Rhyhorn is a Ground and Rock-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Sandshrew": {
+  "flight": [
+   "no",
+   "Sandshrew moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Sandshrew fights with Earthquake, Dig and Sand Tomb, natural Ground-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Sandshrew wins with Earthquake, Dig and Sand Tomb; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Sandshrew lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Sandshrew fights with Earthquake, Dig and Sand Tomb; Scorching Sands can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "ice": [
+   "no",
+   "Sandshrew is a Ground type that fights with Earthquake, Dig and Sand Tomb, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Sandshrew is a Ground type that fights with Earthquake, Dig and Sand Tomb, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Sandshrew is a living creature with natural Ground-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Sandshrew meets its opponents head on with Earthquake, Dig and Sand Tomb; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Sandshrew has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Sandshrew can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Sandshrew is 2 feet 0 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Sandshrew is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Sandshrew is mainly yellow in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Sandshrew is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Sandshrew is a Ground-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Sandshrew|Alolan Sandshrew": {
+  "flight": [
+   "no",
+   "Alolan Sandshrew moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Alolan Sandshrew fights with Blizzard, Iron Head and Gyro Ball, natural Ice and Steel-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Alolan Sandshrew wins with Blizzard, Iron Head and Gyro Ball; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Alolan Sandshrew lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Alolan Sandshrew is an Ice and Steel type that fights with Blizzard, Iron Head and Gyro Ball, and Fire-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Alolan Sandshrew is an Ice and Steel type that fights with Blizzard, Iron Head and Gyro Ball, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Alolan Sandshrew is a living creature with natural Ice and Steel-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Alolan Sandshrew meets its opponents head on with Blizzard, Iron Head and Gyro Ball; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Alolan Sandshrew has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Alolan Sandshrew can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Alolan Sandshrew is 2 feet 4 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Alolan Sandshrew is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Alolan Sandshrew is mainly white in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Alolan Sandshrew is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Alolan Sandshrew is an Ice and Steel-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Sandslash": {
+  "flight": [
+   "no",
+   "Sandslash moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Sandslash fights with Sand Tomb, Earthquake and Dig, natural Ground-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Sandslash wins with Sand Tomb, Earthquake and Dig; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Sandslash lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Sandslash fights with Sand Tomb, Earthquake and Dig; Scorching Sands can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "ice": [
+   "no",
+   "Sandslash is a Ground type that fights with Sand Tomb, Earthquake and Dig, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Sandslash is a Ground type that fights with Sand Tomb, Earthquake and Dig, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Sandslash is a living creature with natural Ground-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Sandslash meets its opponents head on with Sand Tomb, Earthquake and Dig; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Sandslash has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Sandslash can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Sandslash is 3 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Sandslash is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Sandslash is mainly yellow in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Sandslash is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Sandslash is a Ground-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Sandslash|Alolan Sandslash": {
+  "flight": [
+   "no",
+   "Alolan Sandslash moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Alolan Sandslash fights with Icicle Crash, Metal Burst and Metal Claw, natural Ice and Steel-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Alolan Sandslash wins with Icicle Crash, Metal Burst and Metal Claw; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Alolan Sandslash lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Alolan Sandslash is an Ice and Steel type that fights with Icicle Crash, Metal Burst and Metal Claw, and Fire-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Alolan Sandslash is an Ice and Steel type that fights with Icicle Crash, Metal Burst and Metal Claw, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Alolan Sandslash is a living creature with natural Ice and Steel-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Alolan Sandslash meets its opponents head on with Icicle Crash, Metal Burst and Metal Claw; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Alolan Sandslash has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Alolan Sandslash can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Alolan Sandslash is 3 feet 11 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Alolan Sandslash is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Alolan Sandslash is mainly blue in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Alolan Sandslash is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Alolan Sandslash is an Ice and Steel-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Scyther": {
+  "magic": [
+   "no",
+   "Scyther fights with Wing Attack, Fury Cutter and X-Scissor, natural Bug and Flying-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Scyther fights with Wing Attack, Fury Cutter and X-Scissor; Psycho Cut reaches it only by breeding or later machines, and it reads and moves nothing by thought on its own."
+  ],
+  "aquatic": [
+   "no",
+   "Scyther lives and fights in the air and on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Scyther is a Bug and Flying type that fights with Wing Attack, Fury Cutter and X-Scissor, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Scyther is a Bug and Flying type that fights with Wing Attack, Fury Cutter and X-Scissor, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Scyther is a Bug and Flying type that fights with Wing Attack, Fury Cutter and X-Scissor, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Scyther is a living creature with natural Bug and Flying-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Scyther meets its opponents head on with Wing Attack, Fury Cutter and X-Scissor; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Scyther has to cover the distance on the wing; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Scyther relies on Wing Attack, Fury Cutter and X-Scissor; Roost reaches it only by breeding or later machines, and taught moves count only from the original games."
+  ],
+  "giants": [
+   "no",
+   "Scyther is 4 feet 11 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Scyther is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Scyther is mainly green in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Scyther is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Scyther is a Bug and Flying-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Seadra": {
+  "flight": [
+   "no",
+   "Seadra gets around by swimming or on the ground; it has no way to stay in the air and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Seadra fights with Water Gun, Hydro Pump and Bubble, natural Water-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Seadra wins with Water Gun, Hydro Pump and Bubble; it does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Seadra is a Water type that fights with Water Gun, Hydro Pump and Bubble, and Fire-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Seadra is a Water type that fights with Water Gun, Hydro Pump and Bubble, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Seadra is a living creature with natural Water-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Seadra meets its opponents head on with Water Gun, Hydro Pump and Bubble; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Seadra has to cover the distance by swimming; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Seadra can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Seadra is 3 feet 11 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Seadra is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Seadra is mainly blue in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Seadra is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Seadra is a Water-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Seaking": {
+  "flight": [
+   "no",
+   "Seaking gets around by swimming or on the ground; it has no way to stay in the air and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Seaking fights with Waterfall, Water Pulse and Horn Attack, natural Water-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Seaking wins with Waterfall, Water Pulse and Horn Attack; it does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Seaking is a Water type that fights with Waterfall, Water Pulse and Horn Attack, and Fire-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Seaking is a Water type that fights with Waterfall, Water Pulse and Horn Attack, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Seaking is a living creature with natural Water-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Seaking meets its opponents head on with Waterfall, Water Pulse and Horn Attack; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Seaking has to cover the distance by swimming; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Seaking can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Seaking is 4 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Seaking is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Seaking is mainly orange and white in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Seaking is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Seaking is a Water-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Seel": {
+  "flight": [
+   "no",
+   "Seel gets around by swimming or on the ground; it has no way to stay in the air and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Seel fights with Aqua Tail, Dive and Brine, natural Water-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Seel wins with Aqua Tail, Dive and Brine; it does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Seel is a Water type that fights with Aqua Tail, Dive and Brine, and Fire-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Seel is a Water type that fights with Aqua Tail, Dive and Brine, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Seel is a living creature with natural Water-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Seel meets its opponents head on with Aqua Tail, Dive and Brine; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Seel has to cover the distance by swimming; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Seel can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Seel is 3 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Seel is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Seel is mainly white in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Seel is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Seel is a Water-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Shellder": {
+  "flight": [
+   "no",
+   "Shellder gets around by swimming or on the ground; it has no way to stay in the air and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Shellder fights with Clamp, Whirlpool and Hydro Pump, natural Water-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Shellder wins with Clamp, Whirlpool and Hydro Pump; it does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Shellder is a Water type that fights with Clamp, Whirlpool and Hydro Pump, and Fire-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Shellder is a Water type that fights with Clamp, Whirlpool and Hydro Pump, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Shellder is a living creature with natural Water-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Shellder meets its opponents head on with Clamp, Whirlpool and Hydro Pump; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "healing": [
+   "no",
+   "Shellder relies on Clamp, Whirlpool and Hydro Pump; Life Dew reaches it only by breeding or later machines, and taught moves count only from the original games."
+  ],
+  "giants": [
+   "no",
+   "Shellder is 1 feet 0 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Shellder is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Shellder is mainly purple in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Shellder is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Shellder is a Water-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Slowbro": {
+  "flight": [
+   "no",
+   "Slowbro gets around by swimming or on the ground; it has no way to stay in the air and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Slowbro fights with Water Gun, Psychic and Confusion, natural Water and Psychic-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "tech": [
+   "no",
+   "Slowbro is a living creature with natural Water and Psychic-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Slowbro meets its opponents head on with Water Gun, Psychic and Confusion; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "giants": [
+   "no",
+   "Slowbro is 5 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Slowbro is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Slowbro is mainly pink in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Slowbro is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Slowbro is a Water and Psychic-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Slowbro|Galarian Slowbro": {
+  "flight": [
+   "no",
+   "Galarian Slowbro moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Galarian Slowbro fights with Psychic, Shell Side Arm and Zen Headbutt, natural Poison and Psychic-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "tech": [
+   "no",
+   "Galarian Slowbro is a living creature with natural Poison and Psychic-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Galarian Slowbro meets its opponents head on with Psychic, Shell Side Arm and Zen Headbutt; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Galarian Slowbro first appears in Sword and Shield, long after the machine that taught Teleport to its relatives was gone."
+  ],
+  "giants": [
+   "no",
+   "Galarian Slowbro is 5 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Galarian Slowbro is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Galarian Slowbro is mainly pink in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Galarian Slowbro is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Galarian Slowbro is a Poison and Psychic-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Slowbro|Mega Slowbro": {
+  "flight": [
+   "no",
+   "Mega Slowbro gets around by swimming or on the ground; it has no way to stay in the air and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Mega Slowbro fights with Water Gun, Psychic and Confusion, natural Water and Psychic-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "tech": [
+   "no",
+   "Mega Slowbro is a living creature with natural Water and Psychic-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Mega Slowbro meets its opponents head on with Water Gun, Psychic and Confusion; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "giants": [
+   "no",
+   "Mega Slowbro is 6 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Mega Slowbro is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Mega Slowbro is mainly pink in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Mega Slowbro is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Mega Slowbro is a Water and Psychic-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Slowpoke": {
+  "flight": [
+   "no",
+   "Slowpoke gets around by swimming or on the ground; it has no way to stay in the air and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Slowpoke fights with Psychic, Confusion and Water Gun, natural Water and Psychic-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "tech": [
+   "no",
+   "Slowpoke is a living creature with natural Water and Psychic-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Slowpoke meets its opponents head on with Psychic, Confusion and Water Gun; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "giants": [
+   "no",
+   "Slowpoke is 3 feet 11 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Slowpoke is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Slowpoke is mainly pink in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Slowpoke is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Slowpoke is a Water and Psychic-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Snorlax": {
+  "flight": [
+   "no",
+   "Snorlax moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Snorlax fights with Body Slam, Snore and Tackle, natural Normal-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "tech": [
+   "no",
+   "Snorlax is a living creature with natural Normal-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Snorlax meets its opponents head on with Body Slam, Snore and Tackle; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Snorlax has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Snorlax restores itself only by sleeping with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Snorlax is 6 feet 11 inches tall, and the owner has ruled that this is below the Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Snorlax is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Snorlax is mainly black in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Snorlax is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Snorlax is a Normal-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Snorlax|Gigantamax Snorlax": {
+  "flight": [
+   "no",
+   "Gigantamax Snorlax moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Gigantamax Snorlax fights with Body Slam, Snore and Tackle, natural Normal-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "tech": [
+   "no",
+   "Gigantamax Snorlax is a living creature with natural Normal-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Gigantamax Snorlax meets its opponents head on with Body Slam, Snore and Tackle; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Gigantamax Snorlax has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Gigantamax Snorlax restores itself only by sleeping with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "women": [
+   "no",
+   "Gigantamax Snorlax is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Gigantamax Snorlax is mainly black in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Gigantamax Snorlax is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Gigantamax Snorlax is a Normal-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Spearow": {
+  "magic": [
+   "no",
+   "Spearow fights with Drill Peck, Peck and Fury Attack, natural Normal and Flying-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Spearow wins with Drill Peck, Peck and Fury Attack; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Spearow lives and fights in the air and on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Spearow fights with Drill Peck, Peck and Fury Attack; Heat Wave can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "ice": [
+   "no",
+   "Spearow is a Normal and Flying type that fights with Drill Peck, Peck and Fury Attack, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Spearow is a Normal and Flying type that fights with Drill Peck, Peck and Fury Attack, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Spearow is a living creature with natural Normal and Flying-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Spearow meets its opponents head on with Drill Peck, Peck and Fury Attack; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Spearow has to cover the distance on the wing; it cannot learn Teleport."
+  ],
+  "giants": [
+   "no",
+   "Spearow is 1 feet 0 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Spearow is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Spearow is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Spearow is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Spearow is a Normal and Flying-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Squirtle": {
+  "flight": [
+   "no",
+   "Squirtle gets around by swimming or on the ground; it has no way to stay in the air and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Squirtle fights with Hydro Pump, Water Gun and Bubble, natural Water-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Squirtle fights with Hydro Pump, Water Gun and Bubble; Confusion reaches it only by breeding or later machines, and it reads and moves nothing by thought on its own."
+  ],
+  "fire": [
+   "no",
+   "Squirtle is a Water type that fights with Hydro Pump, Water Gun and Bubble, and Fire-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Squirtle is a Water type that fights with Hydro Pump, Water Gun and Bubble, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Squirtle is a living creature with natural Water-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Squirtle meets its opponents head on with Hydro Pump, Water Gun and Bubble; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Squirtle has to cover the distance by swimming; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Squirtle relies on Hydro Pump, Water Gun and Bubble; Life Dew reaches it only by breeding or later machines, and taught moves count only from the original games."
+  ],
+  "giants": [
+   "no",
+   "Squirtle is 1 feet 8 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Squirtle is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Squirtle is mainly blue in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Squirtle is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Squirtle is a Water-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Starmie": {
+  "flight": [
+   "no",
+   "Starmie gets around by swimming or on the ground; it has no way to stay in the air and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Starmie fights with Water Gun, Rapid Spin and Hydro Pump, natural Water and Psychic-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "fire": [
+   "no",
+   "Starmie is a Water and Psychic type that fights with Water Gun, Rapid Spin and Hydro Pump, and Fire-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Starmie is a living creature with natural Water and Psychic-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Starmie meets its opponents head on with Water Gun, Rapid Spin and Hydro Pump; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "giants": [
+   "no",
+   "Starmie is 3 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Starmie has no gender in the games, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Starmie is mainly purple in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Starmie is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Starmie is a Water and Psychic-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Staryu": {
+  "flight": [
+   "no",
+   "Staryu gets around by swimming or on the ground; it has no way to stay in the air and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Staryu fights with Hydro Pump, Water Gun and Bubble Beam, natural Water-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "fire": [
+   "no",
+   "Staryu is a Water type that fights with Hydro Pump, Water Gun and Bubble Beam, and Fire-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Staryu is a living creature with natural Water-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Staryu meets its opponents head on with Hydro Pump, Water Gun and Bubble Beam; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "giants": [
+   "no",
+   "Staryu is 2 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Staryu has no gender in the games, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Staryu is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Staryu is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Staryu is a Water-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Tangela": {
+  "flight": [
+   "no",
+   "Tangela moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Tangela fights with Absorb, Vine Whip and Mega Drain, natural Grass-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Tangela fights with Absorb, Vine Whip and Mega Drain; Confusion reaches it only by breeding or later machines, and it reads and moves nothing by thought on its own."
+  ],
+  "aquatic": [
+   "no",
+   "Tangela lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Tangela is a Grass type that fights with Absorb, Vine Whip and Mega Drain, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Tangela is a Grass type that fights with Absorb, Vine Whip and Mega Drain, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Tangela fights with Absorb, Vine Whip and Mega Drain; Shock Wave can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Tangela is a living creature with natural Grass-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Tangela meets its opponents head on with Absorb, Vine Whip and Mega Drain; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Tangela has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Tangela relies on Absorb, Vine Whip and Mega Drain; Synthesis reaches it only by breeding or later machines, and taught moves count only from the original games."
+  ],
+  "giants": [
+   "no",
+   "Tangela is 3 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Tangela is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Tangela is mainly blue in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Tangela is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Tangela is a Grass-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Tauros": {
+  "flight": [
+   "no",
+   "Tauros moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Tauros fights with Tackle, Thrash and Take Down, natural Normal-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Tauros wins with Tackle, Thrash and Take Down; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Tauros lives on land; Surf is a taught move from later games only, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Tauros is a living creature with natural Normal-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Tauros meets its opponents head on with Tackle, Thrash and Take Down; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Tauros has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Tauros can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Tauros is 4 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Tauros belongs to an all-male species in the games, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Tauros is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Tauros is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Tauros is a Normal-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Tentacool": {
+  "flight": [
+   "no",
+   "Tentacool gets around by swimming or on the ground; it has no way to stay in the air and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Tentacool fights with Hydro Pump, Acid and Poison Sting, natural Water and Poison-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Tentacool wins with Hydro Pump, Acid and Poison Sting; it does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Tentacool is a Water and Poison type that fights with Hydro Pump, Acid and Poison Sting, and Fire-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Tentacool is a Water and Poison type that fights with Hydro Pump, Acid and Poison Sting, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Tentacool is a living creature with natural Water and Poison-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Tentacool meets its opponents head on with Hydro Pump, Acid and Poison Sting; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Tentacool has to cover the distance by swimming; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Tentacool can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Tentacool is 2 feet 11 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Tentacool is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Tentacool is mainly blue in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Tentacool is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Tentacool is a Water and Poison-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Tentacruel": {
+  "flight": [
+   "no",
+   "Tentacruel gets around by swimming or on the ground; it has no way to stay in the air and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Tentacruel fights with Hydro Pump, Acid and Poison Sting, natural Water and Poison-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Tentacruel wins with Hydro Pump, Acid and Poison Sting; it does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Tentacruel is a Water and Poison type that fights with Hydro Pump, Acid and Poison Sting, and Fire-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Tentacruel is a Water and Poison type that fights with Hydro Pump, Acid and Poison Sting, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Tentacruel is a living creature with natural Water and Poison-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Tentacruel meets its opponents head on with Hydro Pump, Acid and Poison Sting; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Tentacruel has to cover the distance by swimming; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Tentacruel can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Tentacruel is 5 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Tentacruel is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Tentacruel is mainly blue in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Tentacruel is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Tentacruel is a Water and Poison-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Vaporeon": {
+  "flight": [
+   "no",
+   "Vaporeon gets around by swimming or on the ground; it has no way to stay in the air and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Vaporeon fights with Water Gun, Hydro Pump and Muddy Water, natural Water-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Vaporeon fights with Water Gun, Hydro Pump and Muddy Water; Stored Power reaches it only by breeding or later machines, and it reads and moves nothing by thought on its own."
+  ],
+  "fire": [
+   "no",
+   "Vaporeon is a Water type that fights with Water Gun, Hydro Pump and Muddy Water, and Fire-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Vaporeon is a Water type that fights with Water Gun, Hydro Pump and Muddy Water, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Vaporeon is a living creature with natural Water-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "teleport": [
+   "no",
+   "Vaporeon has to cover the distance by swimming; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Vaporeon can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Vaporeon is 3 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Vaporeon is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Vaporeon is mainly blue in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Vaporeon is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Vaporeon is a Water-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Venomoth": {
+  "magic": [
+   "no",
+   "Venomoth fights with Leech Life, Bug Buzz and Silver Wind, natural Bug and Poison-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "aquatic": [
+   "no",
+   "Venomoth lives and fights in the air and on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Venomoth is a Bug and Poison type that fights with Leech Life, Bug Buzz and Silver Wind, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Venomoth is a Bug and Poison type that fights with Leech Life, Bug Buzz and Silver Wind, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Venomoth is a Bug and Poison type that fights with Leech Life, Bug Buzz and Silver Wind, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Venomoth is a living creature with natural Bug and Poison-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Venomoth meets its opponents head on with Leech Life, Bug Buzz and Silver Wind; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "healing": [
+   "no",
+   "Venomoth relies on Leech Life, Bug Buzz and Silver Wind; Roost reaches it only by breeding or later machines, and taught moves count only from the original games."
+  ],
+  "giants": [
+   "no",
+   "Venomoth is 4 feet 11 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Venomoth is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Venomoth is mainly purple in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Venomoth is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Venomoth is a Bug and Poison-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Venonat": {
+  "flight": [
+   "no",
+   "Venonat moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Venonat fights with Leech Life, Poison Fang and Psychic, natural Bug and Poison-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "aquatic": [
+   "no",
+   "Venonat lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Venonat is a Bug and Poison type that fights with Leech Life, Poison Fang and Psychic, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Venonat is a Bug and Poison type that fights with Leech Life, Poison Fang and Psychic, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Venonat is a Bug and Poison type that fights with Leech Life, Poison Fang and Psychic, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Venonat is a living creature with natural Bug and Poison-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Venonat meets its opponents head on with Leech Life, Poison Fang and Psychic; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Venonat has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Venonat relies on Leech Life, Poison Fang and Psychic; Morning Sun reaches it only by breeding or later machines, and taught moves count only from the original games."
+  ],
+  "giants": [
+   "no",
+   "Venonat is 3 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Venonat is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Venonat is mainly purple in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Venonat is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Venonat is a Bug and Poison-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Venusaur": {
+  "flight": [
+   "no",
+   "Venusaur moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Venusaur fights with Vine Whip, Solar Beam and Razor Leaf, natural Grass and Poison-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Venusaur wins with Vine Whip, Solar Beam and Razor Leaf; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Venusaur lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Venusaur is a Grass and Poison type that fights with Vine Whip, Solar Beam and Razor Leaf, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Venusaur is a Grass and Poison type that fights with Vine Whip, Solar Beam and Razor Leaf, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Venusaur is a Grass and Poison type that fights with Vine Whip, Solar Beam and Razor Leaf, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Venusaur is a living creature with natural Grass and Poison-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Venusaur meets its opponents head on with Vine Whip, Solar Beam and Razor Leaf; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Venusaur has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "giants": [
+   "no",
+   "Venusaur is 6 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Venusaur is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Venusaur is mainly green in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Venusaur is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Venusaur is a Grass and Poison-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Venusaur|Gigantamax Venusaur": {
+  "flight": [
+   "no",
+   "Gigantamax Venusaur moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Gigantamax Venusaur fights with Vine Whip, Solar Beam and Razor Leaf, natural Grass and Poison-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Gigantamax Venusaur wins with Vine Whip, Solar Beam and Razor Leaf; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Gigantamax Venusaur lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Gigantamax Venusaur is a Grass and Poison type that fights with Vine Whip, Solar Beam and Razor Leaf, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Gigantamax Venusaur is a Grass and Poison type that fights with Vine Whip, Solar Beam and Razor Leaf, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Gigantamax Venusaur is a Grass and Poison type that fights with Vine Whip, Solar Beam and Razor Leaf, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Gigantamax Venusaur is a living creature with natural Grass and Poison-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Gigantamax Venusaur meets its opponents head on with Vine Whip, Solar Beam and Razor Leaf; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Gigantamax Venusaur has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "women": [
+   "no",
+   "Gigantamax Venusaur is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Gigantamax Venusaur is mainly green in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Gigantamax Venusaur is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Gigantamax Venusaur is a Grass and Poison-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Venusaur|Mega Venusaur": {
+  "flight": [
+   "no",
+   "Mega Venusaur moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Mega Venusaur fights with Vine Whip, Solar Beam and Razor Leaf, natural Grass and Poison-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Mega Venusaur wins with Vine Whip, Solar Beam and Razor Leaf; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Mega Venusaur lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Mega Venusaur is a Grass and Poison type that fights with Vine Whip, Solar Beam and Razor Leaf, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Mega Venusaur is a Grass and Poison type that fights with Vine Whip, Solar Beam and Razor Leaf, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Mega Venusaur is a Grass and Poison type that fights with Vine Whip, Solar Beam and Razor Leaf, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Mega Venusaur is a living creature with natural Grass and Poison-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Mega Venusaur meets its opponents head on with Vine Whip, Solar Beam and Razor Leaf; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Mega Venusaur has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "giants": [
+   "no",
+   "Mega Venusaur is 7 feet 10 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Mega Venusaur is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Mega Venusaur is mainly green in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Mega Venusaur is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Mega Venusaur is a Grass and Poison-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Victreebel": {
+  "flight": [
+   "no",
+   "Victreebel moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Victreebel fights with Razor Leaf, Vine Whip and Leaf Storm, natural Grass and Poison-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Victreebel wins with Razor Leaf, Vine Whip and Leaf Storm; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Victreebel lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Victreebel is a Grass and Poison type that fights with Razor Leaf, Vine Whip and Leaf Storm, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Victreebel is a Grass and Poison type that fights with Razor Leaf, Vine Whip and Leaf Storm, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Victreebel is a Grass and Poison type that fights with Razor Leaf, Vine Whip and Leaf Storm, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Victreebel is a living creature with natural Grass and Poison-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Victreebel meets its opponents head on with Razor Leaf, Vine Whip and Leaf Storm; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Victreebel has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Victreebel relies on Razor Leaf, Vine Whip and Leaf Storm; Synthesis reaches it only by breeding or later machines, and taught moves count only from the original games."
+  ],
+  "giants": [
+   "no",
+   "Victreebel is 5 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Victreebel is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Victreebel is mainly green in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Victreebel is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Victreebel is a Grass and Poison-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Vileplume": {
+  "flight": [
+   "no",
+   "Vileplume moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Vileplume fights with Petal Dance, Mega Drain and Solar Beam, natural Grass and Poison-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Vileplume wins with Petal Dance, Mega Drain and Solar Beam; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Vileplume lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Vileplume is a Grass and Poison type that fights with Petal Dance, Mega Drain and Solar Beam, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Vileplume is a Grass and Poison type that fights with Petal Dance, Mega Drain and Solar Beam, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Vileplume is a Grass and Poison type that fights with Petal Dance, Mega Drain and Solar Beam, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Vileplume is a living creature with natural Grass and Poison-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Vileplume meets its opponents head on with Petal Dance, Mega Drain and Solar Beam; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Vileplume has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "giants": [
+   "no",
+   "Vileplume is 3 feet 11 inches tall; it has the largest petals in the world and a small body under them."
+  ],
+  "women": [
+   "no",
+   "Vileplume is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "kids": [
+   "no",
+   "Vileplume is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Vileplume is a Grass and Poison-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Voltorb": {
+  "flight": [
+   "no",
+   "Voltorb moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Voltorb fights with Spark, Charge Beam and Explosion, natural Electric-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Voltorb wins with Spark, Charge Beam and Explosion; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Voltorb lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Voltorb is an Electric type that fights with Spark, Charge Beam and Explosion, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Voltorb is an Electric type that fights with Spark, Charge Beam and Explosion, and Ice-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Voltorb looks like a Poké Ball and is a living Pokémon with electricity inside, not a device anyone operates."
+  ],
+  "stealth": [
+   "no",
+   "Voltorb meets its opponents head on with Spark, Charge Beam and Explosion; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "healing": [
+   "no",
+   "Voltorb can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Voltorb is 1 feet 8 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Voltorb has no gender in the games, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Voltorb is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Voltorb is an Electric-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Vulpix": {
+  "flight": [
+   "no",
+   "Vulpix moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Vulpix fights with Flamethrower, Ember and Fire Spin, natural Fire-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "aquatic": [
+   "no",
+   "Vulpix lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "ice": [
+   "no",
+   "Vulpix is a Fire type that fights with Flamethrower, Ember and Fire Spin, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Vulpix is a Fire type that fights with Flamethrower, Ember and Fire Spin, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Vulpix is a living creature with natural Fire-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Vulpix meets its opponents head on with Flamethrower, Ember and Fire Spin; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Vulpix has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Vulpix can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Vulpix is 2 feet 0 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Vulpix is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Vulpix is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Vulpix is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Vulpix is a Fire-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Vulpix|Alolan Vulpix": {
+  "flight": [
+   "no",
+   "Alolan Vulpix moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Alolan Vulpix fights with Blizzard, Ice Beam and Aurora Beam, natural Ice-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "aquatic": [
+   "no",
+   "Alolan Vulpix lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Alolan Vulpix is an Ice type that fights with Blizzard, Ice Beam and Aurora Beam, and Fire-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Alolan Vulpix is an Ice type that fights with Blizzard, Ice Beam and Aurora Beam, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Alolan Vulpix is a living creature with natural Ice-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Alolan Vulpix meets its opponents head on with Blizzard, Ice Beam and Aurora Beam; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Alolan Vulpix has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Alolan Vulpix can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Alolan Vulpix is 2 feet 0 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Alolan Vulpix is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Alolan Vulpix is mainly white in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Alolan Vulpix is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Alolan Vulpix is an Ice-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Wartortle": {
+  "flight": [
+   "no",
+   "Wartortle gets around by swimming or on the ground; it has no way to stay in the air and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Wartortle fights with Hydro Pump, Bubble and Water Gun, natural Water-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Wartortle wins with Hydro Pump, Bubble and Water Gun; it does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Wartortle is a Water type that fights with Hydro Pump, Bubble and Water Gun, and Fire-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Wartortle is a Water type that fights with Hydro Pump, Bubble and Water Gun, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Wartortle is a living creature with natural Water-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Wartortle meets its opponents head on with Hydro Pump, Bubble and Water Gun; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Wartortle has to cover the distance by swimming; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Wartortle can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Wartortle is 3 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Wartortle is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Wartortle is mainly blue in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Wartortle is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Wartortle is a Water-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Weedle": {
+  "flight": [
+   "no",
+   "Weedle moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Weedle fights with Poison Sting and String Shot, natural Bug and Poison-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Weedle wins with Poison Sting and String Shot; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Weedle lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Weedle is a Bug and Poison type that fights with Poison Sting and String Shot, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Weedle is a Bug and Poison type that fights with Poison Sting and String Shot, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Weedle fights with Poison Sting and String Shot; Electroweb can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "tech": [
+   "no",
+   "Weedle is a living creature with natural Bug and Poison-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Weedle meets its opponents head on with Poison Sting and String Shot; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Weedle has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Weedle can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Weedle is 1 feet 0 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Weedle is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Weedle is mainly brown in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Weedle is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Weedle is a Bug and Poison-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Weepinbell": {
+  "flight": [
+   "no",
+   "Weepinbell moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Weepinbell fights with Razor Leaf, Vine Whip and Acid, natural Grass and Poison-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Weepinbell wins with Razor Leaf, Vine Whip and Acid; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Weepinbell lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Weepinbell is a Grass and Poison type that fights with Razor Leaf, Vine Whip and Acid, and Fire-type attacks are outside what it learns."
+  ],
+  "ice": [
+   "no",
+   "Weepinbell is a Grass and Poison type that fights with Razor Leaf, Vine Whip and Acid, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Weepinbell is a Grass and Poison type that fights with Razor Leaf, Vine Whip and Acid, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Weepinbell is a living creature with natural Grass and Poison-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Weepinbell meets its opponents head on with Razor Leaf, Vine Whip and Acid; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Weepinbell has to cover the distance on the ground; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Weepinbell relies on Razor Leaf, Vine Whip and Acid; Synthesis reaches it only by breeding or later machines, and taught moves count only from the original games."
+  ],
+  "giants": [
+   "no",
+   "Weepinbell is 3 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Weepinbell is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Weepinbell is mainly green in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Weepinbell is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Weepinbell is a Grass and Poison-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Weezing": {
+  "magic": [
+   "no",
+   "Weezing fights with Sludge, Smog and Sludge Bomb, natural Poison-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Weezing fights with Sludge, Smog and Sludge Bomb; Psybeam reaches it only by breeding or later machines, and it reads and moves nothing by thought on its own."
+  ],
+  "aquatic": [
+   "no",
+   "Weezing lives and fights in the air and on land; it neither learns Surf nor lives in water."
+  ],
+  "ice": [
+   "no",
+   "Weezing is a Poison type that fights with Sludge, Smog and Sludge Bomb, and Ice-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Weezing is a living creature with natural Poison-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Weezing meets its opponents head on with Sludge, Smog and Sludge Bomb; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Weezing has to cover the distance on the wing; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Weezing can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Weezing is 3 feet 11 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Weezing is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Weezing is mainly purple in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Weezing is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Weezing is a Poison-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Wigglytuff": {
+  "flight": [
+   "no",
+   "Wigglytuff moves along the ground; it has no working wings and does not learn Fly."
+  ],
+  "magic": [
+   "no",
+   "Wigglytuff fights with Double Slap, Double-Edge and Play Rough, natural Normal and Fairy-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "aquatic": [
+   "no",
+   "Wigglytuff lives and fights on land; it neither learns Surf nor lives in water."
+  ],
+  "tech": [
+   "no",
+   "Wigglytuff is a living creature with natural Normal and Fairy-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Wigglytuff meets its opponents head on with Double Slap, Double-Edge and Play Rough; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "healing": [
+   "no",
+   "Wigglytuff can only sleep off its wounds with Rest, and the owner has ruled that Rest is not healing."
+  ],
+  "giants": [
+   "no",
+   "Wigglytuff is 3 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Wigglytuff is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Wigglytuff is mainly pink in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Wigglytuff is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Wigglytuff is a Normal and Fairy-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Zapdos": {
+  "magic": [
+   "no",
+   "Zapdos fights with Thunder, Drill Peck and Thunder Shock, natural Electric and Flying-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Zapdos wins with Thunder, Drill Peck and Thunder Shock; it does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Zapdos lives and fights in the air and on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Zapdos fights with Thunder, Drill Peck and Thunder Shock; Heat Wave can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "ice": [
+   "no",
+   "Zapdos is an Electric and Flying type that fights with Thunder, Drill Peck and Thunder Shock, and Ice-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Zapdos is a living creature with natural Electric and Flying-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Zapdos meets its opponents head on with Thunder, Drill Peck and Thunder Shock; turning invisible or infiltrating is not among the feats of its species."
+  ],
+  "teleport": [
+   "no",
+   "Zapdos has to cover the distance on the wing; it cannot learn Teleport."
+  ],
+  "giants": [
+   "no",
+   "Zapdos is 5 feet 3 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Zapdos has no gender in the games, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Zapdos is mainly yellow in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Zapdos is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Zapdos is an Electric and Flying-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
+ "pokemon:Zubat": {
+  "magic": [
+   "no",
+   "Zubat fights with Wing Attack, Air Cutter and Poison Fang, natural Poison and Flying-type abilities of its species; no spells, curses or enchanted items are involved."
+  ],
+  "psychic": [
+   "no",
+   "Zubat fights with Wing Attack, Air Cutter and Poison Fang; Hypnosis reaches it only by breeding or later machines, and it reads and moves nothing by thought on its own."
+  ],
+  "aquatic": [
+   "no",
+   "Zubat lives and fights in the air and on land; it neither learns Surf nor lives in water."
+  ],
+  "fire": [
+   "no",
+   "Zubat fights with Wing Attack, Air Cutter and Poison Fang; Heat Wave can be taught or bred onto it only in later games, and taught moves count only from the original ones."
+  ],
+  "ice": [
+   "no",
+   "Zubat is a Poison and Flying type that fights with Wing Attack, Air Cutter and Poison Fang, and Ice-type attacks are outside what it learns."
+  ],
+  "electric": [
+   "no",
+   "Zubat is a Poison and Flying type that fights with Wing Attack, Air Cutter and Poison Fang, and Electric-type attacks are outside what it learns."
+  ],
+  "tech": [
+   "no",
+   "Zubat is a living creature with natural Poison and Flying-type abilities; it wears no powered armor and is not a machine."
+  ],
+  "stealth": [
+   "no",
+   "Zubat lives in dark caves because sunlight burns it; it finds prey by sound and does not sneak up on it."
+  ],
+  "teleport": [
+   "no",
+   "Zubat has to cover the distance on the wing; it cannot learn Teleport."
+  ],
+  "healing": [
+   "no",
+   "Zubat relies on Wing Attack, Air Cutter and Poison Fang; Roost reaches it only by breeding or later machines, and taught moves count only from the original games."
+  ],
+  "giants": [
+   "no",
+   "Zubat is 2 feet 7 inches by its Pokédex height, below the roughly eight-foot Giant Problems line."
+  ],
+  "women": [
+   "no",
+   "Zubat is a species with both males and females, so the roster pick is not a female character."
+  ],
+  "red": [
+   "no",
+   "Zubat is mainly purple in the games and the anime; red is not the main color of its body."
+  ],
+  "kids": [
+   "no",
+   "Zubat is a Pokémon species met at every age, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Zubat is a Poison and Flying-type Pokémon, a creature with battle powers that no ordinary person has, so No Powers does not apply."
+  ]
+ },
  "starwars:Aayla Secura": {
   "flight": [
    "no",

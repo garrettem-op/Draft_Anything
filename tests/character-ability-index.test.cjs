@@ -144,8 +144,10 @@ const MUST_NOT_QUALIFY = [
   ['games:Captain Falcon', 'flight', 'the Blue Falcon is a track-bound hover racer'],
   ['mcu:Ms. Marvel', 'giants', 'MCU Kamala only enlarges her fists'],
   ['muppets:Crazy Harry', 'fire', 'uses explosives, does not command fire'],
-  ['pokemon:Clefairy', 'healing', 'no Recover/Softboiled in its Generation I learnset'],
-  ['pokemon:Slowbro', 'healing', 'owner ruling 2026-11-09: Rest is not healing'],
+  // 2026-12-24 campaign check: Clefairy (Moonlight) and Slowbro (Heal Pulse) earn healing by level-up moves of
+  // later games (scope ruling 2026-11-20). The Rest ruling stands, so Rest-only Pokémon are pinned here instead.
+  ['pokemon:Jigglypuff', 'healing', 'no healing move of its own in its learnset'],
+  ['pokemon:Snorlax', 'healing', 'owner ruling 2026-11-09: Rest is not healing'],
 ];
 test('false positives stay rejected (titles, names, roles, being hit by a power)', () => {
   for (const [id, tag, why] of MUST_NOT_QUALIFY) assert.equal(accepts(id, tag), false, id + ' ' + tag + ': ' + why);
@@ -494,7 +496,7 @@ test('Pokémon rules: Gen I Fly earns flight, Surf earns aquatic, Rest is never 
   assert.ok(fly >= 2 && surf >= 5, 'expected Fly and Surf learnset records');
   for (const id of ['pokemon:Doduo', 'pokemon:Dodrio']) assert.ok(tagsOf(id).includes('natural-flight'), id);
   assert.ok(tagsOf('pokemon:Snorlax').includes('swimmer'), 'Snorlax learns Surf');
-  assert.equal(qualifiesUnderPR44('pokemon:Slowbro', 'healing'), false);
+  assert.equal(qualifiesUnderPR44('pokemon:Snorlax', 'healing'), false);
 });
 
 

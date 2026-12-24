@@ -16734,9 +16734,473 @@ const CHARACTER_ABILITY_RECORDS_VERIFY_LOTR_1 = {
     }
   ]
 };
+/* Hourly campaign check, Pokémon (2026-12-24): sourced grants the review found missing. */
+const CHARACTER_ABILITY_RECORDS_VERIFY_POKEMON_1 = {
+  "pokemon:Bulbasaur": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "It learns Synthesis by leveling up in games such as Scarlet and Violet, which restores health.",
+      "source": "https://pokemondb.net/pokedex/bulbasaur/moves/9",
+      "continuity": "Every main series game, the anime, the films and the manga of Pokémon, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "pokemon:Ivysaur": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "It learns Synthesis by leveling up in games such as Scarlet and Violet, which restores health.",
+      "source": "https://pokemondb.net/pokedex/ivysaur/moves/9",
+      "continuity": "Every main series game, the anime, the films and the manga of Pokémon, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "pokemon:Venusaur": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "It learns Synthesis by leveling up in games such as Scarlet and Violet, which restores health.",
+      "source": "https://pokemondb.net/pokedex/venusaur/moves/9",
+      "continuity": "Every main series game, the anime, the films and the manga of Pokémon, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "pokemon:Pidgey": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "It learns Roost by leveling up in games such as Sun and Moon, which restores health.",
+      "source": "https://pokemondb.net/pokedex/pidgey/moves/7",
+      "continuity": "Every main series game, the anime, the films and the manga of Pokémon, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "pokemon:Pidgeotto": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "It learns Roost by leveling up in games such as Sun and Moon, which restores health.",
+      "source": "https://pokemondb.net/pokedex/pidgeotto/moves/7",
+      "continuity": "Every main series game, the anime, the films and the manga of Pokémon, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "pokemon:Pidgeot": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "It learns Roost by leveling up in games such as Sun and Moon, which restores health.",
+      "source": "https://pokemondb.net/pokedex/pidgeot/moves/7",
+      "continuity": "Every main series game, the anime, the films and the manga of Pokémon, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "pokemon:Spearow": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "It learns Roost by leveling up in games such as Sun and Moon, which restores health.",
+      "source": "https://pokemondb.net/pokedex/spearow/moves/7",
+      "continuity": "Every main series game, the anime, the films and the manga of Pokémon, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "pokemon:Fearow": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "It learns Roost by leveling up in games such as Sun and Moon, which restores health.",
+      "source": "https://pokemondb.net/pokedex/fearow/moves/7",
+      "continuity": "Every main series game, the anime, the films and the manga of Pokémon, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "pokemon:Arbok": [
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "It learns Fire Fang by leveling up in games such as Scarlet and Violet, a Fire-type attack.",
+      "source": "https://pokemondb.net/pokedex/arbok/moves/9",
+      "continuity": "Every main series game, the anime, the films and the manga of Pokémon, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "ice",
+      "tags": [
+        "ice-control"
+      ],
+      "kind": "ice-control",
+      "feat": "It learns Ice Fang by leveling up in games such as Scarlet and Violet, an Ice-type attack.",
+      "source": "https://pokemondb.net/pokedex/arbok/moves/9",
+      "continuity": "Every main series game, the anime, the films and the manga of Pokémon, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-control"
+      ],
+      "kind": "electric-control",
+      "feat": "It learns Thunder Fang by leveling up in games such as Scarlet and Violet, an Electric-type attack.",
+      "source": "https://pokemondb.net/pokedex/arbok/moves/9",
+      "continuity": "Every main series game, the anime, the films and the manga of Pokémon, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "It is a cobra 11 feet 6 inches long by its Pokédex height. That is well past the eight-foot line.",
+      "source": "https://pokemondb.net/pokedex/arbok",
+      "continuity": "Every main series game, the anime, the films and the manga of Pokémon, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "pokemon:Pikachu": [
+    {
+      "tag": "aquatic",
+      "tags": [
+        "swimmer"
+      ],
+      "kind": "swimmer",
+      "feat": "It surfs in the original Yellow version and learns the move Surf by machine in Sword and Shield.",
+      "source": "https://pokemondb.net/pokedex/pikachu/moves/8",
+      "continuity": "Every main series game, the anime, the films and the manga of Pokémon, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "pokemon:Clefairy": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration",
+        "heals-others"
+      ],
+      "kind": "self-regeneration",
+      "feat": "It learns Moonlight and Life Dew by leveling up in games such as Scarlet and Violet, which restores health.",
+      "source": "https://pokemondb.net/pokedex/clefairy/moves/9",
+      "continuity": "Every main series game, the anime, the films and the manga of Pokémon, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "pokemon:Clefable": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration",
+        "heals-others"
+      ],
+      "kind": "self-regeneration",
+      "feat": "It learns Moonlight and Life Dew by leveling up in games such as Scarlet and Violet, which restores health.",
+      "source": "https://pokemondb.net/pokedex/clefable/moves/9",
+      "continuity": "Every main series game, the anime, the films and the manga of Pokémon, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "pokemon:Vulpix": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "telekinesis"
+      ],
+      "kind": "telekinesis",
+      "feat": "It learns Extrasensory by leveling up in games such as Scarlet and Violet, a Psychic-type attack.",
+      "source": "https://pokemondb.net/pokedex/vulpix/moves/9",
+      "continuity": "Every main series game, the anime, the films and the manga of Pokémon, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "pokemon:Oddish": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "It learns Moonlight by leveling up in games such as Scarlet and Violet, which restores health.",
+      "source": "https://pokemondb.net/pokedex/oddish/moves/9",
+      "continuity": "Every main series game, the anime, the films and the manga of Pokémon, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "pokemon:Gloom": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "It learns Moonlight by leveling up in games such as Scarlet and Violet, which restores health.",
+      "source": "https://pokemondb.net/pokedex/gloom/moves/9",
+      "continuity": "Every main series game, the anime, the films and the manga of Pokémon, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "pokemon:Vileplume": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "It learns Moonlight by leveling up in games such as Scarlet and Violet, which restores health.",
+      "source": "https://pokemondb.net/pokedex/vileplume/moves/9",
+      "continuity": "Every main series game, the anime, the films and the manga of Pokémon, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "pokemon:Meowth": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "It pulls in its claws to sneak about at night without leaving a sound or a footprint.",
+      "source": "https://pokemondb.net/pokedex/meowth",
+      "continuity": "Every main series game, the anime, the films and the manga of Pokémon, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "pokemon:Arcanine": [
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-control"
+      ],
+      "kind": "electric-control",
+      "feat": "It learns Thunder Fang by leveling up in games such as Sun and Moon, an Electric-type attack.",
+      "source": "https://pokemondb.net/pokedex/arcanine/moves/7",
+      "continuity": "Every main series game, the anime, the films and the manga of Pokémon, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "pokemon:Slowpoke": [
+    {
+      "tag": "healing",
+      "tags": [
+        "heals-others"
+      ],
+      "kind": "heals-others",
+      "feat": "It learns Heal Pulse by leveling up in games such as Scarlet and Violet, which restores health.",
+      "source": "https://pokemondb.net/pokedex/slowpoke/moves/9",
+      "continuity": "Every main series game, the anime, the films and the manga of Pokémon, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "pokemon:Slowbro": [
+    {
+      "tag": "healing",
+      "tags": [
+        "heals-others"
+      ],
+      "kind": "heals-others",
+      "feat": "It learns Heal Pulse by leveling up in games such as Scarlet and Violet, which restores health.",
+      "source": "https://pokemondb.net/pokedex/slowbro/moves/9",
+      "continuity": "Every main series game, the anime, the films and the manga of Pokémon, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "pokemon:Exeggcute": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "It learns Synthesis by leveling up in games such as Scarlet and Violet, which restores health.",
+      "source": "https://pokemondb.net/pokedex/exeggcute/moves/9",
+      "continuity": "Every main series game, the anime, the films and the manga of Pokémon, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "pokemon:Exeggutor": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "It learns Synthesis by leveling up in games such as Scarlet and Violet, which restores health.",
+      "source": "https://pokemondb.net/pokedex/exeggutor/moves/9",
+      "continuity": "Every main series game, the anime, the films and the manga of Pokémon, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "pokemon:Hitmonlee": [
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "It learns Blaze Kick by leveling up in games such as Scarlet and Violet, a Fire-type attack.",
+      "source": "https://pokemondb.net/pokedex/hitmonlee/moves/9",
+      "continuity": "Every main series game, the anime, the films and the manga of Pokémon, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "pokemon:Lapras": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration",
+        "heals-others"
+      ],
+      "kind": "self-regeneration",
+      "feat": "It learns Life Dew by leveling up in games such as Scarlet and Violet, which restores health.",
+      "source": "https://pokemondb.net/pokedex/lapras/moves/9",
+      "continuity": "Every main series game, the anime, the films and the manga of Pokémon, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "It is 8 feet 2 inches tall by its Pokédex height and carries people across the sea on its back.",
+      "source": "https://pokemondb.net/pokedex/lapras",
+      "continuity": "Every main series game, the anime, the films and the manga of Pokémon, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "pokemon:Ditto": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "It copies the shape of anything it sees and turns itself into a stone while it sleeps so that attackers pass it by.",
+      "source": "https://pokemondb.net/pokedex/ditto",
+      "continuity": "Every main series game, the anime, the films and the manga of Pokémon, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "pokemon:Aerodactyl": [
+    {
+      "tag": "ice",
+      "tags": [
+        "ice-control"
+      ],
+      "kind": "ice-control",
+      "feat": "It learns Ice Fang by leveling up in games such as Sun and Moon, an Ice-type attack.",
+      "source": "https://pokemondb.net/pokedex/aerodactyl/moves/7",
+      "continuity": "Every main series game, the anime, the films and the manga of Pokémon, counted the same",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-control"
+      ],
+      "kind": "electric-control",
+      "feat": "It learns Thunder Fang by leveling up in games such as Sun and Moon, an Electric-type attack.",
+      "source": "https://pokemondb.net/pokedex/aerodactyl/moves/7",
+      "continuity": "Every main series game, the anime, the films and the manga of Pokémon, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "pokemon:Articuno": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "It learns Roost by leveling up in games such as Scarlet and Violet, which restores health.",
+      "source": "https://pokemondb.net/pokedex/articuno/moves/9",
+      "continuity": "Every main series game, the anime, the films and the manga of Pokémon, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "pokemon:Zapdos": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "It learns Roost by leveling up in games such as Scarlet and Violet, which restores health.",
+      "source": "https://pokemondb.net/pokedex/zapdos/moves/9",
+      "continuity": "Every main series game, the anime, the films and the manga of Pokémon, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "pokemon:Moltres": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "It learns Roost by leveling up in games such as Scarlet and Violet, which restores health.",
+      "source": "https://pokemondb.net/pokedex/moltres/moves/9",
+      "continuity": "Every main series game, the anime, the films and the manga of Pokémon, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "pokemon:Dragonair": [
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "It is a dragon 13 feet 1 inch long by its Pokédex height. That is well past the eight-foot line.",
+      "source": "https://pokemondb.net/pokedex/dragonair",
+      "continuity": "Every main series game, the anime, the films and the manga of Pokémon, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "pokemon:Dragonite": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "It learns Roost by leveling up in games such as Scarlet and Violet, which restores health.",
+      "source": "https://pokemondb.net/pokedex/dragonite/moves/9",
+      "continuity": "Every main series game, the anime, the films and the manga of Pokémon, counted the same",
+      "audit": "2026-12-24-verify"
+    }
+  ]
+};
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS, CHARACTER_ABILITY_RECORDS_EDITING_HUB, CHARACTER_ABILITY_RECORDS_VERIFY_DC_1, CHARACTER_ABILITY_RECORDS_VERIFY_DC_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_1, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_4, CHARACTER_ABILITY_RECORDS_VERIFY_FLASH_THOR, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_1, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_2, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_1, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_2, CHARACTER_ABILITY_RECORDS_VERIFY_HARRYPOTTER_1, CHARACTER_ABILITY_RECORDS_VERIFY_LOTR_1]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS, CHARACTER_ABILITY_RECORDS_EDITING_HUB, CHARACTER_ABILITY_RECORDS_VERIFY_DC_1, CHARACTER_ABILITY_RECORDS_VERIFY_DC_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_1, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_4, CHARACTER_ABILITY_RECORDS_VERIFY_FLASH_THOR, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_1, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_2, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_1, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_2, CHARACTER_ABILITY_RECORDS_VERIFY_HARRYPOTTER_1, CHARACTER_ABILITY_RECORDS_VERIFY_LOTR_1, CHARACTER_ABILITY_RECORDS_VERIFY_POKEMON_1]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -16797,7 +17261,6 @@ const CHARACTER_ABILITY_RESEARCH_QUEUE = Object.freeze([
   {id:"muppets:The Count", tag:"magic", note:"Vampire traits, but no spellcasting or bat-transformation sourced. Lean no for magic (see the psychic proposal below).", source:"https://muppet.fandom.com/wiki/Count_von_Count"},
   {id:"pokemon:Zubat", tag:"stealth", note:"Cave-dwelling/nocturnal is not stealth; no positive evidence found.", source:"https://pokemondb.net/pokedex/zubat"},
   {id:"pokemon:Gengar", tag:"magic", note:"Curse-casting may count as supernatural sorcery; designer ruling (parallel to Ninetales curse).", source:"https://pokemondb.net/pokedex/gengar"},
-  {id:"pokemon:Slowpoke", tag:"healing", note:"Passive tail regrowth; designer to decide if this is enough for self-regeneration.", source:"https://pokemondb.net/pokedex/slowpoke"},
   {id:"games:Captain Falcon", tag:"fire", note:"Flames are a Smash attack effect, not a fire-control power; F-Zero canon shows no fire powers. Owner decision needed.", source:"https://www.ssbwiki.com/Captain_Falcon_(SSBU)"},
   {id:"games:Dr. Wily", tag:"flight", note:"The page calls it a teleporting escape pod but does not say it flies or hovers.", source:"https://megaman.fandom.com/wiki/Wily_Capsule"},
   {id:"games:Heihachi Mishima", tag:"electric", note:"Tekken 'electric' moves are named techniques with spark effects; no confirmed lightning-control feat found.", source:"https://tekken.fandom.com/wiki/Heihachi_Mishima"},
@@ -17583,9 +18046,9 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Spawn": ["flight", "powered-flight", "magic", "innate-magic", "psychic", "mind-control", "fire", "fire-control", "stealth", "invisibility", "teleport", "self-teleport", "healing", "self-regeneration"],
   }),
   pokemon: Object.freeze({
-    "Bulbasaur": [],
-    "Ivysaur": [],
-    "Venusaur": [],
+    "Bulbasaur": ["healing", "self-regeneration"],
+    "Ivysaur": ["healing", "self-regeneration"],
+    "Venusaur": ["healing", "self-regeneration"],
     "Charmander": ["fire", "fire-control"],
     "Charmeleon": ["fire", "fire-control"],
     "Charizard": ["flight", "natural-flight", "fire", "fire-control"],
@@ -17598,16 +18061,16 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Weedle": [],
     "Kakuna": [],
     "Beedrill": ["flight", "natural-flight"],
-    "Pidgey": ["flight", "natural-flight"],
-    "Pidgeotto": ["flight", "natural-flight"],
-    "Pidgeot": ["flight", "natural-flight"],
+    "Pidgey": ["flight", "natural-flight", "healing", "self-regeneration"],
+    "Pidgeotto": ["flight", "natural-flight", "healing", "self-regeneration"],
+    "Pidgeot": ["flight", "natural-flight", "healing", "self-regeneration"],
     "Rattata": ["ice", "ice-control", "electric", "electric-control"],
     "Raticate": ["ice", "ice-control", "electric", "electric-control"],
-    "Spearow": ["flight", "natural-flight"],
-    "Fearow": ["flight", "natural-flight"],
+    "Spearow": ["flight", "natural-flight", "healing", "self-regeneration"],
+    "Fearow": ["flight", "natural-flight", "healing", "self-regeneration"],
     "Ekans": ["stealth", "infiltration"],
-    "Arbok": [],
-    "Pikachu": ["electric", "electric-control"],
+    "Arbok": ["fire", "fire-control", "ice", "ice-control", "electric", "electric-control", "giants", "giant-sized"],
+    "Pikachu": ["aquatic", "swimmer", "electric", "electric-control"],
     "Raichu": ["electric", "electric-control"],
     "Sandshrew": [],
     "Sandslash": [],
@@ -17617,31 +18080,31 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Nidoran♂": ["ice", "ice-control", "electric", "electric-control"],
     "Nidorino": ["ice", "ice-control", "electric", "electric-control"],
     "Nidoking": ["aquatic", "swimmer", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control"],
-    "Clefairy": ["psychic", "telekinesis", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control", "teleport", "self-teleport"],
-    "Clefable": ["psychic", "telekinesis", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control", "teleport", "self-teleport"],
-    "Vulpix": ["fire", "fire-control"],
+    "Clefairy": ["psychic", "telekinesis", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control", "teleport", "self-teleport", "healing", "self-regeneration", "heals-others"],
+    "Clefable": ["psychic", "telekinesis", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control", "teleport", "self-teleport", "healing", "self-regeneration", "heals-others"],
+    "Vulpix": ["psychic", "telekinesis", "fire", "fire-control"],
     "Ninetales": ["magic", "spellcaster", "psychic", "mind-control", "fire", "fire-control"],
     "Jigglypuff": ["psychic", "telekinesis", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control", "teleport", "self-teleport"],
     "Wigglytuff": ["psychic", "telekinesis", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control", "teleport", "self-teleport"],
     "Zubat": ["flight", "natural-flight"],
     "Golbat": ["flight", "natural-flight"],
-    "Oddish": [],
-    "Gloom": [],
-    "Vileplume": [],
+    "Oddish": ["healing", "self-regeneration"],
+    "Gloom": ["healing", "self-regeneration"],
+    "Vileplume": ["healing", "self-regeneration"],
     "Paras": [],
     "Parasect": [],
     "Venonat": ["psychic", "telekinesis"],
     "Venomoth": ["flight", "natural-flight", "psychic", "telekinesis", "teleport", "self-teleport"],
     "Diglett": [],
     "Dugtrio": [],
-    "Meowth": ["electric", "electric-control"],
+    "Meowth": ["electric", "electric-control", "stealth", "infiltration"],
     "Persian": ["electric", "electric-control"],
     "Psyduck": ["psychic", "telekinesis", "aquatic", "swimmer", "ice", "ice-control"],
     "Golduck": ["psychic", "telekinesis", "aquatic", "swimmer", "ice", "ice-control"],
     "Mankey": ["electric", "electric-control"],
     "Primeape": ["electric", "electric-control"],
     "Growlithe": ["fire", "fire-control"],
-    "Arcanine": ["fire", "fire-control", "teleport", "self-teleport"],
+    "Arcanine": ["fire", "fire-control", "electric", "electric-control", "teleport", "self-teleport"],
     "Poliwag": ["psychic", "telekinesis", "mind-control", "aquatic", "swimmer", "ice", "ice-control"],
     "Poliwhirl": ["psychic", "telekinesis", "mind-control", "aquatic", "swimmer", "ice", "ice-control"],
     "Poliwrath": ["psychic", "telekinesis", "mind-control", "aquatic", "swimmer", "ice", "ice-control"],
@@ -17661,8 +18124,8 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Golem": ["fire", "fire-control"],
     "Ponyta": ["fire", "fire-control"],
     "Rapidash": ["fire", "fire-control"],
-    "Slowpoke": ["psychic", "telekinesis", "aquatic", "swimmer", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control", "teleport", "self-teleport"],
-    "Slowbro": ["psychic", "telekinesis", "aquatic", "swimmer", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control", "teleport", "self-teleport"],
+    "Slowpoke": ["psychic", "telekinesis", "aquatic", "swimmer", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control", "teleport", "self-teleport", "healing", "heals-others"],
+    "Slowbro": ["psychic", "telekinesis", "aquatic", "swimmer", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control", "teleport", "self-teleport", "healing", "heals-others"],
     "Magnemite": ["flight", "natural-flight", "electric", "electric-control", "teleport", "self-teleport"],
     "Magneton": ["flight", "natural-flight", "electric", "electric-control", "teleport", "self-teleport"],
     "Farfetch'd": ["flight", "natural-flight"],
@@ -17684,11 +18147,11 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Kingler": ["aquatic", "swimmer", "ice", "ice-control"],
     "Voltorb": ["electric", "electric-control", "teleport", "self-teleport"],
     "Electrode": ["electric", "electric-control", "teleport", "self-teleport"],
-    "Exeggcute": ["psychic", "telepathy", "telekinesis", "teleport", "self-teleport"],
-    "Exeggutor": ["psychic", "telekinesis", "teleport", "self-teleport"],
+    "Exeggcute": ["psychic", "telepathy", "telekinesis", "teleport", "self-teleport", "healing", "self-regeneration"],
+    "Exeggutor": ["psychic", "telekinesis", "teleport", "self-teleport", "healing", "self-regeneration"],
     "Cubone": ["fire", "fire-control", "ice", "ice-control"],
     "Marowak": ["fire", "fire-control", "ice", "ice-control"],
-    "Hitmonlee": [],
+    "Hitmonlee": ["fire", "fire-control"],
     "Hitmonchan": ["fire", "fire-control", "ice", "ice-control", "electric", "electric-control"],
     "Lickitung": ["aquatic", "swimmer", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control"],
     "Koffing": ["flight", "natural-flight", "fire", "fire-control", "electric", "electric-control"],
@@ -17713,8 +18176,8 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Tauros": ["fire", "fire-control", "ice", "ice-control", "electric", "electric-control"],
     "Magikarp": ["aquatic", "swimmer"],
     "Gyarados": ["aquatic", "swimmer", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control", "giants", "giant-sized"],
-    "Lapras": ["psychic", "telepathy", "aquatic", "swimmer", "ice", "ice-control", "electric", "electric-control"],
-    "Ditto": [],
+    "Lapras": ["psychic", "telepathy", "aquatic", "swimmer", "ice", "ice-control", "electric", "electric-control", "healing", "self-regeneration", "heals-others", "giants", "giant-sized"],
+    "Ditto": ["stealth", "infiltration"],
     "Eevee": [],
     "Vaporeon": ["aquatic", "swimmer", "ice", "ice-control", "stealth", "invisibility"],
     "Jolteon": ["electric", "electric-control"],
@@ -17724,14 +18187,14 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Omastar": ["aquatic", "swimmer", "ice", "ice-control"],
     "Kabuto": ["aquatic", "swimmer", "ice", "ice-control"],
     "Kabutops": ["aquatic", "swimmer", "ice", "ice-control"],
-    "Aerodactyl": ["flight", "natural-flight", "fire", "fire-control"],
+    "Aerodactyl": ["flight", "natural-flight", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control"],
     "Snorlax": ["psychic", "telekinesis", "aquatic", "swimmer", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control"],
-    "Articuno": ["flight", "natural-flight", "ice", "ice-control"],
-    "Zapdos": ["flight", "natural-flight", "electric", "electric-control"],
-    "Moltres": ["flight", "natural-flight", "fire", "fire-control"],
+    "Articuno": ["flight", "natural-flight", "ice", "ice-control", "healing", "self-regeneration"],
+    "Zapdos": ["flight", "natural-flight", "electric", "electric-control", "healing", "self-regeneration"],
+    "Moltres": ["flight", "natural-flight", "fire", "fire-control", "healing", "self-regeneration"],
     "Dratini": ["aquatic", "swimmer", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control"],
-    "Dragonair": ["flight", "natural-flight", "aquatic", "swimmer", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control"],
-    "Dragonite": ["flight", "natural-flight", "aquatic", "swimmer", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control"],
+    "Dragonair": ["flight", "natural-flight", "aquatic", "swimmer", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control", "giants", "giant-sized"],
+    "Dragonite": ["flight", "natural-flight", "aquatic", "swimmer", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control", "healing", "self-regeneration"],
     "Mewtwo": ["flight", "natural-flight", "psychic", "telepathy", "telekinesis", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control", "teleport", "self-teleport", "healing", "self-regeneration"],
     "Mew": ["flight", "natural-flight", "psychic", "telekinesis", "aquatic", "swimmer", "fire", "fire-control", "ice", "ice-control", "electric", "electric-control", "stealth", "invisibility", "teleport", "self-teleport", "healing", "self-regeneration", "heals-others"],
   }),

@@ -213,7 +213,8 @@
         e.X = get(1 - e.side, e.fighter);
       } else {
         e.X = get(e.side, e.fighter || e.attacker);
-        if (e.X && typeof e.hp === 'number' && !ENTRY.has(e.type)) e.X.hp.push([e.ti, e.hp]);
+        // A close-up also waits for a heal (or any other health change) to land, so no bar moves during the exchange.
+        if (e.X && typeof e.hp === 'number' && !ENTRY.has(e.type)) { e.X.hp.push([e.ti, e.hp]); busy = Math.max(busy, e.ti); }
         if (e.X && (e.type === 'last-stand' || e.type === 'reinforce')) e.X.enterT = e.t;
         // The Reinforcement fights from the slot of the hero it replaces.
         if (e.X && e.type === 'reinforce' && SLOTS[e.position]) { e.X.slot = e.position; const h = slotPos(e.position, e.side); e.X.rear = e.X.home; e.X.home = { x: h.x + (e.side ? -1 : 1) * 30, y: h.y + 20 }; e.F = get(e.side, e.replaces); }

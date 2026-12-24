@@ -1,20 +1,20 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "3f4a9d0d1d1fccfd3f09080ac8f50b34e7da4020cf8671b7c9ad830c602f577c",
- "grants": 2439,
+ "indexDigest": "bb5ef56ec77b472c512204cdce3a1eff835d93fa526333c436f0e7db701caec4",
+ "grants": 2475,
  "totals": {
   "owner-ruling": 38,
   "corroborated": 11,
-  "credible": 1418,
-  "needs-review": 717,
+  "credible": 1419,
+  "needs-review": 752,
   "investigate": 0,
   "unsourced": 255
  },
  "checkedBy": {
   "owner": 38,
   "review": 449,
-  "automated": 1697,
+  "automated": 1733,
   "none": 255
  },
  "byPool": {
@@ -61,8 +61,8 @@
   "pokemon": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 224,
-   "needs-review": 3,
+   "credible": 225,
+   "needs-review": 38,
    "investigate": 0,
    "unsourced": 98
   },
@@ -144,14 +144,14 @@
    "owner-ruling": 0,
    "corroborated": 0,
    "credible": 130,
-   "needs-review": 67,
+   "needs-review": 68,
    "investigate": 0,
    "unsourced": 21
   },
   "aquatic": {
    "owner-ruling": 1,
    "corroborated": 4,
-   "credible": 36,
+   "credible": 37,
    "needs-review": 32,
    "investigate": 0,
    "unsourced": 38
@@ -160,7 +160,7 @@
    "owner-ruling": 1,
    "corroborated": 3,
    "credible": 110,
-   "needs-review": 28,
+   "needs-review": 30,
    "investigate": 0,
    "unsourced": 15
   },
@@ -168,7 +168,7 @@
    "owner-ruling": 1,
    "corroborated": 0,
    "credible": 81,
-   "needs-review": 16,
+   "needs-review": 18,
    "investigate": 0,
    "unsourced": 9
   },
@@ -176,7 +176,7 @@
    "owner-ruling": 2,
    "corroborated": 0,
    "credible": 96,
-   "needs-review": 44,
+   "needs-review": 47,
    "investigate": 0,
    "unsourced": 17
   },
@@ -192,7 +192,7 @@
    "owner-ruling": 8,
    "corroborated": 0,
    "credible": 145,
-   "needs-review": 91,
+   "needs-review": 93,
    "investigate": 0,
    "unsourced": 4
   },
@@ -208,7 +208,7 @@
    "owner-ruling": 1,
    "corroborated": 0,
    "credible": 103,
-   "needs-review": 100,
+   "needs-review": 122,
    "investigate": 0,
    "unsourced": 12
   },
@@ -216,7 +216,7 @@
    "owner-ruling": 6,
    "corroborated": 2,
    "credible": 68,
-   "needs-review": 25,
+   "needs-review": 28,
    "investigate": 0,
    "unsourced": 7
   }
@@ -239,11 +239,11 @@
   "community\tvimeo.com": 1,
   "community\tsilmarillionwritersguild.org": 2,
   "official\tin.portal-pokemon.com": 3,
+  "game-data\tpokemondb.net": 263,
   "official\tprimagames.com": 2,
   "community\ten.uesp.net": 4,
   "dialogue\timsdb.com": 1,
   "dialogue\tsellingyourscreenplay.com": 2,
-  "game-data\tpokemondb.net": 227,
   "community\tzeldawiki.wiki": 12,
   "official\td23.com": 8,
   "official\tpixar.com": 1,
@@ -16874,6 +16874,48 @@
    "source": "https://www.cbr.com/spawn-overpowered-90s-icon/"
   },
   {
+   "id": "pokemon:Bulbasaur",
+   "pool": "pokemon",
+   "character": "Bulbasaur",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/bulbasaur/moves/9"
+  },
+  {
+   "id": "pokemon:Ivysaur",
+   "pool": "pokemon",
+   "character": "Ivysaur",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/ivysaur/moves/9"
+  },
+  {
+   "id": "pokemon:Venusaur",
+   "pool": "pokemon",
+   "character": "Venusaur",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/venusaur/moves/9"
+  },
+  {
    "id": "pokemon:Charmander",
    "pool": "pokemon",
    "character": "Charmander",
@@ -17069,6 +17111,20 @@
    "basis": "Curated aerial record: flies or hovers"
   },
   {
+   "id": "pokemon:Pidgey",
+   "pool": "pokemon",
+   "character": "Pidgey",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/pidgey/moves/7"
+  },
+  {
    "id": "pokemon:Pidgeotto",
    "pool": "pokemon",
    "character": "Pidgeotto",
@@ -17082,6 +17138,20 @@
    "basis": "Curated aerial record: flies or hovers"
   },
   {
+   "id": "pokemon:Pidgeotto",
+   "pool": "pokemon",
+   "character": "Pidgeotto",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/pidgeotto/moves/7"
+  },
+  {
    "id": "pokemon:Pidgeot",
    "pool": "pokemon",
    "character": "Pidgeot",
@@ -17093,6 +17163,20 @@
    "sourceTypes": [],
    "source": null,
    "basis": "Curated aerial record: flies or hovers"
+  },
+  {
+   "id": "pokemon:Pidgeot",
+   "pool": "pokemon",
+   "character": "Pidgeot",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/pidgeot/moves/7"
   },
   {
    "id": "pokemon:Rattata",
@@ -17160,6 +17244,20 @@
    "basis": "Curated aerial record: flies or hovers"
   },
   {
+   "id": "pokemon:Spearow",
+   "pool": "pokemon",
+   "character": "Spearow",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/spearow/moves/7"
+  },
+  {
    "id": "pokemon:Fearow",
    "pool": "pokemon",
    "character": "Fearow",
@@ -17173,6 +17271,20 @@
    "basis": "Long-beaked aerial striker"
   },
   {
+   "id": "pokemon:Fearow",
+   "pool": "pokemon",
+   "character": "Fearow",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/fearow/moves/7"
+  },
+  {
    "id": "pokemon:Ekans",
    "pool": "pokemon",
    "character": "Ekans",
@@ -17184,6 +17296,75 @@
     "game-data"
    ],
    "source": "https://pokemondb.net/pokedex/ekans"
+  },
+  {
+   "id": "pokemon:Arbok",
+   "pool": "pokemon",
+   "character": "Arbok",
+   "tag": "fire",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/arbok/moves/9"
+  },
+  {
+   "id": "pokemon:Arbok",
+   "pool": "pokemon",
+   "character": "Arbok",
+   "tag": "ice",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/arbok/moves/9"
+  },
+  {
+   "id": "pokemon:Arbok",
+   "pool": "pokemon",
+   "character": "Arbok",
+   "tag": "electric",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/arbok/moves/9"
+  },
+  {
+   "id": "pokemon:Arbok",
+   "pool": "pokemon",
+   "character": "Arbok",
+   "tag": "giants",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/arbok"
+  },
+  {
+   "id": "pokemon:Pikachu",
+   "pool": "pokemon",
+   "character": "Pikachu",
+   "tag": "aquatic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/pikachu/moves/8"
   },
   {
    "id": "pokemon:Pikachu",
@@ -17485,6 +17666,20 @@
    "source": "https://pokemondb.net/pokedex/clefairy/moves/1"
   },
   {
+   "id": "pokemon:Clefairy",
+   "pool": "pokemon",
+   "character": "Clefairy",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/clefairy/moves/9"
+  },
+  {
    "id": "pokemon:Clefable",
    "pool": "pokemon",
    "character": "Clefable",
@@ -17548,6 +17743,34 @@
     "game-data"
    ],
    "source": "https://pokemondb.net/pokedex/clefable/moves/1"
+  },
+  {
+   "id": "pokemon:Clefable",
+   "pool": "pokemon",
+   "character": "Clefable",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/clefable/moves/9"
+  },
+  {
+   "id": "pokemon:Vulpix",
+   "pool": "pokemon",
+   "character": "Vulpix",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/vulpix/moves/9"
   },
   {
    "id": "pokemon:Vulpix",
@@ -17758,6 +17981,48 @@
    "basis": "Curated aerial record: flies or hovers"
   },
   {
+   "id": "pokemon:Oddish",
+   "pool": "pokemon",
+   "character": "Oddish",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/oddish/moves/9"
+  },
+  {
+   "id": "pokemon:Gloom",
+   "pool": "pokemon",
+   "character": "Gloom",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/gloom/moves/9"
+  },
+  {
+   "id": "pokemon:Vileplume",
+   "pool": "pokemon",
+   "character": "Vileplume",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/vileplume/moves/9"
+  },
+  {
    "id": "pokemon:Venonat",
    "pool": "pokemon",
    "character": "Venonat",
@@ -17821,6 +18086,20 @@
     "game-data"
    ],
    "source": "https://pokemondb.net/pokedex/meowth/moves/1"
+  },
+  {
+   "id": "pokemon:Meowth",
+   "pool": "pokemon",
+   "character": "Meowth",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/meowth"
   },
   {
    "id": "pokemon:Persian",
@@ -17964,6 +18243,20 @@
    "sourceTypes": [],
    "source": null,
    "basis": "Generation I Fire Types typing"
+  },
+  {
+   "id": "pokemon:Arcanine",
+   "pool": "pokemon",
+   "character": "Arcanine",
+   "tag": "electric",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/arcanine/moves/7"
   },
   {
    "id": "pokemon:Arcanine",
@@ -18473,6 +18766,20 @@
    "source": "https://pokemondb.net/pokedex/slowpoke/moves/1"
   },
   {
+   "id": "pokemon:Slowpoke",
+   "pool": "pokemon",
+   "character": "Slowpoke",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/slowpoke/moves/9"
+  },
+  {
    "id": "pokemon:Slowbro",
    "pool": "pokemon",
    "character": "Slowbro",
@@ -18549,6 +18856,20 @@
     "game-data"
    ],
    "source": "https://pokemondb.net/pokedex/slowbro/moves/1"
+  },
+  {
+   "id": "pokemon:Slowbro",
+   "pool": "pokemon",
+   "character": "Slowbro",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/slowbro/moves/9"
   },
   {
    "id": "pokemon:Magnemite",
@@ -19240,6 +19561,20 @@
    "source": "https://pokemondb.net/pokedex/exeggcute/moves/1"
   },
   {
+   "id": "pokemon:Exeggcute",
+   "pool": "pokemon",
+   "character": "Exeggcute",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/exeggcute/moves/9"
+  },
+  {
    "id": "pokemon:Exeggutor",
    "pool": "pokemon",
    "character": "Exeggutor",
@@ -19266,6 +19601,20 @@
    "source": "https://pokemondb.net/pokedex/exeggutor/moves/1"
   },
   {
+   "id": "pokemon:Exeggutor",
+   "pool": "pokemon",
+   "character": "Exeggutor",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/exeggutor/moves/9"
+  },
+  {
    "id": "pokemon:Cubone",
    "pool": "pokemon",
    "character": "Cubone",
@@ -19316,6 +19665,20 @@
     "game-data"
    ],
    "source": "https://pokemondb.net/pokedex/marowak/moves/1"
+  },
+  {
+   "id": "pokemon:Hitmonlee",
+   "pool": "pokemon",
+   "character": "Hitmonlee",
+   "tag": "fire",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/hitmonlee/moves/9"
   },
   {
    "id": "pokemon:Hitmonchan",
@@ -20293,6 +20656,48 @@
    "source": "https://pokemondb.net/pokedex/lapras/moves/1"
   },
   {
+   "id": "pokemon:Lapras",
+   "pool": "pokemon",
+   "character": "Lapras",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/lapras/moves/9"
+  },
+  {
+   "id": "pokemon:Lapras",
+   "pool": "pokemon",
+   "character": "Lapras",
+   "tag": "giants",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/lapras"
+  },
+  {
+   "id": "pokemon:Ditto",
+   "pool": "pokemon",
+   "character": "Ditto",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/ditto"
+  },
+  {
    "id": "pokemon:Vaporeon",
    "pool": "pokemon",
    "character": "Vaporeon",
@@ -20566,6 +20971,34 @@
    "source": "https://pokemondb.net/pokedex/aerodactyl/moves/1"
   },
   {
+   "id": "pokemon:Aerodactyl",
+   "pool": "pokemon",
+   "character": "Aerodactyl",
+   "tag": "ice",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/aerodactyl/moves/7"
+  },
+  {
+   "id": "pokemon:Aerodactyl",
+   "pool": "pokemon",
+   "character": "Aerodactyl",
+   "tag": "electric",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/aerodactyl/moves/7"
+  },
+  {
    "id": "pokemon:Snorlax",
    "pool": "pokemon",
    "character": "Snorlax",
@@ -20658,6 +21091,20 @@
    "basis": "Legendary Ice/Flying-type; learns Ice Beam and Blizzard"
   },
   {
+   "id": "pokemon:Articuno",
+   "pool": "pokemon",
+   "character": "Articuno",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/articuno/moves/9"
+  },
+  {
    "id": "pokemon:Zapdos",
    "pool": "pokemon",
    "character": "Zapdos",
@@ -20685,6 +21132,20 @@
    "basis": "Legendary Electric/Flying-type; learns Thunder"
   },
   {
+   "id": "pokemon:Zapdos",
+   "pool": "pokemon",
+   "character": "Zapdos",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/zapdos/moves/9"
+  },
+  {
    "id": "pokemon:Moltres",
    "pool": "pokemon",
    "character": "Moltres",
@@ -20710,6 +21171,20 @@
    "sourceTypes": [],
    "source": null,
    "basis": "Legendary Fire/Flying-type; learns Fire Spin and Flamethrower"
+  },
+  {
+   "id": "pokemon:Moltres",
+   "pool": "pokemon",
+   "character": "Moltres",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/moltres/moves/9"
   },
   {
    "id": "pokemon:Dratini",
@@ -20829,6 +21304,20 @@
    "source": "https://pokemondb.net/pokedex/dragonair/moves/1"
   },
   {
+   "id": "pokemon:Dragonair",
+   "pool": "pokemon",
+   "character": "Dragonair",
+   "tag": "giants",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/dragonair"
+  },
+  {
    "id": "pokemon:Dragonite",
    "pool": "pokemon",
    "character": "Dragonite",
@@ -20892,6 +21381,20 @@
     "game-data"
    ],
    "source": "https://pokemondb.net/pokedex/dragonite/moves/1"
+  },
+  {
+   "id": "pokemon:Dragonite",
+   "pool": "pokemon",
+   "character": "Dragonite",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "game-data"
+   ],
+   "source": "https://pokemondb.net/pokedex/dragonite/moves/9"
   },
   {
    "id": "pokemon:Mewtwo",

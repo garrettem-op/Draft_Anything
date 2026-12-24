@@ -14,7 +14,7 @@ and need no record.
 | --- | ---: |
 | Catalog forms | 327 |
 | Forms with at least one reviewed decision | 327 |
-| Reviewed form decisions | 3536 |
+| Reviewed form decisions | 4073 |
 | Forms with no reviewed decision (follow-up) | 0 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -299,46 +299,46 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | mcu:Wolverine → Weapon X Wolverine | healing | flight, magic, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, giants, red, kids, mortal |
 | mcu:Wonder Man → Pure Ionic Wonder Man | flight, healing | red, kids, mortal, tech |
 | mcu:Wonder Man → Zombie Wonder Man | — | red, kids, mortal, flight, tech, healing |
-| pokemon:Aerodactyl → Mega Aerodactyl | flight | — |
-| pokemon:Alakazam → Mega Alakazam | psychic | — |
-| pokemon:Beedrill → Mega Beedrill | flight | — |
-| pokemon:Blastoise → Gigantamax Blastoise | giants | — |
-| pokemon:Blastoise → Mega Blastoise | aquatic | giants |
-| pokemon:Butterfree → Gigantamax Butterfree | giants, flight | — |
-| pokemon:Charizard → Gigantamax Charizard | fire, flight, giants | — |
-| pokemon:Charizard → Mega Charizard X | fire, flight | — |
-| pokemon:Charizard → Mega Charizard Y | fire, flight | — |
-| pokemon:Eevee → Gigantamax Eevee | giants | — |
-| pokemon:Exeggutor → Alolan Exeggutor | giants | — |
-| pokemon:Farfetch'd → Galarian Farfetch'd | flight | red |
-| pokemon:Gengar → Gigantamax Gengar | giants | — |
-| pokemon:Gengar → Mega Gengar | teleport | giants |
-| pokemon:Gyarados → Mega Gyarados | aquatic, giants | — |
-| pokemon:Kangaskhan → Mega Kangaskhan | fire | giants |
-| pokemon:Kingler → Gigantamax Kingler | giants, aquatic | — |
-| pokemon:Lapras → Gigantamax Lapras | giants, aquatic | — |
-| pokemon:Machamp → Gigantamax Machamp | giants | — |
-| pokemon:Marowak → Alolan Marowak | fire | — |
-| pokemon:Meowth → Alolan Meowth | — | giants, flight |
-| pokemon:Meowth → Galarian Meowth | — | giants, flight |
-| pokemon:Meowth → Gigantamax Meowth | giants | — |
-| pokemon:Mewtwo → Mega Mewtwo X | psychic | — |
-| pokemon:Mewtwo → Mega Mewtwo Y | psychic | — |
-| pokemon:Muk → Alolan Muk | — | giants, flight |
-| pokemon:Ninetales → Alolan Ninetales | ice | fire |
-| pokemon:Pidgeot → Mega Pidgeot | flight | — |
-| pokemon:Pikachu → Gigantamax Pikachu | giants, electric | — |
-| pokemon:Pikachu → Partner Pikachu | electric, aquatic, flight | giants |
-| pokemon:Pinsir → Mega Pinsir | flight | — |
-| pokemon:Raichu → Alolan Raichu | electric, psychic | — |
-| pokemon:Sandshrew → Alolan Sandshrew | ice | — |
-| pokemon:Sandslash → Alolan Sandslash | ice | — |
-| pokemon:Slowbro → Galarian Slowbro | psychic | — |
-| pokemon:Slowbro → Mega Slowbro | psychic | — |
-| pokemon:Snorlax → Gigantamax Snorlax | giants | — |
-| pokemon:Venusaur → Gigantamax Venusaur | giants | — |
-| pokemon:Venusaur → Mega Venusaur | — | giants, flight |
-| pokemon:Vulpix → Alolan Vulpix | ice | fire |
+| pokemon:Aerodactyl → Mega Aerodactyl | flight, fire, ice, electric | magic, psychic, aquatic, tech, stealth, teleport, healing, giants, red, kids, mortal |
+| pokemon:Alakazam → Mega Alakazam | psychic, electric, teleport, healing | flight, magic, aquatic, fire, ice, tech, stealth, giants, red, kids, mortal |
+| pokemon:Beedrill → Mega Beedrill | flight | magic, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, healing, giants, red, kids, mortal |
+| pokemon:Blastoise → Gigantamax Blastoise | giants, aquatic, ice | flight, magic, psychic, fire, electric, tech, stealth, teleport, healing, red, kids, mortal |
+| pokemon:Blastoise → Mega Blastoise | aquatic, ice | giants, flight, magic, psychic, fire, electric, tech, stealth, teleport, healing, red, kids, mortal |
+| pokemon:Butterfree → Gigantamax Butterfree | giants, flight, psychic, teleport | magic, aquatic, fire, ice, electric, tech, stealth, healing, red, kids, mortal |
+| pokemon:Charizard → Gigantamax Charizard | fire, flight, giants | magic, psychic, aquatic, ice, electric, tech, stealth, teleport, healing, red, kids, mortal |
+| pokemon:Charizard → Mega Charizard X | fire, flight | magic, psychic, aquatic, ice, electric, tech, stealth, teleport, healing, giants, red, kids, mortal |
+| pokemon:Charizard → Mega Charizard Y | fire, flight | magic, psychic, aquatic, ice, electric, tech, stealth, teleport, healing, giants, red, kids, mortal |
+| pokemon:Eevee → Gigantamax Eevee | giants | flight, magic, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, healing, red, kids, mortal |
+| pokemon:Exeggutor → Alolan Exeggutor | giants, psychic, healing | flight, magic, aquatic, fire, ice, electric, tech, stealth, teleport, red, kids, mortal |
+| pokemon:Farfetch'd → Galarian Farfetch'd | flight | red, magic, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, healing, giants, kids, mortal |
+| pokemon:Gengar → Gigantamax Gengar | giants, flight, psychic, electric, stealth, teleport | magic, aquatic, fire, ice, tech, healing, red, kids, mortal |
+| pokemon:Gengar → Mega Gengar | teleport, flight, psychic, electric, stealth | giants, magic, aquatic, fire, ice, tech, healing, red, kids, mortal |
+| pokemon:Gyarados → Mega Gyarados | aquatic, giants, fire, ice, electric | flight, magic, psychic, tech, stealth, teleport, healing, red, kids, mortal |
+| pokemon:Kangaskhan → Mega Kangaskhan | fire, aquatic, ice, electric | giants, flight, magic, psychic, tech, stealth, teleport, healing, red, kids, mortal |
+| pokemon:Kingler → Gigantamax Kingler | giants, aquatic, ice, red | flight, magic, psychic, fire, electric, tech, stealth, teleport, healing, kids, mortal |
+| pokemon:Lapras → Gigantamax Lapras | giants, aquatic, psychic, ice, electric, healing | flight, magic, fire, tech, stealth, teleport, red, kids, mortal |
+| pokemon:Machamp → Gigantamax Machamp | giants, fire | flight, magic, psychic, aquatic, ice, electric, tech, stealth, teleport, healing, red, kids, mortal |
+| pokemon:Marowak → Alolan Marowak | fire, ice | flight, magic, psychic, aquatic, electric, tech, stealth, teleport, healing, giants, red, kids, mortal |
+| pokemon:Meowth → Alolan Meowth | electric | giants, flight, magic, psychic, aquatic, fire, ice, tech, stealth, teleport, healing, red, kids, mortal |
+| pokemon:Meowth → Galarian Meowth | electric | giants, flight, magic, psychic, aquatic, fire, ice, tech, stealth, teleport, healing, red, kids, mortal |
+| pokemon:Meowth → Gigantamax Meowth | giants, electric, stealth | flight, magic, psychic, aquatic, fire, ice, tech, teleport, healing, red, kids, mortal |
+| pokemon:Mewtwo → Mega Mewtwo X | psychic, flight, fire, ice, electric, teleport, healing | magic, aquatic, tech, stealth, giants, red, kids, mortal |
+| pokemon:Mewtwo → Mega Mewtwo Y | psychic, flight, fire, ice, electric, teleport, healing | magic, aquatic, tech, stealth, giants, red, kids, mortal |
+| pokemon:Muk → Alolan Muk | fire, electric | giants, flight, magic, psychic, aquatic, ice, tech, stealth, teleport, healing, red, kids, mortal |
+| pokemon:Ninetales → Alolan Ninetales | ice, magic, psychic | fire, flight, aquatic, electric, tech, stealth, teleport, healing, giants, red, kids, mortal |
+| pokemon:Pidgeot → Mega Pidgeot | flight, healing | magic, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, giants, red, kids, mortal |
+| pokemon:Pikachu → Gigantamax Pikachu | giants, electric, aquatic | flight, magic, psychic, fire, ice, tech, stealth, teleport, healing, red, kids, mortal |
+| pokemon:Pikachu → Partner Pikachu | electric, aquatic, flight | giants, magic, psychic, fire, ice, tech, stealth, teleport, healing, red, kids, mortal |
+| pokemon:Pinsir → Mega Pinsir | flight | magic, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, healing, giants, red, kids, mortal |
+| pokemon:Raichu → Alolan Raichu | electric, psychic | flight, magic, aquatic, fire, ice, tech, stealth, teleport, healing, giants, red, kids, mortal |
+| pokemon:Sandshrew → Alolan Sandshrew | ice | flight, magic, psychic, aquatic, fire, electric, tech, stealth, teleport, healing, giants, red, kids, mortal |
+| pokemon:Sandslash → Alolan Sandslash | ice | flight, magic, psychic, aquatic, fire, electric, tech, stealth, teleport, healing, giants, red, kids, mortal |
+| pokemon:Slowbro → Galarian Slowbro | psychic, aquatic, fire, ice, electric, healing | flight, magic, tech, stealth, teleport, giants, red, kids, mortal |
+| pokemon:Slowbro → Mega Slowbro | psychic, aquatic, fire, ice, electric, teleport, healing | flight, magic, tech, stealth, giants, red, kids, mortal |
+| pokemon:Snorlax → Gigantamax Snorlax | giants, psychic, aquatic, fire, ice, electric | flight, magic, tech, stealth, teleport, healing, red, kids, mortal |
+| pokemon:Venusaur → Gigantamax Venusaur | giants, healing | flight, magic, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, red, kids, mortal |
+| pokemon:Venusaur → Mega Venusaur | healing | giants, flight, magic, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, red, kids, mortal |
+| pokemon:Vulpix → Alolan Vulpix | ice, psychic | fire, flight, magic, aquatic, electric, tech, stealth, teleport, healing, giants, red, kids, mortal |
 | starwars:Ahsoka Tano → Ahsoka the White | psychic, flight, stealth | red, kids, mortal |
 | starwars:Darth Vader → Vader of Mustafar (Fully Restored) | psychic, flight, tech | red, kids, mortal |
 | starwars:Emperor Palpatine → Clone Emperor Palpatine | electric, psychic | red, kids, mortal |
