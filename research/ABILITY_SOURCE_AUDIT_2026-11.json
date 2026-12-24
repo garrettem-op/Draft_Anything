@@ -1,20 +1,20 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "3f785a94e6c1b68a41f51f6ba72916a7b335b71b9cd3c1524916224832ed8b85",
- "grants": 2398,
+ "indexDigest": "3f4a9d0d1d1fccfd3f09080ac8f50b34e7da4020cf8671b7c9ad830c602f577c",
+ "grants": 2439,
  "totals": {
   "owner-ruling": 38,
   "corroborated": 11,
-  "credible": 1407,
-  "needs-review": 687,
+  "credible": 1418,
+  "needs-review": 717,
   "investigate": 0,
   "unsourced": 255
  },
  "checkedBy": {
   "owner": 38,
   "review": 449,
-  "automated": 1656,
+  "automated": 1697,
   "none": 255
  },
  "byPool": {
@@ -85,8 +85,8 @@
   "lotr": {
    "owner-ruling": 5,
    "corroborated": 0,
-   "credible": 72,
-   "needs-review": 0,
+   "credible": 83,
+   "needs-review": 30,
    "investigate": 0,
    "unsourced": 0
   },
@@ -128,39 +128,39 @@
    "owner-ruling": 6,
    "corroborated": 0,
    "credible": 225,
-   "needs-review": 124,
+   "needs-review": 125,
    "investigate": 0,
    "unsourced": 73
   },
   "magic": {
    "owner-ruling": 5,
    "corroborated": 2,
-   "credible": 178,
-   "needs-review": 45,
+   "credible": 180,
+   "needs-review": 49,
    "investigate": 0,
    "unsourced": 14
   },
   "psychic": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 128,
-   "needs-review": 61,
+   "credible": 130,
+   "needs-review": 67,
    "investigate": 0,
    "unsourced": 21
   },
   "aquatic": {
    "owner-ruling": 1,
    "corroborated": 4,
-   "credible": 35,
-   "needs-review": 31,
+   "credible": 36,
+   "needs-review": 32,
    "investigate": 0,
    "unsourced": 38
   },
   "fire": {
    "owner-ruling": 1,
    "corroborated": 3,
-   "credible": 109,
-   "needs-review": 26,
+   "credible": 110,
+   "needs-review": 28,
    "investigate": 0,
    "unsourced": 15
   },
@@ -168,14 +168,14 @@
    "owner-ruling": 1,
    "corroborated": 0,
    "credible": 81,
-   "needs-review": 15,
+   "needs-review": 16,
    "investigate": 0,
    "unsourced": 9
   },
   "electric": {
    "owner-ruling": 2,
    "corroborated": 0,
-   "credible": 94,
+   "credible": 96,
    "needs-review": 44,
    "investigate": 0,
    "unsourced": 17
@@ -183,7 +183,7 @@
   "tech": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 111,
+   "credible": 112,
    "needs-review": 91,
    "investigate": 0,
    "unsourced": 32
@@ -191,8 +191,8 @@
   "stealth": {
    "owner-ruling": 8,
    "corroborated": 0,
-   "credible": 144,
-   "needs-review": 81,
+   "credible": 145,
+   "needs-review": 91,
    "investigate": 0,
    "unsourced": 4
   },
@@ -207,8 +207,8 @@
   "healing": {
    "owner-ruling": 1,
    "corroborated": 0,
-   "credible": 102,
-   "needs-review": 99,
+   "credible": 103,
+   "needs-review": 100,
    "investigate": 0,
    "unsourced": 12
   },
@@ -216,7 +216,7 @@
    "owner-ruling": 6,
    "corroborated": 2,
    "credible": 68,
-   "needs-review": 21,
+   "needs-review": 25,
    "investigate": 0,
    "unsourced": 7
   }
@@ -224,16 +224,16 @@
  "communityOnly": {
   "owner-ruling": 31,
   "corroborated": 1,
-  "credible": 1111,
-  "needs-review": 660,
+  "credible": 1122,
+  "needs-review": 690,
   "investigate": 0,
   "unsourced": 0
  },
  "hosts": {
   "community\tminecraft.wiki": 7,
-  "community\ten.wikipedia.org": 665,
+  "community\ten.wikipedia.org": 672,
   "official\ttombraider.com": 1,
-  "community\t*.fandom.com": 960,
+  "community\t*.fandom.com": 970,
   "official\tstarwars.com": 33,
   "official\tmarvel.com": 13,
   "community\tvimeo.com": 1,
@@ -289,6 +289,7 @@
   "community\tranker.com": 3,
   "community\tcomics.org": 1,
   "official\tnetflix.com": 1,
+  "community\ttolkiengateway.net": 25,
   "community\tmartijn.coppoolse.com": 1,
   "community\thp-lexicon.org": 4,
   "editorial\tsparknotes.com": 3,
@@ -313,7 +314,6 @@
   "community\tmasseffect2.wiki.fextralife.com": 1,
   "editorial\tfilmsite.org": 6,
   "dialogue\tthinkmovies.it": 1,
-  "community\ttolkiengateway.net": 1,
   "editorial\tgamerant.com": 3,
   "community\tamericanliterature.com": 1
  },
@@ -1654,6 +1654,21 @@
    "eligibility": "granted: owner ruling 2026-11-10"
   },
   {
+   "conditionId": "condition:lotr:Samwise Gamgee:stealth",
+   "id": "lotr:Samwise Gamgee",
+   "character": "Samwise Gamgee",
+   "tag": "stealth",
+   "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+   "dependencyType": "equipment",
+   "dependency": "Invisible only with the Ring",
+   "typed": false,
+   "handling": "count-base",
+   "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
+   "proposedHandling": "count-base",
+   "handlingBasis": "Signature gear the character carries in normal play; follows the ruling that armor counts for tech.",
+   "eligibility": "granted: owner ruling 2026-11-10"
+  },
+  {
    "conditionId": "condition:lotr:Bilbo Baggins:stealth",
    "id": "lotr:Bilbo Baggins",
    "character": "Bilbo Baggins",
@@ -1661,6 +1676,21 @@
    "continuity": "The Hobbit",
    "dependencyType": "equipment",
    "dependency": "Only while wearing the Ring",
+   "typed": false,
+   "handling": "count-base",
+   "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
+   "proposedHandling": "count-base",
+   "handlingBasis": "Signature gear the character carries in normal play; follows the ruling that armor counts for tech.",
+   "eligibility": "granted: owner ruling 2026-11-10"
+  },
+  {
+   "conditionId": "condition:lotr:Isildur:stealth",
+   "id": "lotr:Isildur",
+   "character": "Isildur",
+   "tag": "stealth",
+   "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+   "dependencyType": "equipment",
+   "dependency": "Invisible only with the Ring",
    "typed": false,
    "handling": "count-base",
    "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
@@ -1681,6 +1711,21 @@
    "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
    "proposedHandling": "count-base",
    "handlingBasis": "A form the character takes at will, by their own power.",
+   "eligibility": "granted: owner ruling 2026-11-10"
+  },
+  {
+   "conditionId": "condition:lotr:Tuor:stealth",
+   "id": "lotr:Tuor",
+   "character": "Tuor",
+   "tag": "stealth",
+   "continuity": "Every Tolkien book and every film, series, game and comic of Middle-earth, counted the same",
+   "dependencyType": "equipment",
+   "dependency": "Needs the cloak of Ulmo",
+   "typed": false,
+   "handling": "count-base",
+   "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
+   "proposedHandling": "count-base",
+   "handlingBasis": "Signature gear the character carries in normal play; follows the ruling that armor counts for tech.",
    "eligibility": "granted: owner ruling 2026-11-10"
   },
   {
@@ -27321,6 +27366,21 @@
    "gateNote": "Only while wearing the Ring"
   },
   {
+   "id": "lotr:Samwise Gamgee",
+   "pool": "lotr",
+   "character": "Samwise Gamgee",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Return_of_the_King",
+   "gate": "candidate",
+   "gateNote": "Invisible only with the Ring"
+  },
+  {
    "id": "lotr:Bilbo Baggins",
    "pool": "lotr",
    "character": "Bilbo Baggins",
@@ -27378,10 +27438,64 @@
    "id": "lotr:Gandalf",
    "pool": "lotr",
    "character": "Gandalf",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://tolkiengateway.net/wiki/%C3%93sanwe"
+  },
+  {
+   "id": "lotr:Gandalf",
+   "pool": "lotr",
+   "character": "Gandalf",
    "tag": "fire",
    "status": "credible",
    "checkedBy": "automated",
    "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://lotr.fandom.com/wiki/Gandalf"
+  },
+  {
+   "id": "lotr:Gandalf",
+   "pool": "lotr",
+   "character": "Gandalf",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://lotr.fandom.com/wiki/Gandalf"
+  },
+  {
+   "id": "lotr:Gandalf",
+   "pool": "lotr",
+   "character": "Gandalf",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://tolkiengateway.net/wiki/Gandalf"
+  },
+  {
+   "id": "lotr:Gandalf",
+   "pool": "lotr",
+   "character": "Gandalf",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
    "sourceTypes": [
     "community"
    ],
@@ -27401,6 +27515,60 @@
    "source": "https://lotr.fandom.com/wiki/Saruman"
   },
   {
+   "id": "lotr:Saruman",
+   "pool": "lotr",
+   "character": "Saruman",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://tolkiengateway.net/wiki/Saruman"
+  },
+  {
+   "id": "lotr:Saruman",
+   "pool": "lotr",
+   "character": "Saruman",
+   "tag": "fire",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://lotr.fandom.com/wiki/Saruman"
+  },
+  {
+   "id": "lotr:Saruman",
+   "pool": "lotr",
+   "character": "Saruman",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://lotr.fandom.com/wiki/Saruman"
+  },
+  {
+   "id": "lotr:Saruman",
+   "pool": "lotr",
+   "character": "Saruman",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://tolkiengateway.net/wiki/Saruman"
+  },
+  {
    "id": "lotr:Radagast",
    "pool": "lotr",
    "character": "Radagast",
@@ -27412,6 +27580,33 @@
     "community"
    ],
    "source": "https://lotr.fandom.com/wiki/Radagast"
+  },
+  {
+   "id": "lotr:Radagast",
+   "pool": "lotr",
+   "character": "Radagast",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://lotr.fandom.com/wiki/Radagast"
+  },
+  {
+   "id": "lotr:Aragorn",
+   "pool": "lotr",
+   "character": "Aragorn",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://tolkiengateway.net/wiki/Aragorn"
   },
   {
    "id": "lotr:Aragorn",
@@ -27440,10 +27635,65 @@
    "source": "https://en.wikipedia.org/wiki/Faramir"
   },
   {
+   "id": "lotr:Arwen Undómiel",
+   "pool": "lotr",
+   "character": "Arwen Undómiel",
+   "tag": "magic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://tolkiengateway.net/wiki/Arwen"
+  },
+  {
+   "id": "lotr:Arwen Undómiel",
+   "pool": "lotr",
+   "character": "Arwen Undómiel",
+   "tag": "aquatic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://tolkiengateway.net/wiki/Arwen"
+  },
+  {
    "id": "lotr:Elrond",
    "pool": "lotr",
    "character": "Elrond",
    "tag": "magic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://lotr.fandom.com/wiki/Elrond"
+  },
+  {
+   "id": "lotr:Elrond",
+   "pool": "lotr",
+   "character": "Elrond",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://tolkiengateway.net/wiki/Elrond"
+  },
+  {
+   "id": "lotr:Elrond",
+   "pool": "lotr",
+   "character": "Elrond",
+   "tag": "aquatic",
    "status": "credible",
    "checkedBy": "automated",
    "priority": 2,
@@ -27492,6 +27742,76 @@
    "source": "https://lotr.fandom.com/wiki/Galadriel"
   },
   {
+   "id": "lotr:Thranduil",
+   "pool": "lotr",
+   "character": "Thranduil",
+   "tag": "magic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://lotr.fandom.com/wiki/Thranduil"
+  },
+  {
+   "id": "lotr:Celebrimbor",
+   "pool": "lotr",
+   "character": "Celebrimbor",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Celebrimbor"
+  },
+  {
+   "id": "lotr:Celebrimbor",
+   "pool": "lotr",
+   "character": "Celebrimbor",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://lotr.fandom.com/wiki/Celebrimbor"
+  },
+  {
+   "id": "lotr:Isildur",
+   "pool": "lotr",
+   "character": "Isildur",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://tolkiengateway.net/wiki/Isildur",
+   "gate": "candidate",
+   "gateNote": "Invisible only with the Ring"
+  },
+  {
+   "id": "lotr:Éowyn",
+   "pool": "lotr",
+   "character": "Éowyn",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://tolkiengateway.net/wiki/%C3%89owyn"
+  },
+  {
    "id": "lotr:Treebeard",
    "pool": "lotr",
    "character": "Treebeard",
@@ -27503,6 +27823,20 @@
     "community"
    ],
    "source": "https://lotr.fandom.com/wiki/Treebeard"
+  },
+  {
+   "id": "lotr:Sauron",
+   "pool": "lotr",
+   "character": "Sauron",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Silmarillion"
   },
   {
    "id": "lotr:Sauron",
@@ -27531,6 +27865,33 @@
    "source": "https://lotr.fandom.com/wiki/Sauron"
   },
   {
+   "id": "lotr:Sauron",
+   "pool": "lotr",
+   "character": "Sauron",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://tolkiengateway.net/wiki/Sauron"
+  },
+  {
+   "id": "lotr:Sauron",
+   "pool": "lotr",
+   "character": "Sauron",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Sauron"
+  },
+  {
    "id": "lotr:Witch-king of Angmar",
    "pool": "lotr",
    "character": "Witch-king of Angmar",
@@ -27555,6 +27916,20 @@
     "community"
    ],
    "source": "https://lotr.fandom.com/wiki/Witch-king_of_Angmar"
+  },
+  {
+   "id": "lotr:Witch-king of Angmar",
+   "pool": "lotr",
+   "character": "Witch-king of Angmar",
+   "tag": "fire",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://tolkiengateway.net/wiki/Witch-king"
   },
   {
    "id": "lotr:Witch-king of Angmar",
@@ -27612,6 +27987,20 @@
    "id": "lotr:Shelob",
    "pool": "lotr",
    "character": "Shelob",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://lotr.fandom.com/wiki/Shelob"
+  },
+  {
+   "id": "lotr:Shelob",
+   "pool": "lotr",
+   "character": "Shelob",
    "tag": "giants",
    "status": "owner-ruling",
    "checkedBy": "owner",
@@ -27620,6 +28009,20 @@
     "community"
    ],
    "source": "https://www.silmarillionwritersguild.org/node/4448"
+  },
+  {
+   "id": "lotr:Durin's Bane",
+   "pool": "lotr",
+   "character": "Durin's Bane",
+   "tag": "magic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://lotr.fandom.com/wiki/Durin%27s_Bane"
   },
   {
    "id": "lotr:Durin's Bane",
@@ -27700,6 +28103,20 @@
    "source": "https://lotr.fandom.com/wiki/Gwaihir"
   },
   {
+   "id": "lotr:Gwaihir",
+   "pool": "lotr",
+   "character": "Gwaihir",
+   "tag": "giants",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://tolkiengateway.net/wiki/Great_Eagles"
+  },
+  {
    "id": "lotr:Thorondor",
    "pool": "lotr",
    "character": "Thorondor",
@@ -27711,6 +28128,20 @@
     "community"
    ],
    "source": "https://lotr.fandom.com/wiki/Thorondor"
+  },
+  {
+   "id": "lotr:Thorondor",
+   "pool": "lotr",
+   "character": "Thorondor",
+   "tag": "giants",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://tolkiengateway.net/wiki/Thorondor"
   },
   {
    "id": "lotr:Landroval",
@@ -27726,6 +28157,34 @@
    "source": "https://lotr.fandom.com/wiki/Landroval"
   },
   {
+   "id": "lotr:Landroval",
+   "pool": "lotr",
+   "character": "Landroval",
+   "tag": "giants",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://tolkiengateway.net/wiki/Great_Eagles"
+  },
+  {
+   "id": "lotr:Beorn",
+   "pool": "lotr",
+   "character": "Beorn",
+   "tag": "magic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Beorn"
+  },
+  {
    "id": "lotr:Beorn",
    "pool": "lotr",
    "character": "Beorn",
@@ -27739,6 +28198,20 @@
    "source": "https://lotr.fandom.com/wiki/Beorn",
    "gate": "candidate",
    "gateNote": "Only in bear form"
+  },
+  {
+   "id": "lotr:Troll Chieftain",
+   "pool": "lotr",
+   "character": "Troll Chieftain",
+   "tag": "giants",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://tolkiengateway.net/wiki/Trolls"
   },
   {
    "id": "lotr:Morgoth (Melkor)",
@@ -27757,6 +28230,20 @@
    "id": "lotr:Morgoth (Melkor)",
    "pool": "lotr",
    "character": "Morgoth (Melkor)",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Silmarillion"
+  },
+  {
+   "id": "lotr:Morgoth (Melkor)",
+   "pool": "lotr",
+   "character": "Morgoth (Melkor)",
    "tag": "fire",
    "status": "credible",
    "checkedBy": "automated",
@@ -27765,6 +28252,20 @@
     "community"
    ],
    "source": "https://lotr.fandom.com/wiki/Morgoth"
+  },
+  {
+   "id": "lotr:Morgoth (Melkor)",
+   "pool": "lotr",
+   "character": "Morgoth (Melkor)",
+   "tag": "ice",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://tolkiengateway.net/wiki/Morgoth"
   },
   {
    "id": "lotr:Morgoth (Melkor)",
@@ -27806,6 +28307,19 @@
    "source": "https://lotr.fandom.com/wiki/Ungoliant"
   },
   {
+   "id": "lotr:Fëanor",
+   "pool": "lotr",
+   "character": "Fëanor",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://tolkiengateway.net/wiki/F%C3%ABanor"
+  },
+  {
    "id": "lotr:Finrod Felagund",
    "pool": "lotr",
    "character": "Finrod Felagund",
@@ -27817,6 +28331,50 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Finrod_Felagund"
+  },
+  {
+   "id": "lotr:Finrod Felagund",
+   "pool": "lotr",
+   "character": "Finrod Felagund",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Silmarillion"
+  },
+  {
+   "id": "lotr:Finrod Felagund",
+   "pool": "lotr",
+   "character": "Finrod Felagund",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://tolkiengateway.net/wiki/Finrod"
+  },
+  {
+   "id": "lotr:Tuor",
+   "pool": "lotr",
+   "character": "Tuor",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://tolkiengateway.net/wiki/Tuor",
+   "gate": "candidate",
+   "gateNote": "Needs the cloak of Ulmo"
   },
   {
    "id": "lotr:Eärendil",
@@ -27886,6 +28444,20 @@
    "source": "https://lotr.fandom.com/wiki/Lúthien"
   },
   {
+   "id": "lotr:Beren Erchamion",
+   "pool": "lotr",
+   "character": "Beren Erchamion",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://tolkiengateway.net/wiki/Beren"
+  },
+  {
    "id": "lotr:Melian",
    "pool": "lotr",
    "character": "Melian",
@@ -27897,6 +28469,20 @@
     "community"
    ],
    "source": "https://lotr.fandom.com/wiki/Melian"
+  },
+  {
+   "id": "lotr:Beleg Cúthalion",
+   "pool": "lotr",
+   "character": "Beleg Cúthalion",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://tolkiengateway.net/wiki/Beleg"
   },
   {
    "id": "lotr:Carcharoth",
@@ -28058,6 +28644,20 @@
    "id": "lotr:Ulmo",
    "pool": "lotr",
    "character": "Ulmo",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://tolkiengateway.net/wiki/Turgon"
+  },
+  {
+   "id": "lotr:Ulmo",
+   "pool": "lotr",
+   "character": "Ulmo",
    "tag": "aquatic",
    "status": "credible",
    "checkedBy": "automated",
@@ -28131,6 +28731,20 @@
     "community"
    ],
    "source": "https://lotr.fandom.com/wiki/Irmo"
+  },
+  {
+   "id": "lotr:Irmo (Lórien)",
+   "pool": "lotr",
+   "character": "Irmo (Lórien)",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://tolkiengateway.net/wiki/Irmo"
   },
   {
    "id": "lotr:Estë",

@@ -62,7 +62,7 @@
   const NOT_POWERS = new Set(['muppets:animal', 'games:sly-cooper', 'games:lara-croft', 'games:marth', 'games:sam-fisher', 'games:tifa-lockhart',
     'mcu:black-widow', 'mcu:ayo', 'mcu:darcy-lewis', 'mcu:erik-selvig',
     'mcu:hawkeye', 'mcu:hank-pym', 'mcu:happy-hogan', 'mcu:mole-man', 'mcu:mysterio', 'mcu:okoye', 'mcu:rocket', 'mcu:the-punisher', 'mcu:yelena-belova', 'mcu:zemo',
-    'dc:nightwing', 'dc:red-robin-tim-drake', 'dc:red-hood', 'dc:batwoman', 'dc:commissioner-james-gordon']);
+    'dc:nightwing', 'dc:red-robin-tim-drake', 'dc:red-hood', 'dc:batwoman', 'dc:commissioner-james-gordon', 'lotr:isildur']);
   const UNSIGNED_POWERS = Object.freeze({
     'anime:shenron': 'super', // wish-granting eternal dragon
     'mcu:captain-america': 'powered', 'mcu:captain-carter': 'powered', 'mcu:red-guardian': 'powered',

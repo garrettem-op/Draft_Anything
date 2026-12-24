@@ -57,6 +57,7 @@
    starwars:"Grogu|Omega|Ezra Bridger|Wicket"
  },
  mortal:{
+   lotr:"Tar-Aldarion|Tar-Míriel|Tar-Palantir|Tuor|Azog|Bolg|Gorbag|Shagrat|Uglúk",
    mcu:"Ant-Man|Ayo|Bullseye|Doc Ock|Erik Selvig|Hank Pym|Iron Man|Ironheart|Kang the Conqueror|Mole Man|Mysterio|Obadiah Stane|Okoye|The Wasp|Valentina Allegra de Fontaine|Vulture|War Machine|Whiplash",
    dc:"Black Manta|Booster Gold|The Atom (Ray Palmer)",
    games:"Nathan Drake|Sully|Joel Miller|Ellie|Lara Croft|Sam Fisher|Ezio Auditore|Altaïr|Leon S. Kennedy|Jill Valentine|Aloy|Chell|Alyx Vance|Zangief|Ash Ketchum|Big Boss|Dr. Eggman|Dr. Light|Dr. Neo Cortex|Dr. Wily|Duke Nukem|Falco Lombardi|Fox McCloud|Garrus Vakarian|Gordon Freeman|Isabelle|Jim Raynor|Jinx|Marcus Fenix|Marth|Professor Oak|Reinhardt|Solid Snake|Tifa Lockhart|Tom Nook",
@@ -96,6 +97,15 @@
  ]));
 
  const sourceNotes=Object.freeze({
+   "mortal:lotr:Tar-Aldarion":{reason:"Tar-Aldarion is a mortal Man of long-lived Númenor, a sailor and shipbuilder with no power beyond skill.",url:"https://en.wikipedia.org/wiki/Tar-Aldarion"},
+   "mortal:lotr:Tar-Míriel":{reason:"Tar-Míriel is a mortal queen of Númenor who loses her sight in the series and leads by will alone, without powers.",url:"https://en.wikipedia.org/wiki/N%C3%BAmenor#Tar-M%C3%ADriel"},
+   "mortal:lotr:Tar-Palantir":{reason:"Tar-Palantir is a mortal king of Númenor, known for far sight and piety, with no fighting power.",url:"https://en.wikipedia.org/wiki/N%C3%BAmenor#Tar-Palantir"},
+   "mortal:lotr:Tuor":{reason:"Tuor is a mortal Man who wins fights with an axe and courage; only after his last voyage do the Elves count him among their own.",url:"https://en.wikipedia.org/wiki/Tuor"},
+   "mortal:lotr:Azog":{reason:"Azog is an ordinary Orc soldier who bleeds and dies like any trooper and has no special power.",url:"https://en.wikipedia.org/wiki/Azog"},
+   "mortal:lotr:Bolg":{reason:"Bolg is an ordinary Orc soldier who bleeds and dies like any trooper and has no special power.",url:"https://en.wikipedia.org/wiki/Bolg"},
+   "mortal:lotr:Gorbag":{reason:"Gorbag is an ordinary Orc soldier who bleeds and dies like any trooper and has no special power.",url:"https://en.wikipedia.org/wiki/Gorbag"},
+   "mortal:lotr:Shagrat":{reason:"Shagrat is an ordinary Orc soldier who bleeds and dies like any trooper and has no special power.",url:"https://en.wikipedia.org/wiki/Shagrat"},
+   "mortal:lotr:Uglúk":{reason:"Uglúk is an Uruk captain who marches hard and fights well, and he is killed sword to sword by Éomer; he has no special power.",url:"https://en.wikipedia.org/wiki/Ugl%C3%BAk"},
    "kids:harrypotter:Percy Weasley":{reason:"He is a Hogwarts prefect and then Head Boy in the first three books.",url:"https://harrypotter.fandom.com/wiki/Percy_Weasley"},
    "kids:harrypotter:Fleur Delacour":{reason:"She is a student of Beauxbatons and its school champion when she arrives.",url:"https://en.wikipedia.org/wiki/Harry_Potter_and_the_Goblet_of_Fire"},
    "kids:harrypotter:Viktor Krum":{reason:"He is a student of Durmstrang and turns eighteen during the year of the tournament.",url:"https://harrypotter.fandom.com/wiki/Viktor_Krum"},

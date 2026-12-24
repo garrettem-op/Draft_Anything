@@ -36003,6 +36003,7300 @@ const notes={
    "War Woman has superhuman powers (super strength, gravity-powered flight and a mace), so she is no ordinary mortal."
   ]
  },
+ "lotr:Amandil": {
+  "flight": [
+   "no",
+   "Amandil gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Amandil's abilities come from training and courage, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Amandil beats opponents with counsel, ships and a sword; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Amandil fights on land with counsel, ships and a sword; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Amandil's attacks are counsel, ships and a sword; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Amandil's attacks are counsel, ships and a sword; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Amandil's attacks are counsel, ships and a sword; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Amandil relies on training and courage; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Amandil confronts opponents openly with counsel, ships and a sword; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Amandil crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Amandil survives through armor and stamina; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Amandil is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Amandil is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Amandil's signature look is the blue and silver of the Faithful; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Amandil is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Amras": {
+  "flight": [
+   "no",
+   "Amras gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Amras's abilities come from elven skill, long training and fine weapons, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Amras beats opponents with bow and hunting knives beside his twin Amrod; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Amras fights on land with bow and hunting knives beside his twin Amrod; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Amras is tied to the burning of the ships at Losgar as a victim or bystander; Fëanor ordered that fire."
+  ],
+  "ice": [
+   "no",
+   "Amras's attacks are bow and hunting knives beside his twin Amrod; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Amras's attacks are bow and hunting knives beside his twin Amrod; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Amras relies on elven skill, long training and fine weapons; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Amras confronts opponents openly with bow and hunting knives beside his twin Amrod; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Amras crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Amras survives through elven toughness and battle skill; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Amras is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Amras is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Amras has red hair, and hair alone does not count; no red costume is described for this hunter of the woods."
+  ],
+  "kids": [
+   "no",
+   "Amras is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Amras is one of the Elves, who do not age or sicken and see and endure beyond human limits, so No Powers does not apply."
+  ]
+ },
+ "lotr:Amrod": {
+  "flight": [
+   "no",
+   "Amrod gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Amrod's abilities come from elven skill, long training and fine weapons, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Amrod beats opponents with bow and hunting knives beside his twin Amras; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Amrod fights on land with bow and hunting knives beside his twin Amras; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Amrod is tied to the burning of the ships at Losgar as a victim or bystander; Fëanor ordered that fire."
+  ],
+  "ice": [
+   "no",
+   "Amrod's attacks are bow and hunting knives beside his twin Amras; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Amrod's attacks are bow and hunting knives beside his twin Amras; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Amrod relies on elven skill, long training and fine weapons; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Amrod confronts opponents openly with bow and hunting knives beside his twin Amras; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Amrod crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Amrod survives through elven toughness and battle skill; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Amrod is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Amrod is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Amrod has red hair, and hair alone does not count; no red costume is described for this hunter of the woods."
+  ],
+  "kids": [
+   "no",
+   "Amrod is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Amrod is one of the Elves, who do not age or sicken and see and endure beyond human limits, so No Powers does not apply."
+  ]
+ },
+ "lotr:Ancalagon the Black": {
+  "magic": [
+   "no",
+   "Ancalagon the Black's abilities come from his nature as a winged fire-drake, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Ancalagon the Black beats opponents with a storm of fire; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Ancalagon the Black fights on land with a storm of fire; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Ancalagon the Black's attacks are a storm of fire; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Ancalagon the Black's attacks are a storm of fire; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Ancalagon the Black relies on his nature as a winged fire-drake; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Ancalagon the Black confronts opponents openly with a storm of fire; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Ancalagon the Black crosses the distance on colossal wings; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Ancalagon the Black survives through scales and colossal size; he does not regenerate wounds or heal other people."
+  ],
+  "women": [
+   "no",
+   "Ancalagon the Black is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Ancalagon the Black's signature look is black scales; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Ancalagon the Black is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Ancalagon the Black is the greatest of the winged dragons, with flight, fire, giants powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Anárion": {
+  "flight": [
+   "no",
+   "Anárion gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Anárion's abilities come from training and courage, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Anárion beats opponents with sword, shield and the defense of Osgiliath; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Anárion fights on land with sword, shield and the defense of Osgiliath; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Anárion's attacks are sword, shield and the defense of Osgiliath; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Anárion's attacks are sword, shield and the defense of Osgiliath; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Anárion's attacks are sword, shield and the defense of Osgiliath; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Anárion relies on training and courage; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Anárion confronts opponents openly with sword, shield and the defense of Osgiliath; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Anárion crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Anárion survives through armor and stamina; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Anárion is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Anárion is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Anárion's signature look is silver Númenórean armor; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Anárion is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Ar-Pharazôn": {
+  "flight": [
+   "no",
+   "Ar-Pharazôn gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Ar-Pharazôn commands ships and soldiers; the sorcery at his court is worked by Sauron and never by him."
+  ],
+  "psychic": [
+   "no",
+   "Ar-Pharazôn beats opponents with a vast fleet and army; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Ar-Pharazôn fights on land with a vast fleet and army; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Ar-Pharazôn's attacks are a vast fleet and army; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Ar-Pharazôn's attacks are a vast fleet and army; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Ar-Pharazôn's attacks are a vast fleet and army; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Ar-Pharazôn relies on training and courage; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Ar-Pharazôn confronts opponents openly with a vast fleet and army; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Ar-Pharazôn crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Ar-Pharazôn survives through armor and stamina; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Ar-Pharazôn is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Ar-Pharazôn is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Ar-Pharazôn's signature look is golden royal armor; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Ar-Pharazôn is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Aragorn": {
+  "flight": [
+   "no",
+   "Aragorn gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Aragorn heals with an herb and the hands of a king and fights with a reforged sword; he casts no spells."
+  ],
+  "psychic": [
+   "no",
+   "Aragorn wrestles Sauron for the seeing-stone of Orthanc by strength of will; the stone makes the link, and he reads and commands no minds."
+  ],
+  "aquatic": [
+   "no",
+   "Aragorn fights on land with the sword Andúril, a bow and tracking; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Aragorn's attacks are the sword Andúril, a bow and tracking; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Aragorn's attacks are the sword Andúril, a bow and tracking; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Aragorn's attacks are the sword Andúril, a bow and tracking; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Aragorn relies on training and courage; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "teleport": [
+   "no",
+   "Aragorn crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Aragorn is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Aragorn is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Aragorn's signature look is dark ranger clothes and later the black of Gondor; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Aragorn is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Aredhel": {
+  "flight": [
+   "no",
+   "Aredhel gets around on foot or on horseback; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "magic": [
+   "no",
+   "Aredhel's abilities come from elven skill, long training and fine weapons, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Aredhel beats opponents with riding, hunting and boldness; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Aredhel fights on land with riding, hunting and boldness; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Aredhel's attacks are riding, hunting and boldness; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Aredhel's attacks are riding, hunting and boldness; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Aredhel's attacks are riding, hunting and boldness; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Aredhel relies on elven skill, long training and fine weapons; the world of the story has no powered armor, robots or electronics for her to use."
+  ],
+  "stealth": [
+   "no",
+   "Aredhel confronts opponents openly with riding, hunting and boldness; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Aredhel crosses the distance on foot or on horseback; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Aredhel survives through elven toughness and battle skill; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Aredhel is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Aredhel's signature look is white and silver clothes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Aredhel is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Aredhel is one of the Elves, who do not age or sicken and see and endure beyond human limits, so No Powers does not apply."
+  ]
+ },
+ "lotr:Arien": {
+  "magic": [
+   "no",
+   "Arien is a spirit made of fire who steers the Sun; she burns by nature and casts no spell."
+  ],
+  "psychic": [
+   "no",
+   "Arien beats opponents with the heat of the Sun; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Arien fights on land with the heat of the Sun; she is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Arien's attacks are the heat of the Sun; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Arien's attacks are the heat of the Sun; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Arien relies on a spirit nature; the world of the story has no powered armor, robots or electronics for her to use."
+  ],
+  "stealth": [
+   "no",
+   "Arien confronts opponents openly with the heat of the Sun; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Arien crosses the distance in the vessel of the Sun; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Arien survives through an undying spirit nature; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Arien is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Arien blazes like the Sun in gold and orange; red is not the color given to her."
+  ],
+  "kids": [
+   "no",
+   "Arien is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Arien is a Maia, a spirit older than the world, with the might of such a spirit beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Arwen Undómiel": {
+  "flight": [
+   "no",
+   "Arwen Undómiel gets around on foot or on horseback; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "psychic": [
+   "no",
+   "Arwen has a vision of her future child on the road; foresight is not reading or steering minds."
+  ],
+  "fire": [
+   "no",
+   "Arwen Undómiel's attacks are a curved sword and a river called to flood; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Arwen Undómiel's attacks are a curved sword and a river called to flood; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Arwen Undómiel's attacks are a curved sword and a river called to flood; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Arwen Undómiel relies on elven skill, long training and fine weapons; the world of the story has no powered armor, robots or electronics for her to use."
+  ],
+  "stealth": [
+   "no",
+   "Arwen Undómiel confronts opponents openly with a curved sword and a river called to flood; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Arwen Undómiel crosses the distance on foot or on horseback; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Arwen prays for Frodo and hurries him to her father in the film; the healing itself is done by Elrond."
+  ],
+  "giants": [
+   "no",
+   "Arwen Undómiel is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Arwen Undómiel's signature look is blue and gray Elven gowns; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Arwen Undómiel is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Arwen Undómiel is one of the Elves, who do not age or sicken and see and endure beyond human limits, so No Powers does not apply."
+  ]
+ },
+ "lotr:Aulë": {
+  "flight": [
+   "no",
+   "Aulë gets around at will across the Blessed Realm on foot; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "psychic": [
+   "no",
+   "Aulë beats opponents with a hammer and mastery of stone and metal; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Aulë fights on land with a hammer and mastery of stone and metal; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Aulë works at a forge as every smith does; his strength is in stone and metal and not in flame as a weapon."
+  ],
+  "ice": [
+   "no",
+   "Aulë's attacks are a hammer and mastery of stone and metal; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Aulë's attacks are a hammer and mastery of stone and metal; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Aulë makes living Dwarves, lamps and chains by divine craft; magical craft counts as magic and is no machinery."
+  ],
+  "stealth": [
+   "no",
+   "Aulë confronts opponents openly with a hammer and mastery of stone and metal; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Aulë crosses the distance at will across the Blessed Realm on foot; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Aulë survives through an undying divine form; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Aulë is taller than the tallest Elves though not gigantic in ordinary form, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Aulë is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Aulë's signature look is the earth brown of a smith; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Aulë is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Aulë is one of the Valar, the powers who govern the world, with divine might beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Azog": {
+  "flight": [
+   "no",
+   "Azog gets around on a white warg; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Azog's abilities come from brute strength and numbers, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Azog beats opponents with a mace and a metal claw on his arm; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Azog fights on land with a mace and a metal claw on his arm; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Azog's attacks are a mace and a metal claw on his arm; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Azog's attacks are a mace and a metal claw on his arm; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Azog's attacks are a mace and a metal claw on his arm; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Azog has a spiked metal claw forced onto the stump of his arm; it is a fixed blade and no working machine."
+  ],
+  "stealth": [
+   "no",
+   "Azog leads armies from the front and shouts his threats; an ambush or two is laid by the whole pack."
+  ],
+  "teleport": [
+   "no",
+   "Azog crosses the distance on a white warg; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Azog survives through armor and thick hide; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Azog is as tall as the biggest Uruks, a little over human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Azog is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Azog's signature look is pale white skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Azog is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Balin": {
+  "flight": [
+   "no",
+   "Balin gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Balin's abilities come from dwarven strength and stubbornness, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Balin beats opponents with sword and mace; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Balin fights on land with sword and mace; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Balin's attacks are sword and mace; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Balin's attacks are sword and mace; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Balin's attacks are sword and mace; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Balin relies on dwarven strength and stubbornness; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Balin confronts opponents openly with sword and mace; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Balin crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Balin survives through dwarven toughness and mail; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Balin is about four and a half feet tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Balin is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Balin wears a dark red tunic in the films under a great white beard and leather; the books give him a red hood only, so red is an accent."
+  ],
+  "kids": [
+   "no",
+   "Balin is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Bard the Bowman": {
+  "flight": [
+   "no",
+   "Bard the Bowman gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Bard the Bowman's abilities come from training and courage, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Bard the Bowman beats opponents with a great bow and the Black Arrow; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Bard the Bowman fights on land with a great bow and the Black Arrow; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Bard the Bowman's attacks are a great bow and the Black Arrow; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Bard the Bowman's attacks are a great bow and the Black Arrow; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Bard the Bowman's attacks are a great bow and the Black Arrow; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Bard the Bowman relies on training and courage; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Bard the Bowman confronts opponents openly with a great bow and the Black Arrow; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Bard the Bowman crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Bard the Bowman survives through armor and stamina; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Bard the Bowman is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Bard the Bowman is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Bard the Bowman's signature look is a brown Lake-town coat; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Bard the Bowman is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Beleg Cúthalion": {
+  "flight": [
+   "no",
+   "Beleg Cúthalion gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Beleg Cúthalion's abilities come from elven skill, long training and fine weapons, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Beleg Cúthalion beats opponents with the great bow Belthronding and the sword Anglachel; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Beleg Cúthalion fights on land with the great bow Belthronding and the sword Anglachel; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Beleg Cúthalion's attacks are the great bow Belthronding and the sword Anglachel; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Beleg Cúthalion's attacks are the great bow Belthronding and the sword Anglachel; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Beleg Cúthalion's attacks are the great bow Belthronding and the sword Anglachel; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Beleg Cúthalion relies on elven skill, long training and fine weapons; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "teleport": [
+   "no",
+   "Beleg Cúthalion crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Beleg treats an arrow wound with a woodsman's skill, which is ordinary field care and no healing power."
+  ],
+  "giants": [
+   "no",
+   "Beleg Cúthalion is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Beleg Cúthalion is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Beleg Cúthalion's signature look is green woodland clothes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Beleg Cúthalion is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Beleg Cúthalion is one of the Elves, who do not age or sicken and see and endure beyond human limits, so No Powers does not apply."
+  ]
+ },
+ "lotr:Beorn": {
+  "flight": [
+   "no",
+   "Beorn gets around on foot or on four paws; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "psychic": [
+   "no",
+   "Beorn beats opponents with huge arms, an axe and the claws of a bear; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Beorn fights on land with huge arms, an axe and the claws of a bear; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Beorn's attacks are huge arms, an axe and the claws of a bear; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Beorn's attacks are huge arms, an axe and the claws of a bear; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Beorn's attacks are huge arms, an axe and the claws of a bear; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Beorn relies on his own strength; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Beorn roams the woods at night as a bear and comes to battle roaring; he hides from nobody."
+  ],
+  "teleport": [
+   "no",
+   "Beorn crosses the distance on foot or on four paws; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Beorn carries the wounded Thorin out of the battle and comes back to fight; he is a rescuer and no healer."
+  ],
+  "women": [
+   "no",
+   "Beorn is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Beorn's signature look is black hair and a brown bear hide; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Beorn is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Beorn is a skin-changer, with the shape and strength of a great bear beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Beorn|Beorn (Bear Form)": {
+  "flight": [
+   "no",
+   "Beorn (Bear Form) gets around on four paws; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "psychic": [
+   "no",
+   "Beorn (Bear Form) beats opponents with huge arms, an axe and the claws of a bear; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Beorn (Bear Form) fights on land with huge arms, an axe and the claws of a bear; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Beorn (Bear Form)'s attacks are huge arms, an axe and the claws of a bear; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Beorn (Bear Form)'s attacks are huge arms, an axe and the claws of a bear; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Beorn (Bear Form)'s attacks are huge arms, an axe and the claws of a bear; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Beorn (Bear Form) relies on his own strength rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Beorn (Bear Form) confronts opponents openly with huge arms, an axe and the claws of a bear; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Beorn (Bear Form) crosses the distance on four paws; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Beorn (Bear Form) survives through a hide weapons do not seem to bite; he does not regenerate wounds or heal other people."
+  ],
+  "women": [
+   "no",
+   "Beorn (Bear Form) is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Beorn (Bear Form)'s signature look is thick dark bear fur; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Beorn (Bear Form) is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Beorn (Bear Form) is a skin-changer, with the shape and strength of a great bear beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Beren Erchamion": {
+  "flight": [
+   "no",
+   "Beren Erchamion gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Beren wears disguises that Finrod and Lúthien enchant for him; the spells are theirs, and he casts none."
+  ],
+  "psychic": [
+   "no",
+   "Beren Erchamion beats opponents with sword, knife and years of lone raiding; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Beren Erchamion fights on land with sword, knife and years of lone raiding; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Beren Erchamion's attacks are sword, knife and years of lone raiding; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Beren Erchamion's attacks are sword, knife and years of lone raiding; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Beren Erchamion's attacks are sword, knife and years of lone raiding; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Beren Erchamion relies on training and courage; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "teleport": [
+   "no",
+   "Beren Erchamion crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Beren is the one who gets healed: Lúthien nurses him after the arrow of Curufin and after the wolf takes his hand."
+  ],
+  "giants": [
+   "no",
+   "Beren Erchamion is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Beren Erchamion is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Beren Erchamion's signature look is brown and gray wanderer's clothes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Beren Erchamion is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Bilbo Baggins": {
+  "flight": [
+   "no",
+   "Bilbo Baggins gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Bilbo finds a magic ring and uses it only to go unseen, which stealth already covers; he casts no spell and has no other enchantment."
+  ],
+  "psychic": [
+   "no",
+   "Bilbo Baggins beats opponents with the short sword Sting and quick wits; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Bilbo Baggins fights on land with the short sword Sting and quick wits; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Bilbo Baggins's attacks are the short sword Sting and quick wits; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Bilbo Baggins's attacks are the short sword Sting and quick wits; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Bilbo Baggins's attacks are the short sword Sting and quick wits; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Bilbo Baggins relies on pluck and good friends; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "teleport": [
+   "no",
+   "Bilbo Baggins crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Bilbo Baggins survives through small size and luck; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Bilbo Baggins is about three and a half feet tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Bilbo Baggins is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Bilbo Baggins's signature look is a brown and red waistcoat and coat; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Bilbo Baggins is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Bolg": {
+  "flight": [
+   "no",
+   "Bolg gets around on foot or on a warg; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Bolg's abilities come from brute strength and numbers, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Bolg beats opponents with a mace and a heavy blade; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Bolg fights on land with a mace and a heavy blade; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Bolg's attacks are a mace and a heavy blade; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Bolg's attacks are a mace and a heavy blade; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Bolg's attacks are a mace and a heavy blade; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Bolg has iron plates holding his skull together in the films; they patch old wounds and give him nothing extra."
+  ],
+  "stealth": [
+   "no",
+   "Bolg leads a loud raid on Lake-town that wakes the whole house; he is a brawler and a captain."
+  ],
+  "teleport": [
+   "no",
+   "Bolg crosses the distance on foot or on a warg; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Bolg survives through armor and thick hide; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Bolg is taller than a Man but short of eight feet, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Bolg is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Bolg's signature look is gray-white scarred skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Bolg is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Boromir": {
+  "flight": [
+   "no",
+   "Boromir gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Boromir's abilities come from training and courage, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Boromir beats opponents with sword, shield and the Horn of Gondor; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Boromir fights on land with sword, shield and the Horn of Gondor; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Boromir's attacks are sword, shield and the Horn of Gondor; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Boromir's attacks are sword, shield and the Horn of Gondor; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Boromir's attacks are sword, shield and the Horn of Gondor; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Boromir relies on training and courage; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Boromir confronts opponents openly with sword, shield and the Horn of Gondor; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Boromir crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Boromir survives through armor and stamina; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Boromir is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Boromir is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Boromir's signature look is a red-brown tunic under dark leather and a cloak; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Boromir is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Caranthir": {
+  "flight": [
+   "no",
+   "Caranthir gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Caranthir's abilities come from elven skill, long training and fine weapons, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Caranthir beats opponents with sword and a quick temper; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Caranthir fights on land with sword and a quick temper; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Caranthir's attacks are sword and a quick temper; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Caranthir's attacks are sword and a quick temper; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Caranthir's attacks are sword and a quick temper; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Caranthir relies on elven skill, long training and fine weapons; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Caranthir confronts opponents openly with sword and a quick temper; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Caranthir crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Caranthir survives through elven toughness and battle skill; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Caranthir is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Caranthir is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Caranthir's signature look is dark hair and dark battle gear; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Caranthir is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Caranthir is one of the Elves, who do not age or sicken and see and endure beyond human limits, so No Powers does not apply."
+  ]
+ },
+ "lotr:Carcharoth": {
+  "flight": [
+   "no",
+   "Carcharoth gets around on four legs; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Carcharoth's abilities come from being fed on living flesh by the hand of Morgoth, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Carcharoth beats opponents with poisoned teeth; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Carcharoth fights on land with poisoned teeth; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Carcharoth is burned from inside by the Silmaril he swallows; it drives him mad and gives him no flame."
+  ],
+  "ice": [
+   "no",
+   "Carcharoth's attacks are poisoned teeth; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Carcharoth's attacks are poisoned teeth; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Carcharoth relies on being fed on living flesh by the hand of Morgoth; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Carcharoth lies awake on guard before the gate of Angband and later rages through Doriath howling."
+  ],
+  "teleport": [
+   "no",
+   "Carcharoth crosses the distance on four legs; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Carcharoth survives through fury and size; he does not regenerate wounds or heal other people."
+  ],
+  "women": [
+   "no",
+   "Carcharoth is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Carcharoth is named for red jaws; the mouth is red and the wolf is not."
+  ],
+  "kids": [
+   "no",
+   "Carcharoth is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Carcharoth is a monstrous werewolf fed by Morgoth, with monstrous size and a poisoned bite beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Celeborn": {
+  "flight": [
+   "no",
+   "Celeborn gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Celeborn leads the armies of Lórien across the Anduin; the enchantments of that land come from Galadriel and her ring."
+  ],
+  "psychic": [
+   "no",
+   "Celeborn sits with the others when Galadriel, Elrond and Gandalf talk by thought after the war; no feat against a foe is his."
+  ],
+  "aquatic": [
+   "no",
+   "Celeborn fights on land with wise command and the archers of Lórien; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Celeborn's attacks are wise command and the archers of Lórien; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Celeborn's attacks are wise command and the archers of Lórien; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Celeborn's attacks are wise command and the archers of Lórien; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Celeborn relies on elven skill, long training and fine weapons; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Celeborn confronts opponents openly with wise command and the archers of Lórien; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Celeborn crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Celeborn survives through elven toughness and battle skill; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Celeborn is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Celeborn is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Celeborn's signature look is silver-gray robes and hair; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Celeborn is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Celeborn is one of the Elves, who do not age or sicken and see and endure beyond human limits, so No Powers does not apply."
+  ]
+ },
+ "lotr:Celebrimbor": {
+  "flight": [
+   "no",
+   "Celebrimbor gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "aquatic": [
+   "no",
+   "Celebrimbor fights on land with a hammer, a bow and the rings he forges; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Celebrimbor's attacks are a hammer, a bow and the rings he forges; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Celebrimbor's attacks are a hammer, a bow and the rings he forges; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Celebrimbor's attacks are a hammer, a bow and the rings he forges; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Celebrimbor is a smith of enchanted rings; magical craft counts as magic and is no machine or gadget."
+  ],
+  "stealth": [
+   "no",
+   "Celebrimbor hides the Three Rings from Sauron and then dies defending his workshop; he is no spy or sneak."
+  ],
+  "teleport": [
+   "no",
+   "Celebrimbor as a wraith is bound to Talion and goes wherever Talion walks; he has no gate or jump of his own."
+  ],
+  "healing": [
+   "no",
+   "Celebrimbor brings Talion back by being bound to him, a curse on the pair of them that mends no one else."
+  ],
+  "giants": [
+   "no",
+   "Celebrimbor is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Celebrimbor is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Celebrimbor's signature look is silver smith's clothes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Celebrimbor is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Celebrimbor is one of the Elves, who do not age or sicken and see and endure beyond human limits, so No Powers does not apply."
+  ]
+ },
+ "lotr:Celegorm": {
+  "flight": [
+   "no",
+   "Celegorm gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Celegorm's abilities come from elven skill, long training and fine weapons, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Celegorm beats opponents with a spear, a bow and hounds; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Celegorm fights on land with a spear, a bow and hounds; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Celegorm's attacks are a spear, a bow and hounds; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Celegorm's attacks are a spear, a bow and hounds; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Celegorm's attacks are a spear, a bow and hounds; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Celegorm relies on elven skill, long training and fine weapons; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Celegorm confronts opponents openly with a spear, a bow and hounds; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Celegorm crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Celegorm survives through elven toughness and battle skill; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Celegorm is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Celegorm is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Celegorm's signature look is fair hair and hunting gear; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Celegorm is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Celegorm is one of the Elves, who do not age or sicken and see and endure beyond human limits, so No Powers does not apply."
+  ]
+ },
+ "lotr:Curufin": {
+  "flight": [
+   "no",
+   "Curufin gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Curufin inherits the craft of his father, but the works named for him are ordinary smithing and cunning words."
+  ],
+  "psychic": [
+   "no",
+   "Curufin beats opponents with the knife Angrist and a bow; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Curufin fights on land with the knife Angrist and a bow; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Curufin's attacks are the knife Angrist and a bow; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Curufin's attacks are the knife Angrist and a bow; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Curufin's attacks are the knife Angrist and a bow; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Curufin relies on elven skill, long training and fine weapons; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Curufin confronts opponents openly with the knife Angrist and a bow; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Curufin crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Curufin survives through elven toughness and battle skill; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Curufin is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Curufin is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Curufin is described by skill and temper; the house colors shown for him in the game are not a red costume from the books."
+  ],
+  "kids": [
+   "no",
+   "Curufin is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Curufin is one of the Elves, who do not age or sicken and see and endure beyond human limits, so No Powers does not apply."
+  ]
+ },
+ "lotr:Círdan the Shipwright": {
+  "flight": [
+   "no",
+   "Círdan the Shipwright gets around on foot and by ship; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Círdan keeps the ring Narya for an age and gives it to Gandalf without using it; his own craft is building ships."
+  ],
+  "psychic": [
+   "no",
+   "Círdan the Shipwright beats opponents with ships and long wisdom; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Círdan builds and sails ships on the shore of the sea; he does not swim to war or command the waves."
+  ],
+  "fire": [
+   "no",
+   "Círdan holds the Ring of Fire only in trust and hands it to Gandalf; he throws no flame with it."
+  ],
+  "ice": [
+   "no",
+   "Círdan the Shipwright's attacks are ships and long wisdom; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Círdan the Shipwright's attacks are ships and long wisdom; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Círdan the Shipwright relies on elven skill, long training and fine weapons; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Círdan the Shipwright confronts opponents openly with ships and long wisdom; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Círdan the Shipwright crosses the distance on foot and by ship; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Círdan the Shipwright survives through elven toughness and battle skill; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Círdan the Shipwright is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Círdan the Shipwright is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Círdan the Shipwright's signature look is a long gray beard and silver clothes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Círdan the Shipwright is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Círdan the Shipwright is one of the Elves, who do not age or sicken and see and endure beyond human limits, so No Powers does not apply."
+  ]
+ },
+ "lotr:Denethor II": {
+  "flight": [
+   "no",
+   "Denethor II gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Denethor II's abilities come from training and courage, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Denethor judges people shrewdly and sees far places through a palantír; the stone does the seeing, and he commands no minds."
+  ],
+  "aquatic": [
+   "no",
+   "Denethor II fights on land with command, cunning and a sword under his robes; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Denethor dies on a pyre lit by servants with torches; fire is his end and never his weapon."
+  ],
+  "ice": [
+   "no",
+   "Denethor II's attacks are command, cunning and a sword under his robes; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Denethor II's attacks are command, cunning and a sword under his robes; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Denethor II relies on training and courage; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Denethor II confronts opponents openly with command, cunning and a sword under his robes; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Denethor II crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Denethor II survives through armor and stamina; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Denethor II is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Denethor II is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Denethor II's signature look is black robes of the Steward; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Denethor II is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Dior Eluchíl": {
+  "flight": [
+   "no",
+   "Dior Eluchíl gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Dior wears the Nauglamír with its Silmaril as an heirloom; it shines and gives him no spell to cast."
+  ],
+  "psychic": [
+   "no",
+   "Dior Eluchíl beats opponents with sword and the pride of three kindreds; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Dior Eluchíl fights on land with sword and the pride of three kindreds; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Dior Eluchíl's attacks are sword and the pride of three kindreds; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Dior Eluchíl's attacks are sword and the pride of three kindreds; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Dior Eluchíl's attacks are sword and the pride of three kindreds; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Dior Eluchíl relies on elven skill, long training and fine weapons; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Dior Eluchíl confronts opponents openly with sword and the pride of three kindreds; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Dior Eluchíl crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Dior Eluchíl survives through elven toughness and battle skill; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Dior Eluchíl is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Dior Eluchíl is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Dior Eluchíl's signature look is white clothes and the Nauglamír with a Silmaril; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Dior Eluchíl is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Dior Eluchíl is one of the Elves, who do not age or sicken and see and endure beyond human limits, so No Powers does not apply."
+  ]
+ },
+ "lotr:Durin's Bane": {
+  "flight": [
+   "no",
+   "Durin's Bane falls from the bridge and from the mountain and does not save itself; only the 1978 cartoon lets it flap a short way."
+  ],
+  "psychic": [
+   "no",
+   "Durin's Bane beats opponents with a whip of flame and a burning sword; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Durin's Bane loses its fire in the deep lake and flees the water as fast as it can."
+  ],
+  "ice": [
+   "no",
+   "Durin's Bane's attacks are a whip of flame and a burning sword; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Durin's Bane's attacks are a whip of flame and a burning sword; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Durin's Bane relies on a spirit nature; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Durin's Bane comes on with drums, smoke and fire while the Orcs draw back in fear."
+  ],
+  "teleport": [
+   "no",
+   "Durin's Bane crosses the distance on foot; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Durin's Bane survives through shadow, flame and sheer might; he does not regenerate wounds or heal other people."
+  ],
+  "women": [
+   "no",
+   "Durin's Bane is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Durin's Bane is a black shape of shadow with fire running along it; the body is dark and the flame is an accent."
+  ],
+  "kids": [
+   "no",
+   "Durin's Bane is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Durin's Bane is a Balrog, a fallen spirit of fire, with the might of such a spirit beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Dwalin": {
+  "flight": [
+   "no",
+   "Dwalin gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Dwalin's abilities come from dwarven strength and stubbornness, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Dwalin beats opponents with twin axes and a war hammer; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Dwalin fights on land with twin axes and a war hammer; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Dwalin's attacks are twin axes and a war hammer; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Dwalin's attacks are twin axes and a war hammer; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Dwalin's attacks are twin axes and a war hammer; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Dwalin relies on dwarven strength and stubbornness; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Dwalin confronts opponents openly with twin axes and a war hammer; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Dwalin crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Dwalin survives through dwarven toughness and mail; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Dwalin is about four and a half feet tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Dwalin is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Dwalin's signature look is brown and black leathers with tattoos; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Dwalin is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Dáin II Ironfoot": {
+  "flight": [
+   "no",
+   "Dáin II Ironfoot gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Dáin II Ironfoot's abilities come from dwarven strength and stubbornness, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Dáin II Ironfoot beats opponents with a red axe and a war hammer; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Dáin II Ironfoot fights on land with a red axe and a war hammer; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Dáin II Ironfoot's attacks are a red axe and a war hammer; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Dáin II Ironfoot's attacks are a red axe and a war hammer; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Dáin II Ironfoot's attacks are a red axe and a war hammer; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Dáin II Ironfoot relies on dwarven strength and stubbornness; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Dáin II Ironfoot confronts opponents openly with a red axe and a war hammer; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Dáin II Ironfoot crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Dáin II Ironfoot survives through dwarven toughness and mail; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Dáin II Ironfoot is about four and a half feet tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Dáin II Ironfoot is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Dáin has a red beard, and red hair does not count; his armor is the dark iron of his people."
+  ],
+  "kids": [
+   "no",
+   "Dáin II Ironfoot is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Ecthelion of the Fountain": {
+  "flight": [
+   "no",
+   "Ecthelion of the Fountain gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Ecthelion of the Fountain's abilities come from elven skill, long training and fine weapons, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Ecthelion of the Fountain beats opponents with a spiked helm and a sword; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Ecthelion drowns with Gothmog in the fountain of the king; he drags the Balrog into water and dies in it himself."
+  ],
+  "fire": [
+   "no",
+   "Ecthelion of the Fountain's attacks are a spiked helm and a sword; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Ecthelion of the Fountain's attacks are a spiked helm and a sword; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Ecthelion of the Fountain's attacks are a spiked helm and a sword; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Ecthelion of the Fountain relies on elven skill, long training and fine weapons; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Ecthelion of the Fountain confronts opponents openly with a spiked helm and a sword; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Ecthelion of the Fountain crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Ecthelion of the Fountain survives through elven toughness and battle skill; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Ecthelion of the Fountain is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Ecthelion of the Fountain is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Ecthelion of the Fountain's signature look is white and silver armor with a crystal-studded shield; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Ecthelion of the Fountain is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Ecthelion of the Fountain is one of the Elves, who do not age or sicken and see and endure beyond human limits, so No Powers does not apply."
+  ]
+ },
+ "lotr:Elendil": {
+  "flight": [
+   "no",
+   "Elendil gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Elendil's abilities come from training and courage, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Elendil beats opponents with the sword Narsil; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Elendil fights on land with the sword Narsil; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Elendil's attacks are the sword Narsil; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Elendil's attacks are the sword Narsil; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Elendil's attacks are the sword Narsil; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Elendil relies on training and courage; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Elendil confronts opponents openly with the sword Narsil; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Elendil crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Elendil survives through armor and stamina; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Elendil is at least seven feet tall and by one account seven feet eleven inches, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Elendil is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Elendil's signature look is silver Númenórean armor; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Elendil is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Elrond": {
+  "flight": [
+   "no",
+   "Elrond gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "fire": [
+   "no",
+   "Elrond's attacks are wisdom, a sword and the ring Vilya; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Elrond's attacks are wisdom, a sword and the ring Vilya; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Elrond's attacks are wisdom, a sword and the ring Vilya; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Elrond relies on elven skill, long training and fine weapons; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Elrond confronts opponents openly with wisdom, a sword and the ring Vilya; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Elrond crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Elrond is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Elrond is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Elrond is pictured in robes of many colors, from gray and blue to burgundy; no single red costume is his signature."
+  ],
+  "kids": [
+   "no",
+   "Elrond is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Elrond is one of the Elves, who do not age or sicken and see and endure beyond human limits, so No Powers does not apply."
+  ]
+ },
+ "lotr:Elwing": {
+  "magic": [
+   "no",
+   "Elwing is given bird shape by Ulmo as a gift; the change is his work, and she casts no spell."
+  ],
+  "psychic": [
+   "no",
+   "Elwing beats opponents with the Silmaril and the wings of a bird; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Elwing throws herself into the sea and Ulmo lifts her out as a bird; she leaves the water instead of fighting in it."
+  ],
+  "fire": [
+   "no",
+   "Elwing's attacks are the Silmaril and the wings of a bird; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Elwing's attacks are the Silmaril and the wings of a bird; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Elwing's attacks are the Silmaril and the wings of a bird; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Elwing relies on elven skill, long training and fine weapons; the world of the story has no powered armor, robots or electronics for her to use."
+  ],
+  "stealth": [
+   "no",
+   "Elwing confronts opponents openly with the Silmaril and the wings of a bird; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Elwing crosses the distance on white wings; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Elwing survives through elven toughness and battle skill; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Elwing is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Elwing's signature look is white feathers and the light of the Silmaril; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Elwing is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Elwing is one of the Elves, who do not age or sicken and see and endure beyond human limits, so No Powers does not apply."
+  ]
+ },
+ "lotr:Estë": {
+  "flight": [
+   "no",
+   "Estë gets around at will across the Blessed Realm on foot; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "psychic": [
+   "no",
+   "Estë beats opponents with rest and healing; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Estë fights on land with rest and healing; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Estë's attacks are rest and healing; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Estë's attacks are rest and healing; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Estë's attacks are rest and healing; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Estë relies on divine nature; the world of the story has no powered armor, robots or electronics for her to use."
+  ],
+  "stealth": [
+   "no",
+   "Estë confronts opponents openly with rest and healing; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Estë crosses the distance at will across the Blessed Realm on foot; she does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Estë is taller than the tallest Elves though not gigantic in ordinary form, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Estë's signature look is gray robes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Estë is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Estë is one of the Valar, the powers who govern the world, with divine might beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Eärendil": {
+  "magic": [
+   "no",
+   "Eärendil sails a ship hallowed by the Valar with a Silmaril on his brow; the powers are theirs, and he casts no spell."
+  ],
+  "psychic": [
+   "no",
+   "Eärendil beats opponents with the flying ship Vingilot and a bow; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Eärendil is a mariner whose ship leaves the sea for the sky; he does no fighting in the water."
+  ],
+  "fire": [
+   "no",
+   "Eärendil's attacks are the flying ship Vingilot and a bow; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Eärendil's attacks are the flying ship Vingilot and a bow; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Eärendil's attacks are the flying ship Vingilot and a bow; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Eärendil relies on elven skill, long training and fine weapons; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Eärendil confronts opponents openly with the flying ship Vingilot and a bow; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Eärendil crosses the distance in a ship that sails the sky; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Eärendil survives through elven toughness and battle skill; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Eärendil is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Eärendil is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Eärendil's signature look is white light from the Silmaril on his brow; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Eärendil is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Eärendil is one of the Elves, who do not age or sicken and see and endure beyond human limits, so No Powers does not apply."
+  ]
+ },
+ "lotr:Faramir": {
+  "flight": [
+   "no",
+   "Faramir gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Faramir's abilities come from training and courage, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Faramir beats opponents with bow, sword and ambush; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Faramir fights on land with bow, sword and ambush; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Faramir's attacks are bow, sword and ambush; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Faramir's attacks are bow, sword and ambush; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Faramir's attacks are bow, sword and ambush; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Faramir relies on training and courage; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "teleport": [
+   "no",
+   "Faramir crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Faramir survives through armor and stamina; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Faramir is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Faramir is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Faramir's signature look is green Ithilien ranger gear; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Faramir is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Finarfin": {
+  "flight": [
+   "no",
+   "Finarfin gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Finarfin's abilities come from elven skill, long training and fine weapons, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Finarfin beats opponents with sword and the host of the Noldor of Valinor; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Finarfin fights on land with sword and the host of the Noldor of Valinor; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Finarfin's attacks are sword and the host of the Noldor of Valinor; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Finarfin's attacks are sword and the host of the Noldor of Valinor; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Finarfin's attacks are sword and the host of the Noldor of Valinor; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Finarfin relies on elven skill, long training and fine weapons; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Finarfin confronts opponents openly with sword and the host of the Noldor of Valinor; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Finarfin crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Finarfin survives through elven toughness and battle skill; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Finarfin is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Finarfin is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Finarfin's signature look is golden hair and light armor; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Finarfin is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Finarfin is one of the Elves, who do not age or sicken and see and endure beyond human limits, so No Powers does not apply."
+  ]
+ },
+ "lotr:Fingolfin": {
+  "flight": [
+   "no",
+   "Fingolfin gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Fingolfin's abilities come from elven skill, long training and fine weapons, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Fingolfin beats opponents with the sword Ringil; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Fingolfin fights on land with the sword Ringil; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Fingolfin's attacks are the sword Ringil; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Fingolfin carries a sword that glitters like ice and crosses the frozen north on foot; neither freezes an enemy."
+  ],
+  "electric": [
+   "no",
+   "Fingolfin's attacks are the sword Ringil; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Fingolfin relies on elven skill, long training and fine weapons; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Fingolfin confronts opponents openly with the sword Ringil; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Fingolfin crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Fingolfin survives through elven toughness and battle skill; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Fingolfin is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Fingolfin is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Fingolfin's signature look is blue and silver armor; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Fingolfin is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Fingolfin is one of the Elves, who do not age or sicken and see and endure beyond human limits, so No Powers does not apply."
+  ]
+ },
+ "lotr:Finrod Felagund": {
+  "flight": [
+   "no",
+   "Finrod Felagund gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "aquatic": [
+   "no",
+   "Finrod Felagund fights on land with songs of power, sword and bare hands; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Finrod Felagund's attacks are songs of power, sword and bare hands; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Finrod Felagund's attacks are songs of power, sword and bare hands; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Finrod Felagund's attacks are songs of power, sword and bare hands; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Finrod Felagund relies on elven skill, long training and fine weapons; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "teleport": [
+   "no",
+   "Finrod Felagund crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Finrod Felagund survives through elven toughness and battle skill; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Finrod Felagund is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Finrod Felagund is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Finrod Felagund's signature look is golden hair and royal clothes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Finrod Felagund is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Finrod Felagund is one of the Elves, who do not age or sicken and see and endure beyond human limits, so No Powers does not apply."
+  ]
+ },
+ "lotr:Finwë": {
+  "flight": [
+   "no",
+   "Finwë gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Finwë's abilities come from elven skill, long training and fine weapons, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Finwë beats opponents with sword and royal courage; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Finwë fights on land with sword and royal courage; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Finwë's attacks are sword and royal courage; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Finwë's attacks are sword and royal courage; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Finwë's attacks are sword and royal courage; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Finwë relies on elven skill, long training and fine weapons; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Finwë confronts opponents openly with sword and royal courage; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Finwë crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Finwë survives through elven toughness and battle skill; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Finwë is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Finwë is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Finwë's signature look is the blue and silver of the Noldor; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Finwë is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Finwë is one of the Elves, who do not age or sicken and see and endure beyond human limits, so No Powers does not apply."
+  ]
+ },
+ "lotr:Frodo Baggins": {
+  "flight": [
+   "no",
+   "Frodo Baggins gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Frodo carries the Ring to destroy it and refuses its power; hiding with it is covered by stealth, and he casts no spell."
+  ],
+  "psychic": [
+   "no",
+   "Frodo feels the will of Sauron through the Ring and receives dreams; he is on the receiving end and does not enter minds."
+  ],
+  "aquatic": [
+   "no",
+   "Frodo Baggins fights on land with Sting and a mithril coat; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Frodo Baggins's attacks are Sting and a mithril coat; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Frodo Baggins's attacks are Sting and a mithril coat; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Frodo Baggins's attacks are Sting and a mithril coat; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Frodo Baggins relies on pluck and good friends; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "teleport": [
+   "no",
+   "Frodo Baggins crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Frodo Baggins survives through small size and luck; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Frodo Baggins is about three and a half feet tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Frodo Baggins is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Frodo Baggins's signature look is a brown waistcoat and an Elven cloak; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Frodo Baggins is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Fëanor": {
+  "flight": [
+   "no",
+   "Fëanor gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "psychic": [
+   "no",
+   "Fëanor sways crowds with speeches; persuasion by words is not a power over minds."
+  ],
+  "aquatic": [
+   "no",
+   "Fëanor fights on land with sword, fierce words and works of craft; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Fëanor is called Spirit of Fire, and his body turns to ash at death; he fights Balrogs with a sword and throws no flame."
+  ],
+  "ice": [
+   "no",
+   "Fëanor's attacks are sword, fierce words and works of craft; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Fëanor's attacks are sword, fierce words and works of craft; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Fëanor invents letters, lamps and jewels by enchanted craft; that counts as magic and is no machinery."
+  ],
+  "stealth": [
+   "no",
+   "Fëanor confronts opponents openly with sword, fierce words and works of craft; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Fëanor crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Fëanor survives through elven toughness and battle skill; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Fëanor is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Fëanor is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Fëanor is compared to fire in spirit; the books name his dark hair and shining eyes and no red costume."
+  ],
+  "kids": [
+   "no",
+   "Fëanor is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Fëanor is one of the Elves, who do not age or sicken and see and endure beyond human limits, so No Powers does not apply."
+  ]
+ },
+ "lotr:Galadriel": {
+  "flight": [
+   "no",
+   "Galadriel gets around on foot or on horseback; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "aquatic": [
+   "no",
+   "Galadriel holds the Ring of Water and looks into a basin that shows visions; she does not swim to battle or move rivers."
+  ],
+  "fire": [
+   "no",
+   "Galadriel's attacks are the ring Nenya, light and power of mind; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Galadriel swims and climbs in frozen lands in the series with a dagger; the cold is a danger to her and never a weapon."
+  ],
+  "electric": [
+   "no",
+   "Galadriel's attacks are the ring Nenya, light and power of mind; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Galadriel relies on elven skill, long training and fine weapons; the world of the story has no powered armor, robots or electronics for her to use."
+  ],
+  "stealth": [
+   "no",
+   "Galadriel confronts opponents openly with the ring Nenya, light and power of mind; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Galadriel seems to flicker across the stones at Dol Guldur in one film; she otherwise walks or sails wherever she goes."
+  ],
+  "healing": [
+   "no",
+   "Galadriel gives Gandalf strength with a kiss at Dol Guldur in one film and it drains her; she is no healer in the books, where that gift is Elrond's."
+  ],
+  "giants": [
+   "no",
+   "Galadriel is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Galadriel's signature look is a white gown and golden hair; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Galadriel is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Galadriel is one of the Elves, who do not age or sicken and see and endure beyond human limits, so No Powers does not apply."
+  ]
+ },
+ "lotr:Gandalf": {
+  "flight": [
+   "no",
+   "Gandalf is carried by Gwaihir as a passenger when he needs rescue; he fights with both feet on the ground."
+  ],
+  "aquatic": [
+   "no",
+   "Gandalf fights on land with a staff, the sword Glamdring and fire; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Gandalf's attacks are a staff, the sword Glamdring and fire; none of them freezes a target, and he does not command cold."
+  ],
+  "tech": [
+   "no",
+   "Gandalf relies on a spirit nature; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "teleport": [
+   "no",
+   "Gandalf crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Gandalf seems to grow and darken when he is angry with Bilbo; it is a show of power, and he stays the size of a man."
+  ],
+  "women": [
+   "no",
+   "Gandalf is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Gandalf's signature look is gray robes and a pointed hat; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Gandalf is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Gandalf is a Maia, a spirit older than the world, with the might of such a spirit beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Gandalf|Gandalf the White": {
+  "flight": [
+   "no",
+   "Gandalf the White gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "aquatic": [
+   "no",
+   "Gandalf the White fights on land with a staff, the sword Glamdring and fire; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Gandalf the White's attacks are a staff, the sword Glamdring and fire; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Gandalf the White drives off the Nazgûl with a beam of white light; the lightning feats belong to his gray days and to the fight on the peak."
+  ],
+  "tech": [
+   "no",
+   "Gandalf the White relies on a spirit nature rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Gandalf the White rides openly on Shadowfax and announces himself at Edoras, Isengard and Minas Tirith."
+  ],
+  "teleport": [
+   "no",
+   "Gandalf the White crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Gandalf the White is the height of a tall old man, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Gandalf the White is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Gandalf the White's signature look is white robes and a white staff; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Gandalf the White is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Gandalf the White is a Maia, a spirit older than the world, with the might of such a spirit beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Gandalf|Olórin (Uncloaked Maia)": {
+  "flight": [
+   "no",
+   "Olórin (Uncloaked Maia) gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "aquatic": [
+   "no",
+   "Olórin (Uncloaked Maia) fights on land with a staff, the sword Glamdring and fire; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Olórin (Uncloaked Maia)'s attacks are a staff, the sword Glamdring and fire; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Olórin is known in Valinor for wisdom and gentle visions; the lightning feats come later with the staff of Gandalf."
+  ],
+  "tech": [
+   "no",
+   "Olórin (Uncloaked Maia) relies on a spirit nature rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "teleport": [
+   "no",
+   "Olórin (Uncloaked Maia) crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Olórin comforts and inspires in Valinor, where Estë is the healer; the healing feats come later as Gandalf."
+  ],
+  "giants": [
+   "no",
+   "Olórin (Uncloaked Maia) is the height of a tall old man, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Olórin (Uncloaked Maia) is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Olórin (Uncloaked Maia)'s signature look is an unseen spirit or the likeness of an Elf; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Olórin (Uncloaked Maia) is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Olórin (Uncloaked Maia) is a Maia, a spirit older than the world, with the might of such a spirit beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Gil-galad": {
+  "flight": [
+   "no",
+   "Gil-galad gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Gil-galad receives two of the Three Rings and passes them on to Elrond and Círdan; in battle he uses a spear."
+  ],
+  "psychic": [
+   "no",
+   "Gil-galad beats opponents with the spear Aeglos; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Gil-galad fights on land with the spear Aeglos; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Gil-galad's attacks are the spear Aeglos; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Gil-galad carries a spear whose name means icicle; it is a sharp point and chills no one."
+  ],
+  "electric": [
+   "no",
+   "Gil-galad's attacks are the spear Aeglos; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Gil-galad relies on elven skill, long training and fine weapons; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Gil-galad confronts opponents openly with the spear Aeglos; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Gil-galad crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Gil-galad survives through elven toughness and battle skill; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Gil-galad is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Gil-galad is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Gil-galad's signature look is blue and silver with a field of stars; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Gil-galad is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Gil-galad is one of the Elves, who do not age or sicken and see and endure beyond human limits, so No Powers does not apply."
+  ]
+ },
+ "lotr:Gimli": {
+  "flight": [
+   "no",
+   "Gimli gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Gimli's abilities come from dwarven strength and stubbornness, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Gimli beats opponents with throwing axes and a battle axe; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Gimli fights on land with throwing axes and a battle axe; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Gimli's attacks are throwing axes and a battle axe; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Gimli's attacks are throwing axes and a battle axe; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Gimli's attacks are throwing axes and a battle axe; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Gimli relies on dwarven strength and stubbornness; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Gimli confronts opponents openly with throwing axes and a battle axe; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Gimli crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Gimli survives through dwarven toughness and mail; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Gimli is about four and a half feet tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Gimli is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Gimli's signature look is brown leather and chain mail; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Gimli is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Glaurung": {
+  "flight": [
+   "no",
+   "Glaurung gets around by crawling, having no wings; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Glaurung binds people with his eyes, which is counted as power over minds; he casts no other spell."
+  ],
+  "aquatic": [
+   "no",
+   "Glaurung fights on land with fire and a binding gaze; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Glaurung's attacks are fire and a binding gaze; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Glaurung's attacks are fire and a binding gaze; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Glaurung relies on his nature as a dragon filled with the spirit of Morgoth; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Glaurung confronts opponents openly with fire and a binding gaze; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Glaurung crosses the distance by crawling, having no wings; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Glaurung survives through thick scales on all but his belly; he does not regenerate wounds or heal other people."
+  ],
+  "women": [
+   "no",
+   "Glaurung is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Glaurung's signature look is golden scales; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Glaurung is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Glaurung is the first of the dragons, with fire, psychic, giants powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Glorfindel": {
+  "flight": [
+   "no",
+   "Glorfindel gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Glorfindel shines in the unseen world and frightens the Nazgûl by what he is; he casts no spell in doing it."
+  ],
+  "psychic": [
+   "no",
+   "Glorfindel beats opponents with sword and the terror he strikes into wraiths; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Glorfindel drives the Riders into the ford; the flood that takes them is sent by Elrond."
+  ],
+  "fire": [
+   "no",
+   "Glorfindel's attacks are sword and the terror he strikes into wraiths; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Glorfindel's attacks are sword and the terror he strikes into wraiths; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Glorfindel's attacks are sword and the terror he strikes into wraiths; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Glorfindel relies on elven skill, long training and fine weapons; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Glorfindel confronts opponents openly with sword and the terror he strikes into wraiths; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Glorfindel crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Glorfindel eases the cold in the shoulder of Frodo on the road, a first aid that leaves the real cure to Elrond."
+  ],
+  "giants": [
+   "no",
+   "Glorfindel is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Glorfindel is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Glorfindel's signature look is golden hair and shining white clothes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Glorfindel is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Glorfindel is one of the Elves, who do not age or sicken and see and endure beyond human limits, so No Powers does not apply."
+  ]
+ },
+ "lotr:Glóin": {
+  "flight": [
+   "no",
+   "Glóin gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Glóin's abilities come from dwarven strength and stubbornness, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Glóin beats opponents with an axe; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Glóin fights on land with an axe; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Glóin is good at lighting campfires with a tinder box; he does not fight with flame."
+  ],
+  "ice": [
+   "no",
+   "Glóin's attacks are an axe; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Glóin's attacks are an axe; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Glóin relies on dwarven strength and stubbornness; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Glóin confronts opponents openly with an axe; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Glóin crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Glóin survives through dwarven toughness and mail; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Glóin is about four and a half feet tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Glóin is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Glóin's signature look is brown clothes and a brown-red beard; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Glóin is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Gollum (Sméagol)": {
+  "flight": [
+   "no",
+   "Gollum (Sméagol) gets around on all fours, climbing head first; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Gollum owned the Ring for centuries and lost it before the story begins; he has no spell and no enchanted thing to use."
+  ],
+  "psychic": [
+   "no",
+   "Gollum (Sméagol) beats opponents with strangling fingers and sharp teeth; he does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Gollum (Sméagol)'s attacks are strangling fingers and sharp teeth; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Gollum (Sméagol)'s attacks are strangling fingers and sharp teeth; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Gollum (Sméagol)'s attacks are strangling fingers and sharp teeth; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Gollum relies on long years in the dark; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "teleport": [
+   "no",
+   "Gollum (Sméagol) crosses the distance on all fours, climbing head first; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Gollum (Sméagol) survives through quickness and wiry strength; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Gollum (Sméagol) is about three and a half feet tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Gollum (Sméagol) is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Gollum (Sméagol)'s signature look is pale gray skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Gollum (Sméagol) is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Gollum has lived almost five hundred years more than a Hobbit should because of the Ring, so No Powers does not apply."
+  ]
+ },
+ "lotr:Gollum (Sméagol)|Sméagol (Before the Ring)": {
+  "flight": [
+   "no",
+   "Sméagol (Before the Ring) gets around on foot and by small boat; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Sméagol (Before the Ring)'s abilities come from curiosity and quick hands, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Sméagol (Before the Ring) beats opponents with strangling fingers and sharp teeth; he does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Sméagol (Before the Ring)'s attacks are strangling fingers and sharp teeth; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Sméagol (Before the Ring)'s attacks are strangling fingers and sharp teeth; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Sméagol (Before the Ring)'s attacks are strangling fingers and sharp teeth; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Sméagol (Before the Ring) relies on curiosity and quick hands rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Sméagol does his sneaking and spying after he has the Ring to hide him; at this time he is a fisherman with his cousin."
+  ],
+  "teleport": [
+   "no",
+   "Sméagol (Before the Ring) crosses the distance on foot and by small boat; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Sméagol (Before the Ring) survives through quickness and wiry strength; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Sméagol (Before the Ring) is about three and a half feet tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Sméagol (Before the Ring) is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Sméagol (Before the Ring)'s signature look is plain river-folk clothes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Sméagol (Before the Ring) is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Gorbag": {
+  "flight": [
+   "no",
+   "Gorbag gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Gorbag's abilities come from brute strength and numbers, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Gorbag beats opponents with a red-tipped knife and a scimitar; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Gorbag fights on land with a red-tipped knife and a scimitar; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Gorbag's attacks are a red-tipped knife and a scimitar; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Gorbag's attacks are a red-tipped knife and a scimitar; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Gorbag's attacks are a red-tipped knife and a scimitar; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Gorbag relies on brute strength and numbers; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Gorbag confronts opponents openly with a red-tipped knife and a scimitar; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Gorbag crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Gorbag survives through armor and thick hide; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Gorbag is no taller than a big Man, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Gorbag is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Gorbag's signature look is black Mordor orc armor; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Gorbag is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Gothmog (Lord of Balrogs)": {
+  "flight": [
+   "no",
+   "Gothmog (Lord of Balrogs) gets around on foot; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Gothmog (Lord of Balrogs)'s abilities come from a spirit nature, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Gothmog (Lord of Balrogs) beats opponents with a whip of flame and a burning sword; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Gothmog drowns when Ecthelion pushes him into the fountain of the king; water is what kills him."
+  ],
+  "ice": [
+   "no",
+   "Gothmog (Lord of Balrogs)'s attacks are a whip of flame and a burning sword; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Gothmog (Lord of Balrogs)'s attacks are a whip of flame and a burning sword; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Gothmog relies on a spirit nature; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Gothmog (Lord of Balrogs) confronts opponents openly with a whip of flame and a burning sword; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Gothmog (Lord of Balrogs) crosses the distance on foot; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Gothmog (Lord of Balrogs) survives through shadow, flame and sheer might; he does not regenerate wounds or heal other people."
+  ],
+  "women": [
+   "no",
+   "Gothmog (Lord of Balrogs) is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Gothmog is a Balrog of shadow and flame; the body is dark and the fire is what burns around it."
+  ],
+  "kids": [
+   "no",
+   "Gothmog (Lord of Balrogs) is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Gothmog (Lord of Balrogs) is a Balrog, a fallen spirit of fire, with the might of such a spirit beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Gríma Wormtongue": {
+  "flight": [
+   "no",
+   "Gríma Wormtongue gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Gríma Wormtongue's abilities come from training and courage, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Gríma weakens Théoden with lies and poison; any mastery over the mind of the king belongs to Saruman."
+  ],
+  "aquatic": [
+   "no",
+   "Gríma Wormtongue fights on land with whispered lies and a hidden knife; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Gríma Wormtongue's attacks are whispered lies and a hidden knife; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Gríma Wormtongue's attacks are whispered lies and a hidden knife; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Gríma Wormtongue's attacks are whispered lies and a hidden knife; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Gríma Wormtongue relies on training and courage; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Gríma works in plain sight as the chief counsellor of the king, trusted at court until Gandalf exposes him."
+  ],
+  "teleport": [
+   "no",
+   "Gríma Wormtongue crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Gríma Wormtongue survives through armor and stamina; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Gríma Wormtongue is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Gríma Wormtongue is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Gríma Wormtongue's signature look is black robes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Gríma Wormtongue is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Gwaihir": {
+  "magic": [
+   "no",
+   "Gwaihir's abilities come from the strength of a giant bird, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Gwaihir beats opponents with talons and beak; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Gwaihir fights on land with talons and beak; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Gwaihir's attacks are talons and beak; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Gwaihir's attacks are talons and beak; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Gwaihir's attacks are talons and beak; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Gwaihir relies on the strength of a giant bird; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Gwaihir confronts opponents openly with talons and beak; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Gwaihir crosses the distance on the wing; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Gwaihir survives through speed and height; he does not regenerate wounds or heal other people."
+  ],
+  "women": [
+   "no",
+   "Gwaihir is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Gwaihir's signature look is brown and gold feathers; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Gwaihir is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Gwaihir is a Great Eagle, with flight and enormous wings beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Huan the Hound": {
+  "flight": [
+   "no",
+   "Huan the Hound gets around on four legs; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Huan is a tireless hound who may speak three times in his life; he wins by teeth and casts no spell."
+  ],
+  "psychic": [
+   "no",
+   "Huan understands speech and speaks aloud three times; there is nothing mental about how he fights."
+  ],
+  "aquatic": [
+   "no",
+   "Huan the Hound fights on land with jaws that hold even Sauron; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Huan the Hound's attacks are jaws that hold even Sauron; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Huan the Hound's attacks are jaws that hold even Sauron; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Huan the Hound's attacks are jaws that hold even Sauron; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Huan the Hound relies on his birth as a hound of Valinor; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Huan the Hound confronts opponents openly with jaws that hold even Sauron; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Huan the Hound crosses the distance on four legs; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Huan brings Lúthien an herb for Beren; she does the healing with it."
+  ],
+  "giants": [
+   "no",
+   "Huan the Hound is as large as a small horse, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Huan the Hound is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Huan the Hound's signature look is gray fur; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Huan the Hound is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Huan the Hound is a hound of the Valar, with undying strength and rare speech beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Húrin Thalion": {
+  "flight": [
+   "no",
+   "Húrin Thalion gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Húrin Thalion's abilities come from training and courage, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Húrin is made to watch his family through the eyes of Morgoth; the power is wielded on him and is not his."
+  ],
+  "aquatic": [
+   "no",
+   "Húrin Thalion fights on land with a two-handed axe; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Húrin Thalion's attacks are a two-handed axe; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Húrin Thalion's attacks are a two-handed axe; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Húrin Thalion's attacks are a two-handed axe; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Húrin Thalion relies on training and courage; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Húrin Thalion confronts opponents openly with a two-handed axe; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Húrin Thalion crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Húrin Thalion survives through armor and stamina; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Húrin Thalion is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Húrin Thalion is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Húrin Thalion's signature look is black clothes of a freed captive; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Húrin Thalion is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Idril Celebrindal": {
+  "flight": [
+   "no",
+   "Idril Celebrindal gets around on foot or on horseback; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "magic": [
+   "no",
+   "Idril Celebrindal's abilities come from elven skill, long training and fine weapons, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Idril Celebrindal beats opponents with foresight and a knife; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Idril Celebrindal fights on land with foresight and a knife; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Idril Celebrindal's attacks are foresight and a knife; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Idril Celebrindal's attacks are foresight and a knife; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Idril Celebrindal's attacks are foresight and a knife; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Idril Celebrindal relies on elven skill, long training and fine weapons; the world of the story has no powered armor, robots or electronics for her to use."
+  ],
+  "stealth": [
+   "no",
+   "Idril has a secret way dug out of Gondolin and leads the survivors through it; it is an escape tunnel planned with foresight, and she fights Maeglin openly."
+  ],
+  "teleport": [
+   "no",
+   "Idril Celebrindal crosses the distance on foot or on horseback; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Idril Celebrindal survives through elven toughness and battle skill; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Idril Celebrindal is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Idril Celebrindal's signature look is golden hair and bare silver-white feet; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Idril Celebrindal is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Idril Celebrindal is one of the Elves, who do not age or sicken and see and endure beyond human limits, so No Powers does not apply."
+  ]
+ },
+ "lotr:Irmo (Lórien)": {
+  "flight": [
+   "no",
+   "Irmo (Lórien) gets around at will across the Blessed Realm on foot; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "aquatic": [
+   "no",
+   "Irmo (Lórien) fights on land with dreams and visions; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Irmo (Lórien)'s attacks are dreams and visions; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Irmo (Lórien)'s attacks are dreams and visions; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Irmo (Lórien)'s attacks are dreams and visions; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Irmo relies on divine nature; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Irmo (Lórien) confronts opponents openly with dreams and visions; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Irmo (Lórien) crosses the distance at will across the Blessed Realm on foot; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Irmo keeps the gardens where the weary rest, and the healing there is the work of his wife Estë."
+  ],
+  "giants": [
+   "no",
+   "Irmo (Lórien) is taller than the tallest Elves though not gigantic in ordinary form, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Irmo (Lórien) is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Irmo (Lórien)'s signature look is silver and gray robes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Irmo (Lórien) is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Irmo (Lórien) is one of the Valar, the powers who govern the world, with divine might beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Isildur": {
+  "flight": [
+   "no",
+   "Isildur gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Isildur's abilities come from training and courage, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Isildur beats opponents with the shards of Narsil and a sword; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Isildur swims the Anduin once in flight, and it is there that he loses the Ring and is shot; he does no fighting in water."
+  ],
+  "fire": [
+   "no",
+   "Isildur's attacks are the shards of Narsil and a sword; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Isildur's attacks are the shards of Narsil and a sword; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Isildur's attacks are the shards of Narsil and a sword; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Isildur relies on training and courage; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "teleport": [
+   "no",
+   "Isildur crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Isildur survives through armor and stamina; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Isildur is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Isildur is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Isildur's signature look is silver Númenórean armor; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Isildur is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Khamûl the Easterling": {
+  "magic": [
+   "no",
+   "Khamûl hunts by smell and by fear and serves as the second of the Nine; the spells in the tale are cast by the Witch-king."
+  ],
+  "psychic": [
+   "no",
+   "Khamûl spreads dread to everyone near him, a cloud of fear that reads and commands no thoughts."
+  ],
+  "aquatic": [
+   "no",
+   "Khamûl the Easterling fights on land with a sword, a Morgul-knife and dread; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Khamûl the Easterling's attacks are a sword, a Morgul-knife and dread; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Khamûl the Easterling's attacks are a sword, a Morgul-knife and dread; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Khamûl the Easterling's attacks are a sword, a Morgul-knife and dread; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Khamûl the Easterling relies on the Ring that enslaved him; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "teleport": [
+   "no",
+   "Khamûl the Easterling crosses the distance on a black horse or a winged fell beast; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Khamûl the Easterling survives through a body that ordinary weapons do not harm; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Khamûl the Easterling is the height of a tall man, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Khamûl the Easterling is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Khamûl the Easterling's signature look is black robes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Khamûl the Easterling is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Khamûl the Easterling is a Ringwraith, a man faded into an undead shadow, with invisibility and terror beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Landroval": {
+  "magic": [
+   "no",
+   "Landroval's abilities come from the strength of a giant bird, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Landroval beats opponents with talons and beak; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Landroval fights on land with talons and beak; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Landroval's attacks are talons and beak; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Landroval's attacks are talons and beak; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Landroval's attacks are talons and beak; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Landroval relies on the strength of a giant bird; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Landroval confronts opponents openly with talons and beak; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Landroval crosses the distance on the wing; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Landroval survives through speed and height; he does not regenerate wounds or heal other people."
+  ],
+  "women": [
+   "no",
+   "Landroval is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Landroval's signature look is brown and gold feathers; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Landroval is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Landroval is a Great Eagle, with flight and enormous wings beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Legolas": {
+  "flight": [
+   "no",
+   "Legolas hangs from a giant bat for a few seconds in one Hobbit film; he otherwise fights from the ground or a horse."
+  ],
+  "magic": [
+   "no",
+   "Legolas's abilities come from elven skill, long training and fine weapons, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Legolas beats opponents with a longbow and white knives; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Legolas fights on land with a longbow and white knives; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Legolas's attacks are a longbow and white knives; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Legolas's attacks are a longbow and white knives; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Legolas's attacks are a longbow and white knives; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Legolas relies on elven skill, long training and fine weapons; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Legolas walks without a sound as Elves do, and he uses it for scouting ahead; in every battle he shoots in plain view."
+  ],
+  "teleport": [
+   "no",
+   "Legolas crosses the distance on light feet, even over snow; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Legolas survives through elven toughness and battle skill; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Legolas is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Legolas is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Legolas's signature look is a green and brown Mirkwood tunic; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Legolas is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Legolas is one of the Elves, who do not age or sicken and see and endure beyond human limits, so No Powers does not apply."
+  ]
+ },
+ "lotr:Lúthien Tinúviel": {
+  "flight": [
+   "no",
+   "Lúthien wears the bat-skin of Thuringwethil for one journey to Angband; the borrowed wings are gone afterwards, and she walks."
+  ],
+  "psychic": [
+   "no",
+   "Lúthien puts foes to sleep with an enchanted song, which is counted as magic; she does not read or steer thoughts."
+  ],
+  "aquatic": [
+   "no",
+   "Lúthien Tinúviel fights on land with songs of sleep and power; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Lúthien Tinúviel's attacks are songs of sleep and power; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Lúthien Tinúviel's attacks are songs of sleep and power; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Lúthien Tinúviel's attacks are songs of sleep and power; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Lúthien Tinúviel relies on elven skill, long training and fine weapons; the world of the story has no powered armor, robots or electronics for her to use."
+  ],
+  "teleport": [
+   "no",
+   "Lúthien Tinúviel crosses the distance on foot or on horseback; she does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Lúthien Tinúviel is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Lúthien Tinúviel's signature look is a blue mantle and a cloak of shadowy hair; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Lúthien Tinúviel is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Lúthien Tinúviel is one of the Elves, who do not age or sicken and see and endure beyond human limits, so No Powers does not apply."
+  ]
+ },
+ "lotr:Mablung": {
+  "flight": [
+   "no",
+   "Mablung gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Mablung's abilities come from elven skill, long training and fine weapons, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Mablung beats opponents with a heavy hand with sword and spear; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Mablung fights on land with a heavy hand with sword and spear; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Mablung's attacks are a heavy hand with sword and spear; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Mablung's attacks are a heavy hand with sword and spear; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Mablung's attacks are a heavy hand with sword and spear; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Mablung relies on elven skill, long training and fine weapons; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Mablung confronts opponents openly with a heavy hand with sword and spear; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Mablung crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Mablung survives through elven toughness and battle skill; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Mablung is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Mablung is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Mablung's signature look is green woodland clothes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Mablung is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Mablung is one of the Elves, who do not age or sicken and see and endure beyond human limits, so No Powers does not apply."
+  ]
+ },
+ "lotr:Maedhros": {
+  "flight": [
+   "no",
+   "Maedhros gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Maedhros's abilities come from elven skill, long training and fine weapons, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Maedhros beats opponents with a sword in his left hand; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Maedhros fights on land with a sword in his left hand; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Maedhros's attacks are a sword in his left hand; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Maedhros's attacks are a sword in his left hand; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Maedhros's attacks are a sword in his left hand; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Maedhros relies on elven skill, long training and fine weapons; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Maedhros confronts opponents openly with a sword in his left hand; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Maedhros crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Maedhros survives through elven toughness and battle skill; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Maedhros is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Maedhros is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Maedhros has red hair, and hair alone does not count; no red costume is described for him."
+  ],
+  "kids": [
+   "no",
+   "Maedhros is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Maedhros is one of the Elves, who do not age or sicken and see and endure beyond human limits, so No Powers does not apply."
+  ]
+ },
+ "lotr:Maglor": {
+  "flight": [
+   "no",
+   "Maglor gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Maglor is the greatest singer of the Noldor and his songs are laments; none of them works a spell."
+  ],
+  "psychic": [
+   "no",
+   "Maglor beats opponents with sword, cavalry and song; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Maglor fights on land with sword, cavalry and song; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Maglor's attacks are sword, cavalry and song; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Maglor's attacks are sword, cavalry and song; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Maglor's attacks are sword, cavalry and song; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Maglor relies on elven skill, long training and fine weapons; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Maglor confronts opponents openly with sword, cavalry and song; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Maglor crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Maglor survives through elven toughness and battle skill; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Maglor is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Maglor is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Maglor is described by his voice and harp; no red costume is given to him in the books."
+  ],
+  "kids": [
+   "no",
+   "Maglor is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Maglor is one of the Elves, who do not age or sicken and see and endure beyond human limits, so No Powers does not apply."
+  ]
+ },
+ "lotr:Manwë": {
+  "flight": [
+   "no",
+   "Manwë sits on the highest mountain and sends the Eagles to fly for him; he commands the air and keeps his throne."
+  ],
+  "psychic": [
+   "no",
+   "Manwë sees far from his throne beside Varda; sight over distance is not reading or steering a mind."
+  ],
+  "aquatic": [
+   "no",
+   "Manwë fights on land with the winds of the world; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Manwë's attacks are the winds of the world; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Manwë's attacks are the winds of the world; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Manwë rules wind and cloud; the lightning in the stories is not thrown by his hand at any foe."
+  ],
+  "tech": [
+   "no",
+   "Manwë relies on divine nature; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Manwë confronts opponents openly with the winds of the world; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Manwë crosses the distance at will across the Blessed Realm on foot; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Manwë survives through an undying divine form; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Manwë is taller than the tallest Elves though not gigantic in ordinary form, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Manwë is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Manwë's signature look is blue robes and sapphire eyes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Manwë is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Manwë is one of the Valar, the powers who govern the world, with divine might beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Melian": {
+  "flight": [
+   "no",
+   "Melian gets around on foot or on horseback; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "psychic": [
+   "no",
+   "Melian guesses that Galadriel is hiding something and foresees who will pass her Girdle; insight and prophecy are not mind reading."
+  ],
+  "aquatic": [
+   "no",
+   "Melian fights on land with enchantment and foresight; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Melian's attacks are enchantment and foresight; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Melian's attacks are enchantment and foresight; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Melian's attacks are enchantment and foresight; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Melian relies on a spirit nature; the world of the story has no powered armor, robots or electronics for her to use."
+  ],
+  "stealth": [
+   "no",
+   "Melian confronts opponents openly with enchantment and foresight; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Melian crosses the distance on foot or on horseback; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Melian frees Húrin from a lie by gentle words; the wounds and illnesses of Doriath are tended by others."
+  ],
+  "giants": [
+   "no",
+   "Melian is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Melian's signature look is white and silver robes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Melian is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Melian is a Maia, a spirit older than the world, with the might of such a spirit beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Meriadoc Brandybuck": {
+  "flight": [
+   "no",
+   "Meriadoc Brandybuck gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Meriadoc strikes the Witch-king with an old enchanted blade that burns away after one blow; he has no magic of his own."
+  ],
+  "psychic": [
+   "no",
+   "Meriadoc Brandybuck beats opponents with a blade from the Barrow-downs; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Meriadoc Brandybuck fights on land with a blade from the Barrow-downs; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Meriadoc Brandybuck's attacks are a blade from the Barrow-downs; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Meriadoc Brandybuck's attacks are a blade from the Barrow-downs; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Meriadoc Brandybuck's attacks are a blade from the Barrow-downs; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Meriadoc Brandybuck relies on pluck and good friends; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Meriadoc rides to battle hidden under the cloak of Dernhelm, a trick that belongs to Éowyn and not to him."
+  ],
+  "teleport": [
+   "no",
+   "Meriadoc Brandybuck crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Meriadoc Brandybuck survives through small size and luck; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Meriadoc Brandybuck is about three and a half feet tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Meriadoc Brandybuck is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Meriadoc Brandybuck's signature look is green and brown hobbit clothes, later the livery of Rohan; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Meriadoc Brandybuck is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Morgoth (Melkor)": {
+  "flight": [
+   "no",
+   "Morgoth strides over mountains and seas in his early shape; his air force is made of dragons bred for him."
+  ],
+  "aquatic": [
+   "no",
+   "Morgoth (Melkor) fights on land with the hammer Grond, fire and dread; he is not a water fighter and does not breathe or control water."
+  ],
+  "electric": [
+   "no",
+   "Morgoth fights with fire, cold and a hammer whose blows split the ground; bolts of lightning are not his weapon."
+  ],
+  "tech": [
+   "no",
+   "Morgoth relies on divine nature; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Morgoth slips into Valinor under a cloak of darkness that Ungoliant weaves; the hiding is hers."
+  ],
+  "teleport": [
+   "no",
+   "Morgoth (Melkor) crosses the distance on foot; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Morgoth never recovers from the wounds of Fingolfin and limps ever after."
+  ],
+  "women": [
+   "no",
+   "Morgoth (Melkor) is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Morgoth (Melkor)'s signature look is black armor and an iron crown; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Morgoth (Melkor) is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Morgoth (Melkor) is one of the Valar, the powers who govern the world, with divine might beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Morgoth (Melkor)|Melkor Unbound": {
+  "flight": [
+   "no",
+   "Melkor Unbound gets around on foot; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "aquatic": [
+   "no",
+   "Melkor Unbound fights on land with the hammer Grond, fire and dread; he is not a water fighter and does not breathe or control water."
+  ],
+  "electric": [
+   "no",
+   "Melkor Unbound's attacks are the hammer Grond, fire and dread; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Melkor Unbound relies on divine nature rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Melkor Unbound confronts opponents openly with the hammer Grond, fire and dread; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Melkor Unbound crosses the distance on foot; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Melkor Unbound survives through an undying divine form; he does not regenerate wounds or heal other people."
+  ],
+  "women": [
+   "no",
+   "Melkor Unbound is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Melkor Unbound's signature look is a mountain of ice and dark crowned with smoke and fire; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Melkor Unbound is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Melkor Unbound is one of the Valar, the powers who govern the world, with divine might beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Mouth of Sauron": {
+  "flight": [
+   "no",
+   "Mouth of Sauron gets around on a black horse; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "psychic": [
+   "no",
+   "The Mouth of Sauron torments the captains at the Black Gate with a mail coat and lies; he taunts and does not touch minds."
+  ],
+  "aquatic": [
+   "no",
+   "Mouth of Sauron fights on land with sorcery and cruel words; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Mouth of Sauron's attacks are sorcery and cruel words; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Mouth of Sauron's attacks are sorcery and cruel words; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Mouth of Sauron's attacks are sorcery and cruel words; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Mouth of Sauron relies on black sorcery; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Mouth of Sauron confronts opponents openly with sorcery and cruel words; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Mouth of Sauron crosses the distance on a black horse; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Mouth of Sauron survives through armor and the fear of his master; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Mouth of Sauron is the height of a tall man, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Mouth of Sauron is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Mouth of Sauron's signature look is a black robe and a tall black helmet; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Mouth of Sauron is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "The Mouth of Sauron is a man by birth, but he wields great sorcery learned from Sauron, so No Powers does not apply."
+  ]
+ },
+ "lotr:Nessa": {
+  "flight": [
+   "no",
+   "Nessa gets around on foot, faster than deer; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "magic": [
+   "no",
+   "Nessa is known for running with deer and for dancing; no spell or enchantment is part of what she does."
+  ],
+  "psychic": [
+   "no",
+   "Nessa beats opponents with speed and dance; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Nessa fights on land with speed and dance; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Nessa's attacks are speed and dance; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Nessa's attacks are speed and dance; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Nessa's attacks are speed and dance; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Nessa relies on divine nature; the world of the story has no powered armor, robots or electronics for her to use."
+  ],
+  "stealth": [
+   "no",
+   "Nessa confronts opponents openly with speed and dance; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Nessa crosses the distance on foot, faster than deer; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Nessa survives through an undying divine form; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Nessa is taller than the tallest Elves though not gigantic in ordinary form, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Nessa's signature look is the brown of the deer she loves; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Nessa is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Nessa is one of the Valar, the powers who govern the world, with divine might beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Nienna": {
+  "flight": [
+   "no",
+   "Nienna gets around at will across the Blessed Realm on foot; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "psychic": [
+   "no",
+   "Nienna teaches pity and endurance to those who listen; she consoles and does not enter their minds."
+  ],
+  "aquatic": [
+   "no",
+   "Nienna weeps for the wounds of the world; tears are her sign, and seas and rivers belong to Ulmo."
+  ],
+  "fire": [
+   "no",
+   "Nienna's attacks are pity and tears; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Nienna's attacks are pity and tears; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Nienna's attacks are pity and tears; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Nienna relies on divine nature; the world of the story has no powered armor, robots or electronics for her to use."
+  ],
+  "stealth": [
+   "no",
+   "Nienna confronts opponents openly with pity and tears; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Nienna crosses the distance at will across the Blessed Realm on foot; she does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Nienna is taller than the tallest Elves though not gigantic in ordinary form, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Nienna's signature look is a gray hood; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Nienna is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Nienna is one of the Valar, the powers who govern the world, with divine might beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Nienor Níniel": {
+  "flight": [
+   "no",
+   "Nienor Níniel gets around on foot or on horseback; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "magic": [
+   "no",
+   "Nienor Níniel's abilities come from training and courage, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Nienor loses her memory to the spell of Glaurung; she suffers that power and does not wield it."
+  ],
+  "aquatic": [
+   "no",
+   "Nienor Níniel fights on land with nothing but her courage; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Nienor Níniel's attacks are nothing but her courage; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Nienor Níniel's attacks are nothing but her courage; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Nienor Níniel's attacks are nothing but her courage; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Nienor Níniel relies on training and courage; the world of the story has no powered armor, robots or electronics for her to use."
+  ],
+  "stealth": [
+   "no",
+   "Nienor Níniel confronts opponents openly with nothing but her courage; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Nienor Níniel crosses the distance on foot or on horseback; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Nienor Níniel survives through armor and stamina; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Nienor Níniel is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Nienor Níniel's signature look is white mourning clothes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Nienor Níniel is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Námo (Mandos)": {
+  "flight": [
+   "no",
+   "Námo (Mandos) gets around at will across the Blessed Realm on foot; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "psychic": [
+   "no",
+   "Námo knows what is fated and pronounces it; foreknowledge is not reading or steering a mind."
+  ],
+  "aquatic": [
+   "no",
+   "Námo (Mandos) fights on land with doom and judgement; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Námo (Mandos)'s attacks are doom and judgement; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Námo (Mandos)'s attacks are doom and judgement; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Námo (Mandos)'s attacks are doom and judgement; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Námo relies on divine nature; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Námo (Mandos) confronts opponents openly with doom and judgement; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Námo summons the spirits of dead Elves to his halls; that is a call to the dead and no gate for the living."
+  ],
+  "healing": [
+   "no",
+   "Námo (Mandos) survives through an undying divine form; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Námo (Mandos) is taller than the tallest Elves though not gigantic in ordinary form, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Námo (Mandos) is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Námo (Mandos)'s signature look is dark robes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Námo (Mandos) is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Námo (Mandos) is one of the Valar, the powers who govern the world, with divine might beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Oromë": {
+  "flight": [
+   "no",
+   "Oromë rides Nahar over land and sea with hooves that strike sparks; the horse gallops and has no wings."
+  ],
+  "psychic": [
+   "no",
+   "Oromë beats opponents with a great horn, a spear and a bow; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Oromë fights on land with a great horn, a spear and a bow; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Oromë's attacks are a great horn, a spear and a bow; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Oromë's attacks are a great horn, a spear and a bow; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Oromë's attacks are a great horn, a spear and a bow; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Oromë relies on divine nature; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Oromë confronts opponents openly with a great horn, a spear and a bow; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Oromë crosses the distance on the horse Nahar; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Oromë survives through an undying divine form; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Oromë is taller than the tallest Elves though not gigantic in ordinary form, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Oromë is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Oromë's signature look is the green of a huntsman; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Oromë is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Oromë is one of the Valar, the powers who govern the world, with divine might beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Ossë": {
+  "flight": [
+   "no",
+   "Ossë gets around through the coastal seas; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "psychic": [
+   "no",
+   "Ossë beats opponents with storms at sea; he does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Ossë's attacks are storms at sea; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Ossë's attacks are storms at sea; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Ossë raises storms of wind and wave to wreck ships; it is water that breaks them, and no bolt is his."
+  ],
+  "tech": [
+   "no",
+   "Ossë relies on a spirit nature; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Ossë confronts opponents openly with storms at sea; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Ossë crosses the distance through the coastal seas; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Ossë survives through an undying spirit nature; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Ossë is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Ossë is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Ossë's signature look is blue sea waves; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Ossë is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Ossë is a Maia, a spirit older than the world, with the might of such a spirit beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Peregrin Took": {
+  "flight": [
+   "no",
+   "Peregrin Took gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Peregrin Took's abilities come from pluck and good friends, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Peregrin looks into a palantír and is questioned by Sauron; the stone and the Dark Lord hold that power, not he."
+  ],
+  "aquatic": [
+   "no",
+   "Peregrin Took fights on land with a short sword and lucky boldness; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Peregrin helps light a beacon in the film and sets off a firework by mistake; he does not fight with flame."
+  ],
+  "ice": [
+   "no",
+   "Peregrin Took's attacks are a short sword and lucky boldness; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Peregrin Took's attacks are a short sword and lucky boldness; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Peregrin Took relies on pluck and good friends; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Peregrin Took confronts opponents openly with a short sword and lucky boldness; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Peregrin Took crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Peregrin Took survives through small size and luck; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Peregrin Took is about three and a half feet tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Peregrin Took is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Peregrin Took's signature look is green and brown hobbit clothes, later the livery of Gondor; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Peregrin Took is twenty-eight when he sets out, young for a Hobbit but a sworn soldier of Gondor in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Quickbeam": {
+  "flight": [
+   "no",
+   "Quickbeam gets around on long striding legs; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Quickbeam's abilities come from the slow strength of trees, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Quickbeam beats opponents with hands and feet that break stone; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Quickbeam fights on land with hands and feet that break stone; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Quickbeam fears the fires of Isengard, where another Ent burns; flame is an enemy to his kind."
+  ],
+  "ice": [
+   "no",
+   "Quickbeam's attacks are hands and feet that break stone; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Quickbeam's attacks are hands and feet that break stone; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Quickbeam relies on the slow strength of trees; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Quickbeam confronts opponents openly with hands and feet that break stone; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Quickbeam crosses the distance on long striding legs; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Quickbeam survives through a hide like bark; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Quickbeam is only called tall for a young Ent; the fourteen feet given for Treebeard are not given for him."
+  ],
+  "women": [
+   "no",
+   "Quickbeam is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Quickbeam's signature look is brown-gray rowan bark; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Quickbeam is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Quickbeam is an Ent, a shepherd of the trees, with the strength of tree roots beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Radagast": {
+  "flight": [
+   "no",
+   "Radagast talks to birds and sends them as messengers; he himself travels by rabbit sled."
+  ],
+  "psychic": [
+   "no",
+   "Radagast beats opponents with a staff, birds and beasts; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Radagast fights on land with a staff, birds and beasts; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Radagast's attacks are a staff, birds and beasts; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Radagast's attacks are a staff, birds and beasts; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Radagast's attacks are a staff, birds and beasts; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Radagast relies on a spirit nature; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Radagast blunders into Dol Guldur on foot and has to run from what he finds; he is not a spy."
+  ],
+  "teleport": [
+   "no",
+   "Radagast crosses the distance on a sled drawn by rabbits; he does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Radagast is the height of a tall old man, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Radagast is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Radagast's signature look is brown robes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Radagast is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Radagast is a Maia, a spirit older than the world, with the might of such a spirit beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Samwise Gamgee": {
+  "flight": [
+   "no",
+   "Samwise Gamgee gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Samwise holds up the glass of Galadriel against Shelob and spreads a gift of enchanted earth; the magic is hers, and he casts nothing."
+  ],
+  "psychic": [
+   "no",
+   "Samwise Gamgee beats opponents with a frying pan, Sting and loyalty; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Samwise Gamgee fights on land with a frying pan, Sting and loyalty; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Samwise Gamgee's attacks are a frying pan, Sting and loyalty; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Samwise Gamgee's attacks are a frying pan, Sting and loyalty; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Samwise Gamgee's attacks are a frying pan, Sting and loyalty; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Samwise Gamgee relies on pluck and good friends; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "teleport": [
+   "no",
+   "Samwise Gamgee crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Samwise Gamgee survives through small size and luck; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Samwise Gamgee is about three and a half feet tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Samwise Gamgee is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Samwise Gamgee's signature look is brown hobbit clothes and a heavy pack; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Samwise Gamgee is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Saruman": {
+  "flight": [
+   "no",
+   "Saruman gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "aquatic": [
+   "no",
+   "Saruman fights on land with his voice, his staff and the factories of Isengard; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Saruman brings snow and rock down on the pass of Caradhras in the film; an avalanche buries people and is not a freezing attack."
+  ],
+  "stealth": [
+   "no",
+   "Saruman confronts opponents openly with his voice, his staff and the factories of Isengard; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Saruman crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Saruman survives through an undying spirit nature; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Saruman is the height of a tall old man, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Saruman is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Saruman's signature look is white robes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Saruman is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Saruman is a Maia, a spirit older than the world, with the might of such a spirit beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Saruman|Saruman of Many Colours": {
+  "flight": [
+   "no",
+   "Saruman of Many Colours gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "aquatic": [
+   "no",
+   "Saruman of Many Colours fights on land with his voice, his staff and the factories of Isengard; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Saruman of Many Colours's attacks are his voice, his staff and the factories of Isengard; none of them freezes a target, and he does not command cold."
+  ],
+  "stealth": [
+   "no",
+   "Saruman of Many Colours confronts opponents openly with his voice, his staff and the factories of Isengard; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Saruman of Many Colours crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Saruman of Many Colours survives through an undying spirit nature; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Saruman of Many Colours is the height of a tall old man, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Saruman of Many Colours is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Saruman of Many Colours's signature look is robes woven of many shifting colors; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Saruman of Many Colours is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Saruman of Many Colours is a Maia, a spirit older than the world, with the might of such a spirit beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Sauron": {
+  "aquatic": [
+   "no",
+   "Sauron fights on land with a mace, sorcery and terror; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Sauron's attacks are a mace, sorcery and terror; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Sauron's attacks are a mace, sorcery and terror; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Sauron works with rings and sorcery; the siege engines of Mordor are built and pulled by his slaves."
+  ],
+  "teleport": [
+   "no",
+   "Sauron crosses the distance on foot, or in the shapes he takes; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Sauron needs centuries to take shape again after each defeat; that slow return is no healing in a fight."
+  ],
+  "giants": [
+   "no",
+   "Sauron is taller than any Man but expressly not gigantic, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Sauron is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Sauron's signature look is the black armor of the Dark Lord; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Sauron is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Sauron is a Maia, a spirit older than the world, with the might of such a spirit beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Sauron|Annatar, Lord of Gifts": {
+  "flight": [
+   "no",
+   "Annatar is a courtly guest in Eregion who walks its halls; the bat shape belongs to the wars of the First Age."
+  ],
+  "aquatic": [
+   "no",
+   "Annatar, Lord of Gifts fights on land with a mace, sorcery and terror; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Annatar keeps every sign of fire and terror hidden so that the smiths will trust him."
+  ],
+  "ice": [
+   "no",
+   "Annatar, Lord of Gifts's attacks are a mace, sorcery and terror; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Annatar, Lord of Gifts's attacks are a mace, sorcery and terror; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Annatar, Lord of Gifts relies on a spirit nature rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "teleport": [
+   "no",
+   "Annatar, Lord of Gifts crosses the distance on foot, or in the shapes he takes; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Annatar, Lord of Gifts survives through an undying spirit nature; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Annatar, Lord of Gifts is taller than any Man but expressly not gigantic, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Annatar, Lord of Gifts is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Annatar, Lord of Gifts's signature look is fair robes of white and gold; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Annatar, Lord of Gifts is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Annatar, Lord of Gifts is a Maia, a spirit older than the world, with the might of such a spirit beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Sauron|Sauron with the One Ring": {
+  "flight": [
+   "no",
+   "Sauron with the Ring marches out in armor and fights hand to hand at the Last Alliance; the bat shape is from an earlier age."
+  ],
+  "aquatic": [
+   "no",
+   "Sauron with the One Ring fights on land with a mace, sorcery and terror; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Sauron with the One Ring's attacks are a mace, sorcery and terror; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Sauron with the One Ring's attacks are a mace, sorcery and terror; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Sauron with the One Ring relies on a spirit nature rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Sauron with the Ring declares himself to the whole world and leads his armies in person."
+  ],
+  "teleport": [
+   "no",
+   "Sauron with the One Ring crosses the distance on foot, or in the shapes he takes; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Sauron with the One Ring survives through an undying spirit nature; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Sauron with the One Ring is taller than any Man but expressly not gigantic, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Sauron with the One Ring is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Sauron with the One Ring's signature look is black armor with the gold Ring on his finger; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Sauron with the One Ring is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Sauron with the One Ring is a Maia, a spirit older than the world, with the might of such a spirit beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Shagrat": {
+  "flight": [
+   "no",
+   "Shagrat gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Shagrat's abilities come from brute strength and numbers, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Shagrat beats opponents with a broad-bladed knife and long arms; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Shagrat fights on land with a broad-bladed knife and long arms; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Shagrat's attacks are a broad-bladed knife and long arms; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Shagrat's attacks are a broad-bladed knife and long arms; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Shagrat's attacks are a broad-bladed knife and long arms; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Shagrat relies on brute strength and numbers; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Shagrat confronts opponents openly with a broad-bladed knife and long arms; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Shagrat crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Shagrat survives through armor and thick hide; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Shagrat is no taller than a big Man, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Shagrat is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Shagrat's signature look is black Mordor orc armor; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Shagrat is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Shelob": {
+  "flight": [
+   "no",
+   "Shelob gets around on eight legs; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "magic": [
+   "no",
+   "Shelob hunts with venom and webs; her power is that of a monster and she speaks no spells."
+  ],
+  "psychic": [
+   "no",
+   "Shelob shows Talion visions of what may come in one game; visions of the future are not control of a mind."
+  ],
+  "aquatic": [
+   "no",
+   "Shelob fights on land with a sting, webs and crushing weight; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Shelob's attacks are a sting, webs and crushing weight; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Shelob's attacks are a sting, webs and crushing weight; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Shelob's attacks are a sting, webs and crushing weight; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Shelob relies on her nature as a spider demon; the world of the story has no powered armor, robots or electronics for her to use."
+  ],
+  "teleport": [
+   "no",
+   "Shelob crosses the distance on eight legs; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Shelob survives through a hide that turns blades; she does not regenerate wounds or heal other people."
+  ],
+  "red": [
+   "no",
+   "Shelob's signature look is a black bloated spider body; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Shelob is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Shelob is a monstrous spider, child of Ungoliant, with giants, stealth powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Smaug": {
+  "magic": [
+   "no",
+   "Smaug's abilities come from his nature as a fire-drake, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Smaug has a voice and an eye that tempt Bilbo to give himself away; Bilbo keeps his head, and the dragon wins by fire."
+  ],
+  "aquatic": [
+   "no",
+   "Smaug fights on land with fire, claws and a crushing tail; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Smaug's attacks are fire, claws and a crushing tail; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Smaug's attacks are fire, claws and a crushing tail; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Smaug relies on his nature as a fire-drake; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Smaug pretends to sleep once to catch a thief; everywhere else his coming is heard for miles."
+  ],
+  "teleport": [
+   "no",
+   "Smaug crosses the distance on huge wings; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Smaug survives through scales harder than iron; he does not regenerate wounds or heal other people."
+  ],
+  "women": [
+   "no",
+   "Smaug is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Smaug is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Smaug is a dragon, with fire and wings beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Tar-Aldarion": {
+  "flight": [
+   "no",
+   "Tar-Aldarion gets around by sailing ship; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Tar-Aldarion's abilities come from training and courage, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Tar-Aldarion beats opponents with ships, seamanship and the wealth of Númenor; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Tar-Aldarion sails great ships across the ocean; he stays on deck and does not fight or live in the water."
+  ],
+  "fire": [
+   "no",
+   "Tar-Aldarion's attacks are ships, seamanship and the wealth of Númenor; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Tar-Aldarion's attacks are ships, seamanship and the wealth of Númenor; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Tar-Aldarion's attacks are ships, seamanship and the wealth of Númenor; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Tar-Aldarion relies on training and courage; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Tar-Aldarion confronts opponents openly with ships, seamanship and the wealth of Númenor; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Tar-Aldarion crosses the distance by sailing ship; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Tar-Aldarion survives through armor and stamina; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Tar-Aldarion is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Tar-Aldarion is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Tar-Aldarion's signature look is the sea blue of a mariner king; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Tar-Aldarion is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Tar-Míriel": {
+  "flight": [
+   "no",
+   "Tar-Míriel gets around on foot or on horseback; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "magic": [
+   "no",
+   "Tar-Míriel's abilities come from training and courage, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Tar-Míriel sees the great wave because the palantír shows it to her; the vision comes from the stone."
+  ],
+  "aquatic": [
+   "no",
+   "Tar-Míriel fights on land with royal command and a sword; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Tar-Míriel's attacks are royal command and a sword; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Tar-Míriel's attacks are royal command and a sword; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Tar-Míriel's attacks are royal command and a sword; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Tar-Míriel relies on training and courage; the world of the story has no powered armor, robots or electronics for her to use."
+  ],
+  "stealth": [
+   "no",
+   "Tar-Míriel confronts opponents openly with royal command and a sword; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Tar-Míriel crosses the distance on foot or on horseback; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Tar-Míriel survives through armor and stamina; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Tar-Míriel is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Tar-Míriel's signature look is white queenly robes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Tar-Míriel is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Tar-Palantir": {
+  "flight": [
+   "no",
+   "Tar-Palantir gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Tar-Palantir's abilities come from training and courage, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Tar-Palantir is called far-sighted for what he foretells about the White Tree; prophecy is not reading or steering a mind."
+  ],
+  "aquatic": [
+   "no",
+   "Tar-Palantir fights on land with royal authority and foresight; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Tar-Palantir's attacks are royal authority and foresight; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Tar-Palantir's attacks are royal authority and foresight; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Tar-Palantir's attacks are royal authority and foresight; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Tar-Palantir relies on training and courage; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Tar-Palantir confronts opponents openly with royal authority and foresight; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Tar-Palantir crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Tar-Palantir survives through armor and stamina; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Tar-Palantir is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Tar-Palantir is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Tar-Palantir's signature look is white and silver of the Faithful; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Tar-Palantir is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Thingol": {
+  "flight": [
+   "no",
+   "Thingol gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Thingol rules a land fenced by enchantment, and the Girdle is made by his wife Melian and not by him."
+  ],
+  "psychic": [
+   "no",
+   "Thingol beats opponents with the sword Aranrúth; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Thingol fights on land with the sword Aranrúth; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Thingol's attacks are the sword Aranrúth; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Thingol's attacks are the sword Aranrúth; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Thingol's attacks are the sword Aranrúth; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Thingol relies on elven skill, long training and fine weapons; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Thingol confronts opponents openly with the sword Aranrúth; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Thingol crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Thingol survives through elven toughness and battle skill; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Thingol is the tallest of all the Elves but not given a giant's height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Thingol is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Thingol's signature look is a silver-gray mantle; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Thingol is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Thingol is one of the Elves, who do not age or sicken and see and endure beyond human limits, so No Powers does not apply."
+  ]
+ },
+ "lotr:Thorin Oakenshield": {
+  "flight": [
+   "no",
+   "Thorin Oakenshield gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Thorin Oakenshield's abilities come from dwarven strength and stubbornness, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Thorin Oakenshield beats opponents with the sword Orcrist and an oak branch as shield; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Thorin Oakenshield fights on land with the sword Orcrist and an oak branch as shield; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Thorin Oakenshield's attacks are the sword Orcrist and an oak branch as shield; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Thorin Oakenshield's attacks are the sword Orcrist and an oak branch as shield; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Thorin Oakenshield's attacks are the sword Orcrist and an oak branch as shield; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Thorin Oakenshield relies on dwarven strength and stubbornness; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Thorin Oakenshield confronts opponents openly with the sword Orcrist and an oak branch as shield; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Thorin Oakenshield crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Thorin Oakenshield survives through dwarven toughness and mail; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Thorin Oakenshield is about four and a half feet tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Thorin Oakenshield is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Thorin Oakenshield's signature look is a blue cloak and fur; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Thorin Oakenshield is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Thorondor": {
+  "magic": [
+   "no",
+   "Thorondor's abilities come from the strength of a giant bird, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Thorondor beats opponents with talons and beak; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Thorondor fights on land with talons and beak; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Thorondor's attacks are talons and beak; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Thorondor's attacks are talons and beak; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Thorondor's attacks are talons and beak; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Thorondor relies on the strength of a giant bird; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Thorondor confronts opponents openly with talons and beak; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Thorondor crosses the distance on the wing; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Thorondor survives through speed and height; he does not regenerate wounds or heal other people."
+  ],
+  "women": [
+   "no",
+   "Thorondor is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Thorondor's signature look is brown and gold feathers; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Thorondor is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Thorondor is a Great Eagle, with flight and enormous wings beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Thranduil": {
+  "flight": [
+   "no",
+   "Thranduil gets around on foot or on an elk; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "psychic": [
+   "no",
+   "Thranduil beats opponents with twin swords and a great elk; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Thranduil fights on land with twin swords and a great elk; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Thranduil's attacks are twin swords and a great elk; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Thranduil's attacks are twin swords and a great elk; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Thranduil's attacks are twin swords and a great elk; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Thranduil relies on elven skill, long training and fine weapons; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Thranduil confronts opponents openly with twin swords and a great elk; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Thranduil crosses the distance on foot or on an elk; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Thranduil survives through elven toughness and battle skill; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Thranduil is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Thranduil is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Thranduil's signature look is silver robes and a crown of leaves; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Thranduil is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Thranduil is one of the Elves, who do not age or sicken and see and endure beyond human limits, so No Powers does not apply."
+  ]
+ },
+ "lotr:Théoden": {
+  "flight": [
+   "no",
+   "Théoden gets around on his horse Snowmane; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Théoden's abilities come from training and courage, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Théoden is the victim when Saruman presses on his mind; he holds no such power over anyone."
+  ],
+  "aquatic": [
+   "no",
+   "Théoden fights on land with the sword Herugrim and a cavalry charge; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Théoden's attacks are the sword Herugrim and a cavalry charge; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Théoden's attacks are the sword Herugrim and a cavalry charge; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Théoden's attacks are the sword Herugrim and a cavalry charge; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Théoden relies on training and courage; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Théoden confronts opponents openly with the sword Herugrim and a cavalry charge; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Théoden crosses the distance on his horse Snowmane; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Théoden survives through armor and stamina; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Théoden is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Théoden is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Théoden's signature look is the green and gold of Rohan; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Théoden is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Tilion": {
+  "magic": [
+   "no",
+   "Tilion is a hunter with a silver bow who steers the Moon; no spell or enchantment is his own."
+  ],
+  "psychic": [
+   "no",
+   "Tilion beats opponents with a silver bow; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Tilion fights on land with a silver bow; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Tilion's attacks are a silver bow; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Tilion's attacks are a silver bow; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Tilion's attacks are a silver bow; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Tilion relies on a spirit nature; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Tilion confronts opponents openly with a silver bow; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Tilion crosses the distance in the vessel of the Moon; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Tilion survives through an undying spirit nature; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Tilion is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Tilion is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Tilion's signature look is silver and white moonlight; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Tilion is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Tilion is a Maia, a spirit older than the world, with the might of such a spirit beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Treebeard": {
+  "flight": [
+   "no",
+   "Treebeard gets around on long striding legs; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Treebeard is old as the woods and strong by nature; he works with patience and strength and speaks no spells."
+  ],
+  "psychic": [
+   "no",
+   "Treebeard beats opponents with hands and feet that break stone; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Treebeard breaks the dam and lets the river drown Isengard; the water does as water does, and he does not command it."
+  ],
+  "fire": [
+   "no",
+   "Treebeard's attacks are hands and feet that break stone; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Treebeard's attacks are hands and feet that break stone; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Treebeard's attacks are hands and feet that break stone; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Treebeard relies on the slow strength of trees; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Treebeard confronts opponents openly with hands and feet that break stone; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Treebeard crosses the distance on long striding legs; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Treebeard gives the Hobbits a drink that refreshes them and makes them grow; it is good food and no cure for wounds."
+  ],
+  "women": [
+   "no",
+   "Treebeard is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Treebeard's signature look is brown bark; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Treebeard is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Treebeard is an Ent, a shepherd of the trees, with the strength of tree roots beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Troll Chieftain": {
+  "flight": [
+   "no",
+   "Troll Chieftain gets around on foot; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Troll Chieftain's abilities come from troll strength, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Troll Chieftain beats opponents with a heavy hammer and huge weight; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Troll Chieftain fights on land with a heavy hammer and huge weight; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Troll Chieftain's attacks are a heavy hammer and huge weight; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Troll Chieftain's attacks are a heavy hammer and huge weight; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Troll Chieftain's attacks are a heavy hammer and huge weight; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Troll Chieftain relies on troll strength; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Troll Chieftain confronts opponents openly with a heavy hammer and huge weight; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Troll Chieftain crosses the distance on foot; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Troll Chieftain survives through a hide harder than stone; he does not regenerate wounds or heal other people."
+  ],
+  "women": [
+   "no",
+   "Troll Chieftain is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Troll Chieftain's signature look is gray stony hide; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Troll Chieftain is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "The Troll Chieftain has strength and toughness beyond human limits, so No Powers does not apply."
+  ]
+ },
+ "lotr:Tulkas": {
+  "flight": [
+   "no",
+   "Tulkas gets around at will across the Blessed Realm on foot; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "psychic": [
+   "no",
+   "Tulkas beats opponents with bare fists; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Tulkas fights on land with bare fists; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Tulkas's attacks are bare fists; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Tulkas's attacks are bare fists; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Tulkas's attacks are bare fists; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Tulkas relies on divine nature; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Tulkas confronts opponents openly with bare fists; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Tulkas crosses the distance at will across the Blessed Realm on foot; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Tulkas survives through an undying divine form; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Tulkas is taller than the tallest Elves though not gigantic in ordinary form, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Tulkas is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Tulkas's signature look is golden hair and beard; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Tulkas is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Tulkas is one of the Valar, the powers who govern the world, with divine might beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Tuor": {
+  "flight": [
+   "no",
+   "Tuor gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Tuor carries arms and a cloak given by Ulmo; the power in them is that of the Vala, and he works no spell."
+  ],
+  "psychic": [
+   "no",
+   "Tuor beats opponents with the axe Dramborleg; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Tuor loves the sea and meets Ulmo on the shore; he fights on land with an axe and stays above the water."
+  ],
+  "fire": [
+   "no",
+   "Tuor's attacks are the axe Dramborleg; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Tuor's attacks are the axe Dramborleg; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Tuor's attacks are the axe Dramborleg; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Tuor relies on training and courage; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "teleport": [
+   "no",
+   "Tuor crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Tuor survives through armor and stamina; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Tuor is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Tuor is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Tuor's signature look is blue and silver armor left for him by Ulmo; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Tuor is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Turgon": {
+  "flight": [
+   "no",
+   "Turgon gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Turgon's abilities come from elven skill, long training and fine weapons, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Turgon receives a dream and a warning from Ulmo; the power to send them belongs to the Vala."
+  ],
+  "aquatic": [
+   "no",
+   "Turgon fights on land with the sword Glamdring; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Turgon's attacks are the sword Glamdring; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Turgon's attacks are the sword Glamdring; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Turgon's attacks are the sword Glamdring; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Turgon relies on elven skill, long training and fine weapons; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Turgon hides a whole city behind mountains; that is a guarded kingdom, and in battle he marches with ten thousand in the open."
+  ],
+  "teleport": [
+   "no",
+   "Turgon crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Turgon survives through elven toughness and battle skill; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Turgon is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Turgon is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Turgon's signature look is white and silver royal robes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Turgon is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Turgon is one of the Elves, who do not age or sicken and see and endure beyond human limits, so No Powers does not apply."
+  ]
+ },
+ "lotr:Túrin Turambar": {
+  "flight": [
+   "no",
+   "Túrin Turambar gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Túrin Turambar's abilities come from training and courage, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Túrin is held still by the gaze of Glaurung; he is the prey of that spell and has none like it."
+  ],
+  "aquatic": [
+   "no",
+   "Túrin Turambar fights on land with the black sword Gurthang; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Túrin Turambar's attacks are the black sword Gurthang; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Túrin Turambar's attacks are the black sword Gurthang; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Túrin Turambar's attacks are the black sword Gurthang; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Túrin Turambar relies on training and courage; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Túrin is feared as the Black Sword, a man who fights in the front rank under a dragon-crested helm."
+  ],
+  "teleport": [
+   "no",
+   "Túrin Turambar crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Túrin Turambar survives through armor and stamina; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Túrin Turambar is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Túrin Turambar is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Túrin Turambar's signature look is a black sword and the Dragon-helm; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Túrin Turambar is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Uglúk": {
+  "flight": [
+   "no",
+   "Uglúk gets around on foot or on horseback; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Uglúk's abilities come from brute strength and numbers, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Uglúk beats opponents with a sword and hard marching; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Uglúk fights on land with a sword and hard marching; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Uglúk's attacks are a sword and hard marching; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Uglúk's attacks are a sword and hard marching; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Uglúk's attacks are a sword and hard marching; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Uglúk relies on brute strength and numbers; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Uglúk confronts opponents openly with a sword and hard marching; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Uglúk crosses the distance on foot or on horseback; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Uglúk forces a burning orc-draught and salve on Merry; it is a field medicine and no healing power."
+  ],
+  "giants": [
+   "no",
+   "Uglúk is no taller than a big Man, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Uglúk is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Uglúk's signature look is black Uruk-hai armor with the white hand; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Uglúk is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Uinen": {
+  "flight": [
+   "no",
+   "Uinen gets around through the sea; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "psychic": [
+   "no",
+   "Uinen beats opponents with calm seas and all that grows in them; she does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Uinen's attacks are calm seas and all that grows in them; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Uinen's attacks are calm seas and all that grows in them; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Uinen's attacks are calm seas and all that grows in them; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Uinen relies on a spirit nature; the world of the story has no powered armor, robots or electronics for her to use."
+  ],
+  "stealth": [
+   "no",
+   "Uinen confronts opponents openly with calm seas and all that grows in them; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Uinen crosses the distance through the sea; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Uinen survives through an undying spirit nature; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Uinen is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Uinen's signature look is long hair spread through blue water; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Uinen is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Uinen is a Maia, a spirit older than the world, with the might of such a spirit beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Ulmo": {
+  "flight": [
+   "no",
+   "Ulmo gets around through the waters of the world; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "fire": [
+   "no",
+   "Ulmo's attacks are every sea and river of the world; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Ulmo's attacks are every sea and river of the world; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Ulmo's attacks are every sea and river of the world; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Ulmo relies on divine nature; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Ulmo gives Tuor a cloak that hides him; he himself comes up out of the sea as a towering wave for all to see."
+  ],
+  "teleport": [
+   "no",
+   "Ulmo crosses the distance through the waters of the world; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Ulmo lifts Elwing from the sea and gives her a new shape; that is a rescue, and wounds are the care of Estë."
+  ],
+  "giants": [
+   "no",
+   "Ulmo rises before Tuor like a wave in a storm to awe him; the Valar in ordinary form are tall but not gigantic."
+  ],
+  "women": [
+   "no",
+   "Ulmo is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Ulmo's signature look is green and silver sea-mail; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Ulmo is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Ulmo is one of the Valar, the powers who govern the world, with divine might beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Ungoliant": {
+  "flight": [
+   "no",
+   "Ungoliant gets around on eight legs and ropes of web; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "magic": [
+   "no",
+   "Ungoliant spins darkness out of the light she eats, as a spider spins silk; it is her nature and no spell."
+  ],
+  "psychic": [
+   "no",
+   "Ungoliant beats opponents with webs of darkness and venom; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Ungoliant fights on land with webs of darkness and venom; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Ungoliant's attacks are webs of darkness and venom; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Ungoliant's attacks are webs of darkness and venom; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Ungoliant's attacks are webs of darkness and venom; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Ungoliant relies on her hunger and her web of Unlight; the world of the story has no powered armor, robots or electronics for her to use."
+  ],
+  "teleport": [
+   "no",
+   "Ungoliant crosses the distance on eight legs and ropes of web; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Ungoliant drinks the Two Trees to feed her size and hunger; feeding is not the mending of wounds."
+  ],
+  "red": [
+   "no",
+   "Ungoliant's signature look is a black spider body wrapped in darkness; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Ungoliant is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Ungoliant is a primeval spirit in spider form, with giants, stealth powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Vairë": {
+  "flight": [
+   "no",
+   "Vairë gets around at will across the Blessed Realm on foot; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "psychic": [
+   "no",
+   "Vairë beats opponents with webs that tell the story of the world; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Vairë fights on land with webs that tell the story of the world; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Vairë's attacks are webs that tell the story of the world; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Vairë's attacks are webs that tell the story of the world; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Vairë's attacks are webs that tell the story of the world; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Vairë relies on divine nature; the world of the story has no powered armor, robots or electronics for her to use."
+  ],
+  "stealth": [
+   "no",
+   "Vairë confronts opponents openly with webs that tell the story of the world; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Vairë crosses the distance at will across the Blessed Realm on foot; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Vairë survives through an undying divine form; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Vairë is taller than the tallest Elves though not gigantic in ordinary form, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Vairë's signature look is gray weaver's robes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Vairë is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Vairë is one of the Valar, the powers who govern the world, with divine might beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Varda (Elbereth)": {
+  "flight": [
+   "no",
+   "Varda (Elbereth) gets around at will across the Blessed Realm on foot; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "psychic": [
+   "no",
+   "Varda hears voices from far away when she sits beside Manwë; hearing cries is not reading a mind."
+  ],
+  "aquatic": [
+   "no",
+   "Varda (Elbereth) fights on land with the light of the stars; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Varda works with light, which burns evil hands that touch the Silmarils; she throws no flame."
+  ],
+  "ice": [
+   "no",
+   "Varda (Elbereth)'s attacks are the light of the stars; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Varda (Elbereth)'s attacks are the light of the stars; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Varda relies on divine nature; the world of the story has no powered armor, robots or electronics for her to use."
+  ],
+  "stealth": [
+   "no",
+   "Varda (Elbereth) confronts opponents openly with the light of the stars; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Varda (Elbereth) crosses the distance at will across the Blessed Realm on foot; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Varda (Elbereth) survives through an undying divine form; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Varda (Elbereth) is taller than the tallest Elves though not gigantic in ordinary form, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Varda (Elbereth)'s signature look is starlight white; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Varda (Elbereth) is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Varda (Elbereth) is one of the Valar, the powers who govern the world, with divine might beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Vána": {
+  "flight": [
+   "no",
+   "Vána gets around at will across the Blessed Realm on foot; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "psychic": [
+   "no",
+   "Vána beats opponents with spring and new growth; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Vána fights on land with spring and new growth; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Vána's attacks are spring and new growth; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Vána's attacks are spring and new growth; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Vána's attacks are spring and new growth; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Vána relies on divine nature; the world of the story has no powered armor, robots or electronics for her to use."
+  ],
+  "stealth": [
+   "no",
+   "Vána confronts opponents openly with spring and new growth; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Vána crosses the distance at will across the Blessed Realm on foot; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Vána survives through an undying divine form; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Vána is taller than the tallest Elves though not gigantic in ordinary form, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Vána's signature look is golden flowers; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Vána is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Vána is one of the Valar, the powers who govern the world, with divine might beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Witch-king of Angmar": {
+  "psychic": [
+   "no",
+   "The Witch-king presses Frodo to put on the Ring, and the pull comes from the Ring and from dread; he reads no thoughts."
+  ],
+  "aquatic": [
+   "no",
+   "Witch-king of Angmar fights on land with a mace, a flaming sword and sorcery; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "Witch-king of Angmar's attacks are a mace, a flaming sword and sorcery; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Witch-king of Angmar's attacks are a mace, a flaming sword and sorcery; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Witch-king of Angmar relies on the Ring that enslaved him; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "teleport": [
+   "no",
+   "Witch-king of Angmar crosses the distance on a black horse or a winged fell beast; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "The Witch-king poisons people with the Black Breath and the Morgul-knife; he heals no one and does not recover from his own death."
+  ],
+  "giants": [
+   "no",
+   "Witch-king of Angmar is the height of a tall man, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Witch-king of Angmar is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Witch-king of Angmar's signature look is black robes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Witch-king of Angmar is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Witch-king of Angmar is a Ringwraith, a man faded into an undead shadow, with invisibility and terror beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Yavanna": {
+  "flight": [
+   "no",
+   "Yavanna gets around at will across the Blessed Realm on foot; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "psychic": [
+   "no",
+   "Yavanna beats opponents with every growing thing; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Yavanna fights on land with every growing thing; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Yavanna's attacks are every growing thing; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Yavanna's attacks are every growing thing; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Yavanna's attacks are every growing thing; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Yavanna relies on divine nature; the world of the story has no powered armor, robots or electronics for her to use."
+  ],
+  "stealth": [
+   "no",
+   "Yavanna confronts opponents openly with every growing thing; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Yavanna crosses the distance at will across the Blessed Realm on foot; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Yavanna tries to heal the Two Trees with song and fails without the light of the Silmarils; she grows new life and mends no wounds."
+  ],
+  "giants": [
+   "no",
+   "Yavanna is sometimes seen in the likeness of a tall tree; her usual form is a tall woman, and the Valar are not gigantic."
+  ],
+  "red": [
+   "no",
+   "Yavanna's signature look is green robes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Yavanna is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Yavanna is one of the Valar, the powers who govern the world, with divine might beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Éomer": {
+  "flight": [
+   "no",
+   "Éomer rides a horse of Rohan at the Pelennor and leads his charges there; all of his battles are fought on the ground."
+  ],
+  "magic": [
+   "no",
+   "Éomer's abilities come from training and courage, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Éomer beats opponents with spear, the sword Gúthwinë and cavalry charges; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Éomer fights on land with spear, the sword Gúthwinë and cavalry charges; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Éomer's attacks are spear, the sword Gúthwinë and cavalry charges; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Éomer's attacks are spear, the sword Gúthwinë and cavalry charges; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Éomer's attacks are spear, the sword Gúthwinë and cavalry charges; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Éomer relies on training and courage; the world of the story has no powered armor, robots or electronics for him to use."
+  ],
+  "stealth": [
+   "no",
+   "Éomer confronts opponents openly with spear, the sword Gúthwinë and cavalry charges; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Éomer crosses the distance on the horse Firefoot; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Éomer survives through armor and stamina; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Éomer is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Éomer is male and is written as he throughout Tolkien's books and the films, series and games made from them, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Éomer's signature look is green and gold Rohirrim armor; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Éomer is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Éowyn": {
+  "flight": [
+   "no",
+   "Éowyn gets around on the horse Windfola; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "magic": [
+   "no",
+   "Éowyn is a mortal warrior who kills the Witch-king with a plain sword; she casts no spell and carries no enchanted weapon."
+  ],
+  "psychic": [
+   "no",
+   "Éowyn beats opponents with sword and shield; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Éowyn fights on land with sword and shield; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Éowyn's attacks are sword and shield; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Éowyn's attacks are sword and shield; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Éowyn's attacks are sword and shield; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Éowyn relies on training and courage; the world of the story has no powered armor, robots or electronics for her to use."
+  ],
+  "teleport": [
+   "no",
+   "Éowyn crosses the distance on the horse Windfola; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Éowyn turns to nursing after the war as a calling; she closes no wounds by any power."
+  ],
+  "giants": [
+   "no",
+   "Éowyn is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Éowyn's signature look is a white gown, and mail in battle; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Éowyn is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
  "mcu:Abomination": {
   "flight": [
    "no",
