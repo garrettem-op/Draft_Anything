@@ -1,20 +1,20 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "52ccc08671a63ac3162a20599edf5fef35ed7693582a42cf8e034c9d1cc1d5b9",
- "grants": 1957,
+ "indexDigest": "dbdd4aa87b36b5dc96d0b2ff695a75348b94e9971d242c796160fe91dcd7e406",
+ "grants": 2019,
  "totals": {
   "owner-ruling": 38,
   "corroborated": 11,
-  "credible": 1329,
-  "needs-review": 324,
+  "credible": 1333,
+  "needs-review": 382,
   "investigate": 0,
   "unsourced": 255
  },
  "checkedBy": {
   "owner": 38,
   "review": 441,
-  "automated": 1223,
+  "automated": 1285,
   "none": 255
  },
  "byPool": {
@@ -29,8 +29,8 @@
   "mcu": {
    "owner-ruling": 4,
    "corroborated": 0,
-   "credible": 173,
-   "needs-review": 78,
+   "credible": 177,
+   "needs-review": 136,
    "investigate": 0,
    "unsourced": 91
   },
@@ -128,7 +128,7 @@
    "owner-ruling": 6,
    "corroborated": 0,
    "credible": 212,
-   "needs-review": 66,
+   "needs-review": 75,
    "investigate": 0,
    "unsourced": 73
   },
@@ -136,15 +136,15 @@
    "owner-ruling": 5,
    "corroborated": 2,
    "credible": 173,
-   "needs-review": 19,
+   "needs-review": 26,
    "investigate": 0,
    "unsourced": 14
   },
   "psychic": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 120,
-   "needs-review": 28,
+   "credible": 121,
+   "needs-review": 34,
    "investigate": 0,
    "unsourced": 21
   },
@@ -152,15 +152,15 @@
    "owner-ruling": 1,
    "corroborated": 4,
    "credible": 30,
-   "needs-review": 10,
+   "needs-review": 12,
    "investigate": 0,
    "unsourced": 38
   },
   "fire": {
    "owner-ruling": 1,
    "corroborated": 3,
-   "credible": 99,
-   "needs-review": 11,
+   "credible": 100,
+   "needs-review": 13,
    "investigate": 0,
    "unsourced": 15
   },
@@ -168,7 +168,7 @@
    "owner-ruling": 1,
    "corroborated": 0,
    "credible": 77,
-   "needs-review": 8,
+   "needs-review": 9,
    "investigate": 0,
    "unsourced": 9
   },
@@ -176,7 +176,7 @@
    "owner-ruling": 2,
    "corroborated": 0,
    "credible": 86,
-   "needs-review": 20,
+   "needs-review": 24,
    "investigate": 0,
    "unsourced": 17
   },
@@ -184,23 +184,23 @@
    "owner-ruling": 0,
    "corroborated": 0,
    "credible": 107,
-   "needs-review": 54,
+   "needs-review": 60,
    "investigate": 0,
    "unsourced": 32
   },
   "stealth": {
    "owner-ruling": 8,
    "corroborated": 0,
-   "credible": 133,
-   "needs-review": 18,
+   "credible": 134,
+   "needs-review": 24,
    "investigate": 0,
    "unsourced": 4
   },
   "teleport": {
    "owner-ruling": 7,
    "corroborated": 0,
-   "credible": 126,
-   "needs-review": 22,
+   "credible": 127,
+   "needs-review": 25,
    "investigate": 0,
    "unsourced": 13
   },
@@ -208,7 +208,7 @@
    "owner-ruling": 1,
    "corroborated": 0,
    "credible": 100,
-   "needs-review": 58,
+   "needs-review": 66,
    "investigate": 0,
    "unsourced": 12
   },
@@ -216,7 +216,7 @@
    "owner-ruling": 6,
    "corroborated": 2,
    "credible": 66,
-   "needs-review": 10,
+   "needs-review": 14,
    "investigate": 0,
    "unsourced": 7
   }
@@ -224,15 +224,15 @@
  "communityOnly": {
   "owner-ruling": 31,
   "corroborated": 1,
-  "credible": 1042,
-  "needs-review": 305,
+  "credible": 1046,
+  "needs-review": 363,
   "investigate": 0,
   "unsourced": 0
  },
  "hosts": {
   "community\tminecraft.wiki": 1,
-  "community\ten.wikipedia.org": 487,
-  "community\t*.fandom.com": 756,
+  "community\ten.wikipedia.org": 544,
+  "community\t*.fandom.com": 761,
   "official\tstarwars.com": 33,
   "official\tmarvel.com": 12,
   "community\tvimeo.com": 1,
@@ -314,6 +314,36 @@
  },
  "conditions": [
   {
+   "conditionId": "condition:mcu:Iron Man:aquatic",
+   "id": "mcu:Iron Man",
+   "character": "Iron Man",
+   "tag": "aquatic",
+   "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+   "dependencyType": "equipment",
+   "dependency": "Needs the Hydro Armor",
+   "typed": false,
+   "handling": "count-base",
+   "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
+   "proposedHandling": "count-base",
+   "handlingBasis": "Signature gear the character carries in normal play; follows the ruling that armor counts for tech.",
+   "eligibility": "granted: owner ruling 2026-11-10"
+  },
+  {
+   "conditionId": "condition:mcu:Iron Man:stealth",
+   "id": "mcu:Iron Man",
+   "character": "Iron Man",
+   "tag": "stealth",
+   "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+   "dependencyType": "equipment",
+   "dependency": "Needs the Stealth Armor",
+   "typed": false,
+   "handling": "count-base",
+   "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
+   "proposedHandling": "count-base",
+   "handlingBasis": "Signature gear the character carries in normal play; follows the ruling that armor counts for tech.",
+   "eligibility": "granted: owner ruling 2026-11-10"
+  },
+  {
    "conditionId": "condition:mcu:Janet van Dyne:flight",
    "id": "mcu:Janet van Dyne",
    "character": "Janet van Dyne",
@@ -321,6 +351,36 @@
    "continuity": "MCU: Ant-Man (2015) & Ant-Man and the Wasp (2018) flashbacks",
    "dependencyType": "equipment",
    "dependency": "Wasp suit; not able to fly after returning from the Quantum Realm",
+   "typed": false,
+   "handling": "count-base",
+   "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
+   "proposedHandling": "count-base",
+   "handlingBasis": "Signature gear the character carries in normal play; follows the ruling that armor counts for tech.",
+   "eligibility": "granted: owner ruling 2026-11-10"
+  },
+  {
+   "conditionId": "condition:mcu:Ironheart:magic",
+   "id": "mcu:Ironheart",
+   "character": "Ironheart",
+   "tag": "magic",
+   "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+   "dependencyType": "equipment",
+   "dependency": "Only the rebuilt suit of the series",
+   "typed": false,
+   "handling": "count-base",
+   "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
+   "proposedHandling": "count-base",
+   "handlingBasis": "Signature gear the character carries in normal play; follows the ruling that armor counts for tech.",
+   "eligibility": "granted: owner ruling 2026-11-10"
+  },
+  {
+   "conditionId": "condition:mcu:Loki:ice",
+   "id": "mcu:Loki",
+   "character": "Loki",
+   "tag": "ice",
+   "continuity": "Marvel: the Marvel Cinematic Universe, other Marvel films and series, and any comic depiction of the character, counted the same",
+   "dependencyType": "equipment",
+   "dependency": "Needs the Casket",
    "typed": false,
    "handling": "count-base",
    "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
@@ -1412,6 +1472,22 @@
    "id": "mcu:Iron Man",
    "pool": "mcu",
    "character": "Iron Man",
+   "tag": "aquatic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Iron_Man%27s_armor",
+   "gate": "candidate",
+   "gateNote": "Needs the Hydro Armor"
+  },
+  {
+   "id": "mcu:Iron Man",
+   "pool": "mcu",
+   "character": "Iron Man",
    "tag": "tech",
    "status": "unsourced",
    "checkedBy": "none",
@@ -1420,6 +1496,21 @@
    "sourceTypes": [],
    "source": null,
    "basis": "Builds and wears the Iron Man armors (Iron Man, 2008 onward)"
+  },
+  {
+   "id": "mcu:Iron Man",
+   "pool": "mcu",
+   "character": "Iron Man",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Iron_Man%27s_armor",
+   "gate": "candidate",
+   "gateNote": "Needs the Stealth Armor"
   },
   {
    "id": "mcu:Captain America",
@@ -1486,6 +1577,20 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Thor_(Marvel_Cinematic_Universe)"
+  },
+  {
+   "id": "mcu:Hulk",
+   "pool": "mcu",
+   "character": "Hulk",
+   "tag": "aquatic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hulk"
   },
   {
    "id": "mcu:Hulk",
@@ -1597,6 +1702,20 @@
    "id": "mcu:Hawkeye",
    "pool": "mcu",
    "character": "Hawkeye",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hawkeye_(Clint_Barton)"
+  },
+  {
+   "id": "mcu:Hawkeye",
+   "pool": "mcu",
+   "character": "Hawkeye",
    "tag": "tech",
    "status": "credible",
    "checkedBy": "automated",
@@ -1605,6 +1724,20 @@
     "official"
    ],
    "source": "https://www.marvel.com/articles/tv-shows/hawkeye-episode-3-recap"
+  },
+  {
+   "id": "mcu:Hawkeye",
+   "pool": "mcu",
+   "character": "Hawkeye",
+   "tag": "giants",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Goliath_(Marvel_Comics)"
   },
   {
    "id": "mcu:Kate Bishop",
@@ -1618,6 +1751,20 @@
    "sourceTypes": [],
    "source": null,
    "basis": "improvised gadget use"
+  },
+  {
+   "id": "mcu:Kate Bishop",
+   "pool": "mcu",
+   "character": "Kate Bishop",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Kate_Bishop"
   },
   {
    "id": "mcu:Spider-Man",
@@ -2023,6 +2170,34 @@
    "id": "mcu:Janet van Dyne",
    "pool": "mcu",
    "character": "Janet van Dyne",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Wasp_(character)"
+  },
+  {
+   "id": "mcu:Janet van Dyne",
+   "pool": "mcu",
+   "character": "Janet van Dyne",
+   "tag": "electric",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Wasp_(character)"
+  },
+  {
+   "id": "mcu:Janet van Dyne",
+   "pool": "mcu",
+   "character": "Janet van Dyne",
    "tag": "tech",
    "status": "credible",
    "checkedBy": "automated",
@@ -2046,6 +2221,48 @@
    "source": "https://marvelcinematicuniverse.fandom.com/wiki/Janet_van_Dyne"
   },
   {
+   "id": "mcu:Janet van Dyne",
+   "pool": "mcu",
+   "character": "Janet van Dyne",
+   "tag": "giants",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Wasp_(character)"
+  },
+  {
+   "id": "mcu:Hank Pym",
+   "pool": "mcu",
+   "character": "Hank Pym",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hank_Pym"
+  },
+  {
+   "id": "mcu:Hank Pym",
+   "pool": "mcu",
+   "character": "Hank Pym",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ant-Man_(Scott_Lang)"
+  },
+  {
    "id": "mcu:Hank Pym",
    "pool": "mcu",
    "character": "Hank Pym",
@@ -2057,6 +2274,34 @@
    "sourceTypes": [],
    "source": null,
    "basis": "advanced technology"
+  },
+  {
+   "id": "mcu:Hank Pym",
+   "pool": "mcu",
+   "character": "Hank Pym",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hank_Pym_(Marvel_Cinematic_Universe)"
+  },
+  {
+   "id": "mcu:Hank Pym",
+   "pool": "mcu",
+   "character": "Hank Pym",
+   "tag": "giants",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hank_Pym"
   },
   {
    "id": "mcu:Falcon",
@@ -2180,6 +2425,20 @@
    "id": "mcu:Howard Stark",
    "pool": "mcu",
    "character": "Howard Stark",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/Howard_Stark"
+  },
+  {
+   "id": "mcu:Howard Stark",
+   "pool": "mcu",
+   "character": "Howard Stark",
    "tag": "tech",
    "status": "unsourced",
    "checkedBy": "none",
@@ -2188,6 +2447,20 @@
    "sourceTypes": [],
    "source": null,
    "basis": "Inventor and industrialist"
+  },
+  {
+   "id": "mcu:Happy Hogan",
+   "pool": "mcu",
+   "character": "Happy Hogan",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Happy_Hogan_(character)"
   },
   {
    "id": "mcu:Star-Lord",
@@ -2325,6 +2598,20 @@
    "basis": "Regrows from a cutting after his death (Guardians of the Galaxy, 2014)"
   },
   {
+   "id": "mcu:Groot",
+   "pool": "mcu",
+   "character": "Groot",
+   "tag": "giants",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Groot"
+  },
+  {
    "id": "mcu:Mantis",
    "pool": "mcu",
    "character": "Mantis",
@@ -2336,6 +2623,33 @@
     "community"
    ],
    "source": "https://marvelcinematicuniverse.fandom.com/wiki/Mantis"
+  },
+  {
+   "id": "mcu:Mantis",
+   "pool": "mcu",
+   "character": "Mantis",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mantis_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Mantis",
+   "pool": "mcu",
+   "character": "Mantis",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mantis_(Marvel_Comics)"
   },
   {
    "id": "mcu:Nebula",
@@ -2510,6 +2824,20 @@
    "basis": "Wakanda's chief technologist who designs the Panther Habits"
   },
   {
+   "id": "mcu:M'Baku",
+   "pool": "mcu",
+   "character": "M'Baku",
+   "tag": "magic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/M%27Baku"
+  },
+  {
    "id": "mcu:Nakia",
    "pool": "mcu",
    "character": "Nakia",
@@ -2604,6 +2932,22 @@
    "id": "mcu:Ironheart",
    "pool": "mcu",
    "character": "Ironheart",
+   "tag": "magic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ironheart_(miniseries)",
+   "gate": "candidate",
+   "gateNote": "Only the rebuilt suit of the series"
+  },
+  {
+   "id": "mcu:Ironheart",
+   "pool": "mcu",
+   "character": "Ironheart",
    "tag": "tech",
    "status": "unsourced",
    "checkedBy": "none",
@@ -2630,6 +2974,20 @@
    "id": "mcu:Loki",
    "pool": "mcu",
    "character": "Loki",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Loki_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Loki",
+   "pool": "mcu",
+   "character": "Loki",
    "tag": "magic",
    "status": "unsourced",
    "checkedBy": "none",
@@ -2638,6 +2996,35 @@
    "sourceTypes": [],
    "source": null,
    "basis": "Sorcery, illusions and shape-shifting"
+  },
+  {
+   "id": "mcu:Loki",
+   "pool": "mcu",
+   "character": "Loki",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Loki_(Marvel_Cinematic_Universe)"
+  },
+  {
+   "id": "mcu:Loki",
+   "pool": "mcu",
+   "character": "Loki",
+   "tag": "ice",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Loki_(Marvel_Cinematic_Universe)",
+   "gate": "candidate",
+   "gateNote": "Needs the Casket"
   },
   {
    "id": "mcu:Loki",
@@ -2709,6 +3096,47 @@
    "id": "mcu:Hela",
    "pool": "mcu",
    "character": "Hela",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hela_(character)"
+  },
+  {
+   "id": "mcu:Hela",
+   "pool": "mcu",
+   "character": "Hela",
+   "tag": "magic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hela_(character)"
+  },
+  {
+   "id": "mcu:Hela",
+   "pool": "mcu",
+   "character": "Hela",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hela_(character)"
+  },
+  {
+   "id": "mcu:Hela",
+   "pool": "mcu",
+   "character": "Hela",
    "tag": "healing",
    "status": "unsourced",
    "checkedBy": "none",
@@ -2717,6 +3145,20 @@
    "sourceTypes": [],
    "source": null,
    "basis": "regeneration"
+  },
+  {
+   "id": "mcu:Heimdall",
+   "pool": "mcu",
+   "character": "Heimdall",
+   "tag": "magic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Heimdall_(character)"
   },
   {
    "id": "mcu:Heimdall",
@@ -2735,6 +3177,20 @@
    "id": "mcu:Heimdall",
    "pool": "mcu",
    "character": "Heimdall",
+   "tag": "fire",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Heimdall_(character)"
+  },
+  {
+   "id": "mcu:Heimdall",
+   "pool": "mcu",
+   "character": "Heimdall",
    "tag": "teleport",
    "status": "credible",
    "checkedBy": "automated",
@@ -2743,6 +3199,48 @@
     "community"
    ],
    "source": "https://marvelcinematicuniverse.fandom.com/wiki/Heimdall"
+  },
+  {
+   "id": "mcu:Hercules",
+   "pool": "mcu",
+   "character": "Hercules",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hercules_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Hercules",
+   "pool": "mcu",
+   "character": "Hercules",
+   "tag": "magic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hercules_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Hercules",
+   "pool": "mcu",
+   "character": "Hercules",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Hercules_(Marvel_Comics)"
   },
   {
    "id": "mcu:Zeus",
@@ -2873,6 +3371,34 @@
    "id": "mcu:Green Goblin",
    "pool": "mcu",
    "character": "Green Goblin",
+   "tag": "fire",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Green_Goblin"
+  },
+  {
+   "id": "mcu:Green Goblin",
+   "pool": "mcu",
+   "character": "Green Goblin",
+   "tag": "electric",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Green_Goblin"
+  },
+  {
+   "id": "mcu:Green Goblin",
+   "pool": "mcu",
+   "character": "Green Goblin",
    "tag": "tech",
    "status": "credible",
    "checkedBy": "automated",
@@ -2881,6 +3407,20 @@
     "community"
    ],
    "source": "https://marvelcinematicuniverse.fandom.com/wiki/Green_Goblin"
+  },
+  {
+   "id": "mcu:Green Goblin",
+   "pool": "mcu",
+   "character": "Green Goblin",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Green_Goblin"
   },
   {
    "id": "mcu:Doc Ock",
@@ -2995,6 +3535,34 @@
    "id": "mcu:Kang the Conqueror",
    "pool": "mcu",
    "character": "Kang the Conqueror",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Nathaniel_Richards_(Kang)_(Earth-6311)"
+  },
+  {
+   "id": "mcu:Kang the Conqueror",
+   "pool": "mcu",
+   "character": "Kang the Conqueror",
+   "tag": "electric",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Nathaniel_Richards_(Kang)_(Earth-6311)"
+  },
+  {
+   "id": "mcu:Kang the Conqueror",
+   "pool": "mcu",
+   "character": "Kang the Conqueror",
    "tag": "tech",
    "status": "credible",
    "checkedBy": "automated",
@@ -3003,6 +3571,20 @@
     "community"
    ],
    "source": "https://www.comicbasics.com/does-kang-have-any-powers-or-only-future-tech-explained/"
+  },
+  {
+   "id": "mcu:Kang the Conqueror",
+   "pool": "mcu",
+   "character": "Kang the Conqueror",
+   "tag": "teleport",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Kang_the_Conqueror"
   },
   {
    "id": "mcu:Ego",
@@ -3375,6 +3957,20 @@
    "source": "https://marvelcinematicuniverse.fandom.com/wiki/Yelena_Belova"
   },
   {
+   "id": "mcu:John Walker",
+   "pool": "mcu",
+   "character": "John Walker",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/U.S._Agent"
+  },
+  {
    "id": "mcu:Zemo",
    "pool": "mcu",
    "character": "Zemo",
@@ -3466,6 +4062,20 @@
     "community"
    ],
    "source": "https://marvelcinematicuniverse.fandom.com/wiki/Nick_Fury"
+  },
+  {
+   "id": "mcu:Maria Hill",
+   "pool": "mcu",
+   "character": "Maria Hill",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/Maria_Hill"
   },
   {
    "id": "mcu:Peggy Carter",
@@ -3591,6 +4201,62 @@
    "basis": "Flies unaided as an Eternal (Eternals, 2021)"
   },
   {
+   "id": "mcu:Ikaris",
+   "pool": "mcu",
+   "character": "Ikaris",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ikaris"
+  },
+  {
+   "id": "mcu:Ikaris",
+   "pool": "mcu",
+   "character": "Ikaris",
+   "tag": "teleport",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ikaris"
+  },
+  {
+   "id": "mcu:Ikaris",
+   "pool": "mcu",
+   "character": "Ikaris",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ikaris"
+  },
+  {
+   "id": "mcu:Makkari",
+   "pool": "mcu",
+   "character": "Makkari",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Makkari_(character)"
+  },
+  {
    "id": "mcu:Gilgamesh",
    "pool": "mcu",
    "character": "Gilgamesh",
@@ -3673,6 +4339,20 @@
     "official"
    ],
    "source": "https://d23.com/meet-the-characters-of-marvel-studios-eternals/"
+  },
+  {
+   "id": "mcu:Kingo",
+   "pool": "mcu",
+   "character": "Kingo",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/Kingo"
   },
   {
    "id": "mcu:Druig",
@@ -3853,6 +4533,20 @@
    "source": "https://themarysue.com/what-are-echos-powers-explained"
   },
   {
+   "id": "mcu:Kingpin",
+   "pool": "mcu",
+   "character": "Kingpin",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Kingpin_(character)"
+  },
+  {
    "id": "mcu:Daredevil",
    "pool": "mcu",
    "character": "Daredevil",
@@ -3879,6 +4573,76 @@
     "community"
    ],
    "source": "https://comicvine.gamespot.com/daredevil/4005-24694/"
+  },
+  {
+   "id": "mcu:Jessica Jones",
+   "pool": "mcu",
+   "character": "Jessica Jones",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Jessica_Jones"
+  },
+  {
+   "id": "mcu:Jessica Jones",
+   "pool": "mcu",
+   "character": "Jessica Jones",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Jessica_Jones"
+  },
+  {
+   "id": "mcu:Luke Cage",
+   "pool": "mcu",
+   "character": "Luke Cage",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Luke_Cage"
+  },
+  {
+   "id": "mcu:Iron Fist",
+   "pool": "mcu",
+   "character": "Iron Fist",
+   "tag": "magic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Iron_Fist_(character)"
+  },
+  {
+   "id": "mcu:Iron Fist",
+   "pool": "mcu",
+   "character": "Iron Fist",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Iron_Fist_(character)"
   },
   {
    "id": "mcu:Iron Fist",
@@ -4041,6 +4805,20 @@
     "community"
    ],
    "source": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/Daredevil2015S2E6RegretsOnly"
+  },
+  {
+   "id": "mcu:Miek",
+   "pool": "mcu",
+   "character": "Miek",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Miek"
   },
   {
    "id": "mcu:Sentry",
@@ -4307,6 +5085,20 @@
    "sourceTypes": [],
    "source": null,
    "basis": "Small hovering assistant robot"
+  },
+  {
+   "id": "mcu:H.E.R.B.I.E.",
+   "pool": "mcu",
+   "character": "H.E.R.B.I.E.",
+   "tag": "electric",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/H.E.R.B.I.E."
   },
   {
    "id": "mcu:H.E.R.B.I.E.",
@@ -5072,6 +5864,48 @@
    "source": "https://en.wikipedia.org/wiki/Gambit_(Marvel_Comics)"
   },
   {
+   "id": "mcu:Kitty Pryde",
+   "pool": "mcu",
+   "character": "Kitty Pryde",
+   "tag": "flight",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Kitty_Pryde"
+  },
+  {
+   "id": "mcu:Kitty Pryde",
+   "pool": "mcu",
+   "character": "Kitty Pryde",
+   "tag": "magic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Kitty_Pryde"
+  },
+  {
+   "id": "mcu:Kitty Pryde",
+   "pool": "mcu",
+   "character": "Kitty Pryde",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Kitty_Pryde"
+  },
+  {
    "id": "mcu:Magneto",
    "pool": "mcu",
    "character": "Magneto",
@@ -5088,10 +5922,66 @@
    "id": "mcu:Magneto",
    "pool": "mcu",
    "character": "Magneto",
+   "tag": "psychic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Magneto_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Magneto",
+   "pool": "mcu",
+   "character": "Magneto",
    "tag": "electric",
    "status": "credible",
    "checkedBy": "review",
    "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Magneto_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Magneto",
+   "pool": "mcu",
+   "character": "Magneto",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Magneto_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Magneto",
+   "pool": "mcu",
+   "character": "Magneto",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Magneto_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Magneto",
+   "pool": "mcu",
+   "character": "Magneto",
+   "tag": "teleport",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
    "sourceTypes": [
     "community"
    ],
@@ -5242,12 +6132,54 @@
    "source": "https://en.wikipedia.org/wiki/Juggernaut_(Marvel_Comics)"
   },
   {
+   "id": "mcu:Juggernaut",
+   "pool": "mcu",
+   "character": "Juggernaut",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Juggernaut_(Marvel_Comics)"
+  },
+  {
    "id": "mcu:Mister Sinister",
    "pool": "mcu",
    "character": "Mister Sinister",
    "tag": "psychic",
    "status": "credible",
    "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mister_Sinister"
+  },
+  {
+   "id": "mcu:Mister Sinister",
+   "pool": "mcu",
+   "character": "Mister Sinister",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mister_Sinister"
+  },
+  {
+   "id": "mcu:Mister Sinister",
+   "pool": "mcu",
+   "character": "Mister Sinister",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
    "priority": 1,
    "sourceTypes": [
     "community"

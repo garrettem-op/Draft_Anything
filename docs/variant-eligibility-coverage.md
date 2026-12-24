@@ -14,7 +14,7 @@ and need no record.
 | --- | ---: |
 | Catalog forms | 317 |
 | Forms with at least one reviewed decision | 317 |
-| Reviewed form decisions | 1656 |
+| Reviewed form decisions | 1924 |
 | Forms with no reviewed decision (follow-up) | 0 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -228,27 +228,27 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | mcu:Ghost Rider (Johnny Blaze) → Zombie Ghost Rider | — | flight, magic, psychic, teleport, giants |
 | mcu:Gladiator (Marvel) → Captain Universe Gladiator | flight, ice | red, kids, mortal |
 | mcu:Hawkeye → Damnation Ghost Rider | fire, healing, red | mortal, flight, magic, psychic, aquatic, ice, electric, teleport, giants, kids |
-| mcu:Hulk → Green Scar Hulk | — | mortal |
-| mcu:Hulk → Immortal Hulk | healing | — |
-| mcu:Hulk → Maestro Hulk | — | mortal |
-| mcu:Hulk → Titan Hulk | giants | mortal |
-| mcu:Hulk → World Breaker Hulk | — | mortal |
-| mcu:Iron Man → Bleeding Edge Iron Man | tech | — |
-| mcu:Iron Man → Godbuster Iron Man | tech | — |
-| mcu:Iron Man → Model Prime Iron Man | tech | — |
-| mcu:Iron Man → Nanotech Mark L | tech | — |
-| mcu:Iron Man → Superior Iron Man | tech | — |
-| mcu:Jean Grey → Dark Phoenix | red, psychic, fire | — |
-| mcu:Jean Grey → Phoenix Force Jean Grey | psychic, fire | red |
-| mcu:Jean Grey → White Phoenix of the Crown | psychic, flight | — |
-| mcu:Juggernaut → Captain Universe | — | red, mortal |
-| mcu:Juggernaut → Kuurth, Breaker of Stone | magic, giants, red | — |
-| mcu:Juggernaut → Trion Juggernaut | red, magic | — |
-| mcu:Kitty Pryde → Black Vortex Kitty | — | mortal |
+| mcu:Hulk → Green Scar Hulk | aquatic, healing, giants | mortal, flight, magic, psychic, fire, ice, electric, tech, stealth, teleport, red, kids |
+| mcu:Hulk → Immortal Hulk | healing, aquatic, giants | flight, magic, psychic, fire, ice, electric, tech, stealth, teleport, red, kids, mortal |
+| mcu:Hulk → Maestro Hulk | aquatic, healing, giants | mortal, flight, magic, psychic, fire, ice, electric, tech, stealth, teleport, red, kids |
+| mcu:Hulk → Titan Hulk | giants, aquatic, healing | mortal, flight, magic, psychic, fire, ice, electric, tech, stealth, teleport, red, kids |
+| mcu:Hulk → World Breaker Hulk | aquatic, healing, giants | mortal, flight, magic, psychic, fire, ice, electric, tech, stealth, teleport, red, kids |
+| mcu:Iron Man → Bleeding Edge Iron Man | tech, flight, red | magic, psychic, aquatic, fire, ice, electric, stealth, teleport, healing, giants, kids, mortal |
+| mcu:Iron Man → Godbuster Iron Man | tech, flight, red, mortal | magic, psychic, aquatic, fire, ice, electric, stealth, teleport, healing, giants, kids |
+| mcu:Iron Man → Model Prime Iron Man | tech, flight, red, mortal | magic, psychic, aquatic, fire, ice, electric, stealth, teleport, healing, giants, kids |
+| mcu:Iron Man → Nanotech Mark L | tech, flight, red, mortal | magic, psychic, aquatic, fire, ice, electric, stealth, teleport, healing, giants, kids |
+| mcu:Iron Man → Superior Iron Man | tech, flight | magic, psychic, aquatic, fire, ice, electric, stealth, teleport, healing, giants, red, kids, mortal |
+| mcu:Jean Grey → Dark Phoenix | red, psychic, fire, flight, teleport | magic, aquatic, ice, electric, tech, stealth, healing, giants, kids, mortal |
+| mcu:Jean Grey → Phoenix Force Jean Grey | psychic, fire, flight, teleport, healing | red, magic, aquatic, ice, electric, tech, stealth, giants, kids, mortal |
+| mcu:Jean Grey → White Phoenix of the Crown | psychic, flight, fire, teleport, healing | magic, aquatic, ice, electric, tech, stealth, giants, red, kids, mortal |
+| mcu:Juggernaut → Captain Universe | magic, psychic, healing | red, mortal, flight, aquatic, fire, ice, electric, tech, stealth, teleport, giants, kids |
+| mcu:Juggernaut → Kuurth, Breaker of Stone | magic, giants, red, healing | flight, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, kids, mortal |
+| mcu:Juggernaut → Trion Juggernaut | red, magic, flight, teleport, healing, giants | psychic, aquatic, fire, ice, electric, tech, stealth, kids, mortal |
+| mcu:Kitty Pryde → Black Vortex Kitty | flight, stealth | mortal, magic, psychic, aquatic, fire, ice, electric, tech, teleport, healing, giants, red, kids |
 | mcu:Knull → King in All | flight, psychic, healing | mortal, red |
-| mcu:Loki → God of Stories Loki | magic, teleport | — |
-| mcu:Loki → God of Stories Loki (TVA) | magic, teleport | — |
-| mcu:Mister Sinister → Dreaming Celestial Sinister | — | mortal |
+| mcu:Loki → God of Stories Loki | magic, teleport, flight, psychic, stealth | aquatic, fire, ice, electric, tech, healing, giants, red, kids, mortal |
+| mcu:Loki → God of Stories Loki (TVA) | magic, teleport, flight, psychic, stealth | aquatic, fire, ice, electric, tech, healing, giants, red, kids, mortal |
+| mcu:Mister Sinister → Dreaming Celestial Sinister | psychic, tech, stealth, healing, giants | mortal, flight, magic, aquatic, fire, ice, electric, teleport, red, kids |
 | mcu:Moon Knight → Jake Lockley (Moon Knight) | — | mortal |
 | mcu:Moon Knight → Mr. Knight | — | flight, mortal |
 | mcu:Mystique → Radiation Mystique | — | mortal |

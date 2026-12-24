@@ -38,7 +38,7 @@
  const expanded={
  women:{
    dc:"Talia al Ghul",
-   mcu:"Cosmo the Spacedog|Proxima Midnight|Cassandra Nova",
+   mcu:"Cosmo the Spacedog|Proxima Midnight|Cassandra Nova|Katy|Kitty Pryde|Miek",
    harrypotter:"Hedwig|Norbert (Norberta)",
    lotr:"Shelob",
    muppets:"Miss Piggy|Camilla the Chicken|Janice|Hilda|Annie Sue|Gladys the Cow|Abby Cadabby|Zoe|Rosita|Prairie Dawn|Curly Bear|Bernice|Ji-Young|Grundgetta|Mokey Fraggle|Red Fraggle|Ma Gorg|Cotterpin Doozer|Ma Otter",
@@ -49,14 +49,14 @@
  },
  kids:{
    dc:"Starfire",
-   mcu:"Miles Morales",
+   mcu:"Miles Morales|Groot|Kitty Pryde",
    muppets:"Elmo|Abby Cadabby|Zoe|Baby Bear|Robin the Frog|Curly Bear|Ji-Young|Little Bird",
    games:"Atreus|Ellie|Ness|Ash Ketchum|Link|Amy Rose|Chrono",
    toons:"Dash|Violet|Bluey|Bart Simpson|Lisa Simpson|Morty|Blossom|Bubbles|Buttercup|Aang|Katara|Toph Beifong|Sokka|Zuko|Lilo|Charlie Brown|Lucy van Pelt|Peppermint Patty|Peter Pan|Dexter|Flame Princess",
    starwars:"Grogu|Omega|Ezra Bridger|Wicket"
  },
  mortal:{
-   mcu:"Ant-Man|Ayo|Bullseye|Doc Ock|Erik Selvig",
+   mcu:"Ant-Man|Ayo|Bullseye|Doc Ock|Erik Selvig|Hank Pym|Iron Man|Ironheart|Kang the Conqueror",
    dc:"Black Manta|Booster Gold|The Atom (Ray Palmer)",
    games:"Nathan Drake|Sully|Joel Miller|Ellie|Lara Croft|Sam Fisher|Ezio Auditore|Altaïr|Leon S. Kennedy|Jill Valentine|Aloy|Chell|Alyx Vance|Zangief|Ash Ketchum|Big Boss|Dr. Eggman|Dr. Light|Dr. Neo Cortex|Dr. Wily|Duke Nukem|Falco Lombardi|Fox McCloud|Garrus Vakarian|Gordon Freeman|Isabelle|Jim Raynor|Jinx",
    toons:"Mulan|Moana|Phil|Tarzan|Shaggy|Velma|Fred Jones|Hank Hill|Bob Belcher|Sokka|Marge Simpson|Lisa Simpson|Bart Simpson|Charlie Brown|Peppermint Patty|Anna|Lilo|Aladdin|Jasmine|Belle|Gaston|Frollo|Phoebus|Cinderella|Snow White|Captain Hook",
@@ -95,6 +95,15 @@
  ]));
 
  const sourceNotes=Object.freeze({
+   "kids:mcu:Groot":{reason:"Through much of the film series he is a baby and then a video game-loving teenager.",url:"https://en.wikipedia.org/wiki/Groot_(Marvel_Cinematic_Universe)"},
+   "mortal:mcu:Hank Pym":{reason:"He is a human scientist whose abilities come from his own inventions and particles.",url:"https://en.wikipedia.org/wiki/Hank_Pym"},
+   "mortal:mcu:Iron Man":{reason:"Under the armor Tony Stark is an ordinary human genius without powers of his own.",url:"https://en.wikipedia.org/wiki/Iron_Man"},
+   "mortal:mcu:Ironheart":{reason:"She is an ordinary human genius; every power is in the suit.",url:"https://en.wikipedia.org/wiki/Ironheart_(character)"},
+   "mortal:mcu:Kang the Conqueror":{reason:"He has no superhuman abilities at all, only an extraordinary mind and his machines.",url:"https://en.wikipedia.org/wiki/Kang_the_Conqueror"},
+   "women:mcu:Katy":{reason:"Katy is a woman, Shang-Chi's best friend, played by Awkwafina.",url:"https://en.wikipedia.org/wiki/Shang-Chi_and_the_Legend_of_the_Ten_Rings"},
+   "women:mcu:Kitty Pryde":{reason:"Kitty Pryde is a woman in the comics, the cartoons and the X-Men films.",url:"https://en.wikipedia.org/wiki/Kitty_Pryde"},
+   "kids:mcu:Kitty Pryde":{reason:"She joins the X-Men as a highly intelligent thirteen-year-old.",url:"https://en.wikipedia.org/wiki/Kitty_Pryde"},
+   "women:mcu:Miek":{reason:"The Miek of the Marvel films is female and wears a business suit in Thor: Love and Thunder.",url:"https://en.wikipedia.org/wiki/Miek"},
    "red:mcu:Adam Warlock":{reason:"His classic comic costume is the red tunic with a golden lightning bolt, modelled on Captain Marvel.",url:"https://en.wikipedia.org/wiki/Adam_Warlock"},
    "mortal:mcu:Ant-Man":{reason:"Scott Lang is an ordinary human engineer and ex-convict; everything he does comes from the suit.",url:"https://en.wikipedia.org/wiki/Ant-Man_(Scott_Lang)"},
    "mortal:mcu:Ayo":{reason:"She is a trained human warrior; the heart-shaped herb's powers belong to the Black Panther.",url:"https://marvelcinematicuniverse.fandom.com/wiki/Ayo"},

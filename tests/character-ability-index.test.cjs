@@ -143,7 +143,6 @@ const MUST_NOT_QUALIFY = [
   ['starwars:Chopper', 'flight', 'owner ruling 2026-11-09: gunners do not count for Skyborne'],
   ['games:Captain Falcon', 'flight', 'the Blue Falcon is a track-bound hover racer'],
   ['mcu:Ms. Marvel', 'giants', 'MCU Kamala only enlarges her fists'],
-  ['mcu:Jessica Jones', 'flight', 'jumps; does not fly'],
   ['muppets:Crazy Harry', 'fire', 'uses explosives, does not command fire'],
   ['pokemon:Clefairy', 'healing', 'no Recover/Softboiled in its Generation I learnset'],
   ['pokemon:Slowbro', 'healing', 'owner ruling 2026-11-09: Rest is not healing'],
@@ -250,8 +249,9 @@ test('tag-criteria engine grants exactly the reviewed index: no names, keywords 
 });
 
 test('Giant Problems size-change must reach giant size; shrinking alone does not count', () => {
-  for (const id of ['mcu:Ant-Man', 'mcu:Bill Foster', 'dc:Giganta', 'lotr:Beorn']) assert.equal(accepts(id, 'giants'), true, id);
-  for (const id of ['mcu:The Wasp', 'mcu:Janet van Dyne', 'mcu:Hank Pym', 'dc:The Atom (Ray Palmer)']) {
+  // Hank Pym (Giant-Man) and Janet van Dyne grow to giant size in the comics, which count since the owner's 2026-11-20 scope ruling.
+  for (const id of ['mcu:Ant-Man', 'mcu:Bill Foster', 'mcu:Hank Pym', 'mcu:Janet van Dyne', 'dc:Giganta', 'lotr:Beorn']) assert.equal(accepts(id, 'giants'), true, id);
+  for (const id of ['mcu:The Wasp', 'dc:The Atom (Ray Palmer)']) {
     assert.equal(accepts(id, 'giants'), false, id + ' only shrinks');
   }
 });
