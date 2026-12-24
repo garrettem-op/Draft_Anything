@@ -57285,6 +57285,6176 @@ const notes={
    "Celestials have nigh-absolute immortality and instant regeneration, so Ziran is not an ordinary mortal."
   ]
  },
+ "muppets:Abby Cadabby": {
+  "psychic": [
+   "no",
+   "Abby Cadabby beats opponents with a wand and fairy spells; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Abby Cadabby fights on land with a wand and fairy spells; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Abby Cadabby's attacks are a wand and fairy spells; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Abby Cadabby's attacks are a wand and fairy spells; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Abby's wand once gives off lightning when it breaks in her first episode; that is an accident and never one of her spells."
+  ],
+  "tech": [
+   "no",
+   "Abby Cadabby relies on her fairy wand rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Abby Cadabby confronts opponents openly with a wand and fairy spells; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "healing": [
+   "no",
+   "Abby's spells mostly make pumpkins; mending hurts is not among the things her wand does."
+  ],
+  "giants": [
+   "no",
+   "Abby Cadabby is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Abby Cadabby's signature look is pink and purple fairy outfit; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Abby Cadabby is a fairy who casts spells and floats, so a challenge for people without powers does not fit her."
+  ]
+ },
+ "muppets:Animal": {
+  "flight": [
+   "no",
+   "Animal gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Animal's abilities come from pure frenzy, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Animal beats opponents with drums and wild rage; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Animal fights on land with drums and wild rage; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Animal's attacks are drums and wild rage; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Animal's attacks are drums and wild rage; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Animal's attacks are drums and wild rage; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Animal relies on pure frenzy rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Animal confronts opponents openly with drums and wild rage; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Animal crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Animal survives through wild energy; he does not regenerate wounds or heal other people."
+  ],
+  "women": [
+   "no",
+   "Animal is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Animal is an adult monster in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Animal is a wild man-beast kept on a chain, who bursts through roofs at giant size, so No Powers does not apply."
+  ]
+ },
+ "muppets:Annie Sue": {
+  "flight": [
+   "no",
+   "Annie Sue gets around on foot and by ordinary vehicles; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "magic": [
+   "no",
+   "Annie Sue's abilities come from show business skill, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Annie Sue beats opponents with a sweet singing voice; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Annie Sue fights on land with a sweet singing voice; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Annie Sue's attacks are a sweet singing voice; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Annie Sue's attacks are a sweet singing voice; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Annie Sue's attacks are a sweet singing voice; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Annie Sue relies on show business skill rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Annie Sue confronts opponents openly with a sweet singing voice; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Annie Sue crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Annie Sue survives through good humor and felt toughness; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Annie Sue is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Annie Sue's signature look is pink skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Annie Sue is an adult in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Baby Bear": {
+  "flight": [
+   "no",
+   "Baby Bear gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Baby Bear's abilities come from ordinary wits, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Baby Bear beats opponents with porridge, crayons and long words; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Baby Bear fights on land with porridge, crayons and long words; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Baby Bear's attacks are porridge, crayons and long words; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Baby Bear's attacks are porridge, crayons and long words; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Baby Bear's attacks are porridge, crayons and long words; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Baby Bear relies on ordinary wits rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Baby Bear confronts opponents openly with porridge, crayons and long words; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Baby Bear crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Baby Bear survives through patience and luck; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Baby Bear is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Baby Bear is male and is written as he throughout Sesame Street and its films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Baby Bear's signature look is brown fur; red is not the main color of the costume or body."
+  ]
+ },
+ "muppets:Barkley": {
+  "flight": [
+   "no",
+   "Barkley gets around on four legs; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Barkley's abilities come from a dog's strength, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Barkley beats opponents with a big friendly leap; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Barkley fights on land with a big friendly leap; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Barkley's attacks are a big friendly leap; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Barkley's attacks are a big friendly leap; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Barkley's attacks are a big friendly leap; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Barkley relies on a dog's strength rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Barkley confronts opponents openly with a big friendly leap; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Barkley crosses the distance on four legs; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Barkley survives through thick fur and good spirits; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Barkley is a large shaggy dog on four legs, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Barkley is male and is written as he throughout Sesame Street and its films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Barkley's signature look is brown-and-white fur; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Barkley is a grown dog in Sesame Street and its films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Barkley is a pet dog who barks and does not talk, so a challenge about ordinary people without powers does not fit him."
+  ]
+ },
+ "muppets:Beaker": {
+  "flight": [
+   "no",
+   "Beaker gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Beaker's abilities come from loyalty as a laboratory assistant, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Beaker beats opponents with panic and loud meeps; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Beaker fights on land with panic and loud meeps; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Beaker's attacks are panic and loud meeps; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Beaker's attacks are panic and loud meeps; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Beaker gets electrocuted by the machines around him; he is the victim of the current and does not control it."
+  ],
+  "tech": [
+   "no",
+   "Beaker is the one the inventions are tested on; the inventor in the pair is Dr. Honeydew."
+  ],
+  "stealth": [
+   "no",
+   "Beaker is made invisible by an experiment as one more accident; he does not use it to sneak."
+  ],
+  "teleport": [
+   "no",
+   "Beaker crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Beaker is back in one piece for each new experiment because the show starts over; it is a running gag and no power."
+  ],
+  "giants": [
+   "no",
+   "Beaker is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Beaker is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Beaker's signature look is orange hair and pink skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Beaker is an adult in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Bean Bunny": {
+  "flight": [
+   "no",
+   "Bean Bunny gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Bean Bunny's abilities come from charm, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Bean Bunny beats opponents with being cute; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Bean Bunny fights on land with being cute; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Bean Bunny's attacks are being cute; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Bean Bunny's attacks are being cute; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Bean Bunny's attacks are being cute; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Bean Bunny relies on charm rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Bean Bunny confronts opponents openly with being cute; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Bean Bunny crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Bean Bunny survives through good humor and felt toughness; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Bean Bunny is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Bean Bunny is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Bean Bunny's signature look is white-blue fur; red is not the main color of the costume or body."
+  ]
+ },
+ "muppets:Beauregard": {
+  "flight": [
+   "no",
+   "Beauregard gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Beauregard's abilities come from great strength, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Beauregard beats opponents with heavy lifting and clumsy work; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Beauregard fights on land with heavy lifting and clumsy work; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Beauregard's attacks are heavy lifting and clumsy work; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Beauregard's attacks are heavy lifting and clumsy work; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Beauregard's attacks are heavy lifting and clumsy work; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Beauregard relies on great strength rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Beauregard confronts opponents openly with heavy lifting and clumsy work; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Beauregard crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Beauregard survives through a sturdy build; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Beauregard is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Beauregard is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Beauregard's signature look is green janitor outfit; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Beauregard is an adult in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Beauregard is a stagehand, with the strength to lift a piano or an anvil beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "muppets:Bernice": {
+  "flight": [
+   "no",
+   "Bernice spends her scenes sitting with Bert and playing checkers; a pigeon has wings, but her sketches keep her on the ground or the table."
+  ],
+  "magic": [
+   "no",
+   "Bernice's abilities come from a bird's quickness, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Bernice beats opponents with a few pecks; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Bernice fights on land with a few pecks; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Bernice's attacks are a few pecks; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Bernice's attacks are a few pecks; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Bernice's attacks are a few pecks; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Bernice relies on a bird's quickness rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Bernice confronts opponents openly with a few pecks; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Bernice crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Bernice survives through staying near Bert; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Bernice is the size of a real pigeon, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Bernice's signature look is gray pigeon feathers; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Bernice is a grown bird in Sesame Street and its films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Bernice is a pigeon kept by Bert as a pet, so a challenge about ordinary people without powers does not fit her."
+  ]
+ },
+ "muppets:Bert": {
+  "flight": [
+   "no",
+   "Bert gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Bert's abilities come from order and patience, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Bert beats opponents with fussy planning and a short temper; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Bert fights on land with fussy planning and a short temper; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Bert's attacks are fussy planning and a short temper; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Bert's attacks are fussy planning and a short temper; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Bert's attacks are fussy planning and a short temper; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Bert relies on order and patience rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Bert confronts opponents openly with fussy planning and a short temper; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Bert crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Bert survives through patience and luck; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Bert is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Bert is male and is written as he throughout Sesame Street and its films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Bert's signature look is yellow skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Bert is an adult in Sesame Street and its films, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Big Bird": {
+  "magic": [
+   "no",
+   "Big Bird's abilities come from his size and good heart, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Big Bird beats opponents with size, songs and kindness; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Big Bird can swim and takes a dip at camp, as many children do; water is not part of how he wins."
+  ],
+  "fire": [
+   "no",
+   "Big Bird's attacks are size, songs and kindness; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Big Bird's attacks are size, songs and kindness; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Big Bird's attacks are size, songs and kindness; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Big Bird relies on his size and good heart rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Big Bird confronts opponents openly with size, songs and kindness; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Big Bird crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Big Bird survives through a big feathered body; he does not regenerate wounds or heal other people."
+  ],
+  "women": [
+   "no",
+   "Big Bird is male and is written as he throughout Sesame Street and its films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Big Bird's signature look is yellow feathers; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Big Bird is an eight-foot talking bird, far outside an ordinary human body, so No Powers does not apply."
+  ]
+ },
+ "muppets:Big Mean Carl": {
+  "flight": [
+   "no",
+   "Big Mean Carl gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Big Mean Carl's abilities come from an endless appetite, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Big Mean Carl beats opponents with a mouth that swallows things whole; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Big Mean Carl fights on land with a mouth that swallows things whole; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Big Mean Carl's attacks are a mouth that swallows things whole; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Big Mean Carl's attacks are a mouth that swallows things whole; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Big Mean Carl's attacks are a mouth that swallows things whole; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Big Mean Carl relies on an endless appetite rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Big Mean Carl confronts opponents openly with a mouth that swallows things whole; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Big Mean Carl crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Big Mean Carl survives through thick fur and sheer size; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Big Mean Carl is massive beside other Muppets, but he shares doorways and stages with them, and only words like massive describe him, never eight feet."
+  ],
+  "women": [
+   "no",
+   "Big Mean Carl is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Big Mean Carl's signature look is blue fur; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Big Mean Carl is an adult monster in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Big Mean Carl is a Muppet monster, with a monster's bulk and strength beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "muppets:Bobo the Bear": {
+  "flight": [
+   "no",
+   "Bobo the Bear gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Bobo the Bear's abilities come from an ordinary day job, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Bobo the Bear beats opponents with bulk and a slow wit; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Bobo the Bear fights on land with bulk and a slow wit; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Bobo the Bear's attacks are bulk and a slow wit; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Bobo the Bear's attacks are bulk and a slow wit; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Bobo the Bear's attacks are bulk and a slow wit; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Bobo the Bear relies on an ordinary day job rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Bobo the Bear confronts opponents openly with bulk and a slow wit; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Bobo the Bear crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Bobo the Bear survives through good humor and felt toughness; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Bobo the Bear is as big as a large man, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Bobo the Bear is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Bobo the Bear's signature look is brown fur; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Bobo the Bear is an adult in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Boober Fraggle": {
+  "flight": [
+   "no",
+   "Boober Fraggle gets around on foot and by climbing through the caves; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Boober Fraggle's abilities come from worry and good cooking, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Boober Fraggle, like every Fraggle, can share a dream by falling asleep head to head with friends; it needs their consent and sleep, and it reads or moves nothing in a waking mind."
+  ],
+  "aquatic": [
+   "no",
+   "Boober Fraggle fights on land with caution, soup and laundry; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Boober Fraggle's attacks are caution, soup and laundry; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Boober Fraggle's attacks are caution, soup and laundry; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Boober Fraggle's attacks are caution, soup and laundry; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Boober Fraggle relies on worry and good cooking rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Boober Fraggle confronts opponents openly with caution, soup and laundry; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Boober Fraggle crosses the distance on foot and by climbing through the caves; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Boober is a good cook and a capable medic; soup and bandages are care and not a healing power."
+  ],
+  "giants": [
+   "no",
+   "Boober Fraggle is about twenty-two inches tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Boober Fraggle is male and is written as he throughout Fraggle Rock and its later series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Boober Fraggle's signature look is gray skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Boober Fraggle is a grown Fraggle with a job in Fraggle Rock and its later series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Boober Fraggle is a Fraggle, with the gift of sharing dreams with other Fraggles beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "muppets:Bruno the Trashman": {
+  "flight": [
+   "no",
+   "Bruno the Trashman gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Bruno the Trashman's abilities come from heavy work, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Bruno the Trashman beats opponents with a strong back; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Bruno the Trashman fights on land with a strong back; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Bruno the Trashman's attacks are a strong back; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Bruno the Trashman's attacks are a strong back; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Bruno the Trashman's attacks are a strong back; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Bruno the Trashman relies on heavy work rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Bruno the Trashman confronts opponents openly with a strong back; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Bruno the Trashman crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Bruno the Trashman survives through patience and luck; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Bruno the Trashman is as big as a large man, with Oscar's can on his arm, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Bruno the Trashman is male and is written as he throughout Sesame Street and its films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Bruno the Trashman's signature look is brown trashman outfit; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Bruno the Trashman is an adult in Sesame Street and its films, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Camilla the Chicken": {
+  "flight": [
+   "no",
+   "Camilla struts, dances and sings on stage with the other hens; she is a chicken who stays on her feet."
+  ],
+  "magic": [
+   "no",
+   "Camilla the Chicken's abilities come from a hen's temper, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Camilla the Chicken beats opponents with pecks and clucks; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Camilla the Chicken fights on land with pecks and clucks; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Camilla the Chicken's attacks are pecks and clucks; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Camilla the Chicken's attacks are pecks and clucks; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Camilla the Chicken's attacks are pecks and clucks; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Camilla the Chicken relies on a hen's temper rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Camilla the Chicken confronts opponents openly with pecks and clucks; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Camilla the Chicken crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Camilla the Chicken survives through feathers and quick feet; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Camilla the Chicken is the size of a hen, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Camilla the Chicken's signature look is white feathers; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Camilla the Chicken is a grown hen in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Camilla is a hen who clucks and does not talk, so a challenge about ordinary people without powers does not fit her."
+  ]
+ },
+ "muppets:Cantus": {
+  "flight": [
+   "no",
+   "Cantus gets around on foot and by climbing through the caves; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "psychic": [
+   "no",
+   "Cantus, like every Fraggle, can share a dream by falling asleep head to head with friends; it needs their consent and sleep, and it reads or moves nothing in a waking mind."
+  ],
+  "aquatic": [
+   "no",
+   "Cantus fights on land with a magic pipe; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Cantus's attacks are a magic pipe; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Cantus's attacks are a magic pipe; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Cantus's attacks are a magic pipe; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Cantus relies on his magic pipe rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Cantus confronts opponents openly with a magic pipe; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Cantus crosses the distance on foot and by climbing through the caves; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Cantus helps Fraggles find their own song; he comforts them, and nobody's wounds close when he plays."
+  ],
+  "giants": [
+   "no",
+   "Cantus is about twenty-two inches tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Cantus is male and is written as he throughout Fraggle Rock and its later series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Cantus's signature look is gray skin and patchwork minstrel cloak; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Cantus is a grown Fraggle with a job in Fraggle Rock and its later series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Cantus is a wandering minstrel Fraggle, with the gift of sharing dreams with other Fraggles beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "muppets:Clifford": {
+  "flight": [
+   "no",
+   "Clifford gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Clifford's abilities come from music and hosting, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Clifford beats opponents with a bass guitar and easy charm; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Clifford fights on land with a bass guitar and easy charm; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Clifford's attacks are a bass guitar and easy charm; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Clifford's attacks are a bass guitar and easy charm; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Clifford's attacks are a bass guitar and easy charm; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Clifford relies on music and hosting rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Clifford confronts opponents openly with a bass guitar and easy charm; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Clifford crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Clifford survives through good humor and felt toughness; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Clifford is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Clifford is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Clifford's signature look is purple skin and dreadlocks; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Clifford is an adult in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Constantine": {
+  "flight": [
+   "no",
+   "Constantine gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Constantine's abilities come from criminal skill, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Constantine beats opponents with disguise, explosives and theft; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Constantine is a frog, but his film keeps him on trains, in museums and in the Tower of London, never in water."
+  ],
+  "fire": [
+   "no",
+   "Constantine's attacks are disguise, explosives and theft; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Constantine's attacks are disguise, explosives and theft; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Constantine's attacks are disguise, explosives and theft; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Constantine plants a bomb in a ring for one wedding; his real tools are make-up and a false identity."
+  ],
+  "teleport": [
+   "no",
+   "Constantine crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Constantine survives through agility and nerve; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Constantine is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Constantine is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Constantine's signature look is green frog body with a mole; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Constantine is an adult in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Cookie Monster": {
+  "flight": [
+   "no",
+   "Cookie Monster gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Cookie Monster's abilities come from hunger, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Cookie Monster beats opponents with a bottomless appetite and wild charges; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Cookie Monster fights on land with a bottomless appetite and wild charges; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Cookie Monster's attacks are a bottomless appetite and wild charges; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Cookie Monster's attacks are a bottomless appetite and wild charges; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Cookie Monster's attacks are a bottomless appetite and wild charges; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Cookie Monster relies on hunger rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Cookie Monster confronts opponents openly with a bottomless appetite and wild charges; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Cookie Monster crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Cookie Monster can swallow plates and typewriters unharmed; a strong stomach is not the power to mend wounds."
+  ],
+  "giants": [
+   "no",
+   "Cookie Monster is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Cookie Monster is male and is written as he throughout Sesame Street and its films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Cookie Monster's signature look is blue fur; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Cookie Monster is written as a grown monster in Sesame Street and its films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Cookie Monster is a Sesame Street monster and not a human being, with a monster's body beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "muppets:Cotterpin Doozer": {
+  "flight": [
+   "no",
+   "Cotterpin Doozer gets around on foot and by climbing through the caves; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "magic": [
+   "no",
+   "Cotterpin Doozer's abilities come from learning and drawing, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Cotterpin Doozer solves problems with drawings and talk; minds are not something she can reach into, and dream sharing is for Fraggles."
+  ],
+  "aquatic": [
+   "no",
+   "Cotterpin Doozer fights on land with drawing and building; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Cotterpin Doozer's attacks are drawing and building; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Cotterpin Doozer's attacks are drawing and building; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Cotterpin Doozer's attacks are drawing and building; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Cotterpin Doozer prefers drawing to construction; the machines on the building sites are the work of all Doozers."
+  ],
+  "stealth": [
+   "no",
+   "Cotterpin Doozer confronts opponents openly with drawing and building; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Cotterpin Doozer crosses the distance on foot and by climbing through the caves; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Cotterpin Doozer survives through a hard hat and good sense; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Cotterpin Doozer is about six inches tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Cotterpin Doozer's signature look is green Doozer body; red is not the main color of the costume or body."
+  ]
+ },
+ "muppets:Crazy Harry": {
+  "flight": [
+   "no",
+   "Crazy Harry gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Crazy Harry's abilities come from a love of explosions, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Crazy Harry beats opponents with explosives and a plunger box; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Crazy Harry fights on land with explosives and a plunger box; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Crazy Harry sets off dynamite with a plunger; blowing things up is not commanding flame."
+  ],
+  "ice": [
+   "no",
+   "Crazy Harry's attacks are explosives and a plunger box; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Crazy Harry's attacks are explosives and a plunger box; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Crazy Harry uses plain old dynamite and a plunger box, not electronics or machines."
+  ],
+  "stealth": [
+   "no",
+   "Crazy Harry confronts opponents openly with explosives and a plunger box; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Crazy Harry crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Crazy Harry survives through good humor and felt toughness; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Crazy Harry is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Crazy Harry is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Crazy Harry's signature look is black wild hair and beard; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Crazy Harry is an adult in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Curly Bear": {
+  "flight": [
+   "no",
+   "Curly Bear gets around on foot and by ordinary vehicles; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "magic": [
+   "no",
+   "Curly Bear's abilities come from ordinary wits, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Curly Bear beats opponents with a very loud growl; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Curly Bear fights on land with a very loud growl; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Curly Bear's attacks are a very loud growl; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Curly Bear's attacks are a very loud growl; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Curly Bear's attacks are a very loud growl; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Curly Bear relies on ordinary wits rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Curly Bear confronts opponents openly with a very loud growl; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Curly Bear crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Curly Bear survives through patience and luck; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Curly Bear is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Curly Bear's signature look is brown fur; red is not the main color of the costume or body."
+  ]
+ },
+ "muppets:Doc": {
+  "flight": [
+   "no",
+   "Doc gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Doc's abilities come from invention, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Doc beats opponents with tools and tinkering; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Doc fights on land with tools and tinkering; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Doc's attacks are tools and tinkering; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Doc's attacks are tools and tinkering; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Doc's attacks are tools and tinkering; he does not throw lightning or carry a shock weapon."
+  ],
+  "stealth": [
+   "no",
+   "Doc confronts opponents openly with tools and tinkering; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Doc has the hole to Fraggle Rock in his workshop wall and never goes through it."
+  ],
+  "healing": [
+   "no",
+   "Doc survives through patience and luck; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Doc is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Doc is male and is written as he throughout Fraggle Rock and its later series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Doc's signature look is brown workshop clothes; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Doc is an adult in Fraggle Rock and its later series, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Doglion": {
+  "flight": [
+   "no",
+   "Doglion gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Doglion's abilities come from monster strength, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Doglion beats opponents with claws and size; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Doglion fights on land with claws and size; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Doglion's attacks are claws and size; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Doglion's attacks are claws and size; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Doglion's attacks are claws and size; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Doglion relies on monster strength rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Doglion confronts opponents openly with claws and size; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Doglion crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Doglion survives through thick fur and sheer size; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Doglion is a full-bodied monster built around one performer inside; he is large and heavy, and nobody calls him a giant."
+  ],
+  "women": [
+   "no",
+   "Doglion is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Doglion's signature look is orange-brown fur; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Doglion is an adult monster in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Doglion is a Muppet monster, with a monster's bulk and strength beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "muppets:Dr. Bunsen Honeydew": {
+  "flight": [
+   "no",
+   "Dr. Bunsen Honeydew gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Dr. Bunsen Honeydew's abilities come from invention, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Dr. Bunsen Honeydew beats opponents with strange inventions; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Dr. Bunsen Honeydew fights on land with strange inventions; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Dr. Bunsen Honeydew's attacks are strange inventions; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Dr. Bunsen Honeydew's attacks are strange inventions; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Dr. Bunsen Honeydew's attacks are strange inventions; he does not throw lightning or carry a shock weapon."
+  ],
+  "stealth": [
+   "no",
+   "Dr. Bunsen Honeydew confronts opponents openly with strange inventions; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Dr. Bunsen Honeydew crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Dr. Honeydew makes pills and potions that mostly go wrong; his patients leave worse than they came."
+  ],
+  "giants": [
+   "no",
+   "Dr. Bunsen Honeydew is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Dr. Bunsen Honeydew is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Dr. Bunsen Honeydew's signature look is green lab coat over yellow skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Dr. Bunsen Honeydew is an adult in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Dr. Julius Strangepork": {
+  "flight": [
+   "no",
+   "Dr. Strangepork looks after repairs and diagnostics on the Swinetrek; Captain Hogthrob is the one at the controls."
+  ],
+  "magic": [
+   "no",
+   "Dr. Julius Strangepork's abilities come from invention, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Dr. Julius Strangepork beats opponents with the Dissolvatron and other odd devices; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Dr. Julius Strangepork fights on land with the Dissolvatron and other odd devices; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Dr. Julius Strangepork's attacks are the Dissolvatron and other odd devices; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Dr. Julius Strangepork's attacks are the Dissolvatron and other odd devices; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Dr. Julius Strangepork's attacks are the Dissolvatron and other odd devices; he does not throw lightning or carry a shock weapon."
+  ],
+  "stealth": [
+   "no",
+   "Dr. Strangepork invents invisibility pills in one sketch as a gag; hiding is not what he does."
+  ],
+  "teleport": [
+   "no",
+   "Dr. Julius Strangepork crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Dr. Julius Strangepork survives through good humor and felt toughness; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Dr. Julius Strangepork is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Dr. Julius Strangepork is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Dr. Julius Strangepork's signature look is pink skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Dr. Julius Strangepork is an adult in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Dr. Teeth": {
+  "flight": [
+   "no",
+   "Dr. Teeth gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Dr. Teeth's abilities come from music, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Dr. Teeth beats opponents with keyboards and a gold smile; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Dr. Teeth fights on land with keyboards and a gold smile; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Dr. Teeth's attacks are keyboards and a gold smile; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Dr. Teeth's attacks are keyboards and a gold smile; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Dr. Teeth leads a band called the Electric Mayhem; the name is about music and not about lightning."
+  ],
+  "tech": [
+   "no",
+   "Dr. Teeth relies on music rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Dr. Teeth confronts opponents openly with keyboards and a gold smile; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Dr. Teeth crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Dr. Teeth survives through good humor and felt toughness; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Dr. Teeth is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Dr. Teeth is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Dr. Teeth's signature look is purple top hat and outfit; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Dr. Teeth is an adult in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Elmo": {
+  "flight": [
+   "no",
+   "Elmo gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Elmo's abilities come from a monster's energy, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Elmo beats opponents with questions, tickles and hugs; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Elmo fights on land with questions, tickles and hugs; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Elmo's attacks are questions, tickles and hugs; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Elmo's attacks are questions, tickles and hugs; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Elmo's attacks are questions, tickles and hugs; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Elmo relies on a monster's energy rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Elmo confronts opponents openly with questions, tickles and hugs; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Elmo crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Elmo survives through thick fur and good spirits; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Elmo is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Elmo is male and is written as he throughout Sesame Street and its films, so the women challenge does not apply."
+  ],
+  "mortal": [
+   "no",
+   "Elmo is a small furry monster and not a human being, and the challenge for ordinary people is not open to monsters."
+  ]
+ },
+ "muppets:Emmet Otter": {
+  "flight": [
+   "no",
+   "Emmet Otter gets around on foot and by rowboat; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Emmet Otter's abilities come from thrift and music, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Emmet Otter beats opponents with a washtub bass and hard work; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Emmet is an otter who rows his mother along the river in a boat; he stays out of the water in the story."
+  ],
+  "fire": [
+   "no",
+   "Emmet Otter's attacks are a washtub bass and hard work; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Emmet Otter's attacks are a washtub bass and hard work; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Emmet Otter's attacks are a washtub bass and hard work; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Emmet Otter relies on thrift and music rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Emmet Otter confronts opponents openly with a washtub bass and hard work; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Emmet Otter crosses the distance on foot and by rowboat; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Emmet Otter survives through good humor and felt toughness; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Emmet Otter is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Emmet Otter is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Emmet Otter's signature look is brown otter fur; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Emmet is a son who supports his widowed mother with odd jobs and plays paying contests with his band; he is written as a young man of the house."
+  ]
+ },
+ "muppets:Ernie": {
+  "flight": [
+   "no",
+   "Ernie flies a small plane with Bert in Follow That Bird; one trip in one film does not make him a pilot on the show."
+  ],
+  "magic": [
+   "no",
+   "Ernie's abilities come from mischief, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Ernie beats opponents with jokes, tricks and endless talk; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Ernie loves his bathtub and Rubber Duckie; bath time is not fighting in water or breathing under it."
+  ],
+  "fire": [
+   "no",
+   "Ernie's attacks are jokes, tricks and endless talk; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Ernie's attacks are jokes, tricks and endless talk; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Ernie's attacks are jokes, tricks and endless talk; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Ernie relies on mischief rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Ernie confronts opponents openly with jokes, tricks and endless talk; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Ernie crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Ernie survives through patience and luck; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Ernie is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Ernie is male and is written as he throughout Sesame Street and its films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Ernie's signature look is orange skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Ernie is an adult in Sesame Street and its films, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Floyd Pepper": {
+  "flight": [
+   "no",
+   "Floyd Pepper gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Floyd Pepper's abilities come from music, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Floyd Pepper beats opponents with bass guitar and dry jokes; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Floyd Pepper fights on land with bass guitar and dry jokes; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Floyd Pepper's attacks are bass guitar and dry jokes; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Floyd Pepper's attacks are bass guitar and dry jokes; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Floyd Pepper's attacks are bass guitar and dry jokes; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Floyd Pepper relies on music rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Floyd Pepper confronts opponents openly with bass guitar and dry jokes; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Floyd Pepper crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Floyd Pepper survives through good humor and felt toughness; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Floyd Pepper is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Floyd Pepper is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Floyd Pepper's signature look is pink hair and skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Floyd Pepper is an adult in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Forgetful Jones": {
+  "flight": [
+   "no",
+   "Forgetful Jones gets around on foot or on his horse Buster; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Forgetful Jones's abilities come from honest cowboy work, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Forgetful Jones beats opponents with a cowboy hat and a bad memory; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Forgetful Jones fights on land with a cowboy hat and a bad memory; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Forgetful Jones's attacks are a cowboy hat and a bad memory; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Forgetful Jones's attacks are a cowboy hat and a bad memory; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Forgetful Jones's attacks are a cowboy hat and a bad memory; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Forgetful Jones relies on honest cowboy work rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Forgetful Jones confronts opponents openly with a cowboy hat and a bad memory; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Forgetful Jones crosses the distance on foot or on his horse Buster; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Forgetful Jones survives through patience and luck; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Forgetful Jones is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Forgetful Jones is male and is written as he throughout Sesame Street and its films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Forgetful Jones's signature look is purple skin and cowboy outfit; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Forgetful Jones is an adult in Sesame Street and its films, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Fozzie Bear": {
+  "flight": [
+   "no",
+   "Fozzie Bear gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Fozzie Bear's abilities come from comedy, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Fozzie Bear beats opponents with jokes and a rubber chicken; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Fozzie Bear fights on land with jokes and a rubber chicken; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Fozzie Bear's attacks are jokes and a rubber chicken; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Fozzie Bear's attacks are jokes and a rubber chicken; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Fozzie Bear's attacks are jokes and a rubber chicken; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Fozzie Bear relies on comedy rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Fozzie Bear confronts opponents openly with jokes and a rubber chicken; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Fozzie Bear crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Fozzie Bear survives through good humor and felt toughness; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Fozzie Bear is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Fozzie Bear is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Fozzie Bear's signature look is orange-brown fur; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Fozzie Bear is an adult in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Frazzle": {
+  "flight": [
+   "no",
+   "Frazzle gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Frazzle's abilities come from a monster's energy, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Frazzle beats opponents with growls, roars and flailing arms; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Frazzle fights on land with growls, roars and flailing arms; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Frazzle's attacks are growls, roars and flailing arms; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Frazzle's attacks are growls, roars and flailing arms; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Frazzle's attacks are growls, roars and flailing arms; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Frazzle relies on a monster's energy rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Frazzle confronts opponents openly with growls, roars and flailing arms; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Frazzle crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Frazzle survives through thick fur and good spirits; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Frazzle is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Frazzle is male and is written as he throughout Sesame Street and its films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Frazzle is the orange one in the song Fuzzy and Blue (and Orange); his fur is orange, and orange is not red."
+  ],
+  "kids": [
+   "no",
+   "Frazzle is written as a grown monster in Sesame Street and its films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Frazzle is a Sesame Street monster and not a human being, with a monster's body beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "muppets:Gladys the Cow": {
+  "flight": [
+   "no",
+   "Gladys the Cow gets around on foot and by ordinary vehicles; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "magic": [
+   "no",
+   "Gladys the Cow's abilities come from stage ambition, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Gladys the Cow beats opponents with opera, poetry and stubbornness; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Gladys the Cow fights on land with opera, poetry and stubbornness; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Gladys the Cow's attacks are opera, poetry and stubbornness; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Gladys the Cow's attacks are opera, poetry and stubbornness; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Gladys the Cow's attacks are opera, poetry and stubbornness; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Gladys the Cow relies on stage ambition rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Gladys the Cow confronts opponents openly with opera, poetry and stubbornness; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Gladys is the volunteer in a vanishing trick by Mumford, which fails and makes her run away; the trick is his and not hers."
+  ],
+  "healing": [
+   "no",
+   "Gladys the Cow survives through patience and luck; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Gladys the Cow is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Gladys the Cow's signature look is white-and-brown cow body; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Gladys the Cow is an adult in Sesame Street and its films, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Gobo Fraggle": {
+  "flight": [
+   "no",
+   "Gobo Fraggle gets around on foot and by climbing through the caves; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Gobo Fraggle's abilities come from the courage of an explorer, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Gobo Fraggle, like every Fraggle, can share a dream by falling asleep head to head with friends; it needs their consent and sleep, and it reads or moves nothing in a waking mind."
+  ],
+  "aquatic": [
+   "no",
+   "Gobo falls into the pond as often as he swims in it; he is the explorer, and Red is the swimmer."
+  ],
+  "fire": [
+   "no",
+   "Gobo Fraggle's attacks are exploring and leading; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Gobo Fraggle's attacks are exploring and leading; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Gobo Fraggle's attacks are exploring and leading; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Gobo Fraggle relies on the courage of an explorer rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Gobo Fraggle confronts opponents openly with exploring and leading; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Gobo Fraggle crosses the distance on foot and by climbing through the caves; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Gobo Fraggle survives through quick feet and good friends; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Gobo Fraggle is about twenty-two inches tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Gobo Fraggle is male and is written as he throughout Fraggle Rock and its later series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Gobo Fraggle's signature look is orange skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Gobo leads his friends and explores on his own, a grown Fraggle for all that he can be as headstrong as a teenager."
+  ],
+  "mortal": [
+   "no",
+   "Gobo Fraggle is a Fraggle, with the gift of sharing dreams with other Fraggles beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "muppets:Gonzo": {
+  "flight": [
+   "no",
+   "Gonzo is shot from cannons and carried off by balloons; he goes where the stunt throws him and steers nothing."
+  ],
+  "magic": [
+   "no",
+   "Gonzo's abilities come from daredevil madness, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Gonzo gets messages from aliens through his cereal in one film; they send them, and he reads no minds."
+  ],
+  "aquatic": [
+   "no",
+   "Gonzo fights on land with stunts nobody else would try; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Gonzo's attacks are stunts nobody else would try; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Gonzo's attacks are stunts nobody else would try; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Gonzo's attacks are stunts nobody else would try; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Gonzo relies on daredevil madness rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Gonzo confronts opponents openly with stunts nobody else would try; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Gonzo crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Gonzo walks away from cannon shots and crashes as part of the act; he takes the hits and has no power to mend them."
+  ],
+  "giants": [
+   "no",
+   "Gonzo is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Gonzo is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Gonzo's signature look is blue fur; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Gonzo is an adult performer in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Gonzo is a being of uncertain origin, an alien in one film, with an uncanny ability to survive stunts beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "muppets:Grover": {
+  "magic": [
+   "no",
+   "Grover helps with magic acts that Mumford leads; the one spell that works for him is a joke about beginner's luck."
+  ],
+  "psychic": [
+   "no",
+   "Grover beats opponents with eager help that goes wrong; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Grover fights on land with eager help that goes wrong; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Grover's attacks are eager help that goes wrong; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Grover's attacks are eager help that goes wrong; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Super Grover 2.0 has a lightning bolt on his crest as decoration, and he throws no lightning."
+  ],
+  "tech": [
+   "no",
+   "Super Grover 2.0 wears a helmet, gauntlets and a utility belt as a costume; none of it does anything for him."
+  ],
+  "stealth": [
+   "no",
+   "Grover confronts opponents openly with eager help that goes wrong; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Grover crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Grover gets up after every crash because it is a comedy; he has no power that mends him."
+  ],
+  "giants": [
+   "no",
+   "Grover is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Grover is male and is written as he throughout Sesame Street and its films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Grover's signature look is blue fur; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Grover is a monster with a superhero identity, with flight as Super Grover beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "muppets:Grundgetta": {
+  "flight": [
+   "no",
+   "Grundgetta gets around on foot and by ordinary vehicles; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "magic": [
+   "no",
+   "Grundgetta's abilities come from Grouch stubbornness, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Grundgetta beats opponents with insults and trash; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Grundgetta fights on land with insults and trash; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Grundgetta's attacks are insults and trash; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Grundgetta's attacks are insults and trash; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Grundgetta's attacks are insults and trash; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Grundgetta relies on Grouch stubbornness rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Grundgetta confronts opponents openly with insults and trash; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Grundgetta crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Grundgetta survives through a sour temper; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Grundgetta is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Grundgetta's signature look is green fur; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Grundgetta is a grown Grouch in Sesame Street and its films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Grundgetta is a Grouch, with a Grouch's taste for filth beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "muppets:Guy Smiley": {
+  "flight": [
+   "no",
+   "Guy Smiley gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Guy Smiley's abilities come from game show showmanship, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Guy Smiley beats opponents with a microphone and a loud voice; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Guy Smiley fights on land with a microphone and a loud voice; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Guy Smiley's attacks are a microphone and a loud voice; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Guy Smiley's attacks are a microphone and a loud voice; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Guy Smiley's attacks are a microphone and a loud voice; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Guy Smiley relies on game show showmanship rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Guy Smiley confronts opponents openly with a microphone and a loud voice; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Guy Smiley crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Guy Smiley survives through patience and luck; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Guy Smiley is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Guy Smiley is male and is written as he throughout Sesame Street and its films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Guy Smiley's signature look is blue suit; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Guy Smiley is an adult in Sesame Street and its films, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Herry Monster": {
+  "flight": [
+   "no",
+   "Herry Monster gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Herry Monster's abilities come from monster strength, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Herry Monster beats opponents with huge strength he cannot control; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Herry Monster fights on land with huge strength he cannot control; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Herry Monster's attacks are huge strength he cannot control; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Herry Monster's attacks are huge strength he cannot control; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Herry Monster's attacks are huge strength he cannot control; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Herry Monster relies on monster strength rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Herry Monster confronts opponents openly with huge strength he cannot control; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Herry Monster crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Herry Monster survives through thick fur and good spirits; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Herry Monster is big and burly though not called a giant, and shares scenes with children at eye level, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Herry Monster is male and is written as he throughout Sesame Street and its films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Herry Monster's signature look is blue fur; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Herry Monster is written as a grown monster in Sesame Street and its films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Herry Monster is a Sesame Street monster and not a human being, with a monster's body beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "muppets:Hilda": {
+  "flight": [
+   "no",
+   "Hilda gets around on foot and by ordinary vehicles; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "magic": [
+   "no",
+   "Hilda's abilities come from work in the wardrobe, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Hilda beats opponents with needles and thread; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Hilda fights on land with needles and thread; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Hilda's attacks are needles and thread; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Hilda's attacks are needles and thread; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Hilda's attacks are needles and thread; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Hilda relies on work in the wardrobe rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Hilda confronts opponents openly with needles and thread; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Hilda crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Hilda survives through good humor and felt toughness; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Hilda is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Hilda's signature look is purple outfit; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Hilda is an adult in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Honkers": {
+  "flight": [
+   "no",
+   "Honkers get around on foot and by ordinary vehicles; they do not fly, glide or pilot aircraft as part of their fighting style."
+  ],
+  "magic": [
+   "no",
+   "The abilities of Honkers come from their honking noses, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Honkers beat opponents with loud honks; they do not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Honkers fight on land with loud honks; they are not a water fighter and do not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "The attacks of Honkers are loud honks; none of them is flame, and they do not command fire."
+  ],
+  "ice": [
+   "no",
+   "The attacks of Honkers are loud honks; none of them freezes a target, and they do not command cold."
+  ],
+  "electric": [
+   "no",
+   "The attacks of Honkers are loud honks; they do not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Honkers rely on their honking noses rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Honkers confront opponents openly with loud honks; they have no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Honkers cross the distance on foot and by ordinary vehicles; they do not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Honkers survive through running off together; they do not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Honkers are short and round, below the roughly eight-foot Giant Problems line, and do not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Honkers come as mothers and fathers alike and never speak; they are a mixed group and not a woman."
+  ],
+  "red": [
+   "no",
+   "The signature look of Honkers is pink fur; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Honkers appear as whole families with a mother, a father, a grandfather and babies, so they are not child characters as a group."
+  ],
+  "mortal": [
+   "no",
+   "Honkers are one of a crowd of nose-honking creatures, with a horn for a nose beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "muppets:Hoots the Owl": {
+  "magic": [
+   "no",
+   "Hoots the Owl's abilities come from music, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Hoots the Owl beats opponents with jazz saxophone; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Hoots the Owl fights on land with jazz saxophone; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Hoots the Owl's attacks are jazz saxophone; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Hoots the Owl's attacks are jazz saxophone; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Hoots the Owl's attacks are jazz saxophone; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Hoots the Owl relies on music rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Hoots the Owl confronts opponents openly with jazz saxophone; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Hoots the Owl crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Hoots the Owl survives through wings and calm; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Hoots the Owl is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Hoots the Owl is male and is written as he throughout Sesame Street and its films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Hoots the Owl's signature look is brown feathers; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Hoots the Owl is an adult owl in Sesame Street and its films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Hoots the Owl is an owl who plays jazz, with wings beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "muppets:Janice": {
+  "flight": [
+   "no",
+   "Janice gets around on foot and by ordinary vehicles; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "magic": [
+   "no",
+   "Janice's abilities come from music, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Janice beats opponents with lead guitar; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Janice fights on land with lead guitar; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Janice's attacks are lead guitar; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Janice's attacks are lead guitar; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Janice plays an electric guitar on stage; the instrument makes music and does not shock anyone."
+  ],
+  "tech": [
+   "no",
+   "Janice relies on music rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Janice confronts opponents openly with lead guitar; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Janice crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Janice survives through good humor and felt toughness; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Janice is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Janice's signature look is blonde-yellow hair; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Janice is an adult in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Ji-Young": {
+  "flight": [
+   "no",
+   "Ji-Young gets around on foot and by ordinary vehicles; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "magic": [
+   "no",
+   "Ji-Young's abilities come from music and nerve, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Ji-Young beats opponents with a skateboard and an electric guitar; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Ji-Young fights on land with a skateboard and an electric guitar; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Ji-Young's attacks are a skateboard and an electric guitar; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Ji-Young's attacks are a skateboard and an electric guitar; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Ji-Young plays an electric guitar as a musician; the instrument makes songs and does not shock anyone."
+  ],
+  "tech": [
+   "no",
+   "Ji-Young relies on music and nerve rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Ji-Young confronts opponents openly with a skateboard and an electric guitar; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Ji-Young crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Ji-Young survives through patience and luck; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Ji-Young is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Ji-Young's signature look is purple skin; red is not the main color of the costume or body."
+  ]
+ },
+ "muppets:Johnny Fiama": {
+  "flight": [
+   "no",
+   "Johnny Fiama gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Johnny Fiama's abilities come from a crooner's charm, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Johnny Fiama beats opponents with love songs and his bodyguard; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Johnny Fiama fights on land with love songs and his bodyguard; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Johnny Fiama's attacks are love songs and his bodyguard; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Johnny Fiama's attacks are love songs and his bodyguard; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Johnny Fiama's attacks are love songs and his bodyguard; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Johnny Fiama relies on a crooner's charm rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Johnny Fiama confronts opponents openly with love songs and his bodyguard; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Johnny Fiama crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Johnny Fiama survives through good humor and felt toughness; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Johnny Fiama is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Johnny Fiama is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Johnny Fiama's signature look is black suit and hair; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Johnny Fiama is an adult in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Junior Gorg": {
+  "flight": [
+   "no",
+   "Junior Gorg gets around on heavy feet; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Junior Gorg's abilities come from giant strength, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Junior Gorg beats opponents with a club, a net and heavy feet; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Junior Gorg fights on land with a club, a net and heavy feet; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Junior Gorg's attacks are a club, a net and heavy feet; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Junior Gorg's attacks are a club, a net and heavy feet; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Junior Gorg's attacks are a club, a net and heavy feet; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Junior Gorg relies on giant strength rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Junior Gorg confronts opponents openly with a club, a net and heavy feet; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Junior Gorg crosses the distance on heavy feet; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Junior Gorg survives through a huge body; he does not regenerate wounds or heal other people."
+  ],
+  "women": [
+   "no",
+   "Junior Gorg is male and is written as he throughout Fraggle Rock and its later series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Junior Gorg's signature look is blue-purple skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Junior Gorg is the grown-up son of the house who gives his age as 473; he is childish and no child."
+  ],
+  "mortal": [
+   "no",
+   "Junior Gorg is a Gorg, with giant size and strength beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "muppets:Kermit the Frog": {
+  "flight": [
+   "no",
+   "Kermit the Frog gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Kermit the Frog's abilities come from leading a troupe, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Kermit the Frog beats opponents with leadership and nerves of felt; he does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Kermit the Frog's attacks are leadership and nerves of felt; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Kermit the Frog's attacks are leadership and nerves of felt; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Kermit the Frog's attacks are leadership and nerves of felt; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Kermit the Frog relies on leading a troupe rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Kermit the Frog confronts opponents openly with leadership and nerves of felt; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Kermit the Frog crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Kermit the Frog survives through good humor and felt toughness; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Kermit the Frog is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Kermit the Frog is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Kermit the Frog's signature look is green felt body; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Kermit is the grown host and manager of the show; the twelve-year-old Kermit belongs to one flashback film."
+  ]
+ },
+ "muppets:Lefty the Salesman": {
+  "flight": [
+   "no",
+   "Lefty the Salesman gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Lefty the Salesman's abilities come from street patter, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Lefty the Salesman beats opponents with whispered sales pitches; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Lefty the Salesman fights on land with whispered sales pitches; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Lefty the Salesman's attacks are whispered sales pitches; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Lefty the Salesman's attacks are whispered sales pitches; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Lefty the Salesman's attacks are whispered sales pitches; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Lefty the Salesman relies on street patter rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Lefty whispers and looks both ways with sneaky music behind him; he always walks straight up to Ernie, so the sneaking is only a look."
+  ],
+  "teleport": [
+   "no",
+   "Lefty the Salesman crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Lefty the Salesman survives through patience and luck; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Lefty the Salesman is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Lefty the Salesman is male and is written as he throughout Sesame Street and its films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Lefty the Salesman's signature look is black trench coat; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Lefty the Salesman is an adult in Sesame Street and its films, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Lew Zealand": {
+  "flight": [
+   "no",
+   "Lew Zealand gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Lew Zealand throws fish that come back like boomerangs; it is a circus skill, however silly."
+  ],
+  "psychic": [
+   "no",
+   "Lew Zealand beats opponents with boomerang fish; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Lew Zealand throws fish on a stage; the fish come from the water, and he does not go into it."
+  ],
+  "fire": [
+   "no",
+   "Lew Zealand's attacks are boomerang fish; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Lew Zealand's attacks are boomerang fish; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Lew Zealand's attacks are boomerang fish; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Lew Zealand relies on a trained throwing act rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Lew Zealand confronts opponents openly with boomerang fish; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Lew Zealand crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Lew Zealand survives through good humor and felt toughness; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Lew Zealand is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Lew Zealand is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Lew Zealand's signature look is purple skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Lew Zealand is an adult in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Link Hogthrob": {
+  "magic": [
+   "no",
+   "Link Hogthrob's abilities come from being captain of the Swinetrek, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Link Hogthrob beats opponents with a ray gun and vanity; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Link Hogthrob fights on land with a ray gun and vanity; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Link Hogthrob's attacks are a ray gun and vanity; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Link Hogthrob's attacks are a ray gun and vanity; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Link Hogthrob's attacks are a ray gun and vanity; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Link commands a spaceship that others built and repair; the science officer handles the machines."
+  ],
+  "stealth": [
+   "no",
+   "Link Hogthrob confronts opponents openly with a ray gun and vanity; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Link Hogthrob crosses the distance at the controls of the Swinetrek; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Link Hogthrob survives through good humor and felt toughness; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Link Hogthrob is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Link Hogthrob is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Link Hogthrob's signature look is pink skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Link Hogthrob is an adult in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Lips": {
+  "flight": [
+   "no",
+   "Lips gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Lips's abilities come from music, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Lips beats opponents with a trumpet; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Lips fights on land with a trumpet; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Lips's attacks are a trumpet; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Lips's attacks are a trumpet; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Lips's attacks are a trumpet; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Lips relies on music rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Lips confronts opponents openly with a trumpet; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Lips crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Lips survives through good humor and felt toughness; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Lips is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Lips is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Lips has some red in his hair, but his skin and clothes are of other colors, so red is not his main color."
+  ],
+  "kids": [
+   "no",
+   "Lips is an adult in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Little Bird": {
+  "magic": [
+   "no",
+   "Little Bird's abilities come from a bird's quickness, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Little Bird beats opponents with pecks and good advice; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Little Bird fights on land with pecks and good advice; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Little Bird's attacks are pecks and good advice; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Little Bird's attacks are pecks and good advice; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Little Bird's attacks are pecks and good advice; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Little Bird relies on a bird's quickness rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Little Bird confronts opponents openly with pecks and good advice; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Little Bird crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Little Bird survives through being too small to catch; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Little Bird is a small bird, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Little Bird is most often male and is called Mr. Little Bird in song; he appears as a girl only in one episode and one early book."
+  ],
+  "red": [
+   "no",
+   "Little Bird's signature look is blue feathers; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Little Bird is a small bird, with wings beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "muppets:Ma Gorg": {
+  "flight": [
+   "no",
+   "Ma Gorg gets around on heavy feet; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "magic": [
+   "no",
+   "Ma Gorg's abilities come from giant strength, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Ma Gorg beats opponents with a broom and a mighty scream; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Ma Gorg fights on land with a broom and a mighty scream; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Ma Gorg's attacks are a broom and a mighty scream; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Ma Gorg's attacks are a broom and a mighty scream; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Ma Gorg's attacks are a broom and a mighty scream; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Ma Gorg relies on giant strength rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Ma Gorg confronts opponents openly with a broom and a mighty scream; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Ma Gorg crosses the distance on heavy feet; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Ma Gorg survives through a huge body; she does not regenerate wounds or heal other people."
+  ],
+  "red": [
+   "no",
+   "Ma Gorg's signature look is purple skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Ma Gorg is an adult Gorg in Fraggle Rock and its later series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Ma Gorg is a Gorg, with giant size and strength beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "muppets:Ma Otter": {
+  "flight": [
+   "no",
+   "Ma Otter gets around on foot and by rowboat; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "magic": [
+   "no",
+   "Ma Otter's abilities come from hard work, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Ma Otter beats opponents with a washboard and determination; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Ma Otter takes in laundry and travels the river in a rowboat; she stays out of the water in the story."
+  ],
+  "fire": [
+   "no",
+   "Ma Otter's attacks are a washboard and determination; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Ma Otter's attacks are a washboard and determination; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Ma Otter's attacks are a washboard and determination; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Ma Otter relies on hard work rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Ma Otter confronts opponents openly with a washboard and determination; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Ma Otter crosses the distance on foot and by rowboat; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Ma Otter survives through good humor and felt toughness; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Ma Otter is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Ma Otter's signature look is brown otter fur; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Ma Otter is an adult in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Mahna Mahna": {
+  "flight": [
+   "no",
+   "Mahna Mahna gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Mahna Mahna's abilities come from an unstoppable beat, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Mahna Mahna beats opponents with scat singing; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Mahna Mahna fights on land with scat singing; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Mahna Mahna's attacks are scat singing; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Mahna Mahna's attacks are scat singing; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Mahna Mahna's attacks are scat singing; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Mahna Mahna relies on an unstoppable beat rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Mahna Mahna confronts opponents openly with scat singing; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Mahna Mahna crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Mahna Mahna survives through good humor and felt toughness; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Mahna Mahna is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Mahna Mahna is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Mahna Mahna's signature look is orange shaggy hair; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Mahna Mahna is an adult in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Marjory the Trash Heap": {
+  "flight": [
+   "no",
+   "Marjory the Trash Heap gets around nowhere at all, since she stays in the Gorg garden; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "aquatic": [
+   "no",
+   "Marjory the Trash Heap fights on land with wise advice; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Marjory the Trash Heap's attacks are wise advice; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Marjory the Trash Heap's attacks are wise advice; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Marjory the Trash Heap's attacks are wise advice; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Marjory the Trash Heap relies on the magic of the heap rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Marjory the Trash Heap confronts opponents openly with wise advice; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "healing": [
+   "no",
+   "Marjory gives advice to the sick; when she herself falls ill she needs Philo and Gunge back to recover."
+  ],
+  "giants": [
+   "no",
+   "Marjory is a large heap of compost, but Fraggles talk to her face to face, and she is a mound in a corner and not a giant."
+  ],
+  "red": [
+   "no",
+   "Marjory the Trash Heap's signature look is green compost body; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Marjory the Trash Heap is an ancient oracle in Fraggle Rock and its later series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Marjory is a talking compost heap who knows all and sees all, so No Powers does not apply."
+  ]
+ },
+ "muppets:Marvin Suggs": {
+  "flight": [
+   "no",
+   "Marvin Suggs gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Marvin Suggs's abilities come from a very strange musical act, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Marvin Suggs beats opponents with two mallets and the Muppaphone; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Marvin Suggs fights on land with two mallets and the Muppaphone; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Marvin Suggs's attacks are two mallets and the Muppaphone; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Marvin Suggs's attacks are two mallets and the Muppaphone; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Marvin Suggs's attacks are two mallets and the Muppaphone; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Marvin Suggs relies on a very strange musical act rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Marvin Suggs confronts opponents openly with two mallets and the Muppaphone; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Marvin Suggs crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Marvin Suggs survives through good humor and felt toughness; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Marvin Suggs is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Marvin Suggs is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Marvin Suggs's signature look is blue skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Marvin Suggs is an adult in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Miss Piggy": {
+  "flight": [
+   "no",
+   "Miss Piggy serves as first mate in Pigs in Space, where Captain Link Hogthrob has the controls."
+  ],
+  "magic": [
+   "no",
+   "Miss Piggy's abilities come from karate and fury, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Miss Piggy beats opponents with karate chops; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Miss Piggy stars in one water ballet in The Great Muppet Caper; it is a musical number and not her way of fighting."
+  ],
+  "fire": [
+   "no",
+   "Miss Piggy's attacks are karate chops; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Miss Piggy's attacks are karate chops; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Miss Piggy's attacks are karate chops; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Miss Piggy relies on karate and fury rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Miss Piggy confronts opponents openly with karate chops; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Miss Piggy crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Miss Piggy survives through rage and stubbornness; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Miss Piggy is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Miss Piggy's signature look is pink skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Miss Piggy is an adult in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Miss Piggy is a star with a fearsome karate chop, with the strength to bend metal bars beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "muppets:Mokey Fraggle": {
+  "flight": [
+   "no",
+   "Mokey Fraggle gets around on foot and by climbing through the caves; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "magic": [
+   "no",
+   "Mokey Fraggle's abilities come from art and kindness, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Mokey Fraggle, like every Fraggle, can share a dream by falling asleep head to head with friends; it needs their consent and sleep, and it reads or moves nothing in a waking mind."
+  ],
+  "aquatic": [
+   "no",
+   "Mokey Fraggle fights on land with poems, paint and patience; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Mokey Fraggle's attacks are poems, paint and patience; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Mokey Fraggle's attacks are poems, paint and patience; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Mokey Fraggle's attacks are poems, paint and patience; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Mokey Fraggle relies on art and kindness rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Mokey Fraggle confronts opponents openly with poems, paint and patience; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Mokey Fraggle crosses the distance on foot and by climbing through the caves; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Mokey Fraggle survives through quick feet and good friends; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Mokey Fraggle is about twenty-two inches tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Mokey Fraggle's signature look is lavender skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Mokey Fraggle is a grown Fraggle with a job in Fraggle Rock and its later series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Mokey Fraggle is a Fraggle, with the gift of sharing dreams with other Fraggles beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "muppets:Mr. Johnson": {
+  "flight": [
+   "no",
+   "Mr. Johnson gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Mr. Johnson's abilities come from stubborn patience, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Mr. Johnson beats opponents with complaints to the waiter; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Mr. Johnson fights on land with complaints to the waiter; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Mr. Johnson's attacks are complaints to the waiter; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Mr. Johnson's attacks are complaints to the waiter; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Mr. Johnson's attacks are complaints to the waiter; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Mr. Johnson relies on stubborn patience rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Mr. Johnson confronts opponents openly with complaints to the waiter; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Mr. Johnson crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Mr. Johnson survives through surviving bad service; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Mr. Johnson is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Mr. Johnson is male and is written as he throughout Sesame Street and its films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Mr. Johnson's signature look is blue skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Mr. Johnson is an adult in Sesame Street and its films, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Mr. Snuffleupagus": {
+  "flight": [
+   "no",
+   "Mr. Snuffleupagus gets around on four slow feet; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Mr. Snuffleupagus's abilities come from his size, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Mr. Snuffleupagus beats opponents with huge weight and a long snuffle; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Mr. Snuffleupagus fights on land with huge weight and a long snuffle; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Mr. Snuffleupagus's attacks are huge weight and a long snuffle; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Mr. Snuffleupagus's attacks are huge weight and a long snuffle; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Mr. Snuffleupagus's attacks are huge weight and a long snuffle; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Mr. Snuffleupagus relies on his size rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Snuffy was missed by the adults for years only because he wandered off at the wrong moment; he was never hiding."
+  ],
+  "teleport": [
+   "no",
+   "Mr. Snuffleupagus crosses the distance on four slow feet; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Mr. Snuffleupagus survives through a thick woolly coat; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Snuffy weighs 1,000 pounds and walks on all fours, long and low like a mammoth; his size is given as weight and shoe size and never as a height of eight feet."
+  ],
+  "women": [
+   "no",
+   "Mr. Snuffleupagus is male and is written as he throughout Sesame Street and its films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Mr. Snuffleupagus's signature look is brown fur; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Mr. Snuffleupagus is a Snuffleupagus, with the weight of a mammoth beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "muppets:Murray Monster": {
+  "flight": [
+   "no",
+   "Murray Monster gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Murray Monster's abilities come from a monster's energy, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Murray Monster beats opponents with cheerful energy; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Murray Monster fights on land with cheerful energy; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Murray Monster's attacks are cheerful energy; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Murray Monster's attacks are cheerful energy; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Murray Monster's attacks are cheerful energy; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Murray Monster relies on a monster's energy rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Murray Monster confronts opponents openly with cheerful energy; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Murray Monster crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Murray Monster survives through thick fur and good spirits; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Murray Monster is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Murray Monster is male and is written as he throughout Sesame Street and its films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Murray is called Orange Monster in the scripts; his fur is orange, and orange is not red."
+  ],
+  "kids": [
+   "no",
+   "Murray Monster is written as a grown monster in Sesame Street and its films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Murray Monster is a Sesame Street monster and not a human being, with a monster's body beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "muppets:Oscar the Grouch": {
+  "flight": [
+   "no",
+   "Oscar the Grouch gets around on foot or carried in his can; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Oscar has a can with a pool and an elephant inside, which is a running joke about the can and no spell of his."
+  ],
+  "psychic": [
+   "no",
+   "Oscar the Grouch beats opponents with insults and garbage; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Oscar the Grouch fights on land with insults and garbage; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Oscar the Grouch's attacks are insults and garbage; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Oscar the Grouch's attacks are insults and garbage; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Oscar the Grouch's attacks are insults and garbage; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Oscar the Grouch relies on grouchiness rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Oscar sits in his can and shouts at anyone who passes, so he hides from nobody."
+  ],
+  "teleport": [
+   "no",
+   "Oscar the Grouch crosses the distance on foot or carried in his can; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Oscar the Grouch survives through a metal trash can; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Oscar the Grouch is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Oscar the Grouch is male and is written as he throughout Sesame Street and its films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Oscar the Grouch's signature look is green fur; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Oscar the Grouch is forty-three years old in Sesame Street and its films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Oscar the Grouch is a Grouch, with a trash can far bigger inside than outside beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "muppets:Pa Gorg": {
+  "flight": [
+   "no",
+   "Pa Gorg gets around on heavy feet; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Pa Gorg's abilities come from giant strength, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Pa Gorg beats opponents with a club and royal orders; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Pa Gorg fights on land with a club and royal orders; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Pa Gorg's attacks are a club and royal orders; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Pa Gorg's attacks are a club and royal orders; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Pa Gorg's attacks are a club and royal orders; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Pa Gorg relies on giant strength rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Pa Gorg confronts opponents openly with a club and royal orders; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Pa Gorg crosses the distance on heavy feet; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Pa Gorg survives through a huge body; he does not regenerate wounds or heal other people."
+  ],
+  "women": [
+   "no",
+   "Pa Gorg is male and is written as he throughout Fraggle Rock and its later series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Pa Gorg's signature look is purple skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Pa Gorg is an adult Gorg in Fraggle Rock and its later series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Pa Gorg is a Gorg, with giant size and strength beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "muppets:Pepe the King Prawn": {
+  "flight": [
+   "no",
+   "Pepe the King Prawn gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Pepe the King Prawn's abilities come from charm and schemes, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Pepe the King Prawn beats opponents with fast talk; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Pepe is a prawn who lives in hotels and theaters; he works entirely on dry land."
+  ],
+  "fire": [
+   "no",
+   "Pepe the King Prawn's attacks are fast talk; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Pepe the King Prawn's attacks are fast talk; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Pepe the King Prawn's attacks are fast talk; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Pepe the King Prawn relies on charm and schemes rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Pepe is hidden by the invisibility spray of Dr. Honeydew in one film, and it wears off at the worst time."
+  ],
+  "teleport": [
+   "no",
+   "Pepe the King Prawn crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Pepe the King Prawn survives through slipping away; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Pepe the King Prawn is very small, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Pepe the King Prawn is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Pepe is described as orange with messy orange hair, and orange is not red."
+  ],
+  "kids": [
+   "no",
+   "Pepe the King Prawn is an adult in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Pepe the King Prawn is a king prawn, with four arms and a shell beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "muppets:Philo and Gunge": {
+  "flight": [
+   "no",
+   "Philo and Gunge get around on foot around the heap; they do not fly, glide or pilot aircraft as part of their fighting style."
+  ],
+  "magic": [
+   "no",
+   "The abilities of Philo and Gunge come from loyalty to the Trash Heap, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Philo and Gunge announce the wisdom of the Trash Heap; the telepathy is hers and they only shout the news."
+  ],
+  "aquatic": [
+   "no",
+   "Philo and Gunge fight on land with heckling and heralding; they are not a water fighter and do not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "The attacks of Philo and Gunge are heckling and heralding; none of them is flame, and they do not command fire."
+  ],
+  "ice": [
+   "no",
+   "The attacks of Philo and Gunge are heckling and heralding; none of them freezes a target, and they do not command cold."
+  ],
+  "electric": [
+   "no",
+   "The attacks of Philo and Gunge are heckling and heralding; they do not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Philo and Gunge rely on loyalty to the Trash Heap rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Philo and Gunge confront opponents openly with heckling and heralding; they have no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Philo and Gunge cross the distance on foot around the heap; they do not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Philo and Gunge survive through quick feet and good friends; they do not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Philo and Gunge are small, below the roughly eight-foot Giant Problems line, and do not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Philo and Gunge are a pair of male characters who are written as he and him."
+  ],
+  "red": [
+   "no",
+   "The signature look of Philo and Gunge is brown rat fur; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Philo and Gunge are grown helpers of the Trash Heap in Fraggle Rock and its later series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Philo and Gunge are two creatures made of junk from the Gorg garden, with a life born from the Trash Heap beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "muppets:Pops": {
+  "flight": [
+   "no",
+   "Pops gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Pops's abilities come from long years at the theater, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Pops beats opponents with the stage door; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Pops fights on land with the stage door; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Pops's attacks are the stage door; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Pops's attacks are the stage door; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Pops's attacks are the stage door; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Pops relies on long years at the theater rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Pops confronts opponents openly with the stage door; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Pops crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Pops survives through good humor and felt toughness; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Pops is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Pops is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Pops's signature look is brown cap and beard; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Pops is an old man in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Prairie Dawn": {
+  "flight": [
+   "no",
+   "Prairie Dawn gets around on foot and by ordinary vehicles; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "magic": [
+   "no",
+   "Prairie Dawn's abilities come from planning, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Prairie Dawn beats opponents with scripts, a piano and firm orders; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Prairie Dawn fights on land with scripts, a piano and firm orders; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Prairie Dawn's attacks are scripts, a piano and firm orders; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Prairie Dawn's attacks are scripts, a piano and firm orders; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Prairie Dawn's attacks are scripts, a piano and firm orders; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Prairie Dawn relies on planning rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Prairie Dawn confronts opponents openly with scripts, a piano and firm orders; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Prairie Dawn crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Prairie Dawn survives through patience and luck; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Prairie Dawn is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Prairie Dawn's signature look is pink skin and dress; red is not the main color of the costume or body."
+  ]
+ },
+ "muppets:Red Fraggle": {
+  "flight": [
+   "no",
+   "Red Fraggle gets around on foot and by climbing through the caves; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "magic": [
+   "no",
+   "Red Fraggle's abilities come from athletic drive, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Red Fraggle, like every Fraggle, can share a dream by falling asleep head to head with friends; it needs their consent and sleep, and it reads or moves nothing in a waking mind."
+  ],
+  "fire": [
+   "no",
+   "Red Fraggle's attacks are sport and speed; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Red Fraggle's attacks are sport and speed; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Red Fraggle's attacks are sport and speed; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Red Fraggle relies on athletic drive rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Red Fraggle confronts opponents openly with sport and speed; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Red Fraggle crosses the distance on foot and by climbing through the caves; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Red Fraggle survives through quick feet and good friends; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Red Fraggle is about twenty-two inches tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "kids": [
+   "no",
+   "Red Fraggle is a grown Fraggle with a job in Fraggle Rock and its later series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Red Fraggle is a Fraggle, with the gift of sharing dreams with other Fraggles beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "muppets:Rizzo the Rat": {
+  "flight": [
+   "no",
+   "Rizzo the Rat gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Rizzo the Rat's abilities come from street smarts, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Rizzo the Rat beats opponents with fast talk and quick exits; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Rizzo the Rat fights on land with fast talk and quick exits; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Rizzo the Rat's attacks are fast talk and quick exits; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Rizzo the Rat's attacks are fast talk and quick exits; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Rizzo the Rat's attacks are fast talk and quick exits; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Rizzo the Rat relies on street smarts rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Rizzo looks for food and complains loudly the whole time; he is noisy company and no sneak."
+  ],
+  "teleport": [
+   "no",
+   "Rizzo the Rat crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Rizzo the Rat survives through running away; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Rizzo the Rat is the size of a rat, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Rizzo the Rat is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Rizzo the Rat's signature look is brown fur; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Rizzo the Rat is an adult in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Robin the Frog": {
+  "flight": [
+   "no",
+   "Robin the Frog gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Robin the Frog's abilities come from a good heart, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Robin the Frog beats opponents with songs and pluck; he does not read minds, control them or move objects by thought."
+  ],
+  "fire": [
+   "no",
+   "Robin the Frog's attacks are songs and pluck; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Robin the Frog's attacks are songs and pluck; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Robin the Frog's attacks are songs and pluck; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Robin the Frog relies on a good heart rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Robin the Frog confronts opponents openly with songs and pluck; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Robin the Frog crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Robin the Frog survives through good humor and felt toughness; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Robin the Frog is very small, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Robin the Frog is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Robin the Frog's signature look is green body; red is not the main color of the costume or body."
+  ]
+ },
+ "muppets:Roosevelt Franklin": {
+  "flight": [
+   "no",
+   "Roosevelt Franklin gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Roosevelt Franklin's abilities come from rhythm and confidence, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Roosevelt Franklin beats opponents with rhymes and lessons; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Roosevelt Franklin fights on land with rhymes and lessons; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Roosevelt Franklin's attacks are rhymes and lessons; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Roosevelt Franklin's attacks are rhymes and lessons; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Roosevelt Franklin's attacks are rhymes and lessons; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Roosevelt Franklin relies on rhythm and confidence rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Roosevelt Franklin confronts opponents openly with rhymes and lessons; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Roosevelt Franklin crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Roosevelt Franklin survives through patience and luck; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Roosevelt Franklin is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Roosevelt Franklin is male and is written as he throughout Sesame Street and its films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Roosevelt Franklin's signature look is purple skin; red is not the main color of the costume or body."
+  ]
+ },
+ "muppets:Rosita": {
+  "magic": [
+   "no",
+   "Rosita's abilities come from music and kindness, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Rosita beats opponents with a guitar and two languages; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Rosita fights on land with a guitar and two languages; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Rosita's attacks are a guitar and two languages; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Rosita's attacks are a guitar and two languages; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Rosita's attacks are a guitar and two languages; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Rosita relies on music and kindness rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Rosita confronts opponents openly with a guitar and two languages; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Rosita crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Rosita survives through thick fur and good spirits; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Rosita is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Rosita's signature look is blue-green fur; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Rosita is a Mexican monster of the fruit bat kind, with wings that let her glide beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "muppets:Rowlf the Dog": {
+  "flight": [
+   "no",
+   "Rowlf the Dog gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Rowlf the Dog's abilities come from music, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Rowlf the Dog beats opponents with piano and dry remarks; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Rowlf takes a swim in one company film about a holiday; otherwise he sits at the piano."
+  ],
+  "fire": [
+   "no",
+   "Rowlf the Dog's attacks are piano and dry remarks; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Rowlf the Dog's attacks are piano and dry remarks; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Rowlf the Dog's attacks are piano and dry remarks; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Rowlf the Dog relies on music rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Rowlf the Dog confronts opponents openly with piano and dry remarks; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Rowlf the Dog crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Rowlf the Dog survives through good humor and felt toughness; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Rowlf the Dog is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Rowlf the Dog is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Rowlf the Dog's signature look is brown fur; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Rowlf the Dog is an adult in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Sal Minella": {
+  "flight": [
+   "no",
+   "Sal Minella gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Sal Minella's abilities come from an ape's agility, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Sal Minella beats opponents with loyal muscle for Johnny; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Sal Minella fights on land with loyal muscle for Johnny; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Sal Minella's attacks are loyal muscle for Johnny; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Sal Minella's attacks are loyal muscle for Johnny; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Sal Minella's attacks are loyal muscle for Johnny; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Sal Minella relies on an ape's agility rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Sal Minella confronts opponents openly with loyal muscle for Johnny; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Sal Minella crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Sal Minella survives through good humor and felt toughness; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Sal Minella is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Sal Minella is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Sal Minella's signature look is brown monkey fur; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Sal Minella is an adult in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Sam Eagle": {
+  "magic": [
+   "no",
+   "Sam Eagle's abilities come from patriotic conviction, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Sam Eagle beats opponents with stern lectures; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Sam Eagle fights on land with stern lectures; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Sam Eagle's attacks are stern lectures; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Sam Eagle's attacks are stern lectures; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Sam Eagle's attacks are stern lectures; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Sam Eagle relies on patriotic conviction rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Sam Eagle confronts opponents openly with stern lectures; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Sam Eagle crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Sam Eagle survives through dignity; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Sam Eagle is about as tall as the other Muppets, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Sam Eagle is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Sam Eagle's signature look is blue feathers; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Sam Eagle is an adult monster in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Sam Eagle is a bald eagle, with wings beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "muppets:Scooter": {
+  "flight": [
+   "no",
+   "Scooter gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Scooter's abilities come from stage management, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Scooter beats opponents with a clipboard and quick feet; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Scooter fights on land with a clipboard and quick feet; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Scooter's attacks are a clipboard and quick feet; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Scooter's attacks are a clipboard and quick feet; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Scooter's attacks are a clipboard and quick feet; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Scooter relies on stage management rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Scooter confronts opponents openly with a clipboard and quick feet; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Scooter crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Scooter survives through good humor and felt toughness; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Scooter is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Scooter is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Scooter's signature look is green jacket; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Scooter is a young adult with a job in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Seymour": {
+  "flight": [
+   "no",
+   "Seymour gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Seymour's abilities come from comedy, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Seymour beats opponents with stage comedy; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Seymour fights on land with stage comedy; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Seymour's attacks are stage comedy; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Seymour's attacks are stage comedy; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Seymour's attacks are stage comedy; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Seymour relies on comedy rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Seymour confronts opponents openly with stage comedy; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Seymour crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Seymour survives through good humor and felt toughness; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Seymour is an elephant costume about as tall as a man, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Seymour is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Seymour's signature look is blue elephant skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Seymour is an adult in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Sherlock Hemlock": {
+  "flight": [
+   "no",
+   "Sherlock Hemlock gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Sherlock Hemlock's abilities come from shaky deduction, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Sherlock Hemlock beats opponents with a magnifying glass; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Sherlock Hemlock fights on land with a magnifying glass; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Sherlock Hemlock's attacks are a magnifying glass; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Sherlock Hemlock's attacks are a magnifying glass; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Sherlock Hemlock's attacks are a magnifying glass; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Sherlock Hemlock carries a plain magnifying glass; it is a lens on a stick and nothing electronic."
+  ],
+  "stealth": [
+   "no",
+   "Sherlock Hemlock announces himself as the world's greatest detective and asks questions in the open."
+  ],
+  "teleport": [
+   "no",
+   "Sherlock Hemlock crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Sherlock Hemlock survives through patience and luck; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Sherlock Hemlock is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Sherlock Hemlock is male and is written as he throughout Sesame Street and its films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Sherlock Hemlock's signature look is brown deerstalker and coat; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Sherlock Hemlock is an adult in Sesame Street and its films, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Slimey the Worm": {
+  "flight": [
+   "no",
+   "Slimey rides to the moon as one of a crew of worm astronauts; he is a passenger and does not fly the ship."
+  ],
+  "magic": [
+   "no",
+   "Slimey the Worm's abilities come from courage, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Slimey the Worm beats opponents with a wriggle and a brave heart; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Slimey the Worm fights on land with a wriggle and a brave heart; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Slimey the Worm's attacks are a wriggle and a brave heart; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Slimey the Worm's attacks are a wriggle and a brave heart; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Slimey the Worm's attacks are a wriggle and a brave heart; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Slimey flew on a rocket built by the worm space agency; the machine belongs to others and is not his gear."
+  ],
+  "stealth": [
+   "no",
+   "Slimey is small and easy to overlook, but his stories are about races, a circus and the moon landing and not about sneaking."
+  ],
+  "teleport": [
+   "no",
+   "Slimey the Worm crosses the distance by crawling and burrowing; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Slimey the Worm survives through being tiny; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Slimey the Worm is the size of a worm, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Slimey the Worm is male and is written as he throughout Sesame Street and its films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Slimey the Worm's signature look is orange worm body; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Slimey the Worm is a grown worm who trains as an astronaut in Sesame Street and its films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Slimey is a small pet worm kept by Oscar, so a challenge about ordinary people without powers does not fit him."
+  ]
+ },
+ "muppets:Spa'am": {
+  "flight": [
+   "no",
+   "Spa'am gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Spa'am's abilities come from leading his tribe, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Spa'am beats opponents with a spear and a tribe of boars; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Spa'am fights on land with a spear and a tribe of boars; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Spa'am's attacks are a spear and a tribe of boars; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Spa'am's attacks are a spear and a tribe of boars; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Spa'am's attacks are a spear and a tribe of boars; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Spa'am relies on leading his tribe rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Spa'am confronts opponents openly with a spear and a tribe of boars; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Spa'am crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Spa'am survives through good humor and felt toughness; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Spa'am is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Spa'am is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Spa'am's signature look is brown boar fur; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Spa'am is an adult chief in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Sprocket": {
+  "flight": [
+   "no",
+   "Sprocket gets around on four legs; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Sprocket's abilities come from a dog's persistence, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Sprocket beats opponents with barks and a good nose; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Sprocket fights on land with barks and a good nose; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Sprocket's attacks are barks and a good nose; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Sprocket's attacks are barks and a good nose; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Sprocket's attacks are barks and a good nose; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Sprocket relies on a dog's persistence rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Sprocket confronts opponents openly with barks and a good nose; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Sprocket crosses the distance on four legs; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Sprocket survives through thick fur and good spirits; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Sprocket is a large shaggy dog, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Sprocket is male and is written as he throughout Fraggle Rock and its later series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Sprocket's signature look is white shaggy fur; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Sprocket is a grown dog in Fraggle Rock and its later series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Sprocket is a pet dog who barks and mimes, so a challenge about ordinary people without powers does not fit him."
+  ]
+ },
+ "muppets:Statler": {
+  "flight": [
+   "no",
+   "Statler gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Statler's abilities come from a sharp tongue, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Statler beats opponents with heckling; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Statler fights on land with heckling; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Statler's attacks are heckling; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Statler's attacks are heckling; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Statler's attacks are heckling; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Statler relies on a sharp tongue rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Statler confronts opponents openly with heckling; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Statler crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Statler survives through good humor and felt toughness; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Statler is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Statler is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Statler's signature look is gray hair and suit; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Statler is an old man in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Swedish Chef": {
+  "flight": [
+   "no",
+   "Swedish Chef gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Swedish Chef's abilities come from kitchen chaos, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Swedish Chef beats opponents with cleavers, whisks and a blunderbuss; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Swedish Chef fights on land with cleavers, whisks and a blunderbuss; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "The Swedish Chef cooks on a stove like any cook; his weapons are cleavers and a blunderbuss and not flame."
+  ],
+  "ice": [
+   "no",
+   "Swedish Chef's attacks are cleavers, whisks and a blunderbuss; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Swedish Chef's attacks are cleavers, whisks and a blunderbuss; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "The Swedish Chef works with pots, cleavers and a blunderbuss, all of them plain kitchen tools or antiques."
+  ],
+  "stealth": [
+   "no",
+   "Swedish Chef confronts opponents openly with cleavers, whisks and a blunderbuss; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Swedish Chef crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Swedish Chef survives through good humor and felt toughness; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Swedish Chef is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Swedish Chef is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Swedish Chef's signature look is white chef's uniform; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Swedish Chef is an adult in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Sweetums": {
+  "flight": [
+   "no",
+   "Sweetums gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Sweetums's abilities come from monster strength, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Sweetums beats opponents with brute strength; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Sweetums fights on land with brute strength; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Sweetums's attacks are brute strength; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Sweetums's attacks are brute strength; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Sweetums's attacks are brute strength; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Sweetums relies on monster strength rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Sweetums confronts opponents openly with brute strength; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Sweetums crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Sweetums survives through thick fur and sheer size; he does not regenerate wounds or heal other people."
+  ],
+  "women": [
+   "no",
+   "Sweetums is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Sweetums's signature look is brown fur; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Sweetums is an adult monster in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Sweetums is a huge hairy ogre, with a monster's bulk and strength beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "muppets:Telly Monster": {
+  "flight": [
+   "no",
+   "Telly Monster gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Telly Monster's abilities come from nervous energy, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Telly Monster beats opponents with worry and a pogo stick; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Telly Monster fights on land with worry and a pogo stick; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Telly Monster's attacks are worry and a pogo stick; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Telly Monster's attacks are worry and a pogo stick; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Telly Monster's attacks are worry and a pogo stick; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Telly Monster relies on nervous energy rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Telly Monster confronts opponents openly with worry and a pogo stick; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Telly Monster crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Telly Monster survives through thick fur and good spirits; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Telly Monster is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Telly Monster is male and is written as he throughout Sesame Street and its films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Telly Monster's signature look is magenta fur; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Telly Monster is a Sesame Street monster and not a human being, with a monster's body beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "muppets:The Amazing Mumford": {
+  "flight": [
+   "no",
+   "The Amazing Mumford gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "psychic": [
+   "no",
+   "The Amazing Mumford beats opponents with a wand and the words a la peanut butter sandwiches; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "The Amazing Mumford fights on land with a wand and the words a la peanut butter sandwiches; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "The Amazing Mumford's attacks are a wand and the words a la peanut butter sandwiches; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "The Amazing Mumford's attacks are a wand and the words a la peanut butter sandwiches; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "The Amazing Mumford's attacks are a wand and the words a la peanut butter sandwiches; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "The Amazing Mumford relies on real magic rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "The Amazing Mumford confronts opponents openly with a wand and the words a la peanut butter sandwiches; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "The Amazing Mumford makes pineapples and volunteers vanish as a stage act; the trick is about them being gone and not about travel."
+  ],
+  "healing": [
+   "no",
+   "The Amazing Mumford survives through his bag of tricks; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "The Amazing Mumford once makes Thumbelina big by spell; he stays the size of an ordinary man himself."
+  ],
+  "women": [
+   "no",
+   "The Amazing Mumford is male and is written as he throughout Sesame Street and its films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "The Amazing Mumford's signature look is purple magician outfit and green skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "The Amazing Mumford is an adult in Sesame Street and its films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "The Amazing Mumford casts spells that turn people into animals, so No Powers does not apply to him."
+  ]
+ },
+ "muppets:The Count": {
+  "flight": [
+   "no",
+   "The Count shares his castle with bats and counts them; he goes about on foot or by car and does not turn into one."
+  ],
+  "magic": [
+   "no",
+   "The Count is a friendly vampire with a cloud of his own; he speaks no spells and carries no enchanted thing."
+  ],
+  "aquatic": [
+   "no",
+   "The Count fights on land with counting out loud; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "The Count's attacks are counting out loud; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "The Count's attacks are counting out loud; none of them freezes a target, and he does not command cold."
+  ],
+  "tech": [
+   "no",
+   "The Count relies on his nature as a vampire rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "The Count confronts opponents openly with counting out loud; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "The Count crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "The Count survives through centuries of life; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "The Count is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "The Count is male and is written as he throughout Sesame Street, while the Countesses are separate characters."
+  ],
+  "red": [
+   "no",
+   "The Count's signature look is purple skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "The Count is hundreds of years old at the very least in Sesame Street and its films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "The Count is a vampire, with thunder and lightning at every count beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "muppets:The Newsman": {
+  "flight": [
+   "no",
+   "The Newsman gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "The Newsman's abilities come from reading the news, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "The Newsman beats opponents with a microphone and bad luck; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "The Newsman fights on land with a microphone and bad luck; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "The Newsman's attacks are a microphone and bad luck; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "The Newsman's attacks are a microphone and bad luck; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "The Newsman's attacks are a microphone and bad luck; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "The Newsman relies on reading the news rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "The Newsman confronts opponents openly with a microphone and bad luck; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "The Newsman crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "The Newsman survives through getting up after every falling object; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "The Newsman is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "The Newsman is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "The Newsman's signature look is green skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "The Newsman is an adult in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Thog": {
+  "flight": [
+   "no",
+   "Thog gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Thog's abilities come from monster strength, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Thog beats opponents with a huge gentle body; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Thog fights on land with a huge gentle body; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Thog's attacks are a huge gentle body; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Thog's attacks are a huge gentle body; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Thog's attacks are a huge gentle body; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Thog relies on monster strength rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Thog confronts opponents openly with a huge gentle body; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Thog crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Thog survives through thick fur and sheer size; he does not regenerate wounds or heal other people."
+  ],
+  "women": [
+   "no",
+   "Thog is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Thog's signature look is blue fur; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Thog is an adult monster in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Thog is a Muppet monster, with a monster's bulk and strength beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "muppets:Two-Headed Monster": {
+  "flight": [
+   "no",
+   "Two-Headed Monster gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Two-Headed Monster's abilities come from teamwork between two heads, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Two-Headed Monster beats opponents with two heads that must agree; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Two-Headed Monster fights on land with two heads that must agree; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Two-Headed Monster's attacks are two heads that must agree; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Two-Headed Monster's attacks are two heads that must agree; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Two-Headed Monster's attacks are two heads that must agree; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Two-Headed Monster relies on teamwork between two heads rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Two-Headed Monster confronts opponents openly with two heads that must agree; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Two-Headed Monster crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Two-Headed Monster survives through a sturdy shared body; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Two-Headed Monster is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Two-Headed Monster is a pair of male heads on one body, voiced and written as he."
+  ],
+  "red": [
+   "no",
+   "Two-Headed Monster's signature look is blue-green fur; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Two-Headed Monster is written as a grown monster in Sesame Street and its films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Two-Headed Monster is one monster with two heads, with a monster's body beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "muppets:Uncle Deadly": {
+  "flight": [
+   "no",
+   "Uncle Deadly gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Uncle Deadly frightens people with his looks and his voice; he is an old actor who casts no spells."
+  ],
+  "psychic": [
+   "no",
+   "Uncle Deadly beats opponents with a deep voice and a dramatic entrance; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Uncle Deadly fights on land with a deep voice and a dramatic entrance; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Uncle Deadly's attacks are a deep voice and a dramatic entrance; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Uncle Deadly's attacks are a deep voice and a dramatic entrance; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Uncle Deadly's attacks are a deep voice and a dramatic entrance; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Uncle Deadly relies on theatrical menace rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Uncle Deadly haunts the theater to be seen; his act is to step out and frighten people, not to slip past them."
+  ],
+  "teleport": [
+   "no",
+   "Uncle Deadly turns up backstage and upstairs as actors do, through the door and up the stairs."
+  ],
+  "healing": [
+   "no",
+   "Uncle Deadly survives through a cold stare; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Uncle Deadly is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Uncle Deadly is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Uncle Deadly's signature look is blue-green skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Uncle Deadly is an old actor in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Uncle Deadly is a dragon-like monster once known as the Phantom of the Muppet Show, with the air of a phantom beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "muppets:Uncle Traveling Matt": {
+  "flight": [
+   "no",
+   "Uncle Traveling Matt gets around on foot and by climbing through the caves; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Uncle Traveling Matt's abilities come from the confidence of an explorer, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Uncle Traveling Matt, like every Fraggle, can share a dream by falling asleep head to head with friends; it needs their consent and sleep, and it reads or moves nothing in a waking mind."
+  ],
+  "aquatic": [
+   "no",
+   "Uncle Traveling Matt fights on land with a pack, a helmet and postcards; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Uncle Traveling Matt's attacks are a pack, a helmet and postcards; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Uncle Traveling Matt's attacks are a pack, a helmet and postcards; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Uncle Traveling Matt's attacks are a pack, a helmet and postcards; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Uncle Traveling Matt carries a pack, a helmet and a pick; plain explorer gear with nothing electronic in it."
+  ],
+  "stealth": [
+   "no",
+   "Uncle Traveling Matt confronts opponents openly with a pack, a helmet and postcards; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Uncle Traveling Matt walks out through the hole in the workshop; a passage in the wall is not a power of his."
+  ],
+  "healing": [
+   "no",
+   "Uncle Traveling Matt survives through falling well; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Uncle Traveling Matt is about twenty-two inches tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Uncle Traveling Matt is male and is written as he throughout Fraggle Rock and its later series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Uncle Traveling Matt's signature look is orange skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Uncle Traveling Matt is a grown Fraggle with a job in Fraggle Rock and its later series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Uncle Traveling Matt is a Fraggle, with the gift of sharing dreams with other Fraggles beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "muppets:Waldorf": {
+  "flight": [
+   "no",
+   "Waldorf gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Waldorf's abilities come from a sharp tongue, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Waldorf beats opponents with heckling; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Waldorf fights on land with heckling; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Waldorf's attacks are heckling; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Waldorf's attacks are heckling; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Waldorf's attacks are heckling; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Waldorf relies on a sharp tongue rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Waldorf confronts opponents openly with heckling; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Waldorf crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Waldorf survives through good humor and felt toughness; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Waldorf is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Waldorf is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Waldorf's signature look is gray hair and mustache; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Waldorf is an old man in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Walter": {
+  "flight": [
+   "no",
+   "Walter gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Walter's abilities come from faith in his friends, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Walter beats opponents with a whistle and true fandom; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Walter fights on land with a whistle and true fandom; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Walter's attacks are a whistle and true fandom; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Walter's attacks are a whistle and true fandom; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Walter's attacks are a whistle and true fandom; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Walter relies on faith in his friends rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Walter confronts opponents openly with a whistle and true fandom; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Walter crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Walter survives through good humor and felt toughness; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Walter is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Walter is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Walter's signature look is yellow skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Walter is a man in his twenties in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ]
+ },
+ "muppets:Wembley Fraggle": {
+  "flight": [
+   "no",
+   "Wembley Fraggle gets around on foot and by climbing through the caves; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Wembley Fraggle's abilities come from good nature, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Wembley Fraggle, like every Fraggle, can share a dream by falling asleep head to head with friends; it needs their consent and sleep, and it reads or moves nothing in a waking mind."
+  ],
+  "aquatic": [
+   "no",
+   "Wembley Fraggle fights on land with a siren voice and bongo drums; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Wembley Fraggle's attacks are a siren voice and bongo drums; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Wembley Fraggle's attacks are a siren voice and bongo drums; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Wembley Fraggle's attacks are a siren voice and bongo drums; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Wembley Fraggle relies on good nature rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Wembley Fraggle confronts opponents openly with a siren voice and bongo drums; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Wembley Fraggle crosses the distance on foot and by climbing through the caves; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Wembley Fraggle survives through quick feet and good friends; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Wembley Fraggle is about twenty-two inches tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Wembley Fraggle is male and is written as he throughout Fraggle Rock and its later series, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Wembley Fraggle's signature look is yellow-green skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Wembley Fraggle is the youngest of the five, though he already works as the fire siren in Fraggle Rock and its later series, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Wembley Fraggle is a Fraggle, with the gift of sharing dreams with other Fraggles beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "muppets:Zoe": {
+  "flight": [
+   "no",
+   "Zoe gets around on foot and by ordinary vehicles; she does not fly, glide or pilot aircraft as part of her fighting style."
+  ],
+  "magic": [
+   "no",
+   "Zoe's abilities come from dancing, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Zoe beats opponents with ballet and a pet rock; she does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Zoe fights on land with ballet and a pet rock; she is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Zoe's attacks are ballet and a pet rock; none of them is flame, and she does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Zoe's attacks are ballet and a pet rock; none of them freezes a target, and she does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Zoe's attacks are ballet and a pet rock; she does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Zoe relies on dancing rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Zoe confronts opponents openly with ballet and a pet rock; she has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Zoe crosses the distance on foot and by ordinary vehicles; she does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Zoe survives through thick fur and good spirits; she does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Zoe is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "red": [
+   "no",
+   "Zoe's signature look is orange fur; red is not the main color of the costume or body."
+  ],
+  "mortal": [
+   "no",
+   "Zoe is a Sesame Street monster and not a human being, with a monster's body beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "muppets:Zoot": {
+  "flight": [
+   "no",
+   "Zoot gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Zoot's abilities come from music, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Zoot beats opponents with a saxophone; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Zoot fights on land with a saxophone; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Zoot's attacks are a saxophone; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Zoot's attacks are a saxophone; none of them freezes a target, and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Zoot's attacks are a saxophone; he does not throw lightning or carry a shock weapon."
+  ],
+  "tech": [
+   "no",
+   "Zoot relies on music rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Zoot confronts opponents openly with a saxophone; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "teleport": [
+   "no",
+   "Zoot crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "healing": [
+   "no",
+   "Zoot survives through good humor and felt toughness; he does not regenerate wounds or heal other people."
+  ],
+  "giants": [
+   "no",
+   "Zoot is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Zoot is male and is written as he throughout the Muppet shows, films and specials, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Zoot's signature look is blue hair and skin; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Zoot is an adult in the Muppet shows, films and specials, not a child, teenager or student hero."
+  ]
+ },
  "nba:Adrian Dantley": {
   "flight": [
    "no",

@@ -1,20 +1,20 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "bb5ef56ec77b472c512204cdce3a1eff835d93fa526333c436f0e7db701caec4",
- "grants": 2475,
+ "indexDigest": "c4b0035e7d2975768f5a54d1c59a110326d7ff2f7eab232378426ee52ad7f33e",
+ "grants": 2484,
  "totals": {
   "owner-ruling": 38,
   "corroborated": 11,
-  "credible": 1419,
-  "needs-review": 752,
+  "credible": 1427,
+  "needs-review": 753,
   "investigate": 0,
   "unsourced": 255
  },
  "checkedBy": {
   "owner": 38,
   "review": 449,
-  "automated": 1733,
+  "automated": 1742,
   "none": 255
  },
  "byPool": {
@@ -45,8 +45,8 @@
   "muppets": {
    "owner-ruling": 3,
    "corroborated": 0,
-   "credible": 15,
-   "needs-review": 2,
+   "credible": 23,
+   "needs-review": 3,
    "investigate": 0,
    "unsourced": 2
   },
@@ -127,7 +127,7 @@
   "flight": {
    "owner-ruling": 6,
    "corroborated": 0,
-   "credible": 225,
+   "credible": 226,
    "needs-review": 125,
    "investigate": 0,
    "unsourced": 73
@@ -151,7 +151,7 @@
   "aquatic": {
    "owner-ruling": 1,
    "corroborated": 4,
-   "credible": 37,
+   "credible": 40,
    "needs-review": 32,
    "investigate": 0,
    "unsourced": 38
@@ -175,7 +175,7 @@
   "electric": {
    "owner-ruling": 2,
    "corroborated": 0,
-   "credible": 96,
+   "credible": 97,
    "needs-review": 47,
    "investigate": 0,
    "unsourced": 17
@@ -183,15 +183,15 @@
   "tech": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 112,
-   "needs-review": 91,
+   "credible": 113,
+   "needs-review": 92,
    "investigate": 0,
    "unsourced": 32
   },
   "stealth": {
    "owner-ruling": 8,
    "corroborated": 0,
-   "credible": 145,
+   "credible": 146,
    "needs-review": 93,
    "investigate": 0,
    "unsourced": 4
@@ -215,7 +215,7 @@
   "giants": {
    "owner-ruling": 6,
    "corroborated": 2,
-   "credible": 68,
+   "credible": 69,
    "needs-review": 28,
    "investigate": 0,
    "unsourced": 7
@@ -224,16 +224,16 @@
  "communityOnly": {
   "owner-ruling": 31,
   "corroborated": 1,
-  "credible": 1122,
-  "needs-review": 690,
+  "credible": 1130,
+  "needs-review": 691,
   "investigate": 0,
   "unsourced": 0
  },
  "hosts": {
   "community\tminecraft.wiki": 7,
-  "community\ten.wikipedia.org": 672,
+  "community\ten.wikipedia.org": 673,
   "official\ttombraider.com": 1,
-  "community\t*.fandom.com": 970,
+  "community\t*.fandom.com": 978,
   "official\tstarwars.com": 33,
   "official\tmarvel.com": 13,
   "community\tvimeo.com": 1,
@@ -811,6 +811,21 @@
    "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
    "proposedHandling": "count-base",
    "handlingBasis": "A form the character takes at will, by their own power.",
+   "eligibility": "granted: owner ruling 2026-11-10"
+  },
+  {
+   "conditionId": "condition:muppets:Rosita:flight",
+   "id": "muppets:Rosita",
+   "character": "Rosita",
+   "tag": "flight",
+   "continuity": "Sesame Street and all its films, specials and books, counted the same",
+   "dependencyType": "equipment",
+   "dependency": "Glides and cannot truly fly; the wings were left off the puppet in later seasons",
+   "typed": false,
+   "handling": "count-base",
+   "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
+   "proposedHandling": "count-base",
+   "handlingBasis": "Signature gear the character carries in normal play; follows the ruling that armor counts for tech.",
    "eligibility": "granted: owner ruling 2026-11-10"
   },
   {
@@ -11966,6 +11981,19 @@
    "source": "https://captainplanet.fandom.com/wiki/Captain_Planet"
   },
   {
+   "id": "muppets:Kermit the Frog",
+   "pool": "muppets",
+   "character": "Kermit the Frog",
+   "tag": "aquatic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://muppet.fandom.com/wiki/Muppets_in_water"
+  },
+  {
    "id": "muppets:Animal",
    "pool": "muppets",
    "character": "Animal",
@@ -12007,6 +12035,32 @@
    "source": "https://muppet.fandom.com/wiki/Sam_the_Eagle_(Muppet_Babies)"
   },
   {
+   "id": "muppets:Robin the Frog",
+   "pool": "muppets",
+   "character": "Robin the Frog",
+   "tag": "aquatic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://muppet.fandom.com/wiki/Muppets_in_water"
+  },
+  {
+   "id": "muppets:Sweetums",
+   "pool": "muppets",
+   "character": "Sweetums",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://muppet.fandom.com/wiki/Sweetums"
+  },
+  {
    "id": "muppets:Link Hogthrob",
    "pool": "muppets",
    "character": "Link Hogthrob",
@@ -12018,6 +12072,32 @@
     "community"
    ],
    "source": "https://muppet.fandom.com/wiki/Pigs_in_Space"
+  },
+  {
+   "id": "muppets:Dr. Julius Strangepork",
+   "pool": "muppets",
+   "character": "Dr. Julius Strangepork",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://muppet.fandom.com/wiki/Dr._Julius_Strangepork"
+  },
+  {
+   "id": "muppets:Constantine",
+   "pool": "muppets",
+   "character": "Constantine",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Muppets_Most_Wanted"
   },
   {
    "id": "muppets:Thog",
@@ -12088,6 +12168,19 @@
    "source": "https://muppet.fandom.com/wiki/Count_von_Count"
   },
   {
+   "id": "muppets:The Count",
+   "pool": "muppets",
+   "character": "The Count",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://muppet.fandom.com/wiki/Count_von_Count"
+  },
+  {
    "id": "muppets:Abby Cadabby",
    "pool": "muppets",
    "character": "Abby Cadabby",
@@ -12125,6 +12218,21 @@
     "community"
    ],
    "source": "https://muppet.fandom.com/wiki/Abby_Cadabby"
+  },
+  {
+   "id": "muppets:Rosita",
+   "pool": "muppets",
+   "character": "Rosita",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://muppet.fandom.com/wiki/Rosita",
+   "gate": "candidate",
+   "gateNote": "Glides and cannot truly fly; the wings were left off the puppet in later seasons"
   },
   {
    "id": "muppets:Hoots the Owl",
@@ -12165,6 +12273,33 @@
     "community"
    ],
    "source": "https://muppet.fandom.com/wiki/The_Amazing_Mumford"
+  },
+  {
+   "id": "muppets:Red Fraggle",
+   "pool": "muppets",
+   "character": "Red Fraggle",
+   "tag": "aquatic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://muppet.fandom.com/wiki/Red_Fraggle"
+  },
+  {
+   "id": "muppets:Doc",
+   "pool": "muppets",
+   "character": "Doc",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://muppet.fandom.com/wiki/Doc"
   },
   {
    "id": "muppets:Junior Gorg",

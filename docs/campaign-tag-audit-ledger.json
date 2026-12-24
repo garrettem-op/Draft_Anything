@@ -926,11 +926,11 @@
   "totals": {
     "characters": 1456,
     "forms": 327,
-    "abilityGranted": 2475,
-    "abilityMissing": 14997,
-    "traitGranted": 1012,
-    "traitRejected": 167,
-    "traitUnreviewed": 4645,
+    "abilityGranted": 2484,
+    "abilityMissing": 14988,
+    "traitGranted": 1074,
+    "traitRejected": 168,
+    "traitUnreviewed": 4582,
     "formTagsPending": 5232
   },
   "byPool": {
@@ -18310,12 +18310,13 @@
     "muppets": {
       "Kermit the Frog": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "aquatic"
+          ],
           "notGranted": [
             "flight",
             "magic",
             "psychic",
-            "aquatic",
             "fire",
             "ice",
             "electric",
@@ -18338,7 +18339,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Kermit_the_Frog",
+            "reason": "Kermit the Frog is an animal who lives, talks and works like any person and has no power of any kind."
           }
         }
       },
@@ -18408,7 +18411,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Fozzie_Bear",
+            "reason": "Fozzie Bear is an animal who lives, talks and works like any person and has no power of any kind."
           }
         }
       },
@@ -18513,7 +18518,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/The_Swedish_Chef",
+            "reason": "Swedish Chef is an ordinary person of the Muppet world who gets by on talent and nerve, with no special power."
           }
         }
       },
@@ -18547,7 +18554,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Rowlf_the_Dog",
+            "reason": "Rowlf the Dog is an animal who lives, talks and works like any person and has no power of any kind."
           }
         }
       },
@@ -18581,7 +18590,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Beaker",
+            "reason": "Beaker is a timid laboratory assistant with no power; whatever happens to him is done by an experiment."
           }
         }
       },
@@ -18616,7 +18627,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Dr._Bunsen_Honeydew",
+            "reason": "Dr. Bunsen Honeydew is an ordinary person of the Muppet world who gets by on talent and nerve, with no special power."
           }
         }
       },
@@ -18650,7 +18663,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/The_Muppet_Show",
+            "reason": "Statler is an ordinary person of the Muppet world who gets by on talent and nerve, with no special power."
           }
         }
       },
@@ -18684,7 +18699,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Waldorf",
+            "reason": "Waldorf is an ordinary person of the Muppet world who gets by on talent and nerve, with no special power."
           }
         }
       },
@@ -18789,7 +18806,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Scooter",
+            "reason": "Scooter is an ordinary person of the Muppet world who gets by on talent and nerve, with no special power."
           }
         }
       },
@@ -18823,18 +18842,21 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Rizzo_the_Rat",
+            "reason": "Rizzo the Rat is an animal who lives, talks and works like any person and has no power of any kind."
           }
         }
       },
       "Robin the Frog": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "aquatic"
+          ],
           "notGranted": [
             "flight",
             "magic",
             "psychic",
-            "aquatic",
             "fire",
             "ice",
             "electric",
@@ -18859,7 +18881,9 @@
             "reason": "Curated kids classification for this universe."
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Robin_the_Frog",
+            "reason": "Robin the Frog is an animal who lives, talks and works like any person and has no power of any kind."
           }
         }
       },
@@ -18929,7 +18953,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Dr._Teeth",
+            "reason": "Dr. Teeth is an ordinary person of the Muppet world who gets by on talent and nerve, with no special power."
           }
         }
       },
@@ -18963,7 +18989,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Floyd_Pepper",
+            "reason": "Floyd Pepper is an ordinary person of the Muppet world who gets by on talent and nerve, with no special power."
           }
         }
       },
@@ -18999,7 +19027,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Janice",
+            "reason": "Janice is an ordinary person of the Muppet world who gets by on talent and nerve, with no special power."
           }
         }
       },
@@ -19033,7 +19063,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Zoot",
+            "reason": "Zoot is an ordinary person of the Muppet world who gets by on talent and nerve, with no special power."
           }
         }
       },
@@ -19069,7 +19101,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Lips",
+            "reason": "Lips is an ordinary person of the Muppet world who gets by on talent and nerve, with no special power."
           }
         }
       },
@@ -19103,7 +19137,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Lew_Zealand",
+            "reason": "Lew Zealand is an ordinary person of the Muppet world who gets by on talent and nerve, with no special power."
           }
         }
       },
@@ -19137,13 +19173,17 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Crazy_Harry",
+            "reason": "Crazy Harry is an ordinary person of the Muppet world who gets by on talent and nerve, with no special power."
           }
         }
       },
       "Sweetums": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "giants"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -19155,8 +19195,7 @@
             "tech",
             "stealth",
             "teleport",
-            "healing",
-            "giants"
+            "healing"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -19240,13 +19279,17 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Link_Hogthrob",
+            "reason": "Link Hogthrob is an animal who lives, talks and works like any person and has no power of any kind."
           }
         }
       },
       "Dr. Julius Strangepork": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "tech"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -19255,7 +19298,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -19274,7 +19316,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Dr._Julius_Strangepork",
+            "reason": "Dr. Julius Strangepork is an animal who lives, talks and works like any person and has no power of any kind."
           }
         }
       },
@@ -19308,7 +19352,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Marvin_Suggs",
+            "reason": "Marvin Suggs is an ordinary person of the Muppet world who gets by on talent and nerve, with no special power."
           }
         }
       },
@@ -19342,7 +19388,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Mahna_Mahna_(character)",
+            "reason": "Mahna Mahna is a wild singer with a wild head of hair, and singing is all he does; he has no power."
           }
         }
       },
@@ -19376,7 +19424,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Bobo_the_Bear",
+            "reason": "Bobo the Bear is an animal who lives, talks and works like any person and has no power of any kind."
           }
         }
       },
@@ -19410,7 +19460,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Clifford",
+            "reason": "Clifford is an ordinary person of the Muppet world who gets by on talent and nerve, with no special power."
           }
         }
       },
@@ -19444,13 +19496,17 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Walter",
+            "reason": "Walter is an ordinary person of the Muppet world who gets by on talent and nerve, with no special power."
           }
         }
       },
       "Constantine": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "stealth"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -19460,7 +19516,6 @@
             "ice",
             "electric",
             "tech",
-            "stealth",
             "teleport",
             "healing",
             "giants"
@@ -19478,7 +19533,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Constantine",
+            "reason": "Constantine is an animal who lives, talks and works like any person and has no power of any kind."
           }
         }
       },
@@ -19512,7 +19569,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Johnny_Fiama",
+            "reason": "Johnny Fiama is an ordinary person of the Muppet world who gets by on talent and nerve, with no special power."
           }
         }
       },
@@ -19546,7 +19605,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Sal_Minella",
+            "reason": "Sal Minella is an animal who lives, talks and works like any person and has no power of any kind."
           }
         }
       },
@@ -19580,7 +19641,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Muppet_Treasure_Island",
+            "reason": "Spa'am is an animal who lives, talks and works like any person and has no power of any kind."
           }
         }
       },
@@ -19611,10 +19674,14 @@
             "decision": "needs-individual-review"
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Bean_Bunny",
+            "reason": "He is a young bunny with a mother and father, cast as the street urchin in The Muppet Christmas Carol."
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Bean_Bunny",
+            "reason": "Bean Bunny is an animal who lives, talks and works like any person and has no power of any kind."
           }
         }
       },
@@ -19785,7 +19852,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Muppets_Tonight",
+            "reason": "Seymour is an animal who lives, talks and works like any person and has no power of any kind."
           }
         }
       },
@@ -19819,7 +19888,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/The_Newsman",
+            "reason": "The Newsman is an ordinary person of the Muppet world who gets by on talent and nerve, with no special power."
           }
         }
       },
@@ -19853,7 +19924,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/The_Muppet_Show",
+            "reason": "Pops is an ordinary person of the Muppet world who gets by on talent and nerve, with no special power."
           }
         }
       },
@@ -19889,7 +19962,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/The_Muppet_Show",
+            "reason": "Hilda is an ordinary person of the Muppet world who gets by on talent and nerve, with no special power."
           }
         }
       },
@@ -19925,7 +20000,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Annie_Sue",
+            "reason": "Annie Sue is an animal who lives, talks and works like any person and has no power of any kind."
           }
         }
       },
@@ -19957,7 +20034,9 @@
             "decision": "needs-individual-review"
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://www.distractify.com/p/how-old-are-the-characters-on-sesame-street",
+            "reason": "He is written as a six-year-old who is still learning how the world works."
           },
           "mortal": {
             "decision": "needs-individual-review"
@@ -19991,7 +20070,9 @@
             "decision": "needs-individual-review"
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Snuffy",
+            "reason": "He is eternally four and a half years old and goes to play with Big Bird."
           },
           "mortal": {
             "decision": "needs-individual-review"
@@ -20132,7 +20213,9 @@
             "decision": "needs-individual-review"
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://www.distractify.com/p/how-old-are-the-characters-on-sesame-street",
+            "reason": "He is officially a four-year-old monster who is still learning his basics."
           },
           "mortal": {
             "decision": "needs-individual-review"
@@ -20142,7 +20225,8 @@
       "The Count": {
         "abilities": {
           "granted": [
-            "psychic"
+            "psychic",
+            "electric"
           ],
           "notGranted": [
             "flight",
@@ -20150,7 +20234,6 @@
             "aquatic",
             "fire",
             "ice",
-            "electric",
             "tech",
             "stealth",
             "teleport",
@@ -20204,7 +20287,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Bert",
+            "reason": "Bert is an ordinary person of the Muppet world who gets by on talent and nerve, with no special power."
           }
         }
       },
@@ -20238,7 +20323,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Ernie_(Sesame_Street)",
+            "reason": "Ernie is an ordinary person of the Muppet world who gets by on talent and nerve, with no special power."
           }
         }
       },
@@ -20321,9 +20408,10 @@
       },
       "Rosita": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "flight"
+          ],
           "notGranted": [
-            "flight",
             "magic",
             "psychic",
             "aquatic",
@@ -20348,7 +20436,9 @@
             "decision": "needs-individual-review"
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Rosita",
+            "reason": "She is five years old and plays with the other young monsters."
           },
           "mortal": {
             "decision": "needs-individual-review"
@@ -20382,7 +20472,9 @@
             "decision": "needs-individual-review"
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Telly_Monster",
+            "reason": "He is a five-year-old monster who worries about nearly everything he does."
           },
           "mortal": {
             "decision": "needs-individual-review"
@@ -20452,10 +20544,14 @@
             "decision": "needs-individual-review"
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/List_of_Sesame_Street_Muppets",
+            "reason": "She is a little girl written as a precocious seven-year-old."
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Prairie_Dawn",
+            "reason": "Prairie Dawn is an ordinary person of the Muppet world who gets by on talent and nerve, with no special power."
           }
         }
       },
@@ -20491,7 +20587,9 @@
             "reason": "Curated kids classification for this universe."
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Baby_Bear",
+            "reason": "Baby Bear is an animal who lives, talks and works like any person and has no power of any kind."
           }
         }
       },
@@ -20529,7 +20627,9 @@
             "reason": "Curated kids classification for this universe."
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Curly_Bear",
+            "reason": "Curly Bear is an animal who lives, talks and works like any person and has no power of any kind."
           }
         }
       },
@@ -20597,7 +20697,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Guy_Smiley",
+            "reason": "Guy Smiley is an ordinary person of the Muppet world who gets by on talent and nerve, with no special power."
           }
         }
       },
@@ -20631,7 +20733,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Sesame_Street",
+            "reason": "Mr. Johnson is an ordinary person of the Muppet world who gets by on talent and nerve, with no special power."
           }
         }
       },
@@ -20761,9 +20865,9 @@
             "decision": "needs-individual-review"
           },
           "red": {
-            "decision": "yes",
-            "basis": "built-in-campaign-traits",
-            "reason": "Curated red classification for this universe."
+            "decision": "no",
+            "basis": "explicit-exclusion",
+            "reason": "Frazzle is the orange monster of the song Fuzzy and Blue (and Orange); his fur is orange, not red."
           },
           "kids": {
             "decision": "needs-individual-review"
@@ -20805,7 +20909,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Gladys_the_Cow",
+            "reason": "Gladys the Cow is an animal who lives, talks and works like any person and has no power of any kind."
           }
         }
       },
@@ -20839,7 +20945,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Sherlock_Hemlock",
+            "reason": "Sherlock Hemlock is an ordinary person of the Muppet world who gets by on talent and nerve, with no special power."
           }
         }
       },
@@ -20870,10 +20978,14 @@
             "decision": "needs-individual-review"
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Roosevelt_Franklin",
+            "reason": "He is a pupil at Roosevelt Franklin Elementary School, where he often teaches the class."
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Roosevelt_Franklin",
+            "reason": "Roosevelt Franklin is an ordinary person of the Muppet world who gets by on talent and nerve, with no special power."
           }
         }
       },
@@ -21049,7 +21161,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Forgetful_Jones",
+            "reason": "Forgetful Jones is an ordinary person of the Muppet world who gets by on talent and nerve, with no special power."
           }
         }
       },
@@ -21087,7 +21201,9 @@
             "reason": "Curated kids classification for this universe."
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Ji-Young",
+            "reason": "Ji-Young is an ordinary person of the Muppet world who gets by on talent and nerve, with no special power."
           }
         }
       },
@@ -21121,7 +21237,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Lefty_the_Salesman",
+            "reason": "Lefty the Salesman is an ordinary person of the Muppet world who gets by on talent and nerve, with no special power."
           }
         }
       },
@@ -21226,7 +21344,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Bruno_the_Trashman",
+            "reason": "Bruno the Trashman is an ordinary person of the Muppet world who gets by on talent and nerve, with no special power."
           }
         }
       },
@@ -21370,12 +21490,13 @@
       },
       "Red Fraggle": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "aquatic"
+          ],
           "notGranted": [
             "flight",
             "magic",
             "psychic",
-            "aquatic",
             "fire",
             "ice",
             "electric",
@@ -21476,7 +21597,9 @@
       },
       "Doc": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "tech"
+          ],
           "notGranted": [
             "flight",
             "magic",
@@ -21485,7 +21608,6 @@
             "fire",
             "ice",
             "electric",
-            "tech",
             "stealth",
             "teleport",
             "healing",
@@ -21504,7 +21626,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Doc",
+            "reason": "Doc is an ordinary person of the Muppet world who gets by on talent and nerve, with no special power."
           }
         }
       },
@@ -21644,10 +21768,14 @@
             "decision": "needs-individual-review"
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Cotterpin_Doozer",
+            "reason": "She is a young Doozer still living with her parents, who has to choose her work in life."
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Cotterpin_Doozer",
+            "reason": "Cotterpin Doozer is a small working Doozer who draws and builds by practice and has no power."
           }
         }
       },
@@ -21673,7 +21801,9 @@
         },
         "traits": {
           "women": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Marjory_the_Trash_Heap",
+            "reason": "She is a matronly oracle, called she and Madame Heap throughout the series."
           },
           "red": {
             "decision": "needs-individual-review"
@@ -21785,7 +21915,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Emmet_Otter",
+            "reason": "Emmet Otter is an animal who lives, talks and works like any person and has no power of any kind."
           }
         }
       },
@@ -21821,7 +21953,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://muppet.fandom.com/wiki/Ma_Otter",
+            "reason": "Ma Otter is an animal who lives, talks and works like any person and has no power of any kind."
           }
         }
       }
