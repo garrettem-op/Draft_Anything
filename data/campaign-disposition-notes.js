@@ -16237,6 +16237,282 @@ const notes={
    "The Atom (Ray Palmer) is an adult in DC Comics, not a child, teenager or student hero."
   ]
  },
+ "dc:The Flash (Barry Allen)": {
+  "flight": [
+   "no",
+   "Barry runs, and that is how he covers any distance; the blue power ring that let him fly in Blackest Night was a brief loan in one story."
+  ],
+  "magic": [
+   "no",
+   "The Flash (Barry Allen)'s abilities come from the Speed Force, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Barry thinks and reacts at super-speed, which makes him a quick detective; it gives him no access to other minds."
+  ],
+  "aquatic": [
+   "no",
+   "The Flash (Barry Allen) fights on land with super-speed blows, vortexes and lightning; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "The Flash (Barry Allen)'s attacks are super-speed blows, vortexes and lightning; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "The Flash (Barry Allen)'s attacks are super-speed blows, vortexes and lightning; none of them freezes a target, and he does not command cold."
+  ],
+  "teleport": [
+   "no",
+   "Barry crosses into other times and dimensions by running faster than light; the game has already settled that extreme speed alone is not teleporting."
+  ],
+  "giants": [
+   "no",
+   "The Flash (Barry Allen) is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "The Flash (Barry Allen) is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "The Flash (Barry Allen) is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "The Flash (Barry Allen) is a speedster, with healing, electric, stealth, tech, flight powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:The Flash (Barry Allen)|Black Racer Barry Allen": {
+  "magic": [
+   "no",
+   "Black Racer Barry Allen's abilities come from the Speed Force, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Black Racer Barry Allen beats opponents with a touch that brings death; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Black Racer Barry Allen fights on land, in the air or in space with a touch that brings death; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Black Racer Barry Allen's attacks are a touch that brings death; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Black Racer Barry Allen's attacks are a touch that brings death; none of them freezes a target, and he does not command cold."
+  ],
+  "teleport": [
+   "no",
+   "Black Racer Barry Allen crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Black Racer Barry Allen is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Black Racer Barry Allen is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "As the Black Racer he is covered in black armor; black, not red, is the main color of this form."
+  ],
+  "kids": [
+   "no",
+   "Black Racer Barry Allen is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Black Racer Barry Allen is a speedster merged with the Black Racer, with healing, electric, stealth, tech, flight powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:The Flash (Barry Allen)|Future Flash (Barry Allen)": {
+  "flight": [
+   "no",
+   "The blue ring was a brief loan in Blackest Night, in an earlier continuity; the Future Flash only runs."
+  ],
+  "magic": [
+   "no",
+   "Future Flash (Barry Allen)'s abilities come from the Speed Force, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Future Flash (Barry Allen) beats opponents with super-speed blows, vortexes and lightning; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Future Flash (Barry Allen) fights on land with super-speed blows, vortexes and lightning; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Future Flash (Barry Allen)'s attacks are super-speed blows, vortexes and lightning; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Future Flash (Barry Allen)'s attacks are super-speed blows, vortexes and lightning; none of them freezes a target, and he does not command cold."
+  ],
+  "teleport": [
+   "no",
+   "Future Flash (Barry Allen) crosses the distance on foot and by ordinary vehicles; he does not blink from place to place or open portals."
+  ],
+  "giants": [
+   "no",
+   "Future Flash (Barry Allen) is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Future Flash (Barry Allen) is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Future Flash (Barry Allen) is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Future Flash (Barry Allen) is a speedster, with healing, electric, stealth, tech powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:The Flash (Wally West)": {
+  "flight": [
+   "no",
+   "Wally runs, and at most hovers for a moment by spinning; flying through space in the Mobius Chair belongs to its own form in the game."
+  ],
+  "magic": [
+   "no",
+   "The Flash (Wally West)'s abilities come from the Speed Force, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Wally shares speed with other runners through the Speed Force; that link carries energy and not thoughts."
+  ],
+  "aquatic": [
+   "no",
+   "The Flash (Wally West) fights on land with super-speed, speed stealing and lightning; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "The Flash (Wally West)'s attacks are super-speed, speed stealing and lightning; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "The Flash (Wally West)'s attacks are super-speed, speed stealing and lightning; none of them freezes a target, and he does not command cold."
+  ],
+  "tech": [
+   "no",
+   "The Flash (Wally West) relies on the Speed Force rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "teleport": [
+   "no",
+   "Wally crosses into other times and dimensions by running faster than light; the game has already settled that extreme speed alone is not teleporting."
+  ],
+  "giants": [
+   "no",
+   "The Flash (Wally West) is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "The Flash (Wally West) is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Wally was a teenager as Kid Flash, but the character in the game is the grown man who took over as the Flash."
+  ],
+  "mortal": [
+   "no",
+   "The Flash (Wally West) is a speedster, with healing, electric, stealth powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:The Flash (Wally West)|Doctor Manhattan-Powered Wally": {
+  "flight": [
+   "no",
+   "Doctor Manhattan-Powered Wally gets around on foot and by ordinary vehicles; he does not fly, glide or pilot aircraft as part of his fighting style."
+  ],
+  "magic": [
+   "no",
+   "Doctor Manhattan-Powered Wally's abilities come from the Speed Force, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Doctor Manhattan-Powered Wally beats opponents with Manhattan energy and super-speed; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Doctor Manhattan-Powered Wally fights on land, in the air or in space with Manhattan energy and super-speed; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Doctor Manhattan-Powered Wally's attacks are Manhattan energy and super-speed; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Doctor Manhattan-Powered Wally's attacks are Manhattan energy and super-speed; none of them freezes a target, and he does not command cold."
+  ],
+  "tech": [
+   "no",
+   "Doctor Manhattan-Powered Wally relies on the Speed Force rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "giants": [
+   "no",
+   "Doctor Manhattan-Powered Wally is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Doctor Manhattan-Powered Wally is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "He glows blue with Doctor Manhattan's energy, so blue rather than red is the main color of this form."
+  ],
+  "kids": [
+   "no",
+   "Doctor Manhattan-Powered Wally is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Doctor Manhattan-Powered Wally is a speedster holding Doctor Manhattan's power, with healing, electric, stealth, teleport powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "dc:The Flash (Wally West)|Mobius Chair Wally West": {
+  "magic": [
+   "no",
+   "Mobius Chair Wally West's abilities come from the Speed Force, not from spells, sorcery or an enchanted item."
+  ],
+  "psychic": [
+   "no",
+   "Mobius Chair Wally West beats opponents with the Mobius Chair's knowledge and super-speed; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Mobius Chair Wally West fights on land, in the air or in space with the Mobius Chair's knowledge and super-speed; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Mobius Chair Wally West's attacks are the Mobius Chair's knowledge and super-speed; none of them is flame, and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Mobius Chair Wally West's attacks are the Mobius Chair's knowledge and super-speed; none of them freezes a target, and he does not command cold."
+  ],
+  "giants": [
+   "no",
+   "Mobius Chair Wally West is of ordinary human height, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Mobius Chair Wally West is male and is written as he throughout DC Comics, so the women challenge does not apply."
+  ],
+  "kids": [
+   "no",
+   "Mobius Chair Wally West is an adult in DC Comics, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Mobius Chair Wally West is a speedster, with healing, electric, stealth, flight, teleport, tech powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
  "dc:The Spectre": {
   "aquatic": [
    "no",
@@ -36011,6 +36287,240 @@ const notes={
   "mortal": [
    "no",
    "Thena is an Eternal warrior, with flight, teleport, ice, stealth, healing powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:Thor": {
+  "psychic": [
+   "no",
+   "Thor has shared thoughts with his father Odin across great distances; he does not read or rule other minds."
+  ],
+  "aquatic": [
+   "no",
+   "Thor calls the rain and sails the seas of legend, but he fights in the sky and on land."
+  ],
+  "fire": [
+   "no",
+   "Thor fights with his hammer, his strength and lightning; the cosmic flames were a trace of the Phoenix in one comics story, and King Thor's fire is ruled on that form."
+  ],
+  "ice": [
+   "no",
+   "Thor's attacks are an enchanted hammer and lightning; none of them freezes a target, and he does not command cold."
+  ],
+  "tech": [
+   "no",
+   "Thor trusts in a hammer forged by dwarves; the machines on the team belong to Tony Stark."
+  ],
+  "stealth": [
+   "no",
+   "Thor announces himself with thunder; his human disguises amount to plain clothes and a pair of glasses."
+  ],
+  "giants": [
+   "no",
+   "Thor is about six and a half feet tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Thor is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Thor wears dark armor or blue and black, and only the cape is red."
+  ],
+  "kids": [
+   "no",
+   "Thor is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Thor is the Asgardian god of thunder, with flight, electric, teleport, magic, healing, fire powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:Thor|Herald of Thunder Thor": {
+  "psychic": [
+   "no",
+   "Herald of Thunder Thor beats opponents with an enchanted hammer and lightning; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Herald of Thunder Thor fights on land with an enchanted hammer and lightning; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Herald of Thunder Thor strikes with lightning made stronger by the Power Cosmic, not with flame."
+  ],
+  "ice": [
+   "no",
+   "Herald of Thunder Thor's attacks are an enchanted hammer and lightning; none of them freezes a target, and he does not command cold."
+  ],
+  "tech": [
+   "no",
+   "Herald of Thunder Thor relies on his godhood and Mjolnir rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Herald of Thunder Thor confronts opponents openly with an enchanted hammer and lightning; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "giants": [
+   "no",
+   "Herald of Thunder Thor is about six and a half feet tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Herald of Thunder Thor is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Herald of Thunder Thor's signature look is dark star-filled armor; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Herald of Thunder Thor is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Herald of Thunder Thor is the Asgardian god of thunder, with flight, electric, teleport, magic, healing powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:Thor|King Thor": {
+  "psychic": [
+   "no",
+   "King Thor beats opponents with an enchanted hammer and lightning; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "King Thor fights on land with an enchanted hammer and lightning; he is not a water fighter and does not breathe or control water."
+  ],
+  "ice": [
+   "no",
+   "King Thor's attacks are an enchanted hammer and lightning; none of them freezes a target, and he does not command cold."
+  ],
+  "tech": [
+   "no",
+   "King Thor relies on his godhood and Mjolnir rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "King Thor confronts opponents openly with an enchanted hammer and lightning; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "healing": [
+   "no",
+   "King Thor lives with one eye and has an arm replaced by a piece of the Destroyer, wounds that never grew back."
+  ],
+  "giants": [
+   "no",
+   "King Thor is about six and a half feet tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "King Thor is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "King Thor's signature look is worn armor with a long gray beard; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "King Thor is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "King Thor is the Asgardian god of thunder, with flight, electric, teleport, magic, fire powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:Thor|Necrosword Thor": {
+  "psychic": [
+   "no",
+   "Necrosword Thor beats opponents with the All-Black blade and lightning; he does not read minds, control them or move objects by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Necrosword Thor fights on land with the All-Black blade and lightning; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Necrosword Thor cuts with a blade of living darkness, the opposite of flame."
+  ],
+  "ice": [
+   "no",
+   "Necrosword Thor's attacks are the All-Black blade and lightning; none of them freezes a target, and he does not command cold."
+  ],
+  "tech": [
+   "no",
+   "Necrosword Thor relies on his godhood and Mjolnir rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Necrosword Thor confronts opponents openly with the All-Black blade and lightning; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "healing": [
+   "no",
+   "Necrosword Thor is the one-armed old king, whose lost arm and eye the blade covers but does not grow back."
+  ],
+  "giants": [
+   "no",
+   "Necrosword Thor is about six and a half feet tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Necrosword Thor is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Necrosword Thor's signature look is black armor made of living darkness; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Necrosword Thor is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Necrosword Thor is the Asgardian god of thunder, with flight, electric, teleport, magic powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:Thor|Rune King Thor": {
+  "psychic": [
+   "no",
+   "Rune King Thor gains the wisdom of the runes and sees the truth behind Ragnarok; that is knowledge and not mind reading."
+  ],
+  "aquatic": [
+   "no",
+   "Rune King Thor fights on land with rune magic and the Odinforce; he is not a water fighter and does not breathe or control water."
+  ],
+  "fire": [
+   "no",
+   "Rune King Thor works with runes and storms and ends the cycle of Ragnarok by cutting its thread."
+  ],
+  "ice": [
+   "no",
+   "Rune King Thor's attacks are rune magic and the Odinforce; none of them freezes a target, and he does not command cold."
+  ],
+  "tech": [
+   "no",
+   "Rune King Thor relies on his godhood and Mjolnir rather than powered armor, robotics, cybernetics or signature gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Rune King Thor confronts opponents openly with rune magic and the Odinforce; he has no signature sneaking, invisibility or undercover feat."
+  ],
+  "giants": [
+   "no",
+   "Rune King Thor is about six and a half feet tall, below the roughly eight-foot Giant Problems line, and does not grow to giant size."
+  ],
+  "women": [
+   "no",
+   "Rune King Thor is male and is written as he throughout Marvel comics and films, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Rune King Thor's signature look is dark armor with a red cape; red is not the main color of the costume or body."
+  ],
+  "kids": [
+   "no",
+   "Rune King Thor is an adult in Marvel comics and films, not a child, teenager or student hero."
+  ],
+  "mortal": [
+   "no",
+   "Rune King Thor is the Asgardian god of thunder, with flight, electric, teleport, magic, healing powers beyond an ordinary human, so No Powers does not apply."
   ]
  },
  "mcu:Tiamut the Dreaming Celestial": {

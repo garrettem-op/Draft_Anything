@@ -1,20 +1,20 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "0223e01258f7816174f4fe7e50ff20f936d87e1ac088580211b20f60f75a8205",
- "grants": 2192,
+ "indexDigest": "59288b045801204afbca53e7da133a5de2abebf69d3ad4077c6e7b95020a8cf1",
+ "grants": 2199,
  "totals": {
   "owner-ruling": 38,
   "corroborated": 11,
   "credible": 1344,
-  "needs-review": 544,
+  "needs-review": 551,
   "investigate": 0,
   "unsourced": 255
  },
  "checkedBy": {
   "owner": 38,
   "review": 441,
-  "automated": 1458,
+  "automated": 1465,
   "none": 255
  },
  "byPool": {
@@ -30,7 +30,7 @@
    "owner-ruling": 4,
    "corroborated": 0,
    "credible": 188,
-   "needs-review": 299,
+   "needs-review": 301,
    "investigate": 0,
    "unsourced": 91
   },
@@ -78,7 +78,7 @@
    "owner-ruling": 7,
    "corroborated": 0,
    "credible": 88,
-   "needs-review": 198,
+   "needs-review": 203,
    "investigate": 0,
    "unsourced": 0
   },
@@ -136,7 +136,7 @@
    "owner-ruling": 5,
    "corroborated": 2,
    "credible": 175,
-   "needs-review": 42,
+   "needs-review": 43,
    "investigate": 0,
    "unsourced": 14
   },
@@ -176,7 +176,7 @@
    "owner-ruling": 2,
    "corroborated": 0,
    "credible": 87,
-   "needs-review": 37,
+   "needs-review": 39,
    "investigate": 0,
    "unsourced": 17
   },
@@ -184,7 +184,7 @@
    "owner-ruling": 0,
    "corroborated": 0,
    "credible": 108,
-   "needs-review": 84,
+   "needs-review": 85,
    "investigate": 0,
    "unsourced": 32
   },
@@ -192,7 +192,7 @@
    "owner-ruling": 8,
    "corroborated": 0,
    "credible": 137,
-   "needs-review": 47,
+   "needs-review": 49,
    "investigate": 0,
    "unsourced": 4
   },
@@ -208,7 +208,7 @@
    "owner-ruling": 1,
    "corroborated": 0,
    "credible": 100,
-   "needs-review": 89,
+   "needs-review": 90,
    "investigate": 0,
    "unsourced": 12
   },
@@ -225,14 +225,14 @@
   "owner-ruling": 31,
   "corroborated": 1,
   "credible": 1057,
-  "needs-review": 524,
+  "needs-review": 531,
   "investigate": 0,
   "unsourced": 0
  },
  "hosts": {
   "community\tminecraft.wiki": 1,
-  "community\ten.wikipedia.org": 651,
-  "community\t*.fandom.com": 822,
+  "community\ten.wikipedia.org": 657,
+  "community\t*.fandom.com": 823,
   "official\tstarwars.com": 33,
   "official\tmarvel.com": 13,
   "community\tvimeo.com": 1,
@@ -1677,6 +1677,20 @@
    "id": "mcu:Thor",
    "pool": "mcu",
    "character": "Thor",
+   "tag": "magic",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Thor_(Marvel_Comics)"
+  },
+  {
+   "id": "mcu:Thor",
+   "pool": "mcu",
+   "character": "Thor",
    "tag": "electric",
    "status": "unsourced",
    "checkedBy": "none",
@@ -1698,6 +1712,20 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Thor_(Marvel_Cinematic_Universe)"
+  },
+  {
+   "id": "mcu:Thor",
+   "pool": "mcu",
+   "character": "Thor",
+   "tag": "healing",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Thor_Odinson_(Earth-616)"
   },
   {
    "id": "mcu:Hulk",
@@ -21664,6 +21692,48 @@
    "id": "dc:The Flash (Barry Allen)",
    "pool": "dc",
    "character": "The Flash (Barry Allen)",
+   "tag": "electric",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Flash_(Barry_Allen)"
+  },
+  {
+   "id": "dc:The Flash (Barry Allen)",
+   "pool": "dc",
+   "character": "The Flash (Barry Allen)",
+   "tag": "tech",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Flash_(Barry_Allen)"
+  },
+  {
+   "id": "dc:The Flash (Barry Allen)",
+   "pool": "dc",
+   "character": "The Flash (Barry Allen)",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Flash_(Barry_Allen)"
+  },
+  {
+   "id": "dc:The Flash (Barry Allen)",
+   "pool": "dc",
+   "character": "The Flash (Barry Allen)",
    "tag": "healing",
    "status": "needs-review",
    "checkedBy": "automated",
@@ -21673,6 +21743,34 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Barry_Allen"
+  },
+  {
+   "id": "dc:The Flash (Wally West)",
+   "pool": "dc",
+   "character": "The Flash (Wally West)",
+   "tag": "electric",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Wally_West"
+  },
+  {
+   "id": "dc:The Flash (Wally West)",
+   "pool": "dc",
+   "character": "The Flash (Wally West)",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Wally_West"
   },
   {
    "id": "dc:The Flash (Wally West)",

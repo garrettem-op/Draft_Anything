@@ -24,22 +24,22 @@
     "base": 1456,
     "forms": 318,
     "cells": 28384,
-    "yes": 4009,
-    "no": 13495,
-    "needsReview": 10880,
-    "existingSourceYes": 1937,
+    "yes": 4046,
+    "no": 13598,
+    "needsReview": 10740,
+    "existingSourceYes": 1944,
     "existingCarryoverYes": 255,
     "existingTraitYes": 817,
-    "individualFormYes": 797,
-    "individualFormNo": 1572,
+    "individualFormYes": 827,
+    "individualFormNo": 1649,
     "explicitDisputeNo": 29,
     "formIdentityYes": 32,
     "formIdentityNo": 166,
     "classReviewNBA": 2010,
     "positiveEvidenceDerivedNo": 396,
     "formHolds": 6,
-    "ledgerYes": 2781,
-    "ledgerNo": 12714,
+    "ledgerYes": 2835,
+    "ledgerNo": 12836,
     "ledgerUnresolved": 153,
     "individualTraitYes": 6,
     "individualTraitNo": 936,
@@ -54,9 +54,9 @@
       "mcu": {
         "characters": 184,
         "forms": 93,
-        "yes": 1110,
-        "no": 3151,
-        "needsReview": 171
+        "yes": 1125,
+        "no": 3199,
+        "needsReview": 108
       },
       "toons": {
         "characters": 152,
@@ -96,9 +96,9 @@
       "dc": {
         "characters": 105,
         "forms": 42,
-        "yes": 549,
-        "no": 1726,
-        "needsReview": 77
+        "yes": 571,
+        "no": 1781,
+        "needsReview": 0
       },
       "lotr": {
         "characters": 115,
