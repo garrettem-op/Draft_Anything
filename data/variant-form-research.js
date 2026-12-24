@@ -551,17 +551,12 @@ no("mcu:Falcon","Damnation Ghost Rider","women","Sam Wilson is a man, named as F
 // Campaign disposition rulings (2026-12-10). Each record restates the matching entry in data/campaign-dispositions; 'unverified' holds an inherited base grant until the open question is settled.
 no("games:Kitana","Kitana Kahn","flight","Neither Mortal Kombat 1 parent has flight: Kitana's Air Float is a Mortal Kombat X and 11 move and Shao's kit is axe strikes.","https://mortalkombat.fandom.com/wiki/Kitana");
 no("games:Kitana","Kitana Kahn","teleport","Kitana's teleports are Mortal Kombat 11 moves and General Shao has none of his own, so the Mortal Kombat 1 fusion has no teleport source.","https://mortalkombat.fandom.com/wiki/Kitana");
-unverified("games:Kitana","Kitana Kahn","magic","Both parents use magic in Mortal Kombat 1 (Kitana's wind traps, Shao's dark-magic axe), but the page does not describe what the fusion fighter can do.","https://mortalkombat.fandom.com/wiki/Kitana");
 yes("games:Kitana","Kitana Kahn","red","The Kitana page describes the Kitana Kahn fusion as red-clad, unlike her blue standard outfits.","https://mortalkombat.fandom.com/wiki/Kitana");
 no("games:Shao Kahn","General Shao","teleport","The only teleport in his Mortal Kombat 1 play is Away We Go, which comes from a Kameo partner, and Campaign rules do not count an ally's ability as his own; his own move list has no portal or blink.","https://srk.shib.live/w/Mortal_Kombat_1/General_Shao/Strategy");
 no("games:Shao Kahn","General Shao","healing","His Mortal Kombat 1 move list has no heal or revive, and the self-heal in Ridicule and the Goro and Mileena revivals are original-timeline feats of the emperor.","https://www.kamidogu.com/mortal-kombat-1/general-shao");
 unverified("games:Shang Tsung","Crowned Shang Tsung","red","His base outfits are crimson from Deadly Alliance on, but the page does not describe the clothing he wears in Aftermath with the Crown.","https://mortalkombat.fandom.com/wiki/Shang_Tsung");
-unverified("games:Ken Masters","Violent Ken","red","Ken's red gi is his signature, but the page does not describe what Violent Ken wears or his colors.","https://streetfighter.fandom.com/wiki/Ken_Masters");
-unverified("games:Akuma","Shin Akuma","aquatic","The underwater feat belongs to Akuma in Street Fighter III: 3rd Strike, and the page does not show Shin Akuma doing it.","https://streetfighter.fandom.com/wiki/Shin_Akuma");
-unverified("games:Akuma","Shin Akuma","fire","The Gou and Shakunetsu Hadoken are fire attacks for Akuma, and the page does not say whether Shin Akuma uses them.","https://streetfighter.fandom.com/wiki/Shin_Akuma");
 no("games:Akuma","Oni Akuma","aquatic","Nothing on the Oni page gives him a water ability, and the underwater feat is Akuma's from a different game.","https://streetfighter.fandom.com/wiki/Oni");
 no("games:Akuma","Oni Akuma","fire","His limbs glow superheated and he emerges unharmed from lava in his ending, which shows heat resistance and not a fire attack.","https://streetfighter.fandom.com/wiki/Oni");
-unverified("games:Cammy","Killer Bee","tech","Delta Red gear and Cannon Spike weapons are documented for Cammy, but the page does not say Killer Bee carries them.","https://streetfighter.fandom.com/wiki/Cammy");
 
 // Owner ruling 2026-12-03: the armor does not change Link's age category.
 (records["games:Link|Ancient Hero's Aspect Link"]??={}).kids={
@@ -4296,6 +4291,40 @@ no("pokemon:Mewtwo", "Mega Mewtwo Y", "women", "Mega Mewtwo Y has no gender in t
 no("pokemon:Mewtwo", "Mega Mewtwo Y", "red", "Mega Mewtwo Y is mainly purple in the games and the anime; red is not the main color of its body.", "https://pokemondb.net/pokedex/mewtwo");
 no("pokemon:Mewtwo", "Mega Mewtwo Y", "kids", "Mega Mewtwo Y is a Pokémon species met at every age, not a child, teenager or student hero.", "https://pokemondb.net/pokedex/mewtwo");
 no("pokemon:Mewtwo", "Mega Mewtwo Y", "mortal", "Mega Mewtwo Y is a Pokémon created by gene splicing, with psychic power far beyond an ordinary human, so No Powers does not apply.", "https://pokemondb.net/pokedex/mewtwo");
+// Hourly campaign check, questions the first batches left open (2026-12-24).
+yes("games:Shang Tsung","Crowned Shang Tsung","tech","The crowned sorcerer is the same maker of Mileena, serums and the Forge, and taking the Crown leaves that inventing knowledge intact.","https://mortalkombat.fandom.com/wiki/Shang_Tsung");
+yes("games:Shang Tsung","Crowned Shang Tsung","stealth","The Titan he became through the Crown took the shape of Damashi and infiltrated his counterpart's timeline without being recognized.","https://mortalkombat.fandom.com/wiki/Shang_Tsung");
+no("games:Motaro","Minotaur Motaro","magic","The Shokan curse changed his body from outside; what he does himself is a tail energy blast and a teleport in green smoke, not spellcasting.","https://mortalkombat.fandom.com/wiki/Minotaur");
+no("games:Motaro","Minotaur Motaro","fire","In Armageddon his tail fires an energy blast from Mount Stance, and that blast is energy rather than flame.","https://tanatrandomarchives.blogspot.com/2007/11/mk-info-motaro.html");
+yes("games:Kitana","Kitana Kahn","magic","The fusion joins two sorcerous fighters of the same game, Kitana with her fan-driven wind magic and General Shao with his dark-magic axe, so magic carries over from both.","https://mortalkombat.fandom.com/wiki/Kitana");
+no("games:Kitana","Kitana Kahn","psychic","Neither parent is a psychic: Kitana's wind traps are wind magic and General Shao's returning axe is dark magic, so the fusion inherits no mind power.","https://mortalkombat.fandom.com/wiki/Kitana");
+no("games:Kitana","Kitana Kahn","fire","Kitana fights with wind and steel and General Shao with an axe and dark energy, so neither parent brings the fusion a flame attack.","https://mortalkombat.fandom.com/wiki/Kitana");
+no("games:Kitana","Kitana Kahn","giants","The fusion is Kitana's body, 5 ft 9 in, wearing Shao's helmet, and even the Shao parent stands about 7.5 ft, short of the eight foot line.","https://mortalkombat.fandom.com/wiki/Kitana");
+no("games:Shao Kahn","General Shao","fire","Smoldering Wrath only empowers the axe while it is planted in the ground and resets its stance timer; despite the name it throws no flame.","https://mortalkombat.fandom.com/wiki/Shao_Kahn");
+no("games:Shao Kahn","General Shao","giants","General Shao keeps the emperor's build, estimated at about 7.5 ft, which is below the roughly eight foot Giant Problems line.","https://mortalkombat.fandom.com/wiki/Shao_Kahn");
+no("games:Akuma","Shin Akuma","flight","His Ashura Senku is the same teleporting slide along the ground as the base character's, not a glide through the air.","https://streetfighter.fandom.com/wiki/Ashura_Senku");
+no("games:Akuma","Shin Akuma","magic","Shin Akuma is Akuma using the full Satsui no Hado, which is killing-intent ki and not sorcery.","https://streetfighter.fandom.com/wiki/Shin_Akuma");
+no("games:Akuma","Shin Akuma","psychic","The form raises his ki and speed, and its techniques are fists, Hadoken and the Raging Demon, none of them mental.","https://streetfighter.fandom.com/wiki/Shin_Akuma");
+yes("games:Akuma","Shin Akuma","aquatic","Shin Akuma is Akuma no longer holding back, so the body that trained deep underwater under crushing pressure in 3rd Strike is the same one.","https://streetfighter.fandom.com/wiki/Shin_Akuma");
+yes("games:Akuma","Shin Akuma","fire","As the Tekken 7 boss, Shin Akuma fires three flaming Shakunetsu Hadoken at once.","https://streetfighter.fandom.com/wiki/Shin_Akuma");
+no("games:Akuma","Shin Akuma","stealth","The form is an open display of full power, and its page describes auras and stronger attacks rather than hiding or infiltration.","https://streetfighter.fandom.com/wiki/Shin_Akuma");
+no("games:Akuma","Shin Akuma","healing","His refilling health in the Tekken 7 story chapters is a boss-fight rule, and the story gives him no healing technique.","https://streetfighter.fandom.com/wiki/Shin_Akuma");
+no("games:Akuma","Shin Akuma","red","His gi is purple, dark gray or dark cyan depending on the game, with red only in the hair, gloves and aura of some versions.","https://streetfighter.fandom.com/wiki/Shin_Akuma");
+yes("games:Akuma","Oni Akuma","flight","The boss version of Oni floats on his ki, and in his ending he flies up out of a volcano.","https://streetfighter.fandom.com/wiki/Oni");
+no("games:Akuma","Oni Akuma","magic","Oni is the Satsui no Hado taken to its limit, still killing-intent ki, and his moves are punches, Hadoken and stomps rather than spells.","https://streetfighter.fandom.com/wiki/Oni");
+no("games:Akuma","Oni Akuma","giants","Oni is noticeably larger than Akuma, who is an ordinary-sized man, which describes a bulkier fighter and not one near eight feet.","https://streetfighter.fandom.com/wiki/Oni");
+no("games:Cammy","Killer Bee","psychic","The Psycho Power in Killer Bee is Bison's hold over her, and her own attacks are kicks, throws and assassin training.","https://streetfighter.fandom.com/wiki/Cammy");
+no("games:Cammy","Killer Bee","fire","The purple flames belong to Cammy's effects in the Marvel crossover games, and Killer Bee's listed attacks are physical strikes.","https://streetfighter.fandom.com/wiki/Cammy");
+no("games:Cammy","Killer Bee","tech","Killer Bee fights bare-handed in a leotard and gauntlets; the Delta Red gear and Cannon Spike guns belong to later Cammy.","https://streetfighter.fandom.com/wiki/Cammy");
+no("games:Cammy","Killer Bee","kids","Killer Bee is a trained assassin created in Bison's service, and her story presents her as a grown fighter rather than a child or a teenager.","https://streetfighter.fandom.com/wiki/Cammy");
+no("games:Sakura Kasugano","Dark Sakura","flight","Her Ashura Senku teleports her to either side along the ground, and her other moves are jumps and spinning kicks.","https://rq87.flyingomelette.com/RQ/Marvel/MSHSF/dsak.html");
+no("games:Sakura Kasugano","Dark Sakura","magic","Her borrowed technique runs on the Satsui no Hado, killing-intent ki that is ruled not magic for Ryu and Akuma as well.","https://en.wikipedia.org/wiki/Sakura_Kasugano");
+yes("games:Sakura Kasugano","Dark Sakura","kids","Dark Sakura is an alternate of the Alpha-era Sakura, the 16-year-old schoolgirl, from a crossover game released in the same years.","https://en.wikipedia.org/wiki/Sakura_Kasugano");
+no("games:Ken Masters","Violent Ken","psychic","Bison's Psycho Power controls Ken in this form; Ken is the one being controlled and his own attacks stay fists, kicks and fire.","https://streetfighter.fandom.com/wiki/Ken_Masters");
+no("games:Ken Masters","Violent Ken","healing","The form adds speed, a teleport dash and a stronger super, and the Animated Movie recovery is ordinary healing through his training.","https://streetfighter.fandom.com/wiki/Ken_Masters");
+yes("games:Ken Masters","Violent Ken","red","Violent Ken keeps the usual red gi in SNK vs. Capcom: SVC Chaos, the form's first playable appearance.","https://streetfighter.fandom.com/wiki/Ken_Masters");
+no("games:Akuma","Shin Akuma","electric","The lightning super Kongou Kokuretsuzan belongs to ordinary Akuma in 3rd Strike and the Capcom vs. SNK games, while Shin Akuma's own page gives him fire and ki attacks.","https://streetfighter.fandom.com/wiki/Shin_Akuma");
+unverified("games:Motaro","Minotaur Motaro","giants","The curse reshapes his body into a bipedal minotaur, but no source gives the new height.","https://mortalkombat.fandom.com/wiki/Minotaur");
 const frozen=Object.freeze(records);
 if(typeof module!=='undefined'&&module.exports)module.exports=frozen;
 if(root)root.DA_VARIANT_FORM_RESEARCH=frozen;

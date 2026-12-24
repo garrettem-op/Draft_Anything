@@ -52,7 +52,7 @@
    dc:"Starfire",
    mcu:"Miles Morales|Groot|Kitty Pryde",
    muppets:"Elmo|Abby Cadabby|Zoe|Baby Bear|Robin the Frog|Curly Bear|Ji-Young|Little Bird|Big Bird|Grover|Mr. Snuffleupagus|Prairie Dawn|Roosevelt Franklin|Rosita|Telly Monster|Bean Bunny|Cotterpin Doozer",
-   games:"Atreus|Ellie|Ness|Ash Ketchum|Link|Amy Rose|Chrono|Kirby|Knuckles|Mega Man|Sonic the Hedgehog|Sora|Spyro|Tails",
+   games:"Atreus|Ellie|Ness|Ash Ketchum|Link|Amy Rose|Chrono|Kirby|Knuckles|Mega Man|Sonic the Hedgehog|Sora|Spyro|Tails|Sakura Kasugano",
    toons:"Dash|Violet|Bluey|Bart Simpson|Lisa Simpson|Morty|Blossom|Bubbles|Buttercup|Aang|Katara|Toph Beifong|Sokka|Zuko|Lilo|Charlie Brown|Lucy van Pelt|Peppermint Patty|Peter Pan|Dexter|Flame Princess|Donatello|Fred Jones|Leonardo|Michelangelo|Moana|Mulan|Raphael|Shaggy|Simba|Snow White|Velma",
    starwars:"Grogu|Omega|Ezra Bridger|Wicket"
  },
@@ -61,7 +61,7 @@
    lotr:"Tar-Aldarion|Tar-Míriel|Tar-Palantir|Tuor|Azog|Bolg|Gorbag|Shagrat|Uglúk",
    mcu:"Ant-Man|Ayo|Bullseye|Doc Ock|Erik Selvig|Hank Pym|Iron Man|Ironheart|Kang the Conqueror|Mole Man|Mysterio|Obadiah Stane|Okoye|The Wasp|Valentina Allegra de Fontaine|Vulture|War Machine|Whiplash",
    dc:"Black Manta|Booster Gold|The Atom (Ray Palmer)",
-   games:"Nathan Drake|Sully|Joel Miller|Ellie|Lara Croft|Sam Fisher|Ezio Auditore|Altaïr|Leon S. Kennedy|Jill Valentine|Aloy|Chell|Alyx Vance|Zangief|Ash Ketchum|Big Boss|Dr. Eggman|Dr. Light|Dr. Neo Cortex|Dr. Wily|Duke Nukem|Falco Lombardi|Fox McCloud|Garrus Vakarian|Gordon Freeman|Isabelle|Jim Raynor|Jinx|Marcus Fenix|Marth|Professor Oak|Reinhardt|Solid Snake|Tifa Lockhart|Tom Nook",
+   games:"Nathan Drake|Sully|Joel Miller|Ellie|Lara Croft|Sam Fisher|Ezio Auditore|Altaïr|Leon S. Kennedy|Jill Valentine|Aloy|Chell|Alyx Vance|Zangief|Ash Ketchum|Big Boss|Dr. Eggman|Dr. Light|Dr. Neo Cortex|Dr. Wily|Duke Nukem|Falco Lombardi|Fox McCloud|Garrus Vakarian|Gordon Freeman|Isabelle|Jim Raynor|Jinx|Marcus Fenix|Marth|Professor Oak|Reinhardt|Solid Snake|Tifa Lockhart|Tom Nook|Sonya Blade",
    toons:"Mulan|Moana|Phil|Tarzan|Shaggy|Velma|Fred Jones|Hank Hill|Bob Belcher|Sokka|Marge Simpson|Lisa Simpson|Bart Simpson|Charlie Brown|Peppermint Patty|Anna|Lilo|Aladdin|Jasmine|Belle|Gaston|Frollo|Phoebus|Cinderella|Snow White|Captain Hook|Bandit|Barney Rubble|Bluey|Elmer Fudd|Foghorn Leghorn|Fred Flintstone|Homer Simpson|Johnny Bravo|Lucy van Pelt|Master Shifu|Morty|Professor Utonium|Puss in Boots|Sandy Cheeks|Tigress|Yosemite Sam",
    starwars:"Han Solo|Lando Calrissian|Wedge Antilles|Nien Nunb|Admiral Ackbar|Mon Mothma|Bail Organa|Padmé Amidala|Jyn Erso|Cassian Andor|Saw Gerrera|Baze Malbus|Hera Syndulla|Sabine Wren|Poe Dameron|Finn|Rose Tico|Admiral Holdo|Grand Moff Tarkin|Grand Admiral Thrawn|Director Krennic|Moff Gideon|Stormtrooper|Death Trooper|Captain Phasma|General Hux|Boba Fett|Jango Fett|The Mandalorian|Bo-Katan Kryze|Cad Bane|Fennec Shand|Aurra Sing|Greedo|Cara Dune|Cobb Vanth|Greef Karga|Kuiil|Migs Mayfeld|Captain Rex|Commander Cody|Qi'ra|Tobias Beckett|Enfys Nest|Dryden Vos|Omega|Wicket|Jar Jar Binks"
  },
@@ -98,6 +98,8 @@
  ]));
 
  const sourceNotes=Object.freeze({
+   "mortal:games:Sonya Blade":{reason:"She is a human Special Forces officer whose fighting comes from training and carried equipment, including the wrist devices that make her Energy Rings.",url:"https://mortalkombat.fandom.com/wiki/Sonya_Blade"},
+   "kids:games:Sakura Kasugano":{reason:"She is a 16-year-old Japanese schoolgirl in the Street Fighter Alpha games, and the sailor uniform from those games is her signature look.",url:"https://strategywiki.org/wiki/Street_Fighter_Alpha/Sakura"},
    "mortal:muppets:Baby Bear":{reason:"Baby Bear is an animal who lives, talks and works like any person and has no power of any kind.",url:"https://muppet.fandom.com/wiki/Baby_Bear"},
    "mortal:muppets:Bert":{reason:"Bert is an ordinary person of the Muppet world who gets by on talent and nerve, with no special power.",url:"https://muppet.fandom.com/wiki/Bert"},
    "kids:muppets:Big Bird":{reason:"He is written as a six-year-old who is still learning how the world works.",url:"https://www.distractify.com/p/how-old-are-the-characters-on-sesame-street"},

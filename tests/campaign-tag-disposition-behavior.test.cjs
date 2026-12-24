@@ -49,9 +49,9 @@ const EXPECTED_BASE=[
   ['games:Cammy','tech',true],['games:Cammy','stealth',true],['games:Cammy','women',true],['games:Cammy','flight',false],
   ['games:Zangief','red',true],['games:Zangief','mortal',true],['games:Zangief','giants',false],
   ['games:Dhalsim','flight',true],['games:Dhalsim','fire',true],['games:Dhalsim','aquatic',false],
-  ['games:Blanka','electric',true],['games:Sakura Kasugano','women',true],['games:Sakura Kasugano','kids',false],
+  ['games:Blanka','electric',true],['games:Sakura Kasugano','women',true],['games:Sakura Kasugano','kids',true],
   ['mcu:Arishem the Judge','red',true],['mcu:Arishem the Judge','giants',true],['mcu:Arishem the Judge','psychic',true],
-  ['mcu:Arishem the Judge','flight',false],
+  ['mcu:Arishem the Judge','flight',true],
   ['mcu:Tiamut the Dreaming Celestial','red',false],['mcu:Tiamut the Dreaming Celestial','healing',true],
   ['starwars:Darth Plagueis','psychic',true],['starwars:Darth Plagueis','fire',false],
   // Anime pool (2026-12-14): Instant Transmission, Reverse Cursed Technique, Ichigo's age, Kamui, Saitama's leaps.
@@ -85,9 +85,9 @@ const EXPECTED_FORM=[
   ['anime:Tobi (Obito Uchiha)','Ten-Tails Jinchūriki Obito','flight',true],['anime:Tobi (Obito Uchiha)','Ten-Tails Jinchūriki Obito','teleport',false],
   ['games:Shao Kahn','General Shao','red',true],['games:Shao Kahn','General Shao','magic',true],
   ['games:Shao Kahn','General Shao','teleport',false],['games:Shao Kahn','General Shao','healing',false],
-  ['games:Ken Masters','Violent Ken','fire',true],['games:Ken Masters','Violent Ken','red',false],
+  ['games:Ken Masters','Violent Ken','fire',true],['games:Ken Masters','Violent Ken','red',true],
   ['games:Akuma','Oni Akuma','electric',true],['games:Akuma','Oni Akuma','fire',false],['games:Akuma','Oni Akuma','aquatic',false],
-  ['games:Akuma','Shin Akuma','teleport',true],['games:Akuma','Shin Akuma','fire',false],
+  ['games:Akuma','Shin Akuma','teleport',true],['games:Akuma','Shin Akuma','fire',true],
   ['games:Kitana','Kitana Kahn','red',true],['games:Kitana','Kitana Kahn','flight',false],
   ['games:Cammy','Killer Bee','stealth',true],['games:Cammy','Killer Bee','tech',false],
 ];
@@ -110,7 +110,7 @@ test('hand-written form rulings match the evaluator after a Variant Surge, and a
 });
 
 test('the reviewed explanation is what players see for a refused or open tag',()=>{
-  const open=base(get('games:Akuma'),'flight');
+  const open=base(get('games:Goro'),'red');
   assert.equal(open.allowed,false);
   assert.match(open.reason,/Open research question:/);
   const no=base(get('games:Cammy'),'flight');

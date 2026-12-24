@@ -163,7 +163,8 @@ test('Star Wars source-linked #82 batch documents individual visual, age and syn
  // 5960 -> 4280 on 2026-12-24: hourly campaign check, Middle-earth.
  // 4280 -> 1698 on 2026-12-24: hourly campaign check, Pokémon.
  // 1698 -> 219 on 2026-12-24: hourly campaign check, Muppets.
- assert.equal(load().summary.needsReview,219);
+ // 219 -> 83 on 2026-12-24: hourly campaign check, questions the first batches left open.
+ assert.equal(load().summary.needsReview,83);
 });
 
 test('issue #646: Supergirl teenage classification is source-linked',()=>{

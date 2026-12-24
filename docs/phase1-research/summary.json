@@ -24,23 +24,23 @@
     "base": 1456,
     "forms": 327,
     "cells": 28528,
-    "yes": 4782,
-    "no": 23527,
-    "needsReview": 219,
-    "existingSourceYes": 2229,
+    "yes": 4842,
+    "no": 23603,
+    "needsReview": 83,
+    "existingSourceYes": 2279,
     "existingCarryoverYes": 255,
-    "existingTraitYes": 934,
-    "individualFormYes": 1160,
-    "individualFormNo": 3033,
+    "existingTraitYes": 936,
+    "individualFormYes": 1168,
+    "individualFormNo": 3057,
     "explicitDisputeNo": 29,
     "formIdentityYes": 33,
     "formIdentityNo": 174,
     "classReviewNBA": 2010,
-    "positiveEvidenceDerivedNo": 412,
-    "formHolds": 6,
-    "ledgerYes": 4773,
-    "ledgerNo": 23522,
-    "ledgerUnresolved": 153,
+    "positiveEvidenceDerivedNo": 413,
+    "formHolds": 2,
+    "ledgerYes": 4833,
+    "ledgerNo": 23598,
+    "ledgerUnresolved": 17,
     "individualTraitYes": 6,
     "individualTraitNo": 936,
     "byPool": {
@@ -54,9 +54,9 @@
       "mcu": {
         "characters": 184,
         "forms": 101,
-        "yes": 1132,
-        "no": 3320,
-        "needsReview": 108
+        "yes": 1165,
+        "no": 3323,
+        "needsReview": 72
       },
       "toons": {
         "characters": 152,
@@ -75,9 +75,9 @@
       "games": {
         "characters": 137,
         "forms": 71,
-        "yes": 719,
-        "no": 2540,
-        "needsReview": 69
+        "yes": 738,
+        "no": 2584,
+        "needsReview": 6
       },
       "pokemon": {
         "characters": 151,
@@ -89,9 +89,9 @@
       "starwars": {
         "characters": 108,
         "forms": 8,
-        "yes": 271,
-        "no": 1543,
-        "needsReview": 42
+        "yes": 279,
+        "no": 1572,
+        "needsReview": 5
       },
       "dc": {
         "characters": 105,
