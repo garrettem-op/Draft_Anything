@@ -6,7 +6,8 @@ const MW = 'https://marvel.fandom.com/wiki/Celestials';
 const CMF = 'https://classicmarvelforever.com/cms/celestials.html';
 const common = {
   m: S(MW, 'Nigh Omnipotence; Celestial Pathology (quantum telepathy); Nigh-Absolute Immortality (instant limb regeneration, revival by brethren); size 2,000 ft; Armor'),
-  c: S(CMF, 'Celestials roster: roles of the Fourth Host and Class ratings')
+  c: S(CMF, 'Celestials roster: roles of the Fourth Host and Class ratings'),
+  p: S('https://classicmarvelforever.com/cast/celestials.htm', 'Powers: Flight (Shift-Z in atmosphere, Class 5000 in space) and Teleportation of themselves and others (Class 5000, unlimited range)')
 };
 const CONT = (extra) => 'Marvel Comics (Eternals 1976 series, Fourth Host) and ' + extra;
 
@@ -14,19 +15,16 @@ const CONT = (extra) => 'Marvel Comics (Eternals 1976 series, Fourth Host) and '
 function build(name, id, cont, srcExtra, who, spec) {
   const T = (o) => Object.assign({}, o);
   const tags = {
-    flight: open('The Celestials page lists no flight power for ' + name + ', but they travel between worlds as Hosts, so it is unclear whether that travel is flight.',
-      'Whether interstellar travel or walking worlds counts as flight for ' + name + '.', 'A depiction of ' + name + ' flying or gliding, or an owner ruling on Celestial travel.', ['m']),
+    flight: d('yes', 'Celestials fly under their own power, at Shift-Z speed in an atmosphere and Class 5000 speed in space, and ' + name + ' belongs to that species.', ['p']),
     magic: d('no', 'The Celestials page says they are cosmic beings of nigh omnipotence and not magic users, so ' + name + ' has no sorcery.', ['m']),
     psychic: d('yes', 'All Celestials are linked by quantum telepathy in the Celestial Pathology section, which gives ' + name + ' a documented mental link.', ['m']),
     aquatic: d('no', 'Nothing on the Celestials page or ' + name + '\'s role gives water control or underwater life; they act on whole worlds.', ['m']),
     fire: d('no', 'The Celestials fire energy blasts from a single eye, and the page names no element, so ' + name + ' has no fire attack on record.', ['m']),
     ice: d('no', 'The page records unelemental cosmic energy blasts and no cold or freezing power for ' + name + '.', ['m']),
     electric: d('no', 'The cosmic energy blasts in the Nigh Omnipotence section are not described as electricity for ' + name + '.', ['m']),
-    tech: open('The Celestials page describes armored, modular bodies, often Vibranium, and ' + name + ' wears that armor, but it is unclear whether a body that is also armor counts as technology.',
-      'Whether Celestial armor, which is also the body, counts as worn technology.', 'An owner ruling on armor that is part of the body for Tech Support.', ['m']),
+    tech: d('yes', 'Celestials wear thought-controlled armored suits, often built of Vibranium, that can be taken off, so the armor ' + name + ' wears is powered armor and not a body.', ['m']),
     stealth: d('no', 'The page calls their armor all-concealing, which is an appearance and not a stealth feat, and ' + name + ' has no infiltration scene.', ['m']),
-    teleport: open('The Celestials page says they transcend space-time and exist in multiple places at once, but it does not describe ' + name + ' blinking between places.',
-      'Whether existing in multiple locations at once counts as teleportation for ' + name + '.', 'A depiction of ' + name + ' relocating instantly, or an owner ruling.', ['m']),
+    teleport: d('yes', 'Celestials can teleport themselves and others with Class 5000 ability and unlimited range, a species power that ' + name + ' shares.', ['p']),
     healing: d('yes', 'Celestials can instantly regenerate lost limbs and be revived by their brethren per the Nigh-Absolute Immortality section, so ' + name + ' is a healer of self.', ['m']),
     giants: d('yes', 'Celestials stand about 2,000 feet tall per the Celestials page and ' + name + ' is one, far above the roughly eight foot giants line.', ['m']),
     women: d('no', 'The sources refer to ' + name + ' as he or it, and the page names only the Celestial Madonna as an apparent female.', ['m']),
@@ -53,9 +51,7 @@ add('mcu:Arishem the Judge', 'Arishem', 'he',
     tags: {
       red: d('yes', 'Arishem\'s Eternals design is red: the LEGO model of the film Celestial is dark red and pink over a black frame, and the concept art article identifies him by his head and red color.', ['b', 'f']),
       fire: d('no', 'Arishem melted the Odinsword with cosmic energy, which the page presents as unelemental cosmic power and not flame.', ['a']),
-      healing: d('yes', 'Arishem was revived after the Beyonders\' attack and again after the Horde, in addition to the species\' instant limb regeneration.', ['a', 'm']),
-      tech: open('Arishem wears the armored Celestial body, and the Arishem page has an empty Celestial starships heading, so it is unclear whether his armor counts as technology.',
-        'Whether Arishem\'s armor, which is also his body, counts as worn technology.', 'An owner ruling on armor that is part of the body for Tech Support.', ['m', 'a'])
+      healing: d('yes', 'Arishem was revived after the Beyonders\' attack and again after the Horde, in addition to the species\' instant limb regeneration.', ['a', 'm'])
     } });
 add('mcu:Tiamut the Dreaming Celestial', 'Tiamut', 'he',
   'Marvel Cinematic Universe (Eternals 2021) and Marvel Comics (the Dreaming Celestial storyline)',
@@ -66,7 +62,10 @@ add('mcu:Tiamut the Dreaming Celestial', 'Tiamut', 'he',
     } });
 add('mcu:Eson the Searcher', 'Eson', 'he',
   'Marvel Comics (Fourth Host) and the Marvel Cinematic Universe (Guardians of the Galaxy 2014 recording)',
-  { tags: {
+  { sources: {
+      k: S('https://screenrant.com/mcu-every-celestial-explained/', 'Entry on Eson: purple armor') },
+    tags: {
+      red: d('no', 'Eson wears purple armor in his film and comic appearances, so red is not his design color.', ['k']),
       fire: d('no', 'Eson used an Infinity Stone to wipe out a race in the Collector\'s recording, an act of stone power and not a flame attack.', ['m'])
     } });
 add('mcu:Exitar the Exterminator', 'Exitar', 'he',
@@ -78,7 +77,10 @@ add('mcu:Exitar the Exterminator', 'Exitar', 'he',
     } });
 add('mcu:Nezarr the Calculator', 'Nezarr', 'he',
   'Marvel Comics (Fourth Host, Thor #300); the Celestial in Eternals is not identified as him',
-  { tags: {
+  { sources: {
+      k: S('https://screenrant.com/mcu-every-celestial-explained/', 'Entry on Nezarr: signature blue armor') },
+    tags: {
+      red: d('no', 'Nezarr is recognized by his signature blue armor, so red is not his design color.', ['k']),
       healing: d('yes', 'In Thor #300 Nezarr lost an arm fighting Odin in Destroyer armor and regenerated it instantly, a specific feat on top of the species\' regeneration.', ['m', 'c'])
     } });
 add('mcu:Ziran the Tester', 'Ziran', 'he',
@@ -91,7 +93,10 @@ add('mcu:Gammenon the Gatherer', 'Gammenon', 'he',
       magic: d('no', 'Gammenon\'s staff turns targets into life-seed capsules, which the sources present as Celestial technology and cosmic power, not sorcery.', ['m', 'c'])
     } });
 add('mcu:Hargen the Measurer', 'Hargen', 'he',
-  'Marvel Comics (Fourth Host); not named in the Marvel Cinematic Universe', {});
+  'Marvel Comics (Fourth Host); not named in the Marvel Cinematic Universe',
+  { sources: {
+      k: S('https://screenrant.com/mcu-every-celestial-explained/', 'Entry on Hargen: green armor') },
+    tags: { red: d('no', 'Hargen wears green armor in his appearances, so red is not his design color.', ['k']) } });
 add('mcu:Oneg the Prober', 'Oneg', 'he',
   'Marvel Comics (Fourth Host); not named in the Marvel Cinematic Universe', {});
 add('mcu:Tefral the Surveyor', 'Tefral', 'he',

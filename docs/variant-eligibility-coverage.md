@@ -14,7 +14,7 @@ and need no record.
 | --- | ---: |
 | Catalog forms | 327 |
 | Forms with at least one reviewed decision | 327 |
-| Reviewed form decisions | 4073 |
+| Reviewed form decisions | 4105 |
 | Forms with no reviewed decision (follow-up) | 0 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -106,8 +106,8 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | dc:Wonder Woman → Flashpoint Wonder Woman | red, flight, magic, psychic, electric, stealth, healing | aquatic, fire, ice, tech, teleport, giants, kids, mortal |
 | dc:Wonder Woman → Golden Eagle Armor Wonder Woman | flight, magic, psychic, electric, stealth, healing | red, aquatic, fire, ice, tech, teleport, giants, kids, mortal |
 | dc:Wonder Woman → Witching Hour Wonder Woman | red, magic, flight, psychic, electric, stealth, teleport, healing | aquatic, fire, ice, tech, giants, kids, mortal |
-| games:Akuma → Oni Akuma | electric | teleport, aquatic, fire |
-| games:Akuma → Shin Akuma | teleport | — |
+| games:Akuma → Oni Akuma | electric, flight | teleport, aquatic, fire, magic, giants |
+| games:Akuma → Shin Akuma | teleport, aquatic, fire | flight, magic, psychic, stealth, healing, red, electric |
 | games:Arthas Menethil → Death Knight Arthas | magic, ice, healing | red, kids, mortal |
 | games:Arthas Menethil → The Lich King | magic, ice, healing | red, kids, mortal |
 | games:Bayonetta → Demon Masquerade Bayonetta | flight, magic | red, kids, mortal |
@@ -115,7 +115,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | games:Bowser → Dry Bowser | fire | flight, magic, electric, teleport, giants, red, kids, mortal |
 | games:Bowser → Fury Bowser | fire, giants | flight, magic, electric, teleport, red, kids, mortal |
 | games:Bowser → Giga Bowser | giants, flight, magic, fire, electric, teleport | red, kids, mortal |
-| games:Cammy → Killer Bee | — | flight |
+| games:Cammy → Killer Bee | — | flight, psychic, fire, tech, kids |
 | games:Charizard → Gigantamax Charizard | giants, flight, fire | red, kids, mortal |
 | games:Charizard → Mega Charizard X | fire, flight | red, kids, mortal |
 | games:Charizard → Mega Charizard Y | fire, flight | red, kids, mortal |
@@ -127,11 +127,11 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | games:Jax → Revenant Jax | tech | — |
 | games:Jin Kazama → Angel Jin | flight | red, kids, mortal |
 | games:Jin Kazama → Devil Jin | flight | red, kids, mortal |
-| games:Ken Masters → Violent Ken | teleport | — |
+| games:Ken Masters → Violent Ken | teleport, red | psychic, healing |
 | games:Kirby → Hypernova Kirby | flight, aquatic, fire, ice, electric, kids | magic, psychic, tech, stealth, teleport, healing, giants, red, mortal |
 | games:Kirby → Star Rod Kirby | flight, magic, aquatic, fire, ice, electric, kids | tech, psychic, stealth, teleport, healing, giants, red, mortal |
 | games:Kirby → Ultra Sword Kirby | flight, aquatic, fire, ice, electric, kids | giants, magic, psychic, tech, stealth, teleport, healing, red, mortal |
-| games:Kitana → Kitana Kahn | red | mortal, flight, teleport |
+| games:Kitana → Kitana Kahn | red, magic | mortal, flight, teleport, psychic, fire, giants |
 | games:Kitana → Revenant Kitana | — | mortal |
 | games:Knuckles → Hyper Knuckles | flight, aquatic, red, kids | magic, psychic, fire, ice, electric, tech, stealth, teleport, healing, giants, mortal |
 | games:Link → Ancient Hero's Aspect Link | kids, flight, magic, aquatic, fire, ice, electric, tech, teleport | psychic, stealth, healing, giants, red, mortal |
@@ -151,13 +151,13 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | games:Mewtwo → Armored Mewtwo | tech, flight, psychic, fire, ice, electric, teleport, healing | magic, aquatic, stealth, giants, red, kids, mortal |
 | games:Mewtwo → Mega Mewtwo X | psychic, flight, fire, ice, electric, teleport, healing | magic, aquatic, tech, stealth, giants, red, kids, mortal |
 | games:Mewtwo → Mega Mewtwo Y | psychic, flight, fire, ice, electric, teleport, healing | magic, aquatic, tech, stealth, giants, red, kids, mortal |
-| games:Motaro → Minotaur Motaro | — | mortal |
+| games:Motaro → Minotaur Motaro | — | mortal, magic, fire |
 | games:Princess Peach → Elephant Peach | flight, healing | giants, magic, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, red, kids, mortal |
 | games:Princess Peach → Radiant Peach | flight, magic, healing | kids, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, giants, red, mortal |
 | games:Princess Peach → Swordfighter Peach | flight, healing | kids, magic, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, giants, red, mortal |
 | games:Ryu → Evil Ryu | teleport, fire | flight, magic, psychic, aquatic, ice, electric, tech, stealth, healing, giants, red, kids, mortal |
 | games:Ryu → Power of Nothingness Ryu | fire, electric, teleport | psychic, flight, magic, aquatic, ice, tech, stealth, healing, giants, red, kids, mortal |
-| games:Sakura Kasugano → Dark Sakura | teleport | — |
+| games:Sakura Kasugano → Dark Sakura | teleport, kids | flight, magic |
 | games:Samus Aran → Gravity Suit Samus | aquatic, flight, fire, ice, electric, tech | magic, psychic, stealth, teleport, healing, giants, red, kids, mortal |
 | games:Samus Aran → Metroid Suit Samus | tech, flight, ice, electric | magic, psychic, aquatic, fire, stealth, teleport, healing, giants, red, kids, mortal |
 | games:Samus Aran → Phazon Suit Samus | tech, flight, fire, ice, electric | magic, psychic, aquatic, stealth, teleport, healing, giants, red, kids, mortal |
@@ -165,8 +165,8 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | games:Sephiroth → Safer Sephiroth | flight, magic, teleport | psychic, aquatic, fire, ice, electric, tech, stealth, healing, giants, red, kids, mortal |
 | games:Shadow the Hedgehog → Doom Wings Shadow | flight, teleport, healing | magic, psychic, aquatic, fire, ice, electric, tech, stealth, giants, red, kids, mortal |
 | games:Shadow the Hedgehog → Super Shadow | flight, teleport, healing | magic, psychic, aquatic, fire, ice, electric, tech, stealth, giants, red, kids, mortal |
-| games:Shang Tsung → Crowned Shang Tsung | magic | — |
-| games:Shao Kahn → General Shao | red | mortal, teleport, healing |
+| games:Shang Tsung → Crowned Shang Tsung | magic, tech, stealth | — |
+| games:Shao Kahn → General Shao | red | mortal, teleport, healing, fire, giants |
 | games:Sonic the Hedgehog → Darkspine Sonic | flight, fire, teleport, kids | magic, psychic, aquatic, ice, electric, tech, stealth, healing, giants, red, mortal |
 | games:Sonic the Hedgehog → Excalibur Sonic | flight, magic, teleport, kids | red, psychic, aquatic, fire, ice, electric, tech, stealth, healing, giants, mortal |
 | games:Sonic the Hedgehog → Hyper Sonic | flight, teleport, kids | magic, psychic, aquatic, fire, ice, electric, tech, stealth, healing, giants, red, mortal |

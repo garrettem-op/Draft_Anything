@@ -926,11 +926,11 @@
   "totals": {
     "characters": 1456,
     "forms": 327,
-    "abilityGranted": 2484,
-    "abilityMissing": 14988,
-    "traitGranted": 1074,
+    "abilityGranted": 2534,
+    "abilityMissing": 14938,
+    "traitGranted": 1076,
     "traitRejected": 168,
-    "traitUnreviewed": 4582,
+    "traitUnreviewed": 4580,
     "formTagsPending": 5232
   },
   "byPool": {
@@ -11176,20 +11176,20 @@
       "Arishem the Judge": {
         "abilities": {
           "granted": [
+            "flight",
             "psychic",
+            "tech",
+            "teleport",
             "healing",
             "giants"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
-            "stealth",
-            "teleport"
+            "stealth"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -11213,20 +11213,20 @@
       "Tiamut the Dreaming Celestial": {
         "abilities": {
           "granted": [
+            "flight",
             "psychic",
+            "tech",
+            "teleport",
             "healing",
             "giants"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
-            "stealth",
-            "teleport"
+            "stealth"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -11248,20 +11248,20 @@
       "Eson the Searcher": {
         "abilities": {
           "granted": [
+            "flight",
             "psychic",
+            "tech",
+            "teleport",
             "healing",
             "giants"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
-            "stealth",
-            "teleport"
+            "stealth"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -11283,20 +11283,20 @@
       "Exitar the Exterminator": {
         "abilities": {
           "granted": [
+            "flight",
             "psychic",
+            "tech",
+            "teleport",
             "healing",
             "giants"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
-            "stealth",
-            "teleport"
+            "stealth"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -11318,20 +11318,20 @@
       "Nezarr the Calculator": {
         "abilities": {
           "granted": [
+            "flight",
             "psychic",
+            "tech",
+            "teleport",
             "healing",
             "giants"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
-            "stealth",
-            "teleport"
+            "stealth"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -11353,20 +11353,20 @@
       "Ziran the Tester": {
         "abilities": {
           "granted": [
+            "flight",
             "psychic",
+            "tech",
+            "teleport",
             "healing",
             "giants"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
-            "stealth",
-            "teleport"
+            "stealth"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -11388,20 +11388,20 @@
       "Jemiah the Analyzer": {
         "abilities": {
           "granted": [
+            "flight",
             "psychic",
+            "tech",
+            "teleport",
             "healing",
             "giants"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
-            "stealth",
-            "teleport"
+            "stealth"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -11423,20 +11423,20 @@
       "Gammenon the Gatherer": {
         "abilities": {
           "granted": [
+            "flight",
             "psychic",
+            "tech",
+            "teleport",
             "healing",
             "giants"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
-            "stealth",
-            "teleport"
+            "stealth"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -11458,20 +11458,20 @@
       "Hargen the Measurer": {
         "abilities": {
           "granted": [
+            "flight",
             "psychic",
+            "tech",
+            "teleport",
             "healing",
             "giants"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
-            "stealth",
-            "teleport"
+            "stealth"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -11493,20 +11493,20 @@
       "Oneg the Prober": {
         "abilities": {
           "granted": [
+            "flight",
             "psychic",
+            "tech",
+            "teleport",
             "healing",
             "giants"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
-            "stealth",
-            "teleport"
+            "stealth"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -11528,20 +11528,20 @@
       "Tefral the Surveyor": {
         "abilities": {
           "granted": [
+            "flight",
             "psychic",
+            "tech",
+            "teleport",
             "healing",
             "giants"
           ],
           "notGranted": [
-            "flight",
             "magic",
             "aquatic",
             "fire",
             "ice",
             "electric",
-            "tech",
-            "stealth",
-            "teleport"
+            "stealth"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -26290,6 +26290,7 @@
           "granted": [
             "aquatic",
             "fire",
+            "electric",
             "teleport"
           ],
           "notGranted": [
@@ -26297,7 +26298,6 @@
             "magic",
             "psychic",
             "ice",
-            "electric",
             "tech",
             "stealth",
             "healing",
@@ -26432,13 +26432,14 @@
       },
       "Sagat": {
         "abilities": {
-          "granted": [],
+          "granted": [
+            "fire"
+          ],
           "notGranted": [
             "flight",
             "magic",
             "psychic",
             "aquatic",
-            "fire",
             "ice",
             "electric",
             "tech",
@@ -26528,7 +26529,9 @@
             "decision": "needs-individual-review"
           },
           "kids": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://strategywiki.org/wiki/Street_Fighter_Alpha/Sakura",
+            "reason": "She is a 16-year-old Japanese schoolgirl in the Street Fighter Alpha games, and the sailor uniform from those games is her signature look."
           },
           "mortal": {
             "decision": "needs-individual-review"
@@ -26645,18 +26648,18 @@
       "Sonya Blade": {
         "abilities": {
           "granted": [
-            "tech"
+            "fire",
+            "electric",
+            "tech",
+            "teleport"
           ],
           "notGranted": [
             "flight",
             "magic",
             "psychic",
             "aquatic",
-            "fire",
             "ice",
-            "electric",
             "stealth",
-            "teleport",
             "healing",
             "giants"
           ],
@@ -26675,7 +26678,9 @@
             "decision": "needs-individual-review"
           },
           "mortal": {
-            "decision": "needs-individual-review"
+            "decision": "yes",
+            "basis": "https://mortalkombat.fandom.com/wiki/Sonya_Blade",
+            "reason": "She is a human Special Forces officer whose fighting comes from training and carried equipment, including the wrist devices that make her Energy Rings."
           }
         }
       },
@@ -26719,6 +26724,8 @@
           "granted": [
             "magic",
             "fire",
+            "tech",
+            "stealth",
             "teleport",
             "healing"
           ],
@@ -26728,8 +26735,6 @@
             "aquatic",
             "ice",
             "electric",
-            "tech",
-            "stealth",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -26791,13 +26796,13 @@
           "granted": [
             "magic",
             "psychic",
+            "fire",
             "teleport",
             "healing"
           ],
           "notGranted": [
             "flight",
             "aquatic",
-            "fire",
             "ice",
             "electric",
             "tech",
@@ -26826,7 +26831,8 @@
       "Motaro": {
         "abilities": {
           "granted": [
-            "teleport"
+            "teleport",
+            "giants"
           ],
           "notGranted": [
             "flight",
@@ -26838,8 +26844,7 @@
             "electric",
             "tech",
             "stealth",
-            "healing",
-            "giants"
+            "healing"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
         },
@@ -35809,6 +35814,7 @@
           "granted": [
             "psychic",
             "electric",
+            "stealth",
             "healing"
           ],
           "notGranted": [
@@ -35818,7 +35824,6 @@
             "fire",
             "ice",
             "tech",
-            "stealth",
             "teleport",
             "giants"
           ],
@@ -35882,7 +35887,8 @@
             "flight",
             "psychic",
             "electric",
-            "stealth"
+            "stealth",
+            "teleport"
           ],
           "notGranted": [
             "magic",
@@ -35890,7 +35896,6 @@
             "fire",
             "ice",
             "tech",
-            "teleport",
             "healing",
             "giants"
           ],
@@ -35916,6 +35921,7 @@
           "granted": [
             "flight",
             "psychic",
+            "electric",
             "healing"
           ],
           "notGranted": [
@@ -35923,7 +35929,6 @@
             "aquatic",
             "fire",
             "ice",
-            "electric",
             "tech",
             "stealth",
             "teleport",
@@ -35951,19 +35956,19 @@
       "Darth Revan": {
         "abilities": {
           "granted": [
+            "psychic",
             "electric",
             "tech",
+            "teleport",
             "healing"
           ],
           "notGranted": [
             "flight",
             "magic",
-            "psychic",
             "aquatic",
             "fire",
             "ice",
             "stealth",
-            "teleport",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -35988,17 +35993,17 @@
           "granted": [
             "magic",
             "psychic",
-            "electric"
+            "fire",
+            "electric",
+            "healing"
           ],
           "notGranted": [
             "flight",
             "aquatic",
-            "fire",
             "ice",
             "tech",
             "stealth",
             "teleport",
-            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"
@@ -36093,6 +36098,7 @@
           "granted": [
             "magic",
             "psychic",
+            "electric",
             "tech"
           ],
           "notGranted": [
@@ -36100,7 +36106,6 @@
             "aquatic",
             "fire",
             "ice",
-            "electric",
             "stealth",
             "teleport",
             "healing",

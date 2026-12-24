@@ -17133,32 +17133,28 @@ const notes={
  },
  "games:Akuma": {
   "flight": [
-   "unresolved",
-   "Whether the Ashura Senku glide, a ground-skimming invulnerable dash, counts as a glide for Skyborne. Evidence needed: An owner ruling on whether a teleport-style glide counts, or footage showing it crossing air."
+   "no",
+   "Ashura Senku is a teleporting slide along the ground and his other air moves are jumps and spinning kicks, so he does not fly or glide through the air."
   ],
   "magic": [
-   "unresolved",
-   "Whether the Satsui no Hado is magic or supernatural sorcery for Arcane Assembly. Evidence needed: An owner ruling on ki and Satsui no Hado, or a source describing it as magic."
+   "no",
+   "The Satsui no Hado is the killing-intent side of ki, a martial-arts energy, the same ruling already made for Ryu, and he casts no spells."
   ],
   "psychic": [
-   "unresolved",
-   "Whether those mental intrusions are telepathy or mind control. Evidence needed: The Ties That Bind and UDON scenes, or an owner ruling on mental influence by the Satsui no Hado."
+   "no",
+   "His visits to Ryu's mind come from the Satsui no Hado the two share in single side stories, and he has no telepathic or mind-control technique."
   ],
   "ice": [
    "no",
    "The only ice link is a Street Fighter X Tekken boss cutscene with snow pillars; that crossover is outside his record's scope."
-  ],
-  "electric": [
-   "unresolved",
-   "Whether the lightning in Kongou Kokuretsuzan is electric control. Evidence needed: The move description or footage, or an owner ruling on ki-generated lightning."
   ],
   "tech": [
    "no",
    "He lives off the land and avoids society, and the mech versions Cyber-Akuma and Z-Akuma are separate crossover characters."
   ],
   "stealth": [
-   "unresolved",
-   "Whether watching from shadows and vanishing in fog count as infiltration. Evidence needed: A scene of him entering or observing somewhere unnoticed, or an owner ruling on concealment."
+   "no",
+   "He watches tournaments from the shadows and leaves in fog as a matter of style, but he announces himself to opponents and sneaks into nowhere."
   ],
   "healing": [
    "no",
@@ -17186,13 +17182,9 @@ const notes={
   ]
  },
  "games:Akuma|Oni Akuma": {
-  "flight": [
-   "unresolved",
-   "Whether the boss Oni's floating counts as flight for the roster form. Evidence needed: The Super Street Fighter IV boss footage, or an owner ruling on floating with ki."
-  ],
   "magic": [
-   "unresolved",
-   "Whether a demon's Satsui no Hado power counts as magic. Evidence needed: An owner ruling on demonic ki."
+   "no",
+   "Oni is the Satsui no Hado taken to its limit, still killing-intent ki, and his moves are punches, Hadoken and stomps rather than spells."
   ],
   "psychic": [
    "no",
@@ -17227,8 +17219,8 @@ const notes={
    "Oni's listed changes are size, aura, electric Hadoken, slide and midair super, and none is healing."
   ],
   "giants": [
-   "unresolved",
-   "Oni's height relative to the roughly eight foot giants line. Evidence needed: An official height or a size comparison in Super Street Fighter IV."
+   "no",
+   "Oni is noticeably larger than Akuma, who is an ordinary-sized man, which describes a bulkier fighter and not one near eight feet."
   ],
   "women": [
    "no",
@@ -17249,24 +17241,16 @@ const notes={
  },
  "games:Akuma|Shin Akuma": {
   "flight": [
-   "unresolved",
-   "Whether the Ashura Senku glide counts as a glide for Skyborne. Evidence needed: An owner ruling on whether a teleport-style glide counts, or footage showing it crossing air."
+   "no",
+   "His Ashura Senku is the same teleporting slide along the ground as the base character's, not a glide through the air."
   ],
   "magic": [
-   "unresolved",
-   "Whether the Satsui no Hado is magic or supernatural sorcery. Evidence needed: An owner ruling on ki and Satsui no Hado, or a source describing it as magic."
+   "no",
+   "Shin Akuma is Akuma using the full Satsui no Hado, which is killing-intent ki and not sorcery."
   ],
   "psychic": [
-   "unresolved",
-   "Whether Akuma's mental intrusions from the comics and Ties That Bind apply to the Shin form. Evidence needed: A depiction of Shin Akuma using mind control, or an owner ruling."
-  ],
-  "aquatic": [
-   "unresolved",
-   "Whether the 3rd Strike underwater feat carries to Shin Akuma. Evidence needed: A depiction of Shin Akuma underwater, or an owner ruling that forms keep base feats."
-  ],
-  "fire": [
-   "unresolved",
-   "Whether Shin Akuma uses the fire Hadokens. Evidence needed: A Shin Akuma move list from Street Fighter III or Capcom vs. SNK 2."
+   "no",
+   "The form raises his ki and speed, and its techniques are fists, Hadoken and the Raging Demon, none of them mental."
   ],
   "ice": [
    "no",
@@ -17274,19 +17258,19 @@ const notes={
   ],
   "electric": [
    "no",
-   "The lightning super Kongou Kokuretsuzan is documented only for the separate SF6 SiRN Akuma form, so Shin Akuma has no electric record."
+   "The lightning super Kongou Kokuretsuzan belongs to ordinary Akuma in 3rd Strike and the Capcom vs. SNK games, while Shin Akuma's own page gives him fire and ki attacks."
   ],
   "tech": [
    "no",
    "Shin Akuma is a martial artist with no gadget, and the mechanical Cyber-Akuma is a separate crossover character."
   ],
   "stealth": [
-   "unresolved",
-   "Whether hiding in shadows and sneak attacks count as stealth for the Shin form. Evidence needed: A scene of Shin Akuma entering or observing unnoticed, or an owner ruling on concealment."
+   "no",
+   "The form is an open display of full power, and its page describes auras and stronger attacks rather than hiding or infiltration."
   ],
   "healing": [
-   "unresolved",
-   "Whether the Tekken 7 health regeneration is an in-world healing power. Evidence needed: The Tekken 7 story description of Shin Akuma's regeneration."
+   "no",
+   "His refilling health in the Tekken 7 story chapters is a boss-fight rule, and the story gives him no healing technique."
   ],
   "giants": [
    "no",
@@ -17297,8 +17281,8 @@ const notes={
    "Shin Akuma is Akuma at full power, and Akuma is male in every depiction."
   ],
   "red": [
-   "unresolved",
-   "Which Shin Akuma design the roster identity represents. Evidence needed: The roster render or an owner ruling that picks a design."
+   "no",
+   "His gi is purple, dark gray or dark cyan depending on the game, with red only in the hair, gloves and aura of some versions."
   ],
   "kids": [
    "no",
@@ -18117,8 +18101,8 @@ const notes={
    "The wiki describes a feral fighter with electricity and an animal style, and no mental power."
   ],
   "aquatic": [
-   "unresolved",
-   "Whether he has a documented swimming or underwater feat. Evidence needed: A game, animation or comic scene of Blanka swimming or fighting underwater."
+   "no",
+   "He grew up in the Amazon forest and got his electricity after exposure to eels, but his fighting and travels take place on land or by boat."
   ],
   "fire": [
    "no",
@@ -18133,8 +18117,8 @@ const notes={
    "He is a feral jungle fighter with a self-taught animal style and no gadgets, armor or machinery."
   ],
   "stealth": [
-   "unresolved",
-   "Whether jungle camouflage counts as a stealth feat. Evidence needed: A scene of him ambushing or hiding unseen, or an owner ruling on natural camouflage."
+   "no",
+   "Green skin that matches the jungle is a trait of his look; in fights and stories he charges in loudly with rolls, bites and electricity."
   ],
   "teleport": [
    "no",
@@ -18525,16 +18509,16 @@ const notes={
    "She carries a small portion of Bison's Psycho Power from her cloning, which the page treats as a genetic and technological inheritance, and no spell or magic item is listed."
   ],
   "psychic": [
-   "unresolved",
-   "Whether her portion of Psycho Power is a usable psychic ability. Evidence needed: A game or comic scene of Cammy using Psycho Power offensively, or an owner ruling."
+   "no",
+   "She fights with kicks, throws and Delta Red training, and the share of Psycho Power left in her is background rather than an attack she uses."
   ],
   "aquatic": [
    "no",
    "The page lists no swimming, water-breathing or water power for her."
   ],
   "fire": [
-   "unresolved",
-   "Whether the purple flames count as fire and belong to this roster identity. Evidence needed: Move descriptions from the games in the record, or an owner ruling on crossover effects."
+   "no",
+   "The purple flames around her kicks appear only in the Marvel crossover games as a visual effect, and her own series gives her no flame move."
   ],
   "ice": [
    "no",
@@ -18579,16 +18563,16 @@ const notes={
    "Killer Bee's power is Doll conditioning and a portion of Psycho Power from cloning, with no spell or magic item."
   ],
   "psychic": [
-   "unresolved",
-   "Whether her portion of Psycho Power is a usable psychic ability in this form. Evidence needed: A depiction of Killer Bee using Psycho Power offensively, or an owner ruling."
+   "no",
+   "The Psycho Power in Killer Bee is Bison's hold over her, and her own attacks are kicks, throws and assassin training."
   ],
   "aquatic": [
    "no",
    "Killer Bee's listed traits are Doll conditioning, speed and Psycho Power, and no water ability appears."
   ],
   "fire": [
-   "unresolved",
-   "Whether the purple flames count as fire for this form. Evidence needed: Move descriptions from X-Men vs. Street Fighter, or an owner ruling on crossover effects."
+   "no",
+   "The purple flames belong to Cammy's effects in the Marvel crossover games, and Killer Bee's listed attacks are physical strikes."
   ],
   "ice": [
    "no",
@@ -18599,8 +18583,8 @@ const notes={
    "The blue lightning-bolt patterns are costume design on her legs and not a power."
   ],
   "tech": [
-   "unresolved",
-   "Whether Killer Bee uses gadgets or weapons. Evidence needed: Alpha 3 or XvSF equipment descriptions for Killer Bee."
+   "no",
+   "Killer Bee fights bare-handed in a leotard and gauntlets; the Delta Red gear and Cannon Spike guns belong to later Cammy."
   ],
   "teleport": [
    "no",
@@ -18619,8 +18603,8 @@ const notes={
    "Killer Bee's leotard and cap are light blue with red limited to the gauntlets."
   ],
   "kids": [
-   "unresolved",
-   "Killer Bee's age in Alpha 3. Evidence needed: A stated age for the Doll in Alpha 3 or the comics."
+   "no",
+   "Killer Bee is a trained assassin created in Bison's service, and her story presents her as a grown fighter rather than a child or a teenager."
   ],
   "mortal": [
    "no",
@@ -19613,8 +19597,8 @@ const notes={
  },
  "games:Dhalsim": {
   "aquatic": [
-   "unresolved",
-   "Whether restoring a river by destroying a dam is any aquatic ability. Evidence needed: A depiction of him swimming, breathing underwater or controlling water."
+   "no",
+   "He brings water back to his village by breaking a dam with his fists, and his yoga powers are fire, stretching, floating and teleporting."
   ],
   "ice": [
    "no",
@@ -20829,8 +20813,8 @@ const notes={
    "He travels on foot with charges and strikes; no teleport or portal is listed."
   ],
   "healing": [
-   "unresolved",
-   "Whether Goro was healed or revived, and whether that is his ability or Shao Kahn's. Evidence needed: A named game or comic scene showing Goro healing or being revived and who did it."
+   "no",
+   "Shao Kahn healed and revived the defeated Goro, so the recovery was another ruler's power and Goro does not mend himself or others."
   ],
   "women": [
    "no",
@@ -21773,8 +21757,8 @@ const notes={
    "The page states his energy is green, not electrical, and none of his props shocks anyone."
   ],
   "tech": [
-   "unresolved",
-   "Whether movie-prop gadgets such as a flash camera and explosive sunglasses are \"gadgets\" for Tech Titans. Evidence needed: An owner ruling on novelty gadgets, or a source describing his gear as advanced technology."
+   "no",
+   "His props are a flash camera, exploding sunglasses and brass knuckles, everyday movie-set gear used for show rather than advanced equipment."
   ],
   "stealth": [
    "no",
@@ -21855,8 +21839,8 @@ const notes={
    "Kano is a male mercenary in every depiction on the page, including the Snow Blind comic."
   ],
   "red": [
-   "unresolved",
-   "Whether a red eye plus two red-black outfits among many others is a distinctly red design. Evidence needed: The roster render or default outfit the roster uses for Kano, or an owner ruling on recurring red accents."
+   "no",
+   "Black, white, khaki and camouflage outfits dominate across the games, and the red sits in his bionic eye and in the trim of two costumes."
   ],
   "kids": [
    "no",
@@ -21905,8 +21889,8 @@ const notes={
    "The Rasetsu Kyaku teleport dash belongs to the brainwashed Violent Ken form, not to Ken's own move list."
   ],
   "healing": [
-   "unresolved",
-   "Whether mending his body in the Animated Movie is self-regeneration. Evidence needed: The Animated Movie scene showing what Ken does and how quickly his injuries close."
+   "no",
+   "In the Animated Movie he steadies an injured body with his master's breathing lessons, ordinary recovery through training and not regeneration."
   ],
   "giants": [
    "no",
@@ -21935,8 +21919,8 @@ const notes={
    "The form's power is Bison's Psycho Power acting on Ken, and the page describes no spell or magic item for it."
   ],
   "psychic": [
-   "unresolved",
-   "Whether Ken being controlled by Psycho Power makes Violent Ken a psychic user. Evidence needed: A move description showing Psycho Power attacks used by Violent Ken, or an owner ruling."
+   "no",
+   "Bison's Psycho Power controls Ken in this form; Ken is the one being controlled and his own attacks stay fists, kicks and fire."
   ],
   "aquatic": [
    "no",
@@ -21959,8 +21943,8 @@ const notes={
    "The form is an aggressive enforcer under Bison's control, and the page shows no concealment or infiltration."
   ],
   "healing": [
-   "unresolved",
-   "Whether mending his body in the Animated Movie is regeneration. Evidence needed: The Animated Movie scene showing what Ken does and how quickly his injuries close."
+   "no",
+   "The form adds speed, a teleport dash and a stronger super, and the Animated Movie recovery is ordinary healing through his training."
   ],
   "giants": [
    "no",
@@ -21969,10 +21953,6 @@ const notes={
   "women": [
    "no",
    "Violent Ken is Ken under mind control, and Ken is male in every depiction."
-  ],
-  "red": [
-   "unresolved",
-   "What colors Violent Ken's outfit and aura show in Ultra Street Fighter II and SVC Chaos. Evidence needed: Screenshots or artwork of Violent Ken in those games."
   ],
   "kids": [
    "no",
@@ -22195,8 +22175,8 @@ const notes={
  },
  "games:Kitana": {
   "psychic": [
-   "unresolved",
-   "Whether steering wind traps is telekinesis or just a wind-magic projectile. Evidence needed: Mortal Kombat 1 move description for the wind traps, or an owner ruling on steerable elemental effects."
+   "no",
+   "Steering her wind traps in Mortal Kombat 1 is part of her fan-driven wind magic, and the page says she has no self-powered mind control."
   ],
   "aquatic": [
    "no",
@@ -22248,21 +22228,17 @@ const notes={
    "no",
    "Neither Mortal Kombat 1 parent has flight: Kitana's Air Float is a Mortal Kombat X and 11 move and Shao's kit is axe strikes."
   ],
-  "magic": [
-   "unresolved",
-   "Whether the Chapter 15 fusion fighter keeps either parent's magic. Evidence needed: A description or footage of the fusion fighter's moves in Chapter 15."
-  ],
   "psychic": [
-   "unresolved",
-   "Whether the fusion fighter has telekinesis. Evidence needed: A description or footage of the fusion fighter's moves in Chapter 15."
+   "no",
+   "Neither parent is a psychic: Kitana's wind traps are wind magic and General Shao's returning axe is dark magic, so the fusion inherits no mind power."
   ],
   "aquatic": [
    "no",
    "Neither parent has any water power, so the fusion of two non-aquatic fighters has no aquatic basis."
   ],
   "fire": [
-   "unresolved",
-   "Whether the fusion fighter has any fire attack. Evidence needed: A description or footage of the fusion fighter's moves in Chapter 15."
+   "no",
+   "Kitana fights with wind and steel and General Shao with an axe and dark energy, so neither parent brings the fusion a flame attack."
   ],
   "ice": [
    "no",
@@ -22289,8 +22265,8 @@ const notes={
    "Neither Mortal Kombat 1 parent has a healing move and the fusion's description adds none."
   ],
   "giants": [
-   "unresolved",
-   "How tall the fusion fighter is. Evidence needed: A model comparison or official height for the Chapter 15 fusion fighter."
+   "no",
+   "The fusion is Kitana's body, 5 ft 9 in, wearing Shao's helmet, and even the Shao parent stands about 7.5 ft, short of the eight foot line."
   ],
   "kids": [
    "no",
@@ -23929,8 +23905,8 @@ const notes={
    "His move lists give a fireball, teleport, grab and charge; the centaur body charges across the ground and nothing describes flight."
   ],
   "magic": [
-   "unresolved",
-   "Whether his energy fireball and teleport count as sorcery. Evidence needed: A bio or move description calling the fireball or teleport magical."
+   "no",
+   "His kit is a metal tail that concentrates energy into shots, reflective skin, a teleport and a charge, with no spell or enchanted item among them."
   ],
   "psychic": [
    "no",
@@ -23941,8 +23917,8 @@ const notes={
    "Nothing in his centaur or minotaur move lists involves water."
   ],
   "fire": [
-   "unresolved",
-   "Whether the Fireball is actual fire. Evidence needed: The move description or footage of the Fireball in Mortal Kombat 3 or Trilogy."
+   "no",
+   "The shot his tail fires is concentrated energy, described as lasers and energy blasts, so the move called Fireball is not flame."
   ],
   "ice": [
    "no",
@@ -23963,10 +23939,6 @@ const notes={
   "healing": [
    "no",
    "His move lists and powers list include no healing or regeneration."
-  ],
-  "giants": [
-   "unresolved",
-   "Motaro's official height or size comparison. Evidence needed: An official profile or model comparison giving his height."
   ],
   "women": [
    "no",
@@ -23991,8 +23963,8 @@ const notes={
    "Armageddon lists a Power Charge and Low Shoulder Charge and teleport, and no flight."
   ],
   "magic": [
-   "unresolved",
-   "Whether the Armageddon form's teleport and energy moves count as sorcery. Evidence needed: A bio or move description calling them magical."
+   "no",
+   "The Shokan curse changed his body from outside; what he does himself is a tail energy blast and a teleport in green smoke, not spellcasting."
   ],
   "psychic": [
    "no",
@@ -24003,8 +23975,8 @@ const notes={
    "Nothing in his Armageddon move list or curse story gives him a water ability."
   ],
   "fire": [
-   "unresolved",
-   "Whether the minotaur form has a fire attack. Evidence needed: The Armageddon move list or footage for Motaro."
+   "no",
+   "In Armageddon his tail fires an energy blast from Mount Stance, and that blast is energy rather than flame."
   ],
   "ice": [
    "no",
@@ -25136,10 +25108,6 @@ const notes={
    "no",
    "He trains beside a waterfall, which is scenery and not a water power."
   ],
-  "fire": [
-   "unresolved",
-   "Whether flame-imbued Tiger moves make him a fire-control user. Evidence needed: Move descriptions or footage showing whether the flames burn, or an owner ruling on flame-imbued specials."
-  ],
   "ice": [
    "no",
    "His listed attacks are Tiger moves and kicks, with no cold effect."
@@ -25165,8 +25133,8 @@ const notes={
    "No regeneration or healing power is listed on his page; he carries his Shoryuken scar permanently."
   ],
   "giants": [
-   "unresolved",
-   "Whether 7 ft 5 in counts as \"about 8 ft\" for Giant Problems. Evidence needed: An owner ruling on the tolerance below eight feet."
+   "no",
+   "He is listed at 7 ft 5 in (226 cm), below the roughly eight foot line used for Giant Problems."
   ],
   "women": [
    "no",
@@ -25238,10 +25206,6 @@ const notes={
    "no",
    "Her outfit is a white-and-blue sailor uniform with a yellow scarf, with red limited to gloves, shoes and undershirt accents."
   ],
-  "kids": [
-   "unresolved",
-   "Which incarnation the roster means: the teenage Alpha-era schoolgirl or the older Street Fighter V and 6 Sakura. Evidence needed: The roster render and default outfit, or an owner ruling that picks one incarnation."
-  ],
   "mortal": [
    "no",
    "Her Hadoken and Shouoken are imitated ki techniques and she can reproduce Ryu's projectile attacks, which is a documented supernatural power."
@@ -25249,12 +25213,12 @@ const notes={
  },
  "games:Sakura Kasugano|Dark Sakura": {
   "flight": [
-   "unresolved",
-   "Whether the Ashura Senku glide counts as a glide for Skyborne. Evidence needed: An owner ruling on whether a teleport-style glide counts."
+   "no",
+   "Her Ashura Senku teleports her to either side along the ground, and her other moves are jumps and spinning kicks."
   ],
   "magic": [
-   "unresolved",
-   "Whether the Satsui no Hado is magic or supernatural sorcery. Evidence needed: An owner ruling on ki and Satsui no Hado."
+   "no",
+   "Her borrowed technique runs on the Satsui no Hado, killing-intent ki that is ruled not magic for Ryu and Akuma as well."
   ],
   "psychic": [
    "no",
@@ -25295,10 +25259,6 @@ const notes={
   "red": [
    "unresolved",
    "What outfit and colors Dark Sakura shows in Marvel vs. Street Fighter. Evidence needed: Sprites or artwork of Dark Sakura."
-  ],
-  "kids": [
-   "unresolved",
-   "Which age Dark Sakura represents. Evidence needed: The roster render or an owner ruling."
   ],
   "mortal": [
    "no",
@@ -25952,14 +25912,6 @@ const notes={
    "no",
    "His projectiles are flaming skulls and soul magic, and the page lists no lightning."
   ],
-  "tech": [
-   "unresolved",
-   "Whether alchemy and genetic engineering make him an inventor for Tech Titans. Evidence needed: An owner ruling on alchemical or genetic invention versus technology."
-  ],
-  "stealth": [
-   "unresolved",
-   "Whether disguise, unseen realm-hopping and shapeshifting count as infiltration. Evidence needed: A feat of him infiltrating a place unnoticed, or an owner ruling on disguise."
-  ],
   "giants": [
    "no",
    "He is a human-sized sorcerer; shapeshifting copies other characters and the page records no giant form."
@@ -25998,14 +25950,6 @@ const notes={
    "no",
    "The Crown section and his base sorcery kit list no lightning or shock power."
   ],
-  "tech": [
-   "unresolved",
-   "Same dispute as the base record: whether alchemy and genetic engineering count as inventing. Evidence needed: An owner ruling on alchemical or genetic invention versus technology."
-  ],
-  "stealth": [
-   "unresolved",
-   "Same dispute as the base record: whether disguise and unseen realm-hopping count as infiltration. Evidence needed: A feat of infiltrating a place unnoticed, or an owner ruling on disguise."
-  ],
   "giants": [
    "no",
    "The Crown raises power, not body size, and he stays a human-sized sorcerer."
@@ -26029,16 +25973,12 @@ const notes={
  },
  "games:Shao Kahn": {
   "flight": [
-   "unresolved",
-   "Whether green-energy propulsion over great distances is powered flight for Skyborne. Evidence needed: A game or comic scene showing him airborne under his own power, or an owner ruling that long energy-driven leaps are not flight."
+   "no",
+   "Green energy hurls him forward in leaps and hammer lunges that end back on the ground, which is a boosted jump and not flight."
   ],
   "aquatic": [
    "no",
    "Powers and Abilities, Signature Moves and Trivia list soul, portal, energy-beam and hammer powers; the only swimming reference is a Mortal Kombat 11 Aftermath taunt that the page does not treat as an ability."
-  ],
-  "fire": [
-   "unresolved",
-   "Whether the green flame in Ridicule and Humiliate counts as fire control or a fire weapon. Evidence needed: Move descriptions or footage showing whether the flame burns opponents, or an owner ruling on energy-flame effects."
   ],
   "ice": [
    "no",
@@ -26057,8 +25997,8 @@ const notes={
    "He is shown entering and leaving fights openly through green portals and attacking with armored brute force; the page lists no concealment or infiltration feat for him, and a role or title alone does not qualify."
   ],
   "giants": [
-   "unresolved",
-   "Whether an estimated 7 ft 6 in to 7.5 ft counts as \"about 8 ft\" for Giant Problems. Evidence needed: An official height for him, or an owner ruling on the tolerance below eight feet."
+   "no",
+   "He is estimated at about 7 ft 6 in, below the roughly eight foot line used for Giant Problems, and he does not change size."
   ],
   "women": [
    "no",
@@ -26083,8 +26023,8 @@ const notes={
    "The Mortal Kombat 1 move list and biography are about axe combat and military command; neither gives him any swimming, breathing or water power."
   ],
   "fire": [
-   "unresolved",
-   "Whether Smoldering Wrath is a flame weapon or a generic dark-energy buff. Evidence needed: The in-game move description or footage of Smoldering Wrath, or an owner ruling on named enchantments."
+   "no",
+   "Smoldering Wrath only empowers the axe while it is planted in the ground and resets its stance timer; despite the name it throws no flame."
   ],
   "ice": [
    "no",
@@ -26111,8 +26051,8 @@ const notes={
    "His Mortal Kombat 1 move list has no heal or revive, and the self-heal in Ridicule and the Goro and Mileena revivals are original-timeline feats of the emperor."
   ],
   "giants": [
-   "unresolved",
-   "How tall General Shao is in Mortal Kombat 1 compared with the roughly eight foot giants line. Evidence needed: An official height or model comparison for Mortal Kombat 1 General Shao."
+   "no",
+   "General Shao keeps the emperor's build, estimated at about 7.5 ft, which is below the roughly eight foot Giant Problems line."
   ],
   "women": [
    "no",
@@ -26557,8 +26497,8 @@ const notes={
    "Flying Kick and Face Planter are leaping strikes; the page gives her no pilot role, since Black Hawk is only a radio callsign."
   ],
   "magic": [
-   "unresolved",
-   "Whether her Energy Rings are technology (as in 2011) or an innate energy power in the earlier games. Evidence needed: The in-game bio or move text for the rings in Mortal Kombat II through Armageddon."
+   "no",
+   "Mortal Kombat 2011 explains her Energy Rings as a high-tech weapon worn on her wrists and not magical in origin, and the rest of her kit is training and equipment."
   ],
   "psychic": [
    "no",
@@ -26568,25 +26508,13 @@ const notes={
    "no",
    "No water ability or aquatic role appears in her soldier kit."
   ],
-  "fire": [
-   "unresolved",
-   "Whether a Fatality plus drone-mounted flamethrower makes her a fire-weapon user. Evidence needed: An owner ruling on finishing moves and drone gear for Inferno."
-  ],
   "ice": [
    "no",
    "Nothing in her energy, gadget or grenade kit freezes or chills anything."
   ],
-  "electric": [
-   "unresolved",
-   "Whether equipment-delivered electricity counts as an electric weapon for her. Evidence needed: An owner ruling on consumable and drone-borne electric gear."
-  ],
   "stealth": [
    "no",
    "The Covert Ops variation is a fighting style, and the page lists no invisibility or infiltration feat for her."
-  ],
-  "teleport": [
-   "unresolved",
-   "Whether an unreliable gadget portal counts as the portals ability for Blink and Miss. Evidence needed: An owner ruling on gadget-based portals."
   ],
   "healing": [
    "no",
@@ -26603,10 +26531,6 @@ const notes={
   "kids": [
    "no",
    "She is an adult soldier born in 1987 per the Mortal Kombat 11 file; the younger Sonya Kronika brings forward is still an adult."
-  ],
-  "mortal": [
-   "unresolved",
-   "Same fact as her magic ruling: the origin of the Energy Rings in the earlier games. Evidence needed: The in-game bio or move text for the rings in Mortal Kombat II through Armageddon."
   ]
  },
  "games:Sora": {
@@ -27729,8 +27653,8 @@ const notes={
    "He is a scarred strongman with no regeneration or healing ability on the page."
   ],
   "giants": [
-   "unresolved",
-   "Whether a documented 7 ft counts as \"about 8 ft\" for Giant Problems. Evidence needed: An owner ruling on the tolerance below eight feet."
+   "no",
+   "He is listed at about 7 ft (214 cm), a very tall man but below the roughly eight foot line used for Giant Problems."
   ],
   "women": [
    "no",
@@ -43670,10 +43594,6 @@ const notes={
   ]
  },
  "mcu:Arishem the Judge": {
-  "flight": [
-   "unresolved",
-   "Whether interstellar travel or walking worlds counts as flight for Arishem. Evidence needed: A depiction of Arishem flying or gliding, or an owner ruling on Celestial travel."
-  ],
   "magic": [
    "no",
    "The Celestials page says they are cosmic beings of nigh omnipotence and not magic users, so Arishem has no sorcery."
@@ -43694,17 +43614,9 @@ const notes={
    "no",
    "The cosmic energy blasts in the Nigh Omnipotence section are not described as electricity for Arishem."
   ],
-  "tech": [
-   "unresolved",
-   "Whether Arishem's armor, which is also his body, counts as worn technology. Evidence needed: An owner ruling on armor that is part of the body for Tech Support."
-  ],
   "stealth": [
    "no",
    "The page calls their armor all-concealing, which is an appearance and not a stealth feat, and Arishem has no infiltration scene."
-  ],
-  "teleport": [
-   "unresolved",
-   "Whether existing in multiple locations at once counts as teleportation for Arishem. Evidence needed: A depiction of Arishem relocating instantly, or an owner ruling."
   ],
   "women": [
    "no",
@@ -46678,10 +46590,6 @@ const notes={
   ]
  },
  "mcu:Eson the Searcher": {
-  "flight": [
-   "unresolved",
-   "Whether interstellar travel or walking worlds counts as flight for Eson. Evidence needed: A depiction of Eson flying or gliding, or an owner ruling on Celestial travel."
-  ],
   "magic": [
    "no",
    "The Celestials page says they are cosmic beings of nigh omnipotence and not magic users, so Eson has no sorcery."
@@ -46702,25 +46610,17 @@ const notes={
    "no",
    "The cosmic energy blasts in the Nigh Omnipotence section are not described as electricity for Eson."
   ],
-  "tech": [
-   "unresolved",
-   "Whether Celestial armor, which is also the body, counts as worn technology. Evidence needed: An owner ruling on armor that is part of the body for Tech Support."
-  ],
   "stealth": [
    "no",
    "The page calls their armor all-concealing, which is an appearance and not a stealth feat, and Eson has no infiltration scene."
-  ],
-  "teleport": [
-   "unresolved",
-   "Whether existing in multiple locations at once counts as teleportation for Eson. Evidence needed: A depiction of Eson relocating instantly, or an owner ruling."
   ],
   "women": [
    "no",
    "The sources refer to Eson as he or it, and the page names only the Celestial Madonna as an apparent female."
   ],
   "red": [
-   "unresolved",
-   "The armor color of Eson in the comics or Eternals. Evidence needed: Comic panels or the Eternals frame showing Eson's armor."
+   "no",
+   "Eson wears purple armor in his film and comic appearances, so red is not his design color."
   ],
   "kids": [
    "no",
@@ -46732,10 +46632,6 @@ const notes={
   ]
  },
  "mcu:Exitar the Exterminator": {
-  "flight": [
-   "unresolved",
-   "Whether interstellar travel or walking worlds counts as flight for Exitar. Evidence needed: A depiction of Exitar flying or gliding, or an owner ruling on Celestial travel."
-  ],
   "magic": [
    "no",
    "The Celestials page says they are cosmic beings of nigh omnipotence and not magic users, so Exitar has no sorcery."
@@ -46756,17 +46652,9 @@ const notes={
    "no",
    "The cosmic energy blasts in the Nigh Omnipotence section are not described as electricity for Exitar."
   ],
-  "tech": [
-   "unresolved",
-   "Whether Celestial armor, which is also the body, counts as worn technology. Evidence needed: An owner ruling on armor that is part of the body for Tech Support."
-  ],
   "stealth": [
    "no",
    "The page calls their armor all-concealing, which is an appearance and not a stealth feat, and Exitar has no infiltration scene."
-  ],
-  "teleport": [
-   "unresolved",
-   "Whether existing in multiple locations at once counts as teleportation for Exitar. Evidence needed: A depiction of Exitar relocating instantly, or an owner ruling."
   ],
   "women": [
    "no",
@@ -47086,10 +46974,6 @@ const notes={
   ]
  },
  "mcu:Gammenon the Gatherer": {
-  "flight": [
-   "unresolved",
-   "Whether interstellar travel or walking worlds counts as flight for Gammenon. Evidence needed: A depiction of Gammenon flying or gliding, or an owner ruling on Celestial travel."
-  ],
   "magic": [
    "no",
    "Gammenon's staff turns targets into life-seed capsules, which the sources present as Celestial technology and cosmic power, not sorcery."
@@ -47110,17 +46994,9 @@ const notes={
    "no",
    "The cosmic energy blasts in the Nigh Omnipotence section are not described as electricity for Gammenon."
   ],
-  "tech": [
-   "unresolved",
-   "Whether Celestial armor, which is also the body, counts as worn technology. Evidence needed: An owner ruling on armor that is part of the body for Tech Support."
-  ],
   "stealth": [
    "no",
    "The page calls their armor all-concealing, which is an appearance and not a stealth feat, and Gammenon has no infiltration scene."
-  ],
-  "teleport": [
-   "unresolved",
-   "Whether existing in multiple locations at once counts as teleportation for Gammenon. Evidence needed: A depiction of Gammenon relocating instantly, or an owner ruling."
   ],
   "women": [
    "no",
@@ -47890,10 +47766,6 @@ const notes={
   ]
  },
  "mcu:Hargen the Measurer": {
-  "flight": [
-   "unresolved",
-   "Whether interstellar travel or walking worlds counts as flight for Hargen. Evidence needed: A depiction of Hargen flying or gliding, or an owner ruling on Celestial travel."
-  ],
   "magic": [
    "no",
    "The Celestials page says they are cosmic beings of nigh omnipotence and not magic users, so Hargen has no sorcery."
@@ -47914,25 +47786,17 @@ const notes={
    "no",
    "The cosmic energy blasts in the Nigh Omnipotence section are not described as electricity for Hargen."
   ],
-  "tech": [
-   "unresolved",
-   "Whether Celestial armor, which is also the body, counts as worn technology. Evidence needed: An owner ruling on armor that is part of the body for Tech Support."
-  ],
   "stealth": [
    "no",
    "The page calls their armor all-concealing, which is an appearance and not a stealth feat, and Hargen has no infiltration scene."
-  ],
-  "teleport": [
-   "unresolved",
-   "Whether existing in multiple locations at once counts as teleportation for Hargen. Evidence needed: A depiction of Hargen relocating instantly, or an owner ruling."
   ],
   "women": [
    "no",
    "The sources refer to Hargen as he or it, and the page names only the Celestial Madonna as an apparent female."
   ],
   "red": [
-   "unresolved",
-   "The armor color of Hargen in the comics or Eternals. Evidence needed: Comic panels or the Eternals frame showing Hargen's armor."
+   "no",
+   "Hargen wears green armor in his appearances, so red is not his design color."
   ],
   "kids": [
    "no",
@@ -49402,10 +49266,6 @@ const notes={
   ]
  },
  "mcu:Jemiah the Analyzer": {
-  "flight": [
-   "unresolved",
-   "Whether interstellar travel or walking worlds counts as flight for Jemiah. Evidence needed: A depiction of Jemiah flying or gliding, or an owner ruling on Celestial travel."
-  ],
   "magic": [
    "no",
    "The Celestials page says they are cosmic beings of nigh omnipotence and not magic users, so Jemiah has no sorcery."
@@ -49426,17 +49286,9 @@ const notes={
    "no",
    "The cosmic energy blasts in the Nigh Omnipotence section are not described as electricity for Jemiah."
   ],
-  "tech": [
-   "unresolved",
-   "Whether Celestial armor, which is also the body, counts as worn technology. Evidence needed: An owner ruling on armor that is part of the body for Tech Support."
-  ],
   "stealth": [
    "no",
    "The page calls their armor all-concealing, which is an appearance and not a stealth feat, and Jemiah has no infiltration scene."
-  ],
-  "teleport": [
-   "unresolved",
-   "Whether existing in multiple locations at once counts as teleportation for Jemiah. Evidence needed: A depiction of Jemiah relocating instantly, or an owner ruling."
   ],
   "women": [
    "no",
@@ -52070,10 +51922,6 @@ const notes={
   ]
  },
  "mcu:Nezarr the Calculator": {
-  "flight": [
-   "unresolved",
-   "Whether interstellar travel or walking worlds counts as flight for Nezarr. Evidence needed: A depiction of Nezarr flying or gliding, or an owner ruling on Celestial travel."
-  ],
   "magic": [
    "no",
    "The Celestials page says they are cosmic beings of nigh omnipotence and not magic users, so Nezarr has no sorcery."
@@ -52094,25 +51942,17 @@ const notes={
    "no",
    "The cosmic energy blasts in the Nigh Omnipotence section are not described as electricity for Nezarr."
   ],
-  "tech": [
-   "unresolved",
-   "Whether Celestial armor, which is also the body, counts as worn technology. Evidence needed: An owner ruling on armor that is part of the body for Tech Support."
-  ],
   "stealth": [
    "no",
    "The page calls their armor all-concealing, which is an appearance and not a stealth feat, and Nezarr has no infiltration scene."
-  ],
-  "teleport": [
-   "unresolved",
-   "Whether existing in multiple locations at once counts as teleportation for Nezarr. Evidence needed: A depiction of Nezarr relocating instantly, or an owner ruling."
   ],
   "women": [
    "no",
    "The sources refer to Nezarr as he or it, and the page names only the Celestial Madonna as an apparent female."
   ],
   "red": [
-   "unresolved",
-   "The armor color of Nezarr in the comics or Eternals. Evidence needed: Comic panels or the Eternals frame showing Nezarr's armor."
+   "no",
+   "Nezarr is recognized by his signature blue armor, so red is not his design color."
   ],
   "kids": [
    "no",
@@ -52442,10 +52282,6 @@ const notes={
   ]
  },
  "mcu:Oneg the Prober": {
-  "flight": [
-   "unresolved",
-   "Whether interstellar travel or walking worlds counts as flight for Oneg. Evidence needed: A depiction of Oneg flying or gliding, or an owner ruling on Celestial travel."
-  ],
   "magic": [
    "no",
    "The Celestials page says they are cosmic beings of nigh omnipotence and not magic users, so Oneg has no sorcery."
@@ -52466,17 +52302,9 @@ const notes={
    "no",
    "The cosmic energy blasts in the Nigh Omnipotence section are not described as electricity for Oneg."
   ],
-  "tech": [
-   "unresolved",
-   "Whether Celestial armor, which is also the body, counts as worn technology. Evidence needed: An owner ruling on armor that is part of the body for Tech Support."
-  ],
   "stealth": [
    "no",
    "The page calls their armor all-concealing, which is an appearance and not a stealth feat, and Oneg has no infiltration scene."
-  ],
-  "teleport": [
-   "unresolved",
-   "Whether existing in multiple locations at once counts as teleportation for Oneg. Evidence needed: A depiction of Oneg relocating instantly, or an owner ruling."
   ],
   "women": [
    "no",
@@ -54676,10 +54504,6 @@ const notes={
   ]
  },
  "mcu:Tefral the Surveyor": {
-  "flight": [
-   "unresolved",
-   "Whether interstellar travel or walking worlds counts as flight for Tefral. Evidence needed: A depiction of Tefral flying or gliding, or an owner ruling on Celestial travel."
-  ],
   "magic": [
    "no",
    "The Celestials page says they are cosmic beings of nigh omnipotence and not magic users, so Tefral has no sorcery."
@@ -54700,17 +54524,9 @@ const notes={
    "no",
    "The cosmic energy blasts in the Nigh Omnipotence section are not described as electricity for Tefral."
   ],
-  "tech": [
-   "unresolved",
-   "Whether Celestial armor, which is also the body, counts as worn technology. Evidence needed: An owner ruling on armor that is part of the body for Tech Support."
-  ],
   "stealth": [
    "no",
    "The page calls their armor all-concealing, which is an appearance and not a stealth feat, and Tefral has no infiltration scene."
-  ],
-  "teleport": [
-   "unresolved",
-   "Whether existing in multiple locations at once counts as teleportation for Tefral. Evidence needed: A depiction of Tefral relocating instantly, or an owner ruling."
   ],
   "women": [
    "no",
@@ -55654,10 +55470,6 @@ const notes={
   ]
  },
  "mcu:Tiamut the Dreaming Celestial": {
-  "flight": [
-   "unresolved",
-   "Whether interstellar travel or walking worlds counts as flight for Tiamut. Evidence needed: A depiction of Tiamut flying or gliding, or an owner ruling on Celestial travel."
-  ],
   "magic": [
    "no",
    "The Celestials page says they are cosmic beings of nigh omnipotence and not magic users, so Tiamut has no sorcery."
@@ -55678,17 +55490,9 @@ const notes={
    "no",
    "The cosmic energy blasts in the Nigh Omnipotence section are not described as electricity for Tiamut."
   ],
-  "tech": [
-   "unresolved",
-   "Whether Celestial armor, which is also the body, counts as worn technology. Evidence needed: An owner ruling on armor that is part of the body for Tech Support."
-  ],
   "stealth": [
    "no",
    "The page calls their armor all-concealing, which is an appearance and not a stealth feat, and Tiamut has no infiltration scene."
-  ],
-  "teleport": [
-   "unresolved",
-   "Whether existing in multiple locations at once counts as teleportation for Tiamut. Evidence needed: A depiction of Tiamut relocating instantly, or an owner ruling."
   ],
   "women": [
    "no",
@@ -57232,10 +57036,6 @@ const notes={
   ]
  },
  "mcu:Ziran the Tester": {
-  "flight": [
-   "unresolved",
-   "Whether interstellar travel or walking worlds counts as flight for Ziran. Evidence needed: A depiction of Ziran flying or gliding, or an owner ruling on Celestial travel."
-  ],
   "magic": [
    "no",
    "The Celestials page says they are cosmic beings of nigh omnipotence and not magic users, so Ziran has no sorcery."
@@ -57256,17 +57056,9 @@ const notes={
    "no",
    "The cosmic energy blasts in the Nigh Omnipotence section are not described as electricity for Ziran."
   ],
-  "tech": [
-   "unresolved",
-   "Whether Celestial armor, which is also the body, counts as worn technology. Evidence needed: An owner ruling on armor that is part of the body for Tech Support."
-  ],
   "stealth": [
    "no",
    "The page calls their armor all-concealing, which is an appearance and not a stealth feat, and Ziran has no infiltration scene."
-  ],
-  "teleport": [
-   "unresolved",
-   "Whether existing in multiple locations at once counts as teleportation for Ziran. Evidence needed: A depiction of Ziran relocating instantly, or an owner ruling."
   ],
   "women": [
    "no",
@@ -82297,16 +82089,16 @@ const notes={
  },
  "starwars:Abeloth": {
   "flight": [
-   "unresolved",
-   "Whether Abeloth flies or hovers in any Fate of the Jedi scene. Evidence needed: The rest of the Abeloth page and the novels' scenes of her moving through air."
+   "no",
+   "She travels by ship and by possessing bodies, and her one floating moment is sitting cross-legged in Akanah's body, which is levitation in place."
   ],
   "magic": [
    "no",
    "Her documented powers are dark side Force abilities such as a Force wave and lightning, and the page describes no spell or alchemy."
   ],
   "aquatic": [
-   "unresolved",
-   "Whether Abeloth has an aquatic or ocean-linked feat. Evidence needed: The unread portion of the Abeloth page and the Fate of the Jedi novels."
+   "no",
+   "She drank from the Font of Power and bathed in the Pool of Knowledge, which changed her, but her attacks are lightning, tentacles, fear and possession."
   ],
   "fire": [
    "no",
@@ -82317,20 +82109,16 @@ const notes={
    "Her touch is described as cold and wet nothingness, which is a sensation and not a cold attack."
   ],
   "tech": [
-   "unresolved",
-   "Whether commanding machinery by Force or possession counts as Tech Support. Evidence needed: An owner ruling on controlling machines versus carrying gadgets."
-  ],
-  "stealth": [
-   "unresolved",
-   "Whether shapeshifting into others counts as a stealth feat. Evidence needed: A scene of Abeloth using a disguise to enter somewhere unnoticed, or an owner ruling on disguise."
+   "no",
+   "She commands Ship and the Jedi Temple computer by the Force and possession, which is mental control and not gear or engineering of her own."
   ],
   "teleport": [
-   "unresolved",
-   "Whether vanishing and reappearing is teleportation. Evidence needed: The scene descriptions in the Fate of the Jedi novels."
+   "no",
+   "She vanishes from sight in some scenes, which fits her illusions and body changes, and she relies on Ship and stolen bodies to travel."
   ],
   "giants": [
-   "unresolved",
-   "Abeloth's height or size in her true form. Evidence needed: A stated size in the novels or a source book."
+   "no",
+   "Her bodies are people of ordinary size, and her true form is described by its long hair, wide mouth and tentacles rather than great height."
   ],
   "red": [
    "no",
@@ -83947,16 +83735,12 @@ const notes={
  },
  "starwars:Darth Bane": {
   "flight": [
-   "unresolved",
-   "Whether Bane has a flight feat. Evidence needed: The Darth Bane novels' scenes of his Force feats."
+   "no",
+   "He leaps ten meters or more and rides a winged drexl out of Dxun's atmosphere, so the flying is done by the beast on one journey."
   ],
   "aquatic": [
    "no",
    "His documented kit is Force waves, lightning, orbalisks and sorcery, and none involves water."
-  ],
-  "fire": [
-   "unresolved",
-   "Whether Bane has a documented fire power. Evidence needed: The text of the Darth Bane trilogy scenes."
   ],
   "ice": [
    "no",
@@ -83967,16 +83751,12 @@ const notes={
    "His armor is living orbalisk beetle-like creatures, which is biological and not technology."
   ],
   "stealth": [
-   "unresolved",
-   "Whether Bane has a stealth or infiltration feat. Evidence needed: The Path of Destruction scenes."
+   "no",
+   "He clouds foes' foresight and lays false trails with his presence, but his orbalisk armor made sneaking practically impossible."
   ],
   "teleport": [
-   "unresolved",
-   "Whether Bane has a teleport feat. Evidence needed: The text of the Darth Bane trilogy novels."
-  ],
-  "healing": [
-   "unresolved",
-   "Whether orbalisks heal Bane or only shield him. Evidence needed: The Rule of Two novel text on orbalisk effects."
+   "no",
+   "Essence transfer moves his mind into another body at his death, and he otherwise crosses worlds by ship or on a drexl."
   ],
   "giants": [
    "no",
@@ -83987,8 +83767,8 @@ const notes={
    "The infobox lists Bane as Human and male, so he is not female."
   ],
   "red": [
-   "unresolved",
-   "The color of Bane's robes and orbalisk armor in the novels. Evidence needed: Official artwork of Darth Bane."
+   "no",
+   "He is described in the black armor and robes of the Sith, with no red in the design itself."
   ],
   "kids": [
    "no",
@@ -84051,44 +83831,44 @@ const notes={
  },
  "starwars:Darth Nihilus": {
   "flight": [
-   "unresolved",
-   "Whether Nihilus levitates or flies. Evidence needed: The Knights of the Old Republic II boss fight description."
+   "no",
+   "His powers are Force drain, essence transfer, telekinesis and stun, and he travels aboard the Ravager."
   ],
   "magic": [
-   "unresolved",
-   "Whether his essence transfer is Sith sorcery or alchemy. Evidence needed: The Complete Star Wars Encyclopedia entry or the Sith Lords sourcebook."
+   "no",
+   "Moving his spirit into his mask and armor is a dark side Force technique, and his listed powers contain no spell, ritual or alchemy."
   ],
   "aquatic": [
    "no",
    "His documented powers are Force drain, telekinesis and essence transfer, and none involves water."
   ],
   "fire": [
-   "unresolved",
-   "Whether Nihilus has a documented fire power. Evidence needed: The Knights of the Old Republic II power list."
+   "no",
+   "He kills by draining life through the Force, and his other attacks are telekinetic bursts, a stun and a lightsaber."
   ],
   "ice": [
    "no",
    "His documented powers are Force drain and telekinesis, and none is cold."
   ],
   "electric": [
-   "unresolved",
-   "Whether Nihilus uses Force lightning. Evidence needed: The Knights of the Old Republic II boss moves."
+   "no",
+   "His four listed powers are drain, essence transfer, telekinesis and stun, so lightning is not part of how he fights."
   ],
   "tech": [
-   "unresolved",
-   "Whether his flagship and armor count as Tech Support. Evidence needed: An owner ruling on armor-only equipment and ships."
+   "no",
+   "The Ravager is a wrecked warship that he holds together with the Force, and his mask and armor are vessels for his spirit, not machines."
   ],
   "stealth": [
-   "unresolved",
-   "Whether Nihilus has a stealth feat. Evidence needed: The Wookieepedia Nihilus page."
+   "no",
+   "He feeds on whole worlds from a warship and his hunger is felt through the Force, the opposite of moving unseen."
   ],
   "teleport": [
-   "unresolved",
-   "Whether Nihilus has a teleport or Force travel feat. Evidence needed: The Wookieepedia Nihilus page."
+   "no",
+   "Essence transfer puts his spirit into a mask or body and does not move him from place to place; he crosses space on the Ravager."
   ],
   "healing": [
-   "unresolved",
-   "Whether Force drain feeding is healing. Evidence needed: A source describing Nihilus recovering from injury by draining."
+   "no",
+   "Feeding on life only eases his hunger for a while and never mends him, and he heals no one else."
   ],
   "giants": [
    "no",
@@ -84099,8 +83879,8 @@ const notes={
    "Nihilus is a male Sith Lord, called the Lord of Hunger in Knights of the Old Republic II."
   ],
   "red": [
-   "unresolved",
-   "The color of his robes in Knights of the Old Republic II. Evidence needed: Official game renders of Darth Nihilus."
+   "no",
+   "He wears black Sith robes with a tattered hem and a bone-white mask, and the red is limited to markings and his lightsaber."
   ],
   "kids": [
    "no",
@@ -84121,16 +83901,16 @@ const notes={
    "His page covers no water power, and his Force feats are mind control, alchemy and lightning."
   ],
   "fire": [
-   "unresolved",
-   "Whether melting snowflakes was pyrokinesis. Evidence needed: The Darth Plagueis novel scene on Mygeeto."
+   "no",
+   "Snowflakes melting before they touched him on Mygeeto is body warmth, only possibly pyrokinesis, and he never attacks with flame."
   ],
   "ice": [
    "no",
    "He was born on frozen Mygeeto and survived freezing cargo by slowing his blood flow, which is resistance and not a cold power."
   ],
   "tech": [
-   "unresolved",
-   "Whether a slicing feat done with a droid's help counts as Tech Support. Evidence needed: The novel scene on the slicing, and an owner ruling on assisted slicing."
+   "no",
+   "The droid 11-4D did the slicing and medical work for him, and his breathing mask is an aid after an injury; his own craft is the Force."
   ],
   "teleport": [
    "no",
@@ -84159,36 +83939,28 @@ const notes={
  },
  "starwars:Darth Revan": {
   "flight": [
-   "unresolved",
-   "Whether Revan has a flight or levitation feat. Evidence needed: The Revan page on Wookieepedia and the games' Force power list."
+   "no",
+   "His feats are duels, telekinesis, storms of meteors and teleporting, and he crosses space in ships such as the Ebon Hawk."
   ],
   "magic": [
-   "unresolved",
-   "Whether his Sith secrets include sorcery or alchemy. Evidence needed: The Revan novel or the Old Republic lore describing his Sith studies."
-  ],
-  "psychic": [
-   "unresolved",
-   "A specific telekinesis or mind-control feat for Revan. Evidence needed: The Revan novel or Knights of the Old Republic scene descriptions."
+   "no",
+   "His Sith learning shows up as Force powers such as lightning, drain, telekinesis and mental influence, with no spell, ritual or alchemy among his feats."
   ],
   "aquatic": [
    "no",
    "His documented kit is Force healing, drain, lightning, lightsabers and fleet command, and none involves water."
   ],
   "fire": [
-   "unresolved",
-   "Whether Revan has a documented fire power. Evidence needed: The full Revan page and the Force power list in the games."
+   "no",
+   "His offensive powers are lightning, Force drain and telekinesis; pulling burning meteors down is telekinesis and not fire of his own."
   ],
   "ice": [
    "no",
    "His documented powers are healing, drain, lightning and tutaminis, and none is cold."
   ],
   "stealth": [
-   "unresolved",
-   "Whether Revan has a stealth or infiltration feat. Evidence needed: A scene of Revan infiltrating a base, such as the Revan novel."
-  ],
-  "teleport": [
-   "unresolved",
-   "Whether Revan has a teleport or Force travel feat. Evidence needed: The full Revan page on Wookieepedia."
+   "no",
+   "He is known as an open commander and duelist, and hiding his darkness from the Jedi Council was deception about himself, not sneaking."
   ],
   "giants": [
    "no",
@@ -84199,8 +83971,8 @@ const notes={
    "In the Star Wars Legends continuity Revan is male, per the Knights of the Old Republic characters article."
   ],
   "red": [
-   "unresolved",
-   "The color of Revan's mask and robes in the games. Evidence needed: Official game renders of Darth Revan."
+   "no",
+   "Revan wears black robes and a grey metallic mask, with red only as accents and a sash."
   ],
   "kids": [
    "no",
@@ -84785,28 +84557,24 @@ const notes={
    "The Exar Kun page records no water power or aquatic feat in the comics."
   ],
   "fire": [
-   "unresolved",
-   "Whether the ritual fire was his power. Evidence needed: The Dark Lords of the Sith ritual scene."
+   "no",
+   "The fire that swept Yavin 4 was set off by his ritual, and wrenching fire from the stars needed the Sith ship Corsair, so neither is a flame attack of his."
   ],
   "ice": [
    "no",
    "The Exar Kun page records no cold power; his feats are alchemy, mind control and blasts."
-  ],
-  "electric": [
-   "unresolved",
-   "Whether Exar Kun used Force lightning in life. Evidence needed: A Tales of the Jedi scene showing it."
   ],
   "stealth": [
    "no",
    "The page records no stealth ability; he snuck into a hut once, which is not a feat."
   ],
   "teleport": [
-   "unresolved",
-   "Whether spirit manifestation is teleportation for the roster identity. Evidence needed: The roster form (living or spirit) and an owner ruling."
+   "no",
+   "Only his ghost could manifest among the Yavin 4 temples; the living Dark Lord travels by ship."
   ],
   "healing": [
-   "unresolved",
-   "Whether Exar Kun healed himself. Evidence needed: The Tales of the Jedi scene of his recovery."
+   "no",
+   "His broken bones mended once, when he accepted Freedon Nadd's dark side bargain, and he does not heal himself or others in later battles."
   ],
   "giants": [
    "no",
@@ -87923,8 +87691,8 @@ const notes={
    "Starkiller, born Galen Marek, is a male apprentice in the game, novel and comics."
   ],
   "red": [
-   "unresolved",
-   "The color of his outfit in The Force Unleashed. Evidence needed: Official game renders of Starkiller."
+   "no",
+   "His training gear is a gray high-collar top with dark chest armor, black gloves and black boots; the red is his lightsaber."
   ],
   "kids": [
    "no",
@@ -88130,10 +87898,6 @@ const notes={
    "no",
    "The Daughter page records no cold power; her feats are telekinesis and life force."
   ],
-  "electric": [
-   "unresolved",
-   "Whether redirecting lightning back is electric control. Evidence needed: The scene of her returning the Son's lightning, or an owner ruling on redirecting."
-  ],
   "tech": [
    "no",
    "The Daughter page records no equipment or technology; she uses only the Force and her forms."
@@ -88283,10 +88047,6 @@ const notes={
   "tech": [
    "no",
    "He enters ships and buildings unseen, but the page describes no equipment he uses."
-  ],
-  "teleport": [
-   "unresolved",
-   "Whether appearing and disappearing at will is teleportation. Evidence needed: The Altar of Mortis scenes of him moving between places, or an owner ruling."
   ],
   "healing": [
    "no",

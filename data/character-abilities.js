@@ -17321,9 +17321,608 @@ const CHARACTER_ABILITY_RECORDS_VERIFY_MUPPETS_1 = {
     }
   ]
 };
+/* Hourly campaign check, questions the first batches left open (2026-12-24). */
+const CHARACTER_ABILITY_RECORDS_VERIFY_OPEN_1 = {
+  "games:Sonya Blade": [
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-weapon"
+      ],
+      "kind": "fire-weapon",
+      "feat": "Her Kiss of Death blows a flame that burns the opponent, a trademark finisher since the first Mortal Kombat, and her combat drone carries a flamethrower.",
+      "source": "https://mortalkombat.fandom.com/wiki/Sonya_Blade",
+      "continuity": "Mortal Kombat series (Midway and NetherRealm games, 1992-2023) and its comics, Special Forces officer",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-weapon"
+      ],
+      "kind": "electric-weapon",
+      "feat": "She fights with stun grenades that electrocute foes and a combat drone fitted with an electroshock weapon and electric homing missiles.",
+      "source": "https://mortalkombat.fandom.com/wiki/Sonya_Blade",
+      "continuity": "Mortal Kombat series (Midway and NetherRealm games, 1992-2023) and its comics, Special Forces officer",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "portals"
+      ],
+      "kind": "portals",
+      "feat": "Her wrist device opens techno-portals that she steps through in Mortal Kombat vs. DC Universe, although they are unstable.",
+      "source": "https://mortalkombat.fandom.com/wiki/Sonya_Blade",
+      "continuity": "Mortal Kombat series (Midway and NetherRealm games, 1992-2023) and its comics, Special Forces officer",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "games:Shang Tsung": [
+    {
+      "tag": "tech",
+      "tags": [
+        "inventor"
+      ],
+      "kind": "inventor",
+      "feat": "He calls himself an inventor, engineered Mileena and Meat through genetic experiments, brews serums and runs a Forge that builds new gear.",
+      "source": "https://mortalkombat.fandom.com/wiki/Shang_Tsung",
+      "continuity": "Mortal Kombat series (Midway and NetherRealm games, 1992-2023) and its comics, soul-stealing sorcerer; Crowned Shang Tsung is a separate form record",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "As Damashi he slipped into another timeline unrecognized and steered its rulers, and he impersonates Raiden in Shaolin Monks.",
+      "source": "https://mortalkombat.fandom.com/wiki/Shang_Tsung",
+      "continuity": "Mortal Kombat series (Midway and NetherRealm games, 1992-2023) and its comics, soul-stealing sorcerer; Crowned Shang Tsung is a separate form record",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "games:Motaro": [
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "The licensed 1:12 scale Motaro stands about 9.5 inches (240 mm), which scales to roughly nine and a half feet, matching the over nine feet in a feat compilation.",
+      "source": "https://www.toyark.com/?p=395576",
+      "continuity": "Mortal Kombat series (Midway and NetherRealm games, 1992-2023) and its comics, Centaurian general; the Minotaur Motaro is a separate form record",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "games:Shao Kahn": [
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "His Ridicule makes the opponent catch fire with a green flame, and his Explosive Ball is a green fireball.",
+      "source": "https://mortalkombat.fandom.com/wiki/Shao_Kahn",
+      "continuity": "Emperor of Outworld across the Mortal Kombat games (1993-2023, original timeline) and the MK comics; the MK1 General Shao incarnation is its own form record.",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "games:Akuma": [
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-control"
+      ],
+      "kind": "electric-control",
+      "feat": "His Kongou Kokuretsuzan super strikes the ground and generates lightning and waves of energy around him.",
+      "source": "https://streetfighter.fandom.com/wiki/Akuma",
+      "continuity": "Street Fighter series (Capcom games 1994-2023), Street Fighter Alpha: The Animation and UDON comics; Shin Akuma and Oni Akuma are separate form records",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "games:Sagat": [
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "His Tiger Destruction is imbued with flames in Street Fighter IV, and his Tiger Assault kicks are embedded with fire in Street Fighter V.",
+      "source": "https://streetfighter.fandom.com/wiki/Sagat",
+      "continuity": "Street Fighter series (Capcom games 1991-2023), Street Fighter II V, Street Fighter II: The Animated Movie and UDON comics",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "starwars:Abeloth": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "She passes as Callista Ming, Akanah and Dyon Stadd, fooling people who knew them, and hides her presence so Jedi cannot sense her.",
+      "source": "https://starwars.fandom.com/wiki/Abeloth",
+      "continuity": "Star Wars Legends (Fate of the Jedi novel series)",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "starwars:The Son": [
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "He appears and disappears at will inside secured places, and teleports onto the Jedi's ship in flight and into the Father's monastery.",
+      "source": "https://comicvine.gamespot.com/forums/gen-discussion-1/the-son-of-mortis-respect-thread-1773886/",
+      "continuity": "Star Wars Canon (The Clone Wars season 3, Mortis arc); the Legends article treats the same events",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "starwars:The Daughter": [
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-control"
+      ],
+      "kind": "electric-control",
+      "feat": "She catches the Son's Force lightning, absorbs it and bends it back toward him, the same redirecting feat already counted for Zuko.",
+      "source": "https://starwars.fandom.com/wiki/Daughter",
+      "continuity": "Star Wars Canon (The Clone Wars season 3, Mortis arc); the Legends article treats the same events",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "starwars:Darth Revan": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "telekinesis"
+      ],
+      "kind": "telekinesis",
+      "feat": "He hurls Vitiate to the ground, calls meteors down on the Foundry and fights with extra lightsabers held by the Force.",
+      "source": "https://comicvine.gamespot.com/revan/4005-46930/",
+      "continuity": "Star Wars Legends (Knights of the Old Republic games, The Old Republic, the Revan novel)",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "He uses the rare ability to teleport to escape the Foundry and to move around the battlefield on Yavin IV.",
+      "source": "https://comicvine.gamespot.com/revan/4005-46930/",
+      "continuity": "Star Wars Legends (Knights of the Old Republic games, The Old Republic, the Revan novel)",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "starwars:Darth Bane": [
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "He uses his Sith power to summon fire in Bane of the Sith, and can superheat his body enough to set robes aflame.",
+      "source": "https://dmbempire.forumotion.com/t179-darth-bane-respect-thread",
+      "continuity": "Star Wars Legends (Darth Bane novel trilogy); only a few later canon references",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "His orbalisk armor gives him a healing factor strong enough to close lightsaber cuts instantly.",
+      "source": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/StarWarsRiseOfTheEmpireEraSith",
+      "continuity": "Star Wars Legends (Darth Bane novel trilogy); only a few later canon references",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "starwars:Exar Kun": [
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-control"
+      ],
+      "kind": "electric-control",
+      "feat": "He used Force lightning while alive, losing it only after death, and is shown using it in the Jedi Archives.",
+      "source": "https://starwars.fandom.com/wiki/Exar_Kun/Legends",
+      "continuity": "Star Wars Legends (Tales of the Jedi comics, Jedi Search and Dark Apprentice novels)",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "mcu:Arishem the Judge": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Celestials fly under their own power, at Shift-Z speed in an atmosphere and Class 5000 speed in space, and Arishem belongs to that species.",
+      "source": "https://classicmarvelforever.com/cast/celestials.htm",
+      "continuity": "Marvel Cinematic Universe (Eternals 2021) and Marvel Comics (Eternals 1976 series, Fourth Host)",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "powered-armor"
+      ],
+      "kind": "powered-armor",
+      "feat": "Celestials wear thought-controlled armored suits, often built of Vibranium, that can be taken off, so the armor Arishem wears is powered armor and not a body.",
+      "source": "https://marvel.fandom.com/wiki/Celestials",
+      "continuity": "Marvel Cinematic Universe (Eternals 2021) and Marvel Comics (Eternals 1976 series, Fourth Host)",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "Celestials can teleport themselves and others with Class 5000 ability and unlimited range, a species power that Arishem shares.",
+      "source": "https://classicmarvelforever.com/cast/celestials.htm",
+      "continuity": "Marvel Cinematic Universe (Eternals 2021) and Marvel Comics (Eternals 1976 series, Fourth Host)",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "mcu:Tiamut the Dreaming Celestial": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Celestials fly under their own power, at Shift-Z speed in an atmosphere and Class 5000 speed in space, and Tiamut belongs to that species.",
+      "source": "https://classicmarvelforever.com/cast/celestials.htm",
+      "continuity": "Marvel Cinematic Universe (Eternals 2021) and Marvel Comics (the Dreaming Celestial storyline)",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "powered-armor"
+      ],
+      "kind": "powered-armor",
+      "feat": "Celestials wear thought-controlled armored suits, often built of Vibranium, that can be taken off, so the armor Tiamut wears is powered armor and not a body.",
+      "source": "https://marvel.fandom.com/wiki/Celestials",
+      "continuity": "Marvel Cinematic Universe (Eternals 2021) and Marvel Comics (the Dreaming Celestial storyline)",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "Celestials can teleport themselves and others with Class 5000 ability and unlimited range, a species power that Tiamut shares.",
+      "source": "https://classicmarvelforever.com/cast/celestials.htm",
+      "continuity": "Marvel Cinematic Universe (Eternals 2021) and Marvel Comics (the Dreaming Celestial storyline)",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "mcu:Eson the Searcher": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Celestials fly under their own power, at Shift-Z speed in an atmosphere and Class 5000 speed in space, and Eson belongs to that species.",
+      "source": "https://classicmarvelforever.com/cast/celestials.htm",
+      "continuity": "Marvel Comics (Fourth Host) and the Marvel Cinematic Universe (Guardians of the Galaxy 2014 recording)",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "powered-armor"
+      ],
+      "kind": "powered-armor",
+      "feat": "Celestials wear thought-controlled armored suits, often built of Vibranium, that can be taken off, so the armor Eson wears is powered armor and not a body.",
+      "source": "https://marvel.fandom.com/wiki/Celestials",
+      "continuity": "Marvel Comics (Fourth Host) and the Marvel Cinematic Universe (Guardians of the Galaxy 2014 recording)",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "Celestials can teleport themselves and others with Class 5000 ability and unlimited range, a species power that Eson shares.",
+      "source": "https://classicmarvelforever.com/cast/celestials.htm",
+      "continuity": "Marvel Comics (Fourth Host) and the Marvel Cinematic Universe (Guardians of the Galaxy 2014 recording)",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "mcu:Exitar the Exterminator": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Celestials fly under their own power, at Shift-Z speed in an atmosphere and Class 5000 speed in space, and Exitar belongs to that species.",
+      "source": "https://classicmarvelforever.com/cast/celestials.htm",
+      "continuity": "Marvel Comics (Thor, Fourth Host); no Marvel Cinematic Universe depiction",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "powered-armor"
+      ],
+      "kind": "powered-armor",
+      "feat": "Celestials wear thought-controlled armored suits, often built of Vibranium, that can be taken off, so the armor Exitar wears is powered armor and not a body.",
+      "source": "https://marvel.fandom.com/wiki/Celestials",
+      "continuity": "Marvel Comics (Thor, Fourth Host); no Marvel Cinematic Universe depiction",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "Celestials can teleport themselves and others with Class 5000 ability and unlimited range, a species power that Exitar shares.",
+      "source": "https://classicmarvelforever.com/cast/celestials.htm",
+      "continuity": "Marvel Comics (Thor, Fourth Host); no Marvel Cinematic Universe depiction",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "mcu:Nezarr the Calculator": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Celestials fly under their own power, at Shift-Z speed in an atmosphere and Class 5000 speed in space, and Nezarr belongs to that species.",
+      "source": "https://classicmarvelforever.com/cast/celestials.htm",
+      "continuity": "Marvel Comics (Fourth Host, Thor #300); the Celestial in Eternals is not identified as him",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "powered-armor"
+      ],
+      "kind": "powered-armor",
+      "feat": "Celestials wear thought-controlled armored suits, often built of Vibranium, that can be taken off, so the armor Nezarr wears is powered armor and not a body.",
+      "source": "https://marvel.fandom.com/wiki/Celestials",
+      "continuity": "Marvel Comics (Fourth Host, Thor #300); the Celestial in Eternals is not identified as him",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "Celestials can teleport themselves and others with Class 5000 ability and unlimited range, a species power that Nezarr shares.",
+      "source": "https://classicmarvelforever.com/cast/celestials.htm",
+      "continuity": "Marvel Comics (Fourth Host, Thor #300); the Celestial in Eternals is not identified as him",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "mcu:Ziran the Tester": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Celestials fly under their own power, at Shift-Z speed in an atmosphere and Class 5000 speed in space, and Ziran belongs to that species.",
+      "source": "https://classicmarvelforever.com/cast/celestials.htm",
+      "continuity": "Marvel Comics (Fourth Host); no Marvel Cinematic Universe depiction",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "powered-armor"
+      ],
+      "kind": "powered-armor",
+      "feat": "Celestials wear thought-controlled armored suits, often built of Vibranium, that can be taken off, so the armor Ziran wears is powered armor and not a body.",
+      "source": "https://marvel.fandom.com/wiki/Celestials",
+      "continuity": "Marvel Comics (Fourth Host); no Marvel Cinematic Universe depiction",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "Celestials can teleport themselves and others with Class 5000 ability and unlimited range, a species power that Ziran shares.",
+      "source": "https://classicmarvelforever.com/cast/celestials.htm",
+      "continuity": "Marvel Comics (Fourth Host); no Marvel Cinematic Universe depiction",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "mcu:Jemiah the Analyzer": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Celestials fly under their own power, at Shift-Z speed in an atmosphere and Class 5000 speed in space, and Jemiah belongs to that species.",
+      "source": "https://classicmarvelforever.com/cast/celestials.htm",
+      "continuity": "Marvel Comics (Fourth Host); a Celestial resembling him is shown creating stars in Eternals but is not named on screen",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "powered-armor"
+      ],
+      "kind": "powered-armor",
+      "feat": "Celestials wear thought-controlled armored suits, often built of Vibranium, that can be taken off, so the armor Jemiah wears is powered armor and not a body.",
+      "source": "https://marvel.fandom.com/wiki/Celestials",
+      "continuity": "Marvel Comics (Fourth Host); a Celestial resembling him is shown creating stars in Eternals but is not named on screen",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "Celestials can teleport themselves and others with Class 5000 ability and unlimited range, a species power that Jemiah shares.",
+      "source": "https://classicmarvelforever.com/cast/celestials.htm",
+      "continuity": "Marvel Comics (Fourth Host); a Celestial resembling him is shown creating stars in Eternals but is not named on screen",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "mcu:Gammenon the Gatherer": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Celestials fly under their own power, at Shift-Z speed in an atmosphere and Class 5000 speed in space, and Gammenon belongs to that species.",
+      "source": "https://classicmarvelforever.com/cast/celestials.htm",
+      "continuity": "Marvel Comics (Fourth Host); not named in the Marvel Cinematic Universe",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "powered-armor"
+      ],
+      "kind": "powered-armor",
+      "feat": "Celestials wear thought-controlled armored suits, often built of Vibranium, that can be taken off, so the armor Gammenon wears is powered armor and not a body.",
+      "source": "https://marvel.fandom.com/wiki/Celestials",
+      "continuity": "Marvel Comics (Fourth Host); not named in the Marvel Cinematic Universe",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "Celestials can teleport themselves and others with Class 5000 ability and unlimited range, a species power that Gammenon shares.",
+      "source": "https://classicmarvelforever.com/cast/celestials.htm",
+      "continuity": "Marvel Comics (Fourth Host); not named in the Marvel Cinematic Universe",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "mcu:Hargen the Measurer": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Celestials fly under their own power, at Shift-Z speed in an atmosphere and Class 5000 speed in space, and Hargen belongs to that species.",
+      "source": "https://classicmarvelforever.com/cast/celestials.htm",
+      "continuity": "Marvel Comics (Fourth Host); not named in the Marvel Cinematic Universe",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "powered-armor"
+      ],
+      "kind": "powered-armor",
+      "feat": "Celestials wear thought-controlled armored suits, often built of Vibranium, that can be taken off, so the armor Hargen wears is powered armor and not a body.",
+      "source": "https://marvel.fandom.com/wiki/Celestials",
+      "continuity": "Marvel Comics (Fourth Host); not named in the Marvel Cinematic Universe",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "Celestials can teleport themselves and others with Class 5000 ability and unlimited range, a species power that Hargen shares.",
+      "source": "https://classicmarvelforever.com/cast/celestials.htm",
+      "continuity": "Marvel Comics (Fourth Host); not named in the Marvel Cinematic Universe",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "mcu:Oneg the Prober": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Celestials fly under their own power, at Shift-Z speed in an atmosphere and Class 5000 speed in space, and Oneg belongs to that species.",
+      "source": "https://classicmarvelforever.com/cast/celestials.htm",
+      "continuity": "Marvel Comics (Fourth Host); not named in the Marvel Cinematic Universe",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "powered-armor"
+      ],
+      "kind": "powered-armor",
+      "feat": "Celestials wear thought-controlled armored suits, often built of Vibranium, that can be taken off, so the armor Oneg wears is powered armor and not a body.",
+      "source": "https://marvel.fandom.com/wiki/Celestials",
+      "continuity": "Marvel Comics (Fourth Host); not named in the Marvel Cinematic Universe",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "Celestials can teleport themselves and others with Class 5000 ability and unlimited range, a species power that Oneg shares.",
+      "source": "https://classicmarvelforever.com/cast/celestials.htm",
+      "continuity": "Marvel Comics (Fourth Host); not named in the Marvel Cinematic Universe",
+      "audit": "2026-12-24-verify"
+    }
+  ],
+  "mcu:Tefral the Surveyor": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Celestials fly under their own power, at Shift-Z speed in an atmosphere and Class 5000 speed in space, and Tefral belongs to that species.",
+      "source": "https://classicmarvelforever.com/cast/celestials.htm",
+      "continuity": "Marvel Comics (Fourth Host); not named in the Marvel Cinematic Universe",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "powered-armor"
+      ],
+      "kind": "powered-armor",
+      "feat": "Celestials wear thought-controlled armored suits, often built of Vibranium, that can be taken off, so the armor Tefral wears is powered armor and not a body.",
+      "source": "https://marvel.fandom.com/wiki/Celestials",
+      "continuity": "Marvel Comics (Fourth Host); not named in the Marvel Cinematic Universe",
+      "audit": "2026-12-24-verify"
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "Celestials can teleport themselves and others with Class 5000 ability and unlimited range, a species power that Tefral shares.",
+      "source": "https://classicmarvelforever.com/cast/celestials.htm",
+      "continuity": "Marvel Comics (Fourth Host); not named in the Marvel Cinematic Universe",
+      "audit": "2026-12-24-verify"
+    }
+  ]
+};
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS, CHARACTER_ABILITY_RECORDS_EDITING_HUB, CHARACTER_ABILITY_RECORDS_VERIFY_DC_1, CHARACTER_ABILITY_RECORDS_VERIFY_DC_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_1, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_4, CHARACTER_ABILITY_RECORDS_VERIFY_FLASH_THOR, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_1, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_2, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_1, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_2, CHARACTER_ABILITY_RECORDS_VERIFY_HARRYPOTTER_1, CHARACTER_ABILITY_RECORDS_VERIFY_LOTR_1, CHARACTER_ABILITY_RECORDS_VERIFY_POKEMON_1, CHARACTER_ABILITY_RECORDS_VERIFY_MUPPETS_1]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS, CHARACTER_ABILITY_RECORDS_EDITING_HUB, CHARACTER_ABILITY_RECORDS_VERIFY_DC_1, CHARACTER_ABILITY_RECORDS_VERIFY_DC_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_1, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_4, CHARACTER_ABILITY_RECORDS_VERIFY_FLASH_THOR, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_1, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_2, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_1, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_2, CHARACTER_ABILITY_RECORDS_VERIFY_HARRYPOTTER_1, CHARACTER_ABILITY_RECORDS_VERIFY_LOTR_1, CHARACTER_ABILITY_RECORDS_VERIFY_POKEMON_1, CHARACTER_ABILITY_RECORDS_VERIFY_MUPPETS_1, CHARACTER_ABILITY_RECORDS_VERIFY_OPEN_1]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -17726,17 +18325,17 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Franklin Richards": ["healing", "heals-others"],
     "Stick": ["psychic", "telepathy", "stealth", "infiltration"],
     "The Watcher": ["flight", "natural-flight", "magic", "innate-magic", "psychic", "telekinesis", "stealth", "infiltration", "teleport", "teleports-others"],
-    "Arishem the Judge": ["psychic", "telekinesis", "healing", "self-regeneration", "giants", "giant-sized"],
-    "Tiamut the Dreaming Celestial": ["psychic", "telekinesis", "healing", "self-regeneration", "giants", "giant-sized"],
-    "Eson the Searcher": ["psychic", "telekinesis", "healing", "self-regeneration", "giants", "giant-sized"],
-    "Exitar the Exterminator": ["psychic", "telekinesis", "healing", "self-regeneration", "giants", "giant-sized"],
-    "Nezarr the Calculator": ["psychic", "telekinesis", "healing", "self-regeneration", "giants", "giant-sized"],
-    "Ziran the Tester": ["psychic", "telekinesis", "healing", "self-regeneration", "giants", "giant-sized"],
-    "Jemiah the Analyzer": ["psychic", "telekinesis", "healing", "self-regeneration", "giants", "giant-sized"],
-    "Gammenon the Gatherer": ["psychic", "telekinesis", "healing", "self-regeneration", "giants", "giant-sized"],
-    "Hargen the Measurer": ["psychic", "telekinesis", "healing", "self-regeneration", "giants", "giant-sized"],
-    "Oneg the Prober": ["psychic", "telekinesis", "healing", "self-regeneration", "giants", "giant-sized"],
-    "Tefral the Surveyor": ["psychic", "telekinesis", "healing", "self-regeneration", "giants", "giant-sized"],
+    "Arishem the Judge": ["flight", "natural-flight", "psychic", "telekinesis", "tech", "powered-armor", "teleport", "self-teleport", "healing", "self-regeneration", "giants", "giant-sized"],
+    "Tiamut the Dreaming Celestial": ["flight", "natural-flight", "psychic", "telekinesis", "tech", "powered-armor", "teleport", "self-teleport", "healing", "self-regeneration", "giants", "giant-sized"],
+    "Eson the Searcher": ["flight", "natural-flight", "psychic", "telekinesis", "tech", "powered-armor", "teleport", "self-teleport", "healing", "self-regeneration", "giants", "giant-sized"],
+    "Exitar the Exterminator": ["flight", "natural-flight", "psychic", "telekinesis", "tech", "powered-armor", "teleport", "self-teleport", "healing", "self-regeneration", "giants", "giant-sized"],
+    "Nezarr the Calculator": ["flight", "natural-flight", "psychic", "telekinesis", "tech", "powered-armor", "teleport", "self-teleport", "healing", "self-regeneration", "giants", "giant-sized"],
+    "Ziran the Tester": ["flight", "natural-flight", "psychic", "telekinesis", "tech", "powered-armor", "teleport", "self-teleport", "healing", "self-regeneration", "giants", "giant-sized"],
+    "Jemiah the Analyzer": ["flight", "natural-flight", "psychic", "telekinesis", "tech", "powered-armor", "teleport", "self-teleport", "healing", "self-regeneration", "giants", "giant-sized"],
+    "Gammenon the Gatherer": ["flight", "natural-flight", "psychic", "telekinesis", "tech", "powered-armor", "teleport", "self-teleport", "healing", "self-regeneration", "giants", "giant-sized"],
+    "Hargen the Measurer": ["flight", "natural-flight", "psychic", "telekinesis", "tech", "powered-armor", "teleport", "self-teleport", "healing", "self-regeneration", "giants", "giant-sized"],
+    "Oneg the Prober": ["flight", "natural-flight", "psychic", "telekinesis", "tech", "powered-armor", "teleport", "self-teleport", "healing", "self-regeneration", "giants", "giant-sized"],
+    "Tefral the Surveyor": ["flight", "natural-flight", "psychic", "telekinesis", "tech", "powered-armor", "teleport", "self-teleport", "healing", "self-regeneration", "giants", "giant-sized"],
     "Cyclops": ["flight", "pilot", "tech", "gadgets"],
     "Storm": ["flight", "natural-flight", "magic", "magic-item", "aquatic", "water-breathing", "water-control", "ice", "ice-control", "electric", "electric-control", "stealth", "infiltration", "teleport", "dimensional-transport"],
     "Rogue": ["flight", "natural-flight", "fire", "fire-control", "healing", "self-regeneration"],
@@ -18148,22 +18747,22 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Agent 47": ["stealth", "infiltration"],
     "Bayonetta": ["flight", "natural-flight", "magic", "spellcaster"],
     "Ken Masters": ["fire", "fire-control"],
-    "Akuma": ["aquatic", "swimmer", "fire", "fire-control", "teleport", "self-teleport"],
+    "Akuma": ["aquatic", "swimmer", "fire", "fire-control", "electric", "electric-control", "teleport", "self-teleport"],
     "Cammy": ["tech", "gadgets", "stealth", "infiltration"],
     "Zangief": [],
     "Dhalsim": ["flight", "glide", "magic", "spellcaster", "psychic", "telekinesis", "fire", "fire-control", "teleport", "self-teleport"],
-    "Sagat": [],
+    "Sagat": ["fire", "fire-control"],
     "Blanka": ["electric", "electric-control"],
     "Sakura Kasugano": [],
     "Johnny Cage": ["magic", "spellcaster"],
     "Kitana": ["flight", "glide", "magic", "spellcaster", "teleport", "self-teleport"],
     "Kano": ["fire", "fire-weapon", "tech", "cyborg"],
-    "Sonya Blade": ["tech", "gadgets"],
+    "Sonya Blade": ["fire", "fire-weapon", "electric", "electric-weapon", "tech", "gadgets", "teleport", "portals"],
     "Jax": ["tech", "cyborg"],
-    "Shang Tsung": ["magic", "spellcaster", "fire", "fire-control", "teleport", "self-teleport", "healing", "self-regeneration"],
+    "Shang Tsung": ["magic", "spellcaster", "fire", "fire-control", "tech", "inventor", "stealth", "infiltration", "teleport", "self-teleport", "healing", "self-regeneration"],
     "Goro": ["fire", "fire-control", "giants", "giant-sized"],
-    "Shao Kahn": ["magic", "spellcaster", "psychic", "telekinesis", "teleport", "self-teleport", "healing", "self-regeneration"],
-    "Motaro": ["teleport", "self-teleport"],
+    "Shao Kahn": ["magic", "spellcaster", "psychic", "telekinesis", "fire", "fire-control", "teleport", "self-teleport", "healing", "self-regeneration"],
+    "Motaro": ["teleport", "self-teleport", "giants", "giant-sized"],
     "Wario": ["flight", "powered-flight", "fire", "fire-weapon"],
     "Spawn": ["flight", "powered-flight", "magic", "innate-magic", "psychic", "mind-control", "fire", "fire-control", "stealth", "invisibility", "teleport", "self-teleport", "healing", "self-regeneration"],
   }),
@@ -18419,15 +19018,15 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Wicket": [],
     "Jar Jar Binks": ["aquatic", "water-breathing", "swimmer"],
     "Watto": ["flight", "natural-flight"],
-    "Abeloth": ["psychic", "telekinesis", "mind-control", "electric", "electric-control", "healing", "self-regeneration"],
+    "Abeloth": ["psychic", "telekinesis", "mind-control", "electric", "electric-control", "stealth", "infiltration", "healing", "self-regeneration"],
     "The Father": ["flight", "natural-flight", "psychic", "telekinesis", "mind-control", "teleport", "self-teleport"],
-    "The Son": ["flight", "natural-flight", "psychic", "telekinesis", "electric", "electric-control", "stealth", "infiltration"],
-    "The Daughter": ["flight", "natural-flight", "psychic", "telekinesis", "healing", "heals-others"],
-    "Darth Revan": ["electric", "electric-control", "tech", "gadgets", "healing", "heals-others"],
-    "Darth Bane": ["magic", "spellcaster", "psychic", "telekinesis", "electric", "electric-control"],
+    "The Son": ["flight", "natural-flight", "psychic", "telekinesis", "electric", "electric-control", "stealth", "infiltration", "teleport", "self-teleport"],
+    "The Daughter": ["flight", "natural-flight", "psychic", "telekinesis", "electric", "electric-control", "healing", "heals-others"],
+    "Darth Revan": ["psychic", "telekinesis", "electric", "electric-control", "tech", "gadgets", "teleport", "self-teleport", "healing", "heals-others"],
+    "Darth Bane": ["magic", "spellcaster", "psychic", "telekinesis", "fire", "fire-control", "electric", "electric-control", "healing", "self-regeneration"],
     "Darth Plagueis": ["magic", "spellcaster", "psychic", "telekinesis", "electric", "electric-control", "stealth", "infiltration", "healing", "heals-others"],
     "Darth Nihilus": ["psychic", "telekinesis"],
-    "Exar Kun": ["magic", "spellcaster", "psychic", "telekinesis", "mind-control", "tech", "inventor"],
+    "Exar Kun": ["magic", "spellcaster", "psychic", "telekinesis", "mind-control", "electric", "electric-control", "tech", "inventor"],
     "Starkiller": ["flight", "pilot", "psychic", "telekinesis", "mind-control", "electric", "electric-control", "tech", "gadgets", "stealth", "infiltration"],
   }),
   dc: Object.freeze({
@@ -18963,6 +19562,7 @@ const CHARACTER_ABILITY_SOURCE_TIERS = Object.freeze({
   'sideshow.com':'editorial', 'looper.com':'editorial', 'seibertron.com':'community', 'americanliterature.com':'community',
   'catalog.afi.com':'editorial', 'imfdb.org':'editorial', 'cbr.com':'editorial', 'gamerant.com':'editorial', 'gamesradar.com':'editorial', 'filmsite.org':'editorial',
   // community: open-edit wikis, fan sites and guide aggregators
+  'classicmarvelforever.com':'community', 'dmbempire.forumotion.com':'community', 'toyark.com':'community',
   'en.wikipedia.org':'community', 'tvtropes.org':'community', 'comicvine.gamespot.com':'community', 'comicvine.com':'community',
   'mariowiki.com':'community', 'zeldawiki.wiki':'community', 'strategywiki.org':'community', 'wikirby.com':'community',
   'ssbwiki.com':'community', 'halopedia.org':'community', 'theportalwiki.com':'community',

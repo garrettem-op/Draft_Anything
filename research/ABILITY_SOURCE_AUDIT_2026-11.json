@@ -1,20 +1,20 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "c4b0035e7d2975768f5a54d1c59a110326d7ff2f7eab232378426ee52ad7f33e",
- "grants": 2484,
+ "indexDigest": "f76a4c2e1b6fd72d80c4549a3c5b4ec2ba423ee22989185902d0e154328ea56e",
+ "grants": 2534,
  "totals": {
   "owner-ruling": 38,
   "corroborated": 11,
-  "credible": 1427,
-  "needs-review": 753,
+  "credible": 1476,
+  "needs-review": 754,
   "investigate": 0,
   "unsourced": 255
  },
  "checkedBy": {
   "owner": 38,
   "review": 449,
-  "automated": 1742,
+  "automated": 1792,
   "none": 255
  },
  "byPool": {
@@ -29,7 +29,7 @@
   "mcu": {
    "owner-ruling": 4,
    "corroborated": 0,
-   "credible": 186,
+   "credible": 219,
    "needs-review": 284,
    "investigate": 0,
    "unsourced": 91
@@ -53,7 +53,7 @@
   "games": {
    "owner-ruling": 2,
    "corroborated": 0,
-   "credible": 245,
+   "credible": 254,
    "needs-review": 79,
    "investigate": 0,
    "unsourced": 17
@@ -69,8 +69,8 @@
   "starwars": {
    "owner-ruling": 1,
    "corroborated": 0,
-   "credible": 137,
-   "needs-review": 9,
+   "credible": 144,
+   "needs-review": 10,
    "investigate": 0,
    "unsourced": 22
   },
@@ -127,7 +127,7 @@
   "flight": {
    "owner-ruling": 6,
    "corroborated": 0,
-   "credible": 226,
+   "credible": 237,
    "needs-review": 125,
    "investigate": 0,
    "unsourced": 73
@@ -143,7 +143,7 @@
   "psychic": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 130,
+   "credible": 131,
    "needs-review": 68,
    "investigate": 0,
    "unsourced": 21
@@ -159,7 +159,7 @@
   "fire": {
    "owner-ruling": 1,
    "corroborated": 3,
-   "credible": 110,
+   "credible": 114,
    "needs-review": 30,
    "investigate": 0,
    "unsourced": 15
@@ -175,7 +175,7 @@
   "electric": {
    "owner-ruling": 2,
    "corroborated": 0,
-   "credible": 97,
+   "credible": 101,
    "needs-review": 47,
    "investigate": 0,
    "unsourced": 17
@@ -183,7 +183,7 @@
   "tech": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 113,
+   "credible": 125,
    "needs-review": 92,
    "investigate": 0,
    "unsourced": 32
@@ -191,15 +191,15 @@
   "stealth": {
    "owner-ruling": 8,
    "corroborated": 0,
-   "credible": 146,
-   "needs-review": 93,
+   "credible": 147,
+   "needs-review": 94,
    "investigate": 0,
    "unsourced": 4
   },
   "teleport": {
    "owner-ruling": 7,
    "corroborated": 0,
-   "credible": 132,
+   "credible": 146,
    "needs-review": 49,
    "investigate": 0,
    "unsourced": 13
@@ -207,7 +207,7 @@
   "healing": {
    "owner-ruling": 1,
    "corroborated": 0,
-   "credible": 103,
+   "credible": 104,
    "needs-review": 122,
    "investigate": 0,
    "unsourced": 12
@@ -215,7 +215,7 @@
   "giants": {
    "owner-ruling": 6,
    "corroborated": 2,
-   "credible": 69,
+   "credible": 70,
    "needs-review": 28,
    "investigate": 0,
    "unsourced": 7
@@ -224,8 +224,8 @@
  "communityOnly": {
   "owner-ruling": 31,
   "corroborated": 1,
-  "credible": 1130,
-  "needs-review": 691,
+  "credible": 1179,
+  "needs-review": 692,
   "investigate": 0,
   "unsourced": 0
  },
@@ -233,7 +233,7 @@
   "community\tminecraft.wiki": 7,
   "community\ten.wikipedia.org": 673,
   "official\ttombraider.com": 1,
-  "community\t*.fandom.com": 978,
+  "community\t*.fandom.com": 1000,
   "official\tstarwars.com": 33,
   "official\tmarvel.com": 13,
   "community\tvimeo.com": 1,
@@ -251,11 +251,11 @@
   "editorial\tsideshow.com": 1,
   "editorial\tthemarysue.com": 1,
   "editorial\tfxguide.com": 1,
-  "community\ttvtropes.org": 12,
+  "community\ttvtropes.org": 13,
   "editorial\tthewrap.com": 1,
   "community\tcomicbasics.com": 1,
   "community\tfortressofsolitude.co.za": 1,
-  "community\tcomicvine.gamespot.com": 22,
+  "community\tcomicvine.gamespot.com": 25,
   "community\tmarvelcodex.com": 1,
   "community\tautoassembly.org.uk": 1,
   "community\tseibertron.com": 1,
@@ -302,8 +302,11 @@
   "editorial\ttcm.com": 5,
   "community\tdcuguide.com": 3,
   "community\tmultiversus.wiki.gg": 1,
+  "community\tclassicmarvelforever.com": 22,
+  "community\ttoyark.com": 1,
   "editorial\tcomicbook.com": 1,
   "community\tcomicvine.com": 1,
+  "community\tdmbempire.forumotion.com": 1,
   "community\tuncannyxmen.net": 6,
   "community\tvengeanceunbound.blogspot.com": 2,
   "community\tmightyavengers.net": 2,
@@ -7770,6 +7773,19 @@
    "id": "mcu:Arishem the Judge",
    "pool": "mcu",
    "character": "Arishem the Judge",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://classicmarvelforever.com/cast/celestials.htm"
+  },
+  {
+   "id": "mcu:Arishem the Judge",
+   "pool": "mcu",
+   "character": "Arishem the Judge",
    "tag": "psychic",
    "status": "credible",
    "checkedBy": "review",
@@ -7778,6 +7794,32 @@
     "community"
    ],
    "source": "https://marvel.fandom.com/wiki/Celestials"
+  },
+  {
+   "id": "mcu:Arishem the Judge",
+   "pool": "mcu",
+   "character": "Arishem the Judge",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Celestials"
+  },
+  {
+   "id": "mcu:Arishem the Judge",
+   "pool": "mcu",
+   "character": "Arishem the Judge",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://classicmarvelforever.com/cast/celestials.htm"
   },
   {
    "id": "mcu:Arishem the Judge",
@@ -7809,6 +7851,19 @@
    "id": "mcu:Tiamut the Dreaming Celestial",
    "pool": "mcu",
    "character": "Tiamut the Dreaming Celestial",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://classicmarvelforever.com/cast/celestials.htm"
+  },
+  {
+   "id": "mcu:Tiamut the Dreaming Celestial",
+   "pool": "mcu",
+   "character": "Tiamut the Dreaming Celestial",
    "tag": "psychic",
    "status": "credible",
    "checkedBy": "review",
@@ -7817,6 +7872,32 @@
     "community"
    ],
    "source": "https://marvel.fandom.com/wiki/Celestials"
+  },
+  {
+   "id": "mcu:Tiamut the Dreaming Celestial",
+   "pool": "mcu",
+   "character": "Tiamut the Dreaming Celestial",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Celestials"
+  },
+  {
+   "id": "mcu:Tiamut the Dreaming Celestial",
+   "pool": "mcu",
+   "character": "Tiamut the Dreaming Celestial",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://classicmarvelforever.com/cast/celestials.htm"
   },
   {
    "id": "mcu:Tiamut the Dreaming Celestial",
@@ -7848,6 +7929,19 @@
    "id": "mcu:Eson the Searcher",
    "pool": "mcu",
    "character": "Eson the Searcher",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://classicmarvelforever.com/cast/celestials.htm"
+  },
+  {
+   "id": "mcu:Eson the Searcher",
+   "pool": "mcu",
+   "character": "Eson the Searcher",
    "tag": "psychic",
    "status": "credible",
    "checkedBy": "review",
@@ -7856,6 +7950,32 @@
     "community"
    ],
    "source": "https://marvel.fandom.com/wiki/Celestials"
+  },
+  {
+   "id": "mcu:Eson the Searcher",
+   "pool": "mcu",
+   "character": "Eson the Searcher",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Celestials"
+  },
+  {
+   "id": "mcu:Eson the Searcher",
+   "pool": "mcu",
+   "character": "Eson the Searcher",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://classicmarvelforever.com/cast/celestials.htm"
   },
   {
    "id": "mcu:Eson the Searcher",
@@ -7887,6 +8007,19 @@
    "id": "mcu:Exitar the Exterminator",
    "pool": "mcu",
    "character": "Exitar the Exterminator",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://classicmarvelforever.com/cast/celestials.htm"
+  },
+  {
+   "id": "mcu:Exitar the Exterminator",
+   "pool": "mcu",
+   "character": "Exitar the Exterminator",
    "tag": "psychic",
    "status": "credible",
    "checkedBy": "review",
@@ -7895,6 +8028,32 @@
     "community"
    ],
    "source": "https://marvel.fandom.com/wiki/Celestials"
+  },
+  {
+   "id": "mcu:Exitar the Exterminator",
+   "pool": "mcu",
+   "character": "Exitar the Exterminator",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Celestials"
+  },
+  {
+   "id": "mcu:Exitar the Exterminator",
+   "pool": "mcu",
+   "character": "Exitar the Exterminator",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://classicmarvelforever.com/cast/celestials.htm"
   },
   {
    "id": "mcu:Exitar the Exterminator",
@@ -7926,6 +8085,19 @@
    "id": "mcu:Nezarr the Calculator",
    "pool": "mcu",
    "character": "Nezarr the Calculator",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://classicmarvelforever.com/cast/celestials.htm"
+  },
+  {
+   "id": "mcu:Nezarr the Calculator",
+   "pool": "mcu",
+   "character": "Nezarr the Calculator",
    "tag": "psychic",
    "status": "credible",
    "checkedBy": "review",
@@ -7934,6 +8106,32 @@
     "community"
    ],
    "source": "https://marvel.fandom.com/wiki/Celestials"
+  },
+  {
+   "id": "mcu:Nezarr the Calculator",
+   "pool": "mcu",
+   "character": "Nezarr the Calculator",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Celestials"
+  },
+  {
+   "id": "mcu:Nezarr the Calculator",
+   "pool": "mcu",
+   "character": "Nezarr the Calculator",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://classicmarvelforever.com/cast/celestials.htm"
   },
   {
    "id": "mcu:Nezarr the Calculator",
@@ -7965,6 +8163,19 @@
    "id": "mcu:Ziran the Tester",
    "pool": "mcu",
    "character": "Ziran the Tester",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://classicmarvelforever.com/cast/celestials.htm"
+  },
+  {
+   "id": "mcu:Ziran the Tester",
+   "pool": "mcu",
+   "character": "Ziran the Tester",
    "tag": "psychic",
    "status": "credible",
    "checkedBy": "review",
@@ -7973,6 +8184,32 @@
     "community"
    ],
    "source": "https://marvel.fandom.com/wiki/Celestials"
+  },
+  {
+   "id": "mcu:Ziran the Tester",
+   "pool": "mcu",
+   "character": "Ziran the Tester",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Celestials"
+  },
+  {
+   "id": "mcu:Ziran the Tester",
+   "pool": "mcu",
+   "character": "Ziran the Tester",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://classicmarvelforever.com/cast/celestials.htm"
   },
   {
    "id": "mcu:Ziran the Tester",
@@ -8004,6 +8241,19 @@
    "id": "mcu:Jemiah the Analyzer",
    "pool": "mcu",
    "character": "Jemiah the Analyzer",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://classicmarvelforever.com/cast/celestials.htm"
+  },
+  {
+   "id": "mcu:Jemiah the Analyzer",
+   "pool": "mcu",
+   "character": "Jemiah the Analyzer",
    "tag": "psychic",
    "status": "credible",
    "checkedBy": "review",
@@ -8012,6 +8262,32 @@
     "community"
    ],
    "source": "https://marvel.fandom.com/wiki/Celestials"
+  },
+  {
+   "id": "mcu:Jemiah the Analyzer",
+   "pool": "mcu",
+   "character": "Jemiah the Analyzer",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Celestials"
+  },
+  {
+   "id": "mcu:Jemiah the Analyzer",
+   "pool": "mcu",
+   "character": "Jemiah the Analyzer",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://classicmarvelforever.com/cast/celestials.htm"
   },
   {
    "id": "mcu:Jemiah the Analyzer",
@@ -8043,6 +8319,19 @@
    "id": "mcu:Gammenon the Gatherer",
    "pool": "mcu",
    "character": "Gammenon the Gatherer",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://classicmarvelforever.com/cast/celestials.htm"
+  },
+  {
+   "id": "mcu:Gammenon the Gatherer",
+   "pool": "mcu",
+   "character": "Gammenon the Gatherer",
    "tag": "psychic",
    "status": "credible",
    "checkedBy": "review",
@@ -8051,6 +8340,32 @@
     "community"
    ],
    "source": "https://marvel.fandom.com/wiki/Celestials"
+  },
+  {
+   "id": "mcu:Gammenon the Gatherer",
+   "pool": "mcu",
+   "character": "Gammenon the Gatherer",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Celestials"
+  },
+  {
+   "id": "mcu:Gammenon the Gatherer",
+   "pool": "mcu",
+   "character": "Gammenon the Gatherer",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://classicmarvelforever.com/cast/celestials.htm"
   },
   {
    "id": "mcu:Gammenon the Gatherer",
@@ -8082,6 +8397,19 @@
    "id": "mcu:Hargen the Measurer",
    "pool": "mcu",
    "character": "Hargen the Measurer",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://classicmarvelforever.com/cast/celestials.htm"
+  },
+  {
+   "id": "mcu:Hargen the Measurer",
+   "pool": "mcu",
+   "character": "Hargen the Measurer",
    "tag": "psychic",
    "status": "credible",
    "checkedBy": "review",
@@ -8090,6 +8418,32 @@
     "community"
    ],
    "source": "https://marvel.fandom.com/wiki/Celestials"
+  },
+  {
+   "id": "mcu:Hargen the Measurer",
+   "pool": "mcu",
+   "character": "Hargen the Measurer",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Celestials"
+  },
+  {
+   "id": "mcu:Hargen the Measurer",
+   "pool": "mcu",
+   "character": "Hargen the Measurer",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://classicmarvelforever.com/cast/celestials.htm"
   },
   {
    "id": "mcu:Hargen the Measurer",
@@ -8121,6 +8475,19 @@
    "id": "mcu:Oneg the Prober",
    "pool": "mcu",
    "character": "Oneg the Prober",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://classicmarvelforever.com/cast/celestials.htm"
+  },
+  {
+   "id": "mcu:Oneg the Prober",
+   "pool": "mcu",
+   "character": "Oneg the Prober",
    "tag": "psychic",
    "status": "credible",
    "checkedBy": "review",
@@ -8129,6 +8496,32 @@
     "community"
    ],
    "source": "https://marvel.fandom.com/wiki/Celestials"
+  },
+  {
+   "id": "mcu:Oneg the Prober",
+   "pool": "mcu",
+   "character": "Oneg the Prober",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Celestials"
+  },
+  {
+   "id": "mcu:Oneg the Prober",
+   "pool": "mcu",
+   "character": "Oneg the Prober",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://classicmarvelforever.com/cast/celestials.htm"
   },
   {
    "id": "mcu:Oneg the Prober",
@@ -8160,6 +8553,19 @@
    "id": "mcu:Tefral the Surveyor",
    "pool": "mcu",
    "character": "Tefral the Surveyor",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://classicmarvelforever.com/cast/celestials.htm"
+  },
+  {
+   "id": "mcu:Tefral the Surveyor",
+   "pool": "mcu",
+   "character": "Tefral the Surveyor",
    "tag": "psychic",
    "status": "credible",
    "checkedBy": "review",
@@ -8168,6 +8574,32 @@
     "community"
    ],
    "source": "https://marvel.fandom.com/wiki/Celestials"
+  },
+  {
+   "id": "mcu:Tefral the Surveyor",
+   "pool": "mcu",
+   "character": "Tefral the Surveyor",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Celestials"
+  },
+  {
+   "id": "mcu:Tefral the Surveyor",
+   "pool": "mcu",
+   "character": "Tefral the Surveyor",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://classicmarvelforever.com/cast/celestials.htm"
   },
   {
    "id": "mcu:Tefral the Surveyor",
@@ -16531,6 +16963,19 @@
    "id": "games:Akuma",
    "pool": "games",
    "character": "Akuma",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://streetfighter.fandom.com/wiki/Akuma"
+  },
+  {
+   "id": "games:Akuma",
+   "pool": "games",
+   "character": "Akuma",
    "tag": "teleport",
    "status": "credible",
    "checkedBy": "review",
@@ -16632,6 +17077,19 @@
    "source": "https://streetfighter.fandom.com/wiki/Yoga_Fire"
   },
   {
+   "id": "games:Sagat",
+   "pool": "games",
+   "character": "Sagat",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://streetfighter.fandom.com/wiki/Sagat"
+  },
+  {
    "id": "games:Blanka",
    "pool": "games",
    "character": "Blanka",
@@ -16726,10 +17184,49 @@
    "id": "games:Sonya Blade",
    "pool": "games",
    "character": "Sonya Blade",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://mortalkombat.fandom.com/wiki/Sonya_Blade"
+  },
+  {
+   "id": "games:Sonya Blade",
+   "pool": "games",
+   "character": "Sonya Blade",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://mortalkombat.fandom.com/wiki/Sonya_Blade"
+  },
+  {
+   "id": "games:Sonya Blade",
+   "pool": "games",
+   "character": "Sonya Blade",
    "tag": "tech",
    "status": "credible",
    "checkedBy": "review",
    "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://mortalkombat.fandom.com/wiki/Sonya_Blade"
+  },
+  {
+   "id": "games:Sonya Blade",
+   "pool": "games",
+   "character": "Sonya Blade",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
    "sourceTypes": [
     "community"
    ],
@@ -16769,6 +17266,32 @@
    "status": "credible",
    "checkedBy": "review",
    "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://mortalkombat.fandom.com/wiki/Shang_Tsung"
+  },
+  {
+   "id": "games:Shang Tsung",
+   "pool": "games",
+   "character": "Shang Tsung",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://mortalkombat.fandom.com/wiki/Shang_Tsung"
+  },
+  {
+   "id": "games:Shang Tsung",
+   "pool": "games",
+   "character": "Shang Tsung",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
    "sourceTypes": [
     "community"
    ],
@@ -16856,6 +17379,19 @@
    "id": "games:Shao Kahn",
    "pool": "games",
    "character": "Shao Kahn",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://mortalkombat.fandom.com/wiki/Shao_Kahn"
+  },
+  {
+   "id": "games:Shao Kahn",
+   "pool": "games",
+   "character": "Shao Kahn",
    "tag": "teleport",
    "status": "credible",
    "checkedBy": "review",
@@ -16890,6 +17426,19 @@
     "community"
    ],
    "source": "https://neoencyclopedia.fandom.com/wiki/Motaro"
+  },
+  {
+   "id": "games:Motaro",
+   "pool": "games",
+   "character": "Motaro",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.toyark.com/?p=395576"
   },
   {
    "id": "games:Wario",
@@ -23547,6 +24096,20 @@
    "id": "starwars:Abeloth",
    "pool": "starwars",
    "character": "Abeloth",
+   "tag": "stealth",
+   "status": "needs-review",
+   "checkedBy": "automated",
+   "reviewReason": "untraceable",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Abeloth"
+  },
+  {
+   "id": "starwars:Abeloth",
+   "pool": "starwars",
+   "character": "Abeloth",
    "tag": "healing",
    "status": "credible",
    "checkedBy": "review",
@@ -23648,6 +24211,19 @@
    "source": "https://starwars.fandom.com/wiki/Son"
   },
   {
+   "id": "starwars:The Son",
+   "pool": "starwars",
+   "character": "The Son",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://comicvine.gamespot.com/forums/gen-discussion-1/the-son-of-mortis-respect-thread-1773886/"
+  },
+  {
    "id": "starwars:The Daughter",
    "pool": "starwars",
    "character": "The Daughter",
@@ -23677,6 +24253,19 @@
    "id": "starwars:The Daughter",
    "pool": "starwars",
    "character": "The Daughter",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Daughter"
+  },
+  {
+   "id": "starwars:The Daughter",
+   "pool": "starwars",
+   "character": "The Daughter",
    "tag": "healing",
    "status": "credible",
    "checkedBy": "review",
@@ -23685,6 +24274,19 @@
     "community"
    ],
    "source": "https://starwars.fandom.com/wiki/Daughter"
+  },
+  {
+   "id": "starwars:Darth Revan",
+   "pool": "starwars",
+   "character": "Darth Revan",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://comicvine.gamespot.com/revan/4005-46930/"
   },
   {
    "id": "starwars:Darth Revan",
@@ -23711,6 +24313,19 @@
     "community"
    ],
    "source": "https://hero.fandom.com/wiki/Revan"
+  },
+  {
+   "id": "starwars:Darth Revan",
+   "pool": "starwars",
+   "character": "Darth Revan",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://comicvine.gamespot.com/revan/4005-46930/"
   },
   {
    "id": "starwars:Darth Revan",
@@ -23755,6 +24370,19 @@
    "id": "starwars:Darth Bane",
    "pool": "starwars",
    "character": "Darth Bane",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://dmbempire.forumotion.com/t179-darth-bane-respect-thread"
+  },
+  {
+   "id": "starwars:Darth Bane",
+   "pool": "starwars",
+   "character": "Darth Bane",
    "tag": "electric",
    "status": "credible",
    "checkedBy": "review",
@@ -23763,6 +24391,19 @@
     "community"
    ],
    "source": "https://www.tvtropes.org/pmwiki/pmwiki.php/Literature/DarthBane"
+  },
+  {
+   "id": "starwars:Darth Bane",
+   "pool": "starwars",
+   "character": "Darth Bane",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/StarWarsRiseOfTheEmpireEraSith"
   },
   {
    "id": "starwars:Darth Plagueis",
@@ -23864,6 +24505,19 @@
    "status": "credible",
    "checkedBy": "review",
    "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://starwars.fandom.com/wiki/Exar_Kun/Legends"
+  },
+  {
+   "id": "starwars:Exar Kun",
+   "pool": "starwars",
+   "character": "Exar Kun",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "automated",
+   "priority": 2,
    "sourceTypes": [
     "community"
    ],
