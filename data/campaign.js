@@ -1517,7 +1517,7 @@ function renderCampaignComplete(){
   return `<section class="da-results-screen"><div class="result-hero perfect">
       <span class="eyebrow" style="color:inherit">10 / 10 challenges won</span><div class="big"><em>Campaign Champion</em></div>
     </div>
-    <div class="cta-row"><button class="btn primary" data-act="camp-reset">Start again</button><button class="btn" data-act="camp-setup">Campaign overview</button></div>
+    <div class="cta-row"><button class="btn primary" data-act="camp-reset">Start again</button><button class="btn" data-act="camp-celebrate">Celebrate again</button><button class="btn" data-act="camp-setup">Campaign overview</button></div>
     <details class="panel da-aux"><summary>Review ten victories</summary><div class="da-aux-content">
       ${v.history.map((round,i)=>`<details class="panel da-aux"><summary>${i+1}. ${esc(round.name)} · ${esc(round.score||'')}</summary>
         ${round.finalRounds?.length?round.finalRounds.map((fight,k)=>`<details class="panel da-aux"><summary>${k+1}. ${esc(fight.name)} · ${fight.win?'Win':'Loss'}</summary>${fight.report||''}</details>`).join(''):round.report||'<p class="note">No saved report for this challenge.</p>'}
@@ -1525,6 +1525,13 @@ function renderCampaignComplete(){
         </details>`).join('')}
     </div></details>
   </section>`;
+}
+// The pop-up, fireworks and jingle for a finished Campaign (battle-viewer/victory.js), with the team that won the final.
+function campaignCelebrate(){
+  const v=S.campaign;
+  if(v.status!=='complete'||typeof DA_VICTORY==='undefined')return;
+  DA_VICTORY.celebrate({team:v.teamName,sub:'10 / 10 challenges won',seed:Date.now()%1e6+1,
+    players:(v.history.at(-1)?.ids||[]).map(id=>candById('mashup',id))});
 }
 function renderCampaignDefeatHistory(){
   const rows=lsGet('da.campaign.defeats.v1',[]);

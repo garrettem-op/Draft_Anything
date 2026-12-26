@@ -1581,7 +1581,7 @@ html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; heig
 <script src="data/campaign-audits/undead.js?v=20261224-forms1"></script>
 <script src="data/campaign-audits/earth.js?v=20261224-forms1"></script>
 <script src="data/campaign-audits/animal.js?v=20261224-forms1"></script>
-<script src="data/campaign.js?v=20261224-rang1"></script>
+<script src="data/campaign.js?v=20261226-victory"></script>
 <!-- Stand-in figures, the battle viewer and the hero-select lobby. Presentation only. -->
 <script src="battle-viewer/looks.js?v=20261223-jafar"></script>
 <script src="battle-viewer/avatars.js?v=20261224-moves"></script>
@@ -7017,7 +7017,8 @@ document.addEventListener('click', e => {
     }
     case 'camp-play': campaignPlay(); if(S.campaign.status==='results'||S.campaign.status==='defeated')window.scrollTo(0,0); break;
     case 'camp-retry': case 'camp-edit': if(S.campaign.defeat)break; S.campaign.status='draft'; S.campaign.result=null; S.campaign.validation='';S.campaign.validationOpen=false;break;
-    case 'camp-next': campaignAdvance(); window.scrollTo(0,0); break;
+    case 'camp-next': campaignAdvance(); window.scrollTo(0,0); campaignCelebrate(); break;
+    case 'camp-celebrate': campaignCelebrate(); break;
     // championship
     case 'c-sport': if (c.sport !== t.dataset.sport) { c.sport = t.dataset.sport; resetDraft(); } break;
     case 'tier-toggle': case 'tier-all': {
@@ -7265,5 +7266,6 @@ function handleJoinLink() {
 <!-- Battle Viewer: every Battle Royale result can be watched as an animated battle. Presentation only. -->
 <script src="data/terrain-music.js?v=20261219-hub"></script>
 <script src="battle-viewer/ingame.js?v=20261222-sounds"></script>
+<script src="battle-viewer/victory.js?v=20261226"></script>
 </body>
 </html>
