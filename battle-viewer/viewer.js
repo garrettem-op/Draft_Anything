@@ -1119,7 +1119,7 @@
     const home = e.lunge || e.duel ? a : fighterBase(tl, e.A, t);
     // They leave the eyes, the mouth, the hands or the sky, wherever this one comes from.
     const up = e.lunge || !MOVES || !e.A.figure ? 0 : (MOVES.CASTS[e.pose] || MOVES.CASTS.both)[2] * figH(e.A), out = HANDS.has(e.style) ? Math.cos(Math.atan2(ty - a.y, tx - a.x)) * figH(e.A) * .24 : 0;
-    if (u <= 1) FX.draw(c, { style: e.style, color: e.color, move: e.move, u, k: clamp((u - REL) / (.55 - REL), 0, 1), t, footA: feet(e.A) + up, footT: feet(e.T), air: tl.air, ax: e.lunge ? a.x : home.x + out, ay: (e.lunge ? ay : home.y - (e.A.flyer && !e.duel ? 12 : 0)) - up, sky: e.sky, rain: e.rain, hx: e.A.home.x, hy: e.A.home.y,
+    if (u <= 1) FX.draw(c, { style: e.style, color: e.color, move: e.move, u, k: clamp((u - REL) / (.55 - REL), 0, 1), t, footA: feet(e.A) + up, footT: feet(e.T), air: tl.air, ax: e.lunge ? a.x : home.x + out, ay: (e.lunge ? ay : home.y - (e.A.flyer && !e.duel ? 12 : 0)) - up, sky: e.sky, rain: e.rain, shape: e.shape, pose: e.pose, hx: e.A.home.x, hy: e.A.home.y,
       bx: tx, by: ty, px: a.x, py: ay, power, seed: e.i * 131 + 7, rA: e.A.r, rT: e.T.r, big });
     if (v >= 0 && !miss) {
       const R = (e.impact === 'star' || e.style === 'rebound' ? 140 : big ? 90 : 46) * power * (e.ko ? 1.5 : 1) * (e.duel || e.shot ? .5 : 1); // close in, half the size fills the picture

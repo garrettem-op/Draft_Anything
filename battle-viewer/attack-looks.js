@@ -13,7 +13,8 @@
  *                  (Doctor Strange) throws that from range instead, also when defending in a close-up.
  * look             a style from effects.js, then in any order: #colour, pose:name (CASTS in moves.js),
  *                  fin:name (the blow that ends a close-up, MOVES in moves.js), sky (comes from above),
- *                  rain (ten of them in a row, a barrage; with sky they all come from above).
+ *                  rain (ten of them in a row, a barrage; with sky they all come from above),
+ *                  as:name (what a barrage is made of, SHAPES in effects.js: egg, fruit, turnip, needle).
  * =>               the engine's name for the move is a generic label; players see the shown name instead.
  *                  Only with a source that uses that name or describes that feat.
  */
@@ -472,6 +473,216 @@ toons:Lapis Lazuli | water | Water fist = construct #5fb4ff | Water clone = wate
 toons:Amethyst | whip #b06cff | Whip lash = whip #b06cff | Spin dash = spin #b06cff
 toons:The Iron Giant | brute | Defensive ray = beam #ff5a5a pose:gaze | Iron fist = smash #dfe7f2 fin:hook
 toons:Captain Planet | fists | Elemental fist = smash #7dff9a fin:hook | Element shift = fire pose:both
+// Video games (every identity, 2026-12-27). Whoever has been in Super Smash Bros. uses a special move from there where the
+// engine only has a label. Final Smashes are finishers, not special attacks.
+games:Mario | throw #ff5a3a | Fire control => Fireball = fire rain @ https://www.ssbwiki.com/Neutral_special
+games:Mario|Fire Mario | fire | Bouncing Fireball Toss = fire rain
+games:Mario|Cat Mario | beast
+games:Mario|Starman Mario | blitz #ffd25a | Invincible Dash = blitz #ffd25a
+games:Mario|Metal Mario | brute
+games:Mario|Mega Mario | stomp
+games:Mario|Ice Mario | ice | Ice Ball Throw = ice pose:toss rain
+games:Mario|Tanooki Mario | spin #c98a4a
+games:Luigi | hand | Green Fireball = fire #7dff6a pose:toss
+games:Luigi|Ice Luigi | ice | Ice Ball Throw = ice pose:toss rain
+games:Luigi|Super Star Luigi | blitz #ffd25a
+games:Princess Peach | throw #ffffff | Heart-shaped magical blasts => Peach Bomber = smash #ff8fd8 fin:sidekick @ https://www.ssbwiki.com/Side_B | Calm vibe = notes #ff8fd8
+games:Princess Peach|Radiant Peach | beam #ffd9f0 pose:palm | Energy beam projection = beam #ffd9f0 pose:both
+games:Princess Peach|Swordfighter Peach | blade
+games:Princess Peach|Elephant Peach | brute
+games:Bowser | brute | Fire breath = flame
+games:Bowser|Fury Bowser | brute | Fury Blast = beam #ff8a2a pose:roar
+games:Bowser|Dreamy Bowser | brute | Dream Power Reality Strike = smash #ff8fd8
+games:Bowser|Giga Bowser | brute | Colossal fire breath = flame
+games:Bowser|Dry Bowser | brute | Blue fire breath = flame #6fc4ff
+games:Yoshi | hand | Fire control => Egg Throw = orb #dfffd0 pose:toss rain as:egg @ https://www.ssbwiki.com/Special_Attack
+games:Toad | fists | Fire control => Turnip throw = throw #f4f6ff rain as:turnip @ https://www.mariowiki.com/Turnip
+games:Donkey Kong | brute
+games:Diddy Kong | gun #e0b070
+games:Link | blade | Master Sword beam = arc #7df9ff | Ancient arrow strike = arrow #7df9ff
+games:Link|Fierce Deity Link | blade | Fierce Deity Blade = arc #9fe8ff
+games:Link|Wolf Link | beast | Bite tackle = claw fin:pounce
+games:Link|Ancient Hero's Aspect Link | blade | Master Sword beam barrage = beam #7df9ff pose:lash rain
+games:Zelda | beam #ffe9a8 | Sacred light sealing magic projection => Din's Fire = fire pose:palm @ https://www.ssbwiki.com/Side_B
+games:Zelda|Sheik (Princess Zelda) | hand | Playing magical warp songs on the lyre => Needle Storm = arrow #cfe8ff pose:toss rain as:needle @ https://www.ssbwiki.com/Neutral_special
+games:Zelda|Light Dragon Zelda | beam #ffe9a8 pose:roar | Sacred light aura projection = beam #ffe9a8 pose:roar
+games:Ganondorf | blade | Dark magic => Warlock Punch = smash #b06cff fin:cross @ https://www.ssbwiki.com/Neutral_special | Triforce of Power shockwave = quake #b06cff
+games:Ganondorf|Demon King Ganondorf | blade | Secret Stone Gloom = shadow #ff3d5a | Shockwave ground smash = quake #ff3d5a
+games:Ganondorf|Demon Dragon Ganondorf | flame #ff3d5a | Gloom energy breath = flame #ff3d5a
+games:Samus Aran | beam #ffd25a pose:aim | Power Beam => Charge Shot = orb #7df9ff pose:aim @ https://www.ssbwiki.com/Neutral_special | Morph Ball Bombs = missile #7df9ff
+games:Samus Aran|Metroid Suit Samus | beam #7dff9a pose:aim | Metroid Energy Drain = drain #7dff9a
+games:Samus Aran|Phazon Suit Samus | beam #6fa0ff pose:aim | Phazon Beam = beam #6fa0ff pose:aim | Power Bomb = orb #6fa0ff pose:pound
+games:Samus Aran|Gravity Suit Samus | beam #c58bff pose:aim | Powered Arm Cannon Blasts = missile #c58bff rain
+games:Kirby | fists | Inhalation and swallowing => Inhale = wind pose:roar @ https://www.ssbwiki.com/Neutral_special
+games:Kirby|Hypernova Kirby | fists | Hypernova Inhale = wind pose:roar
+games:Kirby|Ultra Sword Kirby | blade | Ultra Sword Slash = blade fin:slam
+games:Kirby|Star Rod Kirby | beam #ffd25a pose:aim | Star Rod energy beam emission = cosmic #ffd25a pose:lash rain
+games:King Dedede | blade | Giant hammer swings = smash fin:slam | Super Dedede Jump shockwaves = stomp
+games:Meta Knight | blade | Sword Beam = arc #ffd25a
+games:Pikachu | beast | Thunderbolt = lightning
+games:Charizard | beast | Flamethrower = flame
+games:Charizard|Mega Charizard X | beast | Blast Burn = quake #6fa0ff
+games:Charizard|Mega Charizard Y | flame | Solar Beam = beam #d8ff7a pose:roar
+games:Charizard|Gigantamax Charizard | flame | G-Max Wildfire = fire rain sky
+games:Mewtwo | orb #a678ff | Psystrike = mind #c58bff
+games:Mewtwo|Mega Mewtwo X | hand | Mega Psychic Combat = smash #c58bff
+games:Mewtwo|Mega Mewtwo Y | orb #a678ff | Mega Psychic Pressure = mind #c58bff | Telekinetic shockwaves = grip
+games:Mewtwo|Armored Mewtwo | mind | Restrained psychic blast = mind #c58bff
+games:Ash Ketchum | throw #ff5a5a
+games:Professor Oak | throw #ff5a5a
+games:Jigglypuff | fists | Sing = notes #ff8fd8
+games:Fox McCloud | beam #ff5a5a pose:aim
+games:Falco Lombardi | beam #6fa0ff pose:aim
+games:Captain Falcon | hand | Falcon Punch = smash #ff8a2a fin:cross
+games:Ness | blade | PSI Fire => PK Fire = fire pose:palm @ https://www.ssbwiki.com/Neutral_special | Lifeup = beam #7dff9a
+games:Marth | blade
+games:Sonic the Hedgehog | spin #5a9bff | Spin Dash = spin #5a9bff
+games:Sonic the Hedgehog|Super Sonic | blitz #ffd25a | Chaos Emerald Ascension = blitz #ffd25a
+games:Sonic the Hedgehog|Hyper Sonic | blitz #ffffff | Hyper Sonic Flash = cosmic #ffffff
+games:Sonic the Hedgehog|Darkspine Sonic | fire #b06cff | Flame = fire #b06cff
+games:Sonic the Hedgehog|Excalibur Sonic | blade | Armored super form granted when… => Soul Surge = blitz #ffd25a @ https://en.wikipedia.org/wiki/Sonic_and_the_Black_Knight
+games:Sonic the Hedgehog|Sonic the Werehog | beast
+games:Tails | spin #ffb347
+games:Tails|Super Tails | blitz #ffd25a | Super Flight = swarm #ffd25a | Invulnerable ramming attack = blitz #ffd25a
+games:Knuckles | fists
+games:Knuckles|Hyper Knuckles | fists | Wall-Glitch Earthquake Shockwave = quake
+games:Dr. Eggman | missile | Death Egg Robot laser barrage = beam #ff5a5a rain | Eggmobile missile strikes = missile rain
+games:Shadow the Hedgehog | hand | Chaos Spear energy bolts = beam #ffd25a pose:toss rain
+games:Shadow the Hedgehog|Super Shadow | blitz #ffd25a | Chaos Control Superform = blitz #ffd25a | Invulnerable Rush = blitz #ffd25a
+games:Shadow the Hedgehog|Doom Wings Shadow | swoop #b06cff | Dark Blast = shadow
+games:Amy Rose | blade
+games:Master Chief | gun | CQC combat => Assassination = smash @ https://halopedia.org/Master_Chief_(gameplay) | Energy Shield Overcharge = smash #ffd25a
+games:Cortana | beam #6fc4ff pose:both
+games:Arbiter | blade | Energy Sword slashing = blade #7df9ff
+games:Marcus Fenix | gun
+games:Kratos | blade | Blade of Olympus strikes = blade #6fc4ff
+games:Atreus | arrow #6fc4ff | Talon Bow rapid fire = arrow #6fc4ff rain
+games:Nathan Drake | gun
+games:Sully | gun
+games:Joel Miller | gun
+games:Ellie | arrow
+games:Aloy | arrow | Element-tipped arrows = arrow #ff8a2a rain
+games:Ratchet | gun #ffb347 | RYNO missile barrage = missile rain
+games:Clank | fists | Giant Clank transformation = stomp
+games:Sly Cooper | blade
+games:Crash Bandicoot | spin #ff8a2a
+games:Dr. Neo Cortex | gun #7dff6a | Ray Gun plasma beam = beam #7dff6a pose:aim
+games:Spyro | flame | Fire breath = flame | Horn charge = smash fin:pounce
+games:Lara Croft | gun
+games:Solid Snake | missile
+games:Big Boss | gun
+games:Raiden | blade | High-Frequency Blade slashes = blade #7df9ff
+games:Sam Fisher | gun
+games:Ezio Auditore | blade
+games:Altaïr | blade
+games:Geralt of Rivia | blade | Aard = wind #9fd0ff pose:palm
+games:Yennefer | spell #c58bff | Lightning and elemental magic projection = lightning #c58bff
+games:Ciri | blade | Elder Blood dimensional surge = blitz #7dff9a
+games:Dovahkiin | blade | Unrelenting Force = sonic #9fd0ff
+games:Alduin | beast | Fire Breath shout = flame
+games:Commander Shepard | gun | Biotic Charge = blitz #6fa0ff | Tech Armor = orb #ffb347 pose:palm
+games:Garrus Vakarian | gun
+games:Mordin Solus | gun | Cryo Blast = ice pose:aim
+games:GLaDOS | gun #ffb347 | Neurotoxin gas deployment = toxin
+games:Chell | portal #6fa0ff pose:aim
+games:Gordon Freeman | blade | Gravity Gun object projection => Gravity Gun = quake #ffb347 pose:aim rain @ https://en.wikipedia.org/wiki/Gravity_Gun | High-explosive RPG marksmanship = missile
+games:Alyx Vance | gun
+games:Doomguy | gun | BFG 9000 energy blast => BFG 9000 = orb #7dff6a pose:aim @ https://en.wikipedia.org/wiki/BFG_(weapon)
+games:Duke Nukem | gun | Shrink raying = beam #7dff6a pose:aim | Devastator rocket barrage = missile rain
+games:Pac-Man | beast | Fire control => Bonus Fruit = throw #ff5a5a rain as:fruit @ https://www.ssbwiki.com/Neutral_special
+games:Blinky | swoop #ff5a5a
+games:Ms. Pac-Man | beast
+games:Q*bert | stomp
+games:Wreck-It Ralph | brute
+games:Mega Man | beam #7df9ff pose:aim | Mega Buster = orb #7df9ff pose:aim
+games:Mega Man|Super Adapter Mega Man | beam #ff8a5a pose:aim | Charged Booster Blast = missile #ff8a5a
+games:Dr. Wily | missile | Wily Capsule energy orbs = orb #7df9ff rain
+games:Dr. Light | gun
+games:Ryu | hand | Hadoken = wave
+games:Ryu|Evil Ryu | hand | Metsu Shoryuken = smash #b06cff fin:uppercut
+games:Ryu|Power of Nothingness Ryu | hand | Mu no Ken Hadoken = wave #ffffff
+games:Chun-Li | hand | Hyakuretsu Kyaku = combo #6fc4ff fin:highkick
+games:M. Bison | hand | Psycho Crusher = blitz #b06cff
+games:Guile | hand | Sonic Boom = arc #ffe45c
+games:Scorpion | whip #c9a36a | Hellfire = fire sky
+games:Sub-Zero | hand | Cryomancer who generates and controls ice => Iceblast = ice pose:palm @ https://www.giantbomb.com/wd/3005-2/
+games:Raiden (MK) | lightning #9fd0ff | Lightning bolt strikes = lightning #9fd0ff rain sky | Electrified flying torpedo charge = blitz #9fd0ff
+games:Liu Kang | hand | Fireball = fire
+games:Liu Kang|Fire God Liu Kang | fire | Fire God Temporal Command = fire rain
+games:Jin Kazama | hand | Electric Wind God Fist = blitz #9fd0ff
+games:Jin Kazama|Devil Jin | hand | Laser Cannon = beam #ff5a5a pose:gaze
+games:Jin Kazama|Angel Jin | hand | Radiant light beam attacks = beam #fff3b0 pose:gaze
+games:Heihachi Mishima | hand | Electric Wind God Fist = blitz #9fd0ff
+games:Cloud Strife | blade | Omnislash = blitz #ffd25a
+games:Sephiroth | blade | Octaslash = blitz #cfd8ff
+games:Sephiroth|Safer Sephiroth | swoop | Supernova = fire #ffd25a rain sky pose:call
+games:Sephiroth|Bizarro Sephiroth | brute | Elemental Laser Beams = beam #7dff9a rain
+games:Tifa Lockhart | hand | Omnistrike = combo #ff8a5a fin:uppercut
+games:Aerith Gainsborough | spell #7dffb0 | Holy = cosmic #cfe8ff | Healing Wind = wind #7dffb0
+games:Sora | blade | Magic spells => Firaga = fire pose:toss @ https://www.ssbwiki.com/Neutral_special
+games:Chrono | blade | Luminaire = cosmic #7df9ff
+games:Dante | blade | Stinger = blade #ff5a5a fin:cross
+games:Dante|Devil Trigger Dante | blade | Demonic Energy Blasts = beam #ff5a5a pose:both rain
+games:Dante|Sin Devil Trigger Dante | swoop #ff3d5a | Demonic shockwaves = arc #ff3d5a
+games:Leon S. Kennedy | gun
+games:Jill Valentine | gun
+games:Albert Wesker | hand | Superhuman strike combos = smash fin:cross
+games:Pyramid Head | blade
+games:Steve | blade
+games:Creeper | brute | Suicide bombing blast => Creeper explosion = orb #dfffd0 pose:pound @ https://en.wikipedia.org/wiki/Creeper_(Minecraft)
+games:Calamity Ganon | brute | Malice energy beams = beam #ff3d8a pose:roar
+games:Isabelle | whip #cfe8ff
+games:Tom Nook | throw #ffd25a
+games:Rayman | fists | Extendable fist strike = construct #ffd9a8
+games:Ezreal | beam #ffd25a | Mystic Shot energy bolts = beam #ffd25a pose:aim
+games:Jinx | gun
+games:Tracer | gun
+games:Winston | brute | Tesla Cannon electricity arc = lightning #9fd0ff | Jump Pack landing = stomp
+games:Winston|Primal Rage Winston | brute
+games:Reinhardt | blade | Fire Strike = arc #ff8a2a | Earthshatter = quake
+games:Illidan Stormrage | blade | Fel magic beams and fire => Dark Barrage = shadow #7dff6a rain @ https://warcraft.wiki.gg/wiki/Illidan_Stormrage_(tactics)
+games:Illidan Stormrage|Metamorphosis Illidan | blade | Fel fire auras => Shadow Blast = orb #7dff6a @ https://warcraft.wiki.gg/wiki/Illidan_Stormrage_(tactics)
+games:Arthas Menethil | blade | Frostmourne soul strike = blade #a8ecff
+games:Arthas Menethil|Death Knight Arthas | blade | Frostmourne Slash = blade #a8ecff
+games:Arthas Menethil|The Lich King | blade | Scourge Dominion = shadow #a8ecff
+games:Thrall | blade | Chain Lightning = lightning | Earthquake = quake
+games:Jim Raynor | gun
+games:Sarah Kerrigan | beast | Psionic Blast = mind #c58bff
+games:Widowmaker | gun #c58bff
+games:Agent 47 | gun
+games:Bayonetta | gun | Wicked Weaves = smash #b06cff
+games:Bayonetta|Demon Masquerade Bayonetta | beast | Fuses with an Infernal Demon to gain… => Demon Masquerade = claw #b06cff @ https://www.siliconera.com/bayonetta-3-demon-masquerade-video-shows-madama-butterfly-gomorrah/
+games:Ken Masters | hand | Heat Rush = smash #ff8a2a fin:spinkick
+games:Ken Masters|Violent Ken | hand | Rasetsu Kyaku = smash #ff5a8a fin:spinkick
+games:Akuma | hand | Gohadoken = wave #b06cff
+games:Akuma|Shin Akuma | hand | Zanku Hadoken = wave #b06cff
+games:Akuma|Oni Akuma | hand | Gorai Hadoken = wave #ff8a2a
+games:Cammy | hand
+games:Cammy|Killer Bee | hand
+games:Zangief | brute
+games:Dhalsim | whip #c98a4a | Yoga Fire = fire pose:roar
+games:Sagat | hand | Tiger Shot = arc #ffb347
+games:Blanka | beast | Electric Thunder = blitz #ffe45c
+games:Sakura Kasugano | hand | Hadoken = wave
+games:Sakura Kasugano|Dark Sakura | hand | Dark Hadoken = wave #b06cff
+games:Johnny Cage | hand | Shadow Kick = blitz #7dff6a
+games:Kitana | blade | Fan Throw = throw #6fa0ff
+games:Kitana|Revenant Kitana | blade | Fan Throw = throw #ff5a5a
+games:Kitana|Kitana Kahn | blade | Fan Throw = throw #6fa0ff
+games:Kano | blade
+games:Sonya Blade | hand | Energy Rings = arc #ff8fd8
+games:Jax | brute
+games:Jax|Revenant Jax | brute
+games:Shang Tsung | fire | Soul Steal = drain #7dff6a
+games:Shang Tsung|Crowned Shang Tsung | fire | Soul Steal = drain #7dff6a
+games:Goro | brute | Fireball = fire #7dff6a pose:toss
+games:Shao Kahn | blade | Light Spear = beam #ffd25a pose:toss | Shoulder Charge = smash
+games:Shao Kahn|General Shao | blade | Light Spear = beam #ffd25a pose:toss
+games:Motaro | brute | Tail Projectile = orb #ff8a2a pose:toss | Teleport = blitz #ff8a2a
+games:Motaro|Minotaur Motaro | brute | Tail Projectile = orb #ff8a2a pose:toss | Teleport = blitz #ff8a2a
+games:Wario | brute
+games:Spawn | whip #7dff6a | Necroplasm blast and Hell chains = whip #7dff6a | Cape glide strike = smash #ff5a5a
+games:Spawn|Angel Form (Armageddon) | whip #7dff6a | Limitless necroplasm of the Mother = beam #7dff6a pose:both | Earth swallows the damned = quake
 // Barrages, in the pools still to be reviewed one by one (2026-12-27)
 nba:Stephen Curry | ball rain
 nba:Klay Thompson | ball rain
@@ -504,16 +715,10 @@ lotr:Bard the Bowman | arrow
 lotr:Smaug | flame | Torrents of dragon-fire = fire rain pose:roar
 lotr:Ancalagon the Black | flame | Devastating dragon-fire = fire rain sky pose:roar
 lotr:Varda (Elbereth) | cosmic #cfe8ff | Star-kindling light = cosmic #cfe8ff rain sky
-games:Link|Ancient Hero's Aspect Link | blade | Master Sword beam barrage = beam #7df9ff pose:lash rain
-games:Atreus | arrow #6fc4ff | Talon Bow rapid fire = arrow #6fc4ff rain
-games:Aloy | arrow | Element-tipped arrows = arrow #ff8a2a rain
-games:Dr. Eggman | missile | Death Egg Robot laser barrage = beam #ff5a5a rain | Eggmobile missile strikes = missile rain
-games:Ratchet | gun #ffb347 | RYNO missile barrage = missile rain
-games:Duke Nukem | gun | Shrink raying = beam #7dff6a pose:aim | Devastator rocket barrage = missile rain
 pokemon:Venusaur|Gigantamax Venusaur | vines | Solar Beam = beam #d8ff7a pose:roar | Petal Blizzard = swarm #ff8fd8 rain sky
 pokemon:Graveler | spin #c9a36a | Rollout = spin #c9a36a | Rock Slide = quake rain sky
 pokemon:Cloyster | ice | Icicle Spear = ice rain
-pokemon:Exeggutor | grip #ff8fd8 | Psychic = mind | Egg Bomb = orb #fff3d0 pose:toss rain
+pokemon:Exeggutor | grip #ff8fd8 | Psychic = mind | Egg Bomb = orb #fff3d0 pose:toss rain as:egg
 pokemon:Zapdos | lightning | Thunder = lightning rain sky
 pokemon:Jynx | ice | Ice Punch = smash #a8ecff fin:hook
 pokemon:Sandslash|Alolan Sandslash | beast | Icicle Crash = ice rain sky | Blizzard = ice rain sky
@@ -535,27 +740,6 @@ invincible:Mauler Twins | brute | Twin energy-weapon volley = beam #7dff9a pose:
 muppets:Abby Cadabby | spell
 muppets:The Amazing Mumford | spell
 muppets:Cantus | notes | Spellcasting = notes
-games:Zelda | beam #ffe9a8 | Sacred light sealing magic projection = beam #ffe9a8 pose:both
-games:Zelda|Sheik (Princess Zelda) | hand | Playing magical warp songs on the lyre = notes
-games:Ganondorf | blade | Triforce of Power shockwave = quake #b06cff
-games:Kirby|Hypernova Kirby | fists | Hypernova Inhale = wind pose:roar
-games:Sonic the Hedgehog|Excalibur Sonic | blade | Armored super form granted when… = blade #ffd25a
-games:Sonic the Hedgehog|Super Sonic | blitz #ffd25a | Chaos Emerald Ascension = blitz #ffd25a
-games:Shadow the Hedgehog | hand | Chaos Spear energy bolts = beam #ffd25a pose:toss
-games:Shadow the Hedgehog|Super Shadow | blitz #ffd25a | Chaos Control Superform = blitz #ffd25a
-games:Geralt of Rivia | blade | Aard = wind #9fd0ff pose:palm
-games:Bayonetta | gun | Wicked Weaves = smash #b06cff
-games:Bayonetta|Demon Masquerade Bayonetta | beast | Fuses with an Infernal Demon to gain… = claw #b06cff
-games:Ezreal | beam #ffd25a | Mystic Shot energy bolts = beam #ffd25a pose:aim
-games:Bowser|Dreamy Bowser | brute | Dream Power Reality Strike = smash #ff8fd8
-games:M. Bison | hand | Psycho Crusher = blitz #b06cff
-games:Yennefer | spell #c58bff
-games:Aerith Gainsborough | spell #7dffb0
-games:Shang Tsung | fire
-games:Shang Tsung|Crowned Shang Tsung | fire
-games:Mewtwo | mind
-games:Mewtwo|Mega Mewtwo Y | mind
-games:Mewtwo|Armored Mewtwo | mind
 starwars:Yoda | saber #5dff7a | Force mastery = grip #9fd0ff
 starwars:Luke Skywalker|Grand Master Luke Skywalker | saber #5dff7a | Grand Master Force Command = grip #9fd0ff
 starwars:Ahsoka Tano|Ahsoka the White | saber #ffffff | Advanced Force barrier = orb #ffffff pose:palm
@@ -656,7 +840,7 @@ rangers:White Ranger|Udonna · Mystic Force · White Mystic Ranger | spell #cfe8
     for (const w of rest) {
       if (/^#[0-9a-f]{6}$/i.test(w)) look.color = w;
       else if (w === 'sky' || w === 'rain') look[w] = 1;
-      else if (/^(pose|fin):/.test(w)) look[w.startsWith('pose') ? 'pose' : 'finish'] = w.slice(w.indexOf(':') + 1);
+      else if (/^(pose|fin|as):/.test(w)) look[{ pose: 'pose', fin: 'finish', as: 'shape' }[w.slice(0, w.indexOf(':'))]] = w.slice(w.indexOf(':') + 1);
       else throw new Error('Unknown word in an attack look: ' + w);
     }
     return look;
