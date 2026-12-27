@@ -10,7 +10,8 @@
  *   show(seed)               -> [{at, burst, x, y, hue, size}] rockets, in seconds and screen fractions
  *   score(seed)              -> every sound of the celebration as plain data
  *   render(ctx, out, seed, at) -> schedules that score on any audio context (also an offline one)
- *   celebrate({team, sub, players, seed}) / close() / isOpen()
+ *   celebrate({team, sub, players, seed, highlights}) / close() / isOpen()
+ *     highlights: {first, more} from data/campaign-highlights.js, shown one per screen after the pop-up
  */
 (function (root) {
   'use strict';
@@ -118,10 +119,20 @@
 .da-victory-card .acts{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;width:100%}
 .da-victory-card .acts .btn.primary{flex:1 1 200px}
 .da-victory-card .acts .btn:not(.primary){background:#ffffff14;border-color:#ffffff33;color:#f7ecd4}
+.da-victory-card h3{margin:0;font-family:var(--f-display);font-weight:800;text-transform:uppercase;font-size:clamp(24px,6vw,36px);line-height:1;color:#f7ecd4}
+.da-victory-card .value{font-family:var(--f-display);font-weight:900;text-transform:uppercase;line-height:.95;font-size:clamp(44px,12vw,84px);color:#ffcf4a;text-shadow:0 3px 0 #7c4f00,0 0 30px rgba(255,190,50,.5);overflow-wrap:anywhere;text-wrap:balance}
+.da-victory-card .value.long{font-size:clamp(32px,8.5vw,56px)}
+.da-victory-card.told{align-content:center;gap:12px;min-height:min(100%,430px)}
+.da-victory-card .small{font-size:12.5px;color:#c9b98f}
+.da-victory-card .rest{list-style:none;margin:0;padding:0;width:min(100%,360px);display:grid;gap:4px;font-size:15px}
+.da-victory-card .rest li{display:flex;justify-content:space-between;gap:12px;padding:5px 10px;border-radius:8px;background:#ffffff12;text-align:left}
+.da-victory-card .dots{display:flex;gap:7px}.da-victory-card .dots i{width:8px;height:8px;border-radius:50%;background:#ffffff33}.da-victory-card .dots i.on{background:#ffcf4a}
+@keyframes da-vic-next{from{opacity:0;transform:translateX(60px)}}
+@keyframes da-vic-prev{from{opacity:0;transform:translateX(-60px)}}
 @keyframes da-vic-fade{from{opacity:0}}
 @keyframes da-vic-pop{from{opacity:0;transform:scale(.4) translateY(40px)}}
 @keyframes da-vic-cup{0%{transform:scale(0) rotate(-25deg)}60%{transform:scale(1.15) rotate(6deg)}100%{transform:none}}
-@media (max-height:520px){.da-victory-card{width:min(100%,720px);gap:4px}.da-victory-card .cup{display:none}.da-victory-card h2{font-size:40px}}
+@media (max-height:520px){.da-victory-card{width:min(100%,720px);gap:4px}.da-victory-card .cup{display:none}.da-victory-card h2,.da-victory-card .value,.da-victory-card .value.long{font-size:40px}.da-victory-card.told{gap:5px;min-height:0;padding-block:10px}.da-victory-card.told h3{font-size:22px}.da-victory-card.told .value{font-size:32px}.da-victory-card.told canvas.team{height:70px}.da-victory-card .rest{width:100%;display:flex;justify-content:center;font-size:13px}}
 @media (prefers-reduced-motion:reduce){.da-victory,.da-victory-card,.da-victory-card .cup{animation:none}}`;
   const CUP = `<svg class="cup" viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="da-cup" x1="0" x2="1"><stop offset="0" stop-color="#b97808"/><stop offset=".35" stop-color="#ffe58a"/><stop offset=".6" stop-color="#f3b321"/><stop offset="1" stop-color="#a96a04"/></linearGradient></defs>
 <path d="M32 24H12c0 24 8 36 28 39M88 24h20c0 24-8 36-28 39" fill="none" stroke="url(#da-cup)" stroke-width="8" stroke-linecap="round"/>
@@ -141,7 +152,11 @@
       // Called from the player's own tap, which is what lets a phone play sound.
       if (ctx.state === 'suspended') { const p = ctx.resume(); if (p && p.catch) p.catch(() => {}); }
       render(ctx, master, seed, ctx.currentTime + .08);
-      return { mute: m => { master.gain.value = m ? 0 : 1; }, close: () => { try { const p = ctx.close(); if (p && p.catch) p.catch(() => {}); } catch (e) { /* already closed */ } } };
+      return { ding: i => {
+        // A soft two-note chime as each highlight turns up, a step higher every time.
+        const t = ctx.currentTime + .02, base = [5, 7, 9, 12, 14, 17][i % 6];
+        [base, base + 5].forEach((n, k) => { const o = ctx.createOscillator(), g = ctx.createGain(); o.type = 'triangle'; o.frequency.value = hz(n); g.gain.setValueAtTime(.0001, t + k * .09); g.gain.exponentialRampToValueAtTime(.16, t + k * .09 + .008); g.gain.exponentialRampToValueAtTime(.0001, t + k * .09 + .32); o.connect(g); g.connect(master); o.start(t + k * .09); o.stop(t + k * .09 + .35); });
+      }, mute: m => { master.gain.value = m ? 0 : 1; }, close: () => { try { const p = ctx.close(); if (p && p.catch) p.catch(() => {}); } catch (e) { /* already closed */ } } };
     } catch (e) { return null; }
   }
 
@@ -164,9 +179,9 @@
   function drawTeam(cv, team, t, still) {
     const [g, w, h] = fit(cv);
     if (!w || !team.length) return;
-    const gap = w / team.length, size = Math.min(h * .66, gap * 1.75);
+    const edge = Math.min(14, w * .03), gap = (w - edge * 2) / team.length, size = Math.min(h * .66, gap * 1.75);
     team.forEach((f, i) => {
-      const beat = still ? 0 : Math.abs(Math.sin(t * 4.2 + f.phase)), fh = size * f.scale, x = gap * (i + .5), floor = h - 5, up = beat * h * .12;
+      const beat = still ? 0 : Math.abs(Math.sin(t * 4.2 + f.phase)), fh = size * f.scale, x = edge + gap * (i + .5), floor = h - 5, up = beat * h * .12;
       g.fillStyle = 'rgba(0,0,0,.4)'; g.beginPath(); g.ellipse(x, floor, fh * .26 * (1 - beat * .3), fh * .05, 0, 0, 7); g.fill();
       g.save(); g.translate(x, floor - up); g.rotate(still ? 0 : Math.sin(t * 2.1 + f.phase) * .06);
       try { root.DA_AVATARS.draw(g, f.spec, 0, -fh * .51, fh, { pose: CHEER }); } catch (e) { /* a figure that cannot be drawn is left out */ }
@@ -179,26 +194,61 @@
     const seed = o.seed || 1, still = !!(root.matchMedia && root.matchMedia('(prefers-reduced-motion: reduce)').matches);
     if (!doc.getElementById('da-victory-css')) { const s = doc.createElement('style'); s.id = 'da-victory-css'; s.textContent = CSS; doc.head.appendChild(s); }
     const el = doc.createElement('div'); el.className = 'da-victory';
-    const team = figures(o.players || []), soundLabel = () => (muted() ? 'Sound off' : 'Sound on');
-    el.innerHTML = '<canvas class="sky" aria-hidden="true"></canvas><div class="da-victory-card" role="dialog" aria-modal="true" aria-labelledby="da-victory-title">' + CUP +
-      '<span class="eyebrow">' + esc(o.sub || 'Campaign complete') + '</span><h2 id="da-victory-title">Campaign Champion!</h2>' +
-      (o.team ? '<p><b>' + esc(o.team) + '</b><br>beat every challenge and took the Multiverse Siege.</p>' : '') +
-      (team.length ? '<canvas class="team" aria-hidden="true"></canvas>' : '') +
-      '<div class="acts"><button type="button" class="btn primary" data-vic="close">See your ten victories</button><button type="button" class="btn" data-vic="sound" aria-pressed="' + !muted() + '">' + soundLabel() + '</button></div></div><canvas class="sky front" aria-hidden="true"></canvas>';
+    const told = o.highlights && o.highlights.first && o.highlights.first.length ? o.highlights : null;
+    const screens = told ? told.first.slice() : [], extra = told ? told.more.slice() : [];
+    let team = figures(o.players || []), at = -1; // -1 is the champion card, then one screen per highlight
+    const soundBtn = () => '<button type="button" class="btn" data-vic="sound" aria-pressed="' + !muted() + '">' + (muted() ? 'Sound off' : 'Sound on') + '</button>';
+    const btn = (act, label, main) => '<button type="button" class="btn' + (main ? ' primary' : '') + '" data-vic="' + act + '">' + label + '</button>';
+    function champion() {
+      return CUP + '<span class="eyebrow">' + esc(o.sub || 'Campaign complete') + '</span><h2 id="da-victory-title">Campaign Champion!</h2>' +
+        (o.team ? '<p><b>' + esc(o.team) + '</b><br>beat every challenge and took the Multiverse Siege.</p>' : '') +
+        (team.length ? '<canvas class="team" aria-hidden="true"></canvas>' : '') +
+        '<div class="acts">' + (told ? btn('next', 'See your highlights', true) + btn('close', 'Skip') : btn('close', 'See your ten victories', true)) + soundBtn() + '</div>';
+    }
+    function highlight(h) {
+      const end = at === screens.length - 1;
+      return '<span class="eyebrow">Campaign highlight ' + (at + 1) + ' of ' + screens.length + '</span><h3 id="da-victory-title">' + esc(h.title) + '</h3>' +
+        '<div class="value' + (h.value.length > 14 ? ' long' : '') + '">' + esc(h.value) + '</div>' + (team.length ? '<canvas class="team" aria-hidden="true"></canvas>' : '') + '<p>' + esc(h.text) + '</p>' +
+        (h.rows.length ? '<ol class="rest">' + h.rows.map(([k, x]) => '<li><span>' + esc(k) + '</span><b>' + esc(x) + '</b></li>').join('') + '</ol>' : '') +
+        (h.note ? '<p class="small">' + esc(h.note) + '</p>' : '') +
+        '<div class="dots" aria-hidden="true">' + screens.map((_, i) => '<i' + (i === at ? ' class="on"' : '') + '></i>').join('') + '</div>' +
+        '<div class="acts">' + (!end ? btn('next', 'Next', true) : extra.length ? btn('more', 'View ' + extra.length + ' more', true) : btn('close', 'See your ten victories', true)) +
+        btn('back', 'Back') + (end && !extra.length ? '' : btn('close', 'Done')) + soundBtn() + '</div>';
+    }
+    el.innerHTML = '<canvas class="sky" aria-hidden="true"></canvas><div class="da-victory-card" role="dialog" aria-modal="true" aria-labelledby="da-victory-title">' + champion() + '</div><canvas class="sky front" aria-hidden="true"></canvas>';
+    const card = el.querySelector('.da-victory-card');
     doc.body.appendChild(el);
     const app = doc.getElementById('app'); if (app) app.inert = true;
-    const [back, front] = el.querySelectorAll('canvas.sky'), stage = el.querySelector('canvas.team'), r = rng(seed + 5);
+    const [back, front] = el.querySelectorAll('canvas.sky'), r = rng(seed + 5);
+    let stage = el.querySelector('canvas.team');
     const state = open = { el, app, raf: 0, sound: startSound(seed) };
     el.addEventListener('click', e => {
       const act = e.target.closest('[data-vic]')?.dataset.vic;
       if (act === 'close') close();
+      if (act === 'more') screens.push(...extra.splice(0));
+      if (act === 'next' || act === 'more') go(1);
+      if (act === 'back') go(-1);
       if (act === 'sound') {
         const off = !muted(); try { store()?.setItem(MUTE_KEY, off ? '1' : '0'); } catch (err) { /* not remembered */ }
-        state.sound?.mute(off); e.target.textContent = soundLabel(); e.target.setAttribute('aria-pressed', String(!off));
+        state.sound?.mute(off); e.target.textContent = off ? 'Sound off' : 'Sound on'; e.target.setAttribute('aria-pressed', String(!off));
       }
     });
+    // Turns to the next or previous screen and sends up a handful of confetti with it.
+    function go(step) {
+      const to = Math.max(-1, Math.min(screens.length - 1, at + step));
+      if (to === at) return;
+      at = to; team = figures(at < 0 ? o.players || [] : screens[at].players || []);
+      card.innerHTML = at < 0 ? champion() : highlight(screens[at]);
+      card.classList.toggle('told', at >= 0); card.scrollTop = 0;
+      card.style.animation = 'none'; void card.offsetWidth; card.style.animation = still ? '' : (step > 0 ? 'da-vic-next' : 'da-vic-prev') + ' .32s ease-out';
+      stage = card.querySelector('canvas.team');
+      card.querySelector('.btn.primary').focus({ preventScroll: true });
+      if (still) { stillLife(); return; }
+      state.sound?.ding(Math.max(0, at)); state.puff = true;
+    }
+    state.go = go;
     doc.addEventListener('keydown', onKey, true);
-    el.querySelector('[data-vic="close"]').focus({ preventScroll: true });
+    el.querySelector('.btn.primary').focus({ preventScroll: true });
 
     const paper = [], sparks = [], rockets = show(seed).map(f => ({ ...f }));
     const flake = (x, y, vx, vy) => paper.push({ x, y, vx, vy, w: 5 + r() * 6, h: 8 + r() * 7, c: COLOURS[Math.floor(r() * COLOURS.length)], a: r() * 6.28, va: (r() - .5) * 9, tilt: r() * 6.28, vt: 4 + r() * 7, front: r() < .22 });
@@ -210,6 +260,7 @@
       const [g, W, H] = fit(back), [gf] = fit(front), unit = Math.min(W, H * 1.3);
       // Confetti cannons from both lower corners, twice, then a steady fall from above.
       if (volley < 2 && t > volley * 1.6 + .1) { volley++; for (let i = 0; i < 80; i++) { const side = i % 2; flake(side ? W + 6 : -6, H * .86, (side ? -1 : 1) * W * (.25 + r() * .75), -H * (.75 + r() * .85)); } }
+      if (state.puff) { state.puff = false; for (let i = 0; i < 36; i++) flake(W * (.3 + r() * .4), H * .3, (r() - .5) * W * 1.3, -H * (.2 + r() * .4)); }
       if (t < LENGTH) for (rain += dt * Math.min(34, W / 16); rain > 1; rain--) flake(r() * W, -14, (r() - .5) * 50, 60 + r() * 60);
       for (const f of rockets) {
         if (f.done || t < f.at) continue;
@@ -235,7 +286,8 @@
         const p = paper[i], d = Math.exp(-1.5 * dt);
         p.vx *= d; p.vy = p.vy < 0 ? p.vy * d + 420 * dt : Math.min(150, p.vy + 210 * dt); p.x += (p.vx + Math.sin(p.tilt * .5) * 28) * dt; p.y += p.vy * dt; p.a += p.va * dt * .5; p.tilt += p.vt * dt;
         if (p.y > H + 20) { paper.splice(i, 1); continue; }
-        const c = p.front ? gf : g; c.save(); c.translate(p.x, p.y); c.rotate(p.a); c.scale(1, Math.cos(p.tilt)); c.fillStyle = p.c; c.fillRect(-p.w / 2, -p.h / 2, p.w, p.h); c.restore();
+        const c = p.front && at < 0 ? gf : g; // highlight screens keep their text clear
+         c.save(); c.translate(p.x, p.y); c.rotate(p.a); c.scale(1, Math.cos(p.tilt)); c.fillStyle = p.c; c.fillRect(-p.w / 2, -p.h / 2, p.w, p.h); c.restore();
       }
       if (stage) drawTeam(stage, team, t, false);
       state.raf = root.requestAnimationFrame(frame);
@@ -253,6 +305,7 @@
   }
   function onKey(e) {
     if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); close(); return; }
+    if (open && (e.key === 'ArrowRight' || e.key === 'ArrowLeft')) { e.preventDefault(); open.go(e.key === 'ArrowRight' ? 1 : -1); return; }
     if (e.key !== 'Tab' || !open) return;
     const all = [...open.el.querySelectorAll('button')], i = all.indexOf(doc.activeElement);
     e.preventDefault(); all[(i + (e.shiftKey ? -1 : 1) + all.length) % all.length].focus();

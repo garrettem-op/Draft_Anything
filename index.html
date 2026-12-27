@@ -1581,7 +1581,8 @@ html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; heig
 <script src="data/campaign-audits/undead.js?v=20261224-forms1"></script>
 <script src="data/campaign-audits/earth.js?v=20261224-forms1"></script>
 <script src="data/campaign-audits/animal.js?v=20261224-forms1"></script>
-<script src="data/campaign.js?v=20261226-victory"></script>
+<script src="data/campaign-highlights.js?v=20261227"></script>
+<script src="data/campaign.js?v=20261227-highlights"></script>
 <!-- Stand-in figures, the battle viewer and the hero-select lobby. Presentation only. -->
 <script src="battle-viewer/looks.js?v=20261223-jafar"></script>
 <script src="battle-viewer/avatars.js?v=20261224-moves"></script>
@@ -6679,6 +6680,7 @@ function swapDraftSlots(from,to) {
   if(target)draft.roster[from]=target;
   else delete draft.roster[from];
   if(draft.campaign) {
+    DA_CAMPAIGN_STATS.edit(S.campaign);
     S.campaign.selected=null;S.campaign.validationOpen=false;if(campaignQualified())S.campaign.validation='';saveCampaign();
   } else {
     S.champ.sel=null;S.champ.handSel=null;saveChamp();
@@ -6821,6 +6823,7 @@ document.addEventListener('click', e => {
   if (t.matches('.campaign-reject-overlay, .modal-back') && e.target !== t) return;
   if (t.dataset.act === 'close-modal' && e.target?.closest?.('[data-stop]') && !e.target?.closest?.('button[data-act="close-modal"]')) return;
   const a = t.dataset.act, c = S.champ, h = S.h2h;
+  campaignClock();
   switch (a) {
     case 'army-select': {
       const selection=armySelection;
@@ -6914,7 +6917,7 @@ document.addEventListener('click', e => {
       if(Object.keys(v.roster).length&&!window.confirm('Switch the draft board? Your challenge 1 picks will be cleared and the draft starts over.'))break;
       campaignSetBoard(v,on);break; }
     case 'camp-single-use': campaignSetSingleUse(S.campaign,t.dataset.v==='1');break;
-    case 'camp-redraft': {const v=S.campaign;if(v.status!=='draft'||v.defeat||campaignCheckExhaustion(v,campaignStage()))break;if(window.confirm('Restart this round’s shared draft? Current picks and surges will be cleared. Previous campaign wins stay saved.')){v.roster={};v.snake=null;v.surge=null;v.selected=null;v.validation='';v.validationOpen=false;}break;}
+    case 'camp-redraft': {const v=S.campaign;if(v.status!=='draft'||v.defeat||campaignCheckExhaustion(v,campaignStage()))break;if(window.confirm('Restart this round’s shared draft? Current picks and surges will be cleared. Previous campaign wins stay saved.')){if(Object.keys(v.roster).length)DA_CAMPAIGN_STATS.edit(v);v.roster={};v.snake=null;v.surge=null;v.selected=null;v.validation='';v.validationOpen=false;}break;}
     case 'camp-start': {
       const v=S.campaign;
       if(v.defeat){v.status='defeated';break;}
@@ -6977,13 +6980,14 @@ document.addEventListener('click', e => {
     case 'camp-filter-done': t.closest('details').open=false;return;
     case 'camp-info': S.campaign.infoId=t.dataset.cid;break;
     case 'camp-info-close': S.campaign.infoId=null; break;
-    case 'camp-remove': if(S.campaign.selected){delete S.campaign.roster[S.campaign.selected];S.campaign.validationOpen=false;if(campaignQualified())S.campaign.validation='';}break;
+    case 'camp-remove': if(S.campaign.selected){if(S.campaign.roster[S.campaign.selected])DA_CAMPAIGN_STATS.edit(S.campaign);delete S.campaign.roster[S.campaign.selected];S.campaign.validationOpen=false;if(campaignQualified())S.campaign.validation='';}break;
     case 'camp-pick': {
       const v=S.campaign, candidate=candById('mashup',t.dataset.cid);
       campaignSnakeOpponent(v,campaignStage());
       if (!candidate || !v.selected || campaignPlayerPickBlocked(candidate,v,campaignStage().rule)) break;
       if(!v.roster[v.selected]&&Object.keys(v.roster).length>=campaignLimit(v.sport,campaignStage().rule))break;
       if (Object.entries(v.roster).some(([k,p])=>k!==v.selected&&p.id===candidate.id)) break;
+      if(v.roster[v.selected]&&v.roster[v.selected].id!==candidate.id)DA_CAMPAIGN_STATS.edit(v);
       v.roster[v.selected]=candidate;
       campaignSnakeOpponent(v,campaignStage());
       v.validationOpen=false;if(campaignQualified())v.validation='';v.query='';
@@ -7011,7 +7015,7 @@ document.addEventListener('click', e => {
       if(v.status!=='draft'||!base||!campaignSurgeSlots(v).has(slot)) {v.surgeDialog=null;break;}
       const surge=campaignUseVariantSurge(v,base.id);
       v.surgeDialog=null;
-      if(surge){v.surgeReveal={slot,id:base.id,base:base.n,name:surge.name,fizzled:!!surge.fizzled};saveCampaign();}
+      if(surge){DA_CAMPAIGN_STATS.surge(v,{id:base.id,base:base.n,name:surge.name,fizzled:surge.fizzled});v.surgeReveal={slot,id:base.id,base:base.n,name:surge.name,fizzled:!!surge.fizzled};saveCampaign();}
       else toast('Variant Surge unavailable for this character.');
       break;
     }
@@ -7234,6 +7238,12 @@ document.addEventListener('keydown', e => {
   }
 });
 
+// Campaign time counts only while the page is being looked at.
+document.addEventListener('visibilitychange',()=>{
+  campaignClock();
+  if(document.hidden){DA_CAMPAIGN_STATS.pause();if(S.mode==='champ'&&S.champ.campaignMode)saveCampaign();}
+});
+campaignClock();
 render();
 // Approved knowledge refreshes asynchronously without blocking gameplay.
 KnowledgeEngine.load().then(ok=>{if(ok)render();});
@@ -7266,6 +7276,6 @@ function handleJoinLink() {
 <!-- Battle Viewer: every Battle Royale result can be watched as an animated battle. Presentation only. -->
 <script src="data/terrain-music.js?v=20261219-hub"></script>
 <script src="battle-viewer/ingame.js?v=20261222-sounds"></script>
-<script src="battle-viewer/victory.js?v=20261226"></script>
+<script src="battle-viewer/victory.js?v=20261227"></script>
 </body>
 </html>

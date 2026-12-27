@@ -438,6 +438,12 @@ for (const n of ['Darth Maul','Charmeleon','Krabby','Kingler','Magmar','Voltorb'
 for (const n of ['Grogu','Omega','Ezra Bridger']) CAMPAIGN_KIDS.add(n);
 for (const n of ['Han Solo','Lando Calrissian','Wedge Antilles','Nien Nunb','Admiral Ackbar','Mon Mothma','Bail Organa','Padmé Amidala','Jyn Erso','Cassian Andor','Saw Gerrera','Baze Malbus','Hera Syndulla','Sabine Wren','Poe Dameron','Finn','Rose Tico','Admiral Holdo','Grand Moff Tarkin','Grand Admiral Thrawn','Director Krennic','Moff Gideon','Stormtrooper','Death Trooper','Captain Phasma','General Hux','Boba Fett','Jango Fett','The Mandalorian','Bo-Katan Kryze','Cad Bane','Fennec Shand','Aurra Sing','Greedo','Cara Dune','Cobb Vanth','Greef Karga','Kuiil','Migs Mayfeld','Captain Rex','Commander Cody',"Qi'ra",'Tobias Beckett','Enfys Nest']) CAMPAIGN_MORTAL.add(n);
 function campaignDefault(){return {status:'setup',defeat:null,step:0,sport:'basketball',teamName:'The Challengers',roster:{},selected:null,query:'',infoId:null,history:[],result:null,stageOrder:null,seed:Date.now().toString(36)+':'+Math.random().toString(36).slice(2),opponents:{},attempts:{},singleUse:false,rotatingBoard:false,godCap:true,board:null,snake:null,stageUsage:null,surge:null,variantTarget:null,validation:'',validationOpen:false,disputeSlot:null,disputeClaim:'',disputeSource:'',disputeBusy:false,disputeResult:null,disputeError:''};}
+// The Campaign's own log for the highlight screens (data/campaign-highlights.js). It only watches.
+function campaignStats(){return typeof DA_CAMPAIGN_STATS==='undefined'?null:DA_CAMPAIGN_STATS;}
+function campaignClock(){
+  const v=S.campaign;
+  campaignStats()?.clock(v,S.mode==='champ'&&S.champ.campaignMode&&!v.defeat&&(v.status==='draft'||v.status==='results'),Date.now());
+}
 function loadCampaign(){
   const saved=lsGet('da.campaign.v1',{}),v={...campaignDefault(),...saved};
   if(!SPORTS[v.sport]||!Number.isInteger(v.step)||v.step<0||v.step>10||!Array.isArray(v.history)){return campaignDefault();}
@@ -455,6 +461,7 @@ function loadCampaign(){
   v.godCap=v.godCap!==false;
   v.tiers=campaignTierSetting(v.tiers);
   if(!v.rotatingBoard||v.board?.step!==v.step||!Array.isArray(v.board?.ids))v.board=null;
+  campaignStats()?.ensure(v);
   campaignRecoverHistory(v);
   if(v.result?.ids?.length)campaignRecordUsage(v,v.result);
   v.surge=variantSurgeRecords(v);
@@ -466,7 +473,7 @@ function loadCampaign(){
 }
 function saveCampaign(){
   const v=S.campaign;
-  lsSet('da.campaign.v1',{status:v.status,defeat:v.defeat||null,step:v.step,sport:v.sport,teamName:v.teamName,roster:Object.fromEntries(Object.entries(v.roster||{}).map(([p,c])=>[p,c.id])),history:v.history,result:v.result,stageOrder:v.stageOrder,seed:v.seed,opponents:v.opponents||{},attempts:v.attempts||{},singleUse:!!v.singleUse,rotatingBoard:!!v.rotatingBoard,godCap:v.godCap!==false,tiers:v.tiers||null,board:v.board||null,snake:v.snake||null,stageUsage:v.stageUsage||null,surge:v.surge||null,itemRolls:v.itemRolls||{},colorWheel:v.colorWheel||null,...(v.itemCarry!==undefined?{itemCarry:v.itemCarry}:{})});
+  lsSet('da.campaign.v1',{status:v.status,defeat:v.defeat||null,step:v.step,sport:v.sport,teamName:v.teamName,roster:Object.fromEntries(Object.entries(v.roster||{}).map(([p,c])=>[p,c.id])),history:v.history,result:v.result,stageOrder:v.stageOrder,seed:v.seed,opponents:v.opponents||{},attempts:v.attempts||{},singleUse:!!v.singleUse,rotatingBoard:!!v.rotatingBoard,godCap:v.godCap!==false,tiers:v.tiers||null,board:v.board||null,snake:v.snake||null,stageUsage:v.stageUsage||null,surge:v.surge||null,itemRolls:v.itemRolls||{},stats:v.stats||null,colorWheel:v.colorWheel||null,...(v.itemCarry!==undefined?{itemCarry:v.itemCarry}:{})});
 }
 function campaignStage(){return campaignStages()[Math.min(9,S.campaign.step)];}
 function campaignSlots(sport,rule){
@@ -1283,6 +1290,7 @@ function campaignPlay(armyId,field,cpuArmyId,itemDecision){
   v.attempts=v.attempts||{};
   const attempt=(Number(v.attempts[v.step])||0)+1;
   v.attempts[v.step]=attempt;
+  const fights=[];
   const rounds=encounters.map(({name,opponent:opp},index)=>{
     // Each fight has independently seeded results and tactical scores. The
     // same roster and locked Variant Surges play BOTH fights in the finale.
@@ -1312,6 +1320,14 @@ function campaignPlay(armyId,field,cpuArmyId,itemDecision){
     if(game.winner===null)return null;
     const win=game.winner===0,ourPoints=win?game.line[0]:game.line[1],theirPoints=win?game.line[1]:game.line[0];
 
+    if(campaignStats()){
+      // The same box score the report shows, kept as numbers.
+      const metric=daMetricKey(v.sport),box=daBoxScore(v.sport,score,ourPoints,gameSeed+':left',{note:game.line[2],side:win?0:1,opponentPoints:theirPoints,combatSide:game.combat?.sides?.[0]});
+      const form=id=>variants.find(x=>x.base.id===id)?.form.name||'';
+      fights.push({win,rival:name,us:ourPoints,them:theirPoints,rating:+score.rating.toFixed(1),rounds:game.combat?.rounds||0,army:game.combat?.army?.forces?.[0]||'',
+        team:Object.values(v.roster).map(c=>[c.id,form(c.id)]),
+        scored:box.map(r=>[r.id,r.name,Number(r.stats.find(x=>x[0]===metric)?.[1])||0,form(r.id)]).filter(r=>r[2]>0)});
+    }
     const breakdownHTML=daMatchBreakdown(game.breakdown,score,oppScore,v.teamName,name,null,game.combat);
     const summary=`<p>${esc(tactics?.label||'')}${tactics?.weakness?` · ${esc(tactics.weakness)}`:''}
       ${commander?` · Commander ${esc(commander.name)} contributed a ${commander.percent}% rating lift.`:''}
@@ -1332,6 +1348,7 @@ function campaignPlay(armyId,field,cpuArmyId,itemDecision){
     saveCampaign();return toast('Battle unresolved. Retry the challenge.');
   }
   const success=rounds.every(round=>round.win);
+  for(const f of fights)campaignStats().fight(v,{...f,cleared:success});
   const deciding=rounds.find(round=>!round.win)||rounds[rounds.length-1];
   v.result={...deciding,win:success,opponent:deciding.name,
     finalRounds:rounds.length>1?rounds.map(round=>({
@@ -1530,7 +1547,11 @@ function renderCampaignComplete(){
 function campaignCelebrate(){
   const v=S.campaign;
   if(v.status!=='complete'||typeof DA_VICTORY==='undefined')return;
-  DA_VICTORY.celebrate({team:v.teamName,sub:'10 / 10 challenges won',seed:Date.now()%1e6+1,
+  const seed=Date.now()%1e6+1,stats=campaignStats();
+  // A highlight names its characters by id and form; the pop-up draws the character itself.
+  const drawn=h=>({...h,players:h.team.map(([id,form])=>{const c=candById('mashup',id);return c&&form?campaignVariantRoster({sport:v.sport,roster:{x:c},surge:[{id,name:form}]}).x:c;})});
+  const told=stats?stats.pick(stats.highlights(v).map(drawn),seed):null;
+  DA_VICTORY.celebrate({team:v.teamName,sub:'10 / 10 challenges won',seed,highlights:told,
     players:(v.history.at(-1)?.ids||[]).map(id=>candById('mashup',id))});
 }
 function renderCampaignDefeatHistory(){
