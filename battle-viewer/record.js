@@ -17,7 +17,7 @@
 
   const EVENT_FIELDS = ['round', 'type', 'side', 'attacker', 'target', 'fighter', 'by', 'move', 'domain',
     'incoming', 'absorbed', 'prevented', 'hp', 'ko', 'amount', 'targeting', 'friendlyFire', 'controller', 'finisher', 'counter', 'replaces', 'position', 'units', 'from', 'to',
-    'item', 'name', 'effect', 'onEnemy', 'holder', 'twist', 'say']; // Version 3 item events
+    'stage', 'item', 'name', 'effect', 'onEnemy', 'holder', 'twist', 'say']; // Version 3 item events
 
   function snapshot(states) {
     return states.map(s => ({
