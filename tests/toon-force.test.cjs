@@ -68,3 +68,15 @@ test('ToonForce gag triggers are chance-based, deterministic and at most once pe
   assert.ok(/cartoon|bend|rebound|rim/.test(sport.note));
   assert.equal(toonForceBattleEvent({rows:[{cand:sample('Aang'),pos:{id:'d1'}}]},'brawl',()=>0),null);
 });
+test('Variant Surge forms keep their base cartoon\'s ToonForce (owner ruling 2026-12-27)',()=>{
+  const forms=[['Bugs Bunny','Big Chungus (Bugs Bunny)'],['Popeye','Spinach-Powered Popeye'],
+    ["Mickey Mouse","Sorcerer's Apprentice Mickey"],['SpongeBob SquarePants','Invincibubble SpongeBob']];
+  for(const [base,form] of forms){
+    assert.ok(!TOON_FORCE_PROFILES[form],form+' has no profile of its own');
+    const own=toonForceOf(sample(base)),surged=toonForceOf({...sample(form),variantBase:base});
+    assert.ok(surged,form+' keeps ToonForce');
+    assert.deepEqual(surged,own,form+' uses the base profile unchanged');
+  }
+  assert.equal(toonForceOf({pool:'muppets',n:'Big Chungus (Bugs Bunny)',variantBase:'Bugs Bunny'}),null,'No cross-pool leakage');
+  assert.equal(toonForceOf({...sample('Super Aang'),variantBase:'Aang'}),null,'A form of an unprofiled cartoon gains nothing');
+});
