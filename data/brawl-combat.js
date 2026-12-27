@@ -1785,6 +1785,7 @@
       will:.5*a('iq')+.5*a('clu'),machine:rulesOn&&isMachine(c),researchId:rulesOn?researchIdFor(c):'',
       counters:rulesOn&&research?.counters?research.counters:[],parry:rulesOn&&proficiency?proficiency.parry||0:0,
       gapSkill:rulesOn&&proficiency?proficiency.gap||0:0,wornArmor,meleeSigTier:meleeSig?meleeSig.tier:0,aim,overflow,finishers:0,rulesOn,
+      rageful:rulesOn&&!!root?.DA_RAGE?.has(c),rage:0,
       toon,muppet,skillDomain:transferApi?.combatTransfer?.(c)?.domain||'combat',
       dmg:0,abs:0,mit:0,overkill:0,kos:0,attacks:0,hits:0,
       powerUses:0,powerDmg:0,wear:0,roundsAlive:0,receivedHits:0,koRound:0,
@@ -1926,6 +1927,12 @@
       }else log({round,type:'last-stand',side:f.side,fighter:entrant.id});
     }
     let round=0,attacks=0;
+    // Rage (data/rage.js): a rageful fighter climbs a stage as his health falls past each mark, and never cools.
+    function anger(f){
+      if(!f.rageful||f.hp<=0)return;
+      const stage=root.DA_RAGE.stageAt(f.hp,f.maxHp);
+      if(stage>f.rage){f.rage=stage;log({round,type:'rage',side:f.side,fighter:f.id,stage});}
+    }
     const limit=options.army?600:90;
     for(round=1;round<=limit;round++) {
       gear?.round(round);
@@ -1969,6 +1976,7 @@
           f.hp-=amount;
           f.wear+=amount;
           log({round,type:'wear',fighter:f.id,side:f.side,amount,hp:f.hp});
+          anger(f);
         }
       }
       const ordered=alive.map(f=>({
@@ -2258,6 +2266,13 @@
           if(carry!==null&&secondary)incoming=Math.min(incoming,carry);
           if(options.army) incoming=options.army.strike(f,target,incoming,domain,finisher,{secondary,area:effect==='area'||effect==='splash',redirected,backline:targeting==='backline'});
           if(gear&&!redirected)incoming=gear.strike(f,target,incoming,{round,signature,domain,finisher});
+          // Rule 14: fight chemistry (data/fight-chemistry.js). Bonded heroes hit harder and take less; troops do not.
+          if(!finisher&&f.rulesOn){
+            const bond=x=>options.army?.isTroops(x)?null:teams[x.side].fightChem?.edges[x.id]||null;
+            const mine=bond(f),theirs=bond(target);
+            if(mine||theirs)incoming=root.DA_FIGHT_CHEMISTRY.strike(incoming,mine,theirs);
+          }
+          if(!finisher&&(f.rage||target.rage))incoming=root.DA_RAGE.strike(incoming,f.rage,target.rage);
           if(finisher)f.finishers++;
           const dealt=Math.min(target.hp,incoming);
           target.hp-=dealt;
@@ -2299,6 +2314,7 @@
             counterMultiplier:interaction.counterMultiplier,baselineGuard:interaction.baselineGuard,
             peerSignature:interaction.peerSignature,...(finisher?{finisher}:{}),
             incoming,absorbed:dealt,overkill:incoming-dealt,hp:target.hp,ko:target.hp===0});
+          anger(target);anger(f);
           if(!secondary&&effect==='splash'){
             for(const other of enemies.filter(x=>NEIGHBOURS[target.position]?.includes(x.position))){
               impacts.push({target:other,share:.35,secondary:true,carry:null});
@@ -2334,7 +2350,7 @@
           shieldKind:f.shield?.kind||'',shieldMax:f.shield?.pool||0,shieldAbsorbed:f.shieldAbsorbed,shieldSource:f.shield?.source||'',
           // Version 2 fight-rule fields are reported only while the rules are on, so a switched-off
           // report is byte-identical to Version 1's.
-          ...(f.rulesOn?{rebound:f.rebound||0,broken:f.broken||'',prophecy:f.prophecy?.name||'',protection:f.protection?.name||'',healed:f.healed||0,durability:f.durability?.grade||'',durabilityBasis:f.durability?.feat||'',guardTier:f.guardTier,dodge:f.dodge,finishers:f.finishers,aim:f.aim,strengthOverflow:f.overflow,parry:f.parry,wornArmor:f.wornArmor,form:Math.round((f.form||1)*1000)/1000,formSpread:Math.round((f.formSpread||0)*1000)/1000}:{}),
+          ...(f.rulesOn?{...(f.rageful?{rage:f.rage}:{}),rebound:f.rebound||0,broken:f.broken||'',prophecy:f.prophecy?.name||'',protection:f.protection?.name||'',healed:f.healed||0,durability:f.durability?.grade||'',durabilityBasis:f.durability?.feat||'',guardTier:f.guardTier,dodge:f.dodge,finishers:f.finishers,aim:f.aim,strengthOverflow:f.overflow,parry:f.parry,wornArmor:f.wornArmor,form:Math.round((f.form||1)*1000)/1000,formSpread:Math.round((f.formSpread||0)*1000)/1000}:{}),
           proficiency:f.proficiency?.level||'',proficiencyTechnique:f.proficiency?.technique||'',powerStrike:f.powerStrike||0,weakTo:f.weakTo.slice(),guard:f.guard.slice(),
           apexRank:f.apexRank,apexHp:f.apexHp,intrinsicRank:f.intrinsicRank,intrinsicHp:f.intrinsicHp,combatMultiplier:f.combatMultiplier,offenseCredibility:f.credibility,attackFit:f.attackFit,teamSupport:support[side],skillDomain:f.skillDomain,
           powerDomain:f.ability?.domain||'',powerSource:f.ability?.source||'',

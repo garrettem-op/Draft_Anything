@@ -300,6 +300,10 @@ function daMatchBreakdown(detail,scoreA,scoreB,nameA='Your team',nameB='Opponent
     }
     return `<p class="note"><b>${esc(name)}:</b> ${esc(st.name)} — ${esc(st.label)}: <b>${esc(fit)} (${signed(st.pts)} rating)</b>. System-priority attributes average ${num(st.focusAvg)} versus overall roster attributes ${num(st.baseline)}.${quality}</p>`;
   };
+  const chemInfo=(sc,name)=>{
+    const api=typeof DA_FIGHT_CHEMISTRY==='undefined'?null:DA_FIGHT_CHEMISTRY,bonds=api?api.activeBonds(sc?.fightChem):[];
+    return bonds.length?`<p class="note"><b>${esc(name)} · fight chemistry:</b> ${bonds.map(b=>esc(api.text(b))+' ('+esc(b.members.join(', '))+')').join(' · ')}.</p>`:'';
+  };
   const diff=fix(detail.final?.[0])-fix(detail.final?.[1]),baseGap=fix(detail.base?.[0])-fix(detail.base?.[1]);
   const favourite=baseGap>0.001?nameA:baseGap<-.001?nameB:null;
   const winner=diff>0?nameA:diff<0?nameB:null;
@@ -320,7 +324,7 @@ function daMatchBreakdown(detail,scoreA,scoreB,nameA='Your team',nameB='Opponent
     <p class="note" style="margin:10px 0">${esc(summary)} ${combat?'Damage, defenses and knockouts come directly from simulated hits.':'The score uses the sport\'s scoring rules; other per-character statistics are modeled estimates.'}</p>
     ${Array.isArray(detail.toonEvents)&&detail.toonEvents.length?`<div class="note" style="margin:10px 0"><b>ToonForce moments (triggered in this match):</b><ul>${detail.toonEvents.map(e=>`<li>${esc(e.side===0?nameA:nameB)} · ${esc(e.character)} ${esc(e.note)} (+${num(e.points)} rating). Situational gag, not blanket immunity.</li>`).join("")}</ul></div>`:""}
     ${Array.isArray(detail.variantEvents)&&detail.variantEvents.length?`<div class="note" style="margin:10px 0"><b>Variant abilities in this matchup:</b><ul>${detail.variantEvents.map(e=>`<li>${esc(e.side===0?nameA:nameB)} · ${esc(e.character)} used ${esc(e.move)} (+${num(e.points)} rating)${e.defended?.length?' · resisted: '+esc(e.defended.join(', ')):''}${e.exposed?.length?' · vulnerability: '+esc(e.exposed.join(', ')):''}. ${esc(e.limit||'')}</li>`).join("")}</ul></div>`:""}
-    ${coachInfo(scoreA,nameA)}${coachInfo(scoreB,nameB)}
+    ${combat?chemInfo(scoreA,nameA)+chemInfo(scoreB,nameB):''}${coachInfo(scoreA,nameA)}${coachInfo(scoreB,nameB)}
     </section>`;
 }
 
@@ -529,6 +533,7 @@ function daComparison(sport,leftScore,rightScore,leftPoints,rightPoints,leftName
         targets.length?'Targets: '+targets.map(t=>`${esc(t.name)} (${t.dmg} DMG, ${Number(t.hits)||0} hits)`).join(', ')+
           `. Total ${targetSum} DMG`+(overkill?`, of which ${overkill} was excess on a finishing blow.`:'.'):'No successful hits recorded.',
         typeof log.receivedHits==='number'?`Took ${Number(log.abs)||0} damage from ${log.receivedHits} hits; blocked ${Number(log.mit)||0}${log.shieldAbsorbed?` (${Number(log.shieldAbsorbed)} by a ${esc(log.shieldKind)} shield)`:''}.`:'',
+        log.rage?`Rage: he got angrier as he was hurt, hitting harder and shrugging off more. He ended the fight ${esc(DA_RAGE.stage(log.rage)?.label||'angry')}.`:'',
         log.rangeSkips?`Out of range: ${log.rangeSkips} action opportunities skipped until front-line access opened.`:'',
         log.intercepts?`Intercepted ${log.intercepts} attacks for rear allies.`:'',
         log.redirected?`${log.redirected} incoming attacks intercepted by allies.`:'',
