@@ -7,6 +7,7 @@ const viewer = require('../battle-viewer/viewer.js');
 const effects = require('../battle-viewer/effects.js');
 const avatars = require('../battle-viewer/avatars.js');
 const { describe } = require('../battle-viewer/record.js');
+const { strictCanvas } = require('./helpers/strict-canvas.cjs');
 
 const app = loadApp();
 const env = app.run('({playGame,teamScore,rngFrom,armyCatalog,DA_ARMY_BATTLE,DA_BRAWL_COMBAT,characterAbilityTags,characterImage})');
@@ -186,7 +187,11 @@ test('blows are staged from the engine events: holds, ground marks and thrown kn
     const tl = viewer.build(record(env, { rosters: rosters(s), armyIds, seed: s * 13 }));
     const landed = new Set(tl.events.filter(e => e.type === 'hit').map(e => e.ti));
     let last = 0;
-    for (const [at, seconds] of tl.holds) { assert.ok(at >= last && landed.has(tl.events.find(e => Math.abs(e.ti + .02 - at) < 1e-9).ti)); assert.ok(seconds > 0 && seconds < .2); last = at; }
+    for (const [at, seconds] of tl.holds) {
+      // The picture stops when a blow lands, and once as a finisher's title comes up.
+      const opening = tl.duels.some(D => D.fin && D.fin.freeze === at);
+      assert.ok(at >= last && (opening || landed.has(tl.events.find(e => Math.abs(e.ti + .02 - at) < 1e-9).ti))); assert.ok(seconds > 0 && seconds < (opening ? .5 : .2)); last = at;
+    }
     for (const m of tl.marks) { assert.ok(['scorch', 'ice', 'crack', 'shells'].includes(m.kind) && Number.isFinite(m.x + m.y + m.t)); marks++; }
     for (const f of tl.fighters) {
       if (f.koT === Infinity) { assert.equal(f.throwBy, undefined); continue; }
@@ -333,25 +338,6 @@ test('Version 3 items reach the battle: each item floats by its holder, every ef
   for (const kind of ['equip', 'strike', 'ward', 'armor', 'evade', 'drain', 'vigor', 'sap']) assert.ok(seen.has(kind), kind + ' was animated in these fights');
 });
 
-// A canvas context that refuses what a real browser refuses. The lenient stub above let a figure with an
-// unknown glow colour through, and in the browser that stopped the whole battle (2026-12-22).
-function strictCanvas() {
-  const state = { depth: 0 };
-  const number = (name, list) => { for (const v of list) if (!Number.isFinite(v)) throw new TypeError(name + ' needs finite numbers: ' + list); };
-  const colour = c => /^(#([0-9a-f]{3,4}|[0-9a-f]{6}|[0-9a-f]{8})|rgba?\([\d., %e-]+\)|hsla?\([\d., %a-z-]+\)|(?!undefined|null|NaN)[a-z]+)$/i.test(String(c));
-  const gradient = (count, radii) => (...a) => {
-    assert.equal(a.length, count); number('gradient', a); for (const i of radii) if (a[i] < 0) throw new RangeError('negative gradient radius');
-    return { addColorStop(at, c) { if (!(at >= 0 && at <= 1)) throw new RangeError('colour stop ' + at); if (!colour(c)) throw new SyntaxError('not a colour: ' + c); } };
-  };
-  const real = { save() { state.depth++; }, restore() { state.depth--; }, createLinearGradient: gradient(4, []), createRadialGradient: gradient(6, [2, 5]), measureText: s => ({ width: String(s).length * 8 }),
-    arc(x, y, r) { number('arc', [x, y, r]); if (r < 0) throw new RangeError('negative arc radius'); },
-    ellipse(x, y, a, b) { number('ellipse', [x, y, a, b]); if (a < 0 || b < 0) throw new RangeError('negative ellipse radius'); },
-    translate(x, y) { number('translate', [x, y]); }, rotate(a) { number('rotate', [a]); }, scale(x, y) { number('scale', [x, y]); },
-    roundRect(x, y, w, h, r) { number('roundRect', [x, y, w, h]); if (r < 0) throw new RangeError('negative corner radius'); } };
-  const ctx = new Proxy(real, { get: (o, k) => k in o ? o[k] : () => {}, set: (o, k, v) => { o[k] = v; return true; } });
-  const window = { devicePixelRatio: 3, Image: class {}, requestAnimationFrame: () => 0, cancelAnimationFrame() {}, performance };
-  return { ctx, state, canvas: { clientWidth: 844, getContext: () => ctx, ownerDocument: { defaultView: window, createElement: () => ({ getContext: () => strictCanvas().ctx }) } } };
-}
 const roster = app.run(`[...new Map(BUILTIN.filter(k=>k!=='mashup').flatMap(getCands).map(c=>[c.id,c])).values()]`);
 const looksEnv = app.run('({characterAbilityTags,kitFor,jerseyNum})');
 

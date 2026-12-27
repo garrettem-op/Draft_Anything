@@ -145,6 +145,8 @@
 <script src="attack-looks.js"></script>
 <script src="effects.js"></script>
 <script src="moves.js"></script>
+<script src="finishers.js"></script>
+<script src="finisher-acts.js"></script>
 <script src="viewer.js"></script>
 <script src="sounds.js"></script>
 <script>
@@ -164,7 +166,7 @@
     try {
       const w = $('game').contentWindow;
       // The page's own functions and data, read from its global scope. Nothing is redefined.
-      app = w.eval(`({playGame,teamScore,rngFrom,randomRosters,fitIn,armyCatalog,DA_ARMY_BATTLE,DA_BRAWL_COMBAT,characterAbilityTags,characterImage,kitFor,jerseyNum,
+      app = w.eval(`({playGame,teamScore,rngFrom,randomRosters,fitIn,armyCatalog,DA_ARMY_BATTLE,DA_BRAWL_COMBAT,DA_TIER_FILTER,characterAbilityTags,characterImage,kitFor,jerseyNum,
         roster:[...new Map(BUILTIN.filter(k=>k!=='mashup').flatMap(getCands).map(c=>[c.id,c])).values()],
         pools:Object.fromEntries(Object.entries(POOLS).map(([k,p])=>[k,p.name])),
         positions:SPORTS.brawl.pos})`);
