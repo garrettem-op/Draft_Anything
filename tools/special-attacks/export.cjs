@@ -44,7 +44,7 @@ for (const [who, c] of everyone) {
   const drawn = move => effects.styleOf({ type: 'hit', sig: true, move, domain: main.domain, seed: 1, by }).style;
   const renamed = names.filter(m => looks.shown(who, m) !== m), real = names.filter(m => REAL[m]);
   const generic = names.some(m => !renamed.includes(m) && !real.includes(m) && (GENERIC.test(m) || m === main.move && main.origin === 'derived'));
-  const check = !names.length ? '' : generic ? 'Needs research' : renamed.length ? 'Replaced' : 'OK';
+  const check = !names.length ? '' : generic ? 'Needs research' : renamed.some(m => looks.find(who, m).source === 'stand-in') ? 'Stand-in' : renamed.length ? 'Replaced' : 'OK';
   const status = !row || !names.every(m => row.moves.has(m)) ? 'To do' : generic ? 'Needs research' : 'Done';
   count[status]++;
   rows.push([who, c.variantBase || c.n, c.variantBase ? c.n : '', POOLS[pool] || pool, status, names[0] ? looks.shown(who, names[0]) : '', names[0] ? drawn(names[0]) : '', names[1] ? looks.shown(who, names[1]) : '', names[1] ? drawn(names[1]) : '',

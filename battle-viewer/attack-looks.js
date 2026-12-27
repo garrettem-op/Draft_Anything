@@ -17,6 +17,7 @@
  *                  as:name (what a barrage is made of, SHAPES in effects.js: egg, fruit, turnip, needle).
  * =>               the engine's name for the move is a generic label; players see the shown name instead.
  *                  Only with a source that uses that name or describes that feat.
+ *                  `@ stand-in` instead: no source names an attack for them, so they show a common one of their world.
  */
 (function (root) {
   'use strict';
@@ -1297,13 +1298,13 @@ harrypotter:Bill Weasley | spell #ffd25a | Curse-breaking magic => Evanesco = sp
 harrypotter:Charlie Weasley | spell #ff5a4a | Standard wand combat => Exploding Charm = fire pose:aim @ https://harrypotter.fandom.com/wiki/Charles_Weasley
 harrypotter:Draco Malfoy | spell #5aff7a | Unforgivable Curses attempts => Everte Statum = spell #ffffff @ https://harrypotter.fandom.com/wiki/List_of_spells
 harrypotter:Lucius Malfoy | spell #5aff7a | Wand dueling => Imperius Curse = mind #d8ff7a pose:aim @ https://harrypotter.fandom.com/wiki/Lucius_Malfoy
-harrypotter:Narcissa Malfoy | spell | Standard wand magic = spell
+harrypotter:Narcissa Malfoy | spell | Standard wand magic => Stunning Spell = spell #ff5a4a @ stand-in
 harrypotter:Bellatrix Lestrange | spell #ff5a4a | Cruciatus Curse = spell #ff5a4a
 harrypotter:Rodolphus Lestrange | spell #ff5a4a | Cruciatus Curse = spell #ff5a4a
 harrypotter:Barty Crouch Jr. | spell #5aff7a | Unforgivable Curses => Morsmordre = shadow #5aff7a pose:aim @ https://harrypotter.fandom.com/wiki/List_of_spells
 harrypotter:Peter Pettigrew | spell #5aff7a | Dark curse execution => Incarcerous = grip #c9a36a pose:aim @ https://harrypotter.fandom.com/wiki/Nonverbal_spell
 harrypotter:Peter Pettigrew|Scabbers (Animagus Rat) | beast
-harrypotter:Regulus Black | spell #5aff7a | Wand-based spellcasting = spell #5aff7a
+harrypotter:Regulus Black | spell #5aff7a | Wand-based spellcasting => Stunning Spell = spell #ff5a4a @ stand-in
 harrypotter:Dolores Umbridge | spell #ff8fb0 | Suppression curses => Incarcerous = grip #ff8fb0 pose:aim @ https://harrypotter.fandom.com/wiki/List_of_spells
 harrypotter:Kingsley Shacklebolt | spell #8ab8ff | Wand combat => Momentum-reversing spell = wind pose:aim @ https://harrypotter.fandom.com/wiki/Kingsley_Shacklebolt
 harrypotter:Alastor Moody | spell #ff5a4a | Auror combat curses => Incarcerous = grip #c9a36a pose:aim @ https://harrypotter.fandom.com/wiki/Alastor_Moody
@@ -1320,7 +1321,7 @@ harrypotter:Credence Barebone|Obscurial Credence | shadow #6a6a78 | Obscurus Bur
 harrypotter:Leta Lestrange | spell #b08aff | Advanced wand casting => Circumrota = wind pose:aim @ https://harrypotter.fandom.com/wiki/List_of_spells
 harrypotter:Theseus Scamander | spell #8ab8ff | Auror combat spells => Shield Charm = orb #cfe8ff pose:palm @ https://harrypotter.fandom.com/wiki/Theseus_Scamander
 harrypotter:Yusuf Kama | spell #ff5a4a | Precision wand dueling => Disarming Charm = spell #ff5a4a @ https://harrypotter.fandom.com/wiki/Yusuf_Kama
-harrypotter:Seraphina Picquery | spell #ffd25a | Spellcasting = spell #ffd25a
+harrypotter:Seraphina Picquery | spell #ffd25a | Spellcasting => Stunning Spell = spell #ff5a4a @ stand-in
 harrypotter:Nagini | beast
 harrypotter:Nagini|Nagini (Human Maledictus) | hand
 harrypotter:Dobby | grip #8ad0ff | Wandless telekinetic blasts = grip #8ad0ff | defensive shockwaves = wind pose:palm
@@ -1334,35 +1335,35 @@ harrypotter:Sybill Trelawney | spell #b08aff | Non-verbal spells => Crystal ball
 harrypotter:Gilderoy Lockhart | spell #ffd25a | Memory Charm = mind #5aff7a pose:aim
 harrypotter:Quirinus Quirrell | spell #b06ad8 | Jinxes and curses => Incarcerous = grip #c9a36a pose:palm @ https://harrypotter.fandom.com/wiki/Nonverbal_spell
 harrypotter:Argus Filch | fists
-harrypotter:Madam Poppy Pomfrey | spell #dfffe0 | Spellcasting = spell #dfffe0
-harrypotter:Madam Hooch | spell #ffe04a | Standard wand magic = spell #ffe04a
+harrypotter:Madam Poppy Pomfrey | spell #dfffe0 | Spellcasting => Stunning Spell = spell #ff5a4a @ stand-in
+harrypotter:Madam Hooch | spell #ffe04a | Standard wand magic => Stunning Spell = spell #ff5a4a @ stand-in
 harrypotter:Ollivander | spell #b8c4d8 | Spellcasting => Avis = swarm #ffe9a8 pose:aim @ https://harrypotter.fandom.com/wiki/Garrick_Ollivander
 harrypotter:Rita Skeeter | spell #5aff7a | Standard wand charms => Fire-Making Spell = fire pose:aim @ https://harrypotter.fandom.com/wiki/Nonverbal_spell
 harrypotter:Rita Skeeter|Rita Skeeter (Beetle Animagus) | beast
-harrypotter:Cornelius Fudge | spell #7ad86a | Spellcasting = spell #7ad86a
-harrypotter:Rufus Scrimgeour | spell #ff5a4a | Advanced Auror combat spellcasting = spell #ff5a4a
-harrypotter:Pius Thicknesse | spell #5aff7a | Dark magic enforcement = spell #5aff7a
-harrypotter:Amelia Bones | spell #8ab8ff | Advanced defensive and offensive law… = spell #8ab8ff
+harrypotter:Cornelius Fudge | spell #7ad86a | Spellcasting => Stunning Spell = spell #ff5a4a @ stand-in
+harrypotter:Rufus Scrimgeour | spell #ff5a4a | Advanced Auror combat spellcasting => Stunning Spell = spell #ff5a4a @ stand-in
+harrypotter:Pius Thicknesse | spell #5aff7a | Dark magic enforcement => Stunning Spell = spell #ff5a4a @ stand-in
+harrypotter:Amelia Bones | spell #8ab8ff | Advanced defensive and offensive law… => Stunning Spell = spell #ff5a4a @ stand-in
 harrypotter:Cho Chang | spell #ff5a4a | Stunning spells = spell #ff5a4a
 harrypotter:Cedric Diggory | spell #ffd25a | Transfiguration charms => Rock to dog spell = quake pose:aim @ https://harrypotter.fandom.com/wiki/Triwizard_Tournament
 harrypotter:Fleur Delacour | spell #8ad0ff | Offensive jinxes => Bewitched sleep = mind #8ad0ff pose:aim @ https://harrypotter.fandom.com/wiki/Triwizard_Tournament
 harrypotter:Viktor Krum | spell #ff5a4a | Wand dueling spells => Conjunctivitis Curse = spell #ffd25a @ https://harrypotter.fandom.com/wiki/Triwizard_Tournament
-harrypotter:Karkaroff | spell #5aff7a | Dark arts incantations = spell #5aff7a
-harrypotter:Madame Maxime | spell #b08aff | Advanced spellcasting = spell #b08aff
-harrypotter:Oliver Wood | spell #ff5a4a | Spellcasting = spell #ff5a4a
+harrypotter:Karkaroff | spell #5aff7a | Dark arts incantations => Stunning Spell = spell #ff5a4a @ stand-in
+harrypotter:Madame Maxime | spell #b08aff | Advanced spellcasting => Stunning Spell = spell #ff5a4a @ stand-in
+harrypotter:Oliver Wood | spell #ff5a4a | Spellcasting => Stunning Spell = spell #ff5a4a @ stand-in
 harrypotter:Seamus Finnigan | spell #ff8a2a | Pyrotechnics and explosive charms => Blowing up the Wooden Bridge = fire pose:aim rain @ https://harrypotter.fandom.com/wiki/Seamus_Finnigan
 harrypotter:Dean Thomas | spell #ff5a4a | Standard dueling hexes => Stunning Spell = spell #ff5a4a @ https://harrypotter.fandom.com/wiki/Battle_of_Hogwarts
-harrypotter:Lavender Brown | spell #ff8fd8 | Standard wand charms and hexes = spell #ff8fd8
+harrypotter:Lavender Brown | spell #ff8fd8 | Standard wand charms and hexes => Stunning Spell = spell #ff5a4a @ stand-in
 harrypotter:Parvati Patil | spell #ff8fd8 | Wand-based offensive charms and jinxes => Petrificus Totalus = spell #dfe7ff @ https://harry-potter-compendium.fandom.com/wiki/Dueling
 harrypotter:Padma Patil | spell #8ab8ff | Disarming Charms = spell #ff5a4a
 harrypotter:Lee Jordan | spell #ff5a4a | Standard wand dueling charms => Slamming Yaxley down = grip #ff5a4a pose:aim @ https://harrypotter.fandom.com/wiki/Battle_of_Hogwarts
-harrypotter:Pansy Parkinson | spell #5aff7a | Standard wand hexes = spell #5aff7a
+harrypotter:Pansy Parkinson | spell #5aff7a | Standard wand hexes => Stunning Spell = spell #ff5a4a @ stand-in
 harrypotter:Vincent Crabbe | spell #ff5a4a | Fiendfyre curse = fire pose:aim rain
 harrypotter:Gregory Goyle | spell #ff5a4a | Uncontrolled Fiendfyre curse = fire pose:aim
 harrypotter:Salazar Slytherin | spell #5aff7a | Parseltongue = sonic #5aff7a pose:roar
 harrypotter:Godric Gryffindor | spell #ff5a4a | Advanced medieval spellcasting => Sword of Gryffindor = blade #ff5a4a @ https://en.wikipedia.org/wiki/Godric_Gryffindor
-harrypotter:Rowena Ravenclaw | spell #5aa8ff | Spellcasting = spell #5aa8ff
-harrypotter:Helga Hufflepuff | spell #ffd25a | Spellcasting = spell #ffd25a
+harrypotter:Rowena Ravenclaw | spell #5aa8ff | Spellcasting => Stunning Spell = spell #ff5a4a @ stand-in
+harrypotter:Helga Hufflepuff | spell #ffd25a | Spellcasting => Stunning Spell = spell #ff5a4a @ stand-in
 harrypotter:The Grey Lady (Helena Ravenclaw) | wind
 harrypotter:Nearly Headless Nick | hand
 harrypotter:Bloody Baron | blade

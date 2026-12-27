@@ -27,7 +27,7 @@ test('every reviewed look belongs to a real character, names moves they have, an
     if (main && /^(mcu|toons|games|starwars|dc|lotr|pokemon|harrypotter|anime|invincible|actionmovies|muppets|rangers|nba):/.test(who)) assert.ok(row.moves.has(main.move), who + ': no look for ' + main.move);
     for (const [move, look] of row.moves) {
       assert.ok(main && (main.move === move || engine.includes(who + '|' + main.move) && engine.includes(JSON.stringify(move).slice(1, -1))), who + ' has no move called ' + move);
-      if (look.shown) { assert.match(look.source, /^https:\/\//, who + ': a new name needs its source'); assert.equal(looks.shownFor(c.n, move), look.shown, who); }
+      if (look.shown) { assert.match(look.source, /^(https:\/\/|stand-in$)/, who + ': a new name needs its source, or to say it is a stand-in'); assert.equal(looks.shownFor(c.n, move), look.shown, who); }
     }
     for (const look of [row.basic, ...row.moves.values()]) {
       assert.ok(effects.COLOR[look.style] || effects.FIGHTS.has(look.style), who + ': ' + look.style);
