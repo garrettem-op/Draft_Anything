@@ -6,6 +6,7 @@
  *  - support:  Support Staff. Trainers, masters, teachers, coaches and guides, and those who equip or run the team.
  *  - observer: Observers. Non-combatants and bystanders.
  *  - hero:     everyone not listed below, wild Pokémon and Muppets included.
+ *              Yoda and Gandalf guide others, but fight as heroes themselves (owner ruling 2026-12-27).
  * NBA players and coaches have no story role (owner ruling 2026-11-19: NBA runs on its own terms).
  *
  * Editorial labels, not sourced research. A label is about the character's usual side, not one storyline, and a form
@@ -146,7 +147,7 @@
         "Alfred Pennyworth", "Lucius Fox", "Commissioner James Gordon",
       ],
       starwars: [
-        "Yoda", "Admiral Ackbar", "Maz Kanata", "C-3PO", "Kuiil", "The Father",
+        "Admiral Ackbar", "Maz Kanata", "C-3PO", "Kuiil", "The Father",
       ],
       toons: [
         "Phil", "Sebastian", "Mushu", "Mufasa", "Edna Mode", "Master Shifu", "Master Splinter", "Uncle Iroh",
@@ -165,7 +166,7 @@
         "Cecil Stedman",
       ],
       lotr: [
-        "Gandalf", "Radagast", "Elrond", "Círdan the Shipwright", "Celebrimbor", "Melian",
+        "Radagast", "Elrond", "Círdan the Shipwright", "Celebrimbor", "Melian",
       ],
       harrypotter: [
         "Albus Dumbledore", "Minerva McGonagall", "Rubeus Hagrid", "Remus Lupin", "Filius Flitwick", "Pomona Sprout",
