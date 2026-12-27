@@ -19,7 +19,7 @@ function heroStats(c){const b=c.basic.style,far=RANGED.test(b),col=c.basic.color
 export const CLIP={idle:1.07,run:.8,walk:1.07,chop:1.07,slash:1,stab:1.2,heavy:1.63,shoot:1.07,cast:.93,block:1.07,hit:.67,cheer:1.67,dieA:.8,dieB:2.63};
 
 export function createBattle(book,no,seed,emit=()=>{},opt={}){
- const B=book.battles[no],HERO={};B.sides.forEach((s,T)=>s.f.forEach(f=>HERO[f.id]={...heroStats(book.cast[f.id]),team:T,role:f.role,size:opt.size?opt.size(f.id):1.24}));
+ const B=book.battles[no],HERO={};B.sides.forEach((s,T)=>s.f.forEach(f=>HERO[f.id]={...heroStats(book.cast[f.id]),team:T,role:f.role,size:opt.size?opt.size(f.id):1.2}));for(const k in HERO){const h=HERO[k];h.r=Math.min(1,.2+.35*h.size);if(h.size>1.6&&h.rng<5)h.rng+=Math.min(1.8,(h.size-1.2)*.4)}
  const R=mulberry(seed),pick=a=>a[R()*a.length|0],per=opt.per||12;
  const S={t:0,units:[],squads:[],shots:[],zones:[],over:0,winner:-1,heroes:[],stand:false,done:[],n0:[0,0]};let id=0;const todo=[];
  const later=(d,f)=>todo.push([S.t+d,f]),fx=(k,o={})=>emit(k,o);
@@ -31,7 +31,7 @@ export function createBattle(book,no,seed,emit=()=>{},opt={}){
  const foes=(team,x,z,r)=>{const o=[];near(x,z,r,u=>{if(u.team!==team)o.push(u)});return o},mates=(team,x,z,r)=>{const o=[];near(x,z,r,u=>{if(u.team===team)o.push(u)});return o};
  const TK={},troop=(A,k)=>TK[A+k]??=(()=>{const a=ARMY[A],d={...FOOT[k==='b'?a[1]:a[0]]};if(a[2])d.color=a[2];if(d.rng<3&&k==='a')d.block=.2;return d})();
  // ---- people
- function add(kind,team,x,z,squad){const h=HERO[kind],A=B.sides[team].army&&B.sides[team].army.id,d=h||troop(A,kind),u={id:id++,kind:h?kind:A+'-'+kind,d,hero:h?kind:null,team,x,z,y:0,vy:0,px:x,pz:z,kx:0,kz:0,vx:0,vz:0,face:team?-1.9:1.2,hp:d.hp,max:d.hp,cd:R()*.8,scan:R()*.4,busy:0,anim:'idle',at:S.t-R()*2,rate:1,tgt:null,squad,dead:0,stun:0,slow:0,buff:0,flash:0,ward:0,size:h?h.size:.97+R()*.09,wx:0,wz:0,kills:0};
+ function add(kind,team,x,z,squad){const h=HERO[kind],A=B.sides[team].army&&B.sides[team].army.id,d=h||troop(A,kind),u={id:id++,kind:h?kind:A+'-'+kind,d,hero:h?kind:null,team,x,z,y:0,vy:0,px:x,pz:z,kx:0,kz:0,vx:0,vz:0,face:team?-1.9:1.2,hp:d.hp,max:d.hp,cd:R()*.8,scan:R()*.4,busy:0,anim:'idle',at:S.t-R()*2,rate:1,tgt:null,squad,dead:0,stun:0,slow:0,buff:0,flash:0,ward:0,r:h?h.r:.46,size:h?h.size:(opt.troop?opt.troop(A):1.06)*(.96+R()*.08),wx:0,wz:0,kills:0};
   u.y=height(x,z);if(h){u.ab=[2+R()*3,5+R()*4];u.fled=0;S.heroes.push(u)}S.units.push(u);return u}
  function play(u,a,rate=1,t=0){u.anim=a;u.at=S.t;u.rate=rate;if(t)u.busy=t}
  const loop=(u,a,r=1)=>{if(u.anim!==a){u.anim=a;u.at=S.t-(a==='run'?R()*.5:0)}u.rate=r};
@@ -175,10 +175,10 @@ export function createBattle(book,no,seed,emit=()=>{},opt={}){
    if(!u.leap)for(const b of blk[cz(u.z)*NX+cx(u.x)]){const dx=u.x-b.x,dz=u.z-b.z,m=b.r+.4,d=Math.hypot(dx,dz)||.01;if(d<m){const px=dx/d,pz=dz/d;u.x=b.x+px*m;u.z=b.z+pz*m;const s=(u.wx*-pz+u.wz*px)>=0?1:-1,sl=(Math.abs(u.wx)+Math.abs(u.wz))*u.d.spd*.8*dt;u.x+=-pz*s*sl;u.z+=px*s*sl}}
    u.x=Math.max(-HX+4,Math.min(HX-4,u.x));u.z=Math.max(-HZ+4,Math.min(HZ-4,u.z));
    const h=height(u.x,u.z);if(u.air||u.y>h+.6){u.vy-=G*dt;u.y+=u.vy*dt;if(u.y<=h&&u.vy<0){u.y=h;u.vy=0;u.air=0;fx('land',{x:u.x,z:u.z,big:u.hero?1:0});if(u.onLand){u.onLand();u.onLand=null}}}else u.y+=(h-u.y)*Math.min(1,dt*14);
-   if(u.busy<=0&&!u.air&&!(S.over&&u.team===S.winner)){const v=Math.hypot(u.vx,u.vz);if(v>.55){loop(u,'run',Math.max(.6,v/3.3));if(!u.spin||u.spin<S.t){let a=Math.atan2(u.vx,u.vz)-u.face;a=Math.atan2(Math.sin(a),Math.cos(a));u.face+=a*Math.min(1,dt*9)}}else loop(u,u.d.idle&&u.tgt?u.d.idle:'idle')}
+   if(u.busy<=0&&!u.air&&!(S.over&&u.team===S.winner)){const v=Math.hypot(u.vx,u.vz);if(v>.55){loop(u,'run',Math.max(.3,v/3.3*Math.max(.45,Math.min(1.7,(1.2/u.size)**.6))));if(!u.spin||u.spin<S.t){let a=Math.atan2(u.vx,u.vz)-u.face;a=Math.atan2(Math.sin(a),Math.cos(a));u.face+=a*Math.min(1,dt*9)}}else loop(u,u.d.idle&&u.tgt?u.d.idle:'idle')}
    if(u.stun>S.t&&!u.air&&u.busy<=0&&u.anim!=='hit')play(u,'hit',.7)}
   // bodies push each other apart
-  for(const c of grid)for(const a of c){if(a.air)continue;const X=cx(a.x),Z=cz(a.z);for(let j=Math.max(0,Z-1);j<=Math.min(NZ-1,Z+1);j++)for(let i=Math.max(0,X-1);i<=Math.min(NX-1,X+1);i++)for(const b of grid[j*NX+i]){if(b.id<=a.id||b.air||b.dead)continue;const dx=b.x-a.x,dz=b.z-a.z,m=(a.hero?.62:.46)+(b.hero?.62:.46),q=dx*dx+dz*dz;if(q<m*m&&q>1e-6){const d=Math.sqrt(q),p=(m-d)/d*.32,wa=a.hero?.35:1,wb=b.hero?.35:1;a.x-=dx*p*wa;a.z-=dz*p*wa;b.x+=dx*p*wb;b.z+=dz*p*wb}}}
+  for(const c of grid)for(const a of c){if(a.air)continue;const X=cx(a.x),Z=cz(a.z);for(let j=Math.max(0,Z-1);j<=Math.min(NZ-1,Z+1);j++)for(let i=Math.max(0,X-1);i<=Math.min(NX-1,X+1);i++)for(const b of grid[j*NX+i]){if(b.id<=a.id||b.air||b.dead)continue;const dx=b.x-a.x,dz=b.z-a.z,m=a.r+b.r,q=dx*dx+dz*dz;if(q<m*m&&q>1e-6){const d=Math.sqrt(q),p=(m-d)/d*.32,wa=a.hero?.35:1,wb=b.hero?.35:1;a.x-=dx*p*wa;a.z-=dz*p*wa;b.x+=dx*p*wb;b.z+=dz*p*wb}}}
   for(let i=S.shots.length-1;i>=0;i--){const s=S.shots[i];s.t+=dt;const k=Math.min(1,s.t/s.T),ty=s.e.y+.85*s.e.size,o=Math.sin(k*3.1416),dx=s.e.x-s.sx,dz=s.e.z-s.sz,d=Math.hypot(dx,dz)||1;s.lx=s.x;s.ly=s.y;s.lz=s.z;s.x=s.sx+dx*k-dz/d*s.curve*o;s.z=s.sz+dz*k+dx/d*s.curve*o;s.y=s.sy+(ty-s.sy)*k+s.arc*o;if(k>=1){S.shots.splice(i,1);if(!s.e.dead){fx('splash',{x:s.x,y:s.y,z:s.z,kind:s.kind,col:s.col});hurt(s.e,s.dmg,s.u,{bolt:s.kind!=='orb'?1:0});if(s.kind==='orb')knock(s.e,s.sx,s.sz,2,0)}}}
   for(let i=S.units.length-1;i>=0;i--){const u=S.units[i];if(u.dead&&!u.hero&&(u.gone||S.t-u.dead>16)){S.units.splice(i,1);fx('remove',{u})}}
   if(!S.over&&S.next>=K.length){S.over=S.t;S.winner=B.winner;S.zones.length=0;todo.length=0;for(const u of S.units){u.busy=0;u.spin=0;u.tgt=null;u.dash=u.leap=null}fx('over',{winner:S.winner})}};

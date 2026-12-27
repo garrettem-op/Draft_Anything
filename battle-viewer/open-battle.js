@@ -10,7 +10,7 @@
  */
 (function (root) {
   'use strict';
-  const VERSION = '20261227-open';
+  const VERSION = '20261227-sizes';
 
   // How an attack looks: only the drawing style and colour (attack-looks.js).
   function lookOf(LOOKS, who, move) {
@@ -36,8 +36,8 @@
         const moves = row ? [...row.moves].map(([k, l]) => ({ name: l.shown || k, ...lookOf(LOOKS, who, k) })) : [];
         if (!moves.length && f.powerMove) moves.push({ name: LOOKS.shown(who, f.powerMove), ...lookOf(LOOKS, who, f.powerMove) });
         people.set(id, { who, fell: !(f.endHp > 0) });
-        // `base` finds the small extras in open/wardrobe.js; a form does not wear its base character's.
-        cast.push({ id, who, base: who.includes('|') ? '' : f.look.id, n: f.name, s: spec, b: lookOf(LOOKS, who, ''), m: moves });
+        // `base` finds the small extras in open/wardrobe.js; a form does not wear its base character's. `of` finds how tall they are (open/sizes.js).
+        cast.push({ id, who, of: f.look.id, base: who.includes('|') ? '' : f.look.id, n: f.name, s: spec, b: lookOf(LOOKS, who, ''), m: moves });
         return { id, role: f.role };
       }),
     }));
