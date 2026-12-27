@@ -170,7 +170,7 @@ mcu:Doctor Strange|Strange Supreme,Doctor Strange,Strange Supreme,Marvel,Done,My
 mcu:Doctor Strange|God of Magic Strange,Doctor Strange,God of Magic Strange,Marvel,Done,Mystic Ascendancy,rune,Mystical entity binding,grip,rune,OK,,
 mcu:Doctor Strange|Defender Strange,Doctor Strange,Defender Strange,Marvel,Needs research,Magical blade creation,arrow,,,rune,Needs research,,
 mcu:Doctor Strange|Damnation Ghost Rider,Doctor Strange,Damnation Ghost Rider,Marvel,Done,Damned sorcery and hellfire,fire,,,fire,OK,,
-mcu:Black Panther,Black Panther,,Marvel,Needs research,Kinetic energy discharge,beam,Vibranium claw strikes,claw,hand,Needs research,,
+mcu:Black Panther,Black Panther,,Marvel,Done,Kinetic energy pulse,sonic,Vibranium claw strikes,claw,hand,Replaced,Kinetic energy discharge,https://comicbook.com/marvel/news/how-does-black-panther-suit-work
 mcu:Black Panther|King of the Dead Black Panther,Black Panther,King of the Dead Black Panther,Marvel,Done,Ancestral Command,swarm,,,hand,OK,,
 mcu:Black Panther|Black Panther with Infinity Gauntlet,Black Panther,Black Panther with Infinity Gauntlet,Marvel,Done,Wakandan Infinity Gambit,cosmic,,,cosmic,OK,,
 mcu:Black Panther|Intergalactic Emperor T'Challa,Black Panther,Intergalactic Emperor T'Challa,Marvel,Done,Vibranium energy blades,blade,,,hand,OK,,
@@ -237,7 +237,7 @@ mcu:Zeus,Zeus,,Marvel,Needs research,Thunderbolt,lightning,Magical energy bindin
 mcu:Gorr the God Butcher,Gorr the God Butcher,,Marvel,Done,Necrosword slashes,blade,Shadow realm dimensional trapping,shadow,blade,OK,,
 mcu:Thanos,Thanos,,Marvel,Done,Bare-handed Hulk beatdown,smash,,,brute,Replaced,Brute physical pummeling,https://en.wikipedia.org/wiki/Thanos_(Marvel_Cinematic_Universe)
 mcu:Thanos|Infinity Gauntlet Thanos,Thanos,Infinity Gauntlet Thanos,Marvel,Done,Infinity Stone Command,cosmic,,,brute,OK,,
-mcu:Thanos|King Thanos,Thanos,King Thanos,Marvel,Needs research,End-of-Time Onslaught,smash,,,brute,Needs research,,
+mcu:Thanos|King Thanos,Thanos,King Thanos,Marvel,Done,Twilight Sword,blade,,,brute,Replaced,End-of-Time Onslaught,https://comicbook.com/marvel/news/thanos-kills-hulk-silver-surfer
 mcu:Thanos|Heart of the Universe Thanos,Thanos,Heart of the Universe Thanos,Marvel,Done,Heart of the Universe,cosmic,,,cosmic,OK,,
 mcu:Ultron,Ultron,,Marvel,Done,Encephalo-ray,beam,,,beam,Replaced,Plasma energy blasts,https://www.marvel.com/characters/ultron/in-comics
 mcu:Ultron|Infinity Ultron,Ultron,Infinity Ultron,Marvel,Done,Infinity Stone Barrage,cosmic,,,beam,OK,,
@@ -1761,7 +1761,7 @@ invincible:Kregg,Kregg,,Invincible,Needs research,General's crushing assault,com
 invincible:Kid Omni-Man,Kid Omni-Man,,Invincible,Done,Half-Viltrumite flurry,combo,Flying kick,smash,fists,OK,,
 invincible:Atom Eve,Atom Eve,,Invincible,Done,Matter-reshaping energy blast,beam,Force-field bubble,orb,beam,OK,,https://en.wikipedia.org/wiki/Atom_Eve
 invincible:Allen the Alien,Allen the Alien,,Invincible,Done,Unopan champion haymakers,combo,Coalition battle rush,blitz,fists,OK,,
-invincible:Battle Beast,Battle Beast,,Invincible,Needs research,Dornian mace and claw onslaught,smash,Fang bite,claw,blade,Needs research,,
+invincible:Battle Beast,Battle Beast,,Invincible,Done,Mace to the gut,smash,Fang bite,claw,blade,Replaced,Dornian mace and claw onslaught,https://fictionhorizon.com/thragg-vs-battle-beast-who-won-the-fight-and-how/
 invincible:The Immortal,The Immortal,,Invincible,Done,Centuries-trained strikes,combo,Aerial tackle,blitz,fists,OK,,
 invincible:Robot,Robot,,Invincible,Done,Combat drone barrage,missile,Link-breaker pulse,beam,beam,OK,,
 invincible:Rex Splode,Rex Splode,,Invincible,Done,Charged-object explosion,throw,Thrown charged card,throw,throw,OK,,

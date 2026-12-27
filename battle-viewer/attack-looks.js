@@ -60,7 +60,7 @@ mcu:Doctor Strange|Strange Supreme | rune #c58bff | Mystic Absorption = drain #c
 mcu:Doctor Strange|God of Magic Strange | rune #ffe08a | Mystic Ascendancy = rune #ffe08a sky | Mystical entity binding = grip #ffb347
 mcu:Doctor Strange|Defender Strange | rune | Magical blade creation = arrow #ffb347 pose:swirl
 mcu:Doctor Strange|Damnation Ghost Rider | fire | Damned sorcery and hellfire = fire #ff5a2a pose:swirl
-mcu:Black Panther | hand | Kinetic energy discharge = beam #b06cff pose:both | Vibranium claw strikes = claw
+mcu:Black Panther | hand | Kinetic energy discharge => Kinetic energy pulse = sonic #b06cff pose:both @ https://comicbook.com/marvel/news/how-does-black-panther-suit-work | Vibranium claw strikes = claw
 mcu:Black Panther|King of the Dead Black Panther | hand | Ancestral Command = swarm #9fb4ff
 mcu:Black Panther|Black Panther with Infinity Gauntlet | cosmic | Wakandan Infinity Gambit = cosmic #ffd25a
 mcu:Black Panther|Intergalactic Emperor T'Challa | hand | Vibranium energy blades = blade #b06cff
@@ -127,7 +127,7 @@ mcu:Zeus | lightning | Thunderbolt divine lightning projection => Thunderbolt = 
 mcu:Gorr the God Butcher | blade | Necrosword slashes = blade #a678ff | Shadow realm dimensional trapping = shadow
 mcu:Thanos | brute | Brute physical pummeling => Bare-handed Hulk beatdown = smash @ https://en.wikipedia.org/wiki/Thanos_(Marvel_Cinematic_Universe)
 mcu:Thanos|Infinity Gauntlet Thanos | brute | Infinity Stone Command = cosmic #ffd25a
-mcu:Thanos|King Thanos | brute | End-of-Time Onslaught = smash #b79bff
+mcu:Thanos|King Thanos | brute | End-of-Time Onslaught => Twilight Sword = blade #ff9a4a fin:cutDown @ https://comicbook.com/marvel/news/thanos-kills-hulk-silver-surfer
 mcu:Thanos|Heart of the Universe Thanos | cosmic | Heart of the Universe = cosmic #ffe9a8
 mcu:Ultron | beam #ff4d4d | Plasma energy blasts => Encephalo-ray = beam #ff4d4d @ https://www.marvel.com/characters/ultron/in-comics
 mcu:Ultron|Infinity Ultron | beam #ff4d4d | Infinity Stone Barrage = cosmic #ffd25a rain sky
@@ -1449,7 +1449,7 @@ invincible:Kregg | fists | General's crushing assault = combo fin:slam | Shock c
 invincible:Kid Omni-Man | fists | Half-Viltrumite flurry = combo fin:jab | Flying kick = smash fin:flykick
 invincible:Atom Eve | beam #ff8fd8 | Matter-reshaping energy blast = beam #ff8fd8 pose:palm | Force-field bubble = orb #ff8fd8 pose:both
 invincible:Allen the Alien | fists | Unopan champion haymakers = combo fin:hook | Coalition battle rush = blitz #ffb04a
-invincible:Battle Beast | blade | Dornian mace and claw onslaught = smash fin:cutDown | Fang bite = claw fin:pounce
+invincible:Battle Beast | blade | Dornian mace and claw onslaught => Mace to the gut = smash fin:cutDown @ https://fictionhorizon.com/thragg-vs-battle-beast-who-won-the-fight-and-how/ | Fang bite = claw fin:pounce
 invincible:The Immortal | fists | Centuries-trained strikes = combo fin:cross | Aerial tackle = blitz #ffe04a
 invincible:Robot | beam #ffb04a pose:palm | Combat drone barrage = missile rain | Link-breaker pulse = beam #7dd8ff pose:palm
 invincible:Rex Splode | throw #ff8a5a | Charged-object explosion = throw #ff8a5a | Thrown charged card = throw #ff8a5a rain
