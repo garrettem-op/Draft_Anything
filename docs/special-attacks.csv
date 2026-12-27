@@ -147,14 +147,14 @@ mcu:Thor|Rune King Thor,Thor,Rune King Thor,Marvel,Done,Unweave the Ragnarok Cyc
 mcu:Thor|King Thor,Thor,King Thor,Marvel,Done,All-Father Thunder,lightning,,,blade,OK,,
 mcu:Thor|Herald of Thunder Thor,Thor,Herald of Thunder Thor,Marvel,Done,Power Cosmic Storm,lightning,,,blade,OK,,
 mcu:Thor|Necrosword Thor,Thor,Necrosword Thor,Marvel,Done,All-Black Tempest,blade,,,blade,OK,,
-mcu:Hulk,Hulk,,Marvel,Needs research,Destructive ground smashes,quake,Brute-force tackling,smash,brute,Needs research,,
+mcu:Hulk,Hulk,,Marvel,Done,Hulk Smash!,quake,Thunderclap,sonic,brute,Replaced,Destructive ground smashes; Brute-force tackling,https://marvelcinematicuniverse.fandom.com/wiki/Hulk https://marvelcinematicuniverse.fandom.com/wiki/Hulk
 mcu:Hulk|World Breaker Hulk,Hulk,World Breaker Hulk,Marvel,Done,World Breaker Shockwave,quake,,,brute,OK,,
 mcu:Hulk|Immortal Hulk,Hulk,Immortal Hulk,Marvel,Done,Green Door Return,smash,,,brute,OK,,
 mcu:Hulk|Maestro Hulk,Hulk,Maestro Hulk,Marvel,Done,Maestro Dominion,smash,Gamma shockwaves,sonic,brute,OK,,
 mcu:Hulk|Green Scar Hulk,Hulk,Green Scar Hulk,Marvel,Done,Calculated shockwave stomps,stomp,,,brute,OK,,
 mcu:Hulk|Titan Hulk,Hulk,Titan Hulk,Marvel,Done,Titan Rampage,smash,Sonic thunderclaps,sonic,brute,OK,,
 mcu:Bruce Banner,Bruce Banner,,Marvel,Done,,,,,fists,,,
-mcu:Smart Hulk,Smart Hulk,,Marvel,Needs research,Hulk-level physical strikes,smash,,,brute,Needs research,,
+mcu:Smart Hulk,Smart Hulk,,Marvel,Done,Thunderclap,sonic,,,brute,Replaced,Hulk-level physical strikes,https://marvelcinematicuniverse.fandom.com/wiki/Hulk
 mcu:Black Widow,Black Widow,,Marvel,Done,,,,,hand,,,
 mcu:Hawkeye,Hawkeye,,Marvel,Done,,,,,arrow,,,
 mcu:Hawkeye|Damnation Ghost Rider,Hawkeye,Damnation Ghost Rider,Marvel,Done,Hellfire arrows,arrow,,,arrow,OK,,
@@ -182,7 +182,7 @@ mcu:Scarlet Witch,Scarlet Witch,,Marvel,Done,Chaos hex,orb,,,grip,OK,,
 mcu:Scarlet Witch|House of M Scarlet Witch,Scarlet Witch,House of M Scarlet Witch,Marvel,Done,No More Mutants,reality,,,grip,OK,,
 mcu:Scarlet Witch|Darkhold Scarlet Witch,Scarlet Witch,Darkhold Scarlet Witch,Marvel,Done,Darkhold Hex,shadow,,,grip,OK,,
 mcu:Scarlet Witch|Scarlet Witch of Wundagore,Scarlet Witch,Scarlet Witch of Wundagore,Marvel,Done,Wundagore Chaos Hex,orb,,,grip,OK,,
-mcu:Vision,Vision,,Marvel,Needs research,Mind Stone energy projection,eyebeam,Density-shifting phasing strike,smash,eyebeam,Needs research,,
+mcu:Vision,Vision,,Marvel,Done,Mind Stone beam,eyebeam,Density-shifting phasing strike,smash,eyebeam,Replaced,Mind Stone energy projection,https://marvelcinematicuniverse.fandom.com/wiki/Vision
 mcu:Ant-Man,Ant-Man,,Marvel,Done,,,,,hand,,,
 mcu:The Wasp,The Wasp,,Marvel,Done,Bio-electric stinger blasts,lightning,Shrinking surprise strikes,blitz,lightning,OK,,
 mcu:Janet van Dyne,Janet van Dyne,,Marvel,Done,Bio-electric wasp stings,lightning,,,lightning,OK,,
@@ -220,26 +220,26 @@ mcu:Killmonger,Killmonger,,Marvel,Done,,,,,hand,,,
 mcu:Namor,Namor,,Marvel,Done,Vibranium spear strikes,blade,Aerial dive attacks using winged ankles,swoop,blade,OK,,
 mcu:Namor|Phoenix Five Namor,Namor,Phoenix Five Namor,Marvel,Done,Phoenix Tide,water,,,blade,OK,,
 mcu:Attuma,Attuma,,Marvel,Done,,,,,blade,,,
-mcu:Ironheart,Ironheart,,Marvel,Needs research,Wrist-mounted energy blasters,beam,,,beam,Needs research,,
+mcu:Ironheart,Ironheart,,Marvel,Done,Energy repulsor,beam,,,beam,Replaced,Wrist-mounted energy blasters,https://en.wikipedia.org/wiki/Riri_Williams
 mcu:Valkyrie,Valkyrie,,Marvel,Done,,,,,blade,,,
 mcu:Loki,Loki,,Marvel,Done,Scepter energy blasts,beam,,,spell,Replaced,Energy blasts via scepter or magical…,https://marvel-movies.fandom.com/wiki/Chitauri_Scepter
 mcu:Loki|God of Stories Loki,Loki,God of Stories Loki,Marvel,Done,Narrative Rewrite,reality,,,spell,OK,,
 mcu:Loki|God of Stories Loki (TVA),Loki,God of Stories Loki (TVA),Marvel,Done,Branches Held Together,vines,,,spell,OK,,
 mcu:Odin,Odin,,Marvel,Done,Odinforce discharge,beam,,,blade,OK,,
 mcu:Odin|Young Odin (Prehistoric Avengers),Odin,Young Odin (Prehistoric Avengers),Marvel,Done,Primordial Odinforce,beam,,,blade,OK,,
-mcu:Odin|Odin in Destroyer Armor,Odin,Odin in Destroyer Armor,Marvel,Needs research,Destroyer energy discharge,eyebeam,,,beam,Needs research,,
+mcu:Odin|Odin in Destroyer Armor,Odin,Odin in Destroyer Armor,Marvel,Done,Disintegrating beam,eyebeam,,,beam,Replaced,Destroyer energy discharge,https://en.wikipedia.org/wiki/Destroyer_(Thor)
 mcu:Hela,Hela,,Marvel,Done,Necro-sword projectile barrage,blade,,,arrow,OK,,
 mcu:Heimdall,Heimdall,,Marvel,Done,,,,,blade,,,
 mcu:Sif,Sif,,Marvel,Done,,,,,blade,,,
 mcu:Korg,Korg,,Marvel,Done,,,,,brute,,,
 mcu:Hercules,Hercules,,Marvel,Done,,,,,brute,,,
-mcu:Zeus,Zeus,,Marvel,Needs research,Thunderbolt divine lightning projection,lightning,Magical energy binding bonds,grip,lightning,Needs research,,
+mcu:Zeus,Zeus,,Marvel,Needs research,Thunderbolt,lightning,Magical energy binding bonds,grip,lightning,Needs research,Thunderbolt divine lightning projection,https://en.wikipedia.org/wiki/Zeus_(Marvel_Comics)
 mcu:Gorr the God Butcher,Gorr the God Butcher,,Marvel,Done,Necrosword slashes,blade,Shadow realm dimensional trapping,shadow,blade,OK,,
 mcu:Thanos,Thanos,,Marvel,Done,Bare-handed Hulk beatdown,smash,,,brute,Replaced,Brute physical pummeling,https://en.wikipedia.org/wiki/Thanos_(Marvel_Cinematic_Universe)
 mcu:Thanos|Infinity Gauntlet Thanos,Thanos,Infinity Gauntlet Thanos,Marvel,Done,Infinity Stone Command,cosmic,,,brute,OK,,
 mcu:Thanos|King Thanos,Thanos,King Thanos,Marvel,Needs research,End-of-Time Onslaught,smash,,,brute,Needs research,,
 mcu:Thanos|Heart of the Universe Thanos,Thanos,Heart of the Universe Thanos,Marvel,Done,Heart of the Universe,cosmic,,,cosmic,OK,,
-mcu:Ultron,Ultron,,Marvel,Needs research,Plasma energy blasts,beam,,,beam,Needs research,,
+mcu:Ultron,Ultron,,Marvel,Done,Encephalo-ray,beam,,,beam,Replaced,Plasma energy blasts,https://www.marvel.com/characters/ultron/in-comics
 mcu:Ultron|Infinity Ultron,Ultron,Infinity Ultron,Marvel,Done,Infinity Stone Barrage,cosmic,,,beam,OK,,
 mcu:Ultron|Phalanx Ultron,Ultron,Phalanx Ultron,Marvel,Done,Assimilating beings into the Phalanx…,vines,,,beam,OK,,
 mcu:Ultron|Ultron Pym,Ultron,Ultron Pym,Marvel,Done,,,,,beam,,,
@@ -251,7 +251,7 @@ mcu:Green Goblin,Green Goblin,,Marvel,Done,,,,,missile,,,
 mcu:Doc Ock,Doc Ock,,Marvel,Done,,,,,whip,,,
 mcu:Electro,Electro,,Marvel,Done,High-voltage lightning bolts,lightning,,,lightning,OK,,
 mcu:Sandman,Sandman,,Marvel,Done,Sandstorm dispersal,wind,,,quake,OK,,
-mcu:Kang the Conqueror,Kang the Conqueror,,Marvel,Needs research,Plasma energy blasts,beam,,,beam,Needs research,,
+mcu:Kang the Conqueror,Kang the Conqueror,,Marvel,Done,Concussive Bolts,beam,,,beam,Replaced,Plasma energy blasts,https://marvel.fandom.com/wiki/Nathaniel_Richards_(Kang)_(Earth-6311)
 mcu:Ego,Ego,,Marvel,Done,Energy tentacles and blasts,whip,,,whip,OK,,
 mcu:Ronan the Accuser,Ronan the Accuser,,Marvel,Done,Universal Weapon concussive blasts,beam,,,blade,OK,,
 mcu:Abomination,Abomination,,Marvel,Done,Elbow spike stab,blade,,,brute,Replaced,Gamma-powered onslaught,https://marvelcinematicuniverse.fandom.com/wiki/Abomination?so=search
@@ -259,11 +259,11 @@ mcu:Whiplash,Whiplash,,Marvel,Done,High-voltage plasma whips,whip,,,whip,OK,,
 mcu:Obadiah Stane,Obadiah Stane,,Marvel,Done,,,,,brute,,,
 mcu:The Collector,The Collector,,Marvel,Done,,,,,fists,,,
 mcu:Grandmaster,Grandmaster,,Marvel,Done,Melting compliance disc application,drain,,,beam,OK,,
-mcu:Kaecilius,Kaecilius,,Marvel,Needs research,Magical blade creation,blade,,,blade,Needs research,,
+mcu:Kaecilius,Kaecilius,,Marvel,Done,Space-Time Shard,blade,,,blade,Replaced,Magical blade creation,https://marvelcinematicuniverse.fandom.com/wiki/Kaecilius
 mcu:Wong,Wong,,Marvel,Done,Eldritch magic whip and blade generation,whip,Sling Ring portal redirection,portal,rune,OK,,
 mcu:The Ancient One,The Ancient One,,Marvel,Done,Eldritch whips and shields,whip,,,rune,OK,,
 mcu:Mordo,Mordo,,Marvel,Done,Draining another sorcerer's magic,drain,,,rune,OK,,
-mcu:Shang-Chi,Shang-Chi,,Marvel,Needs research,Ring-powered energy blast,beam,,,hand,Needs research,,
+mcu:Shang-Chi,Shang-Chi,,Marvel,Done,Full force of the Ten Rings,beam,,,hand,Replaced,Ring-powered energy blast,https://marvelcinematicuniverse.fandom.com/wiki/Shang-Chi
 mcu:Xu Wenwu,Xu Wenwu,,Marvel,Done,Ten Rings energy shockwaves,beam,,,throw,OK,,
 mcu:Katy,Katy,,Marvel,Done,,,,,arrow,,,
 mcu:Ms. Marvel,Ms. Marvel,,Marvel,Done,Hard-light giant fists,construct,,,construct,OK,,
@@ -291,13 +291,13 @@ mcu:Ned Leeds|Hobgoblin (Ned Leeds),Ned Leeds,Hobgoblin (Ned Leeds),Marvel,Done,
 mcu:MJ,MJ,,Marvel,Done,,,,,fists,,,
 mcu:Aunt May,Aunt May,,Marvel,Done,,,,,fists,,,
 mcu:Ikaris,Ikaris,,Marvel,Done,Cosmic eye beams,eyebeam,Supersonic aerial tackles,blitz,eyebeam,OK,,
-mcu:Thena,Thena,,Marvel,Needs research,Cosmic energy blade creation,blade,Spear and shield combat mastery,blade,blade,Needs research,,
+mcu:Thena,Thena,,Marvel,Done,Weapons of cosmic energy,blade,Shield into sword,blade,blade,Replaced,Cosmic energy blade creation; Spear and shield combat mastery,https://marvelcinematicuniverse.fandom.com/wiki/Thena https://marvelcinematicuniverse.fandom.com/wiki/Thena
 mcu:Makkari,Makkari,,Marvel,Done,Sonic boom shockwaves,sonic,,,blitz,OK,,
-mcu:Gilgamesh,Gilgamesh,,Marvel,Needs research,Cosmic energy-infused punch,smash,Ground slam shockwave,quake,brute,Needs research,,
+mcu:Gilgamesh,Gilgamesh,,Marvel,Done,Exoskeleton punch,smash,Ground slam shockwave,quake,brute,Replaced,Cosmic energy-infused punch,https://marvelcinematicuniverse.fandom.com/wiki/Gilgamesh
 mcu:Ajak,Ajak,,Marvel,Needs research,Cosmic energy projection,beam,Eternal healing,beam,cosmic,Needs research,,
-mcu:Kingo,Kingo,,Marvel,Needs research,Cosmic energy finger-blasts,gun,,,gun,Needs research,,
+mcu:Kingo,Kingo,,Marvel,Done,Cosmic energy projectiles,gun,,,gun,Replaced,Cosmic energy finger-blasts,https://en.wikipedia.org/wiki/Eternals_(film)
 mcu:Druig,Druig,,Marvel,Done,Mass mind control,mind,,,mind,OK,,
-mcu:Phastos,Phastos,,Marvel,Needs research,Cosmic energy construct generation,construct,,,construct,Needs research,,
+mcu:Phastos,Phastos,,Marvel,Done,Clipping wings,whip,,,construct,Replaced,Cosmic energy construct generation,https://marvelcinematicuniverse.fandom.com/wiki/Phastos
 mcu:Sersi,Sersi,,Marvel,Done,Atomic matter transmutation,reality,,,reality,OK,,
 mcu:Sprite,Sprite,,Marvel,Done,Complex holographic illusions,mind,,,mind,OK,,
 mcu:Monica Rambeau,Monica Rambeau,,Marvel,Done,Energy absorption and redirection,beam,,,beam,OK,,
@@ -374,7 +374,7 @@ mcu:Gambit,Gambit,,Marvel,Done,Charged card,throw,,,throw,OK,,
 mcu:Gambit|Horseman Death,Gambit,Horseman Death,Marvel,Done,Death Charge,throw,,,throw,OK,,
 mcu:Kitty Pryde,Kitty Pryde,,Marvel,Done,Phased strike,smash,,,hand,OK,,
 mcu:Kitty Pryde|Black Vortex Kitty,Kitty Pryde,Black Vortex Kitty,Marvel,Done,Cosmic phase strike,smash,,,hand,OK,,
-mcu:Magneto,Magneto,,Marvel,Needs research,Magnetic assault,grip,Force fields,orb,grip,Needs research,,
+mcu:Magneto,Magneto,,Marvel,Done,Ripping out the adamantium,grip,Force fields,orb,grip,Replaced,Magnetic assault,https://en.wikipedia.org/wiki/Magneto_(Marvel_Comics)
 mcu:Mystique,Mystique,,Marvel,Done,Shapeshifter ambush,smash,,,hand,OK,,
 mcu:Mystique|Radiation Mystique,Mystique,Radiation Mystique,Marvel,Done,Talon strikes,claw,,,hand,OK,,
 mcu:Sabretooth,Sabretooth,,Marvel,Done,Claw slash,claw,,,beast,OK,,
@@ -400,7 +400,7 @@ mcu:Surtur|Eternal Flame Surtur,Surtur,Eternal Flame Surtur,Marvel,Done,Ragnarok
 mcu:Gladiator (Marvel),Gladiator (Marvel),,Marvel,Done,Strontian heat vision,eyebeam,Freezing breath,ice,brute,OK,,
 mcu:Gladiator (Marvel)|Captain Universe Gladiator,Gladiator (Marvel),Captain Universe Gladiator,Marvel,Done,Uni-Power intercept,blitz,,,brute,OK,,
 mcu:Wonder Man,Wonder Man,,Marvel,Done,Ionic-powered haymaker,smash,,,brute,OK,,
-mcu:Wonder Man|Pure Ionic Wonder Man,Wonder Man,Pure Ionic Wonder Man,Marvel,Needs research,Ionic energy discharge,beam,,,beam,Needs research,,
+mcu:Wonder Man|Pure Ionic Wonder Man,Wonder Man,Pure Ionic Wonder Man,Marvel,Done,Ionic flame beams,beam,,,beam,Replaced,Ionic energy discharge,https://en.wikipedia.org/wiki/Wonder_Man
 mcu:Wonder Man|Zombie Wonder Man,Wonder Man,Zombie Wonder Man,Marvel,Done,Undead ionic rush,smash,,,brute,OK,,
 mcu:Knull,Knull,,Marvel,Done,Living abyss and All-Black,blade,Symbiote domination,vines,blade,OK,,
 mcu:Knull|King in All,Knull,King in All,Marvel,Done,Union of light and darkness,shadow,Spear of Light,beam,blade,OK,,
@@ -449,7 +449,7 @@ toons:Simba|Adult King Simba,Simba,Adult King Simba,Cartoons,Done,,,,,beast,,,
 toons:Baloo,Baloo,,Cartoons,Done,,,,,brute,,,
 toons:Tarzan,Tarzan,,Cartoons,Done,,,,,hand,,,
 toons:Moana,Moana,,Cartoons,Done,,,,,blade,,,
-toons:Maui,Maui,,Cartoons,Needs research,Magical fishhook strikes,blade,,,blade,Needs research,,
+toons:Maui,Maui,,Cartoons,Done,Magical fishhook strikes,blade,,,blade,OK,,https://en.wikipedia.org/wiki/Maui_(Moana)
 toons:Elsa,Elsa,,Cartoons,Done,Blizzard generation,ice,,,ice,OK,,
 toons:Elsa|Fifth Spirit Elsa,Elsa,Fifth Spirit Elsa,Cartoons,Done,Fifth Spirit Elements,ice,,,ice,OK,,
 toons:Stitch,Stitch,,Cartoons,Done,Four-armed beatdown,claw,,,beast,Replaced,Super-strength multi-arm strikes,https://en.wikipedia.org/wiki/Stitch_(Lilo_%26_Stitch)
@@ -679,7 +679,7 @@ muppets:Junior Gorg,Junior Gorg,,Muppets,Done,,,,,brute,,,
 muppets:Pa Gorg,Pa Gorg,,Muppets,Done,,,,,brute,,,
 muppets:Ma Gorg,Ma Gorg,,Muppets,Done,,,,,brute,,,
 muppets:Cotterpin Doozer,Cotterpin Doozer,,Muppets,Done,,,,,hand,,,
-muppets:Marjory the Trash Heap,Marjory the Trash Heap,,Muppets,Needs research,Spellcasting,grip,,,grip,Needs research,,
+muppets:Marjory the Trash Heap,Marjory the Trash Heap,,Muppets,Done,Love Potion No. 9,toxin,,,grip,Replaced,Spellcasting,https://muppet.fandom.com/wiki/Marjory_the_Trash_Heap
 muppets:Philo and Gunge,Philo and Gunge,,Muppets,Done,,,,,beast,,,
 muppets:Cantus,Cantus,,Muppets,Done,Magic pipe,notes,,,notes,Replaced,Spellcasting,https://muppet.fandom.com/wiki/Cantus_the_Minstrel
 muppets:Emmet Otter,Emmet Otter,,Muppets,Done,,,,,hand,,,
@@ -1201,7 +1201,7 @@ starwars:Exar Kun,Exar Kun,,Star Wars,Done,Force Blast,orb,,,saber,Replaced,Sith
 starwars:Starkiller,Starkiller,,Star Wars,Done,Telekinesis,grip,,,saber,OK,,
 dc:Superman,Superman,,DC,Done,Kryptonian Smash,smash,Heat vision,eyebeam,hand,Replaced,Kryptonian power,https://www.gamerfuzion.com/injustice-gods-among-us-character-super-moves-guide/
 dc:Superman|Superman Prime One Million,Superman,Superman Prime One Million,DC,Done,Solar Apex,fire,,,hand,OK,,
-dc:Superman|Kingdom Come Superman,Superman,Kingdom Come Superman,DC,Needs research,Precision heat vision,eyebeam,Supersonic charges,blitz,hand,Needs research,,
+dc:Superman|Kingdom Come Superman,Superman,Kingdom Come Superman,DC,Done,Precision heat vision,eyebeam,Supersonic charges,blitz,hand,OK,,
 dc:Superman|Superman Blue,Superman,Superman Blue,DC,Done,Electric Superman,lightning,,,lightning,OK,,
 dc:Superman|Superman Red,Superman,Superman Red,DC,Done,Red Energy Surge,beam,,,beam,OK,,
 dc:Superman|Superman Doomed,Superman,Superman Doomed,DC,Done,Doomsday-virus energy breath,flame,,,brute,OK,,
@@ -1210,8 +1210,8 @@ dc:Batman|The Batman Who Laughs,Batman,The Batman Who Laughs,DC,Done,,,,,blade,,
 dc:Batman|The Darkest Knight,Batman,The Darkest Knight,DC,Done,Dark Multiverse Rewrite,reality,,,reality,OK,,
 dc:Batman|Red Death Batman,Batman,Red Death Batman,DC,Done,Red Death Speed Blitz,blitz,Vibration frequency disruption,sonic,blitz,OK,,
 dc:Batman|Dawnbreaker Batman,Batman,Dawnbreaker Batman,DC,Done,Dawnbreaker Blackout,shadow,,,shadow,OK,,
-dc:Batman|Murder Machine Batman,Batman,Murder Machine Batman,DC,Needs research,Energy blast projections,beam,,,beam,Needs research,,
-dc:Batman|Devastator Batman,Batman,Devastator Batman,DC,Needs research,Brutal physical strikes…,smash,,,brute,Needs research,,
+dc:Batman|Murder Machine Batman,Batman,Murder Machine Batman,DC,Done,Taking Cyborg's head,grip,,,beam,Replaced,Energy blast projections,https://comicbook.com/dc/news/batman-rips-cyborgs-head-off-body/
+dc:Batman|Devastator Batman,Batman,Devastator Batman,DC,Done,Throwing Lobo into space,smash,,,brute,Replaced,Brutal physical strikes…,https://comic-watch.com/2017/11/03/batmandevastator1/
 dc:Batman|Hellbat Armor Batman,Batman,Hellbat Armor Batman,DC,Done,Hellbat Counteroffensive,missile,,,brute,OK,,
 dc:Batman|Kingdom Come Batman,Batman,Kingdom Come Batman,DC,Done,,,,,brute,,,
 dc:Wonder Woman,Wonder Woman,,DC,Done,Amalthea Bash,smash,Bracelets of Submission,sonic,whip,Replaced,Amazon divine combat; God-wave energy shockwaves,https://www.gamepressure.com/injusticegodsamongus/wonder-woman/zb4e0b https://www.gamepressure.com/injusticegodsamongus/wonder-woman/zb4e0b
@@ -1365,7 +1365,7 @@ lotr:Boromir,Boromir,,Middle-earth,Done,,,,,blade,,,
 lotr:Faramir,Faramir,,Middle-earth,Done,,,,,arrow,,,
 lotr:Denethor II,Denethor II,,Middle-earth,Done,,,,,fists,,,
 lotr:Arwen Undómiel,Arwen Undómiel,,Middle-earth,Done,Flood of Bruinen,water,,,blade,Replaced,Invocation of river torrents and water…,https://tolkiengateway.net/wiki/Ford_of_Bruinen
-lotr:Elrond,Elrond,,Middle-earth,Needs research,Flood of Bruinen,water,Healing arts,beam,blade,Needs research,River-control spells,https://tolkiengateway.net/wiki/Ford_of_Bruinen
+lotr:Elrond,Elrond,,Middle-earth,Done,Flood of Bruinen,water,Healing arts,beam,blade,Replaced,River-control spells,https://tolkiengateway.net/wiki/Ford_of_Bruinen https://tolkiengateway.net/wiki/Elrond
 lotr:Galadriel,Galadriel,,Middle-earth,Done,Fall of Dol Guldur,quake,Elven defensive wards and enchantments,orb,beam,Replaced,Magical fortress demolition,https://tolkiengateway.net/wiki/Fall_of_Dol_Guldur
 lotr:Celeborn,Celeborn,,Middle-earth,Done,,,,,arrow,,,
 lotr:Legolas,Legolas,,Middle-earth,Done,,,,,arrow,,,
@@ -1498,7 +1498,7 @@ harrypotter:Molly Weasley,Molly Weasley,,Harry Potter,Done,Curse to the chest,sp
 harrypotter:Arthur Weasley,Arthur Weasley,,Harry Potter,Done,Incendio,fire,,,spell,Replaced,Standard wizarding duelling spells,https://harrypotter.fandom.com/wiki/List_of_spells
 harrypotter:Percy Weasley,Percy Weasley,,Harry Potter,Done,Sea urchin jinx,spell,,,spell,Replaced,Standard wand combat,https://harrypotter.fandom.com/wiki/Battle_of_Hogwarts
 harrypotter:Bill Weasley,Bill Weasley,,Harry Potter,Done,Evanesco,spell,,,spell,Replaced,Curse-breaking magic,https://harrypotter.fandom.com/wiki/List_of_spells
-harrypotter:Charlie Weasley,Charlie Weasley,,Harry Potter,Needs research,Standard wand combat,spell,,,spell,Needs research,,
+harrypotter:Charlie Weasley,Charlie Weasley,,Harry Potter,Done,Exploding Charm,fire,,,spell,Replaced,Standard wand combat,https://harrypotter.fandom.com/wiki/Charles_Weasley
 harrypotter:Draco Malfoy,Draco Malfoy,,Harry Potter,Done,Everte Statum,spell,,,spell,Replaced,Unforgivable Curses attempts,https://harrypotter.fandom.com/wiki/List_of_spells
 harrypotter:Lucius Malfoy,Lucius Malfoy,,Harry Potter,Done,Imperius Curse,mind,,,spell,Replaced,Wand dueling,https://harrypotter.fandom.com/wiki/Lucius_Malfoy
 harrypotter:Narcissa Malfoy,Narcissa Malfoy,,Harry Potter,Needs research,Standard wand magic,spell,,,spell,Needs research,,
@@ -1564,7 +1564,7 @@ harrypotter:Pansy Parkinson,Pansy Parkinson,,Harry Potter,Needs research,Standar
 harrypotter:Vincent Crabbe,Vincent Crabbe,,Harry Potter,Done,Fiendfyre curse,fire,,,spell,OK,,
 harrypotter:Gregory Goyle,Gregory Goyle,,Harry Potter,Done,Uncontrolled Fiendfyre curse,fire,,,spell,OK,,
 harrypotter:Salazar Slytherin,Salazar Slytherin,,Harry Potter,Done,Parseltongue,sonic,,,spell,OK,,
-harrypotter:Godric Gryffindor,Godric Gryffindor,,Harry Potter,Needs research,Advanced medieval spellcasting,spell,,,spell,Needs research,,
+harrypotter:Godric Gryffindor,Godric Gryffindor,,Harry Potter,Done,Sword of Gryffindor,blade,,,spell,Replaced,Advanced medieval spellcasting,https://en.wikipedia.org/wiki/Godric_Gryffindor
 harrypotter:Rowena Ravenclaw,Rowena Ravenclaw,,Harry Potter,Needs research,Spellcasting,spell,,,spell,Needs research,,
 harrypotter:Helga Hufflepuff,Helga Hufflepuff,,Harry Potter,Needs research,Spellcasting,spell,,,spell,Needs research,,
 harrypotter:The Grey Lady (Helena Ravenclaw),The Grey Lady (Helena Ravenclaw),,Harry Potter,Done,,,,,wind,,,
@@ -1759,7 +1759,7 @@ invincible:Anissa,Anissa,,Invincible,Done,Viltrumite ramming strike,blitz,Overpo
 invincible:Thaedus,Thaedus,,Invincible,Done,Ancient Viltrumite's blows,combo,Planet-piercing dive,blitz,fists,OK,,
 invincible:Kregg,Kregg,,Invincible,Needs research,General's crushing assault,combo,Shock charge,blitz,fists,Needs research,,
 invincible:Kid Omni-Man,Kid Omni-Man,,Invincible,Done,Half-Viltrumite flurry,combo,Flying kick,smash,fists,OK,,
-invincible:Atom Eve,Atom Eve,,Invincible,Needs research,Matter-reshaping energy blast,beam,Force-field bubble,orb,beam,Needs research,,
+invincible:Atom Eve,Atom Eve,,Invincible,Done,Matter-reshaping energy blast,beam,Force-field bubble,orb,beam,OK,,https://en.wikipedia.org/wiki/Atom_Eve
 invincible:Allen the Alien,Allen the Alien,,Invincible,Done,Unopan champion haymakers,combo,Coalition battle rush,blitz,fists,OK,,
 invincible:Battle Beast,Battle Beast,,Invincible,Needs research,Dornian mace and claw onslaught,smash,Fang bite,claw,blade,Needs research,,
 invincible:The Immortal,The Immortal,,Invincible,Done,Centuries-trained strikes,combo,Aerial tackle,blitz,fists,OK,,
@@ -1775,7 +1775,7 @@ invincible:War Woman,War Woman,,Invincible,Done,Mace of the Other Realms,smash,G
 invincible:Cecil Stedman,Cecil Stedman,,Invincible,Done,,,,,gun,,,
 invincible:Angstrom Levy,Angstrom Levy,,Invincible,Done,Dimensional portal hurl,portal,Energy orbs,orb,portal,OK,,
 invincible:Dinosaurus,Dinosaurus,,Invincible,Done,Tyrant jaws,claw,Tail sweep,whip,beast,OK,,
-invincible:Powerplex,Powerplex,,Invincible,Needs research,Absorbed-energy discharge,lightning,Bolt-propelled charge,blitz,lightning,Needs research,,
+invincible:Powerplex,Powerplex,,Invincible,Done,Electrical discharges,lightning,Bolt-propelled charge,blitz,lightning,Replaced,Absorbed-energy discharge,https://en.wikipedia.org/wiki/List_of_Invincible_characters
 invincible:Red Rush,Red Rush,,Invincible,Done,Supersonic blur strikes,blitz,Rescue sprint,blitz,combo,OK,,
 invincible:Aquarus,Aquarus,,Invincible,Done,Hydrokinetic water spheres,water,Supercavitating ram,smash,water,OK,,
 invincible:Martian Man,Martian Man,,Invincible,Done,Gorilla-form smash,smash,Telepathic feint,mind,whip,OK,,
@@ -1798,12 +1798,12 @@ rangers:Red Ranger|Conner McKnight · Dino Thunder · Red Dino Ranger,Red Ranger
 rangers:Red Ranger|Jack Landors · S.P.D. · Red S.P.D. Ranger,Red Ranger,Jack Landors · S.P.D. · Red S.P.D. Ranger,Power Rangers,Done,Phasing,blitz,,,combo,OK,,
 rangers:Red Ranger|Nick Russell (Bowen) · Mystic Force · Red Mystic Ranger,Red Ranger,Nick Russell (Bowen) · Mystic Force · Red Mystic Ranger,Power Rangers,Done,Magi Staff - Sword Mode,blade,,,blade,OK,,
 rangers:Red Ranger|Nick Russell (Bowen) · Mystic Force · Red Mystic Legend Warrior,Red Ranger,Nick Russell (Bowen) · Mystic Force · Red Mystic Legend Warrior,Power Rangers,Done,Mystic Lion Staff,blade,,,blade,OK,,
-rangers:Red Ranger|Nick Russell (Bowen) · Mystic Force · Red Dragon Fire Ranger,Red Ranger,Nick Russell (Bowen) · Mystic Force · Red Dragon Fire Ranger,Power Rangers,Needs research,Fire Heart aerial assault,fire,,,blade,Needs research,,
+rangers:Red Ranger|Nick Russell (Bowen) · Mystic Force · Red Dragon Fire Ranger,Red Ranger,Nick Russell (Bowen) · Mystic Force · Red Dragon Fire Ranger,Power Rangers,Done,Fire and energy bolts,fire,,,blade,Replaced,Fire Heart aerial assault,https://powerrangers.fandom.com/wiki/Nick_Russell
 rangers:Red Ranger|Casey Rhodes · Jungle Fury · Red Tiger Ranger,Red Ranger,Casey Rhodes · Jungle Fury · Red Tiger Ranger,Power Rangers,Done,Jungle Chucks,smash,,,combo,OK,,
 rangers:Red Ranger|Casey Rhodes · Jungle Fury · Jungle Master Red Ranger,Red Ranger,Casey Rhodes · Jungle Fury · Jungle Master Red Ranger,Power Rangers,Done,Jungle Chucks,smash,,,combo,OK,,
 rangers:Red Ranger|Scott Truman · RPM · Ranger Red,Red Ranger,Scott Truman · RPM · Ranger Red,Power Rangers,Done,Nitro Blaster,gun,,,gun,OK,,
 rangers:Red Ranger|Jayden Shiba · Samurai · Red Samurai Ranger,Red Ranger,Jayden Shiba · Samurai · Red Samurai Ranger,Power Rangers,Done,Fire Smasher,fire,,,blade,OK,,
-rangers:Red Ranger|Lauren Shiba · Samurai · Red Samurai Ranger,Red Ranger,Lauren Shiba · Samurai · Red Samurai Ranger,Power Rangers,Needs research,Fire Symbol Power,fire,,,blade,Needs research,,
+rangers:Red Ranger|Lauren Shiba · Samurai · Red Samurai Ranger,Red Ranger,Lauren Shiba · Samurai · Red Samurai Ranger,Power Rangers,Done,Sealing Symbol,rune,,,blade,Replaced,Fire Symbol Power,https://powerrangers.fandom.com/wiki/Lauren_Shiba
 rangers:Red Ranger|Troy Burrows · Megaforce · Megaforce Red Ranger,Red Ranger,Troy Burrows · Megaforce · Megaforce Red Ranger,Power Rangers,Done,Dragon Sword,blade,,,blade,OK,,
 rangers:Red Ranger|Troy Burrows · Super Megaforce · Super Megaforce Red Ranger,Red Ranger,Troy Burrows · Super Megaforce · Super Megaforce Red Ranger,Power Rangers,Done,Super Mega Blaster,gun,,,gun,OK,,
 rangers:Red Ranger|Tyler Navarro · Dino Charge · Dino Charge Red Ranger,Red Ranger,Tyler Navarro · Dino Charge · Dino Charge Red Ranger,Power Rangers,Done,T-Rex Smasher,smash,,,combo,OK,,

@@ -36,14 +36,14 @@ mcu:Thor|Rune King Thor | blade | Unweave the Ragnarok Cycle = rune #9fe8ff
 mcu:Thor|King Thor | blade | All-Father Thunder = lightning rain sky
 mcu:Thor|Herald of Thunder Thor | blade | Power Cosmic Storm = lightning #b9c8ff rain sky
 mcu:Thor|Necrosword Thor | blade | All-Black Tempest = blade #a678ff
-mcu:Hulk | brute | Destructive ground smashes = quake | Brute-force tackling = smash
+mcu:Hulk | brute | Destructive ground smashes => Hulk Smash! = quake @ https://marvelcinematicuniverse.fandom.com/wiki/Hulk | Brute-force tackling => Thunderclap = sonic pose:both @ https://marvelcinematicuniverse.fandom.com/wiki/Hulk
 mcu:Hulk|World Breaker Hulk | brute | World Breaker Shockwave = quake #8dff6a
 mcu:Hulk|Immortal Hulk | brute | Green Door Return = smash #6dff5a
 mcu:Hulk|Maestro Hulk | brute | Maestro Dominion = smash #8dff6a | Gamma shockwaves = sonic #8dff6a pose:both
 mcu:Hulk|Green Scar Hulk | brute | Calculated shockwave stomps = stomp
 mcu:Hulk|Titan Hulk | brute | Titan Rampage = smash #8dff6a | Sonic thunderclaps = sonic pose:both
 mcu:Bruce Banner | fists
-mcu:Smart Hulk | brute | Hulk-level physical strikes = smash
+mcu:Smart Hulk | brute | Hulk-level physical strikes => Thunderclap = sonic pose:both @ https://marvelcinematicuniverse.fandom.com/wiki/Hulk
 mcu:Black Widow | hand
 mcu:Hawkeye | arrow rain
 mcu:Hawkeye|Damnation Ghost Rider | arrow #ff8a2a | Hellfire arrows = arrow #ff8a2a rain
@@ -71,7 +71,7 @@ mcu:Scarlet Witch | grip #ff4d5a | Chaos hex = orb #ff4d5a pose:both
 mcu:Scarlet Witch|House of M Scarlet Witch | grip #ff4d5a | No More Mutants = reality #ff4d5a
 mcu:Scarlet Witch|Darkhold Scarlet Witch | grip #ff3048 | Darkhold Hex = shadow #ff3048
 mcu:Scarlet Witch|Scarlet Witch of Wundagore | grip #ff4d5a | Wundagore Chaos Hex = orb #ff4d5a pose:both
-mcu:Vision | eyebeam #ffd95a | Mind Stone energy projection = eyebeam #ffd95a | Density-shifting phasing strike = smash #ffd95a
+mcu:Vision | eyebeam #ffd95a | Mind Stone energy projection => Mind Stone beam = eyebeam #ffd95a @ https://marvelcinematicuniverse.fandom.com/wiki/Vision | Density-shifting phasing strike = smash #ffd95a
 mcu:Ant-Man | hand
 mcu:The Wasp | lightning | Bio-electric stinger blasts = lightning pose:palm | Shrinking surprise strikes = blitz #ffd25a
 mcu:Janet van Dyne | lightning | Bio-electric wasp stings = lightning pose:palm
@@ -109,26 +109,26 @@ mcu:Killmonger | hand
 mcu:Namor | blade | Vibranium spear strikes = blade | Aerial dive attacks using winged ankles = swoop
 mcu:Namor|Phoenix Five Namor | blade | Phoenix Tide = water #ff9a3c
 mcu:Attuma | blade
-mcu:Ironheart | beam | Wrist-mounted energy blasters = beam pose:aim
+mcu:Ironheart | beam | Wrist-mounted energy blasters => Energy repulsor = beam pose:aim @ https://en.wikipedia.org/wiki/Riri_Williams
 mcu:Valkyrie | blade
 mcu:Loki | spell #5dff7a | Energy blasts via scepter or magical… => Scepter energy blasts = beam #6fc4ff pose:aim @ https://marvel-movies.fandom.com/wiki/Chitauri_Scepter
 mcu:Loki|God of Stories Loki | spell #5dff7a | Narrative Rewrite = reality #5dff7a
 mcu:Loki|God of Stories Loki (TVA) | spell #5dff7a | Branches Held Together = vines #5dff7a pose:grip
 mcu:Odin | blade | Odinforce discharge = beam #ffd25a pose:aim
 mcu:Odin|Young Odin (Prehistoric Avengers) | blade | Primordial Odinforce = beam #ffd25a pose:both
-mcu:Odin|Odin in Destroyer Armor | beam #ff8a2a | Destroyer energy discharge = eyebeam #ff8a2a
+mcu:Odin|Odin in Destroyer Armor | beam #ff8a2a | Destroyer energy discharge => Disintegrating beam = eyebeam #ff8a2a @ https://en.wikipedia.org/wiki/Destroyer_(Thor)
 mcu:Hela | arrow #5dff9a pose:toss | Necro-sword projectile barrage = blade #5dff9a rain pose:toss
 mcu:Heimdall | blade
 mcu:Sif | blade
 mcu:Korg | brute
 mcu:Hercules | brute
-mcu:Zeus | lightning | Thunderbolt divine lightning projection = lightning pose:toss | Magical energy binding bonds = grip #ffd95a
+mcu:Zeus | lightning | Thunderbolt divine lightning projection => Thunderbolt = lightning pose:toss @ https://en.wikipedia.org/wiki/Zeus_(Marvel_Comics) | Magical energy binding bonds = grip #ffd95a
 mcu:Gorr the God Butcher | blade | Necrosword slashes = blade #a678ff | Shadow realm dimensional trapping = shadow
 mcu:Thanos | brute | Brute physical pummeling => Bare-handed Hulk beatdown = smash @ https://en.wikipedia.org/wiki/Thanos_(Marvel_Cinematic_Universe)
 mcu:Thanos|Infinity Gauntlet Thanos | brute | Infinity Stone Command = cosmic #ffd25a
 mcu:Thanos|King Thanos | brute | End-of-Time Onslaught = smash #b79bff
 mcu:Thanos|Heart of the Universe Thanos | cosmic | Heart of the Universe = cosmic #ffe9a8
-mcu:Ultron | beam #ff4d4d | Plasma energy blasts = beam #ff4d4d
+mcu:Ultron | beam #ff4d4d | Plasma energy blasts => Encephalo-ray = beam #ff4d4d @ https://www.marvel.com/characters/ultron/in-comics
 mcu:Ultron|Infinity Ultron | beam #ff4d4d | Infinity Stone Barrage = cosmic #ffd25a rain sky
 mcu:Ultron|Phalanx Ultron | beam #ffd25a | Assimilating beings into the Phalanx… = vines #ffd25a pose:grip
 mcu:Ultron|Ultron Pym | beam #ff4d4d
@@ -140,7 +140,7 @@ mcu:Green Goblin | missile
 mcu:Doc Ock | whip #aab4c0
 mcu:Electro | lightning | High-voltage lightning bolts = lightning pose:both
 mcu:Sandman | quake | Sandstorm dispersal = wind #d9b978
-mcu:Kang the Conqueror | beam | Plasma energy blasts = beam
+mcu:Kang the Conqueror | beam | Plasma energy blasts => Concussive Bolts = beam @ https://marvel.fandom.com/wiki/Nathaniel_Richards_(Kang)_(Earth-6311)
 mcu:Ego | whip #9fd0ff | Energy tentacles and blasts = whip #9fd0ff
 mcu:Ronan the Accuser | blade | Universal Weapon concussive blasts = beam #b06cff pose:pound
 mcu:Abomination | brute | Gamma-powered onslaught => Elbow spike stab = blade #ffe9a8 @ https://marvelcinematicuniverse.fandom.com/wiki/Abomination?so=search
@@ -148,11 +148,11 @@ mcu:Whiplash | whip #7fd0ff | High-voltage plasma whips = whip #7fd0ff
 mcu:Obadiah Stane | brute
 mcu:The Collector | fists
 mcu:Grandmaster | beam #ffb35a | Melting compliance disc application = drain #ffb35a pose:aim
-mcu:Kaecilius | blade #cfd8e6 | Magical blade creation = blade #cfd8e6
+mcu:Kaecilius | blade #cfd8e6 | Magical blade creation => Space-Time Shard = blade #cfd8e6 @ https://marvelcinematicuniverse.fandom.com/wiki/Kaecilius
 mcu:Wong | rune | Eldritch magic whip and blade generation = whip #ffb347 | Sling Ring portal redirection = portal
 mcu:The Ancient One | rune | Eldritch whips and shields = whip #ffb347
 mcu:Mordo | rune #7dff9a | Draining another sorcerer's magic = drain #7dff9a
-mcu:Shang-Chi | hand | Ring-powered energy blast = beam #ffc14a pose:both
+mcu:Shang-Chi | hand | Ring-powered energy blast => Full force of the Ten Rings = beam #ffc14a pose:both @ https://marvelcinematicuniverse.fandom.com/wiki/Shang-Chi
 mcu:Xu Wenwu | throw #6fa8ff | Ten Rings energy shockwaves = beam #6fa8ff pose:both
 mcu:Katy | arrow
 mcu:Ms. Marvel | construct #ffc14a | Hard-light giant fists = construct #ffc14a
@@ -180,13 +180,13 @@ mcu:Ned Leeds|Hobgoblin (Ned Leeds) | missile | Jack-o'-lantern bomb run = missi
 mcu:MJ | fists
 mcu:Aunt May | fists
 mcu:Ikaris | eyebeam #ffd25a | Cosmic eye beams = eyebeam #ffd25a | Supersonic aerial tackles = blitz #ffd25a
-mcu:Thena | blade #ffd25a | Cosmic energy blade creation = blade #ffd25a | Spear and shield combat mastery = blade #ffd25a
+mcu:Thena | blade #ffd25a | Cosmic energy blade creation => Weapons of cosmic energy = blade #ffd25a @ https://marvelcinematicuniverse.fandom.com/wiki/Thena | Spear and shield combat mastery => Shield into sword = blade #ffd25a @ https://marvelcinematicuniverse.fandom.com/wiki/Thena
 mcu:Makkari | blitz #ffd25a | Sonic boom shockwaves = sonic pose:both
-mcu:Gilgamesh | brute | Cosmic energy-infused punch = smash #ffd25a fin:hook | Ground slam shockwave = quake #ffd25a
+mcu:Gilgamesh | brute | Cosmic energy-infused punch => Exoskeleton punch = smash #ffd25a fin:hook @ https://marvelcinematicuniverse.fandom.com/wiki/Gilgamesh | Ground slam shockwave = quake #ffd25a
 mcu:Ajak | cosmic #ffd25a | Cosmic energy projection = beam #ffd25a pose:both | Eternal healing = beam #7dffb0
-mcu:Kingo | gun #ffd25a | Cosmic energy finger-blasts = gun #ffd25a
+mcu:Kingo | gun #ffd25a | Cosmic energy finger-blasts => Cosmic energy projectiles = gun #ffd25a @ https://en.wikipedia.org/wiki/Eternals_(film)
 mcu:Druig | mind #ffd25a | Mass mind control = mind #ffd25a
-mcu:Phastos | construct #ffd25a | Cosmic energy construct generation = construct #ffd25a
+mcu:Phastos | construct #ffd25a | Cosmic energy construct generation => Clipping wings = whip #ffd25a @ https://marvelcinematicuniverse.fandom.com/wiki/Phastos
 mcu:Sersi | reality #7dffb0 pose:palm | Atomic matter transmutation = reality #7dffb0 pose:palm
 mcu:Sprite | mind #ffd25a | Complex holographic illusions = mind #ffd25a pose:swirl
 mcu:Monica Rambeau | beam #9fd0ff | Energy absorption and redirection = beam #9fd0ff pose:both
@@ -263,7 +263,7 @@ mcu:Gambit | throw #ff5ad0 | Charged card = throw #ff5ad0 rain
 mcu:Gambit|Horseman Death | throw #8d7bb8 | Death Charge = throw #8d7bb8
 mcu:Kitty Pryde | hand | Phased strike = smash #bfe6ff fin:cross
 mcu:Kitty Pryde|Black Vortex Kitty | hand | Cosmic phase strike = smash #b9a6ff fin:cross
-mcu:Magneto | grip #b06cff | Magnetic assault = grip #b06cff | Force fields = orb #b06cff pose:palm
+mcu:Magneto | grip #b06cff | Magnetic assault => Ripping out the adamantium = grip #b06cff @ https://en.wikipedia.org/wiki/Magneto_(Marvel_Comics) | Force fields = orb #b06cff pose:palm
 mcu:Mystique | hand | Shapeshifter ambush = smash fin:spinkick
 mcu:Mystique|Radiation Mystique | hand | Talon strikes = claw
 mcu:Sabretooth | beast | Claw slash = claw
@@ -289,7 +289,7 @@ mcu:Surtur|Eternal Flame Surtur | blade | Ragnarok sword slam = blade #ff5a2a
 mcu:Gladiator (Marvel) | brute | Strontian heat vision = eyebeam | Freezing breath = ice pose:roar
 mcu:Gladiator (Marvel)|Captain Universe Gladiator | brute | Uni-Power intercept = blitz #9fd0ff
 mcu:Wonder Man | brute | Ionic-powered haymaker = smash #c58bff fin:hook
-mcu:Wonder Man|Pure Ionic Wonder Man | beam #c58bff | Ionic energy discharge = beam #c58bff pose:both
+mcu:Wonder Man|Pure Ionic Wonder Man | beam #c58bff | Ionic energy discharge => Ionic flame beams = beam #c58bff pose:both @ https://en.wikipedia.org/wiki/Wonder_Man
 mcu:Wonder Man|Zombie Wonder Man | brute | Undead ionic rush = smash #c58bff
 mcu:Knull | blade #a678ff | Living abyss and All-Black = blade #a678ff | Symbiote domination = vines #8d5bd0 pose:grip
 mcu:Knull|King in All | blade #a678ff | Union of light and darkness = shadow #ffffff | Spear of Light = beam #fff3b0 pose:toss
@@ -812,8 +812,8 @@ dc:Batman|The Batman Who Laughs | blade
 dc:Batman|The Darkest Knight | reality #ff4d4d | Dark Multiverse Rewrite = reality #ff4d4d
 dc:Batman|Red Death Batman | blitz #ff4d4d | Red Death Speed Blitz = blitz #ff4d4d | Vibration frequency disruption = sonic #ff4d4d pose:palm
 dc:Batman|Dawnbreaker Batman | shadow #5dff7a | Dawnbreaker Blackout = shadow #5dff7a
-dc:Batman|Murder Machine Batman | beam #ff5a5a pose:aim | Energy blast projections = beam #ff5a5a pose:aim
-dc:Batman|Devastator Batman | brute | Brutal physical strikes… = smash fin:slam
+dc:Batman|Murder Machine Batman | beam #ff5a5a pose:aim | Energy blast projections => Taking Cyborg's head = grip #ff5a5a @ https://comicbook.com/dc/news/batman-rips-cyborgs-head-off-body/
+dc:Batman|Devastator Batman | brute | Brutal physical strikes… => Throwing Lobo into space = smash fin:uppercut @ https://comic-watch.com/2017/11/03/batmandevastator1/
 dc:Batman|Hellbat Armor Batman | brute | Hellbat Counteroffensive = missile #ff5a5a rain
 dc:Batman|Kingdom Come Batman | brute
 dc:Wonder Woman | whip #ffd25a | Amazon divine combat => Amalthea Bash = smash #ffd25a fin:hook @ https://www.gamepressure.com/injusticegodsamongus/wonder-woman/zb4e0b | God-wave energy shockwaves => Bracelets of Submission = sonic #ffd25a pose:both @ https://www.gamepressure.com/injusticegodsamongus/wonder-woman/zb4e0b
@@ -1294,7 +1294,7 @@ harrypotter:Molly Weasley | spell #ff5a4a | Advanced offensive charmwork => Curs
 harrypotter:Arthur Weasley | spell #ff5a4a | Standard wizarding duelling spells => Incendio = fire pose:aim @ https://harrypotter.fandom.com/wiki/List_of_spells
 harrypotter:Percy Weasley | spell | Standard wand combat => Sea urchin jinx = spell #8a6ad8 @ https://harrypotter.fandom.com/wiki/Battle_of_Hogwarts
 harrypotter:Bill Weasley | spell #ffd25a | Curse-breaking magic => Evanesco = spell #b8c4d8 @ https://harrypotter.fandom.com/wiki/List_of_spells
-harrypotter:Charlie Weasley | spell #ff5a4a | Standard wand combat = spell #ff5a4a
+harrypotter:Charlie Weasley | spell #ff5a4a | Standard wand combat => Exploding Charm = fire pose:aim @ https://harrypotter.fandom.com/wiki/Charles_Weasley
 harrypotter:Draco Malfoy | spell #5aff7a | Unforgivable Curses attempts => Everte Statum = spell #ffffff @ https://harrypotter.fandom.com/wiki/List_of_spells
 harrypotter:Lucius Malfoy | spell #5aff7a | Wand dueling => Imperius Curse = mind #d8ff7a pose:aim @ https://harrypotter.fandom.com/wiki/Lucius_Malfoy
 harrypotter:Narcissa Malfoy | spell | Standard wand magic = spell
@@ -1360,7 +1360,7 @@ harrypotter:Pansy Parkinson | spell #5aff7a | Standard wand hexes = spell #5aff7
 harrypotter:Vincent Crabbe | spell #ff5a4a | Fiendfyre curse = fire pose:aim rain
 harrypotter:Gregory Goyle | spell #ff5a4a | Uncontrolled Fiendfyre curse = fire pose:aim
 harrypotter:Salazar Slytherin | spell #5aff7a | Parseltongue = sonic #5aff7a pose:roar
-harrypotter:Godric Gryffindor | spell #ff5a4a | Advanced medieval spellcasting = spell #ff5a4a
+harrypotter:Godric Gryffindor | spell #ff5a4a | Advanced medieval spellcasting => Sword of Gryffindor = blade #ff5a4a @ https://en.wikipedia.org/wiki/Godric_Gryffindor
 harrypotter:Rowena Ravenclaw | spell #5aa8ff | Spellcasting = spell #5aa8ff
 harrypotter:Helga Hufflepuff | spell #ffd25a | Spellcasting = spell #ffd25a
 harrypotter:The Grey Lady (Helena Ravenclaw) | wind
@@ -1462,7 +1462,7 @@ invincible:War Woman | blade | Mace of the Other Realms = smash #ffd25a fin:cutD
 invincible:Cecil Stedman | gun
 invincible:Angstrom Levy | portal #7aff9a | Dimensional portal hurl = portal #7aff9a | Energy orbs = orb #7aff9a pose:palm rain
 invincible:Dinosaurus | beast | Tyrant jaws = claw fin:pounce | Tail sweep = whip #ff6a5a
-invincible:Powerplex | lightning pose:palm | Absorbed-energy discharge = lightning pose:both | Bolt-propelled charge = blitz #ffe04a
+invincible:Powerplex | lightning pose:palm | Absorbed-energy discharge => Electrical discharges = lightning pose:both @ https://en.wikipedia.org/wiki/List_of_Invincible_characters | Bolt-propelled charge = blitz #ffe04a
 invincible:Red Rush | combo | Supersonic blur strikes = blitz #ff5a4a | Rescue sprint = blitz #ff5a4a
 invincible:Aquarus | water | Hydrokinetic water spheres = water rain | Supercavitating ram = smash #6ab8ff fin:cross
 invincible:Martian Man | whip #7ad86a | Gorilla-form smash = smash #7ad86a fin:slam | Telepathic feint = mind #7ad86a
@@ -1678,7 +1678,7 @@ muppets:Junior Gorg | brute
 muppets:Pa Gorg | brute
 muppets:Ma Gorg | brute
 muppets:Cotterpin Doozer | hand
-muppets:Marjory the Trash Heap | grip #a5b86a | Spellcasting = grip #a5b86a
+muppets:Marjory the Trash Heap | grip #a5b86a | Spellcasting => Love Potion No. 9 = toxin #ff8fd8 @ https://muppet.fandom.com/wiki/Marjory_the_Trash_Heap
 muppets:Philo and Gunge | beast
 muppets:Cantus | notes | Spellcasting => Magic pipe = notes #7ad8ff @ https://muppet.fandom.com/wiki/Cantus_the_Minstrel
 muppets:Emmet Otter | hand
@@ -1700,12 +1700,12 @@ rangers:Red Ranger|Conner McKnight · Dino Thunder · Red Dino Ranger | combo | 
 rangers:Red Ranger|Jack Landors · S.P.D. · Red S.P.D. Ranger | combo | Phasing = blitz #ff5a4a
 rangers:Red Ranger|Nick Russell (Bowen) · Mystic Force · Red Mystic Ranger | blade #ff5a4a | Magi Staff - Sword Mode = blade #ff5a4a
 rangers:Red Ranger|Nick Russell (Bowen) · Mystic Force · Red Mystic Legend Warrior | blade #ff5a4a | Mystic Lion Staff = blade #ff5a4a
-rangers:Red Ranger|Nick Russell (Bowen) · Mystic Force · Red Dragon Fire Ranger | blade | Fire Heart aerial assault = fire rain sky
+rangers:Red Ranger|Nick Russell (Bowen) · Mystic Force · Red Dragon Fire Ranger | blade | Fire Heart aerial assault => Fire and energy bolts = fire rain sky @ https://powerrangers.fandom.com/wiki/Nick_Russell
 rangers:Red Ranger|Casey Rhodes · Jungle Fury · Red Tiger Ranger | combo | Jungle Chucks = smash #ff5a4a fin:cutDown
 rangers:Red Ranger|Casey Rhodes · Jungle Fury · Jungle Master Red Ranger | combo | Jungle Chucks = smash #ff5a4a fin:cutDown
 rangers:Red Ranger|Scott Truman · RPM · Ranger Red | gun #ff5a4a | Nitro Blaster = gun #ff5a4a
 rangers:Red Ranger|Jayden Shiba · Samurai · Red Samurai Ranger | blade | Fire Smasher = fire pose:aim
-rangers:Red Ranger|Lauren Shiba · Samurai · Red Samurai Ranger | blade | Fire Symbol Power = fire pose:aim
+rangers:Red Ranger|Lauren Shiba · Samurai · Red Samurai Ranger | blade | Fire Symbol Power => Sealing Symbol = rune #ff5a4a @ https://powerrangers.fandom.com/wiki/Lauren_Shiba
 rangers:Red Ranger|Troy Burrows · Megaforce · Megaforce Red Ranger | blade #ff5a4a | Dragon Sword = blade #ff5a4a
 rangers:Red Ranger|Troy Burrows · Super Megaforce · Super Megaforce Red Ranger | gun #ff5a4a | Super Mega Blaster = gun #ff5a4a
 rangers:Red Ranger|Tyler Navarro · Dino Charge · Dino Charge Red Ranger | combo | T-Rex Smasher = smash #ff5a4a fin:cutDown

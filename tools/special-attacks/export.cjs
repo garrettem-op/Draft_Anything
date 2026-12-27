@@ -19,10 +19,13 @@ const everyone = app.run(`(()=>{const m=new Map();for(const pool of [...new Set(
   for(const f of CAMPAIGN_VARIANTS[k]||[])m.set(k+'|'+f.name,{...c,n:f.name,variantBase:c.n,variantAbilities:DA_VARIANT_ABILITY_API.variantAbilityProfile(c,f)});}return [...m];})()`);
 
 // Names that read like a label somebody made up, not like something the source calls the attack.
-const GENERIC = /^(\w+ )?(control|spellcasting|magic|powers?|energy|psychic powers)$|cosmic (energy|power)|energy (blast|projection|discharge|assault)|power$|abilit|arts$|mastery$|manipulation$|intervention|superhuman (strength|brawling)|physical|brute|^psionic force|scientist|assault$|onslaught$|duelling spells|lightsaber combat|swordsmanship|^magical|^(standard|advanced|offensive|precision) |^(wand|wand-based) |dueling|incantations$|enforcement$/i;
+const GENERIC = /^(\w+ )?(control|spellcasting|magic|powers?|energy|psychic powers)$|cosmic (energy|power)|energy (blast|projection|discharge|assault)|power$|abilit|arts$|mastery$|manipulation$|intervention|superhuman (strength|brawling)|physical|brute|^psionic force|scientist|assault$|onslaught$|duelling spells|lightsaber combat|swordsmanship|^magical|^(standard|advanced|offensive) |^(wand|wand-based) |dueling|incantations$|enforcement$/i;
 // They sound generic, but the source really uses them, or they name exactly what the character does there.
 const REAL = {
   'Phenomenal cosmic power': 'https://www.slashfilm.com/2322070/robin-williams-best-aladdin-line-funniest-disney-quote/',
+  'Healing arts': 'https://tolkiengateway.net/wiki/Elrond',
+  'Magical fishhook strikes': 'https://en.wikipedia.org/wiki/Maui_(Moana)',
+  'Matter-reshaping energy blast': 'https://en.wikipedia.org/wiki/Atom_Eve',
   'Earth Power': 'https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv',
   'Songs of Power': 'https://tolkiengateway.net/wiki/Finrod_Felagund',
   'Telepathic assault': 'https://www.cbr.com/martian-manhunter-powers-ranked/',
