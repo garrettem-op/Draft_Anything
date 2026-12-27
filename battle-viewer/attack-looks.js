@@ -683,6 +683,123 @@ games:Motaro|Minotaur Motaro | brute | Tail Projectile = orb #ff8a2a pose:toss |
 games:Wario | brute
 games:Spawn | whip #7dff6a | Necroplasm blast and Hell chains = whip #7dff6a | Cape glide strike = smash #ff5a5a
 games:Spawn|Angel Form (Armageddon) | whip #7dff6a | Limitless necroplasm of the Mother = beam #7dff6a pose:both | Earth swallows the damned = quake
+// Star Wars (every identity, 2026-12-27). The Force is not a spell: pushes, chokes and lifts are grip or sonic.
+starwars:Luke Skywalker | saber #5dff7a | Force and lightsaber => Saber Rush = saber #5dff7a @ https://segmentnext.com/star-wars-battlefront-2-heroes-guide
+starwars:Luke Skywalker|Grand Master Luke Skywalker | saber #5dff7a | Grand Master Force Command = grip #9fd0ff
+starwars:Luke Skywalker|Dark Empire Luke | saber #5dff7a | Lightsaber combat => Force storm = lightning #9fc4ff rain sky @ https://en.wikipedia.org/wiki/Galaxy_Gun
+starwars:Yoda | saber #5dff7a | Force mastery => Ataru = saber #5dff7a @ https://screenrant.com/star-wars-every-lightsaber-form-explained/
+starwars:Obi-Wan Kenobi | saber #6fc4ff | Soresu = saber #6fc4ff
+starwars:Obi-Wan Kenobi|Force Spirit Obi-Wan | grip #9fd0ff
+starwars:Anakin Skywalker | saber #6fc4ff | Aggressive Djem So lightsaber combat => Djem So = saber #6fc4ff @ https://screenrant.com/star-wars-every-lightsaber-form-explained/
+starwars:Mace Windu | saber #b06cff | Vaapad = saber #b06cff
+starwars:Qui-Gon Jinn | saber #5dff7a | Ataru lightsaber form => Ataru = saber #5dff7a @ https://screenrant.com/star-wars-every-lightsaber-form-explained/
+starwars:Ahsoka Tano | saber #ffffff | Dual lightsabers => Jar'Kai = saber #ffffff @ https://starwars.fandom.com/wiki/Jar%27Kai/Legends
+starwars:Ahsoka Tano|Ahsoka the White | saber #ffffff | Twin white lightsaber combat => Jar'Kai = saber #ffffff @ https://starwars.fandom.com/wiki/Jar%27Kai/Legends | Advanced Force barrier = orb #ffffff pose:palm
+starwars:Plo Koon | saber #6fc4ff | Lightsaber combat => Electric Judgment = lightning #ffb347 pose:both @ https://starwars.archivum.wiki/article/Electric_Judgment
+starwars:Kit Fisto | saber #5dff7a | Force push = sonic #9fd0ff pose:palm
+starwars:Aayla Secura | saber #6fc4ff | Lightsaber combat => Ataru = saber #6fc4ff @ https://screenrant.com/star-wars-every-lightsaber-form-explained/
+starwars:Kanan Jarrus | saber #6fc4ff | Force push and pull = grip #9fd0ff
+starwars:Ezra Bridger | saber #5dff7a | Lightsaber combat => Ataru = saber #5dff7a @ https://screenrant.com/star-wars-every-lightsaber-form-explained/
+starwars:Cal Kestis | saber #6fc4ff | Lightsaber strikes = saber #6fc4ff | Time-dilation slow = grip #9fd0ff
+starwars:Grogu | grip #9fd0ff | Force choke = grip #9fd0ff | Force healing = beam #9fd0ff
+starwars:Rey | saber #ffe45c | Lightsaber combat => Dash Strike = saber #ffe45c @ https://vulkk.com/2017/10/06/star-wars-battlefront-ii-heroes-and-villains-and-their-abilities | Force healing = beam #9fd0ff
+starwars:Rey|Rey with Dyad Empowerment | saber #ffe45c | Force Dyad Resonance = lightning #9fd0ff pose:both
+starwars:Kylo Ren | saber #ff4b4b | Crossguard lightsaber combat => Frenzy = saber #ff4b4b @ https://vulkk.com/2017/10/06/star-wars-battlefront-ii-heroes-and-villains-and-their-abilities | Telekinetic bolt freeze => Force Freeze = grip #ff6a6a @ https://segmentnext.com/star-wars-battlefront-2-heroes-guide
+starwars:Leia Organa | gun #ff5a5a | Force pull and guidance = grip #9fd0ff
+starwars:Padmé Amidala | gun #ff5a5a
+starwars:Darth Vader | saber #ff4b4b | Force choke and telekinesis => Force Crush = grip #ff6a6a @ https://swgoh.wiki/wiki/Template:Darth_Vader_Abilities
+starwars:Darth Vader|Vader of Mustafar (Fully Restored) | saber #ff4b4b | Unrestricted lightsaber acrobatics => Merciless Massacre = saber #ff4b4b @ https://swgoh.wiki/wiki/Template:Darth_Vader_Abilities
+starwars:Emperor Palpatine | lightning #9fc4ff | Force lightning = lightning #9fc4ff pose:both
+starwars:Emperor Palpatine|Sith Eternal Palpatine | lightning #9fc4ff | Sith Eternal Lightning = lightning #9fc4ff rain sky
+starwars:Emperor Palpatine|Clone Emperor Palpatine | lightning #9fc4ff | Force lightning = lightning #9fc4ff pose:both
+starwars:Darth Maul | saber #ff4b4b | Double-bladed lightsaber combat => Spin Attack = spin #ff4b4b @ https://vulkk.com/2017/10/06/star-wars-battlefront-ii-heroes-and-villains-and-their-abilities
+starwars:Count Dooku | saber #ff4b4b | Force lightning = lightning #9fc4ff pose:palm
+starwars:General Grievous | saber #6fc4ff | Quad-wielding lightsaber spinning attack => Grievous Wounds = spin #6fc4ff @ https://swgoh.wiki/wiki/Template:General_Grievous_Abilities
+starwars:Asajj Ventress | saber #ff4b4b | Dual curved lightsabers => Jar'Kai = saber #ff4b4b @ https://starwars.fandom.com/wiki/Jar%27Kai/Legends
+starwars:Savage Opress | saber #ff4b4b | Dual-bladed lightsaber combat => Overpower = spin #ff4b4b @ https://swgoh.wiki/wiki/Template:Savage_Opress_Abilities | Brute-force striking and charging => Staggering Blow = smash #ff4b4b @ https://swgoh.wiki/wiki/Template:Savage_Opress_Abilities
+starwars:Grand Inquisitor | saber #ff4b4b | Spinning double-bladed lightsaber combat => Spinning lightsaber = spin #ff4b4b @ https://starwars.com/databank/the-grand-inquisitor-s-lightsaber
+starwars:Reva | saber #ff4b4b | Inquisitor double-bladed spinning… => Reckless Sweep = spin #ff4b4b @ https://forums.galaxy-of-heroes.starwars.ea.com/discussion/comment/2395087
+starwars:Supreme Leader Snoke | grip #b79bff | Force lightning and electrokinesis => Force lightning = lightning #9fc4ff pose:palm @ https://starwars.fandom.com/wiki/Force_lightning
+starwars:Han Solo | gun #ff5a5a
+starwars:Chewbacca | gun #7dff6a
+starwars:Lando Calrissian | gun #ff5a5a
+starwars:Wedge Antilles | gun #ff5a5a
+starwars:Nien Nunb | gun #ff5a5a
+starwars:Admiral Ackbar | gun #ff5a5a
+starwars:Mon Mothma | fists
+starwars:Bail Organa | gun #ff5a5a
+starwars:Jyn Erso | gun #ff5a5a
+starwars:Cassian Andor | gun #ff5a5a
+starwars:K-2SO | brute
+starwars:Chirrut Îmwe | hand
+starwars:Baze Malbus | gun #ff5a5a rain
+starwars:Saw Gerrera | gun #ff5a5a
+starwars:Hera Syndulla | gun #ff5a5a
+starwars:Sabine Wren | gun #ff5a5a | Telekinetic strike => Force push = sonic #9fd0ff pose:palm @ https://www.starwars.com/news/ahsoka-part-8-the-jedi-the-witch-and-the-warlord-highlights
+starwars:Zeb Orrelios | brute
+starwars:Chopper | lightning #9fd0ff | Integrated flamethrowers and buzz saws = flame
+starwars:Poe Dameron | gun #ff5a5a
+starwars:Finn | gun #6fc4ff
+starwars:Rose Tico | gun #ff5a5a
+starwars:Admiral Holdo | gun #ff5a5a
+starwars:Maz Kanata | gun #ff5a5a
+starwars:R2-D2 | lightning #9fd0ff | Electro-shock prod = lightning #9fd0ff
+starwars:C-3PO | fists
+starwars:BB-8 | lightning #ffb347
+starwars:IG-11 | gun #ff5a5a rain
+starwars:Gonk Droid | brute
+starwars:Battle Droid | gun #ff5a5a
+starwars:Droideka | gun #ff5a5a rain
+starwars:Grand Moff Tarkin | gun #ff5a5a
+starwars:Grand Admiral Thrawn | gun #ff5a5a
+starwars:Director Krennic | gun #ff5a5a
+starwars:Moff Gideon | gun #ff5a5a | Darksaber combat = saber #f2f4ff
+starwars:Stormtrooper | gun #ff5a5a
+starwars:Death Trooper | gun #7dff6a
+starwars:Captain Phasma | gun #ff5a5a
+starwars:General Hux | gun #ff5a5a
+starwars:Boba Fett | gun #ff5a5a | Wrist flamethrower = flame pose:aim | Wrist-rocket barrage = missile rain
+starwars:Jango Fett | gun #6fc4ff | Flamethrower barrage = flame pose:aim | Wrist rocket deployment = missile rain
+starwars:The Mandalorian | gun #ff5a5a | Flamethrower gauntlet blasts = flame pose:aim | Whistling birds micro-missile barrages = missile #cfe8ff rain
+starwars:Bo-Katan Kryze | gun #6fc4ff | Darksaber combat = saber #f2f4ff
+starwars:Cad Bane | gun #ff5a5a
+starwars:Fennec Shand | gun #ff5a5a
+starwars:Aurra Sing | gun #ff5a5a
+starwars:Bossk | gun #ff5a5a
+starwars:IG-88 | gun #ff5a5a rain
+starwars:Greedo | gun #ff5a5a
+starwars:Cara Dune | gun #ff5a5a rain
+starwars:Cobb Vanth | gun #ff5a5a
+starwars:Greef Karga | gun #ff5a5a
+starwars:Kuiil | gun #ff5a5a
+starwars:Migs Mayfeld | gun #ff5a5a
+starwars:Captain Rex | gun #6fc4ff
+starwars:Commander Cody | gun #6fc4ff
+starwars:Hunter | gun #6fc4ff
+starwars:Wrecker | brute
+starwars:Tech | gun #6fc4ff
+starwars:Crosshair | gun #6fc4ff
+starwars:Omega | arrow #ff8fd8
+starwars:Qi'ra | hand
+starwars:Tobias Beckett | gun #ff5a5a
+starwars:Dryden Vos | blade #ff4b4b
+starwars:Enfys Nest | blade
+starwars:Jabba the Hutt | brute
+starwars:Rancor | beast | Massive physical crushing => Rancor bite = claw fin:pounce @ https://www.birmingham.ac.uk/news/2025/the-bite-force-is-strong-with-this-one-star-wars-monsters-bite-force-is-not-science-fiction
+starwars:Wampa | beast
+starwars:Wicket | blade
+starwars:Jar Jar Binks | orb #6fb8ff pose:toss
+starwars:Watto | fists
+starwars:Abeloth | whip #8d7bb8 | Telepathic manipulation => Tentacle lash = whip #8d7bb8 @ https://starwars.archivum.wiki/article/duel_at_the_lake_of_apparitions
+starwars:The Father | grip #ffe9a8 | Telekinetic throws = grip #ffe9a8
+starwars:The Son | lightning #ff4b4b | Force lightning = lightning #ff4b4b pose:both
+starwars:The Daughter | grip #dfffe0 | Force manipulation => Telekinetic slam = grip #dfffe0 @ https://starwars.archivum.wiki/article/Daughter
+starwars:Darth Revan | saber #ff4b4b | Force storm = lightning #b79bff rain sky
+starwars:Darth Bane | saber #ff4b4b | Force lightning = lightning #b79bff pose:both
+starwars:Darth Plagueis | lightning #b79bff | Force wave = sonic #b79bff pose:both
+starwars:Darth Nihilus | saber #ff4b4b | Telekinesis = grip #ff6a6a
+starwars:Exar Kun | saber #6fc4ff | Sith sorcery => Force Blast = orb #ff6a4a pose:both @ https://starwars.fandom.com/wiki/Exar_Kun/Legends
+starwars:Starkiller | saber #ff4b4b | Telekinesis = grip #9fd0ff
 // Barrages, in the pools still to be reviewed one by one (2026-12-27)
 nba:Stephen Curry | ball rain
 nba:Klay Thompson | ball rain
@@ -705,10 +822,6 @@ dc:Green Arrow | arrow #7dff6a rain
 dc:Starfire | beam #7dff6a | All-out starbolt energy release = cosmic #7dff6a pose:both rain
 dc:Black Lightning | lightning #6fc4ff | Bioelectric lightning bolts = lightning #6fc4ff rain
 dc:Kilowog | construct | Green Lantern construct barrage = orb #5dff7a rain | Hard-light restraint = construct pose:grip
-starwars:Boba Fett | gun #ff5a5a | Wrist flamethrower = flame pose:aim | Wrist-rocket barrage = missile rain
-starwars:Jango Fett | gun #6fc4ff | Flamethrower barrage = flame pose:aim | Wrist rocket deployment = missile rain
-starwars:The Mandalorian | gun #ff5a5a | Flamethrower gauntlet blasts = flame pose:aim | Whistling birds micro-missile barrages = missile #cfe8ff rain
-starwars:Darth Revan | saber #ff4b4b | Force storm = lightning #b79bff rain sky
 lotr:Legolas | arrow rain
 lotr:Faramir | arrow rain
 lotr:Bard the Bowman | arrow
@@ -740,18 +853,6 @@ invincible:Mauler Twins | brute | Twin energy-weapon volley = beam #7dff9a pose:
 muppets:Abby Cadabby | spell
 muppets:The Amazing Mumford | spell
 muppets:Cantus | notes | Spellcasting = notes
-starwars:Yoda | saber #5dff7a | Force mastery = grip #9fd0ff
-starwars:Luke Skywalker|Grand Master Luke Skywalker | saber #5dff7a | Grand Master Force Command = grip #9fd0ff
-starwars:Ahsoka Tano|Ahsoka the White | saber #ffffff | Advanced Force barrier = orb #ffffff pose:palm
-starwars:Rey | saber #6fd0ff | Force healing = beam #9fd0ff
-starwars:Rey|Rey with Dyad Empowerment | saber #6fd0ff | Force Dyad Resonance = lightning #9fd0ff pose:both
-starwars:The Daughter | grip #dfffe0 | Force manipulation = grip #dfffe0
-starwars:Grogu | grip #9fd0ff | Force healing = beam #9fd0ff
-starwars:Darth Plagueis | lightning #b79bff | Force wave = sonic #b79bff pose:both
-starwars:Emperor Palpatine|Clone Emperor Palpatine | lightning #9fc4ff
-starwars:Exar Kun | saber #6fd0ff | Sith sorcery = shadow #b06cff
-starwars:Abeloth | mind
-starwars:Cal Kestis | saber #6fd0ff | Time-dilation slow = grip #9fd0ff
 dc:Wonder Woman|Witching Hour Wonder Woman | spell #c58bff
 dc:Zatanna | spell
 dc:Doctor Fate | spell #ffd25a
