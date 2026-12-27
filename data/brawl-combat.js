@@ -52,6 +52,12 @@
     const tags=c&&index&&index[c.pool]&&index[c.pool][c.variantBase||c.n];
     return Array.isArray(tags)&&tags.includes(tag);
   };
+  // Fight rule 15 (owner request 2026-12-27): a steady trickle every round, on top of any larger heal. A healer (the
+  // reviewed 'heals-others' tag or a healing move, or a healing Reinforcement) gives every wounded teammate a little
+  // health back; a character who regenerates mid-fight (data/regeneration.js) gets some of its own back. Shares of full health.
+  const STEADY=Object.freeze({firstRound:2,heal:.03,regen:.02,cap:.08});
+  const regenApi=()=>(root&&root.DA_REGENERATION)||(typeof module!=='undefined'&&module.exports?(()=>{try{return require('./regeneration.js');}catch(e){return null;}})():null);
+  const abilityTagsFor=c=>(typeof characterAbilityTags==='function'?characterAbilityTags(c):null)||[];
   const MEDIC_FIRST_ROUND=4,MEDIC_EVERY=4,MEDIC_SHARE=.08;
   // Fight rule 8 (extended 2026-11-30): what a Reinforcement does for the side, from reviewed evidence only.
   // One kind per Reinforcement, in this order: healing (the 'heals-others' tag, or field medicine in the
@@ -1771,6 +1777,8 @@
     // damage. Speed remains useful in initiative, accuracy and evasion.
     const credibility=offensiveCredibility(c);
     const attackFit=toon?Math.min(fit,99*credibility):fit;
+    const abilityTags=rulesOn?abilityTagsFor(c):[];
+    const effect=rulesOn?moveEffect(c,ability):null,secondaryMove=rulesOn?moveEffect(c,ability,SECONDARY_MOVES):null;
     const strike=toon?9+.31*power+.32*attackFit+.10*dSpd*credibility:attack;
     const offenseScale=toon?.dimensions?(.65+.35*credibility):1;
     return {
@@ -1779,7 +1787,8 @@
       guard:unionOf(ability?.guard,research?.guard),weakTo:unionOf(ability?.weakTo,research?.weakTo),proficiency,powerStrike,
       prophecy:rulesOn?fateApi()?.prophecyOf(c)||null:null,protection:rulesOn?fateApi()?.protectionOf(c)||null:null,
       women:rulesOn&&typeof campaignTraitAllowed==='function'&&!!campaignTraitAllowed(c,'women'),archetype:c.archetype||'',
-      speedClass:rulesOn&&!toon&&!muppet?speedClassFor(c):0,divine:isDivine(c),combatant:intrinsic?.combatant===false?false:true,ability,secondaryMove:rulesOn?moveEffect(c,ability,SECONDARY_MOVES):null,effect:rulesOn?moveEffect(c,ability):null,tactics:tacticsFor(c),physicalTier,guardTier,strikeTier,dodge,durability,ordinaryBody,wardHp,apexRank,apexHp,armorHp,armorPhysicalGuard,intrinsicRank,intrinsicHp,combatMultiplier,
+      speedClass:rulesOn&&!toon&&!muppet?speedClassFor(c):0,divine:isDivine(c),combatant:intrinsic?.combatant===false?false:true,ability,secondaryMove,effect,
+      mends:rulesOn&&(abilityTags.includes('heals-others')||effect==='heal'||secondaryMove?.effect==='heal'),regenerates:rulesOn&&!!regenApi()?.has(c),mended:0,regenerated:0,tactics:tacticsFor(c),physicalTier,guardTier,strikeTier,dodge,durability,ordinaryBody,wardHp,apexRank,apexHp,armorHp,armorPhysicalGuard,intrinsicRank,intrinsicHp,combatMultiplier,
       attack:strike*offenseScale*combatMultiplier,armor,fit,maxHp,hp:maxHp,credibility,attackFit,
       accuracy:acc,focus:a('iq'),speed:a('spd'),strikeSpeed:dSpd,reflex:a('ref'),agility:a('agi'),
       will:.5*a('iq')+.5*a('clu'),machine:rulesOn&&isMachine(c),researchId:rulesOn?researchIdFor(c):'',
@@ -1964,6 +1973,32 @@
             .sort((a,b)=>b.attack-a.attack||byIdentity(a,b))[0];
           if(foe){foe.heldRound=round;sup.held++;sup.uses++;log({round,type:'held',side,fighter:foe.id,by:sup.name});}
         }
+      }
+      // Rule 15: healers and regeneration, a little every round. No dice are used.
+      if(round>=STEADY.firstRound)for(let side=0;side<2;side++){
+        const standing=fighters[side].filter(f=>f.hp>0).sort(byIdentity);
+        const healers=standing.filter(f=>f.mends);
+        const bench=supportActive[side]?medics[side]:null;
+        const healed=[],by=new Set();
+        for(const f of standing){
+          if(f.hp>=f.maxHp||options.army?.isTroops(f))continue;
+          const tending=healers.filter(x=>x!==f);
+          const own=f.regenerates?STEADY.regen:0,given=STEADY.heal*(tending.length+(bench?1:0));
+          if(!own&&!given)continue;
+          const amount=Math.min(f.maxHp-f.hp,Math.max(1,Math.round(f.maxHp*Math.min(STEADY.cap,own+given))));
+          f.hp+=amount;f.healed=(f.healed||0)+amount;
+          const self=Math.round(amount*own/(own+given)),shared=amount-self;
+          f.regenerated+=self;
+          // The teammates' part is credited in whole points, the remainder to the first healer.
+          const helpers=bench?[...tending,bench]:tending;
+          helpers.forEach((x,i)=>{
+            const part=Math.floor(shared/helpers.length)+(i===0?shared%helpers.length:0);
+            if(x===bench)bench.healed+=part;else x.mended+=part;
+            by.add(x.name);
+          });
+          healed.push({fighter:f.id,amount,hp:f.hp});
+        }
+        if(healed.length)log({round,type:'trickle',side,by:[...by],healed});
       }
       const alive=fighters.flatMap(team=>team.filter(f=>f.hp>0).sort(byIdentity));
       for(const f of alive){
@@ -2350,7 +2385,7 @@
           shieldKind:f.shield?.kind||'',shieldMax:f.shield?.pool||0,shieldAbsorbed:f.shieldAbsorbed,shieldSource:f.shield?.source||'',
           // Version 2 fight-rule fields are reported only while the rules are on, so a switched-off
           // report is byte-identical to Version 1's.
-          ...(f.rulesOn?{...(f.rageful?{rage:f.rage}:{}),rebound:f.rebound||0,broken:f.broken||'',prophecy:f.prophecy?.name||'',protection:f.protection?.name||'',healed:f.healed||0,durability:f.durability?.grade||'',durabilityBasis:f.durability?.feat||'',guardTier:f.guardTier,dodge:f.dodge,finishers:f.finishers,aim:f.aim,strengthOverflow:f.overflow,parry:f.parry,wornArmor:f.wornArmor,form:Math.round((f.form||1)*1000)/1000,formSpread:Math.round((f.formSpread||0)*1000)/1000}:{}),
+          ...(f.rulesOn?{...(f.rageful?{rage:f.rage}:{}),rebound:f.rebound||0,broken:f.broken||'',prophecy:f.prophecy?.name||'',protection:f.protection?.name||'',healed:f.healed||0,mended:f.mended,regenerated:f.regenerated,durability:f.durability?.grade||'',durabilityBasis:f.durability?.feat||'',guardTier:f.guardTier,dodge:f.dodge,finishers:f.finishers,aim:f.aim,strengthOverflow:f.overflow,parry:f.parry,wornArmor:f.wornArmor,form:Math.round((f.form||1)*1000)/1000,formSpread:Math.round((f.formSpread||0)*1000)/1000}:{}),
           proficiency:f.proficiency?.level||'',proficiencyTechnique:f.proficiency?.technique||'',powerStrike:f.powerStrike||0,weakTo:f.weakTo.slice(),guard:f.guard.slice(),
           apexRank:f.apexRank,apexHp:f.apexHp,intrinsicRank:f.intrinsicRank,intrinsicHp:f.intrinsicHp,combatMultiplier:f.combatMultiplier,offenseCredibility:f.credibility,attackFit:f.attackFit,teamSupport:support[side],skillDomain:f.skillDomain,
           powerDomain:f.ability?.domain||'',powerSource:f.ability?.source||'',
@@ -2386,7 +2421,7 @@
   const supportKindOf=c=>fightRulesOn()?supportOf(c):null;
   // signatureOf (read-only) lets the setup's power tier filter classify characters by the attack this engine uses.
   const signatureOf=c=>abilityFor(c);
-  const api={moveEffect,resolveBrawlCombat,supportKindOf,signatureOf,apexRankOf,offensiveCredibility,speedDpsFit,formationTarget,rangeBlocked,formationOverrides,highOrderPower,powerInteraction,intrinsicPowerOf};
+  const api={STEADY,moveEffect,resolveBrawlCombat,supportKindOf,signatureOf,apexRankOf,offensiveCredibility,speedDpsFit,formationTarget,rangeBlocked,formationOverrides,highOrderPower,powerInteraction,intrinsicPowerOf};
   if(root)root.DA_BRAWL_COMBAT=api;
   if(typeof module!=='undefined'&&module.exports)module.exports=api;
 })(typeof window!=='undefined'?window:typeof globalThis!=='undefined'?globalThis:null);

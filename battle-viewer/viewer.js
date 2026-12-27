@@ -184,7 +184,7 @@
     const get = (side, id) => byKey.get(side + '|' + id) || null;
 
     const seenFx = new Set(), fxKey = e => e.side + '|' + e.fighter + '|' + e.item + '|' + (e.say || e.twist || e.effect);
-    const paced = replay.events.filter(e => e.type !== 'item' || e.effect === 'equip' || e.effect === 'army').length;
+    const paced = replay.events.filter(e => e.type !== 'trickle' && (e.type !== 'item' || e.effect === 'equip' || e.effect === 'army')).length;
     const n = paced || 1, step = clamp(45 / n, .14, .5);
     const events = [], rounds = [];
     let t = INTRO, lastRound = 0;
@@ -215,6 +215,8 @@
         e.first = !seenFx.has(fxKey(e)); seenFx.add(fxKey(e));
         if (e.effect === 'army') w = 2.2; else if (e.effect !== 'equip') w = e.first ? (e.say ? .9 : .5) : .1;
       }
+      // Steady healing and regeneration: a quick, quiet beat at the start of each round.
+      if (e.type === 'trickle') { e.d = .6; e.ti = e.t + .3; w = .3; e.first = !seenFx.has('trickle' + e.side); seenFx.add('trickle' + e.side); }
       if (strike) {
         e.A = get(e.side, e.attacker); e.T = get(e.friendlyFire ? e.side : 1 - e.side, e.target);
         if (e.A && e.T) {
@@ -247,6 +249,10 @@
           e.A.attacks.push(e); e.T.hitsTaken.push(e);
           if (e.type !== 'miss') { e.T.hp.push([e.ti, e.hp]); if (e.ko) { e.T.koT = e.ti; w += 1.8; } }
         }
+      } else if (e.type === 'trickle') {
+        e.mends = (e.healed || []).map(h => ({ X: get(e.side, h.fighter), amount: h.amount, hp: h.hp })).filter(h => h.X);
+        for (const h of e.mends) h.X.hp.push([e.ti, h.hp]);
+        busy = Math.max(busy, e.ti);
       } else if (e.type === 'held') {
         e.X = get(1 - e.side, e.fighter);
       } else {
@@ -593,6 +599,8 @@
       case 'miss': return a + ' misses ' + b;
       case 'rebound': return b + ' is hurt by ' + a + '’s ' + (e.by || 'protection') + ' (' + e.amount + ')';
       case 'heal': return e.by + ' heals ' + x + ' for ' + e.amount;
+      // Said once per side: after that the green numbers speak for themselves.
+      case 'trickle': return !e.first || !e.mends.length ? '' : e.by && e.by.length ? e.by.join(' and ') + (e.by.length > 1 ? ' keep' : ' keeps') + ' healing the team, a little every round' : e.mends.map(h => h.X.name).join(' and ') + (e.mends.length > 1 ? ' regenerate' : ' regenerates') + ' a little every round';
       case 'shield': return e.by + ' shields ' + x;
       case 'confusion': return e.by + (e.success ? ' confuses ' : ' fails to confuse ') + e.victim;
       case 'control': return e.by + (e.success ? ' takes control of ' : ' fails to control ') + e.victim;
@@ -1251,6 +1259,12 @@
   }
   function drawEventFx(c, tl, e, t, images) {
     if (e.type === 'item') return drawItemFx(c, tl, e, t, images);
+    if (e.type === 'trickle') {
+      const v = (t - e.t) / 1.1; if (v < 0 || v > 1) return;
+      c.save(); c.globalAlpha = 1 - v;
+      for (const h of e.mends) if (t < h.X.koT) { const p = fighterPos(tl, h.X, t); text(c, '+' + h.amount, p.x + h.X.r * .8, p.y - h.X.r - 10 - v * 22, 15, '#58f08a', { weight: 800 }); }
+      c.restore(); return;
+    }
     const v = t - e.t; if (!e.X || v < 0 || v > 1.6 || ENTRY.has(e.type)) return;
     const p = fighterPos(tl, e.X, t), s = v / 1.6, r = e.X.r;
     const look = { heal: ['#58f08a', '+' + e.amount], shield: ['#6fc3ff', 'SHIELD'], held: ['#c58bff', 'HELD'], rage: ['#5dff3c', ['', 'ANGRY!', 'FURIOUS!', 'BLIND RAGE!'][e.stage]], extract: ['#ffd766', 'PULLED OUT'], break: ['#ff9a3c', 'COUNTER'], wear: ['#aaa', ''], range: ['#aaa', ''] }[e.type];
