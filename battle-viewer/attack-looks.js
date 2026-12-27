@@ -1581,35 +1581,377 @@ actionmovies:Pennywise | beast | Deadlights = mind #ffb04a pose:gaze | Fear bite
 actionmovies:Frankenstein's Monster | brute | Crushing grip = smash fin:slam | Hurl = smash fin:uppercut
 actionmovies:RoboCop | gun | Auto-9 burst = gun rain | Data spike = blade
 actionmovies:Neytiri | arrow | Na'vi longbow = arrow | Ikran dive = swoop
-// Barrages, in the pools still to be reviewed one by one (2026-12-27)
+// Muppets (every identity, 2026-12-27)
+muppets:Kermit the Frog | hand
+muppets:Miss Piggy | combo | Karate chop = smash #ff8fd8 fin:cutDown
+muppets:Fozzie Bear | throw #fff3d0
+muppets:Gonzo | blitz #b08aff
+muppets:Animal | combo
+muppets:Swedish Chef | throw #dfe7ff rain
+muppets:Rowlf the Dog | notes
+muppets:Beaker | hand
+muppets:Dr. Bunsen Honeydew | throw #7aff9a | Experimental inventions = missile
+muppets:Statler | sonic pose:roar
+muppets:Waldorf | sonic pose:roar
+muppets:Sam Eagle | swoop
+muppets:Pepe the King Prawn | combo
+muppets:Scooter | hand
+muppets:Rizzo the Rat | hand
+muppets:Robin the Frog | hand
+muppets:Camilla the Chicken | swoop
+muppets:Dr. Teeth | notes
+muppets:Floyd Pepper | notes
+muppets:Janice | notes
+muppets:Zoot | notes
+muppets:Lips | notes
+muppets:Lew Zealand | throw #8ad0ff
+muppets:Crazy Harry | missile | Detonation charges = missile rain
+muppets:Sweetums | brute
+muppets:Uncle Deadly | hand
+muppets:Link Hogthrob | hand
+muppets:Dr. Julius Strangepork | beam #7aff9a pose:aim | Dissolvatron ray = beam #7aff9a pose:aim
+muppets:Marvin Suggs | notes
+muppets:Mahna Mahna | notes
+muppets:Bobo the Bear | brute
+muppets:Clifford | notes
+muppets:Walter | hand
+muppets:Constantine | combo
+muppets:Johnny Fiama | fists
+muppets:Sal Minella | combo
+muppets:Spa'am | blade
+muppets:Bean Bunny | hand
+muppets:Beauregard | hand
+muppets:Thog | brute
+muppets:Big Mean Carl | beast
+muppets:Doglion | brute
+muppets:Seymour | hand
+muppets:The Newsman | hand
+muppets:Pops | hand
+muppets:Hilda | hand
+muppets:Annie Sue | hand
+muppets:Big Bird | swoop
+muppets:Mr. Snuffleupagus | stomp
+muppets:Cookie Monster | beast
+muppets:Elmo | hand
+muppets:Oscar the Grouch | throw #a5b86a
+muppets:Grover | swoop
+muppets:The Count | lightning | Lightning summon = lightning pose:call
+muppets:Bert | hand
+muppets:Ernie | throw #ffe04a
+muppets:Abby Cadabby | spell #ff8fd8 | Spellcasting via fairy wand = spell #ff8fd8
+muppets:Zoe | hand
+muppets:Rosita | hand
+muppets:Telly Monster | hand
+muppets:Herry Monster | brute
+muppets:Prairie Dawn | hand
+muppets:Baby Bear | hand
+muppets:Curly Bear | hand
+muppets:Two-Headed Monster | beast
+muppets:Guy Smiley | hand
+muppets:Mr. Johnson | hand
+muppets:Slimey the Worm | beast
+muppets:Honkers | sonic pose:palm
+muppets:Murray Monster | hand
+muppets:Frazzle | sonic #ff8a2a pose:roar
+muppets:Gladys the Cow | hand
+muppets:Sherlock Hemlock | hand
+muppets:Roosevelt Franklin | hand
+muppets:Barkley | beast
+muppets:Hoots the Owl | notes
+muppets:Little Bird | swoop
+muppets:Bernice | swoop
+muppets:Forgetful Jones | hand
+muppets:Ji-Young | hand
+muppets:Lefty the Salesman | hand
+muppets:The Amazing Mumford | spell #b08aff | Wand casting => A la peanut butter sandwiches! = spell #ffb04a @ https://muppet.fandom.com/wiki/The_Amazing_Mumford
+muppets:Grundgetta | hand
+muppets:Bruno the Trashman | hand
+muppets:Gobo Fraggle | hand
+muppets:Wembley Fraggle | hand
+muppets:Boober Fraggle | hand
+muppets:Mokey Fraggle | hand
+muppets:Red Fraggle | hand
+muppets:Uncle Traveling Matt | hand
+muppets:Sprocket | beast
+muppets:Doc | hand
+muppets:Junior Gorg | brute
+muppets:Pa Gorg | brute
+muppets:Ma Gorg | brute
+muppets:Cotterpin Doozer | hand
+muppets:Marjory the Trash Heap | grip #a5b86a | Spellcasting = grip #a5b86a
+muppets:Philo and Gunge | beast
+muppets:Cantus | notes | Spellcasting => Magic pipe = notes #7ad8ff @ https://muppet.fandom.com/wiki/Cantus_the_Minstrel
+muppets:Emmet Otter | hand
+muppets:Ma Otter | hand
+// Power Rangers (every identity, 2026-12-27): the weapon decides, in the Ranger's color
+rangers:Red Ranger | combo
+rangers:Red Ranger|Rocky DeSantos · Mighty Morphin · Red Power Ranger | blade #ff5a4a | Power Sword = blade #ff5a4a
+rangers:Red Ranger|Rocky DeSantos · Mighty Morphin · Red Ninja Ranger | combo | Ninja Ranger technique = combo #ff5a4a fin:spinkick
+rangers:Red Ranger|Aurico · Alien Rangers · Red Aquitar Ranger | blade #ff5a4a | Sword = blade #ff5a4a
+rangers:Red Ranger|Tommy Oliver · Zeo · Zeo Ranger V - Red | blade #ff5a4a | Sword = blade #ff5a4a
+rangers:Red Ranger|Theodore J. Jarvis Johnson · Turbo · Red Turbo Ranger | blade #ff5a4a | Lightning Sword = blade #ff5a4a
+rangers:Red Ranger|Tommy Oliver · Turbo · Red Turbo Ranger | blade #ff5a4a | Lightning Sword = blade #ff5a4a
+rangers:Red Ranger|Andros · In Space · Red Space Ranger | blade #ff5a4a | Spiral Saber = blade #ff5a4a
+rangers:Red Ranger|Leo Corbett · Lost Galaxy · Red Galaxy Ranger | blade #ff5a4a | Transdagger = blade #ff5a4a
+rangers:Red Ranger|Carter Grayson · Lightspeed Rescue · Red Lightspeed Rescue Ranger | combo | Rescue Drill = smash #ff5a4a fin:jab
+rangers:Red Ranger|Cole Evans · Wild Force · Red Lion Wild Force Ranger | claw | Red Lion Fang = fire pose:aim
+rangers:Red Ranger|Shane Clarke · Ninja Storm · Red Wind Ranger | gun #ff5a4a | Hawk Blaster = gun #ff5a4a
+rangers:Red Ranger|Conner McKnight · Dino Thunder · Red Dino Ranger | combo | Dino Gem acceleration = blitz #ff5a4a
+rangers:Red Ranger|Jack Landors · S.P.D. · Red S.P.D. Ranger | combo | Phasing = blitz #ff5a4a
+rangers:Red Ranger|Nick Russell (Bowen) · Mystic Force · Red Mystic Ranger | blade #ff5a4a | Magi Staff - Sword Mode = blade #ff5a4a
+rangers:Red Ranger|Nick Russell (Bowen) · Mystic Force · Red Mystic Legend Warrior | blade #ff5a4a | Mystic Lion Staff = blade #ff5a4a
+rangers:Red Ranger|Nick Russell (Bowen) · Mystic Force · Red Dragon Fire Ranger | blade | Fire Heart aerial assault = fire rain sky
+rangers:Red Ranger|Casey Rhodes · Jungle Fury · Red Tiger Ranger | combo | Jungle Chucks = smash #ff5a4a fin:cutDown
+rangers:Red Ranger|Casey Rhodes · Jungle Fury · Jungle Master Red Ranger | combo | Jungle Chucks = smash #ff5a4a fin:cutDown
+rangers:Red Ranger|Scott Truman · RPM · Ranger Red | gun #ff5a4a | Nitro Blaster = gun #ff5a4a
+rangers:Red Ranger|Jayden Shiba · Samurai · Red Samurai Ranger | blade | Fire Smasher = fire pose:aim
+rangers:Red Ranger|Lauren Shiba · Samurai · Red Samurai Ranger | blade | Fire Symbol Power = fire pose:aim
+rangers:Red Ranger|Troy Burrows · Megaforce · Megaforce Red Ranger | blade #ff5a4a | Dragon Sword = blade #ff5a4a
+rangers:Red Ranger|Troy Burrows · Super Megaforce · Super Megaforce Red Ranger | gun #ff5a4a | Super Mega Blaster = gun #ff5a4a
+rangers:Red Ranger|Tyler Navarro · Dino Charge · Dino Charge Red Ranger | combo | T-Rex Smasher = smash #ff5a4a fin:cutDown
+rangers:Red Ranger|Brody Romero · Ninja Steel · Red Ninja Steel Ranger | blade #ff5a4a | Ninja Star Blade = blade #ff5a4a
+rangers:Red Ranger|Zayto · Dino Fury · Dino Fury Red Ranger | blade #ff5a4a | Chromafury Saber = blade #ff5a4a
+rangers:Red Ranger|Amelia Jones · Cosmic Fury · Cosmic Fury Red Ranger | combo | Ankylo Hammer = smash #ff5a4a fin:cutDown
+rangers:Red Ranger|Wes Collins · Time Force · Red Ranger | blade #ff5a4a | Chrono Sabers = blade #ff5a4a
+rangers:Red Ranger|Eric Myers · Quantum Ranger · Red Ranger | gun #ff5a4a | Quantum Defender = gun #ff5a4a
+rangers:Red Ranger|Devon Daniels · Beast Morphers · Red Ranger | combo | Cheetah speed = blitz #ff5a4a
+rangers:Red Ranger|Andros · In Space Battlizer · Red Ranger | combo | Battlizer strike = smash #ff5a4a fin:cross
+rangers:Red Ranger|Charlie · S.P.D. A-Squad · Red Ranger | gun #ff5a4a | SPD Enforcer = gun #ff5a4a
+rangers:Red Ranger|Hunter Bradley · Ninja Storm Crimson · Red Ranger | gun #ff5a4a | Crimson Blaster = gun #ff5a4a
+rangers:Red Ranger|Mack Hartford · Operation Overdrive · Red Ranger | blade #ff5a4a | Drive Lance = blade #ff5a4a
+rangers:Red Ranger|Sky Tate · S.P.D. Red · Red Ranger | hand | Force field = orb #ff5a4a pose:palm
+rangers:Blue Ranger | combo
+rangers:Blue Ranger|Billy Cranston · Mighty Morphin · Blue Ninja Ranger | combo | Ninja Ranger technique = combo #5a9aff fin:spinkick
+rangers:Blue Ranger|Cestro · Alien Rangers · Blue Aquitar Ranger | blade #5a9aff | Sword = blade #5a9aff
+rangers:Blue Ranger|Rocky DeSantos · Zeo · Zeo Ranger III - Blue | blade #5a9aff | Axes = blade #5a9aff
+rangers:Blue Ranger|Justin Stewart · Turbo · Blue Turbo Ranger | gun #5a9aff | Hand Blasters = gun #5a9aff
+rangers:Blue Ranger|Theodore J. Jarvis Johnson · In Space · Blue Space Ranger | blade #5a9aff | Astro Axe = blade #5a9aff
+rangers:Blue Ranger|Kai Chen · Lost Galaxy · Blue Galaxy Ranger | blade #5a9aff | Transdagger = blade #5a9aff
+rangers:Blue Ranger|Chad Lee · Lightspeed Rescue · Blue Lightspeed Rescue Ranger | beam #5a9aff pose:aim | Rescue Laser = beam #5a9aff pose:aim
+rangers:Blue Ranger|Lucas Kendall · Time Force · Blue Time Force Ranger | combo | V2 = smash #5a9aff fin:cross
+rangers:Blue Ranger|Max Cooper · Wild Force · Blue Shark Wild Force Ranger | combo | Blue Shark Fighting Fins = smash #5a9aff fin:cross
+rangers:Blue Ranger|Tori Hanson · Ninja Storm · Blue Wind Ranger | combo | Water manipulation => Bursts of water = water pose:both @ https://powerrangers.fandom.com/wiki/Tori_Hanson
+rangers:Blue Ranger|Ethan James · Dino Thunder · Blue Dino Ranger | combo | Dino Gem armor = smash #5a9aff fin:cross
+rangers:Blue Ranger|Schuyler "Sky" Tate · S.P.D. · Blue S.P.D. Ranger | combo | Deltamax Striker = smash #5a9aff fin:cutDown
+rangers:Blue Ranger|Madison Rocca · Mystic Force · Blue Mystic Ranger | hand | Magi Staff - Wand Mode = spell #5a9aff
+rangers:Blue Ranger|Madison Rocca · Mystic Force · Blue Mystic Legend Warrior | hand | Magi Staff - Wand Mode = spell #5a9aff
+rangers:Blue Ranger|Dax Lo · Operation Overdrive · Blue Overdrive Ranger | combo | Drive Vortex = wind pose:aim
+rangers:Blue Ranger|Theo Martin · Jungle Fury · Blue Jaguar Ranger | combo | Jungle Tonfa = smash #5a9aff fin:cutDown
+rangers:Blue Ranger|Theo Martin · Jungle Fury · Jungle Master Blue Ranger | combo | Jungle Tonfa = smash #5a9aff fin:cutDown
+rangers:Blue Ranger|Flynn McAllistar · RPM · Ranger Blue | gun #5a9aff | Nitro Blaster = gun #5a9aff
+rangers:Blue Ranger|Kevin · Samurai · Blue Samurai Ranger | arrow #5a9aff | Hydro Bow = arrow #5a9aff
+rangers:Blue Ranger|Noah Carver · Megaforce · Megaforce Blue Ranger | arrow #5a9aff | Shark Bowgun = arrow #5a9aff
+rangers:Blue Ranger|Noah Carver · Super Megaforce · Super Megaforce Blue Ranger | gun #5a9aff | Super Mega Blaster = gun #5a9aff
+rangers:Blue Ranger|Koda · Dino Charge · Dino Charge Blue Ranger | combo | Stego Shield = smash #5a9aff fin:cutDown
+rangers:Blue Ranger|Preston Tien · Ninja Steel · Blue Ninja Steel Ranger | blade #5a9aff | Ninja Star Blade = blade #5a9aff
+rangers:Blue Ranger|Ravi Shaw · Beast Morphers · Blue Beast Morpher Ranger | combo | Gorilla strength = smash #5a9aff fin:cross
+rangers:Blue Ranger|Ollie Akana · Dino Fury · Dino Fury Blue Ranger | blade #5a9aff | Chromafury Saber = blade #5a9aff
+rangers:Blue Ranger|Ollie Akana · Cosmic Fury · Cosmic Fury Blue Ranger | beam #5a9aff pose:aim | Tricera Blaster (Formerly: Dark Chromafury Saber) = beam #5a9aff pose:aim
+rangers:Blue Ranger|Blake Bradley · Ninja Storm Navy · Blue Ranger | combo | Navy Antler = lightning pose:aim
+rangers:Blue Ranger|Bridge Carson · S.P.D. Blue · Blue Ranger | combo | Aura reading = mind #5a9aff
+rangers:Black Ranger | combo
+rangers:Black Ranger|Adam Park · Mighty Morphin · Black Power Ranger | blade #9a9ab0 | Power Axe = blade #9a9ab0
+rangers:Black Ranger|Adam Park · Mighty Morphin · Black Ninja Ranger | combo | Ninja Ranger technique = combo #9a9ab0 fin:spinkick
+rangers:Black Ranger|Corcus · Alien Rangers · Black Aquitar Ranger | blade #9a9ab0 | Sword = blade #9a9ab0
+rangers:Black Ranger|Carlos Vallerte · In Space · Black Space Ranger | blade #9a9ab0 | Lunar Lance = blade #9a9ab0
+rangers:Black Ranger|Danny Delgado · Wild Force · Black Bison Wild Force Ranger | blade #9a9ab0 | Black Bison Axe = blade #9a9ab0
+rangers:Black Ranger|Tommy Oliver · Dino Thunder · Black Dino Ranger | combo | Dino Gem invisibility = blitz #9a9ab0
+rangers:Black Ranger|Will Aton · Operation Overdrive · Black Overdrive Ranger | combo | Drive Slammer = smash #9a9ab0 fin:cutDown
+rangers:Black Ranger|Dillon · RPM · Ranger Black | gun #9a9ab0 | Nitro Blaster = gun #9a9ab0
+rangers:Black Ranger|Jake Holling · Megaforce · Megaforce Black Ranger | blade #9a9ab0 | Snake Ax = blade #9a9ab0
+rangers:Black Ranger|Chase Randall · Dino Charge · Dino Charge Black Ranger | blade #9a9ab0 | Para Chopper = blade #9a9ab0
+rangers:Black Ranger|Javi Garcia · Dino Fury · Dino Fury Black Ranger | blade #9a9ab0 | Chromafury Saber = blade #9a9ab0
+rangers:Black Ranger|Javi Garcia · Cosmic Fury · Cosmic Fury Black Ranger | blade #9a9ab0 | Stego Spike Axe = blade #9a9ab0
+rangers:Yellow Ranger | combo
+rangers:Yellow Ranger|Aisha Campbell · Mighty Morphin · Yellow Power Ranger | blade #ffe04a | Power Daggers = blade #ffe04a
+rangers:Yellow Ranger|Aisha Campbell · Mighty Morphin · Yellow Ninja Ranger | combo | Ninja Ranger technique = combo #ffe04a fin:spinkick
+rangers:Yellow Ranger|Tideus · Alien Rangers · Yellow Aquitar Ranger | blade #ffe04a | Sword = blade #ffe04a
+rangers:Yellow Ranger|Tanya Sloan · Zeo · Zeo Ranger II - Yellow | combo | Double-Clubs = smash #ffe04a fin:cutDown
+rangers:Yellow Ranger|Ashley Hammond · Turbo · Yellow Turbo Ranger | combo | Star Charges = throw #ffe04a
+rangers:Yellow Ranger|Tanya Sloan · Turbo · Yellow Turbo Ranger | combo | Star Charges = throw #ffe04a
+rangers:Yellow Ranger|Ashley Hammond · In Space · Yellow Space Ranger | combo | Star Slinger = beam #ffe04a pose:aim
+rangers:Yellow Ranger|Maya · Lost Galaxy · Yellow Galaxy Ranger | blade #ffe04a | Transdagger = blade #ffe04a
+rangers:Yellow Ranger|Kelsey Winslow · Lightspeed Rescue · Yellow Lightspeed Rescue Ranger | claw #ffe04a | Rescue Claw = claw #ffe04a
+rangers:Yellow Ranger|Katie Walker · Time Force · Yellow Time Force Ranger | combo | Enhanced strength = smash #ffe04a fin:cross
+rangers:Yellow Ranger|Taylor Earheart · Wild Force · Yellow Eagle Wild Force Ranger | blade #ffe04a | Golden Eagle Sword = blade #ffe04a
+rangers:Yellow Ranger|Waldo "Dustin" Brooks · Ninja Storm · Yellow Power Ranger | combo | Lion Hammer = smash #ffe04a fin:cutDown
+rangers:Yellow Ranger|Kira Ford · Dino Thunder · Yellow Dino Ranger | combo | Ptera scream = sonic #ffe04a pose:roar
+rangers:Yellow Ranger|Elizabeth "Z" Delgado · S.P.D. · Yellow S.P.D. Ranger | combo | Deltamax Striker = smash #ffe04a fin:cutDown
+rangers:Yellow Ranger|Lily Chilman · Jungle Fury · Yellow Cheetah Ranger | combo | Jungle Bo = smash #ffe04a fin:cutDown
+rangers:Yellow Ranger|Lily Chilman · Jungle Fury · Jungle Master Yellow Ranger | combo | Jungle Bo = smash #ffe04a fin:cutDown
+rangers:Yellow Ranger|Summer Landsdown · RPM · Ranger Yellow | gun #ffe04a | Nitro Blaster = gun #ffe04a
+rangers:Yellow Ranger|Emily · Samurai · Yellow Samurai Ranger | blade | Earth Slicer = throw #ffe04a
+rangers:Yellow Ranger|Gia Moran · Megaforce · Megaforce Yellow Ranger | claw #ffe04a | Tiger Claw = claw #ffe04a
+rangers:Yellow Ranger|Gia Moran · Super Megaforce · Super Megaforce Yellow Ranger | gun #ffe04a | Super Mega Blaster = gun #ffe04a
+rangers:Yellow Ranger|Calvin Maxwell · Ninja Steel · Yellow Ninja Steel Ranger | blade #ffe04a | Ninja Star Blade = blade #ffe04a
+rangers:Yellow Ranger|Zoey Reeves · Beast Morphers · Yellow Beast Morpher Ranger | combo | Jackrabbit leap = smash #ffe04a fin:axekick
+rangers:Yellow Ranger|Ronny Robinson · Operation Overdrive · Yellow Ranger | claw #ffe04a | Drive Claws = claw #ffe04a
+rangers:Yellow Ranger|Chip Thorn · Mystic Force · Yellow Ranger | arrow #ffe04a | Magi Staff crossbow = arrow #ffe04a
+rangers:Pink Ranger | combo
+rangers:Pink Ranger|Katherine Hillard · Mighty Morphin · Pink Power Ranger | arrow #ff8fd8 | Power Bow = arrow #ff8fd8
+rangers:Pink Ranger|Katherine Hillard · Mighty Morphin · Pink Ninja Ranger | combo | Ninja Ranger technique = combo #ff8fd8 fin:spinkick
+rangers:Pink Ranger|Kimberly Hart · Mighty Morphin · Pink Ninja Ranger | combo | Ninja Ranger technique = combo #ff8fd8 fin:spinkick
+rangers:Pink Ranger|Cassie Chan · Turbo · Pink Turbo Ranger | combo | Wind Fire = arrow #ff8fd8
+rangers:Pink Ranger|Cassie Chan · In Space · Pink Space Ranger | gun #ff8fd8 | Satellite Stunner = gun #ff8fd8
+rangers:Pink Ranger|Karone · Lost Galaxy · Pink Galaxy Ranger | blade #ff8fd8 | Transdagger = blade #ff8fd8
+rangers:Pink Ranger|Kendrix Morgan · Lost Galaxy · Pink Galaxy Ranger | blade #ff8fd8 | Transdagger = blade #ff8fd8
+rangers:Pink Ranger|Dana Mitchell · Lightspeed Rescue · Pink Lightspeed Rescue Ranger | gun #ff8fd8 | Rescue Injector = gun #ff8fd8
+rangers:Pink Ranger|Jen Scotts · Time Force · Pink Time Force Ranger | gun #ff8fd8 | V5 blaster = gun #ff8fd8
+rangers:Pink Ranger|Sydney "Syd" Drew · S.P.D. · Pink S.P.D. Ranger | combo | Deltamax Striker = smash #ff8fd8 fin:cutDown
+rangers:Pink Ranger|Vida Rocca · Mystic Force · Pink Mystic Ranger | hand | Magi Staff - Wand Mode = spell #ff8fd8
+rangers:Pink Ranger|Vida Rocca · Mystic Force · Pink Mystic Legend Warrior | hand | Magi Staff - Wand Mode = spell #ff8fd8
+rangers:Pink Ranger|Rose Ortiz · Operation Overdrive · Pink Overdrive Ranger | combo | Drive Geyser = water pose:both
+rangers:Pink Ranger|Mia · Samurai · Pink Samurai Ranger | blade | Sky Fan = wind pose:aim
+rangers:Pink Ranger|Emma Goodall · Megaforce · Megaforce Pink Ranger | gun #ff8fd8 | Phoenix Shot = fire #ff8fd8 pose:aim
+rangers:Pink Ranger|Emma Goodall · Super Megaforce · Super Megaforce Pink Ranger | gun #ff8fd8 | Super Mega Blaster = gun #ff8fd8
+rangers:Pink Ranger|Shelby Watkins · Dino Charge · Dino Charge Pink Ranger | combo | Tricera Drill = smash #ff8fd8 fin:jab
+rangers:Pink Ranger|Sarah Thompson · Ninja Steel · Pink Ninja Steel Ranger | blade #ff8fd8 | Ninja Star Blade = blade #ff8fd8
+rangers:Pink Ranger|Amelia Jones · Dino Fury · Dino Fury Pink Ranger | blade #ff8fd8 | Chromafury Saber = blade #ff8fd8
+rangers:Pink Ranger|Katherine Hillard · Turbo · Pink Ranger | combo | Turbo Wind Fire = arrow #ff8fd8
+rangers:Pink Ranger|Katherine Hillard · Zeo · Pink Ranger | combo | Zeo Power Disc = throw #ff8fd8
+rangers:White Ranger | combo
+rangers:White Ranger|Tommy Oliver · Mighty Morphin · White Ninja Ranger | combo | Ninja Ranger technique = combo #eef4ff fin:spinkick
+rangers:White Ranger|Delphine · Alien Rangers · White Aquitar Ranger | combo | Aquitar squad command = smash #eef4ff fin:cross
+rangers:White Ranger|Alyssa Enrile · Wild Force · White Tiger Wild Force Ranger | combo | White Tiger Baton = smash #eef4ff fin:cutDown
+rangers:White Ranger|Trent Fernandez-Mercer · Dino Thunder · White Dino Ranger | blade #eef4ff | Drago Sword = blade #eef4ff
+rangers:White Ranger|Udonna · Mystic Force · White Mystic Ranger | ice pose:aim | Snow Staff = ice pose:aim
+rangers:White Ranger|Dominick Hargan · Jungle Fury · White Rhino Ranger | combo | Rhino Morpher = smash #eef4ff fin:cross
+rangers:White Ranger|Hayley Foster · Ninja Steel · White Ninja Steel Ranger | blade #eef4ff | Ninja Star Blade = blade #eef4ff
+// NBA (every player, 2026-12-27): the ball; the great shooters rain ten
+nba:Michael Jordan | ball
+nba:LeBron James | ball
+nba:Kareem Abdul-Jabbar | ball
+nba:Magic Johnson | ball
+nba:Bill Russell | ball
+nba:Wilt Chamberlain | ball
+nba:Larry Bird | ball rain
+nba:Tim Duncan | ball
+nba:Shaquille O'Neal | ball
+nba:Kobe Bryant | ball
 nba:Stephen Curry | ball rain
-nba:Klay Thompson | ball rain
+nba:Kevin Durant | ball rain
+nba:Hakeem Olajuwon | ball
+nba:Giannis Antetokounmpo | ball
+nba:Nikola Jokić | ball
+nba:Oscar Robertson | ball
+nba:Jerry West | ball rain
+nba:Moses Malone | ball
+nba:Dirk Nowitzki | ball rain
+nba:Kevin Garnett | ball
+nba:Charles Barkley | ball
+nba:Karl Malone | ball
+nba:Julius Erving | ball
+nba:Elgin Baylor | ball
+nba:Allen Iverson | ball
+nba:Dwyane Wade | ball
+nba:Steve Nash | ball rain
+nba:Chris Paul | ball
+nba:Isiah Thomas | ball
+nba:John Stockton | ball
+nba:Scottie Pippen | ball
+nba:David Robinson | ball
+nba:Patrick Ewing | ball
+nba:Kawhi Leonard | ball
+nba:James Harden | ball rain
+nba:Russell Westbrook | ball
+nba:Kevin McHale | ball
+nba:George Mikan | ball
+nba:Bob Pettit | ball
+nba:John Havlicek | ball
+nba:Rick Barry | ball rain
+nba:Dominique Wilkins | ball
+nba:Clyde Drexler | ball
+nba:Gary Payton | ball
+nba:Jason Kidd | ball
 nba:Ray Allen | ball rain
 nba:Reggie Miller | ball rain
-nba:Damian Lillard | ball rain
-nba:James Harden | ball rain
-nba:Kevin Durant | ball rain
-nba:Dirk Nowitzki | ball rain
-nba:Larry Bird | ball rain
-nba:Steve Nash | ball rain
-nba:Steve Kerr | ball rain
-nba:Devin Booker | ball rain
+nba:Paul Pierce | ball
+nba:Dwight Howard | ball
+nba:Yao Ming | ball
+nba:Dennis Rodman | ball
+nba:Ben Wallace | ball
+nba:Dikembe Mutombo | ball
+nba:Manute Bol | ball
+nba:Spud Webb | ball
+nba:Muggsy Bogues | ball
+nba:Tony Parker | ball
+nba:Manu Ginóbili | ball
+nba:Vince Carter | ball
+nba:Tracy McGrady | ball
+nba:Carmelo Anthony | ball
+nba:Chris Bosh | ball
+nba:Pau Gasol | ball
+nba:Anthony Davis | ball
+nba:Joel Embiid | ball
 nba:Luka Dončić | ball rain
+nba:Damian Lillard | ball rain
+nba:Kyrie Irving | ball
+nba:Jayson Tatum | ball
+nba:Klay Thompson | ball rain
+nba:Draymond Green | ball
+nba:Jimmy Butler | ball
+nba:Paul George | ball
+nba:Bill Walton | ball
+nba:Wes Unseld | ball
+nba:Willis Reed | ball
+nba:Dave Cowens | ball
+nba:Bob Cousy | ball
 nba:Pete Maravich | ball rain
-nba:Jerry West | ball rain
-nba:Rick Barry | ball rain
+nba:Walt Frazier | ball
+nba:Earl Monroe | ball
+nba:George Gervin | ball
+nba:Bernard King | ball
+nba:Adrian Dantley | ball
+nba:Alex English | ball
+nba:James Worthy | ball
+nba:Robert Parish | ball
+nba:Alonzo Mourning | ball
+nba:Shawn Kemp | ball
+nba:Blake Griffin | ball
+nba:Amar'e Stoudemire | ball
+nba:Chris Webber | ball
+nba:Kevin Love | ball
+nba:Ja Morant | ball
+nba:Zion Williamson | ball
+nba:Shai Gilgeous-Alexander | ball
+nba:Victor Wembanyama | ball
+nba:Rudy Gobert | ball
+nba:Kyle Lowry | ball
+nba:Rasheed Wallace | ball
+nba:Derrick Rose | ball
+nba:Robert Horry | ball
+nba:Dennis Johnson | ball
+nba:Sam Jones | ball
+nba:Hal Greer | ball
+nba:Nate Archibald | ball
+nba:Dave Bing | ball
+nba:Lenny Wilkens | ball
 nba:Tim Hardaway | ball rain
-// Who does and does not cast spells, in the pools still to be reviewed one by one (2026-12-27). A line
-// without the character's special leaves that special to the guess in effects.js.
-muppets:Abby Cadabby | spell
-muppets:The Amazing Mumford | spell
-muppets:Cantus | notes | Spellcasting = notes
-rangers:Red Ranger|Charlie · S.P.D. A-Squad · Red Ranger | gun | SPD Enforcer = gun
-rangers:Red Ranger|Sky Tate · S.P.D. Red · Red Ranger | hand | Force field = orb #ff6a6a pose:palm
-rangers:Red Ranger|Nick Russell (Bowen) · Mystic Force · Red Mystic Ranger | blade | Magi Staff - Sword Mode = blade #ff8a2a
-rangers:Red Ranger|Nick Russell (Bowen) · Mystic Force · Red Mystic Legend Warrior | blade | Mystic Lion Staff = blade #ff8a2a
-rangers:Yellow Ranger|Chip Thorn · Mystic Force · Yellow Ranger | arrow #ffe45c | Magi Staff crossbow = arrow #ffe45c
-rangers:White Ranger|Udonna · Mystic Force · White Mystic Ranger | spell #cfe8ff
+nba:Penny Hardaway | ball
+nba:Grant Hill | ball
+nba:Rajon Rondo | ball
+nba:Andre Iguodala | ball
+nba:Bill Laimbeer | ball
+nba:Devin Booker | ball rain
+nba:Anthony Edwards | ball
+nba:Elvin Hayes | ball
+nba:Bob McAdoo | ball
+nba:Nate Thurmond | ball
+nba:Phil Jackson | ball
+nba:Red Auerbach | ball
+nba:Gregg Popovich | ball
+nba:Pat Riley | ball
+nba:Steve Kerr | ball rain
+nba:Erik Spoelstra | ball
+nba:Chuck Daly | ball
+nba:Red Holzman | ball
+nba:Larry Brown | ball
+nba:Doc Rivers | ball
+nba:Jerry Sloan | ball
+nba:Don Nelson | ball
+nba:Tom Thibodeau | ball
+nba:Rick Carlisle | ball
+nba:Mike D'Antoni | ball
 `;
   const ROWS = new Map();
   function parseLook(text) {
