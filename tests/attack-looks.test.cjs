@@ -23,7 +23,7 @@ test('every reviewed look belongs to a real character, names moves they have, an
     const c = everyone[who]; assert.ok(c, who + ' is not on the roster');
     assert.equal(looks.whoOf(c), who);
     const main = signature(c);
-    if (main && who.startsWith('mcu:')) assert.ok(row.moves.has(main.move), who + ': no look for ' + main.move);
+    if (main && /^(mcu|toons):/.test(who)) assert.ok(row.moves.has(main.move), who + ': no look for ' + main.move);
     for (const [move, look] of row.moves) {
       assert.ok(main && (main.move === move || engine.includes(who + '|' + main.move) && engine.includes(move)), who + ' has no move called ' + move);
       if (look.shown) { assert.match(look.source, /^https:\/\//, who + ': a new name needs its source'); assert.equal(looks.shownFor(c.n, move), look.shown, who); }
@@ -36,10 +36,10 @@ test('every reviewed look belongs to a real character, names moves they have, an
   }
 });
 
-test('one line per character or form, and Marvel is complete', () => {
+test('one line per character or form, and the finished pools are complete', () => {
   const lines = fs.readFileSync(require.resolve('../battle-viewer/attack-looks.js'), 'utf8').split('\n').filter(l => /^[a-z]+:.* \| /.test(l)).map(l => l.split(' | ')[0]);
   assert.equal(new Set(lines).size, lines.length);
-  for (const pool of ['mcu']) assert.deepEqual(Object.keys(everyone).filter(k => k.startsWith(pool + ':') && !looks.ROWS.has(k)), []);
+  for (const pool of ['mcu', 'toons']) assert.deepEqual(Object.keys(everyone).filter(k => k.startsWith(pool + ':') && !looks.ROWS.has(k)), []);
 });
 
 const fighter = (who, id, slot) => { const c = everyone[who]; return { id, name: c.n, role: 'hero', slot, maxHp: 100, endHp: 0, kos: 0, dmg: 0, powerMove: '', pool: c.pool, size: c.a[3], tags: env.characterAbilityTags(c) || [], image: '', look: describe(env, c) }; };
@@ -79,4 +79,26 @@ test('a generic label is replaced for players only, and the animation still know
   assert.equal(looks.shown('mcu:Doctor Strange', generic), 'Seven Suns of Cinnibus');
   assert.equal(looks.shown('mcu:Wong', 'Never heard of it'), 'Never heard of it');
   assert.equal(app.run(`daShownMove('Doctor Strange','Mystic arts')`), 'Seven Suns of Cinnibus', 'the written report uses the same name');
+});
+
+test('a barrage is ten shots in a row and the last one is the blow that counts', () => {
+  const { rainShots, RAIN_TIME, RAIN, LUNGE } = effects;
+  assert.equal(rainShots.length, 10);
+  assert.ok(rainShots.every(([off, on], i) => off < on && (!i || on > rainShots[i - 1][1])));
+  assert.ok(Math.abs(rainShots[9][1] - .55) < 1e-9);
+  for (const [who, move] of [['nba:Stephen Curry', ''], ['mcu:Storm', 'Lightning and storm'], ['dc:Green Arrow', ''], ['mcu:Hela', 'Necro-sword projectile barrage'], ['toons:Elsa', 'Blizzard generation']]) {
+    const tl = knockout(who, 'mcu:Hulk', move), e = tl.events.find(x => x.A);
+    assert.ok(e.rain && !e.lunge && e.duel.finish === 'cast', who);
+    assert.equal(e.d, RAIN_TIME); assert.ok(Math.abs(e.ti - (e.t + e.d * .55)) < 1e-9, who + ': the knockout lands with the last shot');
+    assert.ok(tl.cues.filter(q => q.kind === 'cast').length > 1, who + ' can be heard letting go more than once');
+  }
+  for (const [who, row] of looks.ROWS) for (const look of [row.basic, ...row.moves.values()]) if (look.rain) assert.ok(RAIN[look.style], who + ' cannot rain ' + look.style);
+  assert.equal(effects.styleOf({ type: 'hit', sig: true, move: 'Petal Blizzard', domain: 'elemental', seed: 1, by: {} }).rain, 1, 'a name that says so is enough');
+  assert.equal(effects.styleOf({ type: 'hit', sig: true, move: 'Volley of punches', domain: 'melee', seed: 1, by: {} }).rain, 0); assert.ok(LUNGE.has('smash'));
+});
+
+test('Bugs Bunny never lays a hand on them: their own gun does it', () => {
+  const e = knockout('toons:Bugs Bunny', 'mcu:Hulk', 'Cartoon physics manipulation').events.find(x => x.A);
+  assert.equal(e.style, 'backfire'); assert.equal(e.lunge, false);
+  assert.equal(looks.shown('toons:Bugs Bunny', 'Cartoon physics manipulation'), 'Duck Season! Fire!');
 });

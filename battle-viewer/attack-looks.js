@@ -12,7 +12,8 @@
  *                  Anything else is a style from effects.js, so somebody who never fights hand to hand
  *                  (Doctor Strange) throws that from range instead, also when defending in a close-up.
  * look             a style from effects.js, then in any order: #colour, pose:name (CASTS in moves.js),
- *                  fin:name (the blow that ends a close-up, MOVES in moves.js), sky (comes from above).
+ *                  fin:name (the blow that ends a close-up, MOVES in moves.js), sky (comes from above),
+ *                  rain (ten of them in a row, a barrage; with sky they all come from above).
  * =>               the engine's name for the move is a generic label; players see the shown name instead.
  *                  Only with a source that uses that name or describes that feat.
  */
@@ -20,7 +21,7 @@
   'use strict';
   const LINES = `
 // Marvel (every identity, 2026-12-27)
-mcu:Iron Man | beam | Repulsor blast = beam | Missile barrage = missile
+mcu:Iron Man | beam | Repulsor blast = beam | Missile barrage = missile rain
 mcu:Iron Man|Bleeding Edge Iron Man | beam | Energy hammer generation = smash #7df9ff fin:slam
 mcu:Iron Man|Model Prime Iron Man | beam | Morphing energy blades = blade #7df9ff
 mcu:Iron Man|Superior Iron Man | beam #e8f4ff | Endo-Sym armor = blade #dfe7f2
@@ -31,8 +32,8 @@ mcu:Captain America|Worthy Captain America | throw | Lightning summon = lightnin
 mcu:Captain America|Hydra Supreme (Steve Rogers) | throw
 mcu:Thor | blade | God of Thunder lightning strike = lightning sky
 mcu:Thor|Rune King Thor | blade | Unweave the Ragnarok Cycle = rune #9fe8ff
-mcu:Thor|King Thor | blade | All-Father Thunder = lightning sky
-mcu:Thor|Herald of Thunder Thor | blade | Power Cosmic Storm = lightning #b9c8ff sky
+mcu:Thor|King Thor | blade | All-Father Thunder = lightning rain sky
+mcu:Thor|Herald of Thunder Thor | blade | Power Cosmic Storm = lightning #b9c8ff rain sky
 mcu:Thor|Necrosword Thor | blade | All-Black Tempest = blade #a678ff
 mcu:Hulk | brute | Destructive ground smashes = quake | Brute-force tackling = smash
 mcu:Hulk|World Breaker Hulk | brute | World Breaker Shockwave = quake #8dff6a
@@ -43,10 +44,10 @@ mcu:Hulk|Titan Hulk | brute | Titan Rampage = smash #8dff6a | Sonic thunderclaps
 mcu:Bruce Banner | fists
 mcu:Smart Hulk | brute | Hulk-level physical strikes = smash
 mcu:Black Widow | hand
-mcu:Hawkeye | arrow
-mcu:Hawkeye|Damnation Ghost Rider | arrow #ff8a2a | Hellfire arrows = arrow #ff8a2a
+mcu:Hawkeye | arrow rain
+mcu:Hawkeye|Damnation Ghost Rider | arrow #ff8a2a | Hellfire arrows = arrow #ff8a2a rain
 mcu:Hawkeye|Goliath (Clint Barton) | brute | Giant-sized haymaker = smash fin:hook
-mcu:Kate Bishop | arrow
+mcu:Kate Bishop | arrow rain
 mcu:Spider-Man | web
 mcu:Spider-Man|Symbiote Spider-Man | web #c9c9d6 | Living Suit Strike = whip #8d7bb8
 mcu:Spider-Man|Cosmic Spider-Man (Captain Universe) | web | Enigma Force Burst = beam #9fd0ff pose:both
@@ -63,7 +64,7 @@ mcu:Black Panther|Black Panther with Infinity Gauntlet | cosmic | Wakandan Infin
 mcu:Black Panther|Intergalactic Emperor T'Challa | hand | Vibranium energy blades = blade #b06cff
 mcu:Black Panther|Damnation Ghost Rider | hand | Hellfire vibranium claws = claw #ff8a2a
 mcu:Captain Marvel | beam #ffd25a | Photon blasts = beam #ffd25a | High-speed cosmic ramming = blitz #ffd25a
-mcu:Captain Marvel|Binary (Carol Danvers) | beam #ffb35a | Binary Energy Storm = fire #ffd25a pose:both
+mcu:Captain Marvel|Binary (Carol Danvers) | beam #ffb35a | Binary Energy Storm = fire #ffd25a pose:both rain
 mcu:Captain Marvel|Damnation Ghost Rider | beam #ff8a2a | Hellfire photon blast = beam #ff8a2a
 mcu:Scarlet Witch | grip #ff4d5a | Chaos hex = orb #ff4d5a pose:both
 mcu:Scarlet Witch|House of M Scarlet Witch | grip #ff4d5a | No More Mutants = reality #ff4d5a
@@ -80,7 +81,7 @@ mcu:Falcon|Damnation Ghost Rider | swoop | Hellfire wing dive = swoop #ff8a2a
 mcu:Winter Soldier | gun
 mcu:Winter Soldier|White Wolf (Bucky Barnes) | gun
 mcu:Winter Soldier|Captain America (Bucky Barnes) | throw
-mcu:War Machine | gun | Repulsor blasts = beam | Wrist-mounted missile and rocket volleys = missile
+mcu:War Machine | gun | Repulsor blasts = beam | Wrist-mounted missile and rocket volleys = missile rain
 mcu:War Machine|Iron Patriot (Rhodey) | gun | Repulsor blasts = beam
 mcu:Pepper Potts | beam | Repulsor blasts = beam
 mcu:Howard Stark | fists
@@ -115,7 +116,7 @@ mcu:Loki|God of Stories Loki (TVA) | spell #5dff7a | Branches Held Together = vi
 mcu:Odin | blade | Odinforce discharge = beam #ffd25a pose:aim
 mcu:Odin|Young Odin (Prehistoric Avengers) | blade | Primordial Odinforce = beam #ffd25a pose:both
 mcu:Odin|Odin in Destroyer Armor | beam #ff8a2a | Destroyer energy discharge = eyebeam #ff8a2a
-mcu:Hela | arrow #5dff9a pose:toss | Necro-sword projectile barrage = arrow #5dff9a pose:toss
+mcu:Hela | arrow #5dff9a pose:toss | Necro-sword projectile barrage = blade #5dff9a rain pose:toss
 mcu:Heimdall | blade
 mcu:Sif | blade
 mcu:Korg | brute
@@ -127,7 +128,7 @@ mcu:Thanos|Infinity Gauntlet Thanos | brute | Infinity Stone Command = cosmic #f
 mcu:Thanos|King Thanos | brute | End-of-Time Onslaught = smash #b79bff
 mcu:Thanos|Heart of the Universe Thanos | cosmic | Heart of the Universe = cosmic #ffe9a8
 mcu:Ultron | beam #ff4d4d | Plasma energy blasts = beam #ff4d4d
-mcu:Ultron|Infinity Ultron | beam #ff4d4d | Infinity Stone Barrage = cosmic #ffd25a
+mcu:Ultron|Infinity Ultron | beam #ff4d4d | Infinity Stone Barrage = cosmic #ffd25a rain sky
 mcu:Ultron|Phalanx Ultron | beam #ffd25a | Assimilating beings into the Phalanx… = vines #ffd25a pose:grip
 mcu:Ultron|Ultron Pym | beam #ff4d4d
 mcu:Red Skull | gun #6fc4ff | Tesseract-powered pistol blasts = gun #6fc4ff
@@ -155,7 +156,7 @@ mcu:Xu Wenwu | throw #6fa8ff | Ten Rings energy shockwaves = beam #6fa8ff pose:b
 mcu:Katy | arrow
 mcu:Ms. Marvel | construct #ffc14a | Hard-light giant fists = construct #ffc14a
 mcu:She-Hulk | brute | Gamma-powered strikes and shockwaves = smash #8dff6a
-mcu:Moon Knight | throw #f4f6ff
+mcu:Moon Knight | throw #f4f6ff rain
 mcu:Moon Knight|Mr. Knight | hand
 mcu:Moon Knight|Jake Lockley (Moon Knight) | fists
 mcu:Yelena Belova | hand
@@ -242,7 +243,7 @@ mcu:The Watcher | beam #9fd0ff | Cosmic intervention => Armored energy blast = b
 mcu:Arishem the Judge | cosmic #ff5a4a | Celestial judgment = cosmic #ff5a4a sky
 mcu:Tiamut the Dreaming Celestial | cosmic #ffd25a | Celestial Emergence = quake #ffd25a
 mcu:Eson the Searcher | cosmic #b06cff | Infinity Stone annihilation = beam #b06cff pose:pound
-mcu:Exitar the Exterminator | cosmic #ff8a2a | Planetary extermination = cosmic #ff8a2a sky
+mcu:Exitar the Exterminator | cosmic #ff8a2a | Planetary extermination = fire #ff8a2a pose:call rain sky
 mcu:Nezarr the Calculator | cosmic #7dd0ff | Cosmic energy blast = beam #7dd0ff pose:both
 mcu:Ziran the Tester | cosmic #ffb35a | Uni-Mind dispersal = mind #ffb35a pose:both
 mcu:Jemiah the Analyzer | cosmic #7dffb0 | Celestial cosmic energy => Destroyer-melting blast = cosmic #7dffb0 @ https://en.wikipedia.org/wiki/Celestial_(comics)
@@ -252,12 +253,12 @@ mcu:Oneg the Prober | cosmic #ff8fd8 | Celestial cosmic energy => Destroyer-melt
 mcu:Tefral the Surveyor | cosmic #ffd95a | Celestial cosmic energy => Destroyer-melting blast = cosmic #ffd95a @ https://en.wikipedia.org/wiki/Celestial_(comics)
 mcu:Cyclops | eyebeam | Optic blast = eyebeam
 mcu:Cyclops|Phoenix Five Cyclops | eyebeam #ff8a2a | Phoenix-boosted optic blast = eyebeam #ff8a2a
-mcu:Storm | lightning sky | Lightning and storm = lightning sky
+mcu:Storm | lightning sky | Lightning and storm = lightning rain sky
 mcu:Rogue | brute | Absorbed Ms. Marvel strike = smash fin:hook
 mcu:Beast | beast | Superhuman brawling => Circus-style acrobatics = smash fin:flykick @ https://www.writeups.org/beast-x-men-marvel-comics-early/
 mcu:Beast|Cat-Beast | beast | Feline claws = claw
 mcu:Nightcrawler | blade | Teleporting sword strike = blade #8d7bff
-mcu:Gambit | throw #ff5ad0 | Charged card = throw #ff5ad0
+mcu:Gambit | throw #ff5ad0 | Charged card = throw #ff5ad0 rain
 mcu:Gambit|Horseman Death | throw #8d7bb8 | Death Charge = throw #8d7bb8
 mcu:Kitty Pryde | hand | Phased strike = smash #bfe6ff fin:cross
 mcu:Kitty Pryde|Black Vortex Kitty | hand | Cosmic phase strike = smash #b9a6ff fin:cross
@@ -275,7 +276,7 @@ mcu:Mister Sinister | beam #ff4d6a | Clone and genetic assault => Army of Sinist
 mcu:Mister Sinister|Dreaming Celestial Sinister | beam #ffd25a | Celestial copy-making = swarm #ffd25a
 mcu:Captain Carter | throw
 mcu:Erik Selvig | fists
-mcu:Bullseye | throw
+mcu:Bullseye | throw rain
 mcu:Blade | blade | Daywalker katana = blade
 mcu:Blade|Switchblade | blade | Darkhold power harvest = drain #ff3048
 mcu:Blade|Varnae-Possessed Blade | beast | First Vampire’s ritual assault = drain #c02040
@@ -302,32 +303,235 @@ mcu:Mephisto | fire #ff3d3a | Hellfire and soul-binding magic = fire #ff3d3a | I
 mcu:Colossus | brute | Organic steel haymaker = smash #dfe7f2 fin:hook | Steel bull rush = smash #dfe7f2
 mcu:Miles Morales | web | Venom strike = lightning #ffe45c pose:palm | Camouflage ambush = web
 mcu:Ebony Maw | grip #9fb4d0 | Telekinetic debris binding = grip #9fb4d0 | Scrap-metal shackles = grip #b0a090
-mcu:Proxima Midnight | blade | Star-forged spear volley = beam #6fc4ff pose:aim | Recalled spear throw = throw #6fc4ff
+mcu:Proxima Midnight | blade | Star-forged spear volley = beam #6fc4ff pose:toss rain | Recalled spear throw = throw #6fc4ff
 mcu:Corvus Glaive | blade | Vibranium-piercing glaive = blade #ffcf4a | Ambush from behind = blade
 mcu:Cull Obsidian | brute | Chain-hammer smash = whip #c9a36a | Hammer snare = grip #c9a36a
+// Cartoons (every identity, 2026-12-27)
+toons:Bugs Bunny | fists | Cartoon physics manipulation => Duck Season! Fire! = backfire @ https://en.wikipedia.org/wiki/Rabbit_Fire
+toons:Bugs Bunny|Big Chungus (Bugs Bunny) | brute | Body-slam crushing = smash fin:slam
+toons:Daffy Duck | fists
+toons:Road Runner | blitz
+toons:Wile E. Coyote | missile | ACME rocket installation => ACME rockets = missile #ff5a3a rain @ https://en.wikipedia.org/wiki/Acme_Corporation
+toons:Tasmanian Devil | spin #c9a36a
+toons:Lola Bunny | ball
+toons:Porky Pig | fists
+toons:Speedy Gonzales | blitz
+toons:Sylvester | beast
+toons:Tweety | anvil
+toons:Foghorn Leghorn | fists
+toons:Yosemite Sam | gun rain
+toons:Marvin the Martian | gun #9cff6b | Martian energy weapon => Illudium Q-36 Explosive Space Modulator = missile #ff5a3a pose:toss @ https://looneytuneswiki.com/wiki/Illudium_Q-36_Explosive_Space_Modulator
+toons:Pepé Le Pew | toxin #c8e06a | Stench emission = toxin #c8e06a
+toons:Elmer Fudd | gun
+toons:Michigan J. Frog | notes
+toons:Mickey Mouse | fists | Spellcasting => Pearl = orb #fff3b0 @ https://khwiki.com/Light
+toons:Mickey Mouse|Sorcerer's Apprentice Mickey | spell | Enchanted Brooms = swarm #c08a5a
+toons:Minnie Mouse | fists
+toons:Donald Duck | fists | Fire control => Zettaflare = fire #6fc4ff rain sky pose:call @ https://gamerant.com/kingdom-hearts-3-zettaflare-users-donald-bravely-default-bahamut/
+toons:Goofy | fists
+toons:Pluto | beast
+toons:Hercules | blade
+toons:Phil | fists
+toons:Mulan | blade
+toons:Simba | beast
+toons:Simba|Adult King Simba | beast
+toons:Baloo | brute
+toons:Tarzan | hand
+toons:Moana | blade
+toons:Maui | blade | Magical fishhook strikes = blade
+toons:Elsa | ice | Blizzard generation = ice rain sky pose:call
+toons:Elsa|Fifth Spirit Elsa | ice | Fifth Spirit Elements = ice #c8f4ff rain sky pose:call
+toons:Stitch | beast | Super-strength multi-arm strikes => Four-armed beatdown = claw #5a9bff @ https://en.wikipedia.org/wiki/Stitch_(Lilo_%26_Stitch)
+toons:Stitch|Experiment 626 Unrestrained | beast | Quad-arm flurry strikes = claw #5a9bff
+toons:Aladdin | blade
+toons:Jasmine | hand
+toons:Genie | spell #6fc4ff | Phenomenal cosmic power = cosmic #6fc4ff
+toons:Jafar | spell #ff4d4d | Dark magic blasts => Cobra staff hypnosis = mind #ff4d4d pose:aim @ https://en.wikipedia.org/wiki/Jafar_(Aladdin)
+toons:Jafar|Genie Jafar | fire #ff4d4d | Cosmic genie sorcery => Lava throw = fire #ff5a2a pose:toss rain @ https://khwiki.com/Genie_Jafar
+toons:Ariel | notes
+toons:Ursula | spell #ffd25a | Trident energy beam projection = beam #ffd25a pose:aim
+toons:King Triton | beam #ffd25a pose:aim | Trident energy beam = beam #ffd25a pose:aim
+toons:Sebastian | beast
+toons:Belle | fists
+toons:Beast | beast
+toons:Gaston | brute
+toons:Lumière | flame | Flame projection = flame pose:palm
+toons:Quasimodo | brute
+toons:Esmeralda | hand
+toons:Frollo | blade
+toons:Phoebus | blade
+toons:Scar | beast
+toons:Mufasa | beast
+toons:Timon | fists
+toons:Pumbaa | beast
+toons:Mushu | flame | Miniature fire breath = flame
+toons:Shan Yu | blade
+toons:Hades | fire #6fc4ff | Dark magic blasts => Underworld fireballs = fire #6fc4ff rain @ https://disney.fandom.com/wiki/Hades
+toons:Anna | fists
+toons:Olaf | ice
+toons:Lilo | fists
+toons:Peter Pan | blade
+toons:Captain Hook | blade
+toons:Maleficent | spell #7dff5a | Green magical lightning / energy blasts => Forest of thorns = vines #6a9a4a @ https://www.sparknotes.com/film/sleepingbeauty/summary/
+toons:Snow White | fists
+toons:Cinderella | throw #cfe8ff
+toons:Buzz Lightyear | beam #ff5a5a pose:aim
+toons:Woody | whip #c9a36a
+toons:Mr. Incredible | brute
+toons:Elastigirl | whip #ff6a4a | Elastic wrapping and binding = whip #ff6a4a
+toons:Dash | blitz #ff6a4a
+toons:Violet | orb #b79bff pose:palm | Invisible force field expansion = orb #b79bff pose:palm
+toons:Frozone | ice | Ice-stream projection = ice pose:palm
+toons:Edna Mode | hand
+toons:Sulley | brute
+toons:Mike Wazowski | fists
+toons:Lightning McQueen | brute
+toons:Remy | beast
+toons:WALL-E | beam #ff5a5a pose:gaze | Ship-repair laser cutting = beam #ff5a5a pose:gaze
+toons:Shrek | brute
+toons:Shrek|Human Shrek | fists
+toons:Donkey | beast
+toons:Puss in Boots | blade
+toons:Po | hand | Chi manipulation => Wuxi Finger Hold = smash #ffd25a @ https://amp.knowyourmeme.com/memes/kung-fu-pandas-wuxi-finger-hold
+toons:Master Shifu | hand | Wuxi Finger Hold = smash #ffd25a
+toons:Tigress | hand
+toons:SpongeBob SquarePants | orb #bfeaff pose:palm | Sponge absorption and liquid expulsion => Cruise Bubble = missile #bfeaff @ https://twinfinite.net/guides/battle-for-bikini-bottom-rehydrated-cruise-bubble/
+toons:SpongeBob SquarePants|Invincibubble SpongeBob | orb #bfeaff | Invincibubble Bounce = smash #bfeaff fin:slam
+toons:Patrick Star | brute
+toons:Sandy Cheeks | hand
+toons:Squidward | notes
+toons:Mr. Krabs | beast
+toons:Plankton | fists | Mind control devices => Chum Bucket bucket helmets = mind #7dff9a pose:call @ https://spongebob.fandom.com/wiki/Chum_Bucket_bucket_helmet
+toons:Homer Simpson | fists
+toons:Bart Simpson | throw #dfe7f2 pose:aim
+toons:Lisa Simpson | notes
+toons:Marge Simpson | fists
+toons:Fred Flintstone | brute
+toons:Barney Rubble | brute
+toons:Scooby-Doo | beast
+toons:Shaggy | fists
+toons:Velma | fists
+toons:Fred Jones | fists
+toons:Yogi Bear | brute
+toons:Popeye | fists
+toons:Popeye|Spinach-Powered Popeye | fists | Spinach Punch = smash #7dff6a fin:hook
+toons:Bluto | brute
+toons:Optimus Prime | gun #6fc4ff | Ion blaster barrage = gun #6fc4ff rain
+toons:Optimus Prime|Jetfire-Powered Optimus Prime | gun #6fc4ff | Particle cannon bombardment = missile #6fc4ff rain | Afterburner aerial ramming = blitz #ff8a2a
+toons:Megatron | gun #c58bff | Fusion cannon plasma blasts = missile #c58bff | Particle beam sniper mode = beam #c58bff pose:aim
+toons:Megatron|Galvatron (Megatron Reborn) | gun #ff8a2a | Particle cannon arm blasts = missile #ff8a2a
+toons:Leonardo | blade
+toons:Raphael | blade
+toons:Michelangelo | blade
+toons:Donatello | blade
+toons:Master Splinter | blade
+toons:Aang | wind | Water Whip = whip #5fb4ff
+toons:Aang|Avatar State Aang | wind | Avatar State Elements = quake rain sky pose:call
+toons:Toph Beifong | quake | Earth pillar projection = quake | Metal armor shaping => Metalbending = vines #9aa4b2 @ https://en.wikipedia.org/wiki/Toph_Beifong
+toons:Zuko | fire | Firebending blasts and whips = whip #ff8a2a
+toons:Zuko|Blue Spirit Zuko | blade
+toons:Uncle Iroh | fire | Explosive concussive fire blasts => Dragon of the West fire breath = flame @ https://en.wikipedia.org/wiki/Iroh
+toons:Katara | water | Water whip = whip #5fb4ff | Healing water = water
+toons:Sokka | throw #dfe7f2
+toons:Blossom | swoop #ff8fd8 | Pink energy projection => Ice Breath = ice pose:roar @ https://en.wikipedia.org/wiki/Blossom_(The_Powerpuff_Girls)
+toons:Bubbles | swoop #6fc4ff | Blue energy beam projection => Sonic scream = sonic #9fd8ff @ https://comicvine.gamespot.com/bubbles/29-50544/
+toons:Buttercup | swoop #7dff6a | Green energy beam projection = eyebeam #7dff6a
+toons:Professor Utonium | fists
+toons:Mojo Jojo | gun #ff5a5a | Giant mech piloting => Giant robot stomp = stomp #ff5a5a @ https://tvtropes.org/pmwiki/pmwiki.php/Characters/ThePowerpuffGirlsMainAntagonists
+toons:Johnny Bravo | hand
+toons:Dexter | gun #7df9ff | Giant robotic mecha deployment => Robo-Dexo 2000 = stomp #6fc4ff @ https://warnerbros.fandom.com/wiki/Robo-Dexo_2000
+toons:Courage the Cowardly Dog | fists | Cartoon physics retaliation => Overly long scream = sonic @ https://tvtropes.org/pmwiki/pmwiki.php/Characters/CourageTheCowardlyDogMainCharacters
+toons:Snoopy | fists
+toons:Charlie Brown | throw #f4f6ff
+toons:Lucy van Pelt | fists
+toons:Peppermint Patty | throw #f4f6ff
+toons:Garfield | beast
+toons:Tom | anvil
+toons:Jerry | anvil
+toons:Bandit | fists
+toons:Bluey | fists
+toons:Hank Hill | fists
+toons:Bob Belcher | fists
+toons:Rick Sanchez | gun #7dff9a | Portal gun bisection/teleportation = portal #7dff6a pose:aim
+toons:Morty | fists
+toons:Twilight Sparkle | spell #c58bff | Magic beam and teleport = beam #c58bff pose:gaze | Shield bubble = orb #c58bff pose:both
+toons:Rainbow Dash | swoop #6fc4ff | Sonic Rainboom dive = blitz #ff7bf0 | Cloud buck = smash #dfe7f2
+toons:Pinkie Pie | beast | Party cannon blast = missile #ff8fd8 rain | Surprise pop-up = smash #ff8fd8
+toons:Flame Princess | fire | Fireball barrage = fire rain | Flame burst = fire pose:both
+toons:Megamind | gun #6fc4ff | De-gun and brainbots = gun #6fc4ff | Brainbot swarm = swarm #6fc4ff
+toons:Ice King | ice | Ice bolt = ice pose:palm rain | Ice wall = ice pose:pound
+toons:Light Fury | beam #b79bff pose:roar | Plasma blast = beam #b79bff pose:roar | Cloaked strike = claw #b79bff
+toons:Dragon (Shrek) | flame | Dragon fire = flame | Tail sweep = whip #c25a6a
+toons:Shere Khan | beast | Tiger pounce = smash #ff9a3c | Claw rake = claw
+toons:Princess Bubblegum | fists | Candy science arsenal = missile #ff8fd8 rain | Gumball Guardian stomp = stomp #ff8fd8
+toons:Manny (Ice Age) | beast | Tusk charge = smash | Trunk slam = smash
+toons:The Mask | fists | Pocket arsenal = anvil | Tornado spin = wind #7dff6a
+toons:White Diamond | beam #ffffff pose:gaze | Color-draining ray = beam #ffffff pose:gaze | Radiant blast = beam #ffffff pose:both
+toons:Pink Diamond | fists | Shattering scream = sonic #ff8fd8 | Healing tears = water #ff8fd8
+toons:Lapis Lazuli | water | Water fist = construct #5fb4ff | Water clone = water
+toons:Amethyst | whip #b06cff | Whip lash = whip #b06cff | Spin dash = spin #b06cff
+toons:The Iron Giant | brute | Defensive ray = beam #ff5a5a pose:gaze | Iron fist = smash #dfe7f2 fin:hook
+toons:Captain Planet | fists | Elemental fist = smash #7dff9a fin:hook | Element shift = fire pose:both
+// Barrages, in the pools still to be reviewed one by one (2026-12-27)
+nba:Stephen Curry | ball rain
+nba:Klay Thompson | ball rain
+nba:Ray Allen | ball rain
+nba:Reggie Miller | ball rain
+nba:Damian Lillard | ball rain
+nba:James Harden | ball rain
+nba:Kevin Durant | ball rain
+nba:Dirk Nowitzki | ball rain
+nba:Larry Bird | ball rain
+nba:Steve Nash | ball rain
+nba:Steve Kerr | ball rain
+nba:Devin Booker | ball rain
+nba:Luka Dončić | ball rain
+nba:Pete Maravich | ball rain
+nba:Jerry West | ball rain
+nba:Rick Barry | ball rain
+nba:Tim Hardaway | ball rain
+dc:Green Arrow | arrow #7dff6a rain
+dc:Starfire | beam #7dff6a | All-out starbolt energy release = cosmic #7dff6a pose:both rain
+dc:Black Lightning | lightning #6fc4ff | Bioelectric lightning bolts = lightning #6fc4ff rain
+dc:Kilowog | construct | Green Lantern construct barrage = orb #5dff7a rain | Hard-light restraint = construct pose:grip
+starwars:Boba Fett | gun #ff5a5a | Wrist flamethrower = flame pose:aim | Wrist-rocket barrage = missile rain
+starwars:Jango Fett | gun #6fc4ff | Flamethrower barrage = flame pose:aim | Wrist rocket deployment = missile rain
+starwars:The Mandalorian | gun #ff5a5a | Flamethrower gauntlet blasts = flame pose:aim | Whistling birds micro-missile barrages = missile #cfe8ff rain
+starwars:Darth Revan | saber #ff4b4b | Force storm = lightning #b79bff rain sky
+lotr:Legolas | arrow rain
+lotr:Faramir | arrow rain
+lotr:Bard the Bowman | arrow
+lotr:Smaug | flame | Torrents of dragon-fire = fire rain pose:roar
+lotr:Ancalagon the Black | flame | Devastating dragon-fire = fire rain sky pose:roar
+lotr:Varda (Elbereth) | cosmic #cfe8ff | Star-kindling light = cosmic #cfe8ff rain sky
+games:Link|Ancient Hero's Aspect Link | blade | Master Sword beam barrage = beam #7df9ff pose:lash rain
+games:Atreus | arrow #6fc4ff | Talon Bow rapid fire = arrow #6fc4ff rain
+games:Aloy | arrow | Element-tipped arrows = arrow #ff8a2a rain
+games:Dr. Eggman | missile | Death Egg Robot laser barrage = beam #ff5a5a rain | Eggmobile missile strikes = missile rain
+games:Ratchet | gun #ffb347 | RYNO missile barrage = missile rain
+games:Duke Nukem | gun | Shrink raying = beam #7dff6a pose:aim | Devastator rocket barrage = missile rain
+pokemon:Venusaur|Gigantamax Venusaur | vines | Solar Beam = beam #d8ff7a pose:roar | Petal Blizzard = swarm #ff8fd8 rain sky
+pokemon:Graveler | spin #c9a36a | Rollout = spin #c9a36a | Rock Slide = quake rain sky
+pokemon:Cloyster | ice | Icicle Spear = ice rain
+pokemon:Exeggutor | grip #ff8fd8 | Psychic = mind | Egg Bomb = orb #fff3d0 pose:toss rain
+pokemon:Zapdos | lightning | Thunder = lightning rain sky
+pokemon:Jynx | ice | Ice Punch = smash #a8ecff fin:hook
+pokemon:Sandslash|Alolan Sandslash | beast | Icicle Crash = ice rain sky | Blizzard = ice rain sky
+pokemon:Vulpix|Alolan Vulpix | ice pose:roar | Ice Beam = beam #a8ecff pose:roar | Blizzard = ice rain sky
+anime:Piccolo | beam #ffe45c | Special Beam Cannon = beam #ffb35a pose:aim | Hellzone Grenade = orb #ffe45c rain
+anime:Krillin | hand | Destructo Disc = throw #ffe45c | Scattering Bullet = wave #ffe45c rain
+anime:Jiren|Full Power | fists | Full Power Energy Wave = wave #ff5a5a | Power Impact barrage = orb #ff5a5a rain
+anime:Gohan|Ultimate Gohan | hand | Ultimate Kamehameha = wave | Masenko barrage = wave #ffe45c rain
+anime:Majin Buu|Super Buu | brute | Human Extinction Attack = beam #ff8fd8 rain sky | Absorption = grip #ff8fd8
+anime:Tobi (Obito Uchiha)|Ten-Tails Jinchūriki Obito | blade | Truth-Seeking Balls = orb #5a5a6e rain | Six Paths staff = blade
+harrypotter:Filius Flitwick | spell | Advanced charms = spell rain
+harrypotter:Thunderbird (Frank) | beast | Storm and lightning generation with wings = lightning rain sky
+actionmovies:Paris | arrow rain
+actionmovies:Robin of Locksley | arrow rain
+actionmovies:RoboCop | gun | Auto-9 burst = gun rain | Data spike = blade
+invincible:Mauler Twins | brute | Twin energy-weapon volley = beam #7dff9a pose:aim rain | Mauler backhand = smash
 // Who does and does not cast spells, in the pools still to be reviewed one by one (2026-12-27). A line
 // without the character's special leaves that special to the guess in effects.js.
-toons:Mickey Mouse | fists
-toons:Mickey Mouse|Sorcerer's Apprentice Mickey | spell | Enchanted Brooms = swarm #c08a5a
-toons:Elsa | ice
-toons:Genie | spell #6fc4ff
-toons:Jafar | spell #ff4d4d
-toons:Jafar|Genie Jafar | spell #ff4d4d
-toons:Ursula | spell #ffd25a
-toons:Hades | fire #6fc4ff
-toons:Maleficent | spell #7dff5a
-toons:Twilight Sparkle | spell #c58bff | Magic beam and teleport = beam #c58bff pose:gaze
-toons:Katara | water
-toons:Maui | blade | Magical fishhook strikes = blade
-toons:Po | hand | Chi manipulation = wave #ffd25a
-toons:Master Shifu | hand | Wuxi Finger Hold = smash #ffd25a
-toons:The Mask | fists | Pocket arsenal = anvil
-toons:Bugs Bunny | fists | Cartoon physics manipulation = anvil
-toons:Courage the Cowardly Dog | fists | Cartoon physics retaliation = anvil
-toons:Elastigirl | whip #ff6a4a | Elastic wrapping and binding = whip #ff6a4a
-toons:Plankton | fists
-toons:Violet | orb #b79bff pose:palm | Invisible force field expansion = orb #b79bff pose:palm
-toons:White Diamond | beam #ffffff pose:gaze | Color-draining ray = beam #ffffff pose:gaze
 muppets:Abby Cadabby | spell
 muppets:The Amazing Mumford | spell
 muppets:Cantus | notes | Spellcasting = notes
@@ -380,7 +584,6 @@ dc:Green Lantern (John Stewart)|Ascended John Stewart | construct | Cosmic energ
 dc:Booster Gold | beam #ffd25a | Force field projection = orb #ffd25a pose:palm
 dc:Aquaman|Water-Hand Aquaman | blade | Magical dispelling = water
 dc:Etrigan | flame | Mystical energy blasts = flame
-dc:Starfire | beam #7dff5a | All-out starbolt energy release = beam #7dff5a pose:both
 dc:Lex Luthor|Apex Lex | brute | Cosmic energy blasts = beam #7dff5a
 dc:Batman|Red Death Batman | blitz #ff4d4d | Red Death Speed Blitz = blitz #ff4d4d
 dc:Zoom (Hunter Zolomon) | blitz | Time-dilation punches = blitz
@@ -416,7 +619,6 @@ actionmovies:White Witch (Jadis) | ice
 actionmovies:Imhotep | quake
 actionmovies:Evelyn Carnahan | fists
 actionmovies:Thulsa Doom | blade | Serpent transformation = claw #8dff6a
-anime:Tobi (Obito Uchiha)|Ten-Tails Jinchūriki Obito | blade | Six Paths staff = blade | Truth-Seeking Balls = orb #5a5a6e
 anime:Hit | hand | Time-Skip strike = blitz #c58bff | Time Cage = reality #c58bff
 anime:Frieza | beam #ff5ad0 | Death Ball = orb #ff9a3c | Death Beam = beam #ff5ad0 pose:aim
 anime:Frieza|Golden Frieza | beam #ffd25a | Golden Death Beam = beam #ffd25a pose:aim | Death Ball = orb #ffd25a
@@ -453,7 +655,7 @@ rangers:White Ranger|Udonna · Mystic Force · White Mystic Ranger | spell #cfe8
     const [style, ...rest] = text.trim().split(/\s+/), look = { style };
     for (const w of rest) {
       if (/^#[0-9a-f]{6}$/i.test(w)) look.color = w;
-      else if (w === 'sky') look.sky = 1;
+      else if (w === 'sky' || w === 'rain') look[w] = 1;
       else if (/^(pose|fin):/.test(w)) look[w.startsWith('pose') ? 'pose' : 'finish'] = w.slice(w.indexOf(':') + 1);
       else throw new Error('Unknown word in an attack look: ' + w);
     }

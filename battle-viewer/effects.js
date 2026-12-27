@@ -71,13 +71,13 @@
     cosmic: '#fff3b0', reality: '#ff7bf0', grip: '#c58bff', mind: '#ff8fd8', swarm: '#c8e06a', rune: '#ffb347', spell: '#ff6b6b',
     gun: '#ffe08a', missile: '#ffb070', beam: '#7df9ff', claw: '#ffe9a8', blade: '#eaf4ff', spin: '#9fe8ff', smash: '#ffe9a8',
     jab: '#ffe9a8', cross: '#ffe9a8', combo: '#ffe9a8', swoop: '#dff3ff', stomp: '#e0c69a', volley: '#ffe08a', rebound: '#fff3b0', arrow: '#f4e3b8', throw: '#dfe7f2', ball: '#e07a2c', portal: '#ffb347', construct: '#5dff7a', web: '#f4f6ff', vines: '#5bbf5a',
-    wave: '#8fdcff', orb: '#8fdcff', arc: '#bfe6ff', drain: '#ff5a7a', notes: '#ffd95a', anvil: '#8d95a3', blitz: '#ffe45c' };
+    wave: '#8fdcff', orb: '#8fdcff', arc: '#bfe6ff', drain: '#ff5a7a', notes: '#ffd95a', anvil: '#8d95a3', backfire: '#ffb84d', blitz: '#ffe45c' };
   const LUNGE = new Set(['saber', 'claw', 'blade', 'spin', 'smash', 'jab', 'cross', 'combo', 'swoop', 'stomp', 'blitz']);
   const IMPACT = { fire: 'explosion', flame: 'explosion', missile: 'explosion', ice: 'frost', water: 'splash', quake: 'rocks', smash: 'rocks',
     stomp: 'rocks', reality: 'glitch', toxin: 'cloud', shadow: 'dark', cosmic: 'star', lightning: 'zap', rune: 'star', mind: 'rings', sonic: 'rings',
-    portal: 'star', construct: 'star', vines: 'rocks', wave: 'explosion', orb: 'explosion', drain: 'dark', notes: 'rings', anvil: 'rocks', blitz: 'zap' };
+    portal: 'star', construct: 'star', vines: 'rocks', wave: 'explosion', orb: 'explosion', drain: 'dark', notes: 'rings', anvil: 'rocks', backfire: 'explosion', blitz: 'zap' };
   // How the arms are held to let each style go (CASTS in moves.js); 'both' when nothing is said.
-  const POSE = { gun: 'aim', arrow: 'bow', eyebeam: 'gaze', flame: 'roar', sonic: 'roar', notes: 'roar', quake: 'pound', vines: 'pound', mind: 'temple', reality: 'call', cosmic: 'call', swarm: 'call', anvil: 'call',
+  const POSE = { gun: 'aim', arrow: 'bow', eyebeam: 'gaze', flame: 'roar', sonic: 'roar', notes: 'roar', quake: 'pound', vines: 'pound', mind: 'temple', reality: 'call', cosmic: 'call', swarm: 'call', anvil: 'call', backfire: 'call',
     whip: 'lash', throw: 'toss', ball: 'toss', web: 'palm', beam: 'palm', spell: 'palm', missile: 'aim', rune: 'swirl', portal: 'swirl', wave: 'wave', orb: 'lift', grip: 'grip', drain: 'grip', arc: 'lash' };
   // Where an ordinary attack is not hand to hand, by what the figure carries. A blade in the hand always comes first.
   const BY_PROP = { wand: 'spell', gun: 'gun', bow: 'arrow' }, MELEE_PROP = new Set(['sword', 'saber', 'saber2', 'axe', 'scythe', 'hammer', 'club', 'spear', 'trident', 'shield']);
@@ -88,6 +88,15 @@
   // Styles that kick the attacker back as they go off (in field units).
   const RECOIL = { gun: 7, missile: 16, beam: 9, fire: 9, eyebeam: 5, flame: 6, sonic: 7, cosmic: 6, ice: 5, spell: 4, rune: 5, wave: 14, orb: 10, arrow: 4, construct: 6 };
   const RELEASE = .22; // share of an attack spent winding up
+  /* A barrage: ten shots one after another, high over the fighters and down on the target, the last of them
+   * the blow that counts. What each style rains: */
+  const RAIN = { ball: 'ball', throw: 'disc', arrow: 'arrow', gun: 'tracer', missile: 'rocket', lightning: 'bolt', ice: 'shard', fire: 'fireball', flame: 'fireball', water: 'drop', quake: 'rock', blade: 'sword',
+    beam: 'comet', wave: 'comet', orb: 'comet', cosmic: 'comet', spell: 'comet', rune: 'comet', shadow: 'comet', arc: 'comet', swarm: 'petal' };
+  const RAIN_SHOTS = 10, RAIN_FIRST = .12, RAIN_FLIGHT = .16, RAIN_GAP = (.55 - RAIN_FIRST - RAIN_FLIGHT) / (RAIN_SHOTS - 1), RAIN_TIME = 3;
+  // When each shot of a barrage leaves and lands, as shares of the attack.
+  const rainShots = Array.from({ length: RAIN_SHOTS }, (_, j) => [RAIN_FIRST + j * RAIN_GAP, RAIN_FIRST + j * RAIN_GAP + RAIN_FLIGHT]);
+  // Names that say so themselves, for attacks nobody has reviewed yet.
+  const RAINS = /barrage|volley|\brain|\bhail|shower|salvo|meteor|blizzard|rapid fire|rock slide|icicle/i;
   const AFTER = { explosion: 'burn', frost: 'frost', zap: 'shock', cloud: 'fumes', dark: 'gloom' };
   const SPELL = ['#ff5a5a', '#5ad1ff', '#ffd95a', '#c58bff', '#7dff9a'];
   const SABER = ['#58b8ff', '#5dff7a', '#ff4b4b', '#c77dff', '#ffe45c'];
@@ -145,9 +154,9 @@
     }
     // One look per fighter for moves that are theirs (a saber keeps its colour), per attack otherwise.
     const own = attack.by && attack.by.id ? [...attack.by.id].reduce((a, ch) => a * 31 + ch.charCodeAt(0) | 0, 7) : attack.seed;
-    if (said) return { style, color: said.color || (attack.sig ? tint(style, attack.move || '', own) : COLOR[style]), lunge: LUNGE.has(style), impact: IMPACT[style] || 'burst', recoil: LUNGE.has(style) ? 0 : RECOIL[style] || 0,
-      pose: said.pose || POSE[style] || 'both', sky: said.sky || 0, finish: said.finish || '' };
-    return { style, pose: POSE[style] || 'both', sky: 0, finish: '', color: attack.sig ? tint(style, attack.move || '', own) : COLOR[style], lunge: LUNGE.has(style), impact: IMPACT[style] || 'burst', recoil: LUNGE.has(style) ? 0 : RECOIL[style] || 0 };
+    if (said) return { style, color: said.color || (attack.sig ? tint(style, attack.move || '', own) : COLOR[style]), lunge: LUNGE.has(style) && !said.rain, impact: IMPACT[style] || 'burst', recoil: LUNGE.has(style) ? 0 : RECOIL[style] || 0,
+      pose: said.pose || POSE[style] || 'both', rain: said.rain && RAIN[style] ? 1 : 0, sky: said.sky || 0, finish: said.finish || '' };
+    return { style, pose: POSE[style] || 'both', rain: attack.sig && RAIN[style] && !LUNGE.has(style) && RAINS.test(attack.move || '') ? 1 : 0, sky: 0, finish: '', color: attack.sig ? tint(style, attack.move || '', own) : COLOR[style], lunge: LUNGE.has(style), impact: IMPACT[style] || 'burst', recoil: LUNGE.has(style) ? 0 : RECOIL[style] || 0 };
   }
 
   // ------------------------------------------------------------ drawing helpers
@@ -245,7 +254,70 @@
     for (const p of list) spike(c, p[0], p[1], p[2], p[3], p[4], o.pal, 1 - o.melt * .5);
   }
 
-  /* fx: { style, color, u (0..1 over the attack), k (0..1 from the release to the landing), t, ax, ay, bx, by,
+  // One shot of a barrage, pointing the way it flies.
+  function shot(c, kind, x, y, dir, r, col, t, j) {
+    const ink = '#1c1c24';
+    if (kind === 'rocket') for (let q = 1; q < 7; q++) { c.globalAlpha = .4 * (1 - q / 7); c.fillStyle = q < 3 ? '#ffd06a' : '#c9c9c9'; dot(c, x - Math.cos(dir) * q * 8, y - Math.sin(dir) * q * 8, 3 + q * .9); }
+    if (kind === 'fireball') { glow(c, x, y, r * 3, col, .5); for (let q = 0; q < 3; q++) { c.globalAlpha = .75; streak(c, x, y, dir + Math.sin(t * 24 + q * 2 + j) * .16, r * (4.6 - q), r * (1 - q * .22), q % 2 ? '#ffd06a' : col); } }
+    if (kind === 'comet') { glow(c, x, y, r * 2.4, col, .6); c.globalAlpha = .85; streak(c, x, y, dir, r * 5, r * .8, col); }
+    if (kind === 'tracer') { c.globalAlpha = .95; streak(c, x, y, dir, 44, 3.2, col); }
+    if (kind === 'ball') { c.globalAlpha = .28; streak(c, x, y, dir, r * 3.4, r * .9, col); }
+    c.globalAlpha = 1; c.save(); c.translate(x, y); c.rotate(dir); c.lineJoin = 'round';
+    switch (kind) {
+      case 'ball': c.rotate(t * 14 + j); c.fillStyle = col; dot(c, 0, 0, r); c.strokeStyle = '#2b1d10'; c.lineWidth = 1.5; c.beginPath(); c.arc(0, 0, r, 0, 7); c.stroke(); line(c, -r, 0, r, 0); line(c, 0, -r, 0, r); break;
+      case 'disc': c.rotate(t * 20 + j); c.fillStyle = col; c.strokeStyle = ink; c.lineWidth = 1.6; c.beginPath(); c.roundRect(-r * .65, -r * .95, r * 1.3, r * 1.9, r * .25); c.fill(); c.stroke(); c.fillStyle = '#fff'; dot(c, 0, 0, r * .3); break;
+      case 'arrow': c.strokeStyle = '#8a5a30'; c.lineWidth = 2.6; line(c, -26, 0, 0, 0); c.fillStyle = col; c.beginPath(); c.moveTo(9, 0); c.lineTo(-3, -5); c.lineTo(-3, 5); c.fill(); c.strokeStyle = col; c.lineWidth = 2; for (const s of [-1, 1]) line(c, -20, 0, -28, s * 5); break;
+      case 'rocket': c.fillStyle = '#eef1f5'; c.strokeStyle = ink; c.lineWidth = 1.5; c.beginPath(); c.moveTo(10, 0); c.lineTo(4, -4); c.lineTo(-9, -4); c.lineTo(-9, 4); c.lineTo(4, 4); c.closePath(); c.fill(); c.stroke(); c.fillStyle = col; c.beginPath(); c.moveTo(10, 0); c.lineTo(4, -4); c.lineTo(4, 4); c.fill(); c.fillRect(-10, -7, 4, 14); break;
+      case 'shard': c.fillStyle = col; c.beginPath(); c.moveTo(r * 1.9, 0); c.lineTo(-r * 1.2, -r * .55); c.lineTo(-r * 1.6, 0); c.lineTo(-r * 1.2, r * .55); c.fill(); c.fillStyle = '#fff'; c.beginPath(); c.moveTo(r * 1.9, 0); c.lineTo(-r * 1.2, -r * .55); c.lineTo(-r * .9, 0); c.fill(); break;
+      case 'drop': c.fillStyle = col; c.beginPath(); c.moveTo(-r * 2.2, 0); c.quadraticCurveTo(0, -r, r * .6, -r * .5); c.quadraticCurveTo(r * 1.2, 0, r * .6, r * .5); c.quadraticCurveTo(0, r, -r * 2.2, 0); c.fill(); c.fillStyle = '#fff'; dot(c, r * .3, -r * .2, r * .22); break;
+      case 'rock': c.rotate(t * 5 + j); c.fillStyle = '#8a6a44'; c.strokeStyle = '#2b1d10'; c.lineWidth = 1.6; c.beginPath(); for (let q = 0; q < 7; q++) { const a = q * .898, rr = r * (.95 + hash(j * 9 + q) * .5); c.lineTo(Math.cos(a) * rr, Math.sin(a) * rr); } c.closePath(); c.fill(); c.stroke(); c.fillStyle = '#c9a36a'; dot(c, -r * .3, -r * .35, r * .3); break;
+      case 'sword': c.fillStyle = col; c.strokeStyle = ink; c.lineWidth = 1.2; c.beginPath(); c.moveTo(16, 0); c.lineTo(9, -3.4); c.lineTo(-10, -3.4); c.lineTo(-10, 3.4); c.lineTo(9, 3.4); c.closePath(); c.fill(); c.stroke(); c.fillStyle = '#5c4630'; c.fillRect(-13, -7, 3.4, 14); c.fillRect(-21, -2, 8, 4); break;
+      case 'petal': c.rotate(Math.sin(t * 9 + j * 2) * .8); c.fillStyle = col; c.beginPath(); c.ellipse(0, 0, r * 1.2, r * .5, 0, 0, 7); c.fill(); c.strokeStyle = '#fff'; c.lineWidth = 1.2; line(c, -r, 0, r, 0); break;
+      case 'comet': case 'fireball': c.fillStyle = '#fff'; dot(c, 0, 0, r * .55); break;
+      default: c.fillStyle = '#fff'; dot(c, 0, 0, 2);
+    }
+    c.restore();
+  }
+  function drawRain(c, fx) {
+    const { style, color: col, u, t, ax, ay, bx, by, seed, rA, rT } = fx, kind = RAIN[style], footT = fx.footT || rT, dir = bx < ax ? -1 : 1, r = (kind === 'ball' ? 9.5 : kind === 'rock' || kind === 'shard' ? 11 : 8) * clamp(fx.power, .85, 1.25);
+    c.save(); c.lineCap = 'round'; c.lineJoin = 'round';
+    if (kind !== 'ball' && kind !== 'disc' && kind !== 'arrow' && u < .5) glow(c, ax, ay, (12 + 20 * clamp(u / RAIN_FIRST, 0, 1) + Math.sin(t * 40) * 3), col, .6 * clamp((.5 - u) / .1, 0, 1));
+    // Out of the sky comes a downpour: two more fall round the target for each one that counts.
+    if (fx.sky && kind !== 'bolt') for (let j = 0; j < RAIN_SHOTS * 2; j++) {
+      const q = (u - RAIN_FIRST - j * RAIN_GAP / 2) / RAIN_FLIGHT; if (q <= 0 || q >= 1.3) continue;
+      const ex = bx + (hash(seed + j * 19) - .5) * 190, ey = by + footT * (.7 + hash(seed + j * 23) * .5), sx = ex - dir * 90, sy = by - 300, v = Math.min(1, q);
+      if (q < 1) shot(c, kind, lerp(sx, ex, v), lerp(sy, ey, v), Math.atan2(ey - sy, ex - sx), r * (.8 + hash(seed + j) * .5), col, t, j + 40);
+      else { c.globalAlpha = 1 - (q - 1) / .3; c.strokeStyle = col; c.lineWidth = 2; c.beginPath(); c.ellipse(ex, ey, 6 + 40 * (q - 1), 3 + 14 * (q - 1), 0, 0, 7); c.stroke(); }
+    }
+    rainShots.forEach(([off, on], j) => {
+      const last = j === RAIN_SHOTS - 1, q = (u - off) / (on - off); if (q <= 0) return;
+      // They come down all over the target; the last one is dead centre.
+      const ex = last ? bx : bx + (hash(seed + j * 7) - .5) * rT * 2.2, ey = last ? by : by + (hash(seed + j * 11) - .62) * footT * 1.1;
+      if (kind === 'bolt') {
+        const v = (u - on + .03) / .08; if (v < 0 || v > 1) return;
+        const x0 = ex - dir * (30 + hash(seed + j) * 60), flick = Math.floor(t * 30), pts = jagged(x0, by - 420, ex, last ? by : by + footT, seed + j * 31 + flick, 20, 9); glowLine(c, pts, col, 3.6 * (1 - v * .6)); glowLine(c, jagged(pts[4][0], pts[4][1], pts[4][0] + (j % 2 ? 46 : -46), pts[4][1] + 60, seed + j + flick, 9, 4), col, 1.5);
+        glow(c, ex, last ? by : by + footT, 30, col, .8 * (1 - v)); return;
+      }
+      // From above they fall straight; from the hand they go up and over. Bullets fly flat.
+      const sx = fx.sky ? ex - dir * (70 + hash(seed + j) * 60) : ax + dir * rA * .5, sy = fx.sky ? by - 260 - hash(seed + j * 3) * 60 : ay, high = fx.sky ? 0 : kind === 'tracer' ? 4 : 62 + hash(seed + j * 5) * 46;
+      const at = v => [lerp(sx, ex, v), lerp(sy, ey, v) - Math.sin(v * Math.PI) * high];
+      if (q < 1) {
+        const p = at(q), b = at(Math.max(0, q - .06));
+        shot(c, kind, p[0], p[1], Math.atan2(p[1] - b[1], p[0] - b[0]), r, col, t, j);
+        if (kind === 'tracer' && q < .3) { c.globalAlpha = 1; c.fillStyle = '#fff6c9'; star(c, sx + dir * 12, sy, 6 + 12 * (1 - q / .3), 5, j * 1.7); }
+      } else {
+        // Each one leaves its mark: a puff, and a ball or a stone bounces off.
+        const v = (u - on) / .13; if (v > 1) return;
+        c.globalAlpha = (1 - v) * .8; c.strokeStyle = kind === 'ball' ? '#fff' : col; c.lineWidth = 3 * (1 - v) + .6; c.beginPath(); c.arc(ex, ey, 5 + 17 * easeOut(v), 0, 7); c.stroke();
+        for (let i = 0; i < 4; i++) { const a = hash(seed + j * 13 + i) * 6.283, d = 8 + 20 * easeOut(v); c.lineWidth = 2; line(c, ex + Math.cos(a) * d * .7, ey + Math.sin(a) * d * .7, ex + Math.cos(a) * d, ey + Math.sin(a) * d); }
+        if (kind === 'rocket' || kind === 'fireball') { c.fillStyle = '#ff7a1a'; c.globalAlpha = .7 * (1 - v); dot(c, ex, ey, 14 * easeOut(v)); c.fillStyle = '#ffe9a8'; dot(c, ex, ey, 8 * (1 - v)); }
+        if ((kind === 'ball' || kind === 'rock') && !last) { const w = hash(seed + j * 17) < .5 ? -1 : 1; c.globalAlpha = 1 - v * v; shot(c, kind, ex + w * 46 * v, ey - 34 * v + 66 * v * v, 0, r * (kind === 'rock' ? .6 : 1), col, t, j); }
+      }
+    });
+    c.restore();
+  }
+
+  /* fx: { style, color, rain, sky, u (0..1 over the attack), k (0..1 from the release to the landing), t, ax, ay, bx, by,
    *       power, seed, rA, rT, big, footA, footT (how far the feet are below ax/ay and bx/by), air (no ground here) } */
   function draw(c, fx) {
     const { style, color: col, u, k, t, ax, ay, bx, by, power, seed, rA, rT } = fx;
@@ -253,6 +325,7 @@
     const P = q => [ax + dx * q, ay + dy * q];
     const ang = Math.atan2(dy, dx);
     const footA = fx.footA || 0, footT = fx.footT || 0;
+    if (fx.rain && RAIN[style]) { drawRain(c, fx); return; }
     c.save(); c.lineCap = 'round'; c.lineJoin = 'round';
     if (GATHER.has(style)) gather(c, ax + ux * rA * .9, ay + uy * rA * .9, u, t, seed, col, Math.min(1.4, power));
     switch (style) {
@@ -607,6 +680,29 @@
         c.fillStyle = col; c.strokeStyle = '#1c1c24'; c.lineWidth = 3; c.beginPath(); for (const [px, py] of [[-34, -24], [26, -24], [26, -12], [12, -6], [10, 6], [20, 14], [20, 20], [-20, 20], [-20, 14], [-10, 6], [-12, -4], [-26, -12]]) c.lineTo(px, py); c.closePath(); c.fill(); c.stroke(); c.restore();
         break;
       }
+      case 'backfire': {
+        // Up goes the sign, and the target's own shotgun, aimed at the attacker, bends round and goes off in the target's face.
+        const d = ux < 0 ? -1 : 1, up = clamp(u / .16, 0, 1) * clamp((1 - u) / .08, 0, 1), face = by - footT * .5;
+        if (up > 0) {
+          const w = 78, h = 44, sy = ay - 74 - 10 * easeOut(up) + Math.sin(t * 9) * 1.5; c.save(); c.globalAlpha = up; c.strokeStyle = '#6b4a2a'; c.lineWidth = 5; line(c, ax + d * 17, ay + 8, ax + d * 17, sy);
+          c.translate(ax + d * 17, sy - h / 2); c.rotate(Math.sin(t * 7) * .04); c.fillStyle = '#ffd95a'; c.strokeStyle = '#1c1c24'; c.lineWidth = 3; c.beginPath(); c.roundRect(-w / 2, -h / 2, w, h, 4); c.fill(); c.stroke();
+          c.fillStyle = '#1c1c24'; c.font = '900 17px system-ui, sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('DUCK', 0, -9); c.fillText('SEASON', 0, 10); c.restore();
+        }
+        const g = clamp((u - .14) / .12, 0, 1); if (!g || u > .95) break;
+        const turn = easeInOut(clamp((u - .32) / .17, 0, 1)), boom = clamp((u - .55) / .4, 0, 1), hx = bx - d * rT * .55, hy = by - footT * .02;
+        c.save(); c.globalAlpha = g * (u > .85 ? (.95 - u) / .1 : 1); c.lineCap = 'round';
+        // The stock stays in the target's hands; only the barrel turns round.
+        const tipX = lerp(hx - d * 50, bx - d * rT * .5, turn), tipY = lerp(hy - 6, face, turn), midX = hx - d * lerp(26, 44, turn), midY = lerp(hy - 3, face + 14, turn);
+        for (const [lw, colour] of [[11, '#1c1c24'], [6.5, '#8d95a3']]) { c.strokeStyle = colour; c.lineWidth = lw; c.beginPath(); c.moveTo(hx, hy); c.quadraticCurveTo(midX, midY, tipX, tipY); c.stroke(); }
+        for (const [lw, colour] of [[14, '#1c1c24'], [9, '#8a5a30']]) { c.strokeStyle = colour; c.lineWidth = lw; line(c, hx, hy, hx + d * 22, hy + 9); }
+        if (boom) {
+          // Petals of split barrel, a flash and a cloud of soot.
+          c.strokeStyle = '#5b6370'; c.lineWidth = 3.5; for (const s of [-1.1, -.4, .4, 1.1]) line(c, tipX, tipY, tipX + d * Math.cos(s) * 11, tipY + Math.sin(s) * 11);
+          if (boom < .35) { const f = 1 - boom / .35; c.globalAlpha = f; c.fillStyle = '#ffe08a'; star(c, tipX + d * 10, tipY, 34 + 20 * boom, 9, t * 5); c.fillStyle = '#fff'; star(c, tipX + d * 10, tipY, 20, 7, -t * 5); }
+          for (let j = 0; j < 9; j++) { c.globalAlpha = .55 * (1 - boom); c.fillStyle = j % 3 ? '#2a2a2e' : '#77777f'; dot(c, bx + (hash(seed + j) - .5) * 52, face + (hash(seed + j + 9) - .5) * 34 - boom * 40, 8 + boom * 18); }
+        }
+        c.restore(); break;
+      }
       case 'blitz': {
         // Too fast to follow: a zigzag of light through the target, hit after hit.
         if (u < .16 || u > .85) break;
@@ -744,7 +840,7 @@
     c.restore();
   }
 
-  const api = { styleOf, ordinary, kindOf, COLOR, FIGHTS, draw, drawImpact, drawAfter, drawMark, RULES, LUNGE, AFTER, RELEASE };
+  const api = { styleOf, ordinary, kindOf, COLOR, FIGHTS, RAIN, RAIN_TIME, rainShots, draw, drawImpact, drawAfter, drawMark, RULES, LUNGE, AFTER, RELEASE };
   if (root) root.DA_BATTLE_FX = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : typeof globalThis !== 'undefined' ? globalThis : null);

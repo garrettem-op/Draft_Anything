@@ -208,14 +208,15 @@
             e.shot = { solo: true, e, att: e.A, def: e.T, t0: t, ti: e.ti, end: e.ti + 1.35, mid: 0, dir: e.side ? -1 : 1, zoom: clamp(420 / figH(e.T), 1.8, 3), contacts: [], dust: [], at: 'mid' };
             duels.push(e.shot);
           } else if (how === 'shot') {
-            const D = MOVES.shot({ t0: t, d: 1.7, release: REL, grip: e.style === 'grip' || e.style === 'vines', cast: e.pose });
-            Object.assign(D, { e, att: e.A, def: e.T, dir: e.side ? -1 : 1, mid: .4, gap: (figH(e.A) + figH(e.T)) / 200 * 215, zoom: clamp(330 / tall, 1.6, 2.9) });
-            e.duel = D; e.d = 1.7; e.t = D.t; e.ti = D.ti; duels.push(D); e.A.duels.push(D); e.T.duels.push(D);
+            const d = e.rain ? FX.RAIN_TIME : 1.7, D = MOVES.shot({ t0: t, d, release: e.rain ? FX.rainShots[0][0] : REL, volley: e.rain ? FX.rainShots : null, grip: e.style === 'grip' || e.style === 'vines', cast: e.pose });
+            Object.assign(D, { e, att: e.A, def: e.T, dir: e.side ? -1 : 1, mid: .4, gap: (figH(e.A) + figH(e.T)) / 200 * 215, zoom: e.rain || e.style === 'backfire' ? clamp(250 / tall, 1.4, 2.3) : clamp(330 / tall, 1.6, 2.9) });
+            e.duel = D; e.d = d; e.t = D.t; e.ti = D.ti; duels.push(D); e.A.duels.push(D); e.T.duels.push(D);
           } else if (how) {
             const D = MOVES.exchange({ t0: t, seed: i * 31 + 7, move: e.sig ? e.move : '', ko: !!e.ko, finish: e.finish, a: kitOf(e.A, e), b: kitOf(e.T) });
             Object.assign(D, { e, att: e.A, def: e.T, dir: e.side ? -1 : 1, mid: .22, gap: (figH(e.A) + figH(e.T)) / 200 * 88, zoom: clamp(500 / tall, 2, 4) });
             e.duel = D; e.d = 1; e.ti = D.ti; e.t = D.ti - .55; duels.push(D); e.A.duels.push(D); e.T.duels.push(D);
           }
+          if (e.rain && !how) { e.d = 1.3; e.ti = e.t + e.d * .55; }
           if (MOVES && e.lunge && !e.duel) {
             if (e.A.figure) e.A.moves.push(MOVES.strike({ t: e.t, d: e.d, ti: e.ti, seed: i * 31 + 7, style: e.style, sig: e.sig, move: e.move, finish: e.finish, by: kitOf(e.A, e) }));
             if (e.T.figure) e.T.moves.push({ track: MOVES.reaction({ ti: e.ti, miss: e.type === 'miss', seed: i * 31 + 7 }) });
@@ -306,7 +307,8 @@
       if (!e.A || !e.T) continue;
       // What the blow sounds like and when: once as it is released, once as it lands.
       const cue = (kind, when, x) => tl.cues.push({ t: when, kind, style: e.style, impact: e.impact, power: weight(e), pan: x / VW * 2 - 1, seed: e.i });
-      if (!e.lunge || e.sig) cue('cast', e.t + e.d * REL, e.A.home.x);
+      if (e.rain) FX.rainShots.forEach(([off, on], j) => { if (j % 2 === 0) cue('cast', e.t + e.d * off, e.A.home.x); else if (j < FX.rainShots.length - 1) tl.cues.push({ t: e.t + e.d * on, kind: 'block', style: e.style, impact: 'burst', power: .3, pan: e.T.home.x / VW * 2 - 1, seed: e.i + j }); });
+      else if (!e.lunge || e.sig) cue('cast', e.t + e.d * REL, e.A.home.x);
       cue(e.type === 'miss' ? 'miss' : e.ko ? 'ko' : 'hit', e.ti, e.T.home.x);
       if (e.ko) cue('fall', e.ti + .02 + THROW, e.T.home.x);
       if (e.duel) for (const q of e.duel.contacts) tl.cues.push({ t: q.t, kind: q.dodge ? 'miss' : 'block', style: q.blade ? 'blade' : 'jab', impact: 'burst', power: .2, pan: e.T.home.x / VW * 2 - 1, seed: e.i * 9 + Math.round(q.t * 10) });
@@ -1100,7 +1102,7 @@
     const home = e.lunge || e.duel ? a : fighterBase(tl, e.A, t);
     // They leave the eyes, the mouth, the hands or the sky, wherever this one comes from.
     const up = e.lunge || !MOVES || !e.A.figure ? 0 : (MOVES.CASTS[e.pose] || MOVES.CASTS.both)[2] * figH(e.A), out = HANDS.has(e.style) ? Math.cos(Math.atan2(ty - a.y, tx - a.x)) * figH(e.A) * .24 : 0;
-    if (u <= 1) FX.draw(c, { style: e.style, color: e.color, move: e.move, u, k: clamp((u - REL) / (.55 - REL), 0, 1), t, footA: feet(e.A) + up, footT: feet(e.T), air: tl.air, ax: e.lunge ? a.x : home.x + out, ay: (e.lunge ? ay : home.y - (e.A.flyer && !e.duel ? 12 : 0)) - up, sky: e.sky, hx: e.A.home.x, hy: e.A.home.y,
+    if (u <= 1) FX.draw(c, { style: e.style, color: e.color, move: e.move, u, k: clamp((u - REL) / (.55 - REL), 0, 1), t, footA: feet(e.A) + up, footT: feet(e.T), air: tl.air, ax: e.lunge ? a.x : home.x + out, ay: (e.lunge ? ay : home.y - (e.A.flyer && !e.duel ? 12 : 0)) - up, sky: e.sky, rain: e.rain, hx: e.A.home.x, hy: e.A.home.y,
       bx: tx, by: ty, px: a.x, py: ay, power, seed: e.i * 131 + 7, rA: e.A.r, rT: e.T.r, big });
     if (v >= 0 && !miss) {
       const R = (e.impact === 'star' || e.style === 'rebound' ? 140 : big ? 90 : 46) * power * (e.ko ? 1.5 : 1) * (e.duel || e.shot ? .5 : 1); // close in, half the size fills the picture
