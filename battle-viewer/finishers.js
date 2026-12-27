@@ -534,6 +534,196 @@ pokemon:Clefairy | Metronome | airstrike obj=star | @ Pokémon
 nba:Michael Jordan | Air Jordan | squash obj=ball size=1.2 self word="POSTERIZED!" | @ NBA
 nba:LeBron James | Chalk Toss Slam | squash obj=ball size=1.2 self word="SLAM!" | @ NBA
 nba:Shaquille O'Neal | Backboard Breaker | squash obj=ball size=1.5 self word="SHAQ ATTACK!" | @ NBA
+// Marvel, second batch
+mcu:Iron Man|Bleeding Edge Iron Man | Energy Hammer | plant color=#ffd23f word="CLANG!" | @ Invincible Iron Man
+mcu:Iron Man|Model Prime Iron Man | Morphing Blades | iai color=#ffb347 | @ Invincible Iron Man
+mcu:Iron Man|Superior Iron Man | Endo-Sym | drag color=#dfe7f2 eyes=#58c8ff | @ Superior Iron Man
+mcu:Iron Man|Godbuster Iron Man | Godbuster | beam pose=palm color=#ffd23f size=1.6 | @ Tony Stark: Iron Man
+mcu:Iron Man|Nanotech Mark L | Get Lost, Squidward | rampage ride=spark self color=#58c8ff word="NANOTECH!" | @ Avengers: Infinity War (2018)
+mcu:Captain America|Worthy Captain America | I Knew It | mjolnir | @ Avengers: Endgame (2019)
+mcu:Captain America|Hydra Supreme (Steve Rogers) | Hail Hydra | arrest word="SILENCED!" | @ Secret Empire (2017)
+mcu:Thor|King Thor | All-Father Thunder | tempest color=#ffd23f | @ Thor: God of Thunder
+mcu:Thor|Herald of Thunder Thor | Power Cosmic Storm | tempest color=#c9d8ff | @ Thor (2020)
+mcu:Thor|Necrosword Thor | All-Black | airstrike obj=blade color=#5a4a7a | @ King Thor (2019)
+mcu:Hulk|World Breaker Hulk | World Breaker | quake glow=#8dff6a word="WORLD BREAKER!" | @ https://gamerblurb.com/articles/marvel-rivals-all-ultimates-ults-list-and-what-they-do
+mcu:Hulk|Immortal Hulk | The Green Door | drag color=#2a5a2a eyes=#8dff6a | @ Immortal Hulk (2018)
+mcu:Hulk|Maestro Hulk | Bow to the Maestro | plant color=#6a7a52 say="Kneel." | @ Hulk: Future Imperfect (1992)
+mcu:Hulk|Green Scar Hulk | Warbound | greatsword color=#b8c0c8 whole | @ Planet Hulk
+mcu:Hulk|Titan Hulk | Gamma Tsunami | quake glow=#5dff7a word="TITAN SMASH!" | @ https://strategywiki.org/wiki/Marvel_vs._Capcom_3:_Fate_of_Two_Worlds/Marvel
+mcu:Bruce Banner | That's My Secret | rampage ride=boar self color=#4a9a3c say="I'm always angry." word="HULK!" | @ The Avengers (2012)
+mcu:Hawkeye|Goliath (Clint Barton) | Goliath | squash obj=fist self color=#8a5ac0 size=1.3 | @ Avengers (1963)
+mcu:Kate Bishop | Watch This! | shrinkray color=#a65cff say="Watch this!" | @ https://marvel-contestofchampions.fandom.com/wiki/Kate_Bishop
+mcu:Spider-Man|Symbiote Spider-Man | Black Suit | drag color=#1c1c26 eyes=#ffffff | @ Spider-Man 3 (2007)
+mcu:Spider-Man|Cosmic Spider-Man (Captain Universe) | Enigma Force | onepunch color=#8fd0ff glow=#8fd0ff word="COSMIC!" | @ Spectacular Spider-Man (1989)
+mcu:Spider-Man|Iron Spider | Instant Kill... Declined | webbed card="neighborhood Spider-Man" | @ Avengers: Infinity War (2018)
+mcu:Doctor Strange|Black Priest Doctor Strange | One Word | curse color=#c9b6ff say="..." | @ New Avengers (2013)
+mcu:Doctor Strange|Defender Strange | Conjured Blades | airstrike obj=blade flat color=#ff9a3c | @ Doctor Strange in the Multiverse of Madness (2022)
+mcu:Doctor Strange|Damnation Ghost Rider | Penance Stare | stare fire color=#ff8a2a say="Look into my eyes." | @ Doctor Strange: Damnation
+mcu:Black Panther|King of the Dead Black Panther | Army of the Dead | swarm kind=ghost color=#a678ff word="WAKANDA!" | @ New Avengers (2013)
+mcu:Black Panther|Intergalactic Emperor T'Challa | Bast's Descent | chomp kind=plain color=#2a2440 | @ https://gamerblurb.com/articles/marvel-rivals-all-ultimates-ults-list-and-what-they-do
+mcu:Captain Marvel|Binary (Carol Danvers) | White Hole | bomb fly color=#ff9a3c size=1.3 | @ Uncanny X-Men (1963)
+mcu:The Wasp | In and Out | bugsize color=#ffd23f | @ Ant-Man and the Wasp (2018)
+mcu:Janet van Dyne | Wasp's Sting | bugsize color=#ffe98a word="STUNG!" | @ Avengers (1963)
+mcu:Hank Pym | Ant Army | swarm kind=ant color=#5a2a1a word="ANTS!" | @ Ant-Man (2015)
+mcu:Falcon | On Your Left | rampage ride=spark self color=#c0392b say="On your left." word="WHOOSH!" | @ Captain America: The Winter Soldier (2014)
+mcu:Falcon|Damnation Ghost Rider | Penance Stare | stare fire color=#ff8a2a | @ Doctor Strange: Damnation
+mcu:Winter Soldier|White Wolf (Bucky Barnes) | Kraken Impact | onepunch color=#c9d2dc glow=#58c8ff word="KRAKEN!" | @ https://gamerblurb.com/articles/marvel-rivals-all-ultimates-ults-list-and-what-they-do
+mcu:Winter Soldier|Captain America (Bucky Barnes) | Shield and Pistol | shoot walk | @ Captain America (2005)
+mcu:War Machine|Iron Patriot (Rhodey) | Red, White and Boom | airstrike obj=missile flat color=#ff5a4b | @ Iron Man 3 (2013)
+mcu:Pepper Potts | Rescue | beam pose=palm color=#8fd0ff | @ Iron Man 3 (2013)
+mcu:Howard Stark | Stark Expo | rampage ride=car color=#c0392b word="VROOM!" | @ Captain America: The First Avenger (2011)
+mcu:Happy Hogan | Badge Required | arrest say="Where's your badge?" word="ESCORTED OUT!" | @ Iron Man 3 (2013)
+mcu:Gamora | Deadliest Woman in the Galaxy | iai color=#8dffb0 | @ Guardians of the Galaxy (2014)
+mcu:Nebula | Shock Batons | zap color=#58c8ff | @ Guardians of the Galaxy (2014)
+mcu:Cosmo the Spacedog | Good Dog | forcefield color=#ffb8dc | @ Guardians of the Galaxy Vol. 3 (2023)
+mcu:Adam Warlock | Golden Comet | launch color=#ffd23f | @ Guardians of the Galaxy Vol. 3 (2023)
+mcu:Adam Warlock|Magus (Corrupted Warlock) | The Magus Feeds | souls color=#c98bff | @ Strange Tales (1951)
+mcu:Taserface | Metaphorical | zap color=#ffe45c say="I am Taserface!" | @ Guardians of the Galaxy Vol. 2 (2017)
+mcu:Taserface|Overkill | Overkill | bomb color=#ff5a4b | @ Guardians of the Galaxy
+mcu:Ayo | Spear of the Dora Milaje | launch color=#ffd23f say="The Dora Milaje have jurisdiction." | @ The Falcon and the Winter Soldier (2021)
+mcu:Shuri | Panther Gauntlets | beam pose=palm color=#a678ff | @ Black Panther (2018)
+mcu:M'Baku | Glory to Hanuman | flail say="Glory to Hanuman!" | @ Black Panther (2018)
+mcu:Nakia | Ring Blades | whirl color=#8dffb0 word="RING BLADES!" | @ Black Panther (2018)
+mcu:Namor | Horn of Proteus | chomp kind=dragon color=#3a7a8a | @ https://gamerblurb.com/articles/marvel-rivals-all-ultimates-ults-list-and-what-they-do
+mcu:Namor|Phoenix Five Namor | Phoenix Tide | rampage ride=wave color=#ff8a3c word="TIDE!" | @ Avengers vs. X-Men (2012)
+mcu:Attuma | Tide of Talokan | rampage ride=wave color=#2a6a9a word="SPLASH!" | @ Black Panther: Wakanda Forever (2022)
+mcu:Ironheart | Heart Beam | beam pose=palm color=#ff8fc8 | @ Ironheart (2025)
+mcu:Valkyrie | Dragonfang | rampage ride=horse color=#ffffff word="VALKYRIE!" | @ Thor: Love and Thunder (2022)
+mcu:Odin|Young Odin (Prehistoric Avengers) | First Host | plant color=#ffd23f | @ Marvel Legacy (2017)
+mcu:Odin|Odin in Destroyer Armor | The Destroyer | beam from=eyes color=#ff8a2a size=1.5 | @ Thor (2011)
+mcu:Hela | Goddess of Death | airstrike obj=blade color=#3f8a62 | @ Thor: Ragnarok (2017)
+mcu:Hela | Night Wings | swarm kind=crow color=#454558 word="CAW!" | @ https://gamerblurb.com/articles/marvel-rivals-all-ultimates-ults-list-and-what-they-do
+mcu:Heimdall | Open the Bifrost | orbit | @ Thor (2011)
+mcu:Sif | Shield-Maiden | iai color=#ff5a4b | @ Thor (2011)
+mcu:Korg | Pamphlets | squash obj=meteor color=#8a7a62 say="Piss off, ghost!" | @ Thor: Ragnarok (2017)
+mcu:Hercules | The Gift of Battle | whirl color=#ffd23f word="OLYMPUS!" | @ Incredible Hercules
+mcu:Thanos|King Thanos | End of All Things | greatsword color=#8d6bff | @ Thanos (2016)
+mcu:Ultron|Phalanx Ultron | Assimilation | candy color=#ffd23f | @ Annihilation: Conquest (2007)
+mcu:Ultron|Ultron Pym | Father and Son | bugsize color=#ff5a4b word="FATHER!" | @ Avengers: Rage of Ultron (2015)
+mcu:Red Skull | Tesseract Pistol | shoot plasma color=#58c8ff | @ Captain America: The First Avenger (2011)
+mcu:Red Skull|Red Onslaught | Wave of Hatred | copycat color=#ff3b2a word="HATE!" | @ Avengers & X-Men: AXIS (2014)
+mcu:Vulture | Dropped From a Great Height | piledriver word="SPLAT!" | @ Spider-Man: Homecoming (2017)
+mcu:Sandman | Sandstorm | tempest sand | @ Spider-Man 3 (2007)
+mcu:Ego | The Expansion | drag color=#58a8ff eyes=#ffffff | @ Guardians of the Galaxy Vol. 2 (2017)
+mcu:Ronan the Accuser | You Are Accused | plant color=#6a5aa0 say="I accuse you." | @ Guardians of the Galaxy (2014)
+mcu:Abomination | Give Me a Real Fight | flail | @ The Incredible Hulk (2008)
+mcu:Whiplash | Grand Prix | lash color=#ffb347 | @ Iron Man 2 (2010)
+mcu:Obadiah Stane | Iron Monger | squash obj=fist self color=#6a7078 size=1.3 | @ Iron Man (2008)
+mcu:The Collector | One for the Collection | snowglobe color=#c9b6ff | @ Guardians of the Galaxy (2014)
+mcu:Grandmaster | The Melt Stick | toasty hands color=#ffd23f word="MELTED!" | @ Thor: Ragnarok (2017)
+mcu:Wong | Sling Ring | portal color=#ffb347 | @ Doctor Strange (2016)
+mcu:Mordo | The Bill Comes Due | souls close color=#5dff9a say="The bill comes due." | @ Doctor Strange (2016)
+mcu:Xu Wenwu | Ten Rings | airstrike obj=laser flat color=#58a8ff | @ Shang-Chi and the Legend of the Ten Rings (2021)
+mcu:Katy | Into the Neck | shoot one color=#ffb347 | @ Shang-Chi and the Legend of the Ten Rings (2021)
+mcu:Ms. Marvel | Embiggen | squash obj=fist color=#c98bff size=1.2 say="Embiggen!" | @ Ms. Marvel (2014)
+mcu:She-Hulk | Road Rage | rampage ride=car color=#3f9a4a word="ROAD RAGE!" | @ https://tvtropes.org/pmwiki/pmwiki.php/Characters/MarvelVsCapcom3MarvelCharacters
+mcu:Moon Knight|Mr. Knight | Dapper Batons | clonk kind=cane color=#ffffff | @ Moon Knight (2022)
+mcu:Moon Knight|Jake Lockley (Moon Knight) | Blackout | blackout color=#ffffff | @ Moon Knight (2022)
+mcu:Yelena Belova | Such a Poser | flurry fin=kick say="Such a poser." color=#ffe98a | @ Black Widow (2021)
+mcu:Red Guardian | KGB Beatdown | flurry color=#ff5a4b word="DA!" | @ https://marvel-contestofchampions.fandom.com/wiki/Red_Guardian
+mcu:Taskmaster | Seen It, Learned It | copycat color=#ff9a3c word="MEMORIZED!" | @ Black Widow (2021)
+mcu:John Walker | Shield, Hard Way | plant color=#3f5aa0 | @ The Falcon and the Winter Soldier (2021)
+mcu:Zemo | Divide and Conquer | bangflag | @ Captain America: Civil War (2016)
+mcu:Sharon Carter | Agent 13 | shoot one | @ Captain America: The Winter Soldier (2014)
+mcu:Nick Fury | Helicarrier Strike | airstrike obj=missile ships | @ The Avengers (2012)
+mcu:Maria Hill | S.H.I.E.L.D. Response | arrest | @ The Avengers (2012)
+mcu:Phil Coulson | So That's What It Does | beam pose=palm color=#ff9a3c say="So that's what it does." | @ The Avengers (2012)
+mcu:Peggy Carter | Right Hook | onepunch color=#c0392b word="WALLOP!" | @ Captain America: The First Avenger (2011)
+mcu:Jimmy Woo | FBI Close-Up Magic | arrest say="Jimmy Woo, FBI." | @ WandaVision (2021)
+mcu:Darcy Lewis | Tased | zap color=#8fd0ff | @ Thor (2011)
+mcu:Ghost | Phased | phase color=#dfe7f2 | @ Ant-Man and the Wasp (2018)
+mcu:Ned Leeds | Guy in the Chair | clonk kind=laptop say="Guy in the chair!" | @ Spider-Man: Homecoming (2017)
+mcu:Ned Leeds|Hobgoblin (Ned Leeds) | Jack-o'-Lanterns | airstrike obj=fireball color=#ff8a2a | @ Amazing Spider-Man (1963)
+mcu:MJ | Mace | clonk kind=hammer color=#8d95a3 | @ Spider-Man: Far From Home (2019)
+mcu:Aunt May | Handbag | clonk kind=bag color=#8a4a6a | @ Spider-Man
+mcu:Ikaris | Eye Beams | beam from=eyes color=#ffd23f | @ Eternals (2021)
+mcu:Thena | Golden Arms | greatsword color=#ffe9a8 | @ Eternals (2021)
+mcu:Makkari | Sonic Boom | rush through color=#ffb347 | @ Eternals (2021)
+mcu:Gilgamesh | The Strongest Eternal | quake glow=#ffd23f | @ Eternals (2021)
+mcu:Ajak | Prime Eternal | lullaby color=#ffd23f | @ Eternals (2021)
+mcu:Kingo | Finger Guns | shoot dots color=#ffd23f plasma | @ Eternals (2021)
+mcu:Druig | Everybody Stop | puppet color=#ffd23f say="Enough." | @ Eternals (2021)
+mcu:Phastos | Uni-Mind Bands | forcefield color=#ffd23f | @ Eternals (2021)
+mcu:Sprite | Only an Illusion | otherselves color=#ffd23f | @ Eternals (2021)
+mcu:Monica Rambeau | All the Light | beam pose=palm color=#fff3c8 | @ The Marvels (2023)
+mcu:America Chavez | Star Portal | portal color=#58a8ff | @ Doctor Strange in the Multiverse of Madness (2022)
+mcu:Echo | Read Your Moves | copycat color=#d8a05a word="ECHO!" | @ Daredevil (1998)
+mcu:Echo|Phoenix (Maya Lopez) | Phoenix Echo | toasty color=#ff9a3c word="PHOENIX!" | @ Avengers (2018)
+mcu:Jessica Jones | Not in the Mood | flail | @ Jessica Jones (2015)
+mcu:Luke Cage | Sweet Christmas | onepunch color=#ffd23f say="Sweet Christmas." | @ Luke Cage (2016)
+mcu:The Punisher|Fist of the Beast | Flames of the Beast | toasty color=#c0392b word="THE BEAST!" | @ The Punisher (2022)
+mcu:The Punisher|War Machine Armor (Frank Castle) | Final Judgement | airstrike obj=missile flat | @ https://gamerblurb.com/articles/marvel-rivals-all-ultimates-ults-list-and-what-they-do
+mcu:Deadpool|Zenpool | Inner Peace | lullaby color=#8fd0ff word="NAMASTE" | @ Uncanny Avengers (2015)
+mcu:Wolverine|Old Man Logan | One Last Time | iai color=#eef4ff | @ Logan (2017)
+mcu:Wolverine|Hellverine (Logan) | Hellfire Claws | claws flips color=#ff8a2a glow=#ff5a2a word="SNIKT!" | @ Hellverine (2024)
+mcu:Wolverine|Phoenix Wolverine | Phoenix Claws | claws flips color=#ffd23f glow=#ff8a2a word="SNIKT!" | @ Wolverine
+mcu:Wolverine|Weapon X Wolverine | Weapon X | blackout color=#ff3b2a word="SNIKT,SNIKT,ARGH,SNIKT,CRASH" | @ Marvel Comics Presents: Weapon X (1991)
+mcu:Elektra | You Never See Her | blackout color=#ff3b2a word="SHNK,HUH?,SHNK,WHO?,SHNK" | @ Daredevil (2016)
+mcu:Miek | Knives for Hands | claws color=#c9d2dc word="SLICE!" | @ Thor: Ragnarok (2017)
+mcu:Sentry|The Void (Sentry) | The Void | drag color=#2a2440 eyes=#ffffff | @ Thunderbolts* (2025)
+mcu:Sentry|Death Seed Sentry | Death Seed | souls color=#8d95a3 | @ Uncanny Avengers (2012)
+mcu:Valentina Allegra de Fontaine | Plausible Deniability | arrest say="I was never here." word="DISAPPEARED!" | @ Thunderbolts* (2025)
+mcu:Bill Foster | Project Goliath | squash obj=boot self color=#6a5a3a size=1.8 | @ Ant-Man and the Wasp (2018)
+mcu:Jean Grey|Dark Phoenix | Star Eater | blackhole color=#ff5a2a | @ X-Men (1963), the Dark Phoenix Saga
+mcu:Jean Grey|Phoenix Force Jean Grey | Phoenix Rage | toasty color=#ffb347 word="RISE!" | @ https://strategywiki.org/wiki/Marvel_vs._Capcom_3:_Fate_of_Two_Worlds/Marvel
+mcu:Doctor Doom|Sorcerer Supreme Doctor Doom | Supreme Sorcery | portal color=#5dff7a say="Doom dismisses you." | @ One World Under Doom (2025)
+mcu:Doctor Doom|Infamous Iron Man (Victor von Doom) | Photon Array | airstrike obj=laser flat fly color=#5dff7a | @ https://strategywiki.org/wiki/Marvel_vs._Capcom_3:_Fate_of_Two_Worlds/Marvel
+mcu:Doctor Doom|Doom 2099 | Doom 2099 | shoot plasma color=#5dff7a | @ Doom 2099 (1993)
+mcu:Invisible Woman | Force Bubble | forcefield color=#8fd0ff | @ Fantastic Four (2005)
+mcu:The Thing|Angrir, Breaker of Souls | Breaker of Souls | plant color=#5a4a6a word="ANGRIR!" | @ Fear Itself (2011)
+mcu:H.E.R.B.I.E. | Baby-Proofing | clonk kind=wrench color=#c9d2dc | @ The Fantastic Four: First Steps (2025)
+mcu:Silver Surfer|Silver Surfer Black | Black Alchemy | transmute into=dark color=#8d95a3 word="CRUMBLE!" | @ Silver Surfer: Black (2019)
+mcu:Mole Man | Moloids | swarm kind=ghost color=#d8c8a0 word="FROM BELOW!" | @ Fantastic Four (1961)
+mcu:Stick | Blind Master | clonk kind=cane color=#8a5a30 | @ Daredevil (2015)
+mcu:The Watcher | I Do Not Interfere | flick color=#d8c8a8 trim=#58a8ff say="I cannot interfere... much." | @ What If...? (2021)
+mcu:Tiamut the Dreaming Celestial | The Emergence | quake glow=#ffb347 word="EMERGENCE!" | @ Eternals (2021)
+mcu:Eson the Searcher | Judged and Burned | antimatter color=#a65cff | @ Guardians of the Galaxy (2014)
+mcu:Exitar the Exterminator | Exterminated | squash obj=boot self color=#b8903a size=2 | @ Thor (1966)
+mcu:Nezarr the Calculator | Zero | flick color=#3f6a9a | @ Eternals (1976)
+mcu:Ziran the Tester | Test Failed | curse color=#ff5a4b | @ Eternals (1976)
+mcu:Jemiah the Analyzer | Analyzed | beam from=eyes color=#8dff9a size=1.4 | @ Thor (1966)
+mcu:Gammenon the Gatherer | Gathered | blackhole color=#ffd23f | @ Eternals (1976)
+mcu:Hargen the Measurer | Measured, Found Wanting | flick color=#8a4a3a | @ Eternals (1976)
+mcu:Oneg the Prober | Probed | beam pose=palm color=#58c8ff size=1.5 | @ Eternals (1976)
+mcu:Tefral the Surveyor | Surveyed and Cleared | squash obj=fist self color=#c9843a size=1.7 | @ Eternals (1976)
+mcu:Cyclops|Phoenix Five Cyclops | Phoenix Blast | beam from=eyes color=#ff8a2a size=1.9 | @ Avengers vs. X-Men (2012)
+mcu:Storm | Omega Hurricane | tempest color=#9fd8ff | @ https://gamerblurb.com/articles/marvel-rivals-all-ultimates-ults-list-and-what-they-do
+mcu:Storm | Hail Storm | tempest ice color=#d8f4ff | @ https://strategywiki.org/wiki/Marvel_vs._Capcom_3:_Fate_of_Two_Worlds/Marvel
+mcu:Beast | Oh My Stars and Garters | launch color=#3f7ae0 say="Oh my stars and garters!" | @ X-Men
+mcu:Beast|Cat-Beast | Feline Fury | claws color=#8fb8ff | @ New X-Men (2001)
+mcu:Gambit|Horseman Death | Death Charge | fuse color=#c98bff word="CHARGED!" | @ X-Men (1991)
+mcu:Kitty Pryde | Phased | phase color=#ffb8dc | @ Astonishing X-Men (2004)
+mcu:Kitty Pryde|Black Vortex Kitty | Cosmic Phase | phase color=#c98bff | @ The Black Vortex (2015)
+mcu:Mystique | Another You | copycat color=#3f7ae0 word="MYSTIQUE!" | @ X-Men (2000)
+mcu:Mystique|Radiation Mystique | Talons | claws color=#8dff6a | @ X-Men
+mcu:Sabretooth|Weapon X Sabretooth | Adamantium Fury | claws flips color=#eef4ff | @ Wolverine
+mcu:Apocalypse | Survival of the Fittest | squash obj=hammer self color=#4a5a8a size=1.3 say="Only the strong survive." | @ X-Men
+mcu:Juggernaut|Kuurth, Breaker of Stone | Breaker of Stone | rampage ride=spark self color=#58c8ff word="KUURTH!" | @ Fear Itself (2011)
+mcu:Juggernaut|Captain Universe | Uni-Power | rampage ride=spark self color=#ffffff word="UNSTOPPABLE!" | @ Captain Universe
+mcu:Juggernaut|Trion Juggernaut | Crimson Gem | rampage ride=spark self color=#ff3b2a word="TRION!" | @ X-Men (1963)
+mcu:Mister Sinister | Army of Sinisters | swarm kind=kin color=#c0392b word="SINISTERS!" | @ Uncanny X-Men (2011)
+mcu:Mister Sinister|Dreaming Celestial Sinister | Celestial Copies | swarm kind=kin color=#ffd23f word="COPIES!" | @ Uncanny X-Men (2011)
+mcu:Captain Carter | Hydra Stomper Style | allday | @ What If...? (2021)
+mcu:Erik Selvig | Doctorate in Clonking | clonk kind=book color=#2a5a8a | @ Thor (2011)
+mcu:Blade|Switchblade | Darkhold Harvest | souls close color=#ff3b2a | @ Blade
+mcu:Blade|Varnae-Possessed Blade | First Bite | swarm kind=crow color=#3a0c14 word="FEED!" | @ Blood Hunt (2024)
+mcu:Blade|Blade Knight | Crescent Blade | greatsword color=#eef4ff | @ Marvel Comics
+mcu:Vulcan | Emperor Vulcan | souls color=#ffb347 | @ War of Kings (2009)
+mcu:Vulcan|Kid Vulcan | Trainee Blast | beam pose=palm color=#ffb347 size=.8 | @ X-Men
+mcu:Surtur | Ragnarok | greatsword color=#ff8a2a say="Tremble before me!" | @ Thor: Ragnarok (2017)
+mcu:Surtur|Eternal Flame Surtur | Asgard's Doom | squash obj=meteor color=#ff5a2a size=1.6 | @ Thor: Ragnarok (2017)
+mcu:Gladiator (Marvel) | Strontian Stare | beam from=eyes color=#ff5a4b | @ X-Men (1963)
+mcu:Gladiator (Marvel)|Captain Universe Gladiator | Uni-Power Flight | launch color=#ffffff | @ Captain Universe
+mcu:Wonder Man | Movie Star Punch | onepunch color=#ff5a4b say="Ready for my close-up." | @ West Coast Avengers
+mcu:Wonder Man|Pure Ionic Wonder Man | Ionic Burst | bomb color=#c98bff | @ Avengers
+mcu:Wonder Man|Zombie Wonder Man | Undead Rush | chomp kind=plain color=#7a9a6a self | @ Marvel Zombies
+mcu:Knull|King in All | Light and Darkness | antimatter color=#ffffff | @ King in Black
+mcu:Ghost Rider (Johnny Blaze)|King of Hell | Damnation Stare | drag color=#c0392b eyes=#ffd23f | @ Damnation
+mcu:Ghost Rider (Johnny Blaze)|Zombie Ghost Rider | Hungry Hellfire | chomp kind=plain color=#ff8a2a | @ Marvel Zombies
+mcu:Venom|King in Black | Hive King | drag color=#15151c eyes=#ff3b2a | @ King in Black
+mcu:Mephisto | Deal's a Deal | pit fire say="A deal is a deal." | @ Ghost Rider (2007)
+mcu:Proxima Midnight | Star-Forged Spear | airstrike obj=laser color=#58a8ff | @ Avengers: Infinity War (2018)
+mcu:Corvus Glaive | From Behind | iai color=#ffb347 | @ Avengers: Infinity War (2018)
 `;
   // ------------------------------------------------------------ reading the table
   const CELESTIALS = ['Arishem the Judge', 'Tiamut the Dreaming Celestial', 'Eson the Searcher', 'Exitar the Exterminator', 'Nezarr the Calculator', 'Ziran the Tester', 'Jemiah the Analyzer', 'Gammenon the Gatherer', 'Hargen the Measurer', 'Oneg the Prober', 'Tefral the Surveyor'];

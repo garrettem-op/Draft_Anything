@@ -36,6 +36,7 @@ test('every finisher belongs to a real character, and uses an animation, options
     const text = [act.draw, act.dur, act.ko, act.hits].map(String).join();
     for (const o of Object.keys(r.opts)) assert.ok(new RegExp('\\bp\\.' + o + '\\b').test(text), `${r.who}: ${r.act} does not know "${o}"`);
     for (const o of ['pose', 'wind']) assert.ok(!r.opts[o] || acts.POSES[r.opts[o]], r.who + ': no pose ' + r.opts[o]);
+    if (['swarm', 'clonk'].includes(r.act) && r.opts.kind) assert.ok(text.includes("'" + r.opts.kind + "'"), `${r.who}: ${r.act} cannot draw ${r.opts.kind}`);
     assert.ok(!r.opts.obj || acts.OBJ[r.opts.obj] || acts.DROP[r.opts.obj], r.who + ': ' + r.opts.obj); assert.ok(!r.opts.ride || acts.RIDE[r.opts.ride], r.who + ': ' + r.opts.ride);
   }
 });
