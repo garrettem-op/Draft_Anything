@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Open battle (beta)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+SC:wght@700;800&family=Alegreya+Sans:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--ink:#f3ead6;--panel:#1b1714ee;--edge:#6b5535;--gold:#e9c676;--blue:#4c8df0;--red:#e0483f}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0;overflow:hidden;background:#15110e;color:var(--ink);font:500 16px/1.35 "Alegreya Sans",system-ui,sans-serif;-webkit-user-select:none;user-select:none}
+#view{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+#view:active{cursor:grabbing}
+#shade{position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 46%,transparent 58%,#0a0705a8 118%)}
+button{font:700 15px/1 "Alegreya Sans",sans-serif;color:var(--ink);background:linear-gradient(#3a2f24,#241d17);border:1px solid var(--edge);border-radius:6px;min-height:44px;padding:0 13px;cursor:pointer}
+button:hover{border-color:var(--gold)}button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.gold{background:linear-gradient(#f0d085,#b98a3c);color:#23180a;border-color:#f6dea0}
+button[aria-pressed=true]{background:linear-gradient(#e9c676,#b98a3c);color:#23180a;border-color:#f6dea0}
+#top{position:fixed;left:0;right:0;top:env(safe-area-inset-top,0);display:flex;justify-content:center;align-items:flex-start;pointer-events:none}
+.side{display:flex;gap:3px;padding:6px;background:var(--panel);border:1px solid var(--edge);border-top:0}
+.side:first-child{border-radius:0 0 0 12px}.side:last-child{border-radius:0 0 12px 0}
+.h{pointer-events:auto;position:relative;width:62px;min-height:0;padding:0;border-radius:4px;overflow:hidden;border:2px solid var(--c);background:#120e0c;display:block}
+.h canvas{display:block;width:100%;aspect-ratio:1/.86}
+.h i{display:block;height:7px;background:#000}.h i b{display:block;height:100%;width:100%;background:linear-gradient(#8fe26a,#4a9a34)}
+.h.low i b{background:linear-gradient(#ff9a6a,#d23a2a)}
+.h.on{box-shadow:0 0 0 2px var(--gold)}
+.h.dead canvas{filter:grayscale(1) brightness(.38)}
+.h.wait canvas{opacity:.42}.h.dead.wait canvas{opacity:1}
+#mid small span{display:block}#mid small #a0{color:#a9c8ff}#mid small #a1{color:#ffaaa2}.h em.l{font-size:10.5px}.two{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.h em{position:absolute;left:0;right:0;bottom:8px;font:700 12px/.95 "Alegreya Sans";text-align:center;font-style:normal;text-shadow:0 1px 3px #000,0 0 3px #000}
+#mid{background:var(--panel);border:1px solid var(--edge);border-width:0 0 1px;padding:7px 14px 8px;text-align:center;min-width:150px}
+#mid p{margin:0;display:flex;gap:12px;justify-content:center;align-items:baseline;font:800 26px/1 "Alegreya SC",serif;font-variant-numeric:tabular-nums}
+#mid p b:first-child{color:#8db8ff}#mid p b:last-child{color:#ff8f86}#mid p span{font-size:17px;color:var(--ink)}
+#mid small{display:block;font-size:13px;margin-top:4px;color:#d3c4a4}
+#feed{position:fixed;right:12px;top:112px;display:grid;gap:5px;justify-items:end;pointer-events:none;max-width:min(330px,62vw)}
+#feed div{background:#17120ed9;border-radius:4px;padding:4px 10px;font-size:15px;border-right:3px solid var(--c);transition:opacity .6s}
+#map{position:fixed;left:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));width:232px;border:2px solid var(--edge);border-radius:6px;background:#111;touch-action:none;cursor:crosshair}
+#bar{position:fixed;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;max-width:calc(100vw - 270px)}
+#tags{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.t{position:absolute;left:0;top:0;width:84px;margin-left:-42px;text-align:center;font:800 14px/1 "Alegreya Sans";text-shadow:0 1px 2px #000,0 0 4px #000;will-change:transform}
+.t i{display:block;height:8px;margin-top:3px;background:#0b0908;border:1px solid #000;border-radius:2px;overflow:hidden}.t i b{display:block;height:100%;background:var(--c)}
+.t u{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);white-space:nowrap;text-decoration:none;font:800 17px/1 "Alegreya SC",serif;color:#ffe3a0;opacity:0}
+#load,#end{position:fixed;inset:0;display:grid;place-content:center;justify-items:center;text-align:center;gap:14px;padding:20px}
+#load{background:radial-gradient(ellipse at 50% 40%,#3a2c1e,#120d0a);transition:opacity .7s;z-index:5}
+h1,h2{font:800 clamp(38px,8vw,64px)/1 "Alegreya SC",serif;margin:0;text-wrap:balance}
+#load p{margin:0;max-width:44ch;color:#dccdae;font-size:17px}
+#load .p{width:min(320px,70vw);height:10px;background:#000;border:1px solid var(--edge);border-radius:5px;overflow:hidden}#load .p b{display:block;height:100%;width:0;background:var(--gold)}
+#end{pointer-events:none;opacity:0;transition:opacity .8s;align-content:start;padding-top:19vh;text-shadow:0 3px 14px #000}#end.on{opacity:1}#end.on button{pointer-events:auto}
+#end h2{color:var(--gold)}#end p{margin:0;font-size:18px;max-width:56ch}
+[hidden]{display:none!important}
+body:not(.live) :is(#top,#feed,#map,#bar,#tags,#end){visibility:hidden}
+@media(max-width:760px){.side{padding:3px;gap:2px;flex-wrap:wrap}.h{width:auto;flex:0 0 calc(25% - 2px);max-width:46px;border-width:1px}.h em{display:none}#mid{min-width:0;padding:5px 7px}#mid p{font-size:19px;gap:7px}#mid p span{font-size:14px}#mid small{display:none}#top>.side{flex:1;justify-content:center}
+ #feed{top:92px;right:8px}#feed div{font-size:14px;padding:3px 8px}#map{width:132px;left:8px;bottom:calc(8px + env(safe-area-inset-bottom,0px))}#bar{right:8px;bottom:calc(8px + env(safe-area-inset-bottom,0px));max-width:calc(100vw - 156px);gap:5px}#bar button{padding:0 10px;font-size:14px}.t{width:62px;margin-left:-31px;font-size:13px}.t i{height:6px}}
+@media(max-height:480px){.h{max-width:42px}.h em{display:none}#feed{top:64px}#mid small{display:none}#map{width:150px}}
+@media(prefers-reduced-motion:reduce){#feed div{transition:none}}
+</style>
+<script type="importmap">{"imports":{"three":"./three.module.min.js"}}</script>
+</head>
+<body>
+<canvas id="view" aria-label="Battlefield seen from above. Drag to move, scroll or pinch to zoom."></canvas>
+<div id="shade"></div><div id="tags"></div>
+<div id="top"><div class="side" id="s0"></div><div id="mid"><p><b id="n0">0</b><span id="clock">0:00</span><b id="n1">0</b></p><small><span id="a0"></span><span id="a1"></span></small></div><div class="side" id="s1"></div></div>
+<div id="feed" aria-live="polite"></div>
+<canvas id="map" width="464" height="318" aria-label="Minimap. Tap to look there."></canvas>
+<div id="bar"><button id="auto" aria-pressed="true">Auto camera</button><button id="pause">Pause</button><button id="speed">Speed 1×</button><button id="same">Same result, new path</button><button id="leave" class="gold">Back to result</button></div>
+<div id="end"><h2 id="won"></h2><p id="tale"></p><div class="two"><button id="same2">Same result, new path</button><button id="leave2" class="gold">Back to result</button></div></div>
+<div id="load"><h1>Open battle</h1><p id="msg">Loading the armies…</p><div class="p"><b id="prog"></b></div><button id="quit">Back to result</button></div>
+<script type="module" src="main.js"></script>
+</body>
+</html>

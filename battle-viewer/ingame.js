@@ -49,7 +49,8 @@
     offers.delete(key); offers.set(key, { combat, names: [leftName || 'Your team', rightName || 'Opponent'] });
     while (offers.size > KEEP) offers.delete(offers.keys().next().value);
     if (!seen.has(key)) pending.add(key);
-    return '<p class="da-battle-watch"><button type="button" class="btn primary" data-battle-watch="' + esc(key) + '">&#9654; Watch the battle</button></p>';
+    return '<p class="da-battle-watch"><button type="button" class="btn primary" data-battle-watch="' + esc(key) + '">&#9654; Watch the battle</button>' +
+      (root.DA_OPEN_BATTLE ? ' <button type="button" class="btn" data-battle-open="' + esc(key) + '">Open battle (beta)</button>' : '') + '</p>';
   }
 
   function afterRender(app) {
@@ -133,6 +134,21 @@
     } catch (error) {
       close();
       root.console?.warn('Battle viewer could not open this replay:', error);
+      return false;
+    }
+  }
+
+  // The same fight as one large running battle in 3D (open-battle.js). Only ever opened by its button.
+  function openField(key) {
+    const offer = offers.get(key);
+    if (!doc || !offer || !root.DA_OPEN_BATTLE) return false;
+    try {
+      const shown = root.DA_OPEN_BATTLE.open(replays.replayFor(offer.combat, offer.names), doc.getElementById('app'));
+      if (!shown && typeof root.toast === 'function') root.toast('This battle can\u2019t be shown as an open battle.');
+      return shown;
+    } catch (error) {
+      root.DA_OPEN_BATTLE.close();
+      root.console?.warn('Open battle could not start:', error);
       return false;
     }
   }
@@ -230,11 +246,13 @@
       '@keyframes da-theater-tilt-back{0%,25%{transform:rotate(-90deg)}60%,100%{transform:rotate(0)}}' +
       '@media (max-height:520px),(max-width:520px){.da-theater-frame{padding:4px;gap:4px}.da-theater canvas{width:min(100%,calc((var(--th) - 52px)*16/9));border-radius:6px}.da-theater-bar button{font-size:13px;padding:5px 10px;min-height:34px}.da-theater-bar{gap:5px;flex-wrap:nowrap}.da-theater-bar input{min-width:60px}}' +
       '@media (prefers-reduced-motion:reduce){.da-theater,.da-theater-phone{animation:none}}' +
-      '.da-battle-covered{visibility:hidden}.da-battle-watch{margin:12px 0}';
+      '.da-battle-covered{visibility:hidden}.da-battle-watch{margin:12px 0;display:flex;flex-wrap:wrap;gap:8px}';
     doc.head.appendChild(css);
     doc.addEventListener('click', e => {
       const b = e.target && e.target.closest && e.target.closest('[data-battle-watch]');
-      if (b) { e.preventDefault(); open(b.dataset.battleWatch); }
+      if (b) { e.preventDefault(); open(b.dataset.battleWatch); return; }
+      const o = e.target && e.target.closest && e.target.closest('[data-battle-open]');
+      if (o) { e.preventDefault(); openField(o.dataset.battleOpen); }
     });
   }
 
