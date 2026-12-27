@@ -240,12 +240,18 @@
     return { t0: o.t0, ti, end, in: RUN_IN, out: .5, A, B, contacts, dust, finish, at: m.at };
   }
   /* A knockout from range: they square up with room between them, the attacker gathers and lets go, the
-   * other braces and is hit. o: { t0, d, release, grip, cast (a name in CASTS) } -> as exchange(), plus `t`, when the attack starts. */
+   * other braces and is hit. o: { t0, d, release, grip, cast (a name in CASTS) } -> as exchange(), plus `t`, when the attack starts.
+   * o.volley: the [leaves, lands] times of a barrage, as shares of d. */
   function shot(o) {
+    const many = o.volley ? o.volley.map(q => q[0]) : null;
     const A = [], B = [], go = o.t0 + RUN_IN, t = go + .08, ti = t + o.d * .55, off = t + o.d * o.release, end = ti + 1.35, how = CASTS[o.cast] || CASTS.both;
     put(A, o.t0, 'rest'); put(B, o.t0, 'rest'); put(A, go, 'guard', 'run'); put(B, go, 'guard', 'run');
-    put(A, off - .07, how[0], 'soft'); put(A, off, how[1], 'snap'); put(A, ti + .45, how[1], 'soft'); put(A, end - .5, 'guard', 'soft'); put(A, end, 'rest', 'run');
+    put(A, off - .07, how[0], 'soft'); put(A, off, how[1], 'snap');
+    // A barrage: whoever throws or shoots by hand does it again and again, one arm after the other.
+    if (many && /^(toss|bow|aim|palm)$/.test(o.cast)) for (let i = 2; i < many.length; i += 2) { const at = t + o.d * many[i]; put(A, at - .09, how[0], 'soft'); put(A, at, how[1], 'snap'); }
+    put(A, ti + .45, how[1], 'soft'); put(A, end - .5, 'guard', 'soft'); put(A, end, 'rest', 'run');
     if (o.grip) { put(B, off, 'guard', 'soft'); put(B, off + .2, 'hang', 'soft'); put(B, ti, 'hang', 'soft'); }
+    else if (many) { put(B, off, 'ready', 'soft'); o.volley.forEach((q, i) => put(B, t + o.d * q[1], i % 3 === 1 ? 'duck' : i % 3 ? 'sway' : 'block', 'soft')); }
     else { put(B, off, 'ready', 'soft'); put(B, ti - .02, 'block', 'soft'); }
     return { t0: o.t0, t, ti, end, in: RUN_IN, out: .5, A, B, contacts: [], dust: [], finish: 'cast', at: 'mid' };
   }

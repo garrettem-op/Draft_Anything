@@ -27,6 +27,8 @@ How blows are staged (`effects.js` and `viewer.js`), after the usual game-feel r
 
 - **Wind-up:** the attacker leans back and gathers power for the first fifth of the attack, then releases. Fired attacks kick the attacker back; melee attackers bounce off.
 - **Hit:** the target turns white for a few frames, squashes, is pushed back, and sparks fly on in the direction of the blow. The picture holds still for 35 to 170 ms on heavy blows (`holds`; only playback waits, the timeline is unchanged).
+- **Barrages:** the word `rain` in a line of `attack-looks.js` turns any thrown or cast style into ten shots in a row, up and over from the hand or, with `sky`, straight down in a downpour. The last one is the blow that counts. Move names that say barrage, volley, blizzard and the like do it on their own.
+- **Backfire:** Bugs Bunny holds up a sign and the target's own shotgun bends round and goes off in the target's face.
 - **Ground:** ice and earth moves burst out of the ground in spikes that grow toward the target (in the sky, ice is thrown instead).
 - **Aftermath:** fire, frost, electricity and fumes cling to the target for about two seconds, and scorch marks, cracks, ice and shell casings stay on the ground (`marks`).
 - **Knockout:** a longer hold, then the figure is thrown the way the blow was going and stays where it lands.

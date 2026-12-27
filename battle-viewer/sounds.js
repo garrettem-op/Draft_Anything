@@ -52,7 +52,7 @@
   const KO = [T('sine', 92, 26, .75, 1, .003), N('lowpass', 900, 80, .7, .6, .003)], FALL = [T('sine', 95, 42, .16, .5, .002), N('lowpass', 520, 160, .14, .4, .002)];
   const CAST_OF = { fire: 'fire', flame: 'fire', gun: 'gun', volley: 'gun', missile: 'missile', beam: 'beam', eyebeam: 'beam', lightning: 'zap', ice: 'ice', quake: 'quake', water: 'water', wind: 'wind', toxin: 'wind',
     sonic: 'sonic', spell: 'magic', rune: 'magic', cosmic: 'magic', mind: 'magic', reality: 'magic', rebound: 'magic', grip: 'dark', shadow: 'dark', swarm: 'wind', whip: 'whip', saber: 'saber',
-    wave: 'beam', orb: 'beam', construct: 'magic', portal: 'magic', drain: 'dark', notes: 'sonic', web: 'whip', vines: 'quake', blitz: 'zap' };
+    wave: 'beam', orb: 'beam', construct: 'magic', portal: 'magic', drain: 'dark', notes: 'sonic', web: 'whip', vines: 'quake', blitz: 'zap', arrow: 'whip' };
   // Narrow, airy sounds carry less than a thump at the same gain, so they are lifted to match.
   const LIFT = { ice: 3.2, water: 2.8, wind: 2.8, swing: 2, fire: 2, missile: 2, beam: 1.6, sonic: 1.6, magic: 1.6, saber: 1.7, zap: 1.2 };
   const HIT_OF = { explosion: 'boom', frost: 'shatter', splash: 'splash', rocks: 'rocks', glitch: 'chime', star: 'chime', rings: 'chime', zap: 'zap', dark: 'thud', cloud: 'thud' };
