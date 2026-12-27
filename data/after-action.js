@@ -537,6 +537,8 @@ function daComparison(sport,leftScore,rightScore,leftPoints,rightPoints,leftName
         log.rangeSkips?`Out of range: ${log.rangeSkips} action opportunities skipped until front-line access opened.`:'',
         log.intercepts?`Intercepted ${log.intercepts} attacks for rear allies.`:'',
         log.redirected?`${log.redirected} incoming attacks intercepted by allies.`:'',
+        log.mended?`Steady healing: gave teammates ${Number(log.mended)} HP over the fight.`:'',
+        log.regenerated?`Regeneration: recovered ${Number(log.regenerated)} HP over the fight.`:'',
         log.wardHp?`Bounded power ward: +${log.wardHp} protective HP at start.`:'',
         log.wear?`Ability strain: ${log.wear} HP lost (not credited as opponent DMG).`:'',
         log.koRound?`Knocked out in round ${log.koRound}${log.koBy?' by '+esc(log.koBy):''}.`:

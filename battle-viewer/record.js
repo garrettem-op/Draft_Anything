@@ -15,7 +15,7 @@
 (function (root) {
   'use strict';
 
-  const EVENT_FIELDS = ['round', 'type', 'side', 'attacker', 'target', 'fighter', 'by', 'move', 'domain',
+  const EVENT_FIELDS = ['round', 'type', 'side', 'attacker', 'target', 'fighter', 'by', 'healed', 'move', 'domain',
     'incoming', 'absorbed', 'prevented', 'hp', 'ko', 'amount', 'targeting', 'friendlyFire', 'controller', 'finisher', 'counter', 'replaces', 'position', 'units', 'from', 'to',
     'stage', 'item', 'name', 'effect', 'onEnemy', 'holder', 'twist', 'say']; // Version 3 item events
 
