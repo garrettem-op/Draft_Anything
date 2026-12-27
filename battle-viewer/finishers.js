@@ -392,7 +392,6 @@ lotr:Ungoliant | Unlight | inhale color=#5a3a7a word="GULP!" | @ The Silmarillio
 
 // Harry Potter
 harrypotter:Lord Voldemort | Avada Kedavra | beam pose=point color=#46ff6a say="Avada Kedavra!" | @ Goblet of Fire (2005)
-harrypotter:Harry Potter | Expecto Patronum | rampage ride=horse color=#cfe8ff say="Expecto Patronum!" | @ Prisoner of Azkaban (2004)
 harrypotter:Hermione Granger | Petrificus Totalus | shatter shot say="Petrificus Totalus!" | @ Philosopher's Stone (2001)
 harrypotter:Severus Snape | Sectumsempra | rush color=#ffffff say="Sectumsempra!" through | @ Half-Blood Prince (2009)
 harrypotter:Albus Dumbledore | Firestorm | toasty color=#ff9a3c word="PARTIS TEMPORUS!" | @ Half-Blood Prince (2009)
@@ -824,6 +823,327 @@ dc:Black Lightning | Black Lightning | tempest color=#58b8ff | @ Black Lightning
 dc:Gorilla Grodd | Grodd Commands It | puppet color=#8d6a4a | @ The Flash (2014)
 dc:Kilowog | Poozer! | squash obj=anvil color=#4aff7a say="Poozer!" pose=fist | @ Green Lantern: The Animated Series
 dc:Kilowog|Dark Lantern | Dark Lantern | drag color=#2a3a2a eyes=#4aff7a | @ Green Lantern
+
+// Star Wars, second batch
+starwars:Qui-Gon Jinn | Patience | disarm kind=saber color=#5dff7a | @ The Phantom Menace (1999)
+starwars:Plo Koon | Electric Judgment | zap color=#ffb347 | @ Star Wars: Jedi Power Battles and later Legends stories
+starwars:Kit Fisto | That Smile | launch color=#8dffb0 | @ Attack of the Clones (2002)
+starwars:Aayla Secura | Two Sabers | whirl color=#58b8ff word="AAYLA!" | @ Star Wars: The Clone Wars
+starwars:Kanan Jarrus | Seeing Without Eyes | disarm kind=saber color=#58b8ff | @ Star Wars Rebels
+starwars:Ezra Bridger | Friends in the Wild | menagerie color=#8a7ac0 dark=#5a4a8a word="LOTH-CATS!" | @ Star Wars Rebels
+starwars:Cal Kestis | Force Slam | hurl kind=crate color=#ffb347 word="SLAM!" | @ Star Wars Jedi: Survivor (2023)
+starwars:Leia Organa | Thermal Detonator | bomb color=#ff8a4b | @ Return of the Jedi (1983)
+starwars:Padmé Amidala | Aggressive Negotiations | shoot walk color=#c8d2dc | @ Attack of the Clones (2002)
+starwars:Asajj Ventress | Twin Blades | rush color=#ff4b4b through | @ Star Wars: The Clone Wars
+starwars:Savage Opress | Nightbrother | flail | @ Star Wars: The Clone Wars
+starwars:Grand Inquisitor | Spinning Saber | sabermill color=#ff4b4b | @ Star Wars Rebels
+starwars:Reva | Third Sister | iai color=#ff4b4b | @ Obi-Wan Kenobi (2022)
+starwars:Supreme Leader Snoke | On Your Knees | flail | @ The Last Jedi (2017)
+starwars:Lando Calrissian | You'll Look Good on My Wall | carbonite say="Hello, what have we here?" | @ The Empire Strikes Back (1980)
+starwars:Wedge Antilles | Red Two, Standing By | airstrike obj=laser ships color=#ff5a4b | @ Star Wars (1977)
+starwars:Nien Nunb | Lightspeed | rampage ride=spark color=#8fd0ff word="ZOOM!" | @ Return of the Jedi (1983)
+starwars:Admiral Ackbar | It's a Trap! | pit say="It's a trap!" | @ Return of the Jedi (1983)
+starwars:Mon Mothma | The Whole Fleet | airstrike obj=laser ships color=#ffb347 | @ Return of the Jedi (1983)
+starwars:Bail Organa | A Matter for the Senate | arrest word="ORDER!" | @ Revenge of the Sith (2005)
+starwars:Jyn Erso | Truncheons | flurry color=#c8d2dc | @ Rogue One (2016)
+starwars:Cassian Andor | No Loose Ends | shoot one color=#ff5a4b | @ Rogue One (2016)
+starwars:K-2SO | Quiet, You | onepunch color=#8d95a3 word="SLAP!" | @ Rogue One (2016)
+starwars:Chirrut Îmwe | One with the Force | whirl color=#8fd0ff say="I am one with the Force." | @ Rogue One (2016)
+starwars:Baze Malbus | Repeating Cannon | airstrike obj=laser flat color=#ff5a4b | @ Rogue One (2016)
+starwars:Saw Gerrera | Bor Gullet | drag color=#7a5a6a eyes=#ffe45c | @ Rogue One (2016)
+starwars:Hera Syndulla | The Ghost | airstrike obj=laser ships color=#5dff7a | @ Star Wars Rebels
+starwars:Sabine Wren | Work of Art | fireworks card="SABINE" word="COLORFUL!" | @ Star Wars Rebels
+starwars:Zeb Orrelios | Lasat Honor Guard | piledriver word="KARABAST!" | @ Star Wars Rebels
+starwars:Chopper | Chopper's Mood | zap color=#ffb347 say="Wah wah wah!" | @ Star Wars Rebels
+starwars:Poe Dameron | Best Pilot in the Resistance | airstrike obj=missile ships | @ The Force Awakens (2015)
+starwars:Finn | Big Deal | iai color=#58b8ff say="Big deal!" | @ https://segmentnext.com/star-wars-battlefront-2-heroes-guide
+starwars:Rose Tico | Stun Prod | zap color=#8fd0ff | @ The Last Jedi (2017)
+starwars:Admiral Holdo | The Holdo Maneuver | rampage ride=spark self color=#ffffff word="..." | @ The Last Jedi (2017)
+starwars:Maz Kanata | A Good Question | clonk kind=book color=#c9a05a | @ The Force Awakens (2015)
+starwars:BB-8 | Cable Spin | whirl color=#ffb347 word="BEEP BEEP!" | @ https://segmentnext.com/star-wars-battlefront-2-heroes-guide
+starwars:IG-11 | Self-Destruct | fuse color=#ff5a4b say="I must self-destruct." | @ The Mandalorian (2019)
+starwars:Gonk Droid | Gonk. | fuse color=#ffb347 say="Gonk." word="GONK!" | @ Star Wars (1977)
+starwars:Battle Droid | Roger, Roger | copycat color=#d8b88a say="Roger, roger." | @ The Phantom Menace (1999)
+starwars:Droideka | Shield and Roll | forcefield color=#58b8ff | @ The Phantom Menace (1999)
+starwars:Grand Admiral Thrawn | Eleven Moves Ahead | chess color=#58b8ff | @ Star Wars Rebels
+starwars:Director Krennic | Single Reactor Ignition | beam pose=point color=#5dff7a size=1.8 | @ Rogue One (2016)
+starwars:Death Trooper | Black Ops | blackout color=#5dff7a word=TSEW,TSEW,THUD,TSEW,THUD | @ Rogue One (2016)
+starwars:Captain Phasma | Staff Strike | plant color=#d8dee8 | @ https://segmentnext.com/star-wars-battlefront-2-heroes-guide
+starwars:General Hux | Starkiller Base | bomb color=#ff3b2a size=1.6 | @ The Force Awakens (2015)
+starwars:Bo-Katan Kryze | For Mandalore | airstrike obj=missile fly say="For Mandalore!" | @ Star Wars: The Clone Wars
+starwars:Cad Bane | Bounty Collected | carbonite color=#8d95a3 | @ Star Wars: The Clone Wars
+starwars:Fennec Shand | From Two Ridges Away | shoot one color=#ffb347 | @ The Mandalorian (2020)
+starwars:Aurra Sing | Long Rifle | shoot one color=#ff5a4b say="Got you." | @ Star Wars: The Clone Wars
+starwars:Bossk | Sticky Bombs | house kind=tnt | @ https://segmentnext.com/star-wars-battlefront-2-heroes-guide
+starwars:IG-88 | Target Terminated | shoot walk color=#ff5a4b | @ The Empire Strikes Back (1980)
+starwars:Greedo | Shot Second | bangflag say="Oota goota?" | @ Star Wars (1977)
+starwars:Cara Dune | Drop Trooper | piledriver word="DROPPED!" | @ The Mandalorian (2019)
+starwars:Cobb Vanth | Marshal of Mos Pelgo | airstrike obj=missile pose=duck | @ The Mandalorian (2020)
+starwars:Greef Karga | Guild Business | arrest word="BUSTED!" | @ The Mandalorian (2019)
+starwars:Kuiil | I Have Spoken | onepunch color=#c9a05a say="I have spoken." word="SPOKEN!" | @ The Mandalorian (2019)
+starwars:Migs Mayfeld | Third Arm | shoot walk color=#ffb347 | @ The Mandalorian (2019)
+starwars:Captain Rex | Twin Pistols | shoot walk color=#58b8ff say="For the Republic!" | @ Star Wars: The Clone Wars
+starwars:Commander Cody | Blast Him! | airstrike obj=laser pose=point color=#58b8ff say="Blast him!" | @ Revenge of the Sith (2005)
+starwars:Hunter | Vibroknife | iai color=#ff8a4b | @ Star Wars: The Bad Batch
+starwars:Wrecker | Boom! | bomb color=#ff8a2a say="Boom!" | @ Star Wars: The Bad Batch
+starwars:Tech | A Simple Calculation | quiz color=#ffb347 ask="TECHNICALLY..." sub="What are your odds of standing up?" | @ Star Wars: The Bad Batch
+starwars:Crosshair | Ricochet | shoot one color=#5dff7a | @ Star Wars: The Bad Batch
+starwars:Omega | Energy Bow | shoot one color=#ff8fc8 | @ Star Wars: The Bad Batch
+starwars:Qi'ra | Teräs Käsi | flurry color=#ff5a4b | @ Solo (2018)
+starwars:Tobias Beckett | Trust No One | bangflag say="Trust no one." | @ Solo (2018)
+starwars:Dryden Vos | Twin Petars | claws color=#ff5a4b glow=#ffb347 word="VWOOSH!" | @ Solo (2018)
+starwars:Enfys Nest | Electroripper | whirl color=#58c8ff word="ENFYS!" | @ Solo (2018)
+starwars:Wampa | Leftovers | flail | @ The Empire Strikes Back (1980)
+starwars:Jar Jar Binks | Exsqueeze Me | curse color=#58c8ff say="Mesa sorry!" | @ The Phantom Menace (1999)
+starwars:Watto | Only Money | clonk kind=wrench say="Mind tricks don't work on me!" | @ The Phantom Menace (1999)
+starwars:Abeloth | Beloved Queen of the Stars | drag color=#5a3a6a eyes=#ffffff | @ Star Wars: Fate of the Jedi
+starwars:The Father | Balance | chess color=#ffffff | @ Star Wars: The Clone Wars, the Mortis episodes
+starwars:The Son | Dark Side of Mortis | souls color=#ff3b2a | @ Star Wars: The Clone Wars, the Mortis episodes
+starwars:The Daughter | Light Side of Mortis | wings | @ Star Wars: The Clone Wars, the Mortis episodes
+starwars:Darth Revan | Force Storm | tempest color=#c98bff | @ Star Wars: Knights of the Old Republic
+starwars:Darth Bane | The Rule of Two | rush color=#ff4b4b black | @ Darth Bane: Path of Destruction (2006)
+starwars:Darth Plagueis | The Tragedy of Darth Plagueis | lullaby color=#ff5a4b say="Did you ever hear the tragedy...?" | @ Revenge of the Sith (2005)
+starwars:Exar Kun | The Spirits of Yavin | swarm kind=ghost color=#ff5a4b word="YAVIN!" | @ Tales of the Jedi (1993)
+
+// Video games, second batch
+games:Toad | Turnip Toss | squash obj=turnip say="Wahoo!" word="PLOP!" | @ Super Mario Bros. 2
+games:Ash Ketchum | Pikachu, I Choose You | zap sky color=#ffe45c say="Pikachu, Thunderbolt!" | @ Pokémon
+games:Professor Oak | Not the Time to Use That | quiz color=#ff5a4b ask="PROFESSOR OAK" sub="Are you a boy, or a girl?" | @ Pokémon Red and Blue
+games:Cortana | Down She Goes | switchoff | @ Halo
+games:Arbiter | Were It So Easy | plant color=#58b8ff say="Were it so easy." | @ Halo 3
+games:Atreus | Light Arrows | airstrike obj=arrow flat color=#58c8ff | @ God of War (2018)
+games:Nathan Drake | Grenade! | bomb color=#ff9a3c say="Oh, crap." | @ Uncharted
+games:Sully | Parting Shot | shoot one color=#ffb347 say="Goddamn, kid." | @ Uncharted
+games:Joel Miller | Brick | clonk kind=bag color=#a8583a word="BRICK!" | @ The Last of Us
+games:Ellie | Stealth Takedown | blackout color=#8dffb0 word=TWIG,SHUFFLE,GASP,THUD,SHH | @ The Last of Us
+games:Aloy | Critical Hit | launch color=#ff8a4b | @ Horizon Zero Dawn
+games:Ratchet | Groovitron | lullaby color=#ff8fc8 say="Dance!" word="BOOGIE!" | @ Ratchet & Clank Future
+games:Clank | Mr. Time Fixer | ages color=#8dffb0 | @ Ratchet & Clank Future: A Crack in Time
+games:Sly Cooper | Gone With the Wallet | vanish color=#58b8ff say="Calling card." | @ Sly Cooper
+games:Dr. Neo Cortex | Cortex Vortex | critter kind=toad color=#c98bff say="Into the Vortex!" | @ Crash Bandicoot
+games:Lara Croft | Twin Pistols | shoot walk color=#8dffb0 | @ Tomb Raider
+games:Big Boss | CQC | piledriver word="CQC!" | @ Metal Gear Solid 3
+games:Sam Fisher | Lights Out | blackout color=#5dff7a | @ Splinter Cell
+games:Geralt of Rivia | Igni, Then Silver | rush color=#ff9a3c through | @ The Witcher 3
+games:Yennefer | Lilac and Gooseberries | portal color=#c98bff | @ The Witcher 3
+games:Ciri | Blink | rush color=#8dffb0 air | @ The Witcher 3
+games:Garrus Vakarian | Scoped and Dropped | shoot one color=#58b8ff say="Scoped and dropped." | @ Mass Effect 2
+games:Mordin Solus | Had to Be Me | toasty hands color=#ffb347 say="Had to be me." word="INCINERATE!" | @ Mass Effect 3
+games:Alyx Vance | Gravity Gloves | hurl kind=barrel color=#ffb347 | @ Half-Life: Alyx (2020)
+games:Blinky | Game Over | chomp kind=ghost color=#ff3b2a self word="WAKA?" | @ Pac-Man
+games:Ms. Pac-Man | Power Pellet | chomp kind=pac size=1.3 self word="WAKA WAKA!" | @ Ms. Pac-Man
+games:Q*bert | Off the Pyramid | squash obj=ball color=#c98bff say="@!#?@!" word="@!#?@!" | @ Q*bert
+games:Dr. Wily | Robot Masters | swarm kind=drone color=#ff5a4b word="ROBOTS!" | @ Mega Man
+games:Dr. Light | Off Switch | arrest word="RECALLED!" | @ Mega Man
+games:Chrono | Luminaire | bomb color=#8fd0ff size=1.5 | @ Chrono Trigger
+games:Leon S. Kennedy | Suplex | piledriver word="SUPLEX!" | @ Resident Evil 4
+games:Jill Valentine | Master of Unlocking | house | @ Resident Evil: "You were almost a Jill sandwich"
+games:Albert Wesker | Phantom Dance | rush fists black color=#ff5a4b | @ Marvel vs. Capcom 3
+games:Calamity Ganon | The Calamity | drag color=#7a1f4a eyes=#ff8a2a | @ Breath of the Wild
+games:Rayman | Telescopic Fist | onepunch color=#ffb347 size=1.4 word="RAYMAN!" | @ Rayman
+games:Jim Raynor | Hyperion Strike | airstrike obj=laser ships color=#58c8ff | @ Heroes of the Storm
+
+// Middle-earth, second batch
+lotr:Frodo Baggins | Light of Eärendil | stare color=#e8f4ff say="Aiya Eärendil!" | @ The Two Towers, the book: the phial of Galadriel
+lotr:Meriadoc Brandybuck | Dragon Firework | fireworks card="GANDALF" word="DRAGON!" | @ The Fellowship of the Ring (2001)
+lotr:Peregrin Took | The Big One | fireworks card="GANDALF" word="THE BIG ONE!" | @ The Fellowship of the Ring (2001)
+lotr:Radagast | Friends with Wings | talons | @ The Hobbit; The Fellowship of the Ring
+lotr:Boromir | Horn of Gondor | horn word="GONDOR!" | @ The Fellowship of the Ring (2001)
+lotr:Faramir | Rangers of Ithilien | airstrike obj=arrow pose=point color=#4a7a4a | @ The Two Towers (2002)
+lotr:Denethor II | The Pyre | toasty color=#ff8a2a word="PYRE!" | @ The Return of the King (2003)
+lotr:Arwen Undómiel | The Ford of Bruinen | rampage ride=wave color=#8fc8f0 say="If you want him, come and claim him!" | @ The Fellowship of the Ring (2001)
+lotr:Elrond | Flood of the Bruinen | tempest color=#8fd0ff | @ The Fellowship of the Ring
+lotr:Celeborn | Bows of Lórien | airstrike obj=arrow pose=point color=#c8d2dc | @ The Fellowship of the Ring
+lotr:Thranduil | Two Swords, No Expression | whirl color=#dfe7f2 word="SWISH!" | @ The Hobbit: The Battle of the Five Armies (2014)
+lotr:Glorfindel | Rider of Light | rampage ride=horse self color=#ffffff | @ The Fellowship of the Ring
+lotr:Círdan the Shipwright | The Last Ship | rampage ride=wave self color=#5aa8c8 | @ The Lord of the Rings
+lotr:Gil-galad | Aeglos | launch color=#8fd0ff | @ The Silmarillion
+lotr:Celebrimbor | Forged Anew | squash obj=anvil color=#c8d2dc pose=overhead word="CLANG!" | @ The Silmarillion
+lotr:Isildur | The Broken Blade | iai color=#dfe7f2 cuts=1 | @ The Fellowship of the Ring (2001)
+lotr:Elendil | Narsil | greatsword color=#ffe9a8 | @ The Silmarillion
+lotr:Anárion | Siege of Barad-dûr | squash obj=meteor color=#ff8a2a pose=point | @ The Silmarillion
+lotr:Éomer | Riders of Rohan | rampage ride=horse color=#c9a05a word="ROHAN!" | @ The Two Towers (2002)
+lotr:Gríma Wormtongue | Poisoned Words | lullaby color=#8dff6a say="You look tired..." | @ The Two Towers (2002)
+lotr:Quickbeam | Hasty for an Ent | tree wood=#8a6a42 color=#5a9a3a say="Hoom!" | @ The Two Towers
+lotr:Khamûl the Easterling | Morgul Blade | souls color=#8dffc9 | @ Unfinished Tales
+lotr:Mouth of Sauron | Bad News | horn mouth color=#ff8a4b word="BLAH BLAH!" | @ The Return of the King (2003)
+lotr:Gwaihir | The Eagles Are Coming | talons self | @ The Hobbit; The Return of the King
+lotr:Thorondor | King of Eagles | talons self color=#6a5a48 dark=#3f3428 head=#d8c8a8 | @ The Silmarillion
+lotr:Landroval | Brother of Gwaihir | talons self color=#a87a44 dark=#6a4a26 | @ The Return of the King
+lotr:Thorin Oakenshield | Orcrist | iai color=#8fd0ff say="Du bekâr!" | @ The Hobbit: The Battle of the Five Armies (2014)
+lotr:Balin | An Old Trick | clonk kind=cane color=#c8d2dc | @ The Hobbit
+lotr:Dwalin | Hammer Time | plant color=#8d95a3 word="THUNK!" | @ The Hobbit
+lotr:Dáin II Ironfoot | Head-Butt | onepunch color=#ffb347 say="Sod off!" word="HEAD-BUTT!" | @ The Hobbit: The Battle of the Five Armies (2014)
+lotr:Glóin | Tossed Axe | disarm color=#c8d2dc | @ The Hobbit
+lotr:Beorn | Bear Hug | pieces word="CRUNCH!" | @ The Hobbit
+lotr:Beorn|Beorn (Bear Form) | Bear With Me | flail | @ The Hobbit
+lotr:Azog | Pale Orc | whirl color=#d8dee8 word="AZOG!" | @ The Hobbit: The Battle of the Five Armies (2014)
+lotr:Bolg | Mace | plant color=#5a616e word="WHAM!" | @ The Hobbit: The Battle of the Five Armies (2014)
+lotr:Uglúk | Back on the Menu | chomp kind=plain color=#4a4a3a say="Meat's back on the menu, boys!" | @ The Two Towers (2002)
+lotr:Shagrat | Tower Guard | flurry color=#ff8a4b | @ The Return of the King
+lotr:Gorbag | Bag Snatched | vanish color=#8dff6a say="Mine now." | @ The Return of the King
+lotr:Troll Chieftain | Troll Foot | squash obj=boot color=#6a6a5a size=1.5 self | @ The Return of the King (2003)
+lotr:Fëanor | Fire of the Silmarils | bomb color=#fff2c0 size=1.3 | @ The Silmarillion
+lotr:Fingolfin | Seven Wounds | rush color=#bfe9ff | @ The Silmarillion: the duel with Morgoth
+lotr:Finwë | First King of the Noldor | disarm color=#ffd23f | @ The Silmarillion
+lotr:Finarfin | Host of the Valar | airstrike obj=arrow color=#ffd23f pose=call | @ The Silmarillion
+lotr:Maedhros | Left-Handed | iai neck color=#ff8a4b | @ The Silmarillion
+lotr:Maglor | The Noldolantë | lullaby color=#8fd0ff | @ The Silmarillion
+lotr:Celegorm | The Fair Hunter | patronus kind=dog color=#f0e8d0 word="HOUND!" | @ The Silmarillion
+lotr:Caranthir | Quickest to Anger | flail | @ The Silmarillion
+lotr:Curufin | Angrist | disarm color=#c9b6ff say="I'll take that." | @ The Silmarillion
+lotr:Amrod | Twin Hunters | copycat color=#ff8a4b | @ The Silmarillion
+lotr:Amras | Twin Hunters | copycat color=#ffb347 | @ The Silmarillion
+lotr:Finrod Felagund | Song Against Song | horn mouth color=#ffe9a8 word="LA LAAA!" | @ The Silmarillion: the song duel with Sauron
+lotr:Turgon | Glamdring | iai color=#bfe9ff | @ The Silmarillion
+lotr:Aredhel | White Lady | rampage ride=horse self color=#ffffff word="GALLOP!" | @ The Silmarillion
+lotr:Idril Celebrindal | The Secret Way | pit | @ The Silmarillion
+lotr:Tuor | Ulmo's Wave | rampage ride=wave self | @ The Silmarillion
+lotr:Eärendil | Vingilot | bomb fly color=#e8f4ff size=1.4 star | @ The Silmarillion
+lotr:Elwing | On White Wings | talons color=#f4f8ff dark=#c8d8e8 head=#ffffff say="Fly!" | @ The Silmarillion
+lotr:Dior Eluchíl | The Nauglamír | stare color=#ffe9a8 | @ The Silmarillion
+lotr:Lúthien Tinúviel | The Song That Put Morgoth to Sleep | lullaby color=#c9b6ff | @ The Silmarillion
+lotr:Beren Erchamion | A Leap from the Ground | piledriver word="BEREN!" | @ The Silmarillion
+lotr:Húrin Thalion | Day Shall Come Again | rush color=#ffd23f say="Day shall come again!" | @ The Silmarillion
+lotr:Túrin Turambar | Gurthang | greatsword color=#3a3a4a | @ The Silmarillion
+lotr:Nienor Níniel | Forgetting | dreamfall color=#8fd0ff | @ The Silmarillion
+lotr:Thingol | Aranrúth | iai color=#c9b6ff | @ The Silmarillion
+lotr:Melian | The Girdle | forcefield color=#8dffb0 | @ The Silmarillion
+lotr:Beleg Cúthalion | Strongbow | shoot one color=#2a2a34 | @ The Silmarillion
+lotr:Mablung | Heavy Hand | onepunch color=#c9a05a word="HEAVY HAND!" | @ The Silmarillion
+lotr:Huan the Hound | Greatest of Hounds | fetch word="GOOD BOY!" | @ The Silmarillion
+lotr:Carcharoth | The Red Maw | chomp color=#5a2a2a dark=#2a1010 self size=1.2 | @ The Silmarillion
+lotr:Glaurung | Dragon-Spell | stare fire color=#ffd23f | @ The Silmarillion
+lotr:Ancalagon the Black | Fall of Ancalagon | squash obj=fist color=#2a2a34 size=1.8 self word="CRUSH!" | @ The Silmarillion
+lotr:Gothmog (Lord of Balrogs) | Whips of Flame | lash color=#ff8a2a | @ The Silmarillion
+lotr:Ecthelion of the Fountain | Into the Fountain | piledriver word="SPLASH!" | @ The Fall of Gondolin
+lotr:Ar-Pharazôn | The Great Armament | airstrike obj=arrow pose=point color=#ffd23f | @ The Silmarillion
+lotr:Tar-Míriel | The Great Wave | rampage ride=wave color=#3a6a8a | @ The Silmarillion
+lotr:Amandil | Lord of Andúnië | disarm color=#8fd0ff | @ The Silmarillion
+lotr:Tar-Palantir | The Far-Sighted | quiz color=#ffb347 ask="THE PALANTÍR SEES" sub="What will happen to you next?" | @ The Silmarillion
+lotr:Tar-Aldarion | The Mariner King | hurl kind=barrel color=#8fd0ff | @ Unfinished Tales
+lotr:Manwë | Winds of Manwë | tempest color=#d8ecff | @ The Silmarillion
+lotr:Varda (Elbereth) | Kindler of the Stars | airstrike obj=star color=#ffffff pose=armsUp | @ The Silmarillion
+lotr:Ulmo | Lord of Waters | engulf color=#2f7ab8 word="GLUG!" | @ The Silmarillion
+lotr:Aulë | The Hammer of the Smith | squash obj=hammer size=1.6 pose=overhead word="AULË!" | @ The Silmarillion
+lotr:Yavanna | Giver of Fruits | tree color=#e0b84a leaf=#c8d8e8 | @ The Silmarillion: the Two Trees
+lotr:Námo (Mandos) | The Doom of Mandos | souls color=#c9b6ff say="Your doom is spoken." | @ The Silmarillion
+lotr:Vairë | Woven Into the Tapestry | paper color=#c98bff | @ The Silmarillion
+lotr:Irmo (Lórien) | Gardens of Lórien | dreamfall color=#8dffb0 | @ The Silmarillion
+lotr:Estë | Rest | lullaby color=#d8d0e8 say="Rest." | @ The Silmarillion
+lotr:Nienna | A Thousand Tears | bubbles color=#8fd0ff | @ The Silmarillion
+lotr:Oromë | The Valaróma | horn trim=#ffe9a8 word="VALARÓMA!" | @ The Silmarillion
+lotr:Vána | Ever-Young | kiss color=#ff8fc8 | @ The Silmarillion
+lotr:Tulkas | Laughs While Wrestling | piledriver word="HA HA HA!" | @ The Silmarillion
+lotr:Nessa | Swifter Than Deer | patronus kind=doe color=#d8ffb0 word="CATCH ME!" | @ The Silmarillion
+lotr:Ossë | Storm at Sea | tempest color=#58a8c8 | @ The Silmarillion
+lotr:Uinen | Lady of the Calms | lullaby color=#58c8c0 | @ The Silmarillion
+lotr:Arien | The Sun | bomb fly color=#ffb347 size=1.6 | @ The Silmarillion
+lotr:Tilion | The Moon | squash obj=moon size=1.5 pose=lift word="MOON!" | @ The Silmarillion
+
+// Harry Potter, second batch
+harrypotter:Harry Potter | Expecto Patronum | patronus kind=stag say="Expecto Patronum!" | @ https://harrypotter.fandom.com/wiki/Patronus_Charm
+harrypotter:Ron Weasley | Wizard Chess | squash obj=rook size=1.3 say="Checkmate." word="CHECKMATE!" | @ Philosopher's Stone (2001)
+harrypotter:Ron Weasley > Troll Chieftain | Wingardium Leviosa | squash obj=hammer color=#8a5a30 say="Wingardium Leviosa!" | @ Philosopher's Stone (2001)
+harrypotter:Minerva McGonagall | Piertotum Locomotor | copycat color=#b8b0a0 say="Piertotum Locomotor!" | @ Deathly Hallows - Part 2 (2011)
+harrypotter:Minerva McGonagall|McGonagall (Animagus Cat) | Claws Out | claws color=#ffffff word="HISS!" | @ Philosopher's Stone (2001)
+harrypotter:Sirius Black | Nice One, James | launch color=#ff5a4b | @ Order of the Phoenix (2007)
+harrypotter:Sirius Black|Sirius (Animagus Dog) | Padfoot | fetch color=#8d95a3 word="PADFOOT!" | @ Prisoner of Azkaban (2004)
+harrypotter:Remus Lupin | Riddikulus | critter kind=toad say="Riddikulus!" word="RIDDIKULUS!" | @ Prisoner of Azkaban (2004)
+harrypotter:Remus Lupin|Werewolf Remus Lupin | Full Moon | claws color=#d8dee8 word="AWOOO!" | @ Prisoner of Azkaban (2004)
+harrypotter:James Potter | Levicorpus | flail say="Levicorpus!" | @ Order of the Phoenix (2007)
+harrypotter:Lily Potter | A Mother's Protection | forcefield color=#ffb8c8 | @ Philosopher's Stone (2001)
+harrypotter:Luna Lovegood | Hare Patronus | patronus kind=hare say="Expecto Patronum!" | @ https://harrypotter.fandom.com/wiki/Patronus_Charm
+harrypotter:Ginny Weasley | Reducto | shatter shot say="Reducto!" | @ Order of the Phoenix (2007)
+harrypotter:Fred Weasley | Wildfire Whiz-Bangs | fireworks | @ Order of the Phoenix (2007)
+harrypotter:George Weasley | Puking Pastille | puff size=1.4 word="BLEURGH!" | @ Weasleys' Wizard Wheezes
+harrypotter:Molly Weasley | Howler | horn kind=letter color=#ff8a4b word="HOW DARE YOU!" | @ Chamber of Secrets (2002)
+harrypotter:Arthur Weasley | Flying Ford Anglia | rampage ride=car color=#8fd8e8 word="HONK!" | @ Chamber of Secrets (2002)
+harrypotter:Percy Weasley | Ministry Paperwork | arrest word="FORM 27-B!" | @ Harry Potter
+harrypotter:Bill Weasley | Curse-Breaker | bomb color=#c98bff | @ Harry Potter
+harrypotter:Charlie Weasley | A Friend from Romania | chomp kind=dragon color=#7a5a3a | @ Goblet of Fire (2005)
+harrypotter:Lucius Malfoy | The Cane | clonk kind=cane color=#2a2a34 | @ Chamber of Secrets (2002)
+harrypotter:Narcissa Malfoy | A Quiet Word | stare color=#d8dee8 | @ Deathly Hallows - Part 2 (2011)
+harrypotter:Rodolphus Lestrange | Bombarda | bomb color=#8dff6a | @ Harry Potter
+harrypotter:Barty Crouch Jr. | The Goblet Is a Portkey | portal color=#58b8ff | @ Goblet of Fire (2005)
+harrypotter:Peter Pettigrew | Silver Hand | choke hand | @ Goblet of Fire (2005)
+harrypotter:Peter Pettigrew|Scabbers (Animagus Rat) | One Nasty Bite | leaper | @ Prisoner of Azkaban (2004)
+harrypotter:Regulus Black | The Lake of Inferi | drag color=#3a4a4a eyes=#d8ffd8 | @ Half-Blood Prince (2009)
+harrypotter:Dolores Umbridge | I Must Not Tell Lies | quiz color=#ff8fc8 ask="WRITE IT OUT" sub="I must not tell lies." | @ Order of the Phoenix (2007)
+harrypotter:Kingsley Shacklebolt | Lynx Patronus | patronus kind=cat | @ https://harrypotter.fandom.com/wiki/Patronus_Charm
+harrypotter:Alastor Moody | The Amazing Bouncing Ferret | critter say="Constant vigilance!" | @ Goblet of Fire (2005)
+harrypotter:Nymphadora Tonks | Wolf Patronus | patronus kind=dog | @ https://harrypotter.fandom.com/wiki/Patronus_Charm
+harrypotter:Aberforth Dumbledore | Goat Patronus | patronus kind=goat word="BAAAA!" | @ https://harrypotter.fandom.com/wiki/Patronus_Charm
+harrypotter:Gellert Grindelwald | Protego Diabolica | toasty color=#58b8ff word="DIABOLICA!" say="Protego Diabolica!" | @ The Crimes of Grindelwald (2018)
+harrypotter:Gellert Grindelwald|Grindelwald with Elder Wand | For the Greater Good | lash color=#58b8ff | @ The Crimes of Grindelwald (2018)
+harrypotter:Newt Scamander | Out of the Case | menagerie color=#c9a05a dark=#8a6a3a word="OOPS!" | @ Fantastic Beasts and Where to Find Them (2016)
+harrypotter:Tina Goldstein | You're Under Arrest | arrest | @ Fantastic Beasts and Where to Find Them (2016)
+harrypotter:Queenie Goldstein | I Heard That | kiss color=#ff8fc8 | @ Fantastic Beasts and Where to Find Them (2016)
+harrypotter:Jacob Kowalski | Right Hook | onepunch color=#c9a05a word="POW!" | @ Fantastic Beasts and Where to Find Them (2016)
+harrypotter:Credence Barebone | Let It Out | launch color=#4a4a5a | @ Fantastic Beasts and Where to Find Them (2016)
+harrypotter:Credence Barebone|Obscurial Credence | Obscurial | inhale color=#2a2a34 word="FWOOOM!" | @ Fantastic Beasts and Where to Find Them (2016)
+harrypotter:Leta Lestrange | No More Words | curse color=#c98bff | @ The Crimes of Grindelwald (2018): she silences a classmate
+harrypotter:Theseus Scamander | War Hero | disarm kind=wand color=#58b8ff say="Expelliarmus!" | @ The Crimes of Grindelwald (2018)
+harrypotter:Yusuf Kama | Unbreakable | lash color=#ffb347 | @ The Crimes of Grindelwald (2018)
+harrypotter:Seraphina Picquery | Madam President | zap color=#ffe9a8 | @ Fantastic Beasts and Where to Find Them (2016)
+harrypotter:Nagini | Sudden Strike | chomp color=#4a5a3a dark=#2a3a22 self | @ Deathly Hallows - Part 1 (2010)
+harrypotter:Nagini|Nagini (Human Maledictus) | The Blood Curse | drag color=#4a5a3a eyes=#ffe45c | @ The Crimes of Grindelwald (2018)
+harrypotter:Kreacher | The Locket | clonk kind=pan say="Kreacher lives to serve." | @ Deathly Hallows, the book: he fights with a ladle
+harrypotter:Winky | Snap | launch color=#ffb8c8 | @ Goblet of Fire
+harrypotter:Griphook | Gringotts Vault | chained card="VAULT 713" word="LOCKED IN!" | @ Deathly Hallows - Part 2 (2011)
+harrypotter:Filius Flitwick | Swish and Flick | hurl kind=book color=#8fd0ff say="Swish and flick!" | @ Philosopher's Stone (2001)
+harrypotter:Pomona Sprout | Mandrake | horn kind=pot color=#d8b88a word="WAAAAAH!" | @ Chamber of Secrets (2002)
+harrypotter:Horace Slughorn | Draught of Living Death | lullaby color=#c98bff | @ Half-Blood Prince (2009)
+harrypotter:Sybill Trelawney | Crystal Ball | squash obj=ball color=#c8d8f8 say="I see... trouble." word="FORESEEN!" | @ Deathly Hallows, the book: she throws crystal balls
+harrypotter:Gilderoy Lockhart | Obliviate | nomore color=#ffb8e8 say="Obliviate!" | @ Chamber of Secrets (2002)
+harrypotter:Quirinus Quirrell | Troll in the Dungeon | squash obj=boot color=#7a8a72 say="Troll! In the dungeon!" | @ Philosopher's Stone (2001)
+harrypotter:Argus Filch | Detention | chained card="DETENTION" word="DETENTION!" | @ Harry Potter
+harrypotter:Madam Poppy Pomfrey | Straight to the Hospital Wing | lullaby color=#ffffff say="Bed. Now." | @ Harry Potter
+harrypotter:Madam Hooch | Flying Lesson | quidditch color=#c8d2dc word="UP!" say="Up!" | @ Philosopher's Stone (2001)
+harrypotter:Ollivander | Apparently Not | hurl kind=crate color=#ffb347 say="No, not that one." word="WRONG WAND!" | @ Philosopher's Stone (2001)
+harrypotter:Rita Skeeter | Front Page | paper color=#8dff6a | @ Goblet of Fire (2005)
+harrypotter:Rita Skeeter|Rita Skeeter (Beetle Animagus) | Bugged | bugsize color=#8dff6a word="SCOOP!" | @ Goblet of Fire
+harrypotter:Cornelius Fudge | He's Not Back | bangflag say="All perfectly normal!" | @ Order of the Phoenix (2007)
+harrypotter:Rufus Scrimgeour | Head of the Aurors | disarm kind=wand color=#ffb347 | @ Deathly Hallows - Part 1 (2010)
+harrypotter:Pius Thicknesse | Imperius | copycat color=#8dff6a say="Imperio!" | @ Deathly Hallows - Part 1 (2010)
+harrypotter:Amelia Bones | Cleared of All Charges. Not You. | arrest word="GUILTY!" | @ Order of the Phoenix (2007)
+harrypotter:Cho Chang | Swan Patronus | patronus kind=swan | @ https://harrypotter.fandom.com/wiki/Patronus_Charm
+harrypotter:Cedric Diggory | A Dog for a Dragon | patronus kind=dog color=#e8d8a8 word="LABRADOR!" | @ Goblet of Fire, the book: he turns a rock into a Labrador
+harrypotter:Fleur Delacour | Veela Charm | kiss color=#8fd0ff | @ Goblet of Fire (2005)
+harrypotter:Viktor Krum | Wronski Feint | quidditch color=#d63a34 word="KRUM!" | @ Goblet of Fire, the book
+harrypotter:Karkaroff | I Have Names! | souls color=#8dff6a | @ Goblet of Fire (2005)
+harrypotter:Madame Maxime | Beauxbatons Carriage | rampage ride=horse color=#d8b88a word="NEIGH!" | @ Goblet of Fire (2005)
+harrypotter:Oliver Wood | Bludger Practice | quidditch color=#d63a34 | @ Philosopher's Stone (2001)
+harrypotter:Seamus Finnigan | Proclivity for Pyrotechnics | fuse color=#ff9a3c word="BOOM!" | @ Harry Potter: his spells blow up in his face
+harrypotter:Dean Thomas | Red Card | flurry color=#d63a34 | @ Philosopher's Stone, the book: he is a football fan
+harrypotter:Lavender Brown | Won-Won | kiss color=#c98bff | @ Half-Blood Prince (2009)
+harrypotter:Parvati Patil | Jack-in-the-Box | whim say="Riddikulus!" color=#ff8fc8 | @ Prisoner of Azkaban (2004)
+harrypotter:Padma Patil | Ravenclaw Wit | quiz color=#58b8ff ask="RAVENCLAW DOOR" sub="Where do vanished objects go?" | @ Deathly Hallows, the book
+harrypotter:Lee Jordan | And It's Another Ten Points! | horn mouth color=#ffd23f word="JORDAN!" | @ Philosopher's Stone (2001)
+harrypotter:Pansy Parkinson | Densaugeo | curse color=#8dff6a | @ Harry Potter
+harrypotter:Vincent Crabbe | Fiendfyre | chomp kind=dragon color=#ff7a2a size=1.3 | @ Deathly Hallows, the book: he conjures it
+harrypotter:Gregory Goyle | Big Fists | onepunch color=#8dff6a word="GOYLE!" | @ Harry Potter
+harrypotter:Salazar Slytherin | The Chamber Opens | drag color=#2a4a2a eyes=#ffe45c | @ Chamber of Secrets
+harrypotter:Godric Gryffindor | The Sword of Gryffindor | greatsword color=#ff5a4b | @ Harry Potter
+harrypotter:Rowena Ravenclaw | Moving Staircases | kaleidoscope color=#58b8ff | @ Harry Potter: she designed the ever-changing castle
+harrypotter:Helga Hufflepuff | Badger | patronus kind=dog color=#ffe45c word="BADGER!" | @ Harry Potter: the badger of her house
+harrypotter:The Grey Lady (Helena Ravenclaw) | Straight Through You | phase color=#c8d8e8 | @ Deathly Hallows - Part 2 (2011)
+harrypotter:Nearly Headless Nick | Nearly Headless? | bangflag say="Like this!" | @ Philosopher's Stone (2001)
+harrypotter:Bloody Baron | Chains in the Dark | chained card="THE BARON" word="CLANK!" | @ Harry Potter
+harrypotter:Moaning Myrtle | Down the Toilet | rampage ride=wave self color=#8fc8d8 word="FLUSH!" | @ Goblet of Fire (2005)
+harrypotter:Aragog | Children, Dinner | swarm kind=ant color=#2a2420 word="SPIDERS!" | @ Chamber of Secrets (2002)
+harrypotter:Buckbeak | Bow First | talons self color=#a8b0b8 dark=#6a727c | @ Prisoner of Azkaban (2004)
+harrypotter:Fawkes | Go for the Eyes | talons self color=#e0522c dark=#a82f1c head=#ffb347 | @ Chamber of Secrets (2002)
+harrypotter:Norbert (Norberta) | Hiccup | toasty color=#ff9a3c word="HIC!" | @ Philosopher's Stone (2001)
+harrypotter:Thestral | Now You See It | blackout color=#c9b6ff word=FLAP,SNORT,CLOP,CHOMP,FLAP | @ Order of the Phoenix (2007)
+harrypotter:Hedwig | Special Delivery | talons self color=#f8f8f4 dark=#d0d0c8 head=#ffffff cry="HOOT!" word="DELIVERED!" | @ Philosopher's Stone (2001)
+harrypotter:Crookshanks | Cleverer Than He Looks | claws color=#ffb347 word="MRROW!" | @ Prisoner of Azkaban (2004)
+harrypotter:Niffler | Shiny! | vanish color=#ffd23f | @ Fantastic Beasts and Where to Find Them (2016): takes everything you have on you
+harrypotter:Bowtruckle (Pickett) | Bigger Branches | tree color=#8dd05a wood=#7a9a4a | @ Fantastic Beasts and Where to Find Them (2016)
+harrypotter:Thunderbird (Frank) | Storm Bringer | tempest color=#ffe9a8 | @ Fantastic Beasts and Where to Find Them (2016)
+harrypotter:Zouwu | A Thousand Miles a Day | menagerie color=#d86a4a dark=#8a3a2a word="ZOUWU!" | @ The Crimes of Grindelwald (2018)
+harrypotter:Obscurus | Black Storm | inhale color=#1a1a24 word="FWOOSH!" | @ Fantastic Beasts and Where to Find Them (2016)
+harrypotter:Fluffy | Three Heads, One Snack | chomp color=#5a4030 dark=#3a2a20 self size=1.3 word="CHOMP! x3" | @ Philosopher's Stone (2001)
 `;
   // ------------------------------------------------------------ reading the table
   const CELESTIALS = ['Arishem the Judge', 'Tiamut the Dreaming Celestial', 'Eson the Searcher', 'Exitar the Exterminator', 'Nezarr the Calculator', 'Ziran the Tester', 'Jemiah the Analyzer', 'Gammenon the Gatherer', 'Hargen the Measurer', 'Oneg the Prober', 'Tefral the Surveyor'];
