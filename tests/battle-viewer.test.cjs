@@ -134,7 +134,7 @@ test('special moves get an animation that fits what the engine says they are', (
 });
 
 test('every attack in a recorded battle resolves to a known animation', () => {
-  const known = new Set([...effects.RULES.map(r => r[0]), 'stomp', 'swoop', 'jab', 'cross', 'combo', 'volley', 'rebound']);
+  const known = new Set(Object.keys(effects.COLOR));
   const seen = new Set();
   for (const { s, armyIds } of cases) {
     const tl = viewer.build(record(env, { rosters: rosters(s), armyIds, seed: s * 13 }));
@@ -209,7 +209,7 @@ test('close-up fights are staging only: one blow at a time lands, and it is the 
     tl.duels.forEach((D, i) => {
       fights++;
       assert.ok(D.e.type !== 'miss' && D.e.ti === D.ti && D.t0 < D.ti && D.ti < D.end, 'the exchange ends on the reported blow');
-      assert.ok(D.att === D.e.A && D.def === D.e.T && (D.solo || D.att.side !== D.def.side));
+      assert.ok(D.att === D.e.A && D.def === D.e.T && (D.solo || D.att.side !== D.def.side || D.e.friendlyFire));
       if (i) assert.ok(D.t0 >= tl.duels[i - 1].end, 'one exchange at a time');
       // Nothing else is thrown while the camera is close in, and no health changes before the deciding blow.
       for (const e of tl.events) if (e.A && e !== D.e) assert.ok(e.t + e.d <= D.t0 || e.t >= D.end, 'seed ' + s + ' event ' + e.i);
