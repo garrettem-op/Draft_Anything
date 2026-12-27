@@ -7,7 +7,8 @@
  *  - Tight bonds: every existing chemistry group with at most TIGHT_MAX members (Mortal Kombat, the Fellowship).
  *  - Broad bonds: larger chemistry groups, Sorcerers, and three that cross universes: Heroes, Villains and
  *    Anti-Heroes (data/story-roles.js) and True Fighters (the audited "martial-arts" Campaign record).
- *  - Color groups give nothing here. Support Staff and Observers have no bond of their own, but can share others.
+ *  - Color groups give nothing here. Support Staff and Observers have no bond of their own, but can share others
+ *    (guides who also fight as heroes, such as Yoda, share the Heroes bond).
  * A fighter uses its single best bond; bonds never add up.
  *
  * TUNING: change the numbers in SETTINGS and nothing else.
@@ -31,10 +32,10 @@
       if (!g || (id.startsWith('tag:') && id !== 'tag:sorcerers') || id === 'arch:antiheroes' || id === 'arch:martial') continue;
       out.push({ id, name: g.name, full: (sizes[id] || 0) > SETTINGS.tightMax ? SETTINGS.broad : SETTINGS.tight });
     }
-    const role = root.DA_STORY_ROLES ? root.DA_STORY_ROLES.roleOf(c) : null;
-    if (role === 'hero') out.push({ id: 'role:hero', name: 'Heroes', full: SETTINGS.heroes });
-    if (role === 'villain') out.push({ id: 'role:villain', name: 'All Villains', full: SETTINGS.broad });
-    if (role === 'antihero') out.push({ id: 'role:antihero', name: 'Anti-Heroes', full: SETTINGS.broad });
+    const roles = root.DA_STORY_ROLES ? root.DA_STORY_ROLES.rolesOf(c) : [];
+    if (roles.includes('hero')) out.push({ id: 'role:hero', name: 'Heroes', full: SETTINGS.heroes });
+    if (roles.includes('villain')) out.push({ id: 'role:villain', name: 'All Villains', full: SETTINGS.broad });
+    if (roles.includes('antihero')) out.push({ id: 'role:antihero', name: 'Anti-Heroes', full: SETTINGS.broad });
     const audit = get(root.DA_CAMPAIGN_TAG_AUDITS, 'martial-arts'), base = c.pool + ':' + (c.variantBase || c.n);
     const record = c.pool === 'nba' ? null : get(audit, c.variantBase ? base + '|' + c.n : base) || get(audit, base);
     if (record && record[0] === 'yes') out.push({ id: 'role:fighter', name: 'True Fighters', full: SETTINGS.broad });

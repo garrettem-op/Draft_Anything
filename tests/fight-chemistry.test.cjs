@@ -28,13 +28,14 @@ test('the bonus grows with the number of fighters who share the bond, and tight 
 test('heroes and villains bond across universes; support staff, observers, colors and the NBA do not', () => {
   const r = run(app, `const ids=n=>C.bondsOf(find(n),GROUPS,groupSizes()).map(b=>b.id);
     const v=team('Darth Vader','Lord Voldemort','Sauron','Thanos','Albert Wesker').fightChem;
-    return {v:C.activeBonds(v),yoda:ids('Yoda'),woo:ids('Jimmy Woo'),jordan:ids('Michael Jordan'),
+    return {v:C.activeBonds(v),alfred:ids('Alfred Pennyworth'),yoda:ids('Yoda'),woo:ids('Jimmy Woo'),jordan:ids('Michael Jordan'),
       color:all.some(c=>C.bondsOf(c,GROUPS,groupSizes()).some(b=>b.id.startsWith('tag:')&&b.id!=='tag:sorcerers')),
       nba:all.filter(c=>c.pool==='nba').some(c=>C.bondsOf(c,GROUPS,groupSizes()).some(b=>b.id.startsWith('role:'))),broad:S.broad};`);
   assert.equal(r.v[0].name, 'All Villains');
   assert.equal(r.v[0].count, 5);
   assert.equal(r.v[0].edge, r.broad);
-  for (const x of [r.yoda, r.woo]) assert.ok(!x.some(id => /^role:(hero|villain|antihero)$/.test(id)));
+  for (const x of [r.alfred, r.woo]) assert.ok(!x.some(id => /^role:(hero|villain|antihero)$/.test(id)));
+  assert.ok(r.yoda.includes('role:hero'), 'a guide who fights as a hero shares the Heroes bond');
   assert.equal(r.color, false);
   assert.equal(r.nba, false);
 });

@@ -196,7 +196,7 @@ Chemistry used to raise only the team rating (at most +2.8), and the engine stop
 | Broad bond (a larger group, Sorcerers, Heroes, All Villains, Anti-Heroes, True Fighters) | 2% | 5% | 10% | 15% |
 
 - Heroes, All Villains and Anti-Heroes come from `data/story-roles.js` and cross universes. True Fighters are those with a "yes" in the martial-arts Campaign record.
-- Color groups give nothing. Support Staff and Observers have no bond of their own, but can still share another group. NBA players have no story role and are never True Fighters; their existing named groups count.
+- Color groups give nothing. Support Staff and Observers have no bond of their own, but can still share another group. Guides who also fight as heroes, such as Yoda and Gandalf, count as Heroes too (owner ruling, 2026-12-27). NBA players have no story role and are never True Fighters; their existing named groups count.
 - Each fighter uses its single best bond. Bonds never add up.
 - Only the five fighters count towards the size. A Reinforcement who steps into an army battle fights with a bond it shares. The Commander and the troops never do.
 - Finishers and troop damage are untouched. Version 2 only.
