@@ -1073,6 +1073,198 @@ lotr:Ossë | water | Summoning violent tempests and massive… => Storms of Oss�
 lotr:Uinen | water | Water manipulation => Wrath of Uinen = water pose:call @ https://tolkiengateway.net/wiki/Uinen
 lotr:Arien | fire #ffd25a | Maia spirit of fire who steers the vessel… => Naked flame = fire #ffd25a pose:both @ https://www.tolkiengateway.net/wiki/Arien
 lotr:Tilion | beam #dfe7ff | Celestial illumination = beam #dfe7ff pose:both
+// Pokémon (every identity, 2026-12-27)
+pokemon:Bulbasaur | vines | Solar Beam = beam #d8ff7a pose:roar
+pokemon:Ivysaur | vines | Solar Beam => Razor Leaf = swarm #7ad86a rain @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
+pokemon:Venusaur | vines | Solar Beam = beam #d8ff7a pose:roar
+pokemon:Venusaur|Mega Venusaur | vines | Solar Beam = beam #d8ff7a pose:roar
+pokemon:Venusaur|Gigantamax Venusaur | vines | Solar Beam = beam #d8ff7a pose:roar | Petal Blizzard = swarm #ff8fd8 rain sky
+pokemon:Charmander | beast | Flamethrower = flame pose:roar
+pokemon:Charmeleon | beast | Flamethrower = flame pose:roar
+pokemon:Charizard | beast | Flamethrower = flame pose:roar
+pokemon:Charizard|Mega Charizard X | flame #5aa8ff pose:roar | Dragon Flame => Flare Blitz = blitz #5aa8ff @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
+pokemon:Charizard|Mega Charizard Y | flame pose:roar | Solar Inferno => Blast Burn = fire rain sky @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
+pokemon:Charizard|Gigantamax Charizard | flame pose:roar | Flamethrower = flame pose:roar
+pokemon:Squirtle | water pose:roar | Water Gun = water pose:roar
+pokemon:Wartortle | water pose:roar | Water Gun = water pose:roar
+pokemon:Blastoise | water | Water Gun = water | Surf = water rain
+pokemon:Blastoise|Mega Blastoise | water | Flash Cannon = beam #dfe7ff
+pokemon:Blastoise|Gigantamax Blastoise | water | Water Spout = water rain sky
+pokemon:Caterpie | web pose:roar
+pokemon:Metapod | beast
+pokemon:Butterfree | wind | Sleep Powder = toxin #7ad86a
+pokemon:Butterfree|Gigantamax Butterfree | wind | G-Confuse Ray => G-Max Befuddle = toxin #ffe04a @ https://pokemondb.net/move/g-max-befuddle
+pokemon:Weedle | beast
+pokemon:Kakuna | beast
+pokemon:Beedrill | blade
+pokemon:Beedrill|Mega Beedrill | blade
+pokemon:Pidgey | swoop | Sand-Attack = swarm #d8b87a
+pokemon:Pidgeotto | swoop | Sand-Attack = swarm #d8b87a
+pokemon:Pidgeot | swoop | Gust = wind
+pokemon:Pidgeot|Mega Pidgeot | swoop | Hurricane = wind pose:call
+pokemon:Rattata | beast | Ice control => Hyper Fang = claw fin:pounce @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
+pokemon:Raticate | beast | Ice control => Super Fang = claw fin:pounce @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
+pokemon:Spearow | swoop
+pokemon:Fearow | swoop
+pokemon:Ekans | beast
+pokemon:Arbok | beast | Fire control => Gunk Shot = toxin #b06ad8 pose:roar @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
+pokemon:Pikachu | lightning | Thunderbolt => Thunder = lightning pose:call @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
+pokemon:Pikachu|Gigantamax Pikachu | lightning | Max Lightning = lightning rain sky
+pokemon:Pikachu|Partner Pikachu | lightning | Zippy Zap = blitz #ffe04a
+pokemon:Raichu | lightning | Thunderbolt = lightning
+pokemon:Raichu|Alolan Raichu | lightning | Thunderbolt = lightning
+pokemon:Sandshrew | beast | Sand-Attack = swarm #d8b87a | Dig = quake
+pokemon:Sandshrew|Alolan Sandshrew | beast | Ice Ball = spin #a8ecff
+pokemon:Sandslash | beast | Earthquake = quake
+pokemon:Sandslash|Alolan Sandslash | beast | Icicle Crash = ice rain sky | Blizzard = ice rain sky
+pokemon:Nidoran♀ | beast | Ice control => Double Kick = smash fin:flykick @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
+pokemon:Nidorina | beast | Ice control => Poison Fang = claw #b06ad8 fin:pounce @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
+pokemon:Nidoqueen | brute | Earth Power = quake
+pokemon:Nidoran♂ | beast | Ice control => Horn Attack = smash fin:pounce @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
+pokemon:Nidorino | beast | Ice control => Poison Jab = smash #b06ad8 fin:pounce @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
+pokemon:Nidoking | brute | Earthquake = quake
+pokemon:Clefairy | hand | Metronome = cosmic #ffb0e0 pose:both | Moonlight = beam #fff3d0
+pokemon:Clefable | hand | Psychic = mind #ff8fd8
+pokemon:Vulpix | flame pose:roar | Flamethrower = flame pose:roar
+pokemon:Vulpix|Alolan Vulpix | ice pose:roar | Ice Beam = beam #a8ecff pose:roar | Blizzard = ice rain sky
+pokemon:Ninetales | flame pose:roar | Flamethrower = flame pose:roar
+pokemon:Ninetales|Alolan Ninetales | ice pose:roar | Ice Beam = beam #a8ecff pose:roar
+pokemon:Jigglypuff | hand | Sing = notes #ff8fd8
+pokemon:Wigglytuff | hand | Fire control => Hyper Voice = sonic #ff8fd8 pose:roar @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
+pokemon:Zubat | swoop | Confuse Ray = mind #ffd25a
+pokemon:Golbat | swoop | Bite = claw fin:pounce
+pokemon:Oddish | swarm #7ad86a
+pokemon:Gloom | toxin | Stun Spore = toxin #ffd25a
+pokemon:Vileplume | swarm #ff8fa0
+pokemon:Paras | beast
+pokemon:Parasect | beast
+pokemon:Venonat | beast | Tackle = smash fin:pounce | Poison Powder = toxin #b06ad8
+pokemon:Venomoth | wind | Psychic = mind #ff8fd8 | Poison Powder = toxin #b06ad8
+pokemon:Diglett | beast | Earthquake = quake | Dig = quake
+pokemon:Dugtrio | beast | Earthquake = quake | Dig = quake
+pokemon:Meowth | beast | Electric control => Pay Day = orb #ffd25a pose:toss rain @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
+pokemon:Meowth|Alolan Meowth | beast | Dark Pulse = shadow
+pokemon:Meowth|Galarian Meowth | beast
+pokemon:Meowth|Gigantamax Meowth | beast | G-Max Gold Rush = orb #ffd25a rain sky
+pokemon:Persian | beast | Electric control => Slash = claw @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
+pokemon:Psyduck | hand | Psychic = mind #ff8fd8
+pokemon:Golduck | water | Confusion = mind #ff8fd8
+pokemon:Mankey | fists | Electric control => Karate Chop = smash fin:cutDown @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
+pokemon:Primeape | fists | Electric control => Rage Fist = smash #b08aff fin:hook @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
+pokemon:Growlithe | beast | Flame Wheel = spin #ff8a2a
+pokemon:Arcanine | beast | Flamethrower = flame pose:roar
+pokemon:Poliwag | water pose:roar | Water Gun = water pose:roar | Hypnosis = mind
+pokemon:Poliwhirl | water | Water Gun = water | Hypnosis = mind
+pokemon:Poliwrath | fists | Waterfall = water pose:call
+pokemon:Abra | mind #ff8fd8 | Psychic powers => Psychic = mind #ff8fd8 @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
+pokemon:Kadabra | mind #ff8fd8 | Psychic = mind #ff8fd8
+pokemon:Alakazam | mind #ff8fd8 | Psychic = mind #ff8fd8
+pokemon:Alakazam|Mega Alakazam | mind #ff8fd8 | Expanded psychic blasts => Future Sight = grip #ff8fd8 pose:both @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
+pokemon:Machop | fists | Fire control => Low Sweep = smash fin:sweep @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
+pokemon:Machoke | fists | Fire control => Cross Chop = smash fin:cross @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
+pokemon:Machamp | fists | Fire control => Dynamic Punch = combo fin:uppercut @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
+pokemon:Machamp|Gigantamax Machamp | brute | G-Max Chi Strike = smash #ff8a2a fin:slam
+pokemon:Bellsprout | vines | Vine Whip = whip #7ad86a
+pokemon:Weepinbell | vines
+pokemon:Victreebel | vines | Acid = toxin pose:roar
+pokemon:Tentacool | whip #7ab8ff | Water Gun = water
+pokemon:Tentacruel | whip #7ab8ff | Hydro Pump = water pose:both
+pokemon:Geodude | fists | Fire control => Rock Throw = quake pose:lift rain @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
+pokemon:Graveler | spin #c9a36a | Rollout = spin #c9a36a | Rock Slide = quake rain sky
+pokemon:Golem | spin #c9a36a | Earthquake = quake
+pokemon:Ponyta | stomp | Flame Wheel = spin #ff8a2a
+pokemon:Rapidash | stomp | Fire Blast = fire
+pokemon:Slowpoke | water pose:roar | Water Gun = water pose:roar | Yawn = mind #ffb0e0 pose:roar
+pokemon:Slowbro | water | Water Gun = water
+pokemon:Slowbro|Mega Slowbro | water | Psychic = mind #ff8fd8
+pokemon:Slowbro|Galarian Slowbro | toxin | Psychic = mind #ff8fd8
+pokemon:Magnemite | lightning | Thunder Shock = lightning
+pokemon:Magneton | lightning | Thunderbolt = lightning
+pokemon:Farfetch'd | blade
+pokemon:Farfetch'd|Galarian Farfetch'd | blade
+pokemon:Doduo | beast
+pokemon:Dodrio | beast
+pokemon:Seel | beast | Ice Beam = beam #a8ecff pose:roar
+pokemon:Dewgong | beast | Ice Beam = beam #a8ecff pose:roar
+pokemon:Grimer | toxin #b06ad8 | Fire control => Sludge = toxin #b06ad8 @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
+pokemon:Muk | toxin #b06ad8 | Sludge Bomb = toxin #b06ad8
+pokemon:Muk|Alolan Muk | toxin | Bite = claw fin:pounce
+pokemon:Shellder | beast | Water Gun = water pose:roar
+pokemon:Cloyster | ice | Icicle Spear = ice rain
+pokemon:Gastly | shadow | Hypnosis = mind
+pokemon:Haunter | shadow | Lick = whip #ff8fa0
+pokemon:Gengar | shadow | Shadow Ball = orb #8a5ad8
+pokemon:Gengar|Mega Gengar | shadow | Shadow Trap => Shadow Ball = orb #8a5ad8 pose:both @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
+pokemon:Gengar|Gigantamax Gengar | shadow | G-Max Terror = shadow pose:roar
+pokemon:Onix | brute
+pokemon:Drowzee | mind | Hypnosis = mind
+pokemon:Hypno | mind | Psychic = mind #ff8fd8 | Hypnosis = mind
+pokemon:Krabby | beast | Vice Grip = claw
+pokemon:Kingler | beast | Water Gun = water
+pokemon:Kingler|Gigantamax Kingler | beast | G-Max Foam Burst = water #dff6ff rain sky
+pokemon:Voltorb | lightning | Thunderbolt = lightning
+pokemon:Electrode | lightning | Thunderball => Electro Ball = orb #ffe04a @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
+pokemon:Exeggcute | orb #fff3d0 pose:toss rain as:egg | Confusion = mind #ff8fd8
+pokemon:Exeggutor | grip #ff8fd8 | Psychic = mind #ff8fd8 | Egg Bomb = orb #fff3d0 pose:toss rain as:egg
+pokemon:Exeggutor|Alolan Exeggutor | brute
+pokemon:Cubone | blade | Earthquake = quake
+pokemon:Marowak | blade | Fire control => Bonemerang = throw #fff3d0 @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
+pokemon:Marowak|Alolan Marowak | blade | Flame Wheel = spin #7ad8a0
+pokemon:Hitmonlee | fists | Fire control => High Jump Kick = smash fin:flykick @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
+pokemon:Hitmonchan | fists | Fire Punch = smash #ff8a2a fin:cross
+pokemon:Lickitung | whip #ff8fa0 | Fire control => Power Whip = whip #ff8fa0 @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
+pokemon:Koffing | toxin #b06ad8 | Sludge = toxin #b06ad8
+pokemon:Weezing | toxin #b06ad8 | Fire control => Sludge Bomb = toxin #b06ad8 @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
+pokemon:Rhyhorn | beast | Take Down = smash fin:pounce
+pokemon:Rhydon | brute | Earthquake = quake
+pokemon:Chansey | hand | Fire control => Egg Bomb = orb #fff3d0 pose:toss rain as:egg @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
+pokemon:Tangela | vines
+pokemon:Kangaskhan | fists | Fire control => Dizzy Punch = combo fin:hook @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
+pokemon:Kangaskhan|Mega Kangaskhan | fists
+pokemon:Horsea | water pose:roar | Water Gun = water pose:roar | Smokescreen = toxin #6a6a78 pose:roar
+pokemon:Seadra | water pose:roar | Water Gun = water pose:roar | Smokescreen = toxin #6a6a78 pose:roar
+pokemon:Goldeen | beast | Waterfall = water pose:call
+pokemon:Seaking | beast | Waterfall = water pose:call
+pokemon:Staryu | spin #ffd25a | Water Gun = water
+pokemon:Starmie | spin #b06ad8 | Ice Beam = beam #a8ecff | Surf = water rain
+pokemon:Mr. Mime | hand | Psychic = mind #ff8fd8 | Light Screen = orb #ffe9a8 pose:palm
+pokemon:Scyther | blade | X-Scissor = blade #7ad86a
+pokemon:Jynx | ice | Ice Punch = smash #a8ecff fin:hook
+pokemon:Electabuzz | fists | Thunder Punch = smash #ffe04a fin:cross
+pokemon:Magmar | flame pose:roar | Flamethrower = flame pose:roar | Smokescreen = toxin #6a6a78 pose:roar
+pokemon:Pinsir | beast
+pokemon:Pinsir|Mega Pinsir | beast
+pokemon:Tauros | beast | Fire control => Raging Bull = smash fin:pounce @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
+pokemon:Magikarp | beast
+pokemon:Gyarados | beast | Waterfall = water pose:roar
+pokemon:Gyarados|Mega Gyarados | beast | Waterfall = water pose:roar
+pokemon:Lapras | ice pose:roar | Ice Beam = beam #a8ecff pose:roar | Surf = water rain
+pokemon:Lapras|Gigantamax Lapras | ice pose:roar | Ice Beam = beam #a8ecff pose:roar
+pokemon:Ditto | hand
+pokemon:Eevee | beast
+pokemon:Eevee|Gigantamax Eevee | beast | G-Max Cuddle = mind #ff8fb0
+pokemon:Vaporeon | water pose:roar | Aurora Beam = beam #b8f0ff pose:roar | Acid Armor = water #8ad0ff
+pokemon:Jolteon | lightning | Thunderbolt = lightning
+pokemon:Flareon | flame pose:roar | Flamethrower = flame pose:roar
+pokemon:Porygon | beam #ff8fb0 | Ice control => Tri Attack = beam #ffd25a @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
+pokemon:Omanyte | water | Water Gun = water | Withdraw = spin #7ab8ff
+pokemon:Omastar | water | Hydro Pump = water
+pokemon:Kabuto | beast | Water Gun = water
+pokemon:Kabutops | blade | Waterfall = water pose:call
+pokemon:Aerodactyl | swoop | Fire control => Rock Slide = quake rain sky @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
+pokemon:Aerodactyl|Mega Aerodactyl | swoop
+pokemon:Snorlax | brute | Fire control => Body Slam = smash fin:slam @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
+pokemon:Snorlax|Gigantamax Snorlax | brute
+pokemon:Articuno | ice | Ice Beam = beam #a8ecff pose:roar
+pokemon:Zapdos | lightning | Thunder = lightning rain sky
+pokemon:Moltres | fire | Flamethrower = flame pose:roar
+pokemon:Dratini | beast | Wrap = grip #8ab8ff
+pokemon:Dragonair | beast | Hyper Beam = beam #ffb04a pose:roar | Twister = wind
+pokemon:Dragonite | brute | Hyper Beam = beam #ffb04a pose:roar
+pokemon:Mewtwo | mind #b06ad8 | Psystrike => Shadow Ball = orb #8a5ad8 @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
+pokemon:Mewtwo|Mega Mewtwo X | fists | Mega Psychic Combat => Aura Sphere = orb #5aa8ff @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
+pokemon:Mewtwo|Mega Mewtwo Y | mind #b06ad8 | Mega Psychic Pressure => Psystrike = mind #b06ad8 pose:both @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
+pokemon:Mew | mind #ff8fd8 | Psychic = mind #ff8fd8
 // Barrages, in the pools still to be reviewed one by one (2026-12-27)
 nba:Stephen Curry | ball rain
 nba:Klay Thompson | ball rain
@@ -1091,14 +1283,6 @@ nba:Pete Maravich | ball rain
 nba:Jerry West | ball rain
 nba:Rick Barry | ball rain
 nba:Tim Hardaway | ball rain
-pokemon:Venusaur|Gigantamax Venusaur | vines | Solar Beam = beam #d8ff7a pose:roar | Petal Blizzard = swarm #ff8fd8 rain sky
-pokemon:Graveler | spin #c9a36a | Rollout = spin #c9a36a | Rock Slide = quake rain sky
-pokemon:Cloyster | ice | Icicle Spear = ice rain
-pokemon:Exeggutor | grip #ff8fd8 | Psychic = mind | Egg Bomb = orb #fff3d0 pose:toss rain as:egg
-pokemon:Zapdos | lightning | Thunder = lightning rain sky
-pokemon:Jynx | ice | Ice Punch = smash #a8ecff fin:hook
-pokemon:Sandslash|Alolan Sandslash | beast | Icicle Crash = ice rain sky | Blizzard = ice rain sky
-pokemon:Vulpix|Alolan Vulpix | ice pose:roar | Ice Beam = beam #a8ecff pose:roar | Blizzard = ice rain sky
 anime:Piccolo | beam #ffe45c | Special Beam Cannon = beam #ffb35a pose:aim | Hellzone Grenade = orb #ffe45c rain
 anime:Krillin | hand | Destructo Disc = throw #ffe45c | Scattering Bullet = wave #ffe45c rain
 anime:Jiren|Full Power | fists | Full Power Energy Wave = wave #ff5a5a | Power Impact barrage = orb #ff5a5a rain
