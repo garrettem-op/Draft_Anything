@@ -949,6 +949,130 @@ dc:Captain Cold | ice pose:aim | Absolute zero cold beam = beam #a8ecff pose:aim
 dc:Gorilla Grodd | brute | Mind control and telepathic domination => Mind Control = mind @ https://segmentnext.com/injustice-2-moves-list-combos-characters/
 dc:Kilowog | construct | Green Lantern construct barrage = orb #5dff7a rain | Hard-light restraint = construct pose:grip
 dc:Kilowog|Dark Lantern | shadow #5dff7a | Dark Lantern’s revenge = shadow #5dff7a
+// Middle-earth (every identity, 2026-12-27)
+lotr:Frodo Baggins | blade #9fd8ff
+lotr:Samwise Gamgee | fists
+lotr:Meriadoc Brandybuck | blade | Westernesse blade thrust = blade
+lotr:Peregrin Took | blade
+lotr:Bilbo Baggins | blade #9fd8ff
+lotr:Gollum (Sméagol) | beast
+lotr:Gollum (Sméagol)|Sméagol (Before the Ring) | fists
+lotr:Gandalf | spell #ffffff | Wizard's fire and staff = fire pose:aim
+lotr:Gandalf|Gandalf the White | spell #ffffff | White Wizard Return = beam #ffffff pose:aim
+lotr:Gandalf|Olórin (Uncloaked Maia) | beam #ffffff | Unveiled Maia = cosmic #ffffff pose:both
+lotr:Saruman | spell #ffffff | Voice and wizardry = sonic #ffffff pose:roar
+lotr:Saruman|Saruman of Many Colours | spell | Voice compulsion = sonic #ff8fd8 pose:roar
+lotr:Radagast | spell #c8e06a | Nature-based cleansing spells and light… => The tongues of birds = swarm #c8a06a rain @ https://en.wikipedia.org/wiki/Radagast
+lotr:Aragorn | blade
+lotr:Boromir | blade
+lotr:Faramir | arrow rain
+lotr:Denethor II | fists
+lotr:Arwen Undómiel | blade | Invocation of river torrents and water… => Flood of Bruinen = water pose:call @ https://tolkiengateway.net/wiki/Ford_of_Bruinen
+lotr:Elrond | blade | River-control spells => Flood of Bruinen = water pose:call @ https://tolkiengateway.net/wiki/Ford_of_Bruinen | Healing arts = beam #dfffe0
+lotr:Galadriel | beam #ffffff | Magical fortress demolition => Fall of Dol Guldur = quake #ffffff @ https://tolkiengateway.net/wiki/Fall_of_Dol_Guldur | Elven defensive wards and enchantments = orb #ffffff pose:palm
+lotr:Celeborn | arrow
+lotr:Legolas | arrow rain
+lotr:Gimli | blade
+lotr:Thranduil | blade
+lotr:Glorfindel | blade #ffe9a8 | Elven blade mastery => Duel at Cirith Thoronath = blade #ffe9a8 @ https://www.tolkiengateway.net/wiki/Glorfindel
+lotr:Círdan the Shipwright | blade
+lotr:Gil-galad | blade #9fd8ff | Spear thrusts with Aeglos = blade #9fd8ff
+lotr:Celebrimbor | arrow
+lotr:Isildur | blade
+lotr:Elendil | blade | Sword strikes with Narsil = blade #ffe9a8
+lotr:Anárion | blade
+lotr:Théoden | blade
+lotr:Éowyn | blade
+lotr:Éomer | blade
+lotr:Gríma Wormtongue | fists
+lotr:Treebeard | brute | Arboreal crushing and smashing = smash #a5d36a fin:slam | Hurled masonry = quake pose:lift rain
+lotr:Quickbeam | brute | Rending masonry and metal with giant… => Breaking of Isengard = quake pose:lift rain @ https://irc.tolkiengateway.net/wiki/Battle_of_Isengard
+lotr:Sauron | brute | Dark Lord's might = smash #ff8a2a fin:slam
+lotr:Sauron|Annatar, Lord of Gifts | beam #ffe9a8
+lotr:Sauron|Sauron with the One Ring | brute | Dominion of the One = shadow #ff8a2a
+lotr:Witch-king of Angmar | blade | Morgul-blade strike = blade #9fffd0
+lotr:Khamûl the Easterling | blade | Black breath induction = shadow #8a8a9a pose:roar
+lotr:Mouth of Sauron | blade | Dark sorcery and command of foul creatures = shadow
+lotr:Shelob | beast | Paralyzing stinger venom = toxin
+lotr:Durin's Bane | whip #ff8a2a | Fiery whip strikes = whip #ff8a2a | aura of fear and shadow = shadow #ff8a2a
+lotr:Smaug | flame | Torrents of dragon-fire = fire rain pose:roar
+lotr:Gwaihir | swoop
+lotr:Thorondor | swoop | Talon strikes = claw | Areal dive attacks => Swoop on Morgoth = swoop @ https://tolkiengateway.net/wiki/Fall_of_Fingolfin
+lotr:Landroval | swoop
+lotr:Thorin Oakenshield | blade
+lotr:Balin | blade
+lotr:Dwalin | blade
+lotr:Dáin II Ironfoot | blade
+lotr:Glóin | blade
+lotr:Bard the Bowman | arrow
+lotr:Beorn | brute
+lotr:Beorn|Beorn (Bear Form) | beast | Colossal paw swipes = claw | Trampling charge = stomp
+lotr:Azog | blade
+lotr:Bolg | blade
+lotr:Uglúk | blade
+lotr:Shagrat | blade
+lotr:Gorbag | blade
+lotr:Troll Chieftain | brute
+lotr:Morgoth (Melkor) | brute | Primordial corruption => Grond = quake #ff8a2a @ https://tolkiengateway.net/wiki/Grond_(Hammer_of_the_Underworld)
+lotr:Morgoth (Melkor)|Melkor Unbound | brute | First Dark Power => Destruction of the Two Lamps = fire #ff6a3a rain sky @ https://en.wikipedia.org/wiki/Valar
+lotr:Ungoliant | beast | Energy and light draining venom = drain #c9c9ff
+lotr:Fëanor | blade #ff8a2a | Swordsmanship with his own blade => Spirit of Fire = blade #ff8a2a @ https://encyclopedia-of-arda.com/s/spiritoffire.html
+lotr:Fingolfin | blade #cfe8ff | Swordsmanship with Ringil => Seven wounds of Morgoth = blade #cfe8ff @ https://tolkiengateway.net/wiki/Fall_of_Fingolfin
+lotr:Finwë | blade
+lotr:Finarfin | blade
+lotr:Maedhros | blade
+lotr:Maglor | blade
+lotr:Celegorm | arrow
+lotr:Caranthir | blade
+lotr:Curufin | blade
+lotr:Amrod | arrow
+lotr:Amras | arrow
+lotr:Finrod Felagund | blade | Songs of Power = notes
+lotr:Turgon | blade
+lotr:Aredhel | arrow
+lotr:Idril Celebrindal | blade
+lotr:Tuor | blade | Axe strikes with Dramborleg = blade
+lotr:Eärendil | blade | Radiant light emission from the Silmaril = beam #ffffff pose:both
+lotr:Elwing | arrow
+lotr:Dior Eluchíl | blade
+lotr:Lúthien Tinúviel | notes | Song of enchantment and sleep = notes #b79bff | Tending Beren’s wound = beam #dfffe0
+lotr:Beren Erchamion | blade
+lotr:Húrin Thalion | blade | Heavy battle-axe strikes = blade
+lotr:Túrin Turambar | blade #8a8a9a | Swordsmanship with Gurthang => Glaurung's Bane = blade #b8c4d8 @ https://tolkiengateway.net/wiki/Gurthang
+lotr:Nienor Níniel | blade
+lotr:Thingol | blade
+lotr:Melian | orb #b79bff pose:palm | Spellcasting => Girdle of Melian = orb #b79bff pose:palm @ https://tolkiengateway.net/wiki/Girdle_of_Melian
+lotr:Beleg Cúthalion | arrow rain
+lotr:Mablung | blade
+lotr:Huan the Hound | beast | Fang and claw combat = claw fin:pounce
+lotr:Carcharoth | beast | Crushing bite = claw fin:pounce
+lotr:Glaurung | flame | Torrential fire-breath = flame pose:roar | Hypnotic serpent gaze ("the glamour of Glaurung") = mind #ffd25a pose:gaze
+lotr:Ancalagon the Black | flame | Devastating dragon-fire = fire rain sky pose:roar
+lotr:Gothmog (Lord of Balrogs) | blade #ff8a2a | Command of fire and shadow = fire
+lotr:Ecthelion of the Fountain | blade #9fd8ff | Helmet-spike ramming attack = smash #9fd8ff
+lotr:Ar-Pharazôn | blade
+lotr:Tar-Míriel | arrow
+lotr:Amandil | blade
+lotr:Tar-Palantir | blade
+lotr:Tar-Aldarion | blade
+lotr:Manwë | wind | Lord of Winds = wind pose:call
+lotr:Varda (Elbereth) | cosmic #cfe8ff | Star-kindling light = cosmic #cfe8ff rain sky
+lotr:Ulmo | water | Oceanic command = water pose:call
+lotr:Aulë | brute | Earthcraft shaping = quake
+lotr:Yavanna | vines | Spellcasting => Song of the Two Trees = vines #ffe9a8 @ https://en.wikipedia.org/wiki/Valar
+lotr:Námo (Mandos) | shadow | Spellcasting => Doom of Mandos = shadow @ https://en.wikipedia.org/wiki/Valar
+lotr:Vairë | web #dfe7ff | Spellcasting => Tapestries of Vairë = web #dfe7ff @ https://en.wikipedia.org/wiki/Valar
+lotr:Irmo (Lórien) | mind #9fb4ff | Spellcasting => Visions and Dreams = mind #9fb4ff @ https://en.wikipedia.org/wiki/Valar
+lotr:Estë | beam #dfffe0 | Spellcasting => Gift of rest = beam #dfffe0 @ https://en.wikipedia.org/wiki/Valar
+lotr:Nienna | water | Spellcasting => Tears of Nienna = water rain sky @ https://en.wikipedia.org/wiki/Valar
+lotr:Oromë | arrow | Mastery of bow = arrow rain
+lotr:Vána | vines #ffb0d0 | Spellcasting => Springing flowers = vines #ffb0d0 @ https://en.wikipedia.org/wiki/Valar
+lotr:Tulkas | brute | Champion of the Valar => Fist of Tulkas = smash #ffd25a fin:hook @ https://en.wikipedia.org/wiki/Valar | Overwhelming physical tackling => Wrestling = smash #ffd25a fin:slam @ https://en.wikipedia.org/wiki/Valar
+lotr:Nessa | blitz #dfffe0
+lotr:Ossë | water | Summoning violent tempests and massive… => Storms of Ossë = water rain sky @ https://tolkiengateway.net/wiki/Oss%C3%AB
+lotr:Uinen | water | Water manipulation => Wrath of Uinen = water pose:call @ https://tolkiengateway.net/wiki/Uinen
+lotr:Arien | fire #ffd25a | Maia spirit of fire who steers the vessel… => Naked flame = fire #ffd25a pose:both @ https://www.tolkiengateway.net/wiki/Arien
+lotr:Tilion | beam #dfe7ff | Celestial illumination = beam #dfe7ff pose:both
 // Barrages, in the pools still to be reviewed one by one (2026-12-27)
 nba:Stephen Curry | ball rain
 nba:Klay Thompson | ball rain
@@ -967,12 +1091,6 @@ nba:Pete Maravich | ball rain
 nba:Jerry West | ball rain
 nba:Rick Barry | ball rain
 nba:Tim Hardaway | ball rain
-lotr:Legolas | arrow rain
-lotr:Faramir | arrow rain
-lotr:Bard the Bowman | arrow
-lotr:Smaug | flame | Torrents of dragon-fire = fire rain pose:roar
-lotr:Ancalagon the Black | flame | Devastating dragon-fire = fire rain sky pose:roar
-lotr:Varda (Elbereth) | cosmic #cfe8ff | Star-kindling light = cosmic #cfe8ff rain sky
 pokemon:Venusaur|Gigantamax Venusaur | vines | Solar Beam = beam #d8ff7a pose:roar | Petal Blizzard = swarm #ff8fd8 rain sky
 pokemon:Graveler | spin #c9a36a | Rollout = spin #c9a36a | Rock Slide = quake rain sky
 pokemon:Cloyster | ice | Icicle Spear = ice rain
@@ -998,24 +1116,6 @@ invincible:Mauler Twins | brute | Twin energy-weapon volley = beam #7dff9a pose:
 muppets:Abby Cadabby | spell
 muppets:The Amazing Mumford | spell
 muppets:Cantus | notes | Spellcasting = notes
-lotr:Gandalf | spell #ffffff
-lotr:Gandalf|Gandalf the White | spell #ffffff
-lotr:Saruman | spell #ffffff
-lotr:Saruman|Saruman of Many Colours | spell
-lotr:Radagast | spell #c8e06a | Nature-based cleansing spells and light… = swarm #c8a06a
-lotr:Galadriel | beam #ffffff | Magical fortress demolition = quake #ffffff | Elven defensive wards and enchantments = orb #ffffff pose:palm
-lotr:Elrond | blade | River-control spells = water pose:call | Healing arts = beam #dfffe0
-lotr:Sauron|Sauron with the One Ring | brute | Dominion of the One = shadow #ff8a2a
-lotr:Finrod Felagund | blade | Songs of Power = notes
-lotr:Lúthien Tinúviel | notes | Tending Beren’s wound = beam #dfffe0
-lotr:Melian | orb #b79bff pose:palm | Spellcasting = orb #b79bff pose:palm
-lotr:Yavanna | vines | Spellcasting = vines
-lotr:Vána | vines #ffb0d0 | Spellcasting = vines #ffb0d0
-lotr:Námo (Mandos) | shadow | Spellcasting = shadow
-lotr:Irmo (Lórien) | mind #9fb4ff | Spellcasting = mind #9fb4ff
-lotr:Nienna | water | Spellcasting = water
-lotr:Estë | beam #dfffe0 | Spellcasting = beam #dfffe0
-lotr:Vairë | whip #dfe7ff | Spellcasting = whip #dfe7ff
 actionmovies:Aslan | beast
 actionmovies:White Witch (Jadis) | ice
 actionmovies:Imhotep | quake
