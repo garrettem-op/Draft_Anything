@@ -215,6 +215,20 @@ Measured on 42 Campaign challenges: the strongest team for each of up to nine bo
 
 Lowering Heroes to 8% left the average across all bond teams at 16%, so it has the same size as the other broad bonds. In some challenges a villain five now wins nearly always (Skyborne, Galactic Alliance, Arcane Assembly); it already won 60% to 90% there before.
 
+## Rage (2026-12-27, owner request)
+"The longer he goes, the angrier he gets, the stronger he becomes ... obviously, we have to have him be able to be beaten." The Hulk grows more dangerous as his health falls. `data/rage.js` holds the numbers.
+
+| Health falls below | Hits harder | Takes less |
+| --- | --- | --- |
+| 75% | 5% | 0% |
+| 50% | 15% | 5% |
+| 25% (the cap) | 30% | 15% |
+
+- Rage never cools during a fight, even if he is healed. The current stage applies; stages do not add up.
+- A knockout by a finisher (an overcome power, a counter) ignores rage.
+- The Hulk and his own forms only. She-Hulk and Smart Hulk keep their heads, and heat weakens Red Hulk as his anger rises.
+- Version 2 only. The battle viewer shows it: his health bar turns a deeper green and pulses, and he stands a little bigger at each stage.
+
 ## Commanders: what the Leadership was earned leading
 Stored Leadership rates how well a character leads in their own field. A Battle Royale Commander commands fighters, so `research/option-c/leadership.json` records, by review, the 88 high-Leadership characters whose Leadership was earned elsewhere: political (60% of the rating above an untrained 50 carries over), an armed organisation such as police, intelligence or a crime family (80%), civic (50%) and sporting (50%). Battlefield commanders and anyone not listed keep the full rating; NBA players are already covered by the combat-transfer record. Only the Commander slot reads it, and it follows the research switch (Head-to-Head scores both teams with the host's setting).
 

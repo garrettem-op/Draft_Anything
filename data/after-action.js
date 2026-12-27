@@ -533,6 +533,7 @@ function daComparison(sport,leftScore,rightScore,leftPoints,rightPoints,leftName
         targets.length?'Targets: '+targets.map(t=>`${esc(t.name)} (${t.dmg} DMG, ${Number(t.hits)||0} hits)`).join(', ')+
           `. Total ${targetSum} DMG`+(overkill?`, of which ${overkill} was excess on a finishing blow.`:'.'):'No successful hits recorded.',
         typeof log.receivedHits==='number'?`Took ${Number(log.abs)||0} damage from ${log.receivedHits} hits; blocked ${Number(log.mit)||0}${log.shieldAbsorbed?` (${Number(log.shieldAbsorbed)} by a ${esc(log.shieldKind)} shield)`:''}.`:'',
+        log.rage?`Rage: he got angrier as he was hurt, hitting harder and shrugging off more. He ended the fight ${esc(DA_RAGE.stage(log.rage)?.label||'angry')}.`:'',
         log.rangeSkips?`Out of range: ${log.rangeSkips} action opportunities skipped until front-line access opened.`:'',
         log.intercepts?`Intercepted ${log.intercepts} attacks for rear allies.`:'',
         log.redirected?`${log.redirected} incoming attacks intercepted by allies.`:'',

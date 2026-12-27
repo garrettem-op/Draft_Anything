@@ -159,7 +159,7 @@
         figure: f.look && AV ? AV.spec(f.look) : null,
         jointed: !!(f.look && AV && MOVES),
         figureOut: f.look && AV ? greyed(AV.spec(f.look)) : null,
-        enterT: f.role === 'hero' ? 0 : Infinity, showT: 0, koT: Infinity, hp: [[0, f.maxHp]], duels: [], moves: [], attacks: [], hitsTaken: [], scales: [], item: null, curse: null,
+        enterT: f.role === 'hero' ? 0 : Infinity, showT: 0, koT: Infinity, hp: [[0, f.maxHp]], duels: [], moves: [], attacks: [], hitsTaken: [], scales: [], rage: [], item: null, curse: null,
       };
       fighters.push(o); byKey.set(o.key, o);
     }));
@@ -190,7 +190,7 @@
       e.t = t; e.d = strike ? (e.sig || e.finisher ? 1.3 : .62) : 1.2; e.ti = e.t + e.d * .55;
       if (e.round !== lastRound) { rounds.push([e.t, e.round]); lastRound = e.round; }
       let w = e.type === 'miss' ? .7 : e.type === 'hit' ? (e.sig ? 2.1 : 1) : e.type === 'last-stand' ? 3.4 : e.type === 'reinforce' ? 2.6 : e.type === 'fall-back' ? 1.6
-        : e.type === 'range' || e.type === 'wear' ? .25 : 1.3;
+        : e.type === 'rage' ? 1.6 : e.type === 'range' || e.type === 'wear' ? .25 : 1.3;
       // Version 3 items: the first time an effect shows it gets a beat of its own; after that it plays over the blow it belongs to.
       if (e.type === 'item') {
         e.look = ART ? ART.look(e.item) : ITEM_FALLBACK;
@@ -231,6 +231,8 @@
         e.X = get(e.side, e.fighter || e.attacker);
         // A close-up also waits for a heal (or any other health change) to land, so no bar moves during the exchange.
         if (e.X && typeof e.hp === 'number' && !ENTRY.has(e.type)) { e.X.hp.push([e.ti, e.hp]); busy = Math.max(busy, e.ti); }
+        // Rage: from here on he stands a little bigger and his health bar burns green.
+        if (e.X && e.type === 'rage') { e.t = Math.max(e.t, busy); e.ti = e.t + .3; e.X.rage.push([e.t, e.stage]); e.X.scales.push([e.t, 1 + e.stage * .05]); }
         if (e.X && (e.type === 'last-stand' || e.type === 'reinforce')) e.X.enterT = e.t;
         // The Reinforcement fights from the slot of the hero it replaces.
         if (e.X && e.type === 'reinforce' && SLOTS[e.position]) { e.X.slot = e.position; const h = slotPos(e.position, e.side); e.X.rear = e.X.home; e.X.home = { x: h.x + (e.side ? -1 : 1) * 30, y: h.y + 20 }; e.F = get(e.side, e.replaces); }
@@ -540,6 +542,18 @@
   }
   function hpAt(f, t) { return at(f.hp, t)[1]; }
 
+  // How angry a rageful fighter is at a moment (data/rage.js): 0 is calm, 3 is the most.
+  const RAGE_TEXT = ['', 'is getting angry', 'is furious and hits harder', 'is in a blind rage'];
+  const rageAt = (f, t) => { let s = 0; for (const [ts, v] of f.rage) { if (t < ts) break; s = v; } return s; };
+  // Calm health turns yellow, then red; an angry fighter's bar turns a deeper gamma green instead, and its glow
+  // pulses faster at each stage.
+  const RAGE_BAR = ['', '#3fe04f', '#22d62f', '#0fff1f'];
+  function drawRageGlow(c, x, y, w, h, stage, t) {
+    const beat = .5 + .5 * Math.sin(t * (4 + stage * 3));
+    c.save(); c.globalAlpha *= .35 + .6 * beat; c.strokeStyle = '#7dff5a'; c.lineWidth = 1.5 + stage + beat * stage;
+    c.strokeRect(x - 3, y - 3, w + 6, h + 6); c.restore();
+  }
+
   function describe(tl, e) {
     const a = e.A && e.A.name, b = e.T && e.T.name, x = e.X && e.X.name;
     switch (e.type) {
@@ -552,6 +566,7 @@
       case 'shield': return e.by + ' shields ' + x;
       case 'confusion': return e.by + (e.success ? ' confuses ' : ' fails to confuse ') + e.victim;
       case 'control': return e.by + (e.success ? ' takes control of ' : ' fails to control ') + e.victim;
+      case 'rage': return x + ' ' + (RAGE_TEXT[e.stage] || RAGE_TEXT[3]);
       case 'held': return e.by + ' holds ' + x + ' in place';
       case 'break': return (e.counter || 'A counter') + ' breaks through';
       case 'extract': return e.by + ' pulls ' + x + ' out of the fight';
@@ -868,8 +883,10 @@
       c.beginPath(); c.moveTo(p.x - k, y - k); c.lineTo(p.x + k, y + k); c.moveTo(p.x + k, y - k); c.lineTo(p.x - k, y + k); c.stroke();
     } else if (t >= f.enterT) {
       const hp = hpAt(f, t), w = Math.max(46, r * 2.1), bx = p.x - w / 2, by = y - top - 13 - (limb && !dead ? figH(f) * .16 * clamp((limb.leg - 6) / 10, 0, 1) : 0), frac = clamp(hp / f.maxHp, 0, 1);
+      const rage = rageAt(f, t);
+      if (rage) drawRageGlow(c, bx, by, w, 7, rage, t);
       c.fillStyle = 'rgba(0,0,0,.65)'; c.fillRect(bx - 1, by - 1, w + 2, 9);
-      c.fillStyle = frac > .5 ? '#52e07a' : frac > .25 ? '#ffc93c' : '#ff5148'; c.fillRect(bx, by, w * frac, 7);
+      c.fillStyle = rage ? RAGE_BAR[rage] : frac > .5 ? '#52e07a' : frac > .25 ? '#ffc93c' : '#ff5148'; c.fillRect(bx, by, w * frac, 7);
     }
     c.globalAlpha = dead ? .6 : 1;
     // Close in, the two names are set smaller and apart so they do not run into each other.
@@ -1188,11 +1205,12 @@
     if (e.type === 'item') return drawItemFx(c, tl, e, t, images);
     const v = t - e.t; if (!e.X || v < 0 || v > 1.6 || ENTRY.has(e.type)) return;
     const p = fighterPos(tl, e.X, t), s = v / 1.6, r = e.X.r;
-    const look = { heal: ['#58f08a', '+' + e.amount], shield: ['#6fc3ff', 'SHIELD'], held: ['#c58bff', 'HELD'], extract: ['#ffd766', 'PULLED OUT'], break: ['#ff9a3c', 'COUNTER'], wear: ['#aaa', ''], range: ['#aaa', ''] }[e.type];
+    const look = { heal: ['#58f08a', '+' + e.amount], shield: ['#6fc3ff', 'SHIELD'], held: ['#c58bff', 'HELD'], rage: ['#5dff3c', ['', 'ANGRY!', 'FURIOUS!', 'BLIND RAGE!'][e.stage]], extract: ['#ffd766', 'PULLED OUT'], break: ['#ff9a3c', 'COUNTER'], wear: ['#aaa', ''], range: ['#aaa', ''] }[e.type];
     if (!look || !look[1]) return;
     c.save(); c.globalAlpha = 1 - s; c.strokeStyle = look[0]; c.lineWidth = 4;
     c.beginPath(); c.arc(p.x, p.y, r + 6 + (e.type === 'held' ? Math.sin(v * 20) * 3 : s * 16), 0, 7); c.stroke();
-    text(c, look[1], p.x, p.y - r - 28 - s * 24, 20, look[0], { weight: 900 });
+    // The rage call-out starts above the health bar it is about.
+    text(c, look[1], p.x, (e.type === 'rage' ? p.y - figH(e.X) * sizeAt(e.X, t) * .52 - 34 : p.y - r - 28) - s * 24, 20, look[0], { weight: 900 });
     c.restore();
   }
 
