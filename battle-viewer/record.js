@@ -28,7 +28,9 @@
 
   // The roster facts a stand-in figure is drawn from (see avatars.js). Plain data, no art.
   function describe(app, c) {
-    return { id: c.id, n: c.n, e: c.e || '', t: c.t || '', pool: c.pool, g: c.g || [], taxonomy: c.taxonomy || [], archetype: c.archetype || null, a: c.a,
+    // Who this is to attack-looks.js (a form has its own name there), and the kind of power behind their signature move.
+    const signature = app.DA_BRAWL_COMBAT && app.DA_BRAWL_COMBAT.signatureOf ? app.DA_BRAWL_COMBAT.signatureOf(c) : null;
+    return { who: c.pool + ':' + (c.variantBase ? c.variantBase + '|' : '') + c.n, power: signature ? signature.domain : '', id: c.id, n: c.n, e: c.e || '', t: c.t || '', pool: c.pool, g: c.g || [], taxonomy: c.taxonomy || [], archetype: c.archetype || null, a: c.a,
       tags: app.characterAbilityTags ? (app.characterAbilityTags(c) || []).filter(Boolean) : [],
       kit: c.pool === 'nba' && app.kitFor ? app.kitFor(c) : null, number: c.pool === 'nba' && app.jerseyNum ? app.jerseyNum(c) : '' };
   }
