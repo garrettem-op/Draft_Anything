@@ -15,6 +15,7 @@
 (function (root) {
   'use strict';
 
+  const LOOKS = root && root.DA_ATTACK_LOOKS || (typeof module !== 'undefined' && module.exports && typeof require === 'function' ? require('./attack-looks.js') : null);
   const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
   const lerp = (a, b, t) => a + (b - a) * t;
   const easeOut = t => 1 - (1 - t) * (1 - t);
@@ -30,10 +31,15 @@
     ['shadow', /black breath/],
     ['swarm', /construct/],
     ['cosmic', /infinity/],
+    ['orb', /force[- ]?field|\bbarrier/],
     ['flame', /flamethrower|breath|incinerat|fire stream/],
     ['saber', /saber|soresu|ataru|makashi|djem so|juyo|vaapad|shien|niman|shii-cho/],
     ['eyebeam', /\bvision|optic|omega|\beye/],
     ['beam', /laser/],
+    ['web', /\bweb/],
+    ['arrow', /arrow|\bbow\b|archer/],
+    ['wave', /kamehameha|getsuga|hadou?ken|galick/],
+    ['throw', /boomerang|shield (throw|toss)|batarang|\bdisc\b/],
     ['whip', /whip|\blash|chain|tentacle|lasso|\btail/],
     ['ice', /\bice|\bicy|frost|aurora|blizzard|freez|snow|\bcold|cryo/],
     ['water', /water|hydro|\bsurf|tidal|bubble|aqua|liquid|whirlpool/],
@@ -45,16 +51,16 @@
     ['shadow', /shadow|\bdark|soul|death|necro|drain|night|corrupt/],
     ['cosmic', /cosmic|celestial|infinity|judg|annihilat|divine|\bgod|\bstar|galax|\bnova/],
     ['reality', /reality|dimension|creation|matter|dream|endless|multivers|\btime|chaos|transmut|cartoon|revision/],
-    ['grip', /telekine|choke|force (pull|push|grip)|levitat|magnet|gravity/],
+    ['grip', /telekine|choke|force (pull|push|grip)|levitat|magnet|gravity|\bforce\b/],
     ['mind', /psionic|psychic|\bpsy|\bmind|telepath|empath|hypno|sleep|illusion|\bfear|confus|holograph/],
-    ['swarm', /\bants?\b|plant|\bvine|swarm|summon|clone|\bweb|insect|\bbees?\b|\bbats?\b|\bbirds?\b|construct/],
+    ['swarm', /\bants?\b|plant|\bvine|swarm|summon|clone|insect|\bbees?\b|\bbats?\b|\bbirds?\b|construct/],
     ['rune', /mystic|eldritch|sorcer|\brune|arcane/],
-    ['spell', /spell|wand|charm|\bhex|curse|jinx|duel|magic|witch|wizard|staff|force/],
-    ['gun', /\bgun|rifle|pistol|blaster|bullet|\bshot|arrow|\bbow\b|sniper|firearm|marksm/],
+    ['spell', /spell|wand|charm|\bhex|curse|jinx|magic|witch|wizard/],
+    ['gun', /\bgun|rifle|pistol|blaster|bullet|\bshot|sniper|firearm|marksm/],
     ['missile', /missile|rocket|grenade|\bbomb|explosi|detonat|mortar|cannon|artillery|invention|gadget|weapon/],
     ['beam', /beam|\bray\b|laser|repulsor|plasma|blast|energy|projection|discharge|emission|\blight/],
     ['claw', /claw|talon|fang|\bbite|feral/],
-    ['blade', /sword|blade|katana|\baxe|spear|trident|slash|scythe|dagger|knife|\bhorn|spike/],
+    ['blade', /sword|blade|katana|\baxe|spear|staff|trident|slash|scythe|dagger|knife|\bhorn|spike/],
     ['spin', /\bspin|whirl|roll|tornado kick|cyclone kick/],
     ['smash', /smash|crush|punch|fist|strike|\bram|slam|stomp|brute|\bblow|kick|charge|dash|tackle|combat|martial|technique/],
   ];
@@ -64,14 +70,23 @@
     water: '#5fb4ff', quake: '#c9a36a', sonic: '#e8f0ff', wind: '#d6f5ee', fire: '#ff9a3c', toxin: '#9cff6b', shadow: '#a678ff',
     cosmic: '#fff3b0', reality: '#ff7bf0', grip: '#c58bff', mind: '#ff8fd8', swarm: '#c8e06a', rune: '#ffb347', spell: '#ff6b6b',
     gun: '#ffe08a', missile: '#ffb070', beam: '#7df9ff', claw: '#ffe9a8', blade: '#eaf4ff', spin: '#9fe8ff', smash: '#ffe9a8',
-    jab: '#ffe9a8', cross: '#ffe9a8', combo: '#ffe9a8', swoop: '#dff3ff', stomp: '#e0c69a', volley: '#ffe08a', rebound: '#fff3b0' };
-  const LUNGE = new Set(['saber', 'claw', 'blade', 'spin', 'smash', 'jab', 'cross', 'combo', 'swoop', 'stomp']);
+    jab: '#ffe9a8', cross: '#ffe9a8', combo: '#ffe9a8', swoop: '#dff3ff', stomp: '#e0c69a', volley: '#ffe08a', rebound: '#fff3b0', arrow: '#f4e3b8', throw: '#dfe7f2', ball: '#e07a2c', portal: '#ffb347', construct: '#5dff7a', web: '#f4f6ff', vines: '#5bbf5a',
+    wave: '#8fdcff', orb: '#8fdcff', arc: '#bfe6ff', drain: '#ff5a7a', notes: '#ffd95a', anvil: '#8d95a3', blitz: '#ffe45c' };
+  const LUNGE = new Set(['saber', 'claw', 'blade', 'spin', 'smash', 'jab', 'cross', 'combo', 'swoop', 'stomp', 'blitz']);
   const IMPACT = { fire: 'explosion', flame: 'explosion', missile: 'explosion', ice: 'frost', water: 'splash', quake: 'rocks', smash: 'rocks',
-    stomp: 'rocks', reality: 'glitch', toxin: 'cloud', shadow: 'dark', cosmic: 'star', lightning: 'zap', rune: 'star', mind: 'rings', sonic: 'rings' };
+    stomp: 'rocks', reality: 'glitch', toxin: 'cloud', shadow: 'dark', cosmic: 'star', lightning: 'zap', rune: 'star', mind: 'rings', sonic: 'rings',
+    portal: 'star', construct: 'star', vines: 'rocks', wave: 'explosion', orb: 'explosion', drain: 'dark', notes: 'rings', anvil: 'rocks', blitz: 'zap' };
+  // How the arms are held to let each style go (CASTS in moves.js); 'both' when nothing is said.
+  const POSE = { gun: 'aim', arrow: 'bow', eyebeam: 'gaze', flame: 'roar', sonic: 'roar', notes: 'roar', quake: 'pound', vines: 'pound', mind: 'temple', reality: 'call', cosmic: 'call', swarm: 'call', anvil: 'call',
+    whip: 'lash', throw: 'toss', ball: 'toss', web: 'palm', beam: 'palm', spell: 'palm', missile: 'aim', rune: 'swirl', portal: 'swirl', wave: 'wave', orb: 'lift', grip: 'grip', drain: 'grip', arc: 'lash' };
+  // Where an ordinary attack is not hand to hand, by what the figure carries. A blade in the hand always comes first.
+  const BY_PROP = { wand: 'spell', gun: 'gun', bow: 'arrow' }, MELEE_PROP = new Set(['sword', 'saber', 'saber2', 'axe', 'scythe', 'hammer', 'club', 'spear', 'trident', 'shield']);
+  // Words for ordinary attacks that say how somebody fights hand to hand.
+  const FIGHTS = new Set(['hand', 'fists', 'brute', 'beast', 'blade']);
   // Styles that throw something have no pose of their own before the release, so they gather power first.
-  const GATHER = new Set(['ice', 'water', 'sonic', 'fire', 'missile', 'toxin', 'shadow', 'mind', 'swarm', 'quake']);
+  const GATHER = new Set(['ice', 'water', 'sonic', 'fire', 'missile', 'toxin', 'shadow', 'mind', 'swarm', 'quake', 'wave', 'web', 'vines', 'notes', 'portal']);
   // Styles that kick the attacker back as they go off (in field units).
-  const RECOIL = { gun: 7, missile: 16, beam: 9, fire: 9, eyebeam: 5, flame: 6, sonic: 7, cosmic: 6, ice: 5, spell: 4, rune: 5 };
+  const RECOIL = { gun: 7, missile: 16, beam: 9, fire: 9, eyebeam: 5, flame: 6, sonic: 7, cosmic: 6, ice: 5, spell: 4, rune: 5, wave: 14, orb: 10, arrow: 4, construct: 6 };
   const RELEASE = .22; // share of an attack spent winding up
   const AFTER = { explosion: 'burn', frost: 'frost', zap: 'shock', cloud: 'fumes', dark: 'gloom' };
   const SPELL = ['#ff5a5a', '#5ad1ff', '#ffd95a', '#c58bff', '#7dff9a'];
@@ -92,22 +107,47 @@
     return COLOR[style];
   }
 
-  /* attack: { type, sig, move, domain, seed, by: { role, giant, flyer, id } } */
+  const plainBlow = seed => ['jab', 'cross', 'combo'][Math.floor(hash(seed * 7 + 3) * 3)];
+  // How somebody's ordinary attack is thrown: a word in FIGHTS, 'stomp', 'swoop', or a style thrown from range.
+  function ordinary(by) {
+    const said = LOOKS && LOOKS.find(by.who, ''); if (said) return said;
+    const prop = by.figure && by.figure.prop, own = by.look || {};
+    if (prop && MELEE_PROP.has(prop)) return { style: by.giant ? 'stomp' : by.flyer ? 'swoop' : 'blade' };
+    if (own.pool === 'nba') return { style: 'ball' };
+    if (BY_PROP[prop]) return { style: BY_PROP[prop] };
+    // Having a magic power does not make somebody a spellcaster: those who are have a line in attack-looks.js.
+    return { style: by.giant ? 'stomp' : by.flyer ? 'swoop' : by.figure && by.figure.species === 'creature' ? 'beast' : 'hand' };
+  }
+  /* How somebody holds their own in a close-up: 'hand', 'fists', 'brute', 'beast', 'blade' or 'giant', or
+   * 'cast' for those who keep their distance. */
+  function kindOf(by) {
+    const s = ordinary(by).style;
+    if (s === 'blade' || s === 'saber') return 'blade';
+    if (FIGHTS.has(s)) return s === 'hand' && by.giant ? 'giant' : s;
+    if (s === 'claw') return 'beast';
+    if (s === 'stomp') return 'giant';
+    if (s === 'swoop' || s === 'blitz') return by.figure && MELEE_PROP.has(by.figure.prop) && by.figure.prop !== 'shield' ? 'blade' : 'hand';
+    return LUNGE.has(s) ? 'brute' : 'cast';
+  }
+  /* attack: { type, sig, move, domain, seed, by: { role, giant, flyer, id, who, figure, look } } */
   function styleOf(attack) {
-    let style;
+    let style, said = null;
     if (attack.type === 'rebound') style = 'rebound';
     else if (attack.by && attack.by.role === 'troops') style = 'volley';
-    else if (!attack.sig) style = attack.by && attack.by.giant ? 'stomp' : attack.by && attack.by.flyer ? 'swoop' : ['jab', 'cross', 'combo'][Math.floor(hash(attack.seed * 7 + 3) * 3)];
+    else if (!attack.sig) { said = ordinary(attack.by || {}); style = FIGHTS.has(said.style) ? said.style === 'beast' ? 'claw' : plainBlow(attack.seed) : said.style; }
+    else if ((said = LOOKS && attack.by && LOOKS.find(attack.by.who, attack.move))) style = said.style;
     else {
       const m = (attack.move || '').toLowerCase();
       const rule = RULES.find(r => r[1].test(m));
       style = rule ? rule[0] : BY_DOMAIN[attack.domain] || 'beam';
       // A physical-type move never fires a projectile just because of a word in its name.
-      if ((attack.domain === 'melee' || attack.domain === 'physical') && !LUNGE.has(style) && style !== 'whip' && style !== 'quake') style = 'smash';
+      if ((attack.domain === 'melee' || attack.domain === 'physical') && !LUNGE.has(style) && style !== 'whip' && style !== 'quake' && !/vision|\bbeams?\b|\bblasts?\b|\bblaster|rifle|pistol|cannon|arrow|missile|breath/.test(m)) style = 'smash';
     }
     // One look per fighter for moves that are theirs (a saber keeps its colour), per attack otherwise.
     const own = attack.by && attack.by.id ? [...attack.by.id].reduce((a, ch) => a * 31 + ch.charCodeAt(0) | 0, 7) : attack.seed;
-    return { style, color: attack.sig ? tint(style, attack.move || '', own) : COLOR[style], lunge: LUNGE.has(style), impact: IMPACT[style] || 'burst', recoil: LUNGE.has(style) ? 0 : RECOIL[style] || 0 };
+    if (said) return { style, color: said.color || (attack.sig ? tint(style, attack.move || '', own) : COLOR[style]), lunge: LUNGE.has(style), impact: IMPACT[style] || 'burst', recoil: LUNGE.has(style) ? 0 : RECOIL[style] || 0,
+      pose: said.pose || POSE[style] || 'both', sky: said.sky || 0, finish: said.finish || '' };
+    return { style, pose: POSE[style] || 'both', sky: 0, finish: '', color: attack.sig ? tint(style, attack.move || '', own) : COLOR[style], lunge: LUNGE.has(style), impact: IMPACT[style] || 'burst', recoil: LUNGE.has(style) ? 0 : RECOIL[style] || 0 };
   }
 
   // ------------------------------------------------------------ drawing helpers
@@ -219,7 +259,7 @@
       case 'lightning': {
         if (u < .22) { c.globalAlpha = u / .22; c.fillStyle = col; dot(c, ax, ay, rA + 6 + hash(seed + Math.floor(t * 40)) * 8); }
         else if (u < .78) {
-          const flick = Math.floor(t * 28), sky = /thunder|storm|god/i.test(fx.move || '');
+          const flick = Math.floor(t * 28), sky = fx.sky || /thunder|storm|god/i.test(fx.move || '');
           const from = sky ? [bx + (hash(seed) - .5) * 160, by - 620] : [ax, ay];
           for (let j = 0; j < 3; j++) glowLine(c, jagged(from[0], from[1], bx, by, seed + flick * 7 + j * 101, 26 + j * 10, 9), col, (5 - j) * power * .8);
           const mid = jagged(from[0], from[1], bx, by, seed + flick * 7, 26, 9)[4 + (flick % 3)];
@@ -420,11 +460,11 @@
         }
         break;
       }
-      case 'gun': case 'volley': {
-        const shots = style === 'volley' ? 12 : 5, arrow = /arrow|\bbow\b/i.test(fx.move || '');
+      case 'gun': case 'volley': case 'arrow': {
+        const arrow = style === 'arrow', shots = style === 'volley' ? 12 : arrow ? 3 : 5;
         for (let j = 0; j < shots; j++) {
           const q = clamp(k * 1.5 - j * (style === 'volley' ? hash(seed * 7 + j) * .04 + .02 : .1), 0, 1); if (!q || q >= 1) continue;
-          const spread = style === 'gun' ? (hash(seed * 3 + j) - .5) * 26 : 0;
+          const spread = style !== 'volley' ? (hash(seed * 3 + j) - .5) * 26 : 0;
           const sx = style === 'volley' ? ax + (hash(seed + j * 3) - .5) * 150 : ax + ux * rA, sy = style === 'volley' ? ay + (hash(seed + j * 3 + 1) - .5) * 150 : ay + uy * rA;
           const ex = bx + nx * spread, ey = by + ny * spread, lift = arrow ? Math.sin(q * Math.PI) * 30 : 0, tl = arrow ? .1 : .07;
           const x = lerp(sx, ex, q), y = lerp(sy, ey, q) - lift;
@@ -433,8 +473,9 @@
             streak(c, x, y, Math.atan2(ey - sy, ex - sx), 54, 3.4, col); c.fillStyle = '#fff'; dot(c, x, y, 2.2);
             if (q < .16) { const f = 1 - q / .16; glow(c, sx + ux * 8, sy + uy * 8, 40, '#fff1a8', .8 * f); c.globalAlpha = 1; c.fillStyle = '#fff6c9'; star(c, sx + ux * 10, sy + uy * 10, 8 + 14 * f, 5, j * 1.7); }
           } else {
-            c.strokeStyle = col; c.lineWidth = arrow ? 3 : 2.6;
-            line(c, lerp(sx, ex, Math.max(0, q - tl)), lerp(sy, ey, Math.max(0, q - tl)) - lift, x, y);
+            const q0 = Math.max(0, q - tl), x0 = lerp(sx, ex, q0), y0 = lerp(sy, ey, q0) - (arrow ? Math.sin(q0 * Math.PI) * 30 : 0);
+            c.strokeStyle = arrow ? '#8a5a30' : col; c.lineWidth = arrow ? 3 : 2.6; line(c, x0, y0, x, y);
+            if (arrow) { const a = Math.atan2(y - y0, x - x0); c.save(); c.translate(x, y); c.rotate(a); c.fillStyle = col; c.beginPath(); c.moveTo(9, 0); c.lineTo(-3, -5); c.lineTo(-3, 5); c.fill(); c.restore(); c.strokeStyle = col; for (const s of [-1, 1]) line(c, x0, y0, x0 - Math.cos(a + s * .5) * 9, y0 - Math.sin(a + s * .5) * 9); }
           }
         }
         break;
@@ -465,6 +506,112 @@
         if (style === 'spin' && u > .1 && u < .6) for (let j = 0; j < 3; j++) { c.globalAlpha = .6; c.strokeStyle = col; c.lineWidth = 4; const a0 = t * 26 + j * 2.1; c.beginPath(); c.arc(fx.px, fx.py, rA + 6, a0, a0 + 1.3); c.stroke(); }
         if (style === 'saber' && u > .1 && u < .75) { const a0 = ang + Math.sin(t * 22) * 1.1; glowLine(c, [[fx.px + Math.cos(a0) * rA * .6, fx.py + Math.sin(a0) * rA * .6], [fx.px + Math.cos(a0) * (rA + 34), fx.py + Math.sin(a0) * (rA + 34)]], col, 3.5); }
         if (style === 'swoop' && u > .12 && u < .55) { c.globalAlpha = .5; c.strokeStyle = col; c.lineWidth = 3; for (const s of [-1, 1]) line(c, fx.px + nx * 14 * s, fx.py + ny * 14 * s, fx.px + nx * 14 * s - ux * 46, fx.py + ny * 14 * s - uy * 46); }
+        break;
+      }
+      case 'throw': case 'ball': {
+        // Out in an arc, spinning, and a thrown weapon comes back to the hand.
+        const home = u > .55 && style === 'throw', q = home ? clamp((u - .6) / .36, 0, 1) : k; if (!q || (q >= 1 && (home || style === 'ball'))) break;
+        const g = home ? 1 - q : q, bend = Math.sin(g * Math.PI), at = v => { const p = P(v); return [p[0], p[1] - Math.sin(v * Math.PI) * (style === 'ball' ? 88 : home ? -26 : 34)]; }, p = at(g), r = (style === 'ball' ? 11 : 12) * Math.min(1.5, power + .2);
+        for (let j = 1; j < 8; j++) { const b = at(clamp(g - (home ? -1 : 1) * j * .025, 0, 1)); c.globalAlpha = .4 * (1 - j / 8); c.fillStyle = col; dot(c, b[0], b[1], r * (1 - j * .09)); }
+        c.save(); c.globalAlpha = 1; c.translate(p[0], p[1]); c.rotate(t * 22 * (ux < 0 ? -1 : 1));
+        if (style === 'ball') { c.fillStyle = col; dot(c, 0, 0, r); c.strokeStyle = '#2b1d10'; c.lineWidth = 1.6; c.beginPath(); c.arc(0, 0, r, 0, 7); c.stroke(); line(c, -r, 0, r, 0); line(c, 0, -r, 0, r); c.beginPath(); c.arc(-r * 1.2, 0, r, -.8, .8); c.stroke(); c.beginPath(); c.arc(r * 1.2, 0, r, 2.34, 3.94); c.stroke(); }
+        else { c.fillStyle = '#1d2430'; dot(c, 0, 0, r * 1.18); c.fillStyle = col; dot(c, 0, 0, r); c.strokeStyle = '#fff'; c.lineWidth = 2.5; c.beginPath(); c.arc(0, 0, r * .62, 0, 4.4); c.stroke(); }
+        c.restore(); void bend;
+        break;
+      }
+      case 'portal': {
+        // A ring of sparks opens by the caster, another over the target, and the blow comes out of the second.
+        for (const [x, y, s0, R0] of [[ax + ux * (rA + 24), ay, .08, 30], [bx - ux * 6, by - rT - 74, .26, 40]]) {
+          const g = clamp((u - s0) / .16, 0, 1) * clamp((.92 - u) / .12, 0, 1); if (!g) continue;
+          const R = R0 * g * Math.min(1.3, power + .2); c.save(); c.translate(x, y); c.scale(y === ay ? .45 : 1, y === ay ? 1 : .42);
+          c.globalAlpha = .75; c.fillStyle = '#160c2a'; dot(c, 0, 0, R); c.globalAlpha = 1; c.strokeStyle = col; c.lineWidth = 5; c.beginPath(); c.arc(0, 0, R, 0, 7); c.stroke();
+          for (let j = 0; j < 14; j++) { const a = j * .449 + t * 9, l = 6 + hash(seed + j + Math.floor(t * 24)) * 13; c.lineWidth = 2; c.strokeStyle = j % 2 ? '#fff2c0' : col; line(c, Math.cos(a) * R, Math.sin(a) * R, Math.cos(a + .35) * (R + l), Math.sin(a + .35) * (R + l)); }
+          c.restore();
+        }
+        const f = clamp((u - .42) / .13, 0, 1); if (f && u < .8) { const y0 = by - rT - 74; glowLine(c, [[bx - ux * 6, y0], [bx, lerp(y0, by, f)]], col, 7 * power * clamp((.8 - u) / .2, 0, 1) + 1); }
+        break;
+      }
+      case 'construct': {
+        // A fist of hard light, on a stream from the hand.
+        if (u < .1 || u > .86) break;
+        const g = easeInOut(clamp((u - .16) / .39, 0, 1)), p = P(g * .94), fade = clamp((.86 - u) / .16, 0, 1), r = (17 + 12 * g) * Math.min(1.5, power + .2);
+        c.globalAlpha = .4 * fade; c.strokeStyle = col; c.lineWidth = 10; line(c, ax, ay, p[0], p[1]); c.globalAlpha = .9 * fade; c.strokeStyle = '#fff'; c.lineWidth = 2; line(c, ax, ay, p[0], p[1]);
+        c.save(); c.translate(p[0], p[1]); c.rotate(ang); if (ux < 0) c.scale(1, -1); glow(c, 0, 0, r * 2.1, col, .5 * fade);
+        c.globalAlpha = .85 * fade; c.fillStyle = col; c.strokeStyle = '#fff'; c.lineWidth = 2; c.beginPath(); c.roundRect(-r, -r * .85, r * 1.7, r * 1.7, r * .4); c.fill(); c.stroke();
+        for (let j = 0; j < 4; j++) { c.beginPath(); c.roundRect(r * .3, -r * .85 + j * r * .43, r * .75, r * .4, r * .18); c.fill(); c.stroke(); } c.beginPath(); c.roundRect(-r * .3, r * .2, r * .95, r * .42, r * .2); c.fill(); c.stroke();
+        c.restore(); break;
+      }
+      case 'web': {
+        if (u < RELEASE || u > .95) break;
+        const g = easeOut(k), p = P(g), fade = clamp((.95 - u) / .2, 0, 1); c.globalAlpha = .95 * fade; c.strokeStyle = col;
+        for (const s of [-1, 0, 1]) { c.lineWidth = s ? 1.6 : 3; c.beginPath(); c.moveTo(ax, ay); c.quadraticCurveTo((ax + p[0]) / 2 + nx * s * 16, (ay + p[1]) / 2 + ny * s * 16, p[0] + nx * s * 12 * g, p[1] + ny * s * 12 * g); c.stroke(); }
+        if (k >= 1) { const R = (rT + 20) * easeOut(clamp((u - .55) / .1, 0, 1)); c.lineWidth = 2; for (let j = 0; j < 8; j++) { const a = j * .785 + .2; line(c, bx, by, bx + Math.cos(a) * R, by + Math.sin(a) * R * 1.15); }
+          for (const q of [.45, .75, 1]) { c.beginPath(); for (let j = 0; j <= 8; j++) { const a = j * .785 + .2; c.lineTo(bx + Math.cos(a) * R * q, by + Math.sin(a) * R * 1.15 * q); } c.stroke(); } }
+        break;
+      }
+      case 'vines': {
+        // Stems break out of the ground round the target and close on it.
+        if (u < RELEASE || u > .96) break;
+        const g = clamp((u - RELEASE) / .3, 0, 1), fade = clamp((.96 - u) / .16, 0, 1), y0 = by + footT;
+        for (let j = 0; j < 7; j++) {
+          const side = j % 2 ? 1 : -1, x0 = bx + side * (rT * .6 + hash(seed + j) * 34), h = (rT * 1.5 + 34 + hash(seed + j * 3) * 34) * easeOut(clamp(g * 1.3 - j * .05, 0, 1)); if (h < 3) continue;
+          const x1 = x0 + side * 26, x2 = bx - side * (6 + hash(seed + j * 5) * 16);
+          for (const [w, colour] of [[10, '#1c2f16'], [6, col]]) { c.globalAlpha = fade; c.strokeStyle = colour; c.lineWidth = w; c.beginPath(); c.moveTo(x0, y0); c.quadraticCurveTo(x1, y0 - h * .7, lerp(x0, x2, g), y0 - h); c.stroke(); }
+          for (let l = 1; l < 4; l++) { const q = l / 4, lx = lerp(x0, x1, q * .8), ly = y0 - h * q * .85; c.fillStyle = l % 2 ? col : '#a6e08a'; c.beginPath(); c.ellipse(lx + side * 7, ly, 8, 3.6, side * -.6, 0, 7); c.fill(); }
+        }
+        break;
+      }
+      case 'wave': {
+        // Gathered between the hands, then a river of light with a round head.
+        if (u < RELEASE || u > .9) break;
+        const g = easeOut(k), head = P(g), fade = clamp((.9 - u) / .18, 0, 1), w = 15 * power * (.85 + .15 * Math.sin(t * 50)) * fade;
+        c.globalAlpha = .3; c.strokeStyle = col; c.lineWidth = w * 3; line(c, ax, ay, head[0], head[1]); c.globalAlpha = .85; c.lineWidth = w * 1.8; line(c, ax, ay, head[0], head[1]);
+        c.globalAlpha = 1; c.strokeStyle = '#fff'; c.lineWidth = w * .8; line(c, ax, ay, head[0], head[1]); glow(c, head[0], head[1], w * 3.4, col, .8 * fade); c.fillStyle = '#fff'; dot(c, head[0], head[1], w * 1.15);
+        for (let j = 0; j < 4; j++) { const q = (t * 3 + j / 4) % 1 * g, p = P(q); c.globalAlpha = .7 * fade; c.strokeStyle = '#fff'; c.lineWidth = 2; c.beginPath(); c.ellipse(p[0], p[1], w * .5, w * 1.5, ang, 0, 7); c.stroke(); }
+        break;
+      }
+      case 'orb': {
+        // Raised overhead, growing, then thrown.
+        if (u > .56) break;
+        const grow = easeOut(clamp(u / .34, 0, 1)), q = easeInOut(clamp((u - .34) / .21, 0, 1)), r = (10 + 26 * grow) * Math.min(1.5, power + .1), x = lerp(ax, bx, q), y = lerp(ay, by, q) - (1 - q) * r * .6;
+        glow(c, x, y, r * 2.2, col, .7); c.globalAlpha = .95; c.fillStyle = col; dot(c, x, y, r); c.globalAlpha = .9; c.fillStyle = '#fff'; dot(c, x - r * .15, y - r * .15, r * .6);
+        c.strokeStyle = '#fff'; c.lineWidth = 2; for (let j = 0; j < 5; j++) { const a = j * 1.257 + t * 7; c.globalAlpha = .8; c.beginPath(); c.arc(x, y, r * (1.1 + .08 * j), a, a + .8); c.stroke(); }
+        break;
+      }
+      case 'arc': {
+        // A cut that leaves the blade and flies.
+        if (!k || u > .62) break;
+        const g = easeInOut(k), p = P(g), r = (30 + 22 * g) * power; c.save(); c.translate(p[0], p[1]); c.rotate(ang);
+        for (let j = 3; j >= 0; j--) { c.globalAlpha = j ? .16 * (4 - j) : 1; c.fillStyle = j ? col : '#fff'; c.beginPath(); c.arc(-r * .5 - j * 12, 0, r, -1.1, 1.1); c.quadraticCurveTo(-r * .1 - j * 12, 0, -r * .5 - j * 12 + r * Math.cos(1.1), -r * Math.sin(1.1)); c.fill(); if (!j) { c.strokeStyle = col; c.lineWidth = 3; c.stroke(); } }
+        c.restore(); break;
+      }
+      case 'drain': {
+        // The target's strength runs back to the attacker.
+        if (u < .15 || u > .95) break;
+        const g = clamp((u - .15) / .2, 0, 1) * clamp((.95 - u) / .15, 0, 1); glow(c, bx, by, rT * 1.7, col, .55 * g); glow(c, ax, ay, rA * (.8 + u), col, .5 * g);
+        for (let j = 0; j < 26; j++) { const q = (t * 1.5 + j / 26) % 1, p = P(1 - q), w = Math.sin(q * 7 + j * 1.7) * 20 * Math.sin(q * Math.PI); c.globalAlpha = g * (.4 + .6 * q); c.fillStyle = j % 3 ? col : '#fff'; dot(c, p[0] + nx * w, p[1] + ny * w, 2.5 + 4 * (1 - q)); }
+        break;
+      }
+      case 'notes': {
+        for (let j = 0; j < 7; j++) {
+          const q = clamp(k * 1.35 - j * .07, 0, 1); if (!q || q >= 1) continue; const p = P(q), x = p[0] + nx * Math.sin(q * 8 + j) * 26, y = p[1] + ny * Math.sin(q * 8 + j) * 26, s = 1 + q * .5;
+          c.save(); c.translate(x, y); c.rotate(Math.sin(t * 7 + j) * .3); c.scale(s, s); c.globalAlpha = .95; for (const [w, colour] of [[5, '#1c1c24'], [2.2, j % 2 ? col : '#fff']]) { c.strokeStyle = c.fillStyle = colour; c.lineWidth = w; c.beginPath(); c.moveTo(5, 4); c.lineTo(5, -14); c.lineTo(13, -9); c.stroke(); c.beginPath(); c.ellipse(1, 5, 5 + w * .3, 3.6 + w * .3, -.4, 0, 7); c.fill(); } c.restore();
+        }
+        break;
+      }
+      case 'anvil': {
+        // Straight out of a cartoon: something heavy, from very high up.
+        if (u < .2 || u > .9) break;
+        const q = clamp((u - .26) / .29, 0, 1), y = lerp(by - 520, by - rT * .7, q * q) - (u > .55 ? Math.abs(Math.sin((u - .55) * 16)) * 16 * (1 - (u - .55) / .35) : 0), s = Math.min(1.5, power + .3), fade = clamp((.9 - u) / .1, 0, 1);
+        c.globalAlpha = .35 * q; c.fillStyle = '#000'; c.beginPath(); c.ellipse(bx, by + footT, 34 * q * s, 10 * q * s, 0, 0, 7); c.fill(); c.globalAlpha = fade; c.save(); c.translate(bx, y); c.scale(s, s);
+        c.fillStyle = col; c.strokeStyle = '#1c1c24'; c.lineWidth = 3; c.beginPath(); for (const [px, py] of [[-34, -24], [26, -24], [26, -12], [12, -6], [10, 6], [20, 14], [20, 20], [-20, 20], [-20, 14], [-10, 6], [-12, -4], [-26, -12]]) c.lineTo(px, py); c.closePath(); c.fill(); c.stroke(); c.restore();
+        break;
+      }
+      case 'blitz': {
+        // Too fast to follow: a zigzag of light through the target, hit after hit.
+        if (u < .16 || u > .85) break;
+        const tick = Math.floor(t * 26), g = clamp((u - .16) / .3, 0, 1); glowLine(c, jagged(fx.hx === undefined ? ax : fx.hx, fx.hy === undefined ? ay : fx.hy, lerp(ax, bx, g), lerp(ay, by, g), seed + tick, 16, 7), col, 3 * power);
+        if (u > .4) for (let j = 0; j < 4; j++) { const a = hash(seed + tick * 3 + j) * 6.283, R = rT + 34; glowLine(c, [[bx + Math.cos(a) * R, by + Math.sin(a) * R], [bx - Math.cos(a) * R, by - Math.sin(a) * R]], col, 2.4); }
         break;
       }
       case 'rebound': {
@@ -597,7 +744,7 @@
     c.restore();
   }
 
-  const api = { styleOf, draw, drawImpact, drawAfter, drawMark, RULES, LUNGE, AFTER, RELEASE };
+  const api = { styleOf, ordinary, kindOf, COLOR, FIGHTS, draw, drawImpact, drawAfter, drawMark, RULES, LUNGE, AFTER, RELEASE };
   if (root) root.DA_BATTLE_FX = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : typeof globalThis !== 'undefined' ? globalThis : null);

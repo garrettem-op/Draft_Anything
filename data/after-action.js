@@ -362,6 +362,8 @@ function daPointsFor(game,teamIndex) {
   if(!game||!Array.isArray(game.line))return 0;
   return Number(game.line[game.w===-1?(teamIndex===game.a?0:1):(game.w===teamIndex?0:1)])||0;
 }
+// A few moves carry a generic name in the engine; players see the reviewed one (battle-viewer/attack-looks.js).
+const daShownMove=(name,move)=>typeof DA_ATTACK_LOOKS!=='undefined'&&move?DA_ATTACK_LOOKS.shownFor(name,move):move;
 // The story of a fight, told like a page from a novel: no round numbers and no figures, only who did what
 // to whom, in the order it happened. Every sentence comes from a recorded blow; nothing is invented.
 function daBattleStory(combat,leftName,rightName,seed=''){
@@ -386,7 +388,7 @@ function daBattleStory(combat,leftName,rightName,seed=''){
   // How hard a blow lands is told in words, measured against the other recorded blows of this fight.
   const sizes=beats.map(e=>Number(e.incoming)||0).sort((x,y)=>x-y),mid=sizes[Math.floor(sizes.length/2)]||0;
   const lines=beats.map((e,i)=>{
-    const a=esc(e.attacker),t=esc(e.target),move=esc(e.move),named=e.move&&e.move!=='Standard attack',key=e.seq;
+    const a=esc(e.attacker),t=esc(e.target),move=esc(daShownMove(e.attacker,e.move)),named=e.move&&e.move!=='Standard attack',key=e.seq;
     const heavy=(Number(e.incoming)||0)>mid*1.35,light=(Number(e.incoming)||0)<mid*.6;
     const turn=i>0&&beats[i-1].side!==e.side;
     const lead=e.targeting==='intercept'?pick([`${t} steps into a blow meant for someone else. `,`The strike is aimed at a teammate, and ${t} gets there first. `],'g'+key):
@@ -527,7 +529,7 @@ function daComparison(sport,leftScore,rightScore,leftPoints,rightPoints,leftName
         domainNote,
         log.proficiency?`Documented ${esc(log.proficiency)} fighting proficiency (${esc(log.proficiencyTechnique)}): the technique carries the blow instead of raw strength.`:'',
         Array.isArray(log.weakTo)&&log.weakTo.length?`Documented weakness to ${esc(log.weakTo.join(', '))} attacks.`:'',
-        log.powerUses?`${esc(log.powerMove||'Signature move')}: ${log.powerUses} attempts, ${Number(log.powerDmg)||0} DMG (already in total).`:'',
+        log.powerUses?`${esc(daShownMove(log.name,log.powerMove)||'Signature move')}: ${log.powerUses} attempts, ${Number(log.powerDmg)||0} DMG (already in total).`:'',
         targets.length?'Targets: '+targets.map(t=>`${esc(t.name)} (${t.dmg} DMG, ${Number(t.hits)||0} hits)`).join(', ')+
           `. Total ${targetSum} DMG`+(overkill?`, of which ${overkill} was excess on a finishing blow.`:'.'):'No successful hits recorded.',
         typeof log.receivedHits==='number'?`Took ${Number(log.abs)||0} damage from ${log.receivedHits} hits; blocked ${Number(log.mit)||0}${log.shieldAbsorbed?` (${Number(log.shieldAbsorbed)} by a ${esc(log.shieldKind)} shield)`:''}.`:'',
