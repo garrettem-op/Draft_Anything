@@ -397,6 +397,8 @@ details.st-row .roster-mini { padding-top: 10px; }
 
 /* Signature moves */
 .cand .who small.sig { color: var(--accent-strong); font-weight: 600; font-size: 11.5px; letter-spacing: .01em; }
+.lobby-bonds:empty { display: none; }
+.lobby-bonds { margin: 0 0 8px; } .lobby-bonds .link { font-size: 12px; }
 .link.sig { border-color: color-mix(in srgb, var(--accent) 55%, var(--line)); background: color-mix(in srgb, var(--accent) 12%, transparent); }
 .rules .field-label { align-content: start; }
 
@@ -1351,6 +1353,8 @@ canvas.lobby-lineup.strip { display: none; }
 .picker.lobby .lobby-main { order: 2; }
   .lobby-team { flex-direction: row; align-items: center; gap: 6px; }
   .lobby-team-name { flex: none; margin: 0; width: 52px; font-size: 11px; white-space: normal; line-height: 1.1; text-align: left !important; }
+  .lobby-team:has(.lobby-bonds:not(:empty)) { flex-wrap: wrap; }
+  .lobby-team .lobby-bonds { order: 9; flex: 1 0 100%; flex-wrap: nowrap; margin: 0; overflow-x: auto; scrollbar-width: none; } .lobby-bonds .link { flex: none; font-size: 11px; padding: 1px 8px; }
   .lobby-slots { flex-direction: row; overflow-x: auto; overflow-y: hidden; gap: 2px; padding: 0; scrollbar-width: none; }
   .lobby-slot, .lobby-team.theirs .lobby-slot { flex: none; flex-direction: column; width: 56px; gap: 1px; padding: 3px 1px; text-align: center; justify-content: flex-start; }
   .lobby-team.theirs .lobby-slot { flex-direction: column-reverse; }
@@ -1564,7 +1568,9 @@ html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; heig
 <script src="data/items.js?v=20261211-v3g"></script>
 <script src="battle-viewer/item-art.js?v=20261211-v3e"></script>
 <script src="data/speed-classes.js?v=20261217-speed"></script>
-<script src="data/brawl-combat.js?v=20261224-mup1"></script>
+<script src="data/story-roles.js?v=20261227-roles2"></script>
+<script src="data/fight-chemistry.js?v=20261227-chem1"></script>
+<script src="data/brawl-combat.js?v=20261227-chem1"></script>
 <script src="data/power-tier-filter.js?v=20261224-lotr1"></script>
 <script src="data/knowledge-engine.js"></script>
 <script src="data/variant-form-research.js?v=20261224-mino1"></script>
@@ -1918,7 +1924,9 @@ function teamScore(sportKey, roster) {
   const benchChem=benchChemistry(roster,sp.pos,baseRating);
   const bi=rows.findIndex(r=>r.pos.bench&&r.cand);
   const benchHeat=bi<0?null:{i:bi,fit:rows[bi].fit,clutch:rows[bi].cand.a[AK.indexOf('clu')],sidekick:benchChem.sidekick};
-  return { rating:baseRating+muppetTeam.points+benchChem.points, playerScore, coachFit, benchFit, mult, syn, sig, rows, order, variety, muppetTeam, benchChem, benchHeat, variantBonus };
+  // Battle Royale: chemistry that acts on the blows themselves (data/fight-chemistry.js).
+  const fightChem=sp.fight?fightChemOf(rows):null;
+  return { ...(fightChem?{fightChem}:{}), rating:baseRating+muppetTeam.points+benchChem.points, playerScore, coachFit, benchFit, mult, syn, sig, rows, order, variety, muppetTeam, benchChem, benchHeat, variantBonus };
 }
 
 function grade(f) {
@@ -3496,6 +3504,20 @@ function commanderSystemFit(coach, st, slots, attrKeys) {
     match:pts>.15?'Good fit':pts<-.15?'Poor fit':'Neutral' };
 }
 
+// How many characters in the whole roster belong to each chemistry group (tight or broad bond in a fight).
+let groupSizeCache = null;
+function groupSizes() {
+  if (groupSizeCache) return groupSizeCache;
+  const sizes = {};
+  for (const c of new Map(getCands('mashup').map(c => [c.id, c])).values()) for (const g of c.g || []) sizes[g] = (sizes[g] || 0) + 1;
+  return (groupSizeCache = sizes);
+}
+
+// Fight chemistry of a Battle Royale line-up; null when the Version 2 fight rules are off (?researchPowers=0).
+function fightChemOf(rows) {
+  return typeof DA_RESEARCH_MOVES !== 'undefined' && DA_RESEARCH_MOVES.enabled() ? DA_FIGHT_CHEMISTRY.teamChemistry(rows, GROUPS, groupSizes()) : null;
+}
+
 // Returns { total, links:[{id,name,count,pts}], style:{name,label,pts}|null }
 function synergyOf(sportKey, roster) {
   const sp = SPORTS[sportKey], counts = {}, players = [];
@@ -4915,7 +4937,7 @@ function renderModal() {
     <p>Every candidate in every pool carries the same 12-attribute profile, rated 1–99 on one universal scale: <b>99</b> is a superhuman ceiling, <b>90</b> the best human ever in that trait, <b>75</b> a good pro, <b>50</b> an average adult, <b>25</b> a small child. Magical powers, flight, telekinesis, repeatable cartoon physics and normally carried equipment are all allowed. That's why a Hulk, a Hall of Famer and a Muppet can be compared directly.</p>
     <div class="attr-grid">${ATTRS.map(a => `<div><b>${a.n}</b><span class="muted">${a.d}</span></div>`).join('')}</div>
     <p>Each position leans on a few of those traits (the chips under a position name show which). A pick's fit is mostly how well their profile matches the role, with extra weight on their weakest key trait, so a one-trick pick gets exposed. <b>Draft picks remain unranked.</b> You can inspect the optional Character Guide for research and explicitly reveal the numeric attributes if you want spoilers.</p>
-    <p><b>Chemistry:</b> people with a real connection play better together: same championship team, same college, same faction or franchise, or the same archetype. Two linked picks help a little, three help more, and it never outweighs talent. Coaches add a second layer: a coach's system favors certain traits, so a Seven-Seconds-or-Less coach lifts a fast roster. Links that fire are revealed after the game.</p>
+    <p><b>Chemistry:</b> people with a real connection play better together: same championship team, same college, same faction or franchise, or the same archetype. Two linked picks help a little, three help more, and it never outweighs talent. Coaches add a second layer: a coach's system favors certain traits, so a Seven-Seconds-or-Less coach lifts a fast roster. Links that fire are revealed after the game. In Battle Royale, chemistry also works inside the fight: fighters who share a bond hit harder and take less damage, up to ${Math.round(DA_FIGHT_CHEMISTRY.SETTINGS.tight*100)}% for a tight group like Mortal Kombat and ${Math.round(DA_FIGHT_CHEMISTRY.SETTINGS.broad*100)}% for a broad one like Villains, True Fighters or Heroes. The bonus is biggest when all five share the bond, and each fighter uses only its best one.</p>
     <p><b>Battle Royale:</b> a straight-up 5-on-5 fight. Two Tanks hold the front. For each Tank, size, strength and stamina form one physical-resilience rating; if all three are above 90, their average earns a 3% bonus (up to 99). If the lowest is at least 10 points below the average of the other two, use the average of those two with a 3% deduction. Otherwise use the average of all three. Physical resilience counts 95%, reflexes count 5%, and leadership does not affect Tank fit. The Commander handles team leadership. Three Damage dealers do the hurting, and they can be anything: each is judged by whichever style suits them best, Power (strength and stamina), Speed (speed, agility, reflexes) or Precision (accuracy, reflexes, smarts). The Commander calls it and the Reinforcement lifts the whole crew. Results are knockouts from simulated attacks: offense, accuracy, durability, protection and mitigated damage determine which fighters fall. Adjusted team ratings influence exchanges but do not determine KOs directly. <b>Variety pays:</b> every fighter brings one or more styles (Ranged, Flyer, Technician, Close quarters, Explosives, Powers &amp; magic), and a crew covering three, four or five different styles gets a growing bonus, about as big as strong chemistry. It's revealed after the fight.</p>
     <p><b>Baseball:</b> every spot but the pitcher also bats, and hitting is scored apart from fielding. A position's traits are its glove; the batting order is a second layer built from all nine hitters (contact from Reflexes and Accuracy, power from Strength), with the best bats hitting first and coming up most. Hulk can be a liability at shortstop and still hit bombs. Offense counts about as much as pitching and defense.</p>
     <p>Team strength is the importance-weighted average of every player's fit (a QB or a setter counts more than a guard or a slot receiver), scaled by the coach's Game IQ, Leadership and Clutch, plus chemistry.</p>
@@ -5396,7 +5418,7 @@ function lobbyTeamHTML(sportKey, roster, o = {}) {
   // The live line-up (battle-viewer/lobby.js): the drafted figures standing together, animated.
   const live = !!window.DA_HERO_LOBBY?.lineupHTML;
   const lineup = kind => live ? DA_HERO_LOBBY.lineupHTML({ kind, team: o.theirs ? 'theirs' : 'mine', key: (o.key || sportKey) + (o.theirs ? ':theirs' : ':mine'), sel: o.theirs ? '' : o.sel || '', picks: spots.map(p => [p.id, roster?.[p.id] || null]) }) : '';
-  return `<div class="lobby-team ${o.theirs ? 'theirs' : 'mine'}"><h4 class="lobby-team-name">${esc(o.name || (o.theirs ? 'Opponent' : 'Your team'))}</h4>${lineup('group')}<div class="lobby-slots">${lineup('strip')}${rows}</div></div>`;
+  return `<div class="lobby-team ${o.theirs ? 'theirs' : 'mine'}"><h4 class="lobby-team-name">${esc(o.name || (o.theirs ? 'Opponent' : 'Your team'))}</h4>${lineup('group')}${sp.fight?`<div class="links lobby-bonds">${fightChemChips(fightChemOf(spots.map(p=>({pos:p,cand:roster?.[p.id]||null}))))}</div>`:''}<div class="lobby-slots">${lineup('strip')}${rows}</div></div>`;
 }
 function pickerCurrentHTML(candidate, position, lobby) {
   // The hero-select preview: the character tapped in the grid, or the one already in this slot.
@@ -5503,7 +5525,11 @@ function scorebug(wName, lName, line, wTone, lTone, label) {
 function roundNames(n) { return ['First round', 'Quarterfinals', 'Semifinals', 'Final'].slice(-n); }
 function lineText(sportKey, line) { return sportKey === 'volleyball' ? `${line[0]}–${line[1]}` : `${line[0]}–${line[1]}${line[2] ? ' ' + line[2] : ''}`; }
 const SIG_TEXT = { lift: 'lifted the whole squad', unbreakable: 'played bigger than the build', clutch: 'rose up in the playoffs', chaos: 'kept opponents off balance' };
+function fightChemChips(chem) {
+  return DA_FIGHT_CHEMISTRY.activeBonds(chem).map(b => `<span class="link sig" title="${esc(b.members.join(', '))}">${esc(DA_FIGHT_CHEMISTRY.text(b))}</span>`).join('');
+}
 function linkChips(sc, mine = true) {
+  const F = sc.fightChem ? fightChemChips(sc.fightChem) : '';
   const L = sc.syn.links.map(l => `<span class="link">${esc(l.name)} <b>×${l.count}</b></span>`).join('');
   const st = sc.syn.style;
   const who = mine ? 'your roster' : 'the roster';
@@ -5512,7 +5538,7 @@ function linkChips(sc, mine = true) {
   const S = st ? `<span class="link style ${st.pts>0.15?'on':st.pts< -0.15?'off':''}">${esc(st.name)}'s ${esc(st.label)}: <b>${esc(verdict)}</b> (${signed(st.pts)} rating) · focus ${st.focusAvg.toFixed(1)}/99${st.version===2?' · absolute, tactical and philosophical fit':' vs roster '+st.baseline.toFixed(1)}</span>` : '';
   const SG = (sc.sig ? sc.sig.list : []).map(x => `<span class="link sig">${esc(x.c.n)} · ${esc(x.name)}: ${SIG_TEXT[x.kind]}</span>`).join('');
   const V = sc.variety && sc.variety.n >= 3 ? `<span class="link variety">Fighting variety <b>×${sc.variety.n}</b>: ${sc.variety.picks.map(x => `${esc(FIGHT_STYLES[x.s])} (${esc(x.c.n)})`).join(', ')}</span>` : '';
-  return (L || S || SG || V) ? `<div class="links">${L}${S}${SG}${V}</div>` : `<div class="note" style="padding:12px 16px">No chemistry fired. Look for shared teams, schools, factions and coaches.</div>`;
+  return (F || L || S || SG || V) ? `<div class="links">${F}${L}${S}${SG}${V}</div>` : `<div class="note" style="padding:12px 16px">No chemistry fired. Look for shared teams, schools, factions and coaches.</div>`;
 }
 function rosterTable(sportKey, poolId, t) {
   const bat = SPORTS[sportKey].batting;
@@ -5556,7 +5582,7 @@ function renderChampResults() {
       ${rounds.length?`<div><h3 class="h">Playoffs</h3><div class="bracket">${bracket}</div></div>`:''}
       <div><h3 class="h">Standings</h3><div class="standings"><div class="st-head"><span>#</span><span>Team</span><span class="n">${recHead}</span><span></span></div>
       ${sim.standings.map((row,i)=>`<div class="team st-row ${row.i===0?'me':''}" style="display:grid;grid-template-columns:35px minmax(0,1fr) auto 18px;align-items:center;gap:6px;padding:10px 12px"><span class="num">${i+1}</span><span class="st-name">${esc(teams[row.i].name)}</span><span class="num">${esc(recCell(row))}</span><span></span></div>`).join('')}</div></div>
-      ${me.score.syn.links.length?`<div><h3 class="h">Chemistry</h3>${linkChips(me.score)}</div>`:''}
+      ${me.score.syn.links.length||DA_FIGHT_CHEMISTRY.activeBonds(me.score.fightChem).length?`<div><h3 class="h">Chemistry</h3>${linkChips(me.score)}</div>`:''}
     </div></details>
   </section>`;
 }
@@ -5717,7 +5743,7 @@ function renderPerfectResults() {
       ${rounds.length?`<div><h3 class="h">Playoffs</h3><div class="bracket">${bracket}</div></div>`:''}
       <div><h3 class="h">Standings</h3><div class="standings"><div class="st-head"><span>#</span><span>Team</span><span class="n">${recHead}</span><span></span></div>
       ${sim.standings.map((row,i)=>`<div class="team st-row ${row.i===0?'me':''}" style="display:grid;grid-template-columns:35px minmax(0,1fr) auto 18px;align-items:center;gap:6px;padding:10px 12px"><span class="num">${i+1}</span><span class="st-name">${esc(teams[row.i].name)}</span><span class="num">${esc(recCell(row))}</span><span></span></div>`).join('')}</div></div>
-      ${me.score.syn.links.length?`<div><h3 class="h">Chemistry</h3>${linkChips(me.score)}</div>`:''}
+      ${me.score.syn.links.length||DA_FIGHT_CHEMISTRY.activeBonds(me.score.fightChem).length?`<div><h3 class="h">Chemistry</h3>${linkChips(me.score)}</div>`:''}
     </div></details>
   </section>`;
 }

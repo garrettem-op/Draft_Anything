@@ -2258,6 +2258,12 @@
           if(carry!==null&&secondary)incoming=Math.min(incoming,carry);
           if(options.army) incoming=options.army.strike(f,target,incoming,domain,finisher,{secondary,area:effect==='area'||effect==='splash',redirected,backline:targeting==='backline'});
           if(gear&&!redirected)incoming=gear.strike(f,target,incoming,{round,signature,domain,finisher});
+          // Rule 14: fight chemistry (data/fight-chemistry.js). Bonded heroes hit harder and take less; troops do not.
+          if(!finisher&&f.rulesOn){
+            const bond=x=>options.army?.isTroops(x)?null:teams[x.side].fightChem?.edges[x.id]||null;
+            const mine=bond(f),theirs=bond(target);
+            if(mine||theirs)incoming=root.DA_FIGHT_CHEMISTRY.strike(incoming,mine,theirs);
+          }
           if(finisher)f.finishers++;
           const dealt=Math.min(target.hp,incoming);
           target.hp-=dealt;
