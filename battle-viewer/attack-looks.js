@@ -800,6 +800,155 @@ starwars:Darth Plagueis | lightning #b79bff | Force wave = sonic #b79bff pose:bo
 starwars:Darth Nihilus | saber #ff4b4b | Telekinesis = grip #ff6a6a
 starwars:Exar Kun | saber #6fc4ff | Sith sorcery => Force Blast = orb #ff6a4a pose:both @ https://starwars.fandom.com/wiki/Exar_Kun/Legends
 starwars:Starkiller | saber #ff4b4b | Telekinesis = grip #9fd0ff
+// DC (every identity, 2026-12-27)
+dc:Superman | hand | Kryptonian power => Kryptonian Smash = smash fin:uppercut @ https://www.gamerfuzion.com/injustice-gods-among-us-character-super-moves-guide/ | Heat vision = eyebeam
+dc:Superman|Superman Prime One Million | hand | Solar Apex = fire #ffe45c pose:both
+dc:Superman|Kingdom Come Superman | hand | Precision heat vision = eyebeam | Supersonic charges = blitz #ff5a5a
+dc:Superman|Superman Blue | lightning #7fc4ff | Electric Superman = lightning #7fc4ff pose:both
+dc:Superman|Superman Red | beam #ff5a5a | Red Energy Surge = beam #ff5a5a pose:both
+dc:Superman|Superman Doomed | brute | Doomsday-virus energy breath = flame #b76cff pose:roar
+dc:Batman | hand
+dc:Batman|The Batman Who Laughs | blade
+dc:Batman|The Darkest Knight | reality #ff4d4d | Dark Multiverse Rewrite = reality #ff4d4d
+dc:Batman|Red Death Batman | blitz #ff4d4d | Red Death Speed Blitz = blitz #ff4d4d | Vibration frequency disruption = sonic #ff4d4d pose:palm
+dc:Batman|Dawnbreaker Batman | shadow #5dff7a | Dawnbreaker Blackout = shadow #5dff7a
+dc:Batman|Murder Machine Batman | beam #ff5a5a pose:aim | Energy blast projections = beam #ff5a5a pose:aim
+dc:Batman|Devastator Batman | brute | Brutal physical strikes… = smash fin:slam
+dc:Batman|Hellbat Armor Batman | brute | Hellbat Counteroffensive = missile #ff5a5a rain
+dc:Batman|Kingdom Come Batman | brute
+dc:Wonder Woman | whip #ffd25a | Amazon divine combat => Amalthea Bash = smash #ffd25a fin:hook @ https://www.gamepressure.com/injusticegodsamongus/wonder-woman/zb4e0b | God-wave energy shockwaves => Bracelets of Submission = sonic #ffd25a pose:both @ https://www.gamepressure.com/injusticegodsamongus/wonder-woman/zb4e0b
+dc:Wonder Woman|Witching Hour Wonder Woman | spell #c58bff | Witching Hour Hex = spell #c58bff
+dc:Wonder Woman|Flashpoint Wonder Woman | blade
+dc:Wonder Woman|Golden Eagle Armor Wonder Woman | swoop #ffd25a | Wing-assisted strikes = swoop #ffd25a
+dc:The Flash (Barry Allen) | blitz | Speed Force lightning throws = lightning pose:toss rain
+dc:The Flash (Barry Allen)|Black Racer Barry Allen | blitz #c9c9d6 | Death touch = shadow #c9c9d6 pose:palm
+dc:The Flash (Barry Allen)|Future Flash (Barry Allen) | blitz #6fc4ff | Lethal Speed Force lightning strikes = lightning #6fc4ff pose:toss | Phase-shifting through opponents to disrupt organs = blitz #6fc4ff
+dc:The Flash (Wally West) | blitz | Kinetic energy theft = drain #ffe45c
+dc:The Flash (Wally West)|Mobius Chair Wally West | reality #6fc4ff | Mobius Insight = reality #6fc4ff
+dc:The Flash (Wally West)|Doctor Manhattan-Powered Wally | reality #6fc4ff | Temporal Rewrite = reality #6fc4ff
+dc:Green Lantern (Hal Jordan) | construct | Hard-light construct creation = construct | Ring force field = orb #5dff7a pose:palm
+dc:Green Lantern (Hal Jordan)|Parallax Hal Jordan | construct | Parallax Fearstorm = shadow #7dff6a rain
+dc:Green Lantern (Hal Jordan)|The Spectre (Hal Jordan) | fire #7dff9a | Spectral Judgment = fire #7dff9a pose:both
+dc:Green Lantern (Hal Jordan)|White Lantern Hal Jordan | beam #ffffff | White Light of Life = beam #ffffff pose:both
+dc:Green Lantern (John Stewart) | construct | Hard-light architectural constructs = construct | Construct shield = orb #5dff7a pose:palm
+dc:Green Lantern (John Stewart)|Ascended John Stewart | construct | Cosmic energy blasts => Godstorm = beam #5dff7a rain sky @ https://www.gamesradar.com/godstorm-green-lantern-justice-league-75
+dc:Aquaman | blade | Marine life command => Atlantean Rage = water pose:both @ https://www.gamerfuzion.com/injustice-gods-among-us-character-super-moves-guide/
+dc:Aquaman|Water-Hand Aquaman | blade | Magical dispelling => Water hand = water pose:palm @ https://www.sideshow.com/blog/aquaman-powers-abilities-dc
+dc:Mera | water | Hard water constructs = water rain | Tidal wave = water pose:both
+dc:Cyborg | sonic #9fd8ff pose:aim | Sonic cannon blasts = sonic #9fd8ff pose:aim | Boom tube teleportation = portal #ff8a4a
+dc:Martian Manhunter | brute | Telepathic assault = mind #7dff6a
+dc:Martian Manhunter|Fernus the Burning | fire | Amplified telepathy = mind #ff8a2a
+dc:Shazam | brute | Magical lightning strike invocation => Bolt of Zeus = lightning sky @ https://www.gamepressure.com/injusticegodsamongus/shazam/z14e08 | High-speed aerial charges => Atlas Torpedo = swoop #ffe45c @ https://www.gamepressure.com/injusticegodsamongus/shazam/z14e08
+dc:Shazam|King Shazam | brute | Dark magical lightning strikes = lightning #b76cff rain sky
+dc:Black Adam | brute | Living lightning bolts = lightning rain sky
+dc:Green Arrow | arrow #7dff6a rain
+dc:Black Canary | hand | Canary Cry sonic blast = sonic pose:roar
+dc:Hawkgirl | blade | Nth-metal mace strikes = smash #ffd25a fin:slam
+dc:Hawkman | blade | Nth-metal mace bludgeoning = smash #ffd25a fin:slam | AERIAL dive charges = swoop #ffd25a
+dc:Zatanna | spell | Backwards spellcasting => Tlobrednuht dna gninthgil = lightning #c9a0ff rain sky @ https://dc.com/blog/2025/02/20/daer-siht-tsil-zatanna-s-ten-most-iconic-spells
+dc:Doctor Fate | spell #ffd25a | Magic of Order = rune #ffd25a
+dc:John Constantine | spell #ffb347 | Occult ritual casting = spell #ffb347 | Protective ward = rune #ffb347
+dc:Swamp Thing | vines | Plant manipulation and growth = vines
+dc:Swamp Thing|Parliament of Trees Swamp Thing | vines | Green Dominion = vines #7dff6a
+dc:The Atom (Ray Palmer) | hand
+dc:Firestorm | fire | Nuclear energy blasts => Fusion Blast = beam #ff8a2a pose:palm @ https://segmentnext.com/injustice-2-moves-list-combos-characters/
+dc:Plastic Man | whip #ff5a5a
+dc:Mister Miracle | hand
+dc:Big Barda | blade | Mega-Rod energy blasts = beam #ffd25a pose:aim
+dc:Booster Gold | beam #ffd25a | Energy wrist blasts = beam #ffd25a pose:aim | Force field projection = orb #ffd25a pose:palm
+dc:Blue Beetle (Jaime Reyes) | beam #6fc4ff pose:aim | Scarab plasma cannons = beam #6fc4ff pose:aim | Sonic disruption blasts = sonic #6fc4ff pose:aim
+dc:Blue Beetle (Jaime Reyes)|Khaji Da Full-Control Beetle | beam #6fc4ff pose:aim | Unrestricted plasma barrages = beam #6fc4ff pose:aim rain
+dc:Red Tornado | wind | High-speed wind blasts = wind pose:both | Cyclonic vortex = wind pose:swirl
+dc:Captain Atom | beam #dfe7f2 | Quantum energy blasts = beam #ffe08a pose:palm | Energy bomb = orb #ffe08a
+dc:Vixen | beast | Electric control => Electric eel shock = lightning #ffd25a pose:both @ https://hero.fandom.com/wiki/Vixen
+dc:Supergirl (Kara Zor-El) | hand | Heat vision = eyebeam
+dc:Supergirl (Kara Zor-El)|Red Lantern Supergirl | brute | Acidic plasma vomit = flame #ff3d3a pose:roar
+dc:Power Girl | hand | Heat Vision = eyebeam | Supersonic tackle = blitz #ffffff
+dc:Starfire | beam #7dff6a | All-out starbolt energy release = cosmic #7dff6a pose:both rain
+dc:Raven | shadow | Dark Magic Blasts = shadow | Empathic healing = beam #b79bff
+dc:Raven|White Raven | beam #ffffff | Holy Light Projection = beam #ffffff pose:both
+dc:Raven|The Unkindness | shadow | Unkindness Unbound = shadow rain
+dc:Beast Boy | beast
+dc:Beast Boy|Starro Beast Boy | beast | Mass mind control propagation = mind #7dff6a
+dc:Nightwing | hand
+dc:Robin (Damian Wayne) | blade
+dc:Red Robin (Tim Drake) | hand
+dc:Red Hood | gun
+dc:Batgirl (Barbara Gordon) | hand
+dc:Batwoman | hand
+dc:Cassandra Cain | hand
+dc:Catwoman | whip
+dc:Harley Quinn | hand
+dc:Huntress | arrow #c9a0ff
+dc:Alfred Pennyworth | fists
+dc:Alfred Pennyworth|The Outsider | grip | Telekinetic menace = grip
+dc:Lucius Fox | fists
+dc:Commissioner James Gordon | gun
+dc:Commissioner James Gordon|Batman (Superheavy) | brute | Rookie suit rocket launchers = missile rain
+dc:Joker | gun | Joker toxin = toxin #7dff6a | Exploding cigar = orb #ff8a2a pose:toss
+dc:Joker|Emperor Joker | reality | Emperor Joker Reality Prank = reality
+dc:Lex Luthor | brute | Warsuit plasma blasts = beam #7dff5a pose:palm
+dc:Lex Luthor|Apex Lex | brute | Cosmic energy blasts => Kryptonite daggers = blade #7dff5a @ https://www.cbr.com/lex-luthor-just-destroyed-the-deadliest-justice-league-single-handed/
+dc:Lex Luthor|Superman-Lex in Apokolips Armor | brute | Apokoliptian plasma fire = fire pose:palm
+dc:Darkseid | brute | Omega Beams = eyebeam #ff3d3a
+dc:Darkseid|Infinite Frontier Darkseid | brute | Omega Dominion = eyebeam #ff3d3a
+dc:Doomsday | brute | Adaptive brutal force => Earth Shake = quake @ https://www.gamepressure.com/injusticegodsamongus/doomsday/z24dfd | Charging tackle = smash
+dc:Brainiac | beam #b76cff | City shrinking and bottling beam = beam #b76cff sky
+dc:General Zod | hand | Heat vision = eyebeam
+dc:Bizarro | brute | Flame breath = flame pose:roar
+dc:Deathstroke | blade
+dc:Deathstroke|Godkiller Deathstroke | blade #8fe0ff | Godkiller sword strikes = blade #8fe0ff
+dc:Reverse-Flash (Eobard Thawne) | blitz #ff4d4d | Negative Speed Force lightning = lightning #ff4d4d pose:toss
+dc:Zoom (Hunter Zolomon) | blitz | Time-dilation punches = blitz | Sonic boom shockwave = sonic pose:both
+dc:Sinestro | construct #ffd25a | Yellow hard-light constructs = construct #ffd25a
+dc:Sinestro|White Lantern Sinestro | beam #ffffff | White Spectrum = beam #ffffff pose:both
+dc:Sinestro|Parallax Sinestro | construct #ffd25a | Energy projection => Fear casting = shadow #ffd25a @ https://en.wikipedia.org/wiki/Parallax_(character)
+dc:Atrocitus | brute | Rage plasma vomit => Napalm Vomit = flame #ff3d3a pose:roar @ https://segmentnext.com/injustice-2-moves-list-combos-characters/
+dc:Larfleeze | construct #ff9a2e | Orange light construct army generation = swarm #ff9a2e rain
+dc:Saint Walker | beam #6fb8ff | Blue light energy blasts = beam #6fb8ff pose:palm | Blue light restoration = beam #6fb8ff pose:both
+dc:Black Manta | eyebeam #ff4d4d | Helmet optic laser blasts = eyebeam #ff4d4d
+dc:Ocean Master | blade | Trident energy projection => Magical lightning bolts = lightning #7fd8ff pose:aim @ https://comicvine.gamespot.com/ocean-master/29-3758/
+dc:Cheetah | beast | Feral claw slashing = claw
+dc:Ares (DC) | blade | God of War strike = blade #ff5a5a
+dc:Circe | spell #c58bff | Beast transmutation spells = spell #c58bff
+dc:Giganta | brute | Giant-scale physical strikes => Bone-crushing grip = smash fin:slam @ https://en.wikipedia.org/wiki/Giganta
+dc:Solomon Grundy | brute | Brute force strikes => Grave Digger = smash fin:slam @ https://www.gamerevolution.com/?p=60129
+dc:Poison Ivy | vines | Pheromone Mind Control => Kiss of Death = toxin #7dff6a pose:palm @ https://segmentnext.com/injustice-2-moves-list-combos-characters/
+dc:Mr. Freeze | ice pose:aim | Ice wall creation = ice pose:aim
+dc:Riddler | fists
+dc:Penguin | gun | Flamethrower Umbrella = flame pose:aim
+dc:Bane | brute | Venom-pumped strikes => Venom Uppercut = smash #7dff6a fin:uppercut @ https://segmentnext.com/injustice-2-moves-list-combos-characters/
+dc:Ra's al Ghul | blade
+dc:Talia al Ghul | blade
+dc:Scarecrow | blade | Fear toxin gas dispersal => Fear Toxin = toxin #ffb347 @ https://segmentnext.com/injustice-2-moves-list-combos-characters/
+dc:Clayface | brute
+dc:Killer Croc | beast
+dc:Two-Face | gun
+dc:Deadshot | gun rain
+dc:Peacemaker | gun | Sonic blast projection via helmet = sonic pose:gaze
+dc:Amanda Waller | gun
+dc:Superboy (Conner Kent) | hand | Telekinetic force blasts = sonic #9fd8ff pose:both
+dc:Jon Kent | hand | Heat vision beams = eyebeam
+dc:Krypto | beast | Super-bark shockwaves = sonic pose:roar
+dc:Lobo | brute | Brutal hand-to-hand combat => Chain pull = whip #cfd8e3 @ https://www.gamepressure.com/injusticegodsamongus/lobo/zed62b
+dc:Etrigan | flame | Mystical energy blasts => Hellfire = flame pose:roar @ https://en.wikipedia.org/wiki/Etrigan
+dc:Trigon | fire #ff3d3a | Azarathic soul power => Soul devouring = drain #ff3d3a @ https://en.wikipedia.org/wiki/Sons_of_Trigon
+dc:Anti-Monitor | beam #c9a0ff | Antimatter wave = beam #c9a0ff pose:both
+dc:The Spectre | fire #7dff9a | Spectral judgment = fire #7dff9a pose:both
+dc:Mister Mxyzptlk | reality | Fifth-dimensional revision = reality
+dc:Doctor Manhattan | reality #6fc4ff pose:palm | Matter reconstitution = reality #6fc4ff pose:palm
+dc:Lucifer Morningstar | beam #ffe9a8 | Creation-shaping will = reality #ffe9a8
+dc:Dream of the Endless | shadow #c9b8ff | Dream manifestation = shadow #c9b8ff pose:toss
+dc:Death of the Endless | shadow #c9c9d6 | The Endless presence = shadow #c9c9d6
+dc:Perpetua | cosmic #c58bff | Multiversal creation surge = cosmic #c58bff pose:both
+dc:Static | lightning #b79bff | Ball lightning = orb #b79bff pose:toss
+dc:Black Lightning | lightning #6fc4ff | Bioelectric lightning bolts = lightning #6fc4ff rain
+dc:King Shark | beast | Crushing bite = claw fin:pounce
+dc:Killer Frost | ice | Ice bolt projection = ice rain
+dc:Captain Cold | ice pose:aim | Absolute zero cold beam = beam #a8ecff pose:aim
+dc:Gorilla Grodd | brute | Mind control and telepathic domination => Mind Control = mind @ https://segmentnext.com/injustice-2-moves-list-combos-characters/
+dc:Kilowog | construct | Green Lantern construct barrage = orb #5dff7a rain | Hard-light restraint = construct pose:grip
+dc:Kilowog|Dark Lantern | shadow #5dff7a | Dark Lantern’s revenge = shadow #5dff7a
 // Barrages, in the pools still to be reviewed one by one (2026-12-27)
 nba:Stephen Curry | ball rain
 nba:Klay Thompson | ball rain
@@ -818,10 +967,6 @@ nba:Pete Maravich | ball rain
 nba:Jerry West | ball rain
 nba:Rick Barry | ball rain
 nba:Tim Hardaway | ball rain
-dc:Green Arrow | arrow #7dff6a rain
-dc:Starfire | beam #7dff6a | All-out starbolt energy release = cosmic #7dff6a pose:both rain
-dc:Black Lightning | lightning #6fc4ff | Bioelectric lightning bolts = lightning #6fc4ff rain
-dc:Kilowog | construct | Green Lantern construct barrage = orb #5dff7a rain | Hard-light restraint = construct pose:grip
 lotr:Legolas | arrow rain
 lotr:Faramir | arrow rain
 lotr:Bard the Bowman | arrow
@@ -853,34 +998,6 @@ invincible:Mauler Twins | brute | Twin energy-weapon volley = beam #7dff9a pose:
 muppets:Abby Cadabby | spell
 muppets:The Amazing Mumford | spell
 muppets:Cantus | notes | Spellcasting = notes
-dc:Wonder Woman|Witching Hour Wonder Woman | spell #c58bff
-dc:Zatanna | spell
-dc:Doctor Fate | spell #ffd25a
-dc:John Constantine | spell #ffb347
-dc:Raven | shadow
-dc:Circe | spell #c58bff
-dc:Trigon | fire #ff3d3a
-dc:The Spectre | spell #7dff9a
-dc:Shazam | brute
-dc:Shazam|King Shazam | brute
-dc:Black Adam | brute
-dc:Green Lantern (Hal Jordan) | construct | Ring force field = orb #5dff7a pose:palm
-dc:Green Lantern (John Stewart)|Ascended John Stewart | construct | Cosmic energy blasts = beam #5dff7a pose:both
-dc:Booster Gold | beam #ffd25a | Force field projection = orb #ffd25a pose:palm
-dc:Aquaman|Water-Hand Aquaman | blade | Magical dispelling = water
-dc:Etrigan | flame | Mystical energy blasts = flame
-dc:Lex Luthor|Apex Lex | brute | Cosmic energy blasts = beam #7dff5a
-dc:Batman|Red Death Batman | blitz #ff4d4d | Red Death Speed Blitz = blitz #ff4d4d
-dc:Zoom (Hunter Zolomon) | blitz | Time-dilation punches = blitz
-dc:Martian Manhunter | brute
-dc:Beast Boy|Starro Beast Boy | beast
-dc:Swamp Thing | vines
-dc:Poison Ivy | vines
-dc:Gorilla Grodd | brute
-dc:Doctor Manhattan | reality #6fc4ff pose:palm
-dc:Mister Mxyzptlk | reality
-dc:Batman|The Darkest Knight | reality #ff4d4d
-dc:Joker|Emperor Joker | reality
 lotr:Gandalf | spell #ffffff
 lotr:Gandalf|Gandalf the White | spell #ffffff
 lotr:Saruman | spell #ffffff
