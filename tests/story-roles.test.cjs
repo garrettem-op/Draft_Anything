@@ -32,6 +32,7 @@ test('heroes are everyone left over, and the NBA has no story role', () => {
   for (const [key, role] of Object.entries({
     'dc:Superman': 'hero', 'mcu:Thanos': 'villain', 'dc:Joker': 'villain', 'mcu:Deadpool': 'antihero',
     'toons:Master Splinter': 'support', 'mcu:Jimmy Woo': 'observer',
+    'starwars:Yoda': 'hero', 'lotr:Gandalf': 'hero', // owner ruling 2026-12-27: guides who fight as heroes
   })) assert.equal(roleOf(key), role, key);
   assert.equal(SR.roleOf({ pool: 'mcu', n: 'Some Form', variantBase: 'Thanos' }), 'villain', 'a form keeps its base label');
 });
