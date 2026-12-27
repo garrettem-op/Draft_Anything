@@ -32,9 +32,17 @@ test('heroes are everyone left over, and the NBA has no story role', () => {
   for (const [key, role] of Object.entries({
     'dc:Superman': 'hero', 'mcu:Thanos': 'villain', 'dc:Joker': 'villain', 'mcu:Deadpool': 'antihero',
     'toons:Master Splinter': 'support', 'mcu:Jimmy Woo': 'observer',
-    'starwars:Yoda': 'hero', 'lotr:Gandalf': 'hero', // owner ruling 2026-12-27: guides who fight as heroes
   })) assert.equal(roleOf(key), role, key);
   assert.equal(SR.roleOf({ pool: 'mcu', n: 'Some Form', variantBase: 'Thanos' }), 'villain', 'a form keeps its base label');
+});
+
+test('guides who also fight as heroes count as both (owner ruling 2026-12-27)', () => {
+  const roles = (pool, n) => SR.rolesOf({ pool, n });
+  assert.deepEqual(roles('starwars', 'Yoda'), ['support', 'hero']);
+  assert.deepEqual(roles('lotr', 'Gandalf'), ['support', 'hero']);
+  assert.deepEqual(roles('dc', 'Alfred Pennyworth'), ['support']);
+  assert.deepEqual(roles('nba', 'Michael Jordan'), []);
+  for (const [pool, names] of Object.entries(SR.alsoHero)) for (const n of names) assert.equal(SR.roleOf({ pool, n }), 'support', pool + ':' + n);
 });
 
 test('agrees with the sourced Anti-Heroes chemistry group', () => {
