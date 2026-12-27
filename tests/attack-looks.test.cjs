@@ -92,7 +92,7 @@ test('a barrage is ten shots in a row and the last one is the blow that counts',
     assert.equal(e.d, RAIN_TIME); assert.ok(Math.abs(e.ti - (e.t + e.d * .55)) < 1e-9, who + ': the knockout lands with the last shot');
     assert.ok(tl.cues.filter(q => q.kind === 'cast').length > 1, who + ' can be heard letting go more than once');
   }
-  for (const [who, row] of looks.ROWS) for (const look of [row.basic, ...row.moves.values()]) if (look.rain) assert.ok(RAIN[look.style], who + ' cannot rain ' + look.style);
+  for (const [who, row] of looks.ROWS) for (const look of [row.basic, ...row.moves.values()]) { if (look.rain) assert.ok(RAIN[look.style], who + ' cannot rain ' + look.style); if (look.shape) assert.ok(look.rain && effects.SHAPES.has(look.shape), who + ': ' + look.shape); }
   assert.equal(effects.styleOf({ type: 'hit', sig: true, move: 'Petal Blizzard', domain: 'elemental', seed: 1, by: {} }).rain, 1, 'a name that says so is enough');
   assert.equal(effects.styleOf({ type: 'hit', sig: true, move: 'Volley of punches', domain: 'melee', seed: 1, by: {} }).rain, 0); assert.ok(LUNGE.has('smash'));
 });

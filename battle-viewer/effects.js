@@ -92,6 +92,8 @@
    * the blow that counts. What each style rains: */
   const RAIN = { ball: 'ball', throw: 'disc', arrow: 'arrow', gun: 'tracer', missile: 'rocket', lightning: 'bolt', ice: 'shard', fire: 'fireball', flame: 'fireball', water: 'drop', quake: 'rock', blade: 'sword',
     beam: 'comet', wave: 'comet', orb: 'comet', cosmic: 'comet', spell: 'comet', rune: 'comet', shadow: 'comet', arc: 'comet', swarm: 'petal' };
+  // Things a barrage can be made of besides what its style says.
+  const SHAPES = new Set(['egg', 'fruit', 'turnip', 'needle']);
   const RAIN_SHOTS = 10, RAIN_FIRST = .12, RAIN_FLIGHT = .16, RAIN_GAP = (.55 - RAIN_FIRST - RAIN_FLIGHT) / (RAIN_SHOTS - 1), RAIN_TIME = 3;
   // When each shot of a barrage leaves and lands, as shares of the attack.
   const rainShots = Array.from({ length: RAIN_SHOTS }, (_, j) => [RAIN_FIRST + j * RAIN_GAP, RAIN_FIRST + j * RAIN_GAP + RAIN_FLIGHT]);
@@ -155,7 +157,7 @@
     // One look per fighter for moves that are theirs (a saber keeps its colour), per attack otherwise.
     const own = attack.by && attack.by.id ? [...attack.by.id].reduce((a, ch) => a * 31 + ch.charCodeAt(0) | 0, 7) : attack.seed;
     if (said) return { style, color: said.color || (attack.sig ? tint(style, attack.move || '', own) : COLOR[style]), lunge: LUNGE.has(style) && !said.rain, impact: IMPACT[style] || 'burst', recoil: LUNGE.has(style) ? 0 : RECOIL[style] || 0,
-      pose: said.pose || POSE[style] || 'both', rain: said.rain && RAIN[style] ? 1 : 0, sky: said.sky || 0, finish: said.finish || '' };
+      pose: said.pose || POSE[style] || 'both', rain: said.rain && RAIN[style] ? 1 : 0, shape: said.shape || '', sky: said.sky || 0, finish: said.finish || '' };
     return { style, pose: POSE[style] || 'both', rain: attack.sig && RAIN[style] && !LUNGE.has(style) && RAINS.test(attack.move || '') ? 1 : 0, sky: 0, finish: '', color: attack.sig ? tint(style, attack.move || '', own) : COLOR[style], lunge: LUNGE.has(style), impact: IMPACT[style] || 'burst', recoil: LUNGE.has(style) ? 0 : RECOIL[style] || 0 };
   }
 
@@ -272,6 +274,14 @@
       case 'drop': c.fillStyle = col; c.beginPath(); c.moveTo(-r * 2.2, 0); c.quadraticCurveTo(0, -r, r * .6, -r * .5); c.quadraticCurveTo(r * 1.2, 0, r * .6, r * .5); c.quadraticCurveTo(0, r, -r * 2.2, 0); c.fill(); c.fillStyle = '#fff'; dot(c, r * .3, -r * .2, r * .22); break;
       case 'rock': c.rotate(t * 5 + j); c.fillStyle = '#8a6a44'; c.strokeStyle = '#2b1d10'; c.lineWidth = 1.6; c.beginPath(); for (let q = 0; q < 7; q++) { const a = q * .898, rr = r * (.95 + hash(j * 9 + q) * .5); c.lineTo(Math.cos(a) * rr, Math.sin(a) * rr); } c.closePath(); c.fill(); c.stroke(); c.fillStyle = '#c9a36a'; dot(c, -r * .3, -r * .35, r * .3); break;
       case 'sword': c.fillStyle = col; c.strokeStyle = ink; c.lineWidth = 1.2; c.beginPath(); c.moveTo(16, 0); c.lineTo(9, -3.4); c.lineTo(-10, -3.4); c.lineTo(-10, 3.4); c.lineTo(9, 3.4); c.closePath(); c.fill(); c.stroke(); c.fillStyle = '#5c4630'; c.fillRect(-13, -7, 3.4, 14); c.fillRect(-21, -2, 8, 4); break;
+      case 'egg': c.rotate(t * 9 + j); c.fillStyle = '#fffdf0'; c.strokeStyle = ink; c.lineWidth = 1.5; c.beginPath(); c.ellipse(0, 0, r * 1.25, r * .95, 0, 0, 7); c.fill(); c.stroke(); c.fillStyle = '#5bbf5a'; dot(c, r * .45, -r * .2, r * .3); dot(c, -r * .4, r * .3, r * .26); dot(c, -r * .3, -r * .45, r * .2); break;
+      case 'fruit': {
+        // Cherry, orange, apple, melon, in turn.
+        const [skin, two] = [['#e8303a', 1], ['#ff9a2e', 0], ['#e8303a', 0], ['#5bbf5a', 0]][j % 4]; c.rotate(Math.sin(t * 8 + j) * .6); c.strokeStyle = '#3f7a35'; c.lineWidth = 2; line(c, 0, -r * .5, r * .5, -r * 1.7); if (two) line(c, r * .9, -r * .3, r * .5, -r * 1.7);
+        c.fillStyle = skin; c.strokeStyle = ink; c.lineWidth = 1.4; for (const x0 of two ? [-r * .4, r * .9] : [0]) { c.beginPath(); c.arc(x0, 0, r * (two ? .7 : 1), 0, 7); c.fill(); c.stroke(); } c.fillStyle = '#fff'; dot(c, -r * .45, -r * .3, r * .2); break;
+      }
+      case 'turnip': c.rotate(t * 7 + j); c.fillStyle = '#5bbf5a'; for (const a of [-.5, 0, .5]) { c.beginPath(); c.ellipse(Math.sin(a) * r, -r * 1.35, r * .28, r * .75, a, 0, 7); c.fill(); } c.fillStyle = '#fff'; c.strokeStyle = ink; c.lineWidth = 1.5; c.beginPath(); c.arc(0, 0, r, 0, 7); c.fill(); c.stroke(); c.fillStyle = ink; dot(c, -r * .3, -r * .1, 1.3); dot(c, r * .3, -r * .1, 1.3); break;
+      case 'needle': c.strokeStyle = '#8fa3b8'; c.lineWidth = 3; line(c, -16, 0, 9, 0); c.strokeStyle = '#fff'; c.lineWidth = 1.3; line(c, -16, 0, 11, 0); break;
       case 'petal': c.rotate(Math.sin(t * 9 + j * 2) * .8); c.fillStyle = col; c.beginPath(); c.ellipse(0, 0, r * 1.2, r * .5, 0, 0, 7); c.fill(); c.strokeStyle = '#fff'; c.lineWidth = 1.2; line(c, -r, 0, r, 0); break;
       case 'comet': case 'fireball': c.fillStyle = '#fff'; dot(c, 0, 0, r * .55); break;
       default: c.fillStyle = '#fff'; dot(c, 0, 0, 2);
@@ -279,9 +289,9 @@
     c.restore();
   }
   function drawRain(c, fx) {
-    const { style, color: col, u, t, ax, ay, bx, by, seed, rA, rT } = fx, kind = RAIN[style], footT = fx.footT || rT, dir = bx < ax ? -1 : 1, r = (kind === 'ball' ? 9.5 : kind === 'rock' || kind === 'shard' ? 11 : 8) * clamp(fx.power, .85, 1.25);
+    const { style, color: col, u, t, ax, ay, bx, by, seed, rA, rT } = fx, kind = fx.shape || RAIN[style], byHand = /^(ball|disc|arrow|egg|fruit|turnip|needle)$/.test(kind), footT = fx.footT || rT, dir = bx < ax ? -1 : 1, r = (kind === 'ball' ? 9.5 : kind === 'rock' || kind === 'shard' ? 11 : 8) * clamp(fx.power, .85, 1.25);
     c.save(); c.lineCap = 'round'; c.lineJoin = 'round';
-    if (kind !== 'ball' && kind !== 'disc' && kind !== 'arrow' && u < .5) glow(c, ax, ay, (12 + 20 * clamp(u / RAIN_FIRST, 0, 1) + Math.sin(t * 40) * 3), col, .6 * clamp((.5 - u) / .1, 0, 1));
+    if (!byHand && u < .5) glow(c, ax, ay, (12 + 20 * clamp(u / RAIN_FIRST, 0, 1) + Math.sin(t * 40) * 3), col, .6 * clamp((.5 - u) / .1, 0, 1));
     // Out of the sky comes a downpour: two more fall round the target for each one that counts.
     if (fx.sky && kind !== 'bolt') for (let j = 0; j < RAIN_SHOTS * 2; j++) {
       const q = (u - RAIN_FIRST - j * RAIN_GAP / 2) / RAIN_FLIGHT; if (q <= 0 || q >= 1.3) continue;
@@ -644,9 +654,10 @@
         break;
       }
       case 'orb': {
-        // Raised overhead, growing, then thrown.
+        // Raised overhead, growing, then thrown; or, aimed, grown at the end of the arm.
         if (u > .56) break;
-        const grow = easeOut(clamp(u / .34, 0, 1)), q = easeInOut(clamp((u - .34) / .21, 0, 1)), r = (10 + 26 * grow) * Math.min(1.5, power + .1), x = lerp(ax, bx, q), y = lerp(ay, by, q) - (1 - q) * r * .6;
+        const aimed = fx.pose === 'aim' || fx.pose === 'palm', out = aimed ? (ux < 0 ? -1 : 1) * rA * 1.5 : 0;
+        const grow = easeOut(clamp(u / .34, 0, 1)), q = easeInOut(clamp((u - .34) / .21, 0, 1)), r = (10 + (aimed ? 16 : 26) * grow) * Math.min(1.5, power + .1), x = lerp(ax + out, bx, q), y = lerp(ay, by, q) - (1 - q) * r * .6;
         glow(c, x, y, r * 2.2, col, .7); c.globalAlpha = .95; c.fillStyle = col; dot(c, x, y, r); c.globalAlpha = .9; c.fillStyle = '#fff'; dot(c, x - r * .15, y - r * .15, r * .6);
         c.strokeStyle = '#fff'; c.lineWidth = 2; for (let j = 0; j < 5; j++) { const a = j * 1.257 + t * 7; c.globalAlpha = .8; c.beginPath(); c.arc(x, y, r * (1.1 + .08 * j), a, a + .8); c.stroke(); }
         break;
@@ -840,7 +851,7 @@
     c.restore();
   }
 
-  const api = { styleOf, ordinary, kindOf, COLOR, FIGHTS, RAIN, RAIN_TIME, rainShots, draw, drawImpact, drawAfter, drawMark, RULES, LUNGE, AFTER, RELEASE };
+  const api = { styleOf, ordinary, kindOf, COLOR, FIGHTS, RAIN, SHAPES, RAIN_TIME, rainShots, draw, drawImpact, drawAfter, drawMark, RULES, LUNGE, AFTER, RELEASE };
   if (root) root.DA_BATTLE_FX = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : typeof globalThis !== 'undefined' ? globalThis : null);

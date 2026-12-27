@@ -13,7 +13,8 @@
  *                  (Doctor Strange) throws that from range instead, also when defending in a close-up.
  * look             a style from effects.js, then in any order: #colour, pose:name (CASTS in moves.js),
  *                  fin:name (the blow that ends a close-up, MOVES in moves.js), sky (comes from above),
- *                  rain (ten of them in a row, a barrage; with sky they all come from above).
+ *                  rain (ten of them in a row, a barrage; with sky they all come from above),
+ *                  as:name (what a barrage is made of, SHAPES in effects.js: egg, fruit, turnip, needle).
  * =>               the engine's name for the move is a generic label; players see the shown name instead.
  *                  Only with a source that uses that name or describes that feat.
  */
@@ -494,8 +495,8 @@ games:Bowser|Fury Bowser | brute | Fury Blast = beam #ff8a2a pose:roar
 games:Bowser|Dreamy Bowser | brute | Dream Power Reality Strike = smash #ff8fd8
 games:Bowser|Giga Bowser | brute | Colossal fire breath = flame
 games:Bowser|Dry Bowser | brute | Blue fire breath = flame #6fc4ff
-games:Yoshi | hand | Fire control => Egg Throw = orb #dfffd0 pose:toss rain @ https://www.ssbwiki.com/Special_Attack
-games:Toad | fists | Fire control => Turnip throw = throw #f4f6ff rain @ https://www.mariowiki.com/Turnip
+games:Yoshi | hand | Fire control => Egg Throw = orb #dfffd0 pose:toss rain as:egg @ https://www.ssbwiki.com/Special_Attack
+games:Toad | fists | Fire control => Turnip throw = throw #f4f6ff rain as:turnip @ https://www.mariowiki.com/Turnip
 games:Donkey Kong | brute
 games:Diddy Kong | gun #e0b070
 games:Link | blade | Master Sword beam = arc #7df9ff | Ancient arrow strike = arrow #7df9ff
@@ -503,7 +504,7 @@ games:Link|Fierce Deity Link | blade | Fierce Deity Blade = arc #9fe8ff
 games:Link|Wolf Link | beast | Bite tackle = claw fin:pounce
 games:Link|Ancient Hero's Aspect Link | blade | Master Sword beam barrage = beam #7df9ff pose:lash rain
 games:Zelda | beam #ffe9a8 | Sacred light sealing magic projection => Din's Fire = fire pose:palm @ https://www.ssbwiki.com/Side_B
-games:Zelda|Sheik (Princess Zelda) | hand | Playing magical warp songs on the lyre => Needle Storm = arrow #cfe8ff pose:toss rain @ https://www.ssbwiki.com/Neutral_special
+games:Zelda|Sheik (Princess Zelda) | hand | Playing magical warp songs on the lyre => Needle Storm = arrow #cfe8ff pose:toss rain as:needle @ https://www.ssbwiki.com/Neutral_special
 games:Zelda|Light Dragon Zelda | beam #ffe9a8 pose:roar | Sacred light aura projection = beam #ffe9a8 pose:roar
 games:Ganondorf | blade | Dark magic => Warlock Punch = smash #b06cff fin:cross @ https://www.ssbwiki.com/Neutral_special | Triforce of Power shockwave = quake #b06cff
 games:Ganondorf|Demon King Ganondorf | blade | Secret Stone Gloom = shadow #ff3d5a | Shockwave ground smash = quake #ff3d5a
@@ -588,7 +589,7 @@ games:Gordon Freeman | blade | Gravity Gun object projection => Gravity Gun = qu
 games:Alyx Vance | gun
 games:Doomguy | gun | BFG 9000 energy blast => BFG 9000 = orb #7dff6a pose:aim @ https://en.wikipedia.org/wiki/BFG_(weapon)
 games:Duke Nukem | gun | Shrink raying = beam #7dff6a pose:aim | Devastator rocket barrage = missile rain
-games:Pac-Man | beast | Fire control => Bonus Fruit = throw #ff5a5a rain @ https://www.ssbwiki.com/Neutral_special
+games:Pac-Man | beast | Fire control => Bonus Fruit = throw #ff5a5a rain as:fruit @ https://www.ssbwiki.com/Neutral_special
 games:Blinky | swoop #ff5a5a
 games:Ms. Pac-Man | beast
 games:Q*bert | stomp
@@ -717,7 +718,7 @@ lotr:Varda (Elbereth) | cosmic #cfe8ff | Star-kindling light = cosmic #cfe8ff ra
 pokemon:Venusaur|Gigantamax Venusaur | vines | Solar Beam = beam #d8ff7a pose:roar | Petal Blizzard = swarm #ff8fd8 rain sky
 pokemon:Graveler | spin #c9a36a | Rollout = spin #c9a36a | Rock Slide = quake rain sky
 pokemon:Cloyster | ice | Icicle Spear = ice rain
-pokemon:Exeggutor | grip #ff8fd8 | Psychic = mind | Egg Bomb = orb #fff3d0 pose:toss rain
+pokemon:Exeggutor | grip #ff8fd8 | Psychic = mind | Egg Bomb = orb #fff3d0 pose:toss rain as:egg
 pokemon:Zapdos | lightning | Thunder = lightning rain sky
 pokemon:Jynx | ice | Ice Punch = smash #a8ecff fin:hook
 pokemon:Sandslash|Alolan Sandslash | beast | Icicle Crash = ice rain sky | Blizzard = ice rain sky
@@ -839,7 +840,7 @@ rangers:White Ranger|Udonna · Mystic Force · White Mystic Ranger | spell #cfe8
     for (const w of rest) {
       if (/^#[0-9a-f]{6}$/i.test(w)) look.color = w;
       else if (w === 'sky' || w === 'rain') look[w] = 1;
-      else if (/^(pose|fin):/.test(w)) look[w.startsWith('pose') ? 'pose' : 'finish'] = w.slice(w.indexOf(':') + 1);
+      else if (/^(pose|fin|as):/.test(w)) look[{ pose: 'pose', fin: 'finish', as: 'shape' }[w.slice(0, w.indexOf(':'))]] = w.slice(w.indexOf(':') + 1);
       else throw new Error('Unknown word in an attack look: ' + w);
     }
     return look;
