@@ -1571,7 +1571,8 @@ html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; heig
 <script src="data/story-roles.js?v=20261227-roles2"></script>
 <script src="data/fight-chemistry.js?v=20261227-chem1"></script>
 <script src="data/rage.js?v=20261227-rage1"></script>
-<script src="data/brawl-combat.js?v=20261227-rage1"></script>
+<script src="data/regeneration.js?v=20261227-heal1"></script>
+<script src="data/brawl-combat.js?v=20261227-heal1"></script>
 <script src="data/power-tier-filter.js?v=20261224-lotr1"></script>
 <script src="data/knowledge-engine.js"></script>
 <script src="data/variant-form-research.js?v=20261224-mino1"></script>
@@ -1596,9 +1597,9 @@ html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; heig
 <script src="battle-viewer/attack-looks.js?v=20261227-games"></script>
 <script src="battle-viewer/effects.js?v=20261227-games"></script>
 <script src="battle-viewer/moves.js?v=20261227-barrage"></script>
-<script src="battle-viewer/viewer.js?v=20261227-games-rage"></script>
+<script src="battle-viewer/viewer.js?v=20261227-games-heal"></script>
 <script src="battle-viewer/sounds.js?v=20261227-barrage"></script>
-<script src="battle-viewer/record.js?v=20261227-rage1"></script>
+<script src="battle-viewer/record.js?v=20261227-heal1"></script>
 <script src="battle-viewer/lobby.js?v=20261214-all-modes"></script>
 <script src="data/team-names.js"></script>
 <script src="data/daily-grid.js"></script>
@@ -1610,7 +1611,7 @@ html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; heig
 <script src="data/campaign-variant-expansion.js?v=20261224-forms1"></script>
 <script src="data/variant-abilities.js?v=20261224-forms1"></script>
 <script src="data/campaign-strategy.js?v=20261219-hub-odds"></script>
-<script src="data/after-action.js?v=20261227-rage1"></script>
+<script src="data/after-action.js?v=20261227-heal1"></script>
 <!-- Option C (Version 2) shadow evaluator. Default OFF; read-only; see docs/OPTION_C_SHADOW_EVALUATOR.md -->
 <script src="data/option-c/runtime.js?v=20261130-v2"></script>
 <script src="data/option-c/reviewed-capabilities.js?v=20261130-v2"></script>
@@ -4939,7 +4940,7 @@ function renderModal() {
     <div class="attr-grid">${ATTRS.map(a => `<div><b>${a.n}</b><span class="muted">${a.d}</span></div>`).join('')}</div>
     <p>Each position leans on a few of those traits (the chips under a position name show which). A pick's fit is mostly how well their profile matches the role, with extra weight on their weakest key trait, so a one-trick pick gets exposed. <b>Draft picks remain unranked.</b> You can inspect the optional Character Guide for research and explicitly reveal the numeric attributes if you want spoilers.</p>
     <p><b>Chemistry:</b> people with a real connection play better together: same championship team, same college, same faction or franchise, or the same archetype. Two linked picks help a little, three help more, and it never outweighs talent. Coaches add a second layer: a coach's system favors certain traits, so a Seven-Seconds-or-Less coach lifts a fast roster. Links that fire are revealed after the game. In Battle Royale, chemistry also works inside the fight: fighters who share a bond hit harder and take less damage, up to ${Math.round(DA_FIGHT_CHEMISTRY.SETTINGS.tight*100)}% for a tight group like Mortal Kombat and ${Math.round(DA_FIGHT_CHEMISTRY.SETTINGS.broad*100)}% for a broad one like Villains, True Fighters or Heroes. The bonus is biggest when all five share the bond, and each fighter uses only its best one.</p>
-    <p><b>Battle Royale:</b> a straight-up 5-on-5 fight. Two Tanks hold the front. For each Tank, size, strength and stamina form one physical-resilience rating; if all three are above 90, their average earns a 3% bonus (up to 99). If the lowest is at least 10 points below the average of the other two, use the average of those two with a 3% deduction. Otherwise use the average of all three. Physical resilience counts 95%, reflexes count 5%, and leadership does not affect Tank fit. The Commander handles team leadership. Three Damage dealers do the hurting, and they can be anything: each is judged by whichever style suits them best, Power (strength and stamina), Speed (speed, agility, reflexes) or Precision (accuracy, reflexes, smarts). The Commander calls it and the Reinforcement lifts the whole crew. Results are knockouts from simulated attacks: offense, accuracy, durability, protection and mitigated damage determine which fighters fall. Adjusted team ratings influence exchanges but do not determine KOs directly. <b>Variety pays:</b> every fighter brings one or more styles (Ranged, Flyer, Technician, Close quarters, Explosives, Powers &amp; magic), and a crew covering three, four or five different styles gets a growing bonus, about as big as strong chemistry. It's revealed after the fight.</p>
+    <p><b>Battle Royale:</b> a straight-up 5-on-5 fight. Two Tanks hold the front. For each Tank, size, strength and stamina form one physical-resilience rating; if all three are above 90, their average earns a 3% bonus (up to 99). If the lowest is at least 10 points below the average of the other two, use the average of those two with a 3% deduction. Otherwise use the average of all three. Physical resilience counts 95%, reflexes count 5%, and leadership does not affect Tank fit. The Commander handles team leadership. Three Damage dealers do the hurting, and they can be anything: each is judged by whichever style suits them best, Power (strength and stamina), Speed (speed, agility, reflexes) or Precision (accuracy, reflexes, smarts). The Commander calls it and the Reinforcement lifts the whole crew. Results are knockouts from simulated attacks: offense, accuracy, durability, protection and mitigated damage determine which fighters fall. Adjusted team ratings influence exchanges but do not determine KOs directly. <b>Variety pays:</b> every fighter brings one or more styles (Ranged, Flyer, Technician, Close quarters, Explosives, Powers &amp; magic), and a crew covering three, four or five different styles gets a growing bonus, about as big as strong chemistry. It's revealed after the fight. <b>Healing:</b> from the second round, healers give every wounded teammate 3% of full health back each round, and characters known for regenerating recover 3% of their own.</p>
     <p><b>Baseball:</b> every spot but the pitcher also bats, and hitting is scored apart from fielding. A position's traits are its glove; the batting order is a second layer built from all nine hitters (contact from Reflexes and Accuracy, power from Strength), with the best bats hitting first and coming up most. Hulk can be a liability at shortstop and still hit bombs. Offense counts about as much as pitching and defense.</p>
     <p>Team strength is the importance-weighted average of every player's fit (a QB or a setter counts more than a guard or a slot receiver), scaled by the coach's Game IQ, Leadership and Clutch, plus chemistry.</p>
     <p><b>Basketball knows the NBA:</b> NBA players playing basketball blend their real prime production (their three best seasons on Basketball-Reference) into how well they fit, and NBA coaches get a bump coaching basketball. In a Championship season everyone gets a stat line: NBA players start from their real prime numbers, and everyone else is projected from the NBA players who play most like them.</p>
