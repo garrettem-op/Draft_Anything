@@ -134,7 +134,8 @@ const painted=page=>page.evaluate(()=>new Promise(done=>requestAnimationFrame(()
    await page.locator('.deal-lobby').waitFor();
 
    // Campaign: an exit at the top of the draft, the same grid, and the battle plays in the viewer.
-   await page.evaluate(()=>{S.mode='champ';S.champ.campaignMode=true;S.campaign.sport='brawl';S.campaign.stageOrder=campaignNewOrder('brawl');S.campaign.status='draft';S.campaign.roster={};render();});
+   // The Color Wheel challenge shows its wheel before any slot, so it never goes first here.
+   await page.evaluate(()=>{S.mode='champ';S.champ.campaignMode=true;S.campaign.sport='brawl';S.campaign.stageOrder=campaignNewOrder('brawl');const order=S.campaign.stageOrder;if(campaignStageById(order[0]).criteria?.colorWheel)[order[0],order[1]]=[order[1],order[0]];S.campaign.status='draft';S.campaign.roster={};render();});
    // The Draft Board and exit are available before opening any slot.
    assert.equal(await page.locator('#camp-plist').count(),0,name+': Campaign starts on the board');
    const exit=page.locator('.camp-exit-row [data-act="camp-setup"]');
