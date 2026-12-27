@@ -1265,125 +1265,6 @@ pokemon:Mewtwo | mind #b06ad8 | Psystrike => Shadow Ball = orb #8a5ad8 @ https:/
 pokemon:Mewtwo|Mega Mewtwo X | fists | Mega Psychic Combat => Aura Sphere = orb #5aa8ff @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
 pokemon:Mewtwo|Mega Mewtwo Y | mind #b06ad8 | Mega Psychic Pressure => Psystrike = mind #b06ad8 pose:both @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
 pokemon:Mew | mind #ff8fd8 | Psychic = mind #ff8fd8
-// Harry Potter (every identity, 2026-12-27)
-harrypotter:Harry Potter | spell #ff5a4a | Expelliarmus = spell #ff5a4a
-harrypotter:Harry Potter|Harry Potter with Elder Wand | spell #ff5a4a | Advanced shielding and repair charms => Shield Charm = orb #cfe8ff pose:palm @ https://harrypotter.fandom.com/wiki/Battle_of_Hogwarts
-harrypotter:Hermione Granger | spell #ff5a4a | Stupefy = spell #ff5a4a
-harrypotter:Ron Weasley | spell #ff5a4a | Wand combat hexes => Descendo = quake rain sky pose:aim @ https://harrypotter.fandom.com/wiki/List_of_spells
-harrypotter:Albus Dumbledore | spell #ffd25a | Master duellist spellwork => Firestorm = fire pose:call @ https://harrypotter.fandom.com/wiki/List_of_spells
-harrypotter:Albus Dumbledore|Dumbledore with Elder Wand | spell #ffd25a | Elder Wand Precision => Partis Temporus = fire pose:both @ https://harrypotter.fandom.com/wiki/List_of_spells | Massive kinetic repulsions => Piertotum Locomotor = quake @ https://harrypotter.fandom.com/wiki/List_of_spells
-harrypotter:Lord Voldemort | spell #5aff7a | Killing Curse duelling => Avada Kedavra = spell #5aff7a @ https://www.harrypotter.com/features/ranked-most-significant-wizarding-world-duels
-harrypotter:Lord Voldemort|Voldemort with Elder Wand | spell #5aff7a | Elder Wand Curse => Avada Kedavra = beam #5aff7a pose:aim @ https://www.harrypotter.com/features/ranked-most-significant-wizarding-world-duels | Massive destructive shockwaves => Cruciatus Curse = spell #ff5a4a rain @ https://harrypotter.fandom.com/wiki/Battle_of_Hogwarts
-harrypotter:Severus Snape | spell #dfe7ff | Sectumsempra = spell #dfe7ff | Wound-healing countercurse = beam #ffd25a pose:aim
-harrypotter:Severus Snape|Snape as Half-Blood Prince | spell #dfe7ff | Self-invented curses => Sectumsempra = spell #dfe7ff rain @ https://harrypotter.fandom.com/wiki/Battle_of_Hogwarts
-harrypotter:Minerva McGonagall | spell #ffd25a | Statue animation => Piertotum Locomotor = quake @ https://harrypotter.fandom.com/wiki/List_of_spells
-harrypotter:Minerva McGonagall|McGonagall (Animagus Cat) | beast
-harrypotter:Rubeus Hagrid | brute | Raw physical striking => Throwing Macnair = smash fin:slam @ https://harrypotter.fandom.com/wiki/Battle_of_Hogwarts
-harrypotter:Sirius Black | spell #ff5a4a | Duelling spells => Manacle conjuring = grip #b8c4d8 pose:aim @ https://harrypotter.fandom.com/wiki/Nonverbal_spell
-harrypotter:Sirius Black|Sirius (Animagus Dog) | beast
-harrypotter:Remus Lupin | spell #ff5a4a | Offensive and defensive duel spellcasting => Patronus Charm = beam #cfe8ff pose:aim @ https://harrypotter.fandom.com/wiki/Nonverbal_spell
-harrypotter:Remus Lupin|Werewolf Remus Lupin | beast | Feral biting = claw fin:pounce | Overwhelming physical tackle = smash fin:pounce
-harrypotter:James Potter | spell | Charm work => Levicorpus = grip #ffffff pose:aim @ https://harrypotter.fandom.com/wiki/List_of_spells
-harrypotter:Lily Potter | spell #dfffe0 | Advanced charms and defensive magic => Patronus Charm = beam #cfe8ff pose:aim @ https://harrypotter.fandom.com/wiki/Lily_J._Potter
-harrypotter:Neville Longbottom | spell #ff5a4a | Disarming Charm and Impediment Jinx… => Beheading Nagini = blade #ffe9a8 @ https://harrypotter.fandom.com/wiki/Battle_of_Hogwarts
-harrypotter:Luna Lovegood | spell #ff5a4a | Stunning spells = spell #ff5a4a
-harrypotter:Ginny Weasley | spell #ff5a4a | Bat-Bogey Hex = swarm #a08ad0 pose:aim
-harrypotter:Fred Weasley | spell #ff8a2a | Standard defensive and offensive jinxes => Bewitched Snowballs = orb #ffffff pose:aim rain @ https://harrypotter.fandom.com/wiki/List_of_spells
-harrypotter:George Weasley | spell #ff8a2a | Standard dueling hexes => Bewitched Snowballs = orb #ffffff pose:aim rain @ https://harrypotter.fandom.com/wiki/List_of_spells
-harrypotter:Molly Weasley | spell #ff5a4a | Advanced offensive charmwork => Curse to the chest = spell #ff5a4a @ https://harrypotter.fandom.com/wiki/Battle_of_Hogwarts
-harrypotter:Arthur Weasley | spell #ff5a4a | Standard wizarding duelling spells => Incendio = fire pose:aim @ https://harrypotter.fandom.com/wiki/List_of_spells
-harrypotter:Percy Weasley | spell | Standard wand combat => Sea urchin jinx = spell #8a6ad8 @ https://harrypotter.fandom.com/wiki/Battle_of_Hogwarts
-harrypotter:Bill Weasley | spell #ffd25a | Curse-breaking magic => Evanesco = spell #b8c4d8 @ https://harrypotter.fandom.com/wiki/List_of_spells
-harrypotter:Charlie Weasley | spell #ff5a4a | Standard wand combat = spell #ff5a4a
-harrypotter:Draco Malfoy | spell #5aff7a | Unforgivable Curses attempts => Everte Statum = spell #ffffff @ https://harrypotter.fandom.com/wiki/List_of_spells
-harrypotter:Lucius Malfoy | spell #5aff7a | Wand dueling => Imperius Curse = mind #d8ff7a pose:aim @ https://harrypotter.fandom.com/wiki/Lucius_Malfoy
-harrypotter:Narcissa Malfoy | spell | Standard wand magic = spell
-harrypotter:Bellatrix Lestrange | spell #ff5a4a | Cruciatus Curse = spell #ff5a4a
-harrypotter:Rodolphus Lestrange | spell #ff5a4a | Cruciatus Curse = spell #ff5a4a
-harrypotter:Barty Crouch Jr. | spell #5aff7a | Unforgivable Curses => Morsmordre = shadow #5aff7a pose:aim @ https://harrypotter.fandom.com/wiki/List_of_spells
-harrypotter:Peter Pettigrew | spell #5aff7a | Dark curse execution => Incarcerous = grip #c9a36a pose:aim @ https://harrypotter.fandom.com/wiki/Nonverbal_spell
-harrypotter:Peter Pettigrew|Scabbers (Animagus Rat) | beast
-harrypotter:Regulus Black | spell #5aff7a | Wand-based spellcasting = spell #5aff7a
-harrypotter:Dolores Umbridge | spell #ff8fb0 | Suppression curses => Incarcerous = grip #ff8fb0 pose:aim @ https://harrypotter.fandom.com/wiki/List_of_spells
-harrypotter:Kingsley Shacklebolt | spell #8ab8ff | Wand combat => Momentum-reversing spell = wind pose:aim @ https://harrypotter.fandom.com/wiki/Kingsley_Shacklebolt
-harrypotter:Alastor Moody | spell #ff5a4a | Auror combat curses => Incarcerous = grip #c9a36a pose:aim @ https://harrypotter.fandom.com/wiki/Alastor_Moody
-harrypotter:Nymphadora Tonks | spell #ff8fd8 | Stunning Spells = spell #ff5a4a | Shield Charms = orb #cfe8ff pose:palm
-harrypotter:Aberforth Dumbledore | spell #8ab8ff | Duelling spells => Goat Patronus = beam #cfe8ff pose:aim @ https://harrypotter.fandom.com/wiki/Battle_of_Hogwarts
-harrypotter:Gellert Grindelwald | spell #5aa8ff | Protego Diabolica = fire #5aa8ff pose:call
-harrypotter:Gellert Grindelwald|Grindelwald with Elder Wand | spell #5aa8ff | Elder Wand-amplified destructive… => Tempest Jinx = lightning pose:aim @ https://harrypotter.fandom.com/wiki/Gellert_Grindelwald
-harrypotter:Newt Scamander | spell #7ad8c0 | Summoning magical creatures = swarm pose:toss
-harrypotter:Tina Goldstein | spell #8ab8ff | Standard wand-based spellcasting => Summoning Charm = grip #8ab8ff pose:aim @ https://harrypotter.fandom.com/wiki/Tina_Goldstein | Restraint and defensive charms => Shield Charm = orb #cfe8ff pose:palm @ https://harrypotter.fandom.com/wiki/Tina_Goldstein
-harrypotter:Queenie Goldstein | spell #ffb0d0 | Non-verbal spellcasting => Legilimency = mind #ffb0d0 @ https://harrypotter.fandom.com/wiki/Queenie_Goldstein
-harrypotter:Jacob Kowalski | fists
-harrypotter:Credence Barebone | shadow #6a6a78 | Obscurus destructive energy wave = shadow #8a8a9a pose:both
-harrypotter:Credence Barebone|Obscurial Credence | shadow #6a6a78 | Obscurus Burst = shadow #8a8a9a pose:roar
-harrypotter:Leta Lestrange | spell #b08aff | Advanced wand casting => Circumrota = wind pose:aim @ https://harrypotter.fandom.com/wiki/List_of_spells
-harrypotter:Theseus Scamander | spell #8ab8ff | Auror combat spells => Shield Charm = orb #cfe8ff pose:palm @ https://harrypotter.fandom.com/wiki/Theseus_Scamander
-harrypotter:Yusuf Kama | spell #ff5a4a | Precision wand dueling => Disarming Charm = spell #ff5a4a @ https://harrypotter.fandom.com/wiki/Yusuf_Kama
-harrypotter:Seraphina Picquery | spell #ffd25a | Spellcasting = spell #ffd25a
-harrypotter:Nagini | beast
-harrypotter:Nagini|Nagini (Human Maledictus) | hand
-harrypotter:Dobby | grip #8ad0ff | Wandless telekinetic blasts = grip #8ad0ff | defensive shockwaves = wind pose:palm
-harrypotter:Kreacher | blade | House-elf innate magic => Stabbing at ankles and shins = blade fin:sweep @ https://harrypotter.fandom.com/wiki/Battle_of_Hogwarts
-harrypotter:Winky | grip #ffb0d0 | Innate house-elf magic = grip #ffb0d0
-harrypotter:Griphook | blade
-harrypotter:Filius Flitwick | spell #ffd25a | Advanced charms => Protego Horribilis = orb #cfe8ff pose:both @ https://harrypotter.fandom.com/wiki/List_of_spells
-harrypotter:Pomona Sprout | vines | Deploying Mandrakes = sonic #c9a36a pose:toss
-harrypotter:Horace Slughorn | spell #7ad86a | Duelling spells => Freezing Charm = ice pose:aim @ https://harrypotter.fandom.com/wiki/List_of_spells
-harrypotter:Sybill Trelawney | spell #b08aff | Non-verbal spells => Crystal balls = orb #dfe7ff pose:toss rain @ https://harrypotter.fandom.com/wiki/Sybill_Trelawney
-harrypotter:Gilderoy Lockhart | spell #ffd25a | Memory Charm = mind #5aff7a pose:aim
-harrypotter:Quirinus Quirrell | spell #b06ad8 | Jinxes and curses => Incarcerous = grip #c9a36a pose:palm @ https://harrypotter.fandom.com/wiki/Nonverbal_spell
-harrypotter:Argus Filch | fists
-harrypotter:Madam Poppy Pomfrey | spell #dfffe0 | Spellcasting = spell #dfffe0
-harrypotter:Madam Hooch | spell #ffe04a | Standard wand magic = spell #ffe04a
-harrypotter:Ollivander | spell #b8c4d8 | Spellcasting => Avis = swarm #ffe9a8 pose:aim @ https://harrypotter.fandom.com/wiki/Garrick_Ollivander
-harrypotter:Rita Skeeter | spell #5aff7a | Standard wand charms => Fire-Making Spell = fire pose:aim @ https://harrypotter.fandom.com/wiki/Nonverbal_spell
-harrypotter:Rita Skeeter|Rita Skeeter (Beetle Animagus) | beast
-harrypotter:Cornelius Fudge | spell #7ad86a | Spellcasting = spell #7ad86a
-harrypotter:Rufus Scrimgeour | spell #ff5a4a | Advanced Auror combat spellcasting = spell #ff5a4a
-harrypotter:Pius Thicknesse | spell #5aff7a | Dark magic enforcement = spell #5aff7a
-harrypotter:Amelia Bones | spell #8ab8ff | Advanced defensive and offensive law… = spell #8ab8ff
-harrypotter:Cho Chang | spell #ff5a4a | Stunning spells = spell #ff5a4a
-harrypotter:Cedric Diggory | spell #ffd25a | Transfiguration charms => Rock to dog spell = quake pose:aim @ https://harrypotter.fandom.com/wiki/Triwizard_Tournament
-harrypotter:Fleur Delacour | spell #8ad0ff | Offensive jinxes => Bewitched sleep = mind #8ad0ff pose:aim @ https://harrypotter.fandom.com/wiki/Triwizard_Tournament
-harrypotter:Viktor Krum | spell #ff5a4a | Wand dueling spells => Conjunctivitis Curse = spell #ffd25a @ https://harrypotter.fandom.com/wiki/Triwizard_Tournament
-harrypotter:Karkaroff | spell #5aff7a | Dark arts incantations = spell #5aff7a
-harrypotter:Madame Maxime | spell #b08aff | Advanced spellcasting = spell #b08aff
-harrypotter:Oliver Wood | spell #ff5a4a | Spellcasting = spell #ff5a4a
-harrypotter:Seamus Finnigan | spell #ff8a2a | Pyrotechnics and explosive charms => Blowing up the Wooden Bridge = fire pose:aim rain @ https://harrypotter.fandom.com/wiki/Seamus_Finnigan
-harrypotter:Dean Thomas | spell #ff5a4a | Standard dueling hexes => Stunning Spell = spell #ff5a4a @ https://harrypotter.fandom.com/wiki/Battle_of_Hogwarts
-harrypotter:Lavender Brown | spell #ff8fd8 | Standard wand charms and hexes = spell #ff8fd8
-harrypotter:Parvati Patil | spell #ff8fd8 | Wand-based offensive charms and jinxes => Petrificus Totalus = spell #dfe7ff @ https://harry-potter-compendium.fandom.com/wiki/Dueling
-harrypotter:Padma Patil | spell #8ab8ff | Disarming Charms = spell #ff5a4a
-harrypotter:Lee Jordan | spell #ff5a4a | Standard wand dueling charms => Slamming Yaxley down = grip #ff5a4a pose:aim @ https://harrypotter.fandom.com/wiki/Battle_of_Hogwarts
-harrypotter:Pansy Parkinson | spell #5aff7a | Standard wand hexes = spell #5aff7a
-harrypotter:Vincent Crabbe | spell #ff5a4a | Fiendfyre curse = fire pose:aim rain
-harrypotter:Gregory Goyle | spell #ff5a4a | Uncontrolled Fiendfyre curse = fire pose:aim
-harrypotter:Salazar Slytherin | spell #5aff7a | Parseltongue = sonic #5aff7a pose:roar
-harrypotter:Godric Gryffindor | spell #ff5a4a | Advanced medieval spellcasting = spell #ff5a4a
-harrypotter:Rowena Ravenclaw | spell #5aa8ff | Spellcasting = spell #5aa8ff
-harrypotter:Helga Hufflepuff | spell #ffd25a | Spellcasting = spell #ffd25a
-harrypotter:The Grey Lady (Helena Ravenclaw) | wind
-harrypotter:Nearly Headless Nick | hand
-harrypotter:Bloody Baron | blade
-harrypotter:Moaning Myrtle | water
-harrypotter:Peeves | anvil
-harrypotter:Basilisk | beast | Instant death gaze = beam #ffe04a pose:gaze
-harrypotter:Aragog | beast | Mandible bite = claw fin:pounce
-harrypotter:Buckbeak | swoop
-harrypotter:Fawkes | swoop | Fire-flash dive attacks = blitz #ff8a2a | Phoenix tears = water
-harrypotter:Norbert (Norberta) | beast | Fire breath = flame pose:roar
-harrypotter:Hungarian Horntail | beast | Flamethrower breath = flame pose:roar
-harrypotter:Thestral | swoop
-harrypotter:Dementor | drain #b8c4d8 | Aura of despair = drain #b8c4d8
-harrypotter:Hedwig | swoop
-harrypotter:Crookshanks | beast
-harrypotter:Niffler | beast
-harrypotter:Bowtruckle (Pickett) | beast
-harrypotter:Thunderbird (Frank) | swoop | Storm and lightning generation with wings = lightning rain sky
-harrypotter:Zouwu | beast | Crushing physical blows = smash fin:pounce
-harrypotter:Obscurus | shadow #6a6a78 | Destructive energy shockwaves = shadow #8a8a9a pose:roar | high-speed kinetic ramming = smash #8a8a9a
-harrypotter:Fluffy | beast
 // Barrages, in the pools still to be reviewed one by one (2026-12-27)
 nba:Stephen Curry | ball rain
 nba:Klay Thompson | ball rain
@@ -1408,6 +1289,8 @@ anime:Jiren|Full Power | fists | Full Power Energy Wave = wave #ff5a5a | Power I
 anime:Gohan|Ultimate Gohan | hand | Ultimate Kamehameha = wave | Masenko barrage = wave #ffe45c rain
 anime:Majin Buu|Super Buu | brute | Human Extinction Attack = beam #ff8fd8 rain sky | Absorption = grip #ff8fd8
 anime:Tobi (Obito Uchiha)|Ten-Tails Jinchūriki Obito | blade | Truth-Seeking Balls = orb #5a5a6e rain | Six Paths staff = blade
+harrypotter:Filius Flitwick | spell | Advanced charms = spell rain
+harrypotter:Thunderbird (Frank) | beast | Storm and lightning generation with wings = lightning rain sky
 actionmovies:Paris | arrow rain
 actionmovies:Robin of Locksley | arrow rain
 actionmovies:RoboCop | gun | Auto-9 burst = gun rain | Data spike = blade
@@ -1427,6 +1310,25 @@ anime:Frieza | beam #ff5ad0 | Death Ball = orb #ff9a3c | Death Beam = beam #ff5a
 anime:Frieza|Golden Frieza | beam #ffd25a | Golden Death Beam = beam #ffd25a pose:aim | Death Ball = orb #ffd25a
 anime:Frieza|Black Frieza | beam #ff5ad0 | Death Beam = beam #ff5ad0 pose:aim
 anime:Beerus | hand | Hakai = grip #b06cff | Sphere of Destruction = orb #ff9a3c
+harrypotter:Lucius Malfoy | spell
+harrypotter:Alastor Moody | spell
+harrypotter:Dobby | spell pose:toss
+harrypotter:Kreacher | spell pose:toss
+harrypotter:Argus Filch | fists
+harrypotter:Jacob Kowalski | fists
+harrypotter:Minerva McGonagall|McGonagall (Animagus Cat) | beast
+harrypotter:Sirius Black|Sirius (Animagus Dog) | beast
+harrypotter:Peter Pettigrew|Scabbers (Animagus Rat) | beast
+harrypotter:Rita Skeeter|Rita Skeeter (Beetle Animagus) | beast
+harrypotter:Remus Lupin|Werewolf Remus Lupin | beast
+harrypotter:The Grey Lady (Helena Ravenclaw) | hand
+harrypotter:Bloody Baron | blade
+harrypotter:Moaning Myrtle | hand
+harrypotter:Peeves | anvil
+harrypotter:Credence Barebone | shadow
+harrypotter:Credence Barebone|Obscurial Credence | shadow
+harrypotter:Obscurus | shadow
+harrypotter:Dementor | drain #9fb4d0
 rangers:Red Ranger|Charlie · S.P.D. A-Squad · Red Ranger | gun | SPD Enforcer = gun
 rangers:Red Ranger|Sky Tate · S.P.D. Red · Red Ranger | hand | Force field = orb #ff6a6a pose:palm
 rangers:Red Ranger|Nick Russell (Bowen) · Mystic Force · Red Mystic Ranger | blade | Magi Staff - Sword Mode = blade #ff8a2a

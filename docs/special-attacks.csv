@@ -664,7 +664,7 @@ muppets:Bernice,Bernice,,Muppets,To do,,,,,beast,,,
 muppets:Forgetful Jones,Forgetful Jones,,Muppets,To do,,,,,beast,,,
 muppets:Ji-Young,Ji-Young,,Muppets,To do,,,,,beast,,,
 muppets:Lefty the Salesman,Lefty the Salesman,,Muppets,To do,,,,,beast,,,
-muppets:The Amazing Mumford,The Amazing Mumford,,Muppets,To do,Wand casting,spell,,,spell,Needs research,,
+muppets:The Amazing Mumford,The Amazing Mumford,,Muppets,To do,Wand casting,spell,,,spell,OK,,
 muppets:Grundgetta,Grundgetta,,Muppets,To do,,,,,beast,,,
 muppets:Bruno the Trashman,Bruno the Trashman,,Muppets,To do,,,,,beast,,,
 muppets:Gobo Fraggle,Gobo Fraggle,,Muppets,To do,,,,,hand,,,
@@ -1093,7 +1093,7 @@ starwars:Anakin Skywalker,Anakin Skywalker,,Star Wars,Done,Djem So,saber,,,saber
 starwars:Mace Windu,Mace Windu,,Star Wars,Done,Vaapad,saber,,,saber,OK,,
 starwars:Qui-Gon Jinn,Qui-Gon Jinn,,Star Wars,Done,Ataru,saber,,,saber,Replaced,Ataru lightsaber form,https://screenrant.com/star-wars-every-lightsaber-form-explained/
 starwars:Ahsoka Tano,Ahsoka Tano,,Star Wars,Done,Jar'Kai,saber,,,saber,Replaced,Dual lightsabers,https://starwars.fandom.com/wiki/Jar%27Kai/Legends
-starwars:Ahsoka Tano|Ahsoka the White,Ahsoka Tano,Ahsoka the White,Star Wars,Needs research,Jar'Kai,saber,Advanced Force barrier,orb,saber,Needs research,Twin white lightsaber combat,https://starwars.fandom.com/wiki/Jar%27Kai/Legends
+starwars:Ahsoka Tano|Ahsoka the White,Ahsoka Tano,Ahsoka the White,Star Wars,Done,Jar'Kai,saber,Advanced Force barrier,orb,saber,Replaced,Twin white lightsaber combat,https://starwars.fandom.com/wiki/Jar%27Kai/Legends
 starwars:Plo Koon,Plo Koon,,Star Wars,Done,Electric Judgment,lightning,,,saber,Replaced,Lightsaber combat,https://starwars.archivum.wiki/article/Electric_Judgment
 starwars:Kit Fisto,Kit Fisto,,Star Wars,Done,Force push,sonic,,,saber,OK,,
 starwars:Aayla Secura,Aayla Secura,,Star Wars,Done,Ataru,saber,,,saber,Replaced,Lightsaber combat,https://screenrant.com/star-wars-every-lightsaber-form-explained/
@@ -1201,7 +1201,7 @@ starwars:Exar Kun,Exar Kun,,Star Wars,Done,Force Blast,orb,,,saber,Replaced,Sith
 starwars:Starkiller,Starkiller,,Star Wars,Done,Telekinesis,grip,,,saber,OK,,
 dc:Superman,Superman,,DC,Done,Kryptonian Smash,smash,Heat vision,eyebeam,hand,Replaced,Kryptonian power,https://www.gamerfuzion.com/injustice-gods-among-us-character-super-moves-guide/
 dc:Superman|Superman Prime One Million,Superman,Superman Prime One Million,DC,Done,Solar Apex,fire,,,hand,OK,,
-dc:Superman|Kingdom Come Superman,Superman,Kingdom Come Superman,DC,Needs research,Precision heat vision,eyebeam,Supersonic charges,blitz,hand,Needs research,,
+dc:Superman|Kingdom Come Superman,Superman,Kingdom Come Superman,DC,Done,Precision heat vision,eyebeam,Supersonic charges,blitz,hand,OK,,
 dc:Superman|Superman Blue,Superman,Superman Blue,DC,Done,Electric Superman,lightning,,,lightning,OK,,
 dc:Superman|Superman Red,Superman,Superman Red,DC,Done,Red Energy Surge,beam,,,beam,OK,,
 dc:Superman|Superman Doomed,Superman,Superman Doomed,DC,Done,Doomsday-virus energy breath,flame,,,brute,OK,,
@@ -1470,124 +1470,124 @@ lotr:Ossë,Ossë,,Middle-earth,Done,Storms of Ossë,water,,,water,Replaced,Summo
 lotr:Uinen,Uinen,,Middle-earth,Done,Wrath of Uinen,water,,,water,Replaced,Water manipulation,https://tolkiengateway.net/wiki/Uinen
 lotr:Arien,Arien,,Middle-earth,Done,Naked flame,fire,,,fire,Replaced,Maia spirit of fire who steers the vessel…,https://www.tolkiengateway.net/wiki/Arien
 lotr:Tilion,Tilion,,Middle-earth,Done,Celestial illumination,beam,,,beam,OK,,
-harrypotter:Harry Potter,Harry Potter,,Harry Potter,Done,Expelliarmus,spell,,,spell,OK,,
-harrypotter:Harry Potter|Harry Potter with Elder Wand,Harry Potter,Harry Potter with Elder Wand,Harry Potter,Done,Shield Charm,orb,,,spell,Replaced,Advanced shielding and repair charms,https://harrypotter.fandom.com/wiki/Battle_of_Hogwarts
-harrypotter:Hermione Granger,Hermione Granger,,Harry Potter,Done,Stupefy,spell,,,spell,OK,,
-harrypotter:Ron Weasley,Ron Weasley,,Harry Potter,Done,Descendo,quake,,,spell,Replaced,Wand combat hexes,https://harrypotter.fandom.com/wiki/List_of_spells
-harrypotter:Albus Dumbledore,Albus Dumbledore,,Harry Potter,Done,Firestorm,fire,,,spell,Replaced,Master duellist spellwork,https://harrypotter.fandom.com/wiki/List_of_spells
-harrypotter:Albus Dumbledore|Dumbledore with Elder Wand,Albus Dumbledore,Dumbledore with Elder Wand,Harry Potter,Done,Partis Temporus,fire,Piertotum Locomotor,quake,spell,Replaced,Elder Wand Precision; Massive kinetic repulsions,https://harrypotter.fandom.com/wiki/List_of_spells https://harrypotter.fandom.com/wiki/List_of_spells
-harrypotter:Lord Voldemort,Lord Voldemort,,Harry Potter,Done,Avada Kedavra,spell,,,spell,Replaced,Killing Curse duelling,https://www.harrypotter.com/features/ranked-most-significant-wizarding-world-duels
-harrypotter:Lord Voldemort|Voldemort with Elder Wand,Lord Voldemort,Voldemort with Elder Wand,Harry Potter,Done,Avada Kedavra,beam,Cruciatus Curse,spell,spell,Replaced,Elder Wand Curse; Massive destructive shockwaves,https://www.harrypotter.com/features/ranked-most-significant-wizarding-world-duels https://harrypotter.fandom.com/wiki/Battle_of_Hogwarts
-harrypotter:Severus Snape,Severus Snape,,Harry Potter,Done,Sectumsempra,spell,Wound-healing countercurse,beam,spell,OK,,
-harrypotter:Severus Snape|Snape as Half-Blood Prince,Severus Snape,Snape as Half-Blood Prince,Harry Potter,Done,Sectumsempra,spell,,,spell,Replaced,Self-invented curses,https://harrypotter.fandom.com/wiki/Battle_of_Hogwarts
-harrypotter:Minerva McGonagall,Minerva McGonagall,,Harry Potter,Done,Piertotum Locomotor,quake,,,spell,Replaced,Statue animation,https://harrypotter.fandom.com/wiki/List_of_spells
+harrypotter:Harry Potter,Harry Potter,,Harry Potter,To do,Expelliarmus,spell,,,spell,OK,,
+harrypotter:Harry Potter|Harry Potter with Elder Wand,Harry Potter,Harry Potter with Elder Wand,Harry Potter,To do,Advanced shielding and repair charms,spell,,,spell,OK,,
+harrypotter:Hermione Granger,Hermione Granger,,Harry Potter,To do,Stupefy,spell,,,spell,OK,,
+harrypotter:Ron Weasley,Ron Weasley,,Harry Potter,To do,Wand combat hexes,spell,,,spell,OK,,
+harrypotter:Albus Dumbledore,Albus Dumbledore,,Harry Potter,To do,Master duellist spellwork,spell,,,spell,OK,,
+harrypotter:Albus Dumbledore|Dumbledore with Elder Wand,Albus Dumbledore,Dumbledore with Elder Wand,Harry Potter,To do,Elder Wand Precision,spell,Massive kinetic repulsions,spell,spell,OK,,
+harrypotter:Lord Voldemort,Lord Voldemort,,Harry Potter,To do,Killing Curse duelling,spell,,,spell,OK,,
+harrypotter:Lord Voldemort|Voldemort with Elder Wand,Lord Voldemort,Voldemort with Elder Wand,Harry Potter,To do,Elder Wand Curse,spell,Massive destructive shockwaves,spell,spell,OK,,
+harrypotter:Severus Snape,Severus Snape,,Harry Potter,To do,Sectumsempra,spell,Wound-healing countercurse,spell,spell,OK,,
+harrypotter:Severus Snape|Snape as Half-Blood Prince,Severus Snape,Snape as Half-Blood Prince,Harry Potter,To do,Self-invented curses,spell,,,spell,OK,,
+harrypotter:Minerva McGonagall,Minerva McGonagall,,Harry Potter,To do,Statue animation,spell,,,spell,OK,,
 harrypotter:Minerva McGonagall|McGonagall (Animagus Cat),Minerva McGonagall,McGonagall (Animagus Cat),Harry Potter,Done,,,,,beast,,,
-harrypotter:Rubeus Hagrid,Rubeus Hagrid,,Harry Potter,Done,Throwing Macnair,smash,,,brute,Replaced,Raw physical striking,https://harrypotter.fandom.com/wiki/Battle_of_Hogwarts
-harrypotter:Sirius Black,Sirius Black,,Harry Potter,Done,Manacle conjuring,grip,,,spell,Replaced,Duelling spells,https://harrypotter.fandom.com/wiki/Nonverbal_spell
+harrypotter:Rubeus Hagrid,Rubeus Hagrid,,Harry Potter,To do,Raw physical striking,smash,,,hand,Needs research,,
+harrypotter:Sirius Black,Sirius Black,,Harry Potter,To do,Duelling spells,spell,,,spell,Needs research,,
 harrypotter:Sirius Black|Sirius (Animagus Dog),Sirius Black,Sirius (Animagus Dog),Harry Potter,Done,,,,,beast,,,
-harrypotter:Remus Lupin,Remus Lupin,,Harry Potter,Done,Patronus Charm,beam,,,spell,Replaced,Offensive and defensive duel spellcasting,https://harrypotter.fandom.com/wiki/Nonverbal_spell
-harrypotter:Remus Lupin|Werewolf Remus Lupin,Remus Lupin,Werewolf Remus Lupin,Harry Potter,Needs research,Feral biting,claw,Overwhelming physical tackle,smash,beast,Needs research,,
-harrypotter:James Potter,James Potter,,Harry Potter,Done,Levicorpus,grip,,,spell,Replaced,Charm work,https://harrypotter.fandom.com/wiki/List_of_spells
-harrypotter:Lily Potter,Lily Potter,,Harry Potter,Done,Patronus Charm,beam,,,spell,Replaced,Advanced charms and defensive magic,https://harrypotter.fandom.com/wiki/Lily_J._Potter
-harrypotter:Neville Longbottom,Neville Longbottom,,Harry Potter,Done,Beheading Nagini,blade,,,spell,Replaced,Disarming Charm and Impediment Jinx…,https://harrypotter.fandom.com/wiki/Battle_of_Hogwarts
-harrypotter:Luna Lovegood,Luna Lovegood,,Harry Potter,Done,Stunning spells,spell,,,spell,OK,,
-harrypotter:Ginny Weasley,Ginny Weasley,,Harry Potter,Done,Bat-Bogey Hex,swarm,,,spell,OK,,
-harrypotter:Fred Weasley,Fred Weasley,,Harry Potter,Done,Bewitched Snowballs,orb,,,spell,Replaced,Standard defensive and offensive jinxes,https://harrypotter.fandom.com/wiki/List_of_spells
-harrypotter:George Weasley,George Weasley,,Harry Potter,Done,Bewitched Snowballs,orb,,,spell,Replaced,Standard dueling hexes,https://harrypotter.fandom.com/wiki/List_of_spells
-harrypotter:Molly Weasley,Molly Weasley,,Harry Potter,Done,Curse to the chest,spell,,,spell,Replaced,Advanced offensive charmwork,https://harrypotter.fandom.com/wiki/Battle_of_Hogwarts
-harrypotter:Arthur Weasley,Arthur Weasley,,Harry Potter,Done,Incendio,fire,,,spell,Replaced,Standard wizarding duelling spells,https://harrypotter.fandom.com/wiki/List_of_spells
-harrypotter:Percy Weasley,Percy Weasley,,Harry Potter,Done,Sea urchin jinx,spell,,,spell,Replaced,Standard wand combat,https://harrypotter.fandom.com/wiki/Battle_of_Hogwarts
-harrypotter:Bill Weasley,Bill Weasley,,Harry Potter,Done,Evanesco,spell,,,spell,Replaced,Curse-breaking magic,https://harrypotter.fandom.com/wiki/List_of_spells
-harrypotter:Charlie Weasley,Charlie Weasley,,Harry Potter,Needs research,Standard wand combat,spell,,,spell,Needs research,,
-harrypotter:Draco Malfoy,Draco Malfoy,,Harry Potter,Done,Everte Statum,spell,,,spell,Replaced,Unforgivable Curses attempts,https://harrypotter.fandom.com/wiki/List_of_spells
-harrypotter:Lucius Malfoy,Lucius Malfoy,,Harry Potter,Done,Imperius Curse,mind,,,spell,Replaced,Wand dueling,https://harrypotter.fandom.com/wiki/Lucius_Malfoy
-harrypotter:Narcissa Malfoy,Narcissa Malfoy,,Harry Potter,Needs research,Standard wand magic,spell,,,spell,Needs research,,
-harrypotter:Bellatrix Lestrange,Bellatrix Lestrange,,Harry Potter,Done,Cruciatus Curse,spell,,,spell,OK,,
-harrypotter:Rodolphus Lestrange,Rodolphus Lestrange,,Harry Potter,Done,Cruciatus Curse,spell,,,spell,OK,,
-harrypotter:Barty Crouch Jr.,Barty Crouch Jr.,,Harry Potter,Done,Morsmordre,shadow,,,spell,Replaced,Unforgivable Curses,https://harrypotter.fandom.com/wiki/List_of_spells
-harrypotter:Peter Pettigrew,Peter Pettigrew,,Harry Potter,Done,Incarcerous,grip,,,spell,Replaced,Dark curse execution,https://harrypotter.fandom.com/wiki/Nonverbal_spell
+harrypotter:Remus Lupin,Remus Lupin,,Harry Potter,To do,Offensive and defensive duel spellcasting,spell,,,spell,OK,,
+harrypotter:Remus Lupin|Werewolf Remus Lupin,Remus Lupin,Werewolf Remus Lupin,Harry Potter,To do,Feral biting,claw,Overwhelming physical tackle,smash,beast,Needs research,,
+harrypotter:James Potter,James Potter,,Harry Potter,To do,Charm work,spell,,,spell,OK,,
+harrypotter:Lily Potter,Lily Potter,,Harry Potter,To do,Advanced charms and defensive magic,spell,,,spell,OK,,
+harrypotter:Neville Longbottom,Neville Longbottom,,Harry Potter,To do,Disarming Charm and Impediment Jinx…,spell,,,blade,OK,,
+harrypotter:Luna Lovegood,Luna Lovegood,,Harry Potter,To do,Stunning spells,spell,,,spell,OK,,
+harrypotter:Ginny Weasley,Ginny Weasley,,Harry Potter,To do,Bat-Bogey Hex,swarm,,,spell,OK,,
+harrypotter:Fred Weasley,Fred Weasley,,Harry Potter,To do,Standard defensive and offensive jinxes,spell,,,spell,OK,,
+harrypotter:George Weasley,George Weasley,,Harry Potter,To do,Standard dueling hexes,spell,,,spell,OK,,
+harrypotter:Molly Weasley,Molly Weasley,,Harry Potter,To do,Advanced offensive charmwork,spell,,,spell,OK,,
+harrypotter:Arthur Weasley,Arthur Weasley,,Harry Potter,To do,Standard wizarding duelling spells,spell,,,spell,Needs research,,
+harrypotter:Percy Weasley,Percy Weasley,,Harry Potter,To do,Standard wand combat,spell,,,spell,OK,,
+harrypotter:Bill Weasley,Bill Weasley,,Harry Potter,To do,Curse-breaking magic,spell,,,spell,OK,,
+harrypotter:Charlie Weasley,Charlie Weasley,,Harry Potter,To do,Standard wand combat,spell,,,spell,OK,,
+harrypotter:Draco Malfoy,Draco Malfoy,,Harry Potter,To do,Unforgivable Curses attempts,spell,,,spell,OK,,
+harrypotter:Lucius Malfoy,Lucius Malfoy,,Harry Potter,To do,Wand dueling,spell,,,spell,OK,,
+harrypotter:Narcissa Malfoy,Narcissa Malfoy,,Harry Potter,To do,Standard wand magic,spell,,,spell,OK,,
+harrypotter:Bellatrix Lestrange,Bellatrix Lestrange,,Harry Potter,To do,Cruciatus Curse,spell,,,spell,OK,,
+harrypotter:Rodolphus Lestrange,Rodolphus Lestrange,,Harry Potter,To do,Cruciatus Curse,spell,,,spell,OK,,
+harrypotter:Barty Crouch Jr.,Barty Crouch Jr.,,Harry Potter,To do,Unforgivable Curses,spell,,,spell,OK,,
+harrypotter:Peter Pettigrew,Peter Pettigrew,,Harry Potter,To do,Dark curse execution,shadow,,,spell,OK,,
 harrypotter:Peter Pettigrew|Scabbers (Animagus Rat),Peter Pettigrew,Scabbers (Animagus Rat),Harry Potter,Done,,,,,beast,,,
-harrypotter:Regulus Black,Regulus Black,,Harry Potter,Needs research,Wand-based spellcasting,spell,,,spell,Needs research,,
-harrypotter:Dolores Umbridge,Dolores Umbridge,,Harry Potter,Done,Incarcerous,grip,,,spell,Replaced,Suppression curses,https://harrypotter.fandom.com/wiki/List_of_spells
-harrypotter:Kingsley Shacklebolt,Kingsley Shacklebolt,,Harry Potter,Done,Momentum-reversing spell,wind,,,spell,Replaced,Wand combat,https://harrypotter.fandom.com/wiki/Kingsley_Shacklebolt
-harrypotter:Alastor Moody,Alastor Moody,,Harry Potter,Done,Incarcerous,grip,,,spell,Replaced,Auror combat curses,https://harrypotter.fandom.com/wiki/Alastor_Moody
-harrypotter:Nymphadora Tonks,Nymphadora Tonks,,Harry Potter,Done,Stunning Spells,spell,Shield Charms,orb,spell,OK,,
-harrypotter:Aberforth Dumbledore,Aberforth Dumbledore,,Harry Potter,Done,Goat Patronus,beam,,,spell,Replaced,Duelling spells,https://harrypotter.fandom.com/wiki/Battle_of_Hogwarts
-harrypotter:Gellert Grindelwald,Gellert Grindelwald,,Harry Potter,Done,Protego Diabolica,fire,,,spell,OK,,
-harrypotter:Gellert Grindelwald|Grindelwald with Elder Wand,Gellert Grindelwald,Grindelwald with Elder Wand,Harry Potter,Done,Tempest Jinx,lightning,,,spell,Replaced,Elder Wand-amplified destructive…,https://harrypotter.fandom.com/wiki/Gellert_Grindelwald
-harrypotter:Newt Scamander,Newt Scamander,,Harry Potter,Done,Summoning magical creatures,swarm,,,spell,OK,,
-harrypotter:Tina Goldstein,Tina Goldstein,,Harry Potter,Done,Summoning Charm,grip,Shield Charm,orb,spell,Replaced,Standard wand-based spellcasting; Restraint and defensive charms,https://harrypotter.fandom.com/wiki/Tina_Goldstein https://harrypotter.fandom.com/wiki/Tina_Goldstein
-harrypotter:Queenie Goldstein,Queenie Goldstein,,Harry Potter,Done,Legilimency,mind,,,spell,Replaced,Non-verbal spellcasting,https://harrypotter.fandom.com/wiki/Queenie_Goldstein
+harrypotter:Regulus Black,Regulus Black,,Harry Potter,To do,Wand-based spellcasting,spell,,,spell,OK,,
+harrypotter:Dolores Umbridge,Dolores Umbridge,,Harry Potter,To do,Suppression curses,spell,,,spell,OK,,
+harrypotter:Kingsley Shacklebolt,Kingsley Shacklebolt,,Harry Potter,To do,Wand combat,spell,,,spell,OK,,
+harrypotter:Alastor Moody,Alastor Moody,,Harry Potter,To do,Auror combat curses,spell,,,spell,OK,,
+harrypotter:Nymphadora Tonks,Nymphadora Tonks,,Harry Potter,To do,Stunning Spells,spell,Shield Charms,spell,spell,OK,,
+harrypotter:Aberforth Dumbledore,Aberforth Dumbledore,,Harry Potter,To do,Duelling spells,spell,,,spell,Needs research,,
+harrypotter:Gellert Grindelwald,Gellert Grindelwald,,Harry Potter,To do,Protego Diabolica,spell,,,spell,OK,,
+harrypotter:Gellert Grindelwald|Grindelwald with Elder Wand,Gellert Grindelwald,Grindelwald with Elder Wand,Harry Potter,To do,Elder Wand-amplified destructive…,spell,,,spell,OK,,
+harrypotter:Newt Scamander,Newt Scamander,,Harry Potter,To do,Summoning magical creatures,swarm,,,spell,OK,,
+harrypotter:Tina Goldstein,Tina Goldstein,,Harry Potter,To do,Standard wand-based spellcasting,spell,Restraint and defensive charms,spell,spell,OK,,
+harrypotter:Queenie Goldstein,Queenie Goldstein,,Harry Potter,To do,Non-verbal spellcasting,spell,,,spell,OK,,
 harrypotter:Jacob Kowalski,Jacob Kowalski,,Harry Potter,Done,,,,,fists,,,
-harrypotter:Credence Barebone,Credence Barebone,,Harry Potter,Done,Obscurus destructive energy wave,shadow,,,shadow,OK,,
-harrypotter:Credence Barebone|Obscurial Credence,Credence Barebone,Obscurial Credence,Harry Potter,Done,Obscurus Burst,shadow,,,shadow,OK,,
-harrypotter:Leta Lestrange,Leta Lestrange,,Harry Potter,Done,Circumrota,wind,,,spell,Replaced,Advanced wand casting,https://harrypotter.fandom.com/wiki/List_of_spells
-harrypotter:Theseus Scamander,Theseus Scamander,,Harry Potter,Done,Shield Charm,orb,,,spell,Replaced,Auror combat spells,https://harrypotter.fandom.com/wiki/Theseus_Scamander
-harrypotter:Yusuf Kama,Yusuf Kama,,Harry Potter,Done,Disarming Charm,spell,,,spell,Replaced,Precision wand dueling,https://harrypotter.fandom.com/wiki/Yusuf_Kama
-harrypotter:Seraphina Picquery,Seraphina Picquery,,Harry Potter,Needs research,Spellcasting,spell,,,spell,Needs research,,
-harrypotter:Nagini,Nagini,,Harry Potter,Done,,,,,beast,,,
-harrypotter:Nagini|Nagini (Human Maledictus),Nagini,Nagini (Human Maledictus),Harry Potter,Done,,,,,hand,,,
-harrypotter:Dobby,Dobby,,Harry Potter,Done,Wandless telekinetic blasts,grip,defensive shockwaves,wind,grip,OK,,
-harrypotter:Kreacher,Kreacher,,Harry Potter,Done,Stabbing at ankles and shins,blade,,,blade,Replaced,House-elf innate magic,https://harrypotter.fandom.com/wiki/Battle_of_Hogwarts
-harrypotter:Winky,Winky,,Harry Potter,Done,Innate house-elf magic,grip,,,grip,OK,,
-harrypotter:Griphook,Griphook,,Harry Potter,Done,,,,,blade,,,
-harrypotter:Filius Flitwick,Filius Flitwick,,Harry Potter,Done,Protego Horribilis,orb,,,spell,Replaced,Advanced charms,https://harrypotter.fandom.com/wiki/List_of_spells
-harrypotter:Pomona Sprout,Pomona Sprout,,Harry Potter,Done,Deploying Mandrakes,sonic,,,vines,OK,,
-harrypotter:Horace Slughorn,Horace Slughorn,,Harry Potter,Done,Freezing Charm,ice,,,spell,Replaced,Duelling spells,https://harrypotter.fandom.com/wiki/List_of_spells
-harrypotter:Sybill Trelawney,Sybill Trelawney,,Harry Potter,Done,Crystal balls,orb,,,spell,Replaced,Non-verbal spells,https://harrypotter.fandom.com/wiki/Sybill_Trelawney
-harrypotter:Gilderoy Lockhart,Gilderoy Lockhart,,Harry Potter,Done,Memory Charm,mind,,,spell,OK,,
-harrypotter:Quirinus Quirrell,Quirinus Quirrell,,Harry Potter,Done,Incarcerous,grip,,,spell,Replaced,Jinxes and curses,https://harrypotter.fandom.com/wiki/Nonverbal_spell
+harrypotter:Credence Barebone,Credence Barebone,,Harry Potter,To do,Obscurus destructive energy wave,beam,,,shadow,OK,,
+harrypotter:Credence Barebone|Obscurial Credence,Credence Barebone,Obscurial Credence,Harry Potter,To do,Obscurus Burst,spell,,,shadow,OK,,
+harrypotter:Leta Lestrange,Leta Lestrange,,Harry Potter,To do,Advanced wand casting,spell,,,spell,OK,,
+harrypotter:Theseus Scamander,Theseus Scamander,,Harry Potter,To do,Auror combat spells,spell,,,spell,OK,,
+harrypotter:Yusuf Kama,Yusuf Kama,,Harry Potter,To do,Precision wand dueling,spell,,,spell,OK,,
+harrypotter:Seraphina Picquery,Seraphina Picquery,,Harry Potter,To do,Spellcasting,spell,,,spell,Needs research,,
+harrypotter:Nagini,Nagini,,Harry Potter,To do,,,,,beast,,,
+harrypotter:Nagini|Nagini (Human Maledictus),Nagini,Nagini (Human Maledictus),Harry Potter,To do,,,,,beast,,,
+harrypotter:Dobby,Dobby,,Harry Potter,To do,Wandless telekinetic blasts,grip,defensive shockwaves,spell,spell,OK,,
+harrypotter:Kreacher,Kreacher,,Harry Potter,To do,House-elf innate magic,spell,,,spell,OK,,
+harrypotter:Winky,Winky,,Harry Potter,To do,Innate house-elf magic,spell,,,spell,OK,,
+harrypotter:Griphook,Griphook,,Harry Potter,To do,,,,,blade,,,
+harrypotter:Filius Flitwick,Filius Flitwick,,Harry Potter,Done,Advanced charms,spell,,,spell,OK,,
+harrypotter:Pomona Sprout,Pomona Sprout,,Harry Potter,To do,Deploying Mandrakes,spell,,,spell,OK,,
+harrypotter:Horace Slughorn,Horace Slughorn,,Harry Potter,To do,Duelling spells,spell,,,spell,Needs research,,
+harrypotter:Sybill Trelawney,Sybill Trelawney,,Harry Potter,To do,Non-verbal spells,spell,,,spell,OK,,
+harrypotter:Gilderoy Lockhart,Gilderoy Lockhart,,Harry Potter,To do,Memory Charm,spell,,,spell,OK,,
+harrypotter:Quirinus Quirrell,Quirinus Quirrell,,Harry Potter,To do,Jinxes and curses,spell,,,spell,OK,,
 harrypotter:Argus Filch,Argus Filch,,Harry Potter,Done,,,,,fists,,,
-harrypotter:Madam Poppy Pomfrey,Madam Poppy Pomfrey,,Harry Potter,Needs research,Spellcasting,spell,,,spell,Needs research,,
-harrypotter:Madam Hooch,Madam Hooch,,Harry Potter,Needs research,Standard wand magic,spell,,,spell,Needs research,,
-harrypotter:Ollivander,Ollivander,,Harry Potter,Done,Avis,swarm,,,spell,Replaced,Spellcasting,https://harrypotter.fandom.com/wiki/Garrick_Ollivander
-harrypotter:Rita Skeeter,Rita Skeeter,,Harry Potter,Done,Fire-Making Spell,fire,,,spell,Replaced,Standard wand charms,https://harrypotter.fandom.com/wiki/Nonverbal_spell
+harrypotter:Madam Poppy Pomfrey,Madam Poppy Pomfrey,,Harry Potter,To do,Spellcasting,spell,,,spell,Needs research,,
+harrypotter:Madam Hooch,Madam Hooch,,Harry Potter,To do,Standard wand magic,spell,,,spell,OK,,
+harrypotter:Ollivander,Ollivander,,Harry Potter,To do,Spellcasting,spell,,,spell,Needs research,,
+harrypotter:Rita Skeeter,Rita Skeeter,,Harry Potter,To do,Standard wand charms,spell,,,spell,OK,,
 harrypotter:Rita Skeeter|Rita Skeeter (Beetle Animagus),Rita Skeeter,Rita Skeeter (Beetle Animagus),Harry Potter,Done,,,,,beast,,,
-harrypotter:Cornelius Fudge,Cornelius Fudge,,Harry Potter,Needs research,Spellcasting,spell,,,spell,Needs research,,
-harrypotter:Rufus Scrimgeour,Rufus Scrimgeour,,Harry Potter,Needs research,Advanced Auror combat spellcasting,spell,,,spell,Needs research,,
-harrypotter:Pius Thicknesse,Pius Thicknesse,,Harry Potter,Needs research,Dark magic enforcement,spell,,,spell,Needs research,,
-harrypotter:Amelia Bones,Amelia Bones,,Harry Potter,Needs research,Advanced defensive and offensive law…,spell,,,spell,Needs research,,
-harrypotter:Cho Chang,Cho Chang,,Harry Potter,Done,Stunning spells,spell,,,spell,OK,,
-harrypotter:Cedric Diggory,Cedric Diggory,,Harry Potter,Done,Rock to dog spell,quake,,,spell,Replaced,Transfiguration charms,https://harrypotter.fandom.com/wiki/Triwizard_Tournament
-harrypotter:Fleur Delacour,Fleur Delacour,,Harry Potter,Done,Bewitched sleep,mind,,,spell,Replaced,Offensive jinxes,https://harrypotter.fandom.com/wiki/Triwizard_Tournament
-harrypotter:Viktor Krum,Viktor Krum,,Harry Potter,Done,Conjunctivitis Curse,spell,,,spell,Replaced,Wand dueling spells,https://harrypotter.fandom.com/wiki/Triwizard_Tournament
-harrypotter:Karkaroff,Karkaroff,,Harry Potter,Needs research,Dark arts incantations,spell,,,spell,Needs research,,
-harrypotter:Madame Maxime,Madame Maxime,,Harry Potter,Needs research,Advanced spellcasting,spell,,,spell,Needs research,,
-harrypotter:Oliver Wood,Oliver Wood,,Harry Potter,Needs research,Spellcasting,spell,,,spell,Needs research,,
-harrypotter:Seamus Finnigan,Seamus Finnigan,,Harry Potter,Done,Blowing up the Wooden Bridge,fire,,,spell,Replaced,Pyrotechnics and explosive charms,https://harrypotter.fandom.com/wiki/Seamus_Finnigan
-harrypotter:Dean Thomas,Dean Thomas,,Harry Potter,Done,Stunning Spell,spell,,,spell,Replaced,Standard dueling hexes,https://harrypotter.fandom.com/wiki/Battle_of_Hogwarts
-harrypotter:Lavender Brown,Lavender Brown,,Harry Potter,Needs research,Standard wand charms and hexes,spell,,,spell,Needs research,,
-harrypotter:Parvati Patil,Parvati Patil,,Harry Potter,Done,Petrificus Totalus,spell,,,spell,Replaced,Wand-based offensive charms and jinxes,https://harry-potter-compendium.fandom.com/wiki/Dueling
-harrypotter:Padma Patil,Padma Patil,,Harry Potter,Done,Disarming Charms,spell,,,spell,OK,,
-harrypotter:Lee Jordan,Lee Jordan,,Harry Potter,Done,Slamming Yaxley down,grip,,,spell,Replaced,Standard wand dueling charms,https://harrypotter.fandom.com/wiki/Battle_of_Hogwarts
-harrypotter:Pansy Parkinson,Pansy Parkinson,,Harry Potter,Needs research,Standard wand hexes,spell,,,spell,Needs research,,
-harrypotter:Vincent Crabbe,Vincent Crabbe,,Harry Potter,Done,Fiendfyre curse,fire,,,spell,OK,,
-harrypotter:Gregory Goyle,Gregory Goyle,,Harry Potter,Done,Uncontrolled Fiendfyre curse,fire,,,spell,OK,,
-harrypotter:Salazar Slytherin,Salazar Slytherin,,Harry Potter,Done,Parseltongue,sonic,,,spell,OK,,
-harrypotter:Godric Gryffindor,Godric Gryffindor,,Harry Potter,Needs research,Advanced medieval spellcasting,spell,,,spell,Needs research,,
-harrypotter:Rowena Ravenclaw,Rowena Ravenclaw,,Harry Potter,Needs research,Spellcasting,spell,,,spell,Needs research,,
-harrypotter:Helga Hufflepuff,Helga Hufflepuff,,Harry Potter,Needs research,Spellcasting,spell,,,spell,Needs research,,
-harrypotter:The Grey Lady (Helena Ravenclaw),The Grey Lady (Helena Ravenclaw),,Harry Potter,Done,,,,,wind,,,
-harrypotter:Nearly Headless Nick,Nearly Headless Nick,,Harry Potter,Done,,,,,hand,,,
+harrypotter:Cornelius Fudge,Cornelius Fudge,,Harry Potter,To do,Spellcasting,spell,,,spell,Needs research,,
+harrypotter:Rufus Scrimgeour,Rufus Scrimgeour,,Harry Potter,To do,Advanced Auror combat spellcasting,spell,,,spell,OK,,
+harrypotter:Pius Thicknesse,Pius Thicknesse,,Harry Potter,To do,Dark magic enforcement,shadow,,,spell,OK,,
+harrypotter:Amelia Bones,Amelia Bones,,Harry Potter,To do,Advanced defensive and offensive law…,spell,,,spell,OK,,
+harrypotter:Cho Chang,Cho Chang,,Harry Potter,To do,Stunning spells,spell,,,spell,OK,,
+harrypotter:Cedric Diggory,Cedric Diggory,,Harry Potter,To do,Transfiguration charms,spell,,,spell,OK,,
+harrypotter:Fleur Delacour,Fleur Delacour,,Harry Potter,To do,Offensive jinxes,spell,,,spell,OK,,
+harrypotter:Viktor Krum,Viktor Krum,,Harry Potter,To do,Wand dueling spells,spell,,,spell,OK,,
+harrypotter:Karkaroff,Karkaroff,,Harry Potter,To do,Dark arts incantations,shadow,,,spell,OK,,
+harrypotter:Madame Maxime,Madame Maxime,,Harry Potter,To do,Advanced spellcasting,spell,,,spell,Needs research,,
+harrypotter:Oliver Wood,Oliver Wood,,Harry Potter,To do,Spellcasting,spell,,,spell,Needs research,,
+harrypotter:Seamus Finnigan,Seamus Finnigan,,Harry Potter,To do,Pyrotechnics and explosive charms,spell,,,spell,OK,,
+harrypotter:Dean Thomas,Dean Thomas,,Harry Potter,To do,Standard dueling hexes,spell,,,spell,OK,,
+harrypotter:Lavender Brown,Lavender Brown,,Harry Potter,To do,Standard wand charms and hexes,spell,,,spell,OK,,
+harrypotter:Parvati Patil,Parvati Patil,,Harry Potter,To do,Wand-based offensive charms and jinxes,spell,,,spell,OK,,
+harrypotter:Padma Patil,Padma Patil,,Harry Potter,To do,Disarming Charms,spell,,,spell,OK,,
+harrypotter:Lee Jordan,Lee Jordan,,Harry Potter,To do,Standard wand dueling charms,spell,,,spell,OK,,
+harrypotter:Pansy Parkinson,Pansy Parkinson,,Harry Potter,To do,Standard wand hexes,spell,,,spell,OK,,
+harrypotter:Vincent Crabbe,Vincent Crabbe,,Harry Potter,To do,Fiendfyre curse,spell,,,spell,OK,,
+harrypotter:Gregory Goyle,Gregory Goyle,,Harry Potter,To do,Uncontrolled Fiendfyre curse,spell,,,spell,OK,,
+harrypotter:Salazar Slytherin,Salazar Slytherin,,Harry Potter,To do,Parseltongue,spell,,,spell,OK,,
+harrypotter:Godric Gryffindor,Godric Gryffindor,,Harry Potter,To do,Advanced medieval spellcasting,spell,,,spell,OK,,
+harrypotter:Rowena Ravenclaw,Rowena Ravenclaw,,Harry Potter,To do,Spellcasting,spell,,,spell,Needs research,,
+harrypotter:Helga Hufflepuff,Helga Hufflepuff,,Harry Potter,To do,Spellcasting,spell,,,spell,Needs research,,
+harrypotter:The Grey Lady (Helena Ravenclaw),The Grey Lady (Helena Ravenclaw),,Harry Potter,Done,,,,,hand,,,
+harrypotter:Nearly Headless Nick,Nearly Headless Nick,,Harry Potter,To do,,,,,hand,,,
 harrypotter:Bloody Baron,Bloody Baron,,Harry Potter,Done,,,,,blade,,,
-harrypotter:Moaning Myrtle,Moaning Myrtle,,Harry Potter,Done,,,,,water,,,
+harrypotter:Moaning Myrtle,Moaning Myrtle,,Harry Potter,Done,,,,,hand,,,
 harrypotter:Peeves,Peeves,,Harry Potter,Done,,,,,anvil,,,
-harrypotter:Basilisk,Basilisk,,Harry Potter,Done,Instant death gaze,beam,,,beast,OK,,
-harrypotter:Aragog,Aragog,,Harry Potter,Done,Mandible bite,claw,,,beast,OK,,
-harrypotter:Buckbeak,Buckbeak,,Harry Potter,Done,,,,,swoop,,,
-harrypotter:Fawkes,Fawkes,,Harry Potter,Done,Fire-flash dive attacks,blitz,Phoenix tears,water,swoop,OK,,
-harrypotter:Norbert (Norberta),Norbert (Norberta),,Harry Potter,Done,Fire breath,flame,,,beast,OK,,
-harrypotter:Hungarian Horntail,Hungarian Horntail,,Harry Potter,Done,Flamethrower breath,flame,,,beast,OK,,
-harrypotter:Thestral,Thestral,,Harry Potter,Done,,,,,swoop,,,
-harrypotter:Dementor,Dementor,,Harry Potter,Done,Aura of despair,drain,,,drain,OK,,
-harrypotter:Hedwig,Hedwig,,Harry Potter,Done,,,,,swoop,,,
-harrypotter:Crookshanks,Crookshanks,,Harry Potter,Done,,,,,beast,,,
-harrypotter:Niffler,Niffler,,Harry Potter,Done,,,,,beast,,,
-harrypotter:Bowtruckle (Pickett),Bowtruckle (Pickett),,Harry Potter,Done,,,,,beast,,,
-harrypotter:Thunderbird (Frank),Thunderbird (Frank),,Harry Potter,Done,Storm and lightning generation with wings,lightning,,,swoop,OK,,
-harrypotter:Zouwu,Zouwu,,Harry Potter,Needs research,Crushing physical blows,smash,,,beast,Needs research,,
-harrypotter:Obscurus,Obscurus,,Harry Potter,Done,Destructive energy shockwaves,shadow,high-speed kinetic ramming,smash,shadow,OK,,
-harrypotter:Fluffy,Fluffy,,Harry Potter,Done,,,,,beast,,,
+harrypotter:Basilisk,Basilisk,,Harry Potter,To do,Instant death gaze,shadow,,,beast,OK,,
+harrypotter:Aragog,Aragog,,Harry Potter,To do,Mandible bite,claw,,,beast,OK,,
+harrypotter:Buckbeak,Buckbeak,,Harry Potter,To do,,,,,beast,,,
+harrypotter:Fawkes,Fawkes,,Harry Potter,To do,Fire-flash dive attacks,fire,Phoenix tears,fire,beast,OK,,
+harrypotter:Norbert (Norberta),Norbert (Norberta),,Harry Potter,To do,Fire breath,flame,,,beast,OK,,
+harrypotter:Hungarian Horntail,Hungarian Horntail,,Harry Potter,To do,Flamethrower breath,flame,,,beast,OK,,
+harrypotter:Thestral,Thestral,,Harry Potter,To do,,,,,beast,,,
+harrypotter:Dementor,Dementor,,Harry Potter,To do,Aura of despair,beam,,,drain,OK,,
+harrypotter:Hedwig,Hedwig,,Harry Potter,To do,,,,,beast,,,
+harrypotter:Crookshanks,Crookshanks,,Harry Potter,To do,,,,,beast,,,
+harrypotter:Niffler,Niffler,,Harry Potter,To do,,,,,beast,,,
+harrypotter:Bowtruckle (Pickett),Bowtruckle (Pickett),,Harry Potter,To do,,,,,beast,,,
+harrypotter:Thunderbird (Frank),Thunderbird (Frank),,Harry Potter,Done,Storm and lightning generation with wings,lightning,,,beast,OK,,
+harrypotter:Zouwu,Zouwu,,Harry Potter,To do,Crushing physical blows,smash,,,beast,Needs research,,
+harrypotter:Obscurus,Obscurus,,Harry Potter,To do,Destructive energy shockwaves,beam,high-speed kinetic ramming,smash,shadow,OK,,
+harrypotter:Fluffy,Fluffy,,Harry Potter,To do,,,,,beast,,,
 actionmovies:Achilles,Achilles,,Action Movies,To do,,,,,blade,,,
 actionmovies:Hector,Hector,,Action Movies,To do,,,,,blade,,,
 actionmovies:Paris,Paris,,Action Movies,Done,,,,,arrow,,,

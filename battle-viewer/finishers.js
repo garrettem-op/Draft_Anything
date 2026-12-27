@@ -609,7 +609,7 @@ mcu:Ronan the Accuser | You Are Accused | plant color=#6a5aa0 say="I accuse you.
 mcu:Abomination | Give Me a Real Fight | flail | @ The Incredible Hulk (2008)
 mcu:Whiplash | Grand Prix | lash color=#ffb347 | @ Iron Man 2 (2010)
 mcu:Obadiah Stane | Iron Monger | squash obj=fist self color=#6a7078 size=1.3 | @ Iron Man (2008)
-mcu:The Collector | One for the Collection | snowglobe color=#c9b6ff | @ Guardians of the Galaxy (2014)
+mcu:The Collector | One for the Collection | chained color=#c9b6ff card="EXHIBIT 7" word="SOLD!" | @ Guardians of the Galaxy (2014)
 mcu:Grandmaster | The Melt Stick | toasty hands color=#ffd23f word="MELTED!" | @ Thor: Ragnarok (2017)
 mcu:Wong | Sling Ring | portal color=#ffb347 | @ Doctor Strange (2016)
 mcu:Mordo | The Bill Comes Due | souls close color=#5dff9a say="The bill comes due." | @ Doctor Strange (2016)
@@ -724,6 +724,106 @@ mcu:Venom|King in Black | Hive King | drag color=#15151c eyes=#ff3b2a | @ King i
 mcu:Mephisto | Deal's a Deal | pit fire say="A deal is a deal." | @ Ghost Rider (2007)
 mcu:Proxima Midnight | Star-Forged Spear | airstrike obj=laser color=#58a8ff | @ Avengers: Infinity War (2018)
 mcu:Corvus Glaive | From Behind | iai color=#ffb347 | @ Avengers: Infinity War (2018)
+// DC, second batch
+dc:Superman|Superman Prime One Million | A Million Years of Sun | bomb fly color=#ffd23f size=1.5 | @ DC One Million (1998)
+dc:Superman|Kingdom Come Superman | Lost in Orbit | orbit | @ Kingdom Come (1996); same finisher, he does not kill either
+dc:Superman|Superman Blue | Electric Blue | zap color=#58a8ff | @ Superman (1987), the Electric Superman story
+dc:Superman|Superman Red | Electric Red | zap color=#ff5a4b | @ Superman Red/Superman Blue (1998)
+dc:Superman|Superman Doomed | Doomed | flail | @ Superman: Doomed (2014)
+dc:Batman|Red Death Batman | Red Death | rush black color=#ff3b2a through | @ Batman: The Red Death (2017)
+dc:Batman|Dawnbreaker Batman | Blackout | blackout color=#8dff6a | @ Batman: The Dawnbreaker (2017)
+dc:Batman|Murder Machine Batman | Protocol: Alfred | swarm kind=drone color=#ff3b2a word="PROTOCOL!" | @ Batman: The Murder Machine (2017)
+dc:Batman|Devastator Batman | Devastator | onepunch color=#8d95a3 word="DEVASTATED!" | @ Batman: The Devastator (2017)
+dc:Batman|Hellbat Armor Batman | Hellbat | airstrike obj=missile flat color=#ff5a4b | @ Batman and Robin (2011)
+dc:Batman|Kingdom Come Batman | Bat-Knights | swarm kind=drone color=#58c8ff word="BAT-KNIGHTS!" | @ Kingdom Come (1996)
+dc:Wonder Woman|Witching Hour Wonder Woman | Witching Hour | curse color=#c98bff | @ Wonder Woman and Justice League Dark: The Witching Hour (2018)
+dc:Wonder Woman|Flashpoint Wonder Woman | Queen of War | greatsword color=#ffd23f | @ Flashpoint (2011)
+dc:Wonder Woman|Golden Eagle Armor Wonder Woman | Golden Eagle | launch color=#ffd23f | @ Wonder Woman 1984 (2020)
+dc:The Flash (Barry Allen) | Speed Zone | orbit say="Once round the world." | @ https://www.gamerfuzion.com/injustice-gods-among-us-character-super-moves-guide/
+dc:The Flash (Barry Allen)|Future Flash (Barry Allen) | Out of Time | ages color=#58a8ff | @ The Flash (2011)
+dc:Green Lantern (Hal Jordan)|Parallax Hal Jordan | Parallax | drag color=#c9b81e eyes=#ffd23f | @ Emerald Twilight (1994)
+dc:Green Lantern (Hal Jordan)|The Spectre (Hal Jordan) | Judgement | pit fire say="Be judged." | @ The Spectre (2001)
+dc:Green Lantern (Hal Jordan)|White Lantern Hal Jordan | White Light | beam pose=palm color=#ffffff | @ Blackest Night (2009)
+dc:Green Lantern (John Stewart)|Ascended John Stewart | Godstorm | tempest color=#8dffb0 | @ Green Lantern (2021)
+dc:Aquaman|Water-Hand Aquaman | Water Hand | choke color=#58b8ff | @ Aquaman (2003)
+dc:Mera | Hard Water | forcefield color=#58b8ff word="SPLASH!" | @ Aquaman (2018)
+dc:Martian Manhunter | Phased | phase color=#5dbf5a | @ Justice League Unlimited
+dc:Martian Manhunter|Fernus the Burning | The Burning | toasty color=#ff8a2a word="FERNUS!" | @ JLA: Trial by Fire (2003)
+dc:Shazam|King Shazam | Dark Lightning | zap sky color=#c98bff | @ Dark Nights: Metal
+dc:Green Arrow | Arsenal Assault | airstrike obj=arrow flat color=#5dbf5a | @ https://www.gamerfuzion.com/injustice-gods-among-us-character-super-moves-guide/
+dc:Green Arrow | Boxing Glove Arrow | onepunch color=#5dbf5a word="BOXING GLOVE!" | @ Justice League Unlimited
+dc:Hawkgirl | The Power of Nth | plant color=#ffd23f | @ https://www.gamerfuzion.com/injustice-gods-among-us-character-super-moves-guide/
+dc:Hawkman | Nth Metal | piledriver word="NTH METAL!" | @ Black Adam (2022)
+dc:Doctor Fate | Order Over Chaos | glassworld color=#ffd23f | @ Black Adam (2022)
+dc:John Constantine | Go to Hell | pit fire say="Go to hell. Tell them I sent you." | @ Constantine (2005)
+dc:Swamp Thing|Parliament of Trees Swamp Thing | Parliament of Trees | drag color=#3f7a34 eyes=#ff5a3c | @ Swamp Thing
+dc:The Atom (Ray Palmer) | Dwarf Star Uppercut | bugsize color=#58a8ff word="ATOMIC!" | @ Justice League Unlimited
+dc:Firestorm | Transmuted | transmute into=candy color=#ff8a2a word="POOF!" | @ Firestorm
+dc:Plastic Man | Falling Anvil. No, Me. | squash obj=anvil color=#d63a34 say="Heads up!" self | @ Batman: The Brave and the Bold
+dc:Mister Miracle | Great Escape, for Beginners | chained | @ Mister Miracle (1971)
+dc:Big Barda | Mega-Rod | plant color=#ffd23f word="BARDA!" | @ Mister Miracle (1971)
+dc:Booster Gold | Sponsored Knockout | forcefield color=#ffd23f say="Did somebody film that?" | @ Booster Gold (1986)
+dc:Blue Beetle (Jaime Reyes) | Scarab Blade | greatsword color=#58a8ff | @ Blue Beetle (2023)
+dc:Blue Beetle (Jaime Reyes)|Khaji Da Full-Control Beetle | Full Control | airstrike obj=laser flat color=#58a8ff | @ Blue Beetle (2023)
+dc:Red Tornado | Red Tornado | tempest color=#ff5a4b | @ Justice League Unlimited
+dc:Captain Atom | Quantum Leak | fuse color=#ffb347 | @ Justice League Unlimited
+dc:Vixen | Tantu Totem | menagerie color=#e0a03c dark=#a86a1e word="TANTU!" | @ Justice League Unlimited
+dc:Supergirl (Kara Zor-El)|Red Lantern Supergirl | Rage Plasma | beam from=mouth color=#ff2a3a | @ Red Daughter of Krypton (2014)
+dc:Power Girl | Power Punch | onepunch color=#ff5a4b word="POWER!" | @ Power Girl (2009)
+dc:Raven|White Raven | White Light | bubbles color=#ffffff | @ The New Teen Titans
+dc:Beast Boy | Zoo's Open | menagerie | @ Teen Titans (2003)
+dc:Beast Boy|Starro Beast Boy | Starro's Will | curse color=#c98bff | @ Dark Crisis
+dc:Robin (Damian Wayne) | Grandson of the Demon | iai color=#ff5a4b | @ Batman and Robin (2009)
+dc:Red Robin (Tim Drake) | Bo Staff | whirl color=#ff5a4b word="RED ROBIN!" | @ Red Robin (2009)
+dc:Red Hood | Two Guns | shoot walk color=#ff5a4b | @ Batman: Under the Red Hood (2010)
+dc:Batgirl (Barbara Gordon) | Batarang Storm | airstrike obj=bat flat color=#8a6ad0 | @ Batman: The Animated Series
+dc:Batwoman | Red Knight | launch color=#ff3b2a | @ Batwoman (2011)
+dc:Cassandra Cain | Read Every Move | flurry quiet | @ Batgirl (2000)
+dc:Huntress | Crossbow | shoot one color=#a65cff | @ Birds of Prey (2020)
+dc:Alfred Pennyworth | Will There Be Anything Else? | clonk kind=pan say="Will that be all?" | @ Batman
+dc:Alfred Pennyworth|The Outsider | The Outsider | choke color=#d8d0e8 | @ Detective Comics (1937) #334
+dc:Lucius Fox | It Comes in Black | rampage ride=truck color=#2a2a34 say="Oh, the Tumbler?" word="VROOM!" | @ Batman Begins (2005)
+dc:Commissioner James Gordon | Gotham P.D. | arrest | @ Batman: The Animated Series
+dc:Commissioner James Gordon|Batman (Superheavy) | Rookie Rockets | airstrike obj=missile flat | @ Batman: Superheavy (2015)
+dc:Lex Luthor | Coordinates Received | zap sky color=#5dff7a | @ https://www.gamerfuzion.com/injustice-gods-among-us-character-super-moves-guide/
+dc:Lex Luthor|Apex Lex | Apex Predator | claws color=#5dff7a glow=#5dff7a word="APEX!" | @ Justice League (2018)
+dc:Lex Luthor|Superman-Lex in Apokolips Armor | Apokolips Fire | toasty hands color=#ff5a2a word="APOKOLIPS!" | @ Action Comics (2016)
+dc:Darkseid|Infinite Frontier Darkseid | Omega Sanction | blackhole color=#ff3b2a | @ Infinite Frontier (2021)
+dc:Brainiac | Bottled City | snowglobe color=#8dff6a | @ Superman
+dc:Bizarro | Me Am Helping | flail say="Me am not hurting you!" | @ Superman
+dc:Deathstroke|Godkiller Deathstroke | Godkiller | greatsword color=#8fd0ff | @ Deathstroke (2014)
+dc:Zoom (Hunter Zolomon) | Sonic Snap | onepunch color=#58a8ff word="SNAP!" | @ The Flash: Blitz (2003)
+dc:Sinestro | Meteors of Fear | squash obj=meteor color=#ffd23f size=1.4 | @ https://www.gamerfuzion.com/injustice-gods-among-us-character-super-moves-guide/
+dc:Sinestro|White Lantern Sinestro | White Light | beam pose=palm color=#ffffff | @ Brightest Day (2010)
+dc:Sinestro|Parallax Sinestro | Fear Itself | drag color=#d8b81e eyes=#ff5a2a | @ Sinestro (2014)
+dc:Atrocitus | Rage Plasma | beam from=mouth color=#ff2a3a size=1.2 | @ Green Lantern (2005)
+dc:Larfleeze | Mine! All Mine! | swarm kind=ghost color=#ff9a2a word="MINE!" say="Mine!" | @ Green Lantern (2005)
+dc:Saint Walker | All Will Be Well | lullaby color=#58a8ff say="All will be well." | @ Green Lantern (2005)
+dc:Black Manta | Helmet Lasers | beam from=eyes color=#ff3b2a size=1.4 | @ Aquaman (2018)
+dc:Ocean Master | King of the Seas | tempest color=#58c8ff | @ Aquaman (2018)
+dc:Cheetah | Feral | claws color=#ffb347 word="REOWR!" | @ Wonder Woman
+dc:Ares (DC) | God of War | squash obj=boot self color=#4a3a3a size=1.8 | @ https://www.gamerfuzion.com/injustice-gods-among-us-character-super-moves-guide/
+dc:Giganta | Attack of the Fifty-Foot Woman | squash obj=fist self color=#ffcfa0 size=1.5 | @ Justice League (2001)
+dc:Solomon Grundy | Grave Digger | squash obj=tomb size=1.6 say="Born on a Monday..." | @ https://www.gamerfuzion.com/injustice-gods-among-us-character-super-moves-guide/
+dc:Riddler | Riddle Me This | quiz | @ Batman: The Animated Series
+dc:Penguin | Umbrella | clonk kind=umbrella color=#2a2a34 say="Waugh, waugh!" | @ Batman (1966)
+dc:Ra's al Ghul | The Demon's Head | iai color=#5dff7a | @ Batman: The Animated Series
+dc:Talia al Ghul | League of Assassins | blackout color=#5dff7a | @ Batman: The Animated Series
+dc:Clayface | Feat of Clay | engulf color=#8a6a4a | @ Batman: The Animated Series
+dc:Two-Face | Heads or Tails | coinflip | @ The Dark Knight (2008)
+dc:Deadshot | Never Misses | shoot one color=#ff5a4b | @ Suicide Squad (2016)
+dc:Amanda Waller | Task Force X | arrest word="BELLE REVE!" | @ Suicide Squad (2016)
+dc:Superboy (Conner Kent) | Tactile Telekinesis | quake glow=#ff5a4b word="T.T.K.!" | @ Superboy (1994)
+dc:Jon Kent | Solar Flare | bomb color=#ffe98a | @ Super Sons (2017)
+dc:Krypto | Fetch! | fetch color=#ff5a4b | @ DC League of Super-Pets (2022)
+dc:Etrigan | Gone, Gone, O Form of Man | toasty color=#ff8a2a word="BURN!" | @ The Demon (1972)
+dc:Trigon | Demon's Glare | beam from=eyes color=#ff3b2a size=1.7 | @ https://www.gamerfuzion.com/injustice-gods-among-us-character-super-moves-guide/
+dc:The Spectre | Wrath of God | flick color=#d8e8d8 trim=#3f7a4a | @ The Spectre (1992)
+dc:Static | Put a Shock to the System | zap color=#c98bff | @ Static Shock (2000)
+dc:Black Lightning | Black Lightning | tempest color=#58b8ff | @ Black Lightning (2018)
+dc:Gorilla Grodd | Grodd Commands It | puppet color=#8d6a4a | @ The Flash (2014)
+dc:Kilowog | Poozer! | squash obj=anvil color=#4aff7a say="Poozer!" pose=fist | @ Green Lantern: The Animated Series
+dc:Kilowog|Dark Lantern | Dark Lantern | drag color=#2a3a2a eyes=#4aff7a | @ Green Lantern
 `;
   // ------------------------------------------------------------ reading the table
   const CELESTIALS = ['Arishem the Judge', 'Tiamut the Dreaming Celestial', 'Eson the Searcher', 'Exitar the Exterminator', 'Nezarr the Calculator', 'Ziran the Tester', 'Jemiah the Analyzer', 'Gammenon the Gatherer', 'Hargen the Measurer', 'Oneg the Prober', 'Tefral the Surveyor'];
