@@ -186,6 +186,35 @@ Speed is equalized by matching speed (one class apart is no edge), a combat rank
 
 Measured (200 seeded duels, Damage slot, before to after): Wally West vs Fëanor 53% to 98%, vs Black Panther 58% to 100%, vs Captain America 71% to 100%, vs Batman 78% to 100%; Sonic vs Captain America 37% to 81%; Makkari vs Black Widow 59% to 100%. Unchanged: Wally vs Omni-Man 45%, vs Superman 40%, vs Thor 46%, vs the Hulk 43%, vs Durin's Bane 37%, vs Galactus 0%; Barry Allen vs Reverse-Flash 52%; Thor vs Iron Man 56%; Superman vs Wonder Woman 35%.
 
+## 14. Fight chemistry (owner request, 2026-12-27)
+
+Chemistry used to raise only the team rating (at most +2.8), and the engine stops counting the rating at about 99. 258 of 264 generated Campaign CPU teams were above that, and the full +2.8 changed none of 774 fights, so the five strongest eligible fighters nearly always won. `data/fight-chemistry.js` now acts on the blows: a bonded fighter deals more damage and takes less.
+
+| Fighters sharing the bond | 2 | 3 | 4 | 5 |
+| --- | --- | --- | --- | --- |
+| Tight bond (a chemistry group of 20 or fewer, such as Mortal Kombat) | 3% | 8% | 16% | 25% |
+| Broad bond (a larger group, Sorcerers, Heroes, All Villains, Anti-Heroes, True Fighters) | 2% | 5% | 10% | 15% |
+
+- Heroes, All Villains and Anti-Heroes come from `data/story-roles.js` and cross universes. True Fighters are those with a "yes" in the martial-arts Campaign record.
+- Color groups give nothing. Support Staff and Observers have no bond of their own, but can still share another group. NBA players have no story role and are never True Fighters; their existing named groups count.
+- Each fighter uses its single best bond. Bonds never add up.
+- Only the five fighters count towards the size. A Reinforcement who steps into an army battle fights with a bond it shares. The Commander and the troops never do.
+- Finishers and troop damage are untouched. Version 2 only.
+
+All sizes are in `SETTINGS` at the top of the file. Computer opponents do not draft for fight chemistry yet; they get it only when their picks happen to share a bond.
+
+Measured on 42 Campaign challenges: the strongest team for each of up to nine bonds per challenge (up to four tight, up to four broad, and Mortal Kombat where eligible), against the five strongest eligible fighters by one-on-one win rate. 40 fights per pair, both teams scored, same Commander and Reinforcement, no armies or items.
+
+| | Before | After |
+| --- | --- | --- |
+| Tight-bond teams, average wins | 2% | 11% |
+| Broad-bond teams, average wins | 10% | 21% |
+| Challenges where a bond team wins 40% or more | 11 | 24 |
+| Mortal Kombat in Pixels & Poké Balls | 13% | 60% |
+| All Villains in Caped Crossover | 45% | 78% |
+
+Lowering Heroes to 8% left the average across all bond teams at 16%, so it has the same size as the other broad bonds. In some challenges a villain five now wins nearly always (Skyborne, Galactic Alliance, Arcane Assembly); it already won 60% to 90% there before.
+
 ## Commanders: what the Leadership was earned leading
 Stored Leadership rates how well a character leads in their own field. A Battle Royale Commander commands fighters, so `research/option-c/leadership.json` records, by review, the 88 high-Leadership characters whose Leadership was earned elsewhere: political (60% of the rating above an untrained 50 carries over), an armed organisation such as police, intelligence or a crime family (80%), civic (50%) and sporting (50%). Battlefield commanders and anyone not listed keep the full rating; NBA players are already covered by the combat-transfer record. Only the Commander slot reads it, and it follows the research switch (Head-to-Head scores both teams with the host's setting).
 

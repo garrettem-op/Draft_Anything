@@ -9,8 +9,8 @@
  * NBA players and coaches have no story role (owner ruling 2026-11-19: NBA runs on its own terms).
  *
  * Editorial labels, not sourced research. A label is about the character's usual side, not one storyline, and a form
- * keeps its base character's label. Nothing in the game reads this file yet: it is the membership for the planned
- * cross-universe chemistry bonds.
+ * keeps its base character's label. The roles are the membership for the cross-universe bonds in
+ * data/fight-chemistry.js.
  */
 (function (root) {
   'use strict';
@@ -226,5 +226,5 @@
   }
   const api = { ROLES, members, roleOf };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
-  else root.DA_STORY_ROLES = api;
+  root.DA_STORY_ROLES = api;
 })(typeof window !== 'undefined' ? window : globalThis);
