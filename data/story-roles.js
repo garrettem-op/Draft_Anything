@@ -6,7 +6,8 @@
  *  - support:  Support Staff. Trainers, masters, teachers, coaches and guides, and those who equip or run the team.
  *  - observer: Observers. Non-combatants and bystanders.
  *  - hero:     everyone not listed below, wild Pokémon and Muppets included.
- *              Yoda and Gandalf guide others, but fight as heroes themselves (owner ruling 2026-12-27).
+ * Support Staff who are also shown fighting as heroes, such as Yoda and Gandalf, count as both (owner ruling
+ * 2026-12-27): they are listed under support and again in alsoHero.
  * NBA players and coaches have no story role (owner ruling 2026-11-19: NBA runs on its own terms).
  *
  * Editorial labels, not sourced research. A label is about the character's usual side, not one storyline, and a form
@@ -147,7 +148,7 @@
         "Alfred Pennyworth", "Lucius Fox", "Commissioner James Gordon",
       ],
       starwars: [
-        "Admiral Ackbar", "Maz Kanata", "C-3PO", "Kuiil", "The Father",
+        "Yoda", "Admiral Ackbar", "Maz Kanata", "C-3PO", "Kuiil", "The Father",
       ],
       toons: [
         "Phil", "Sebastian", "Mushu", "Mufasa", "Edna Mode", "Master Shifu", "Master Splinter", "Uncle Iroh",
@@ -166,7 +167,7 @@
         "Cecil Stedman",
       ],
       lotr: [
-        "Radagast", "Elrond", "Círdan the Shipwright", "Celebrimbor", "Melian",
+        "Gandalf", "Radagast", "Elrond", "Círdan the Shipwright", "Celebrimbor", "Melian",
       ],
       harrypotter: [
         "Albus Dumbledore", "Minerva McGonagall", "Rubeus Hagrid", "Remus Lupin", "Filius Flitwick", "Pomona Sprout",
@@ -216,16 +217,36 @@
       ],
     },
   };
+  // Support Staff who are Heroes too.
+  const alsoHero = {
+    mcu: ["Professor X", "The Ancient One", "Nick Fury", "Hank Pym", "Ajak"],
+    starwars: ["Yoda"],
+    toons: ["Master Splinter", "Master Shifu", "Uncle Iroh"],
+    games: ["Mordin Solus"],
+    anime: ["Master Roshi"],
+    lotr: ["Gandalf", "Radagast", "Elrond"],
+    harrypotter: [
+      "Albus Dumbledore", "Minerva McGonagall", "Rubeus Hagrid", "Remus Lupin", "Filius Flitwick", "Dobby",
+    ],
+    actionmovies: ["Morpheus"],
+  };
+  const both = new Set(Object.entries(alsoHero).flatMap(([pool, names]) => names.map(n => pool + ':' + n)));
   const index = new Map();
   for (const [role, pools] of Object.entries(members))
     for (const [pool, names] of Object.entries(pools))
       for (const name of names) index.set(pool + ':' + name, role);
-  // c: a roster candidate ({ pool, n }, plus variantBase for a form). Returns a ROLES key, or null for the NBA.
+  // c: a roster candidate ({ pool, n }, plus variantBase for a form). Returns its main ROLES key, or null for the NBA.
   function roleOf(c) {
     if (!c || c.pool === 'nba') return null;
     return index.get(c.pool + ':' + (c.variantBase || c.n)) || 'hero';
   }
-  const api = { ROLES, members, roleOf };
+  // Every role a character counts as: [] for the NBA, ['support', 'hero'] for those in alsoHero.
+  function rolesOf(c) {
+    const role = roleOf(c);
+    if (!role) return [];
+    return both.has(c.pool + ':' + (c.variantBase || c.n)) ? [role, 'hero'] : [role];
+  }
+  const api = { ROLES, members, alsoHero, roleOf, rolesOf };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.DA_STORY_ROLES = api;
 })(typeof window !== 'undefined' ? window : globalThis);
