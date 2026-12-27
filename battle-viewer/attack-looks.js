@@ -1384,6 +1384,203 @@ harrypotter:Thunderbird (Frank) | swoop | Storm and lightning generation with wi
 harrypotter:Zouwu | beast | Crushing physical blows = smash fin:pounce
 harrypotter:Obscurus | shadow #6a6a78 | Destructive energy shockwaves = shadow #8a8a9a pose:roar | high-speed kinetic ramming = smash #8a8a9a
 harrypotter:Fluffy | beast
+// Anime (every identity, 2026-12-27)
+anime:Goku | combo | Kamehameha = wave #6ab8ff pose:palm | Spirit Bomb = orb #8ad8ff pose:lift
+anime:Goku|Great Ape | brute | Great Ape mouth energy wave = beam #ffb04a pose:roar | Giant stomps = stomp
+anime:Goku|Super Saiyan | combo | Super Saiyan Kamehameha = wave #6ab8ff pose:palm | Dragon Fist = smash #ffd25a fin:uppercut
+anime:Goku|Super Saiyan 4 | combo | Super Saiyan 4 Kamehameha = wave #ff5a4a pose:palm | Martial-arts rush = combo fin:spinkick
+anime:Goku|Super Saiyan Blue | combo | God Kamehameha = wave #4ac8ff pose:palm | Blue Kaio-ken rush = blitz #ff6a5a
+anime:Goku|Ultra Instinct | combo | Silver Dragon Flash = smash #dfe7ff fin:uppercut | Autonomous counters = combo #dfe7ff fin:spinkick
+anime:Saitama | fists | Serious Punch = smash #ffffff fin:cross | Consecutive Normal Punches = combo fin:cross
+anime:Satoru Gojo | combo | Hollow Purple = orb #b05aff pose:aim | Unlimited Void = mind #8ab8ff pose:temple
+anime:Frieza | beam #ff5ad0 pose:aim | Death Ball = orb #ff9a3c pose:lift | Death Beam = beam #ff5ad0 pose:aim
+anime:Frieza|Golden Frieza | beam #ffd25a pose:aim | Golden Death Beam = beam #ffd25a pose:aim | Death Ball = orb #ffd25a pose:lift
+anime:Frieza|Black Frieza | beam #ff5ad0 pose:aim | Black Frieza strike = smash #b06cff fin:cross | Death Beam = beam #ff5ad0 pose:aim
+anime:Ichigo Kurosaki | blade | Getsuga Tenshō = wave #6ab8ff pose:swirl | Zangetsu slashes = blade
+anime:Ichigo Kurosaki|Bankai (Tensa Zangetsu) | blade | Black Getsuga Tenshō = wave #c03a4a pose:swirl | Tensa Zangetsu flurry = blade #c03a4a
+anime:Ichigo Kurosaki|Vasto Lorde Ichigo | blade | Vasto Lorde Cero = beam #ff4a4a pose:roar | Feral sword strikes = blade #ff4a4a
+anime:Ichigo Kurosaki|Mugetsu (Final Getsuga Tenshō) | blade | Mugetsu = shadow #8a8ab0 pose:aim | Final Getsuga strikes = wave #8a8ab0 pose:swirl
+anime:Piccolo | beam #ffe45c | Special Beam Cannon = beam #ffb35a pose:aim | Hellzone Grenade = orb #ffe45c rain
+anime:Piccolo|Orange Piccolo | fists | Orange Special Beam Cannon = beam #ffb35a pose:aim | Orange giant blows = smash #ffb35a fin:slam
+anime:Tobi (Obito Uchiha) | hand | Kamui = reality #ff8a5a | Great Fireball = flame pose:roar
+anime:Tobi (Obito Uchiha)|Ten-Tails Jinchūriki Obito | blade | Truth-Seeking Balls = orb #a8a8c8 rain | Six Paths staff = blade
+anime:Hit | hand | Time-Skip strike = blitz #c58bff | Time Cage = reality #c58bff
+anime:Jinbe | fists | Fish-Man Karate: Vagabond Drill = smash #6ab8ff fin:cross | Water current wave = water pose:palm
+anime:Shenron | lightning pose:roar
+anime:Koro-sensei | whip #ffe04a | Mach 20 tentacle strikes = whip #ffe04a | Complete Defense Form = orb #ffe9a8 pose:both
+anime:Doraemon | hand | Air Cannon = wind pose:aim | Gadget from the pocket = missile
+anime:Vegeta | combo | Final Flash = beam #ffe45c pose:both | Galick Gun = wave #c06aff pose:palm
+anime:Vegeta|Super Saiyan | combo | Big Bang Attack = orb #8ad8ff pose:palm | Majin Final Explosion = cosmic #ffe45c pose:both
+anime:Vegeta|Super Saiyan Blue (Evolved) | combo | Blue Final Flash = beam #4ac8ff pose:both | Final Explosion = cosmic #4ac8ff pose:both
+anime:Vegeta|Ultra Ego | fists | Hakai energy strike = orb #b06cff pose:palm | Damage-fuelled surge = smash #b06cff fin:cross
+anime:Vegeta|Super Saiyan 3 | combo | Super Saiyan 3 Galick Gun = wave #c06aff pose:palm | Long-haired rush = combo #ffe45c fin:hook
+anime:Gohan | combo | Masenko = beam #ffe45c pose:palm | Kamehameha = wave #6ab8ff pose:palm
+anime:Gohan|Super Saiyan 2 | combo | Father-Son Kamehameha = wave #6ab8ff pose:palm | Super Saiyan 2 rush = combo #ffe45c fin:uppercut
+anime:Gohan|Ultimate Gohan | combo | Ultimate Kamehameha = wave #6ab8ff pose:palm | Masenko barrage = wave #ffe45c rain
+anime:Gohan|Beast Gohan | combo | Beast Special Beam Cannon = beam #ff5a7a pose:aim | Beast rush = blitz #ff5a7a
+anime:Cell | combo | Solar Kamehameha = wave #6ab8ff pose:palm | Perfect Barrier = orb #ffe45c pose:both
+anime:Cell|Super Perfect Cell | combo | Super Perfect Kamehameha = wave #6ab8ff pose:palm | Instant Transmission strike = blitz #ffe45c
+anime:Majin Buu | brute | Candy Beam = beam #ff8fd8 pose:aim | Rubber body slam = smash #ff8fd8 fin:slam
+anime:Majin Buu|Super Buu | brute | Human Extinction Attack = beam #ff8fd8 rain sky | Absorption = grip #ff8fd8
+anime:Majin Buu|Kid Buu | brute | Planet Burst = orb #ff8fd8 pose:lift | Vanishing teleport = blitz #ff8fd8
+anime:Beerus | hand | Hakai = grip #b06cff pose:palm | Sphere of Destruction = orb #ff9a3c pose:lift
+anime:Broly | brute | Gigantic Roar = sonic #7aff8a pose:roar | Vampa brawling = combo fin:slam
+anime:Broly|Legendary Super Saiyan (Full Power) | brute | Eraser Cannon = orb #7aff5a pose:palm | Berserk rush = combo #7aff5a fin:slam
+anime:Jiren | fists | Power Impact = orb #ff5a5a pose:palm | Invisible Eye Pressure = grip #ff8a8a pose:gaze
+anime:Jiren|Full Power | fists | Full Power Energy Wave = wave #ff5a5a pose:palm | Power Impact barrage = orb #ff5a5a rain
+anime:Future Trunks | blade | Shining Sword Attack = blade #8ad8ff | Burning Attack = orb #ffb04a pose:palm
+anime:Future Trunks|Super Saiyan Rage | blade | Sword of Hope = blade #8ad8ff | Final Hope Slash = blade #8ad8ff
+anime:Goku Black | combo | Black Kamehameha = wave #c05aff pose:palm | Ki blade = blade #ff8fd8
+anime:Goku Black|Super Saiyan Rosé | blade #ff8fd8 | Violent Rage = blade #ff8fd8 | Divine Lasso = gun #ff8fd8 rain
+anime:Android 18 | combo | Power Blitz = beam #ff8fd8 pose:palm | Infinite-stamina rush = combo fin:highkick
+anime:Krillin | combo | Destructo Disc = throw #ffe45c | Scattering Bullet = wave #ffe45c rain
+anime:Master Roshi | combo | Kamehameha = wave #6ab8ff pose:palm | Evil Containment Wave = wind pose:palm
+anime:Master Roshi|MAX Power | fists | MAX Power Kamehameha = wave #6ab8ff pose:palm | Muscle-powered strikes = smash fin:cross
+// Invincible (every identity, 2026-12-27)
+invincible:Invincible | fists | Viltrumite haymaker barrage = combo #ffe04a fin:hook | Flying tackle into orbit = blitz #ffe04a
+invincible:Invincible|Emperor Mark | fists | Emperor's sun-forged onslaught = combo #ffb04a fin:cross | Hurl into the sun = smash #ffb04a fin:uppercut
+invincible:Omni-Man | fists | Viltrumite war-hardened pummeling = combo #ff6a5a fin:cross | Skyward slam = smash #ff6a5a fin:slam
+invincible:Thragg | brute | Grand Regent's killing blows = combo fin:hook | Impaling strike = smash #ff4a4a fin:jab
+invincible:Conquest | brute | Veteran's brutal combination = combo fin:slam | Cybernetic arm smash = smash #b8c4d8 fin:cross
+invincible:Anissa | fists | Viltrumite ramming strike = blitz #dfe7ff | Overpowering grapple = smash fin:slam
+invincible:Thaedus | fists | Ancient Viltrumite's blows = combo fin:cross | Planet-piercing dive = blitz #ffb04a
+invincible:Kregg | fists | General's crushing assault = combo fin:slam | Shock charge = blitz #dfe7ff
+invincible:Kid Omni-Man | fists | Half-Viltrumite flurry = combo fin:jab | Flying kick = smash fin:flykick
+invincible:Atom Eve | beam #ff8fd8 | Matter-reshaping energy blast = beam #ff8fd8 pose:palm | Force-field bubble = orb #ff8fd8 pose:both
+invincible:Allen the Alien | fists | Unopan champion haymakers = combo fin:hook | Coalition battle rush = blitz #ffb04a
+invincible:Battle Beast | blade | Dornian mace and claw onslaught = smash fin:cutDown | Fang bite = claw fin:pounce
+invincible:The Immortal | fists | Centuries-trained strikes = combo fin:cross | Aerial tackle = blitz #ffe04a
+invincible:Robot | beam #ffb04a pose:palm | Combat drone barrage = missile rain | Link-breaker pulse = beam #7dd8ff pose:palm
+invincible:Rex Splode | throw #ff8a5a | Charged-object explosion = throw #ff8a5a | Thrown charged card = throw #ff8a5a rain
+invincible:Dupli-Kate | fists | Duplicate dogpile = combo fin:slam | Mixed martial arts takedown = smash fin:sweep
+invincible:Monster Girl | brute | Monster-form pummel = combo #7ad86a fin:slam | Ground slam = quake
+invincible:Shrinking Ray | fists | Six-inch surprise strike = smash fin:uppercut | Inside-the-head attack = blitz #ffb04a
+invincible:Black Samson | fists | Strongman haymaker = smash fin:hook | Leaping slam = smash fin:slam
+invincible:Bulletproof | fists | Absorbed-impact punch = smash #8ab8ff fin:cross | Supersonic ram = blitz #8ab8ff
+invincible:Darkwing | fists
+invincible:War Woman | blade | Mace of the Other Realms = smash #ffd25a fin:cutDown | Graviton dive = blitz #ffd25a
+invincible:Cecil Stedman | gun
+invincible:Angstrom Levy | portal #7aff9a | Dimensional portal hurl = portal #7aff9a | Energy orbs = orb #7aff9a pose:palm rain
+invincible:Dinosaurus | beast | Tyrant jaws = claw fin:pounce | Tail sweep = whip #ff6a5a
+invincible:Powerplex | lightning pose:palm | Absorbed-energy discharge = lightning pose:both | Bolt-propelled charge = blitz #ffe04a
+invincible:Red Rush | combo | Supersonic blur strikes = blitz #ff5a4a | Rescue sprint = blitz #ff5a4a
+invincible:Aquarus | water | Hydrokinetic water spheres = water rain | Supercavitating ram = smash #6ab8ff fin:cross
+invincible:Martian Man | whip #7ad86a | Gorilla-form smash = smash #7ad86a fin:slam | Telepathic feint = mind #7ad86a
+invincible:Green Ghost | hand | Phasing scramble = reality #7aff9a | Green cloud constructs = toxin #7aff9a
+invincible:Darkwing II | throw | Shadowverse ambush = shadow | Explosive bolarang = throw #ff8a5a
+invincible:Mauler Twins | brute | Twin energy-weapon volley = beam #7dff9a pose:aim rain | Mauler backhand = smash fin:hook
+// Action Movies (every identity, 2026-12-27)
+actionmovies:Achilles | blade
+actionmovies:Hector | blade
+actionmovies:Leonidas | blade
+actionmovies:Xerxes | blade
+actionmovies:Stelios | blade
+actionmovies:Conan | blade
+actionmovies:Valeria | blade
+actionmovies:Peter Pevensie | blade
+actionmovies:Sheriff of Nottingham | blade
+actionmovies:Azeem | blade
+actionmovies:Guy of Gisborne | blade
+actionmovies:Maximus Decimus Meridius | blade
+actionmovies:Commodus | blade
+actionmovies:Agamemnon | blade
+actionmovies:Gorgo | blade
+actionmovies:William Wallace | blade
+actionmovies:Robert the Bruce | blade
+actionmovies:King Edward I | blade
+actionmovies:Nathan Algren | blade
+actionmovies:Katsumoto | blade
+actionmovies:Ujio | blade
+actionmovies:O-Ren Ishii | blade
+actionmovies:Vernita Green | blade
+actionmovies:Yu Shu Lien | blade
+actionmovies:Jen Yu | blade
+actionmovies:Jade Fox | blade
+actionmovies:Ardeth Bay | blade
+actionmovies:Jack Sparrow | blade
+actionmovies:Hector Barbossa | blade
+actionmovies:Will Turner | blade
+actionmovies:Elizabeth Swann | blade
+actionmovies:Snake Eyes | blade
+actionmovies:Storm Shadow | blade
+actionmovies:Proximo | blade
+actionmovies:Viggo Tarasov | gun
+actionmovies:Iosef Tarasov | gun
+actionmovies:Ms. Perkins | gun
+actionmovies:Sheriff Will Teasle | gun
+actionmovies:Colonel Sam Trautman | gun
+actionmovies:Deputy Art Galt | gun
+actionmovies:Dutch Schaefer | gun
+actionmovies:Dillon | gun
+actionmovies:Billy Sole | gun
+actionmovies:Ellen Ripley | gun
+actionmovies:Dwayne Hicks | gun
+actionmovies:Colonel Bagley | gun
+actionmovies:Max Rockatansky | gun
+actionmovies:Imperator Furiosa | gun
+actionmovies:Immortan Joe | gun
+actionmovies:Nux | gun
+actionmovies:Sarah Connor | gun
+actionmovies:John McClane | gun
+actionmovies:Hans Gruber | gun
+actionmovies:Karl Vreski | gun
+actionmovies:Al Powell | gun
+actionmovies:Marko Hoxha | gun
+actionmovies:Alexander Conklin | gun
+actionmovies:The Professor | gun
+actionmovies:Ilsa Faust | gun
+actionmovies:August Walker | gun
+actionmovies:Solomon Lane | gun
+actionmovies:Rick O'Connell | gun
+actionmovies:T-800 (Terminator 2) | gun
+actionmovies:Paris | arrow rain
+actionmovies:Subotai | arrow
+actionmovies:Robin of Locksley | arrow rain
+actionmovies:Thulsa Doom | blade | Serpent transformation = claw #8dff6a fin:pounce
+actionmovies:Aslan | beast | Divine roars = sonic #ffd25a pose:roar
+actionmovies:White Witch (Jadis) | ice | Stone-turning wand blast = beam #b8c4d8 pose:aim
+actionmovies:Lucy Pevensie | hand
+actionmovies:John Wick | gun rain
+actionmovies:John Rambo | gun rain
+actionmovies:Jungle Hunter Predator | blade | Plasma caster shoulder cannon = beam #6ac8ff pose:gaze
+actionmovies:Xenomorph Queen | beast | Tail impalement = whip #a8b8c8
+actionmovies:Bishop | hand
+actionmovies:Lucilla | hand
+actionmovies:Murron MacClannough | hand
+actionmovies:T-1000 | blade #dfe7ff
+actionmovies:John Connor (1991) | hand
+actionmovies:Neo | combo | Telekinetic code manipulation => Telekinetic shockwave = wind pose:palm @ https://en.wikipedia.org/wiki/Neo_(The_Matrix)
+actionmovies:Trinity | combo
+actionmovies:Morpheus | combo
+actionmovies:Agent Smith | combo
+actionmovies:The Bride (Beatrix Kiddo) | blade | Five Point Palm Exploding Heart Technique = combo #ffe04a fin:jab
+actionmovies:Gogo Yubari | whip #b8c4d8
+actionmovies:Li Mu Bai | blade | Wudang internal breath control = smash #dfffe0 fin:jab
+actionmovies:Lee | combo
+actionmovies:Han | claw
+actionmovies:Roper | combo
+actionmovies:Williams | combo
+actionmovies:Bryan Mills | combo
+actionmovies:Kim Mills | hand
+actionmovies:Lenore Mills | hand
+actionmovies:Jason Bourne | combo
+actionmovies:Marie Kreutz | hand
+actionmovies:Ethan Hunt | combo
+actionmovies:Evelyn Carnahan | hand | Book-based artifact usage => Reading the Book of the Dead = beam #ffd25a pose:both @ https://en.wikipedia.org/wiki/The_Mummy_(1999_film)
+actionmovies:Imhotep | swarm #d8b87a | Sandstorm manipulation => Magical sandstorm = swarm #d8b87a rain sky @ https://en.wikipedia.org/wiki/The_Mummy_(1999_film)
+actionmovies:Rama | combo
+actionmovies:Mad Dog | combo
+actionmovies:Andi | combo
+actionmovies:Tama Riyadi | hand
+actionmovies:Connor MacLeod | blade | Ramírez’s katana = blade
+actionmovies:Connor MacLeod|Dark Quickening | blade #ff5a4a | Dark Quickening sword frenzy = blade #ff5a4a
+actionmovies:Connor MacLeod|Winner of the Prize | blade #8ad8ff | Swordsmanship with Prize awareness => Beheading the Kurgan = blade #8ad8ff @ https://en.wikipedia.org/wiki/Highlander_(film)
+actionmovies:Connor MacLeod|Sorcerer’s Quickening | blade | Nakano’s illusion feint = mind #b08aff
+actionmovies:Hellboy | gun | Right Hand of Doom = smash #ff5a4a fin:cross | Samaritan round = gun
+actionmovies:Pennywise | beast | Deadlights = mind #ffb04a pose:gaze | Fear bite = claw fin:pounce
+actionmovies:Frankenstein's Monster | brute | Crushing grip = smash fin:slam | Hurl = smash fin:uppercut
+actionmovies:RoboCop | gun | Auto-9 burst = gun rain | Data spike = blade
+actionmovies:Neytiri | arrow | Na'vi longbow = arrow | Ikran dive = swoop
 // Barrages, in the pools still to be reviewed one by one (2026-12-27)
 nba:Stephen Curry | ball rain
 nba:Klay Thompson | ball rain
@@ -1402,31 +1599,11 @@ nba:Pete Maravich | ball rain
 nba:Jerry West | ball rain
 nba:Rick Barry | ball rain
 nba:Tim Hardaway | ball rain
-anime:Piccolo | beam #ffe45c | Special Beam Cannon = beam #ffb35a pose:aim | Hellzone Grenade = orb #ffe45c rain
-anime:Krillin | hand | Destructo Disc = throw #ffe45c | Scattering Bullet = wave #ffe45c rain
-anime:Jiren|Full Power | fists | Full Power Energy Wave = wave #ff5a5a | Power Impact barrage = orb #ff5a5a rain
-anime:Gohan|Ultimate Gohan | hand | Ultimate Kamehameha = wave | Masenko barrage = wave #ffe45c rain
-anime:Majin Buu|Super Buu | brute | Human Extinction Attack = beam #ff8fd8 rain sky | Absorption = grip #ff8fd8
-anime:Tobi (Obito Uchiha)|Ten-Tails Jinchūriki Obito | blade | Truth-Seeking Balls = orb #5a5a6e rain | Six Paths staff = blade
-actionmovies:Paris | arrow rain
-actionmovies:Robin of Locksley | arrow rain
-actionmovies:RoboCop | gun | Auto-9 burst = gun rain | Data spike = blade
-invincible:Mauler Twins | brute | Twin energy-weapon volley = beam #7dff9a pose:aim rain | Mauler backhand = smash
 // Who does and does not cast spells, in the pools still to be reviewed one by one (2026-12-27). A line
 // without the character's special leaves that special to the guess in effects.js.
 muppets:Abby Cadabby | spell
 muppets:The Amazing Mumford | spell
 muppets:Cantus | notes | Spellcasting = notes
-actionmovies:Aslan | beast
-actionmovies:White Witch (Jadis) | ice
-actionmovies:Imhotep | quake
-actionmovies:Evelyn Carnahan | fists
-actionmovies:Thulsa Doom | blade | Serpent transformation = claw #8dff6a
-anime:Hit | hand | Time-Skip strike = blitz #c58bff | Time Cage = reality #c58bff
-anime:Frieza | beam #ff5ad0 | Death Ball = orb #ff9a3c | Death Beam = beam #ff5ad0 pose:aim
-anime:Frieza|Golden Frieza | beam #ffd25a | Golden Death Beam = beam #ffd25a pose:aim | Death Ball = orb #ffd25a
-anime:Frieza|Black Frieza | beam #ff5ad0 | Death Beam = beam #ff5ad0 pose:aim
-anime:Beerus | hand | Hakai = grip #b06cff | Sphere of Destruction = orb #ff9a3c
 rangers:Red Ranger|Charlie · S.P.D. A-Squad · Red Ranger | gun | SPD Enforcer = gun
 rangers:Red Ranger|Sky Tate · S.P.D. Red · Red Ranger | hand | Force field = orb #ff6a6a pose:palm
 rangers:Red Ranger|Nick Russell (Bowen) · Mystic Force · Red Mystic Ranger | blade | Magi Staff - Sword Mode = blade #ff8a2a

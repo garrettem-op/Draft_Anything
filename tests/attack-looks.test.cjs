@@ -24,7 +24,7 @@ test('every reviewed look belongs to a real character, names moves they have, an
     const c = everyone[who]; assert.ok(c, who + ' is not on the roster');
     assert.equal(looks.whoOf(c), who);
     const main = signature(c);
-    if (main && /^(mcu|toons|games|starwars|dc|lotr|pokemon|harrypotter):/.test(who)) assert.ok(row.moves.has(main.move), who + ': no look for ' + main.move);
+    if (main && /^(mcu|toons|games|starwars|dc|lotr|pokemon|harrypotter|anime|invincible|actionmovies):/.test(who)) assert.ok(row.moves.has(main.move), who + ': no look for ' + main.move);
     for (const [move, look] of row.moves) {
       assert.ok(main && (main.move === move || engine.includes(who + '|' + main.move) && engine.includes(JSON.stringify(move).slice(1, -1))), who + ' has no move called ' + move);
       if (look.shown) { assert.match(look.source, /^https:\/\//, who + ': a new name needs its source'); assert.equal(looks.shownFor(c.n, move), look.shown, who); }
@@ -40,7 +40,7 @@ test('every reviewed look belongs to a real character, names moves they have, an
 test('one line per character or form, and the finished pools are complete', () => {
   const lines = fs.readFileSync(require.resolve('../battle-viewer/attack-looks.js'), 'utf8').split('\n').filter(l => /^[a-z]+:.* \| /.test(l)).map(l => l.split(' | ')[0]);
   assert.equal(new Set(lines).size, lines.length);
-  for (const pool of ['mcu', 'toons', 'games', 'starwars', 'dc', 'lotr', 'pokemon', 'harrypotter']) assert.deepEqual(Object.keys(everyone).filter(k => k.startsWith(pool + ':') && !looks.ROWS.has(k)), []);
+  for (const pool of ['mcu', 'toons', 'games', 'starwars', 'dc', 'lotr', 'pokemon', 'harrypotter', 'anime', 'invincible', 'actionmovies']) assert.deepEqual(Object.keys(everyone).filter(k => k.startsWith(pool + ':') && !looks.ROWS.has(k)), []);
 });
 
 const fighter = (who, id, slot) => { const c = everyone[who]; return { id, name: c.n, role: 'hero', slot, maxHp: 100, endHp: 0, kos: 0, dmg: 0, powerMove: '', pool: c.pool, size: c.a[3], tags: env.characterAbilityTags(c) || [], image: '', look: describe(env, c) }; };
