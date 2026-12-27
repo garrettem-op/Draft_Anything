@@ -229,6 +229,28 @@ Lowering Heroes to 8% left the average across all bond teams at 16%, so it has t
 - The Hulk and his own forms only. She-Hulk and Smart Hulk keep their heads, and heat weakens Red Hulk as his anger rises.
 - Version 2 only. The battle viewer shows it: his health bar turns a deeper green and pulses, and he stands a little bigger at each stage.
 
+## 15. Steady healing and regeneration (owner request, 2026-12-27)
+
+From round 2, at the start of every round and without dice:
+
+- **Healers** give every wounded teammate 3% of that teammate's full health. A healer is a fighter with the reviewed `heals-others` tag or a healing move, or a healing Reinforcement (rule 8). A healer does not heal itself this way.
+- **Regenerating characters** recover 2% of their own full health. `data/regeneration.js` lists the 50 of them, forms included: those whose own evidence shows wounds closing or the body regrowing fast enough to matter between blows (Wolverine, Deadpool, Majin Buu, the T-1000). The `self-regeneration` tag is broader (187 characters), covering healing over hours or days, Pokémon recovery moves and returns from death, so it is not used here. The Hulk is left out because he has rage: with 2% as well he beat Thor 65% of the time, past the 60% limit in `tests/fight-rules.test.cjs`.
+- Several sources add up to at most 8% a round for one fighter. Nobody goes above full health, the fallen stay down, and army troops are not healed.
+
+The larger heals stay as they were: the 12% healing moves, the 10% recovery moves and the Reinforcement's 8% every fourth round. Sizes are in `STEADY` in `data/brawl-combat.js`. Version 2 only.
+
+Measured on random line-ups (1,000 seeded fights per row, no armies or items; plain fighters neither heal nor regenerate):
+
+| Line-up | Wins before | Wins after | Average rounds |
+| --- | --- | --- | --- |
+| One healer among the five, against plain fighters | 58.3% | 60.5% | 8.2 to 8.3 |
+| Healer as Reinforcement, against plain fighters | 51.9% | 57.6% | 8.2 to 8.4 |
+| Three regenerating characters, against plain fighters | 80.5% | 82.7% | 6.8 to 6.8 |
+| Two healers and three regenerating characters on both sides | even | even | 7.3 to 8.1 |
+| Five healers on both sides | even | even | 7.5 to 8.7 |
+
+The longest fight took 36 rounds, against the limit of 90. One-on-one duels move much more than team fights do: with the whole `self-regeneration` tag at 3%, Cassandra Cain fell to 5% against Deathstroke and Batman to 24% against Bane, which is why the list is short and the share is 2%.
+
 ## Commanders: what the Leadership was earned leading
 Stored Leadership rates how well a character leads in their own field. A Battle Royale Commander commands fighters, so `research/option-c/leadership.json` records, by review, the 88 high-Leadership characters whose Leadership was earned elsewhere: political (60% of the rating above an untrained 50 carries over), an armed organisation such as police, intelligence or a crime family (80%), civic (50%) and sporting (50%). Battlefield commanders and anyone not listed keep the full rating; NBA players are already covered by the combat-transfer record. Only the Commander slot reads it, and it follows the research switch (Head-to-Head scores both teams with the host's setting).
 
