@@ -23,6 +23,7 @@ const GENERIC = /^(\w+ )?(control|spellcasting|magic|powers?|energy|psychic powe
 // They sound generic, but the source really uses them, or they name exactly what the character does there.
 const REAL = {
   'Phenomenal cosmic power': 'https://www.slashfilm.com/2322070/robin-williams-best-aladdin-line-funniest-disney-quote/',
+  'Songs of Power': 'https://tolkiengateway.net/wiki/Finrod_Felagund',
   'Telepathic assault': 'https://www.cbr.com/martian-manhunter-powers-ranked/',
   'Quantum energy blasts': 'https://comicvine.gamespot.com/captain-atom/4005-2050/',
   'Mega-Rod energy blasts': 'https://en.wikipedia.org/wiki/Big_Barda',
