@@ -225,7 +225,7 @@
           const own = FIN && ACT && e.ko && e.type === 'hit' && !e.friendlyFire && how && how !== 'solo' ? finisherOf(e, i, finished) : null;
           if (own) {
             const D = e.duel = finisherDuel(e, own, t);
-            e.rain = 0; e.t = D.t; e.ti = D.ti; e.d = (D.ti - D.t) / .55; duels.push(D); e.A.duels.push(D); e.T.duels.push(D);
+            e.rain = 0; e.ti = D.ti; e.d = Math.min((D.ti - D.t) / .55, (D.end - D.ti) / .45); e.t = D.ti - e.d * .55; duels.push(D); e.A.duels.push(D); e.T.duels.push(D);
           } else if (how === 'solo') {
             // Staged where it happens; the camera goes to the one who falls.
             e.d = 1.3; e.t = t + .4; e.ti = e.t + e.d * .55;

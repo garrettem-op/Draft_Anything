@@ -73,7 +73,8 @@ test('the finishers the owner designed are the ones that play', () => {
     'actionmovies:Achilles': 'champion', 'actionmovies:Jason Bourne': 'flurry', 'actionmovies:White Witch (Jadis)': 'icestatue', 'toons:Elsa': 'icecage' };
   for (const [who, act] of Object.entries(own)) assert.equal(pick(who, who === 'mcu:Captain America' ? 'mcu:Hulk' : undefined).act, act, who);
   // Bargaining is for those who cannot be beaten: Dormammu, every Celestial, anybody in the God tier.
-  for (const foe of ['mcu:Dormammu', 'mcu:Galactus', ...Object.keys(everyone).filter(k => finishers.CELESTIALS.includes(everyone[k].n))]) assert.equal(pick('mcu:Doctor Strange', foe).act, 'timeloop', foe);
+  for (const foe of ['mcu:Galactus', ...Object.keys(everyone).filter(k => finishers.CELESTIALS.includes(everyone[k].n))]) assert.equal(pick('mcu:Doctor Strange', foe).act, 'timeloop', foe);
+  assert.equal(finishers.pick('mcu:Doctor Strange', { who: 'mcu:Dormammu', n: 'Dormammu', god: false }, 0).act, 'timeloop', 'and Dormammu, once he is on the roster');
   assert.equal(new Set([0, 1].map(turn => JSON.stringify(pick('games:Sonic the Hedgehog', undefined, turn).opts))).size, 2, 'Sonic has two, taking turns');
 });
 

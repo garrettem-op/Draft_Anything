@@ -187,7 +187,11 @@ test('blows are staged from the engine events: holds, ground marks and thrown kn
     const tl = viewer.build(record(env, { rosters: rosters(s), armyIds, seed: s * 13 }));
     const landed = new Set(tl.events.filter(e => e.type === 'hit').map(e => e.ti));
     let last = 0;
-    for (const [at, seconds] of tl.holds) { assert.ok(at >= last && landed.has(tl.events.find(e => Math.abs(e.ti + .02 - at) < 1e-9).ti)); assert.ok(seconds > 0 && seconds < .2); last = at; }
+    for (const [at, seconds] of tl.holds) {
+      // The picture stops when a blow lands, and once as a finisher's title comes up.
+      const opening = tl.duels.some(D => D.fin && D.fin.freeze === at);
+      assert.ok(at >= last && (opening || landed.has(tl.events.find(e => Math.abs(e.ti + .02 - at) < 1e-9).ti))); assert.ok(seconds > 0 && seconds < (opening ? .5 : .2)); last = at;
+    }
     for (const m of tl.marks) { assert.ok(['scorch', 'ice', 'crack', 'shells'].includes(m.kind) && Number.isFinite(m.x + m.y + m.t)); marks++; }
     for (const f of tl.fighters) {
       if (f.koT === Infinity) { assert.equal(f.throwBy, undefined); continue; }
