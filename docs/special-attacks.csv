@@ -1501,13 +1501,13 @@ harrypotter:Bill Weasley,Bill Weasley,,Harry Potter,Done,Evanesco,spell,,,spell,
 harrypotter:Charlie Weasley,Charlie Weasley,,Harry Potter,Done,Exploding Charm,fire,,,spell,Replaced,Standard wand combat,https://harrypotter.fandom.com/wiki/Charles_Weasley
 harrypotter:Draco Malfoy,Draco Malfoy,,Harry Potter,Done,Everte Statum,spell,,,spell,Replaced,Unforgivable Curses attempts,https://harrypotter.fandom.com/wiki/List_of_spells
 harrypotter:Lucius Malfoy,Lucius Malfoy,,Harry Potter,Done,Imperius Curse,mind,,,spell,Replaced,Wand dueling,https://harrypotter.fandom.com/wiki/Lucius_Malfoy
-harrypotter:Narcissa Malfoy,Narcissa Malfoy,,Harry Potter,Needs research,Standard wand magic,spell,,,spell,Needs research,,
+harrypotter:Narcissa Malfoy,Narcissa Malfoy,,Harry Potter,Done,Stunning Spell,spell,,,spell,Stand-in,Standard wand magic,stand-in
 harrypotter:Bellatrix Lestrange,Bellatrix Lestrange,,Harry Potter,Done,Cruciatus Curse,spell,,,spell,OK,,
 harrypotter:Rodolphus Lestrange,Rodolphus Lestrange,,Harry Potter,Done,Cruciatus Curse,spell,,,spell,OK,,
 harrypotter:Barty Crouch Jr.,Barty Crouch Jr.,,Harry Potter,Done,Morsmordre,shadow,,,spell,Replaced,Unforgivable Curses,https://harrypotter.fandom.com/wiki/List_of_spells
 harrypotter:Peter Pettigrew,Peter Pettigrew,,Harry Potter,Done,Incarcerous,grip,,,spell,Replaced,Dark curse execution,https://harrypotter.fandom.com/wiki/Nonverbal_spell
 harrypotter:Peter Pettigrew|Scabbers (Animagus Rat),Peter Pettigrew,Scabbers (Animagus Rat),Harry Potter,Done,,,,,beast,,,
-harrypotter:Regulus Black,Regulus Black,,Harry Potter,Needs research,Wand-based spellcasting,spell,,,spell,Needs research,,
+harrypotter:Regulus Black,Regulus Black,,Harry Potter,Done,Stunning Spell,spell,,,spell,Stand-in,Wand-based spellcasting,stand-in
 harrypotter:Dolores Umbridge,Dolores Umbridge,,Harry Potter,Done,Incarcerous,grip,,,spell,Replaced,Suppression curses,https://harrypotter.fandom.com/wiki/List_of_spells
 harrypotter:Kingsley Shacklebolt,Kingsley Shacklebolt,,Harry Potter,Done,Momentum-reversing spell,wind,,,spell,Replaced,Wand combat,https://harrypotter.fandom.com/wiki/Kingsley_Shacklebolt
 harrypotter:Alastor Moody,Alastor Moody,,Harry Potter,Done,Incarcerous,grip,,,spell,Replaced,Auror combat curses,https://harrypotter.fandom.com/wiki/Alastor_Moody
@@ -1524,7 +1524,7 @@ harrypotter:Credence Barebone|Obscurial Credence,Credence Barebone,Obscurial Cre
 harrypotter:Leta Lestrange,Leta Lestrange,,Harry Potter,Done,Circumrota,wind,,,spell,Replaced,Advanced wand casting,https://harrypotter.fandom.com/wiki/List_of_spells
 harrypotter:Theseus Scamander,Theseus Scamander,,Harry Potter,Done,Shield Charm,orb,,,spell,Replaced,Auror combat spells,https://harrypotter.fandom.com/wiki/Theseus_Scamander
 harrypotter:Yusuf Kama,Yusuf Kama,,Harry Potter,Done,Disarming Charm,spell,,,spell,Replaced,Precision wand dueling,https://harrypotter.fandom.com/wiki/Yusuf_Kama
-harrypotter:Seraphina Picquery,Seraphina Picquery,,Harry Potter,Needs research,Spellcasting,spell,,,spell,Needs research,,
+harrypotter:Seraphina Picquery,Seraphina Picquery,,Harry Potter,Done,Stunning Spell,spell,,,spell,Stand-in,Spellcasting,stand-in
 harrypotter:Nagini,Nagini,,Harry Potter,Done,,,,,beast,,,
 harrypotter:Nagini|Nagini (Human Maledictus),Nagini,Nagini (Human Maledictus),Harry Potter,Done,,,,,hand,,,
 harrypotter:Dobby,Dobby,,Harry Potter,Done,Wandless telekinetic blasts,grip,defensive shockwaves,wind,grip,OK,,
@@ -1538,35 +1538,35 @@ harrypotter:Sybill Trelawney,Sybill Trelawney,,Harry Potter,Done,Crystal balls,o
 harrypotter:Gilderoy Lockhart,Gilderoy Lockhart,,Harry Potter,Done,Memory Charm,mind,,,spell,OK,,
 harrypotter:Quirinus Quirrell,Quirinus Quirrell,,Harry Potter,Done,Incarcerous,grip,,,spell,Replaced,Jinxes and curses,https://harrypotter.fandom.com/wiki/Nonverbal_spell
 harrypotter:Argus Filch,Argus Filch,,Harry Potter,Done,,,,,fists,,,
-harrypotter:Madam Poppy Pomfrey,Madam Poppy Pomfrey,,Harry Potter,Needs research,Spellcasting,spell,,,spell,Needs research,,
-harrypotter:Madam Hooch,Madam Hooch,,Harry Potter,Needs research,Standard wand magic,spell,,,spell,Needs research,,
+harrypotter:Madam Poppy Pomfrey,Madam Poppy Pomfrey,,Harry Potter,Done,Stunning Spell,spell,,,spell,Stand-in,Spellcasting,stand-in
+harrypotter:Madam Hooch,Madam Hooch,,Harry Potter,Done,Stunning Spell,spell,,,spell,Stand-in,Standard wand magic,stand-in
 harrypotter:Ollivander,Ollivander,,Harry Potter,Done,Avis,swarm,,,spell,Replaced,Spellcasting,https://harrypotter.fandom.com/wiki/Garrick_Ollivander
 harrypotter:Rita Skeeter,Rita Skeeter,,Harry Potter,Done,Fire-Making Spell,fire,,,spell,Replaced,Standard wand charms,https://harrypotter.fandom.com/wiki/Nonverbal_spell
 harrypotter:Rita Skeeter|Rita Skeeter (Beetle Animagus),Rita Skeeter,Rita Skeeter (Beetle Animagus),Harry Potter,Done,,,,,beast,,,
-harrypotter:Cornelius Fudge,Cornelius Fudge,,Harry Potter,Needs research,Spellcasting,spell,,,spell,Needs research,,
-harrypotter:Rufus Scrimgeour,Rufus Scrimgeour,,Harry Potter,Needs research,Advanced Auror combat spellcasting,spell,,,spell,Needs research,,
-harrypotter:Pius Thicknesse,Pius Thicknesse,,Harry Potter,Needs research,Dark magic enforcement,spell,,,spell,Needs research,,
-harrypotter:Amelia Bones,Amelia Bones,,Harry Potter,Needs research,Advanced defensive and offensive law…,spell,,,spell,Needs research,,
+harrypotter:Cornelius Fudge,Cornelius Fudge,,Harry Potter,Done,Stunning Spell,spell,,,spell,Stand-in,Spellcasting,stand-in
+harrypotter:Rufus Scrimgeour,Rufus Scrimgeour,,Harry Potter,Done,Stunning Spell,spell,,,spell,Stand-in,Advanced Auror combat spellcasting,stand-in
+harrypotter:Pius Thicknesse,Pius Thicknesse,,Harry Potter,Done,Stunning Spell,spell,,,spell,Stand-in,Dark magic enforcement,stand-in
+harrypotter:Amelia Bones,Amelia Bones,,Harry Potter,Done,Stunning Spell,spell,,,spell,Stand-in,Advanced defensive and offensive law…,stand-in
 harrypotter:Cho Chang,Cho Chang,,Harry Potter,Done,Stunning spells,spell,,,spell,OK,,
 harrypotter:Cedric Diggory,Cedric Diggory,,Harry Potter,Done,Rock to dog spell,quake,,,spell,Replaced,Transfiguration charms,https://harrypotter.fandom.com/wiki/Triwizard_Tournament
 harrypotter:Fleur Delacour,Fleur Delacour,,Harry Potter,Done,Bewitched sleep,mind,,,spell,Replaced,Offensive jinxes,https://harrypotter.fandom.com/wiki/Triwizard_Tournament
 harrypotter:Viktor Krum,Viktor Krum,,Harry Potter,Done,Conjunctivitis Curse,spell,,,spell,Replaced,Wand dueling spells,https://harrypotter.fandom.com/wiki/Triwizard_Tournament
-harrypotter:Karkaroff,Karkaroff,,Harry Potter,Needs research,Dark arts incantations,spell,,,spell,Needs research,,
-harrypotter:Madame Maxime,Madame Maxime,,Harry Potter,Needs research,Advanced spellcasting,spell,,,spell,Needs research,,
-harrypotter:Oliver Wood,Oliver Wood,,Harry Potter,Needs research,Spellcasting,spell,,,spell,Needs research,,
+harrypotter:Karkaroff,Karkaroff,,Harry Potter,Done,Stunning Spell,spell,,,spell,Stand-in,Dark arts incantations,stand-in
+harrypotter:Madame Maxime,Madame Maxime,,Harry Potter,Done,Stunning Spell,spell,,,spell,Stand-in,Advanced spellcasting,stand-in
+harrypotter:Oliver Wood,Oliver Wood,,Harry Potter,Done,Stunning Spell,spell,,,spell,Stand-in,Spellcasting,stand-in
 harrypotter:Seamus Finnigan,Seamus Finnigan,,Harry Potter,Done,Blowing up the Wooden Bridge,fire,,,spell,Replaced,Pyrotechnics and explosive charms,https://harrypotter.fandom.com/wiki/Seamus_Finnigan
 harrypotter:Dean Thomas,Dean Thomas,,Harry Potter,Done,Stunning Spell,spell,,,spell,Replaced,Standard dueling hexes,https://harrypotter.fandom.com/wiki/Battle_of_Hogwarts
-harrypotter:Lavender Brown,Lavender Brown,,Harry Potter,Needs research,Standard wand charms and hexes,spell,,,spell,Needs research,,
+harrypotter:Lavender Brown,Lavender Brown,,Harry Potter,Done,Stunning Spell,spell,,,spell,Stand-in,Standard wand charms and hexes,stand-in
 harrypotter:Parvati Patil,Parvati Patil,,Harry Potter,Done,Petrificus Totalus,spell,,,spell,Replaced,Wand-based offensive charms and jinxes,https://harry-potter-compendium.fandom.com/wiki/Dueling
 harrypotter:Padma Patil,Padma Patil,,Harry Potter,Done,Disarming Charms,spell,,,spell,OK,,
 harrypotter:Lee Jordan,Lee Jordan,,Harry Potter,Done,Slamming Yaxley down,grip,,,spell,Replaced,Standard wand dueling charms,https://harrypotter.fandom.com/wiki/Battle_of_Hogwarts
-harrypotter:Pansy Parkinson,Pansy Parkinson,,Harry Potter,Needs research,Standard wand hexes,spell,,,spell,Needs research,,
+harrypotter:Pansy Parkinson,Pansy Parkinson,,Harry Potter,Done,Stunning Spell,spell,,,spell,Stand-in,Standard wand hexes,stand-in
 harrypotter:Vincent Crabbe,Vincent Crabbe,,Harry Potter,Done,Fiendfyre curse,fire,,,spell,OK,,
 harrypotter:Gregory Goyle,Gregory Goyle,,Harry Potter,Done,Uncontrolled Fiendfyre curse,fire,,,spell,OK,,
 harrypotter:Salazar Slytherin,Salazar Slytherin,,Harry Potter,Done,Parseltongue,sonic,,,spell,OK,,
 harrypotter:Godric Gryffindor,Godric Gryffindor,,Harry Potter,Done,Sword of Gryffindor,blade,,,spell,Replaced,Advanced medieval spellcasting,https://en.wikipedia.org/wiki/Godric_Gryffindor
-harrypotter:Rowena Ravenclaw,Rowena Ravenclaw,,Harry Potter,Needs research,Spellcasting,spell,,,spell,Needs research,,
-harrypotter:Helga Hufflepuff,Helga Hufflepuff,,Harry Potter,Needs research,Spellcasting,spell,,,spell,Needs research,,
+harrypotter:Rowena Ravenclaw,Rowena Ravenclaw,,Harry Potter,Done,Stunning Spell,spell,,,spell,Stand-in,Spellcasting,stand-in
+harrypotter:Helga Hufflepuff,Helga Hufflepuff,,Harry Potter,Done,Stunning Spell,spell,,,spell,Stand-in,Spellcasting,stand-in
 harrypotter:The Grey Lady (Helena Ravenclaw),The Grey Lady (Helena Ravenclaw),,Harry Potter,Done,,,,,wind,,,
 harrypotter:Nearly Headless Nick,Nearly Headless Nick,,Harry Potter,Done,,,,,hand,,,
 harrypotter:Bloody Baron,Bloody Baron,,Harry Potter,Done,,,,,blade,,,
