@@ -21,7 +21,13 @@ const everyone = app.run(`(()=>{const m=new Map();for(const pool of [...new Set(
 // Names that read like a label somebody made up, not like something the source calls the attack.
 const GENERIC = /^(\w+ )?(control|spellcasting|magic|powers?|energy|psychic powers)$|cosmic (energy|power)|energy (blast|projection|discharge|assault)|power$|abilit|arts$|mastery$|manipulation$|intervention|superhuman (strength|brawling)|physical|brute|^psionic force|scientist|assault$|onslaught$|duelling spells|lightsaber combat|swordsmanship|^magical/i;
 // They sound generic, but the source really uses them, or they name exactly what the character does there.
-const REAL = { 'Phenomenal cosmic power': 'https://www.slashfilm.com/2322070/robin-williams-best-aladdin-line-funniest-disney-quote/' };
+const REAL = {
+  'Phenomenal cosmic power': 'https://www.slashfilm.com/2322070/robin-williams-best-aladdin-line-funniest-disney-quote/',
+  'Telepathic assault': 'https://www.cbr.com/martian-manhunter-powers-ranked/',
+  'Quantum energy blasts': 'https://comicvine.gamespot.com/captain-atom/4005-2050/',
+  'Mega-Rod energy blasts': 'https://en.wikipedia.org/wiki/Big_Barda',
+  'Blue light energy blasts': 'https://en.wikipedia.org/wiki/Saint_Walker',
+};
 
 const POOLS = { mcu: 'Marvel', dc: 'DC', toons: 'Cartoons', muppets: 'Muppets', nba: 'NBA', games: 'Video Games', pokemon: 'Pokémon', starwars: 'Star Wars', lotr: 'Middle-earth', harrypotter: 'Harry Potter', actionmovies: 'Action Movies', anime: 'Anime', invincible: 'Invincible', rangers: 'Power Rangers' };
 const rows = [['Game ID', 'Character', 'Variant', 'Pool', 'Status', 'Special attack', 'Animation', 'Second attack', 'Second animation', 'Ordinary attack', 'Name check', 'Engine name (if replaced)', 'Name source']];
