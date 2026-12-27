@@ -73,6 +73,24 @@
   // They take the stage alone. Big hand-to-hand blows fill up the rest when a battle has few knockouts.
   const DUELS = 7;
   const LOOKS = root && root.DA_ATTACK_LOOKS || (typeof module !== 'undefined' && module.exports && typeof require === 'function' ? require('./attack-looks.js') : null);
+  // Signature finishers: finishers.js says who has one, finisher-acts.js acts it out.
+  const FIN = root && root.DA_BATTLE_FINISHERS || (typeof module !== 'undefined' && module.exports && typeof require === 'function' ? require('./finishers.js') : null);
+  const ACT = root && root.DA_FINISHER_ACTS || (typeof module !== 'undefined' && module.exports && typeof require === 'function' ? require('./finisher-acts.js') : null);
+  const FIN_IN = .42;
+  // The finisher as a close-up fight: they square up, the title holds for a moment, and the act runs. The engine's knockout is the act's.
+  function finisherDuel(e, row, t0) {
+    const plan = ACT.plan(row.act, row.opts), s0 = t0 + FIN_IN + plan.lead, ti = s0 + plan.ko, s1 = s0 + plan.dur, end = s1 + .5, k = (figH(e.A) + figH(e.T)) / 200;
+    const track = [{ t: t0, p: MOVES.POSES.rest, way: 'soft' }, { t: t0 + FIN_IN, p: MOVES.POSES.guard, way: 'run' }, { t: s1, p: MOVES.POSES.guard, way: 'soft' }, { t: end, p: MOVES.POSES.rest, way: 'run' }];
+    return { t0, t: t0 + FIN_IN, ti, end, in: FIN_IN, out: .5, A: track, B: track, contacts: [], dust: [], finish: 'finisher', at: 'mid', e, att: e.A, def: e.T, dir: e.side ? -1 : 1, mid: .4, gap: 2 * ACT.G * k, zoom: clamp(330 / Math.max(figH(e.A), figH(e.T)), 1.6, 2.9),
+      fin: { act: row.act, opts: row.opts, title: row.title, k, s0, s1, freeze: t0 + FIN_IN + plan.freeze, hits: plan.hits.map(([at, ...cue]) => [s0 + at, ...cue]), blow: plan.hits.some(h => h[1] === 'hit' && Math.abs(h[0] - plan.ko) < .06) } };
+  }
+  // Whoever has several takes turns, starting somewhere else in every fight.
+  function finisherOf(e, i, finished) {
+    const n = finished.get(e.A.key) || 0, row = FIN.pick(e.A.who, { who: e.T.who, n: e.T.name, god: e.T.look && e.T.look.god }, Math.floor(hash(i * 31 + Math.round(e.incoming || 0)) * 97) + n);
+    if (row) finished.set(e.A.key, n + 1);
+    return row;
+  }
+  const acting = (D, t) => !!D.fin && t >= D.t0 + FIN_IN && t < D.fin.s1;
   // How each of the two fights in a close-up. The one landing the blow fights the way that blow is thrown.
   const kitOf = (f, e) => {
     const kind = FX.kindOf(f), own = e && e.lunge ? ({ blade: 'blade', saber: 'blade', claw: 'beast', stomp: 'giant' })[e.style] || (kind === 'cast' ? f.giant ? 'giant' : 'fists' : kind) : kind;
@@ -178,7 +196,7 @@
       while (j < ordered.length && j <= i + 3 && !ordered[j].ko) j++;
       if (j < ordered.length && j <= i + 3) { ordered.splice(j, 0, ordered.splice(i, 1)[0]); i = j; }
     }
-    const duelists = MOVES ? chooseDuels(ordered, get) : new Map(), duels = [];
+    const duelists = MOVES ? chooseDuels(ordered, get) : new Map(), duels = [], finished = new Map();
     let busy = 0; // when the blows already started are over
     ordered.forEach((src, i) => {
       const e = { ...src, i };
@@ -202,7 +220,11 @@
         if (e.A && e.T) {
           Object.assign(e, FX.styleOf({ type: e.type, sig: e.sig, move: engineMove, domain: e.domain, seed: i, by: e.A }));
           const how = duelists.get(i), tall = Math.max(figH(e.A), figH(e.T));
-          if (how === 'solo') {
+          const own = FIN && ACT && e.ko && e.type === 'hit' && !e.friendlyFire && how && how !== 'solo' ? finisherOf(e, i, finished) : null;
+          if (own) {
+            const D = e.duel = finisherDuel(e, own, t);
+            e.rain = 0; e.t = D.t; e.ti = D.ti; e.d = (D.ti - D.t) / .55; duels.push(D); e.A.duels.push(D); e.T.duels.push(D);
+          } else if (how === 'solo') {
             // Staged where it happens; the camera goes to the one who falls.
             e.d = 1.3; e.t = t + .4; e.ti = e.t + e.d * .55;
             e.shot = { solo: true, e, att: e.A, def: e.T, t0: t, ti: e.ti, end: e.ti + 1.35, mid: 0, dir: e.side ? -1 : 1, zoom: clamp(420 / figH(e.T), 1.8, 3), contacts: [], dust: [], at: 'mid' };
@@ -309,10 +331,16 @@
       if (!e.A || !e.T) continue;
       // What the blow sounds like and when: once as it is released, once as it lands.
       const cue = (kind, when, x) => tl.cues.push({ t: when, kind, style: e.style, impact: e.impact, power: weight(e), pan: x / VW * 2 - 1, seed: e.i });
-      if (e.rain) FX.rainShots.forEach(([off, on], j) => { if (j % 2 === 0) cue('cast', e.t + e.d * off, e.A.home.x); else if (j < FX.rainShots.length - 1) tl.cues.push({ t: e.t + e.d * on, kind: 'block', style: e.style, impact: 'burst', power: .3, pan: e.T.home.x / VW * 2 - 1, seed: e.i + j }); });
+      const fin = e.duel && e.duel.fin;
+      if (fin) {
+        tl.holds.push([fin.freeze, .35]);
+        for (const [when, kind, style, impact] of fin.hits) if (Math.abs(when - e.ti) > .01) tl.cues.push({ t: when, kind, style: style || 'jab', impact: impact || 'burst', power: .45, pan: e.T.home.x / VW * 2 - 1, seed: e.i * 9 + Math.round(when * 10) });
+        const last = fin.hits.find(h => Math.abs(h[0] - e.ti) <= .01) || [];
+        tl.cues.push({ t: e.ti, kind: 'ko', style: last[2] || 'jab', impact: last[3] || 'burst', power: fin.blow ? weight(e) : .2, pan: e.T.home.x / VW * 2 - 1, seed: e.i });
+      } else if (e.rain) FX.rainShots.forEach(([off, on], j) => { if (j % 2 === 0) cue('cast', e.t + e.d * off, e.A.home.x); else if (j < FX.rainShots.length - 1) tl.cues.push({ t: e.t + e.d * on, kind: 'block', style: e.style, impact: 'burst', power: .3, pan: e.T.home.x / VW * 2 - 1, seed: e.i + j }); });
       else if (!e.lunge || e.sig) cue('cast', e.t + e.d * REL, e.A.home.x);
-      cue(e.type === 'miss' ? 'miss' : e.ko ? 'ko' : 'hit', e.ti, e.T.home.x);
-      if (e.ko) cue('fall', e.ti + .02 + THROW, e.T.home.x);
+      if (!fin) cue(e.type === 'miss' ? 'miss' : e.ko ? 'ko' : 'hit', e.ti, e.T.home.x);
+      if (e.ko && !fin) cue('fall', e.ti + .02 + THROW, e.T.home.x);
       if (e.duel) for (const q of e.duel.contacts) tl.cues.push({ t: q.t, kind: q.dodge ? 'miss' : 'block', style: q.blade ? 'blade' : 'jab', impact: 'burst', power: .2, pan: e.T.home.x / VW * 2 - 1, seed: e.i * 9 + Math.round(q.t * 10) });
       if (e.type !== 'hit') continue;
       const D = e.duel, a = D ? duelSpot(tl, D, e.A, e.ti) : fighterBase(tl, e.A, e.ti), b = D ? duelSpot(tl, D, e.T, e.ti) : fighterBase(tl, e.T, e.ti), len = Math.hypot(b.x - a.x, b.y - a.y) || 1, heavy = weight(e);
@@ -324,11 +352,13 @@
         e.T.limp = !!(e.lunge || e.duel || e.shot);
         // A fighter who falls in an exchange is thrown from where the exchange was.
         if (D) { const h = fighterBase(tl, e.T, e.ti); e.T.throwBy.from = { x: b.x - h.x, y: b.y - h.y }; }
+        // The act itself has thrown them about: they end up lying where it leaves them.
+        if (fin) Object.assign(e.T.throwBy, { x: D.dir * (8 + figH(e.T) * .42), y: 0, burn: false });
       }
-      const hold = holdFor(e); if (hold) tl.holds.push([e.ti + .02, hold]);
-      const kind = MARK[e.impact], ground = !tl.air && !(medium === 'water' && kind === 'scorch');
+      const hold = fin && !fin.blow ? 0 : holdFor(e); if (hold) tl.holds.push([e.ti + .02, hold]);
+      const kind = !fin && MARK[e.impact], ground = !tl.air && !(medium === 'water' && kind === 'scorch');
       if (kind && ground && (e.sig || e.ko || e.style === 'stomp')) tl.marks.push({ kind, t: e.ti, x: b.x, y: b.y + feet(e.T), R: 34 + 44 * heavy, seed: e.i * 23 + 5, dir: e.dir });
-      if (e.style === 'gun' && !medium) tl.marks.push({ kind: 'shells', t: e.t + e.d * REL, x: a.x, y: a.y + feet(e.A), R: 20, seed: e.i * 23 + 5, dir: e.dir });
+      if (e.style === 'gun' && !fin && !medium) tl.marks.push({ kind: 'shells', t: e.t + e.d * REL, x: a.x, y: a.y + feet(e.A), R: 20, seed: e.i * 23 + 5, dir: e.dir });
     }
     tl.holds.sort((p, q) => p[0] - q[0]); tl.cues.sort((p, q) => p.t - q.t);
     return tl;
@@ -810,15 +840,15 @@
   // Fire, frost and the like stay on the target for a moment after a special move.
   function clinging(f, t) {
     for (let i = f.hitsTaken.length - 1; i >= 0; i--) {
-      const e = f.hitsTaken[i], v = t - e.ti; if (e.type === 'miss' || v < 0 || !e.sig) continue;
+      const e = f.hitsTaken[i], v = t - e.ti; if (e.type === 'miss' || v < 0 || !e.sig || e.duel && e.duel.fin) continue;
       const kind = FX.AFTER[e.impact], life = kind === 'shock' ? .9 : e.ko ? 2.6 : 1.9;
       return kind && v < life ? { kind, v, life, seed: e.i * 41 + 9 } : null;
     }
     return null;
   }
-  function drawFighter(c, tl, f, t, images) {
+  function drawFighter(c, tl, f, t, images, see = 1) {
     if (t < f.showT || f.role === 'troops') return;
-    const p = fighterPos(tl, f, t), team = TEAM[f.side], dead = t >= f.koT, since = t - f.koT;
+    const p = fighterPos(tl, f, t); p.alpha *= see; const team = TEAM[f.side], dead = t >= f.koT, since = t - f.koT;
     const duel = duelOf(f, t), limb = limbs(f, t), face = facing(f, dead ? f.koT - .001 : t);
     const lift = f.flyer && !dead && !duel ? 12 + Math.sin(t * 2.4 + f.home.y) * 4 : 0;
     const grow = sizeAt(f, t), r = f.r * grow * (dead ? lerp(1, .82, clamp(since / .5, 0, 1)) : 1);
@@ -888,7 +918,7 @@
       c.fillStyle = 'rgba(0,0,0,.65)'; c.fillRect(bx - 1, by - 1, w + 2, 9);
       c.fillStyle = rage ? RAGE_BAR[rage] : frac > .5 ? '#52e07a' : frac > .25 ? '#ffc93c' : '#ff5148'; c.fillRect(bx, by, w * frac, 7);
     }
-    c.globalAlpha = dead ? .6 : 1;
+    c.globalAlpha = (dead ? .6 : 1) * see;
     // Close in, the two names are set smaller and apart so they do not run into each other.
     const wide = duel ? -face * Math.max(0, f.name.length * 2.5 - 12) : 0;
     text(c, f.name, p.x + wide, (fig ? p.y + figH(f) * grow * .6 : y + r) + (duel ? 6 : 14), duel ? 8.5 : 15, dead ? '#bbb' : '#fff', { weight: 700 });
@@ -1105,7 +1135,7 @@
   // Styles that stream straight out of the hand start there, not at the chest.
   const HANDS = new Set(['beam', 'wave', 'construct', 'web', 'lightning']);
   function drawStrike(c, tl, e, t) {
-    if (!e.A || !e.T) return;
+    if (!e.A || !e.T || e.duel && e.duel.fin) return;
     const u = (t - e.t) / e.d, v = t - e.ti, miss = e.type === 'miss';
     if (u < 0 || v > 1.5) return;
     // A figure that has been knocked out is flying away: the blow stays where it landed.
@@ -1148,7 +1178,7 @@
 
   // What flies off an exchange: speed lines behind each blow, sparks where it is stopped, dust underfoot.
   function drawDuel(c, tl, D, t) {
-    if (t < D.t0 || t > D.end + .4) return;
+    if (D.fin || t < D.t0 || t > D.end + .4) return;
     const k = (figH(D.att) + figH(D.def)) / 200, ground = !tl.air;
     c.save(); c.lineCap = 'round';
     for (const q of D.contacts) {
@@ -1180,6 +1210,24 @@
     }
     c.restore();
   }
+  // A signature finisher: both figures and everything round them, on a stage of its own that is mirrored for the other team.
+  function drawFinisher(c, cache, tl, D, t) {
+    const F = D.fin, a = duelSpot(tl, D, D.att, t), b = duelSpot(tl, D, D.def, t), fade = clamp((t - F.s1 + .14) / .14, 0, 1), who = f => ({ spec: f.figure, h: figH(f) * sizeAt(f, t) / F.k / 100 });
+    if (fade > 0) drawFighter(c, tl, D.def, t, cache.images, fade);
+    c.save(); c.translate((a.x + b.x) / 2, a.y + figH(D.att) * .46); c.scale(D.dir * F.k, F.k);
+    ACT.play({ c, s: t - F.s0, A: who(D.att), B: who(D.def), seed: D.e.i * 7 + 1, color: D.e.color, foe: D.def.name, me: D.att.name, flip: D.dir < 0, air: tl.air, fade }, F);
+    c.restore();
+  }
+  // Its title as it begins, and the call when it is over.
+  function drawFinisherTitle(c, tl, t) {
+    for (const D of tl.duels) {
+      if (!D.fin || t < D.t0 + FIN_IN || t > D.end) continue;
+      const v = t - D.t0 - FIN_IN, k = t - D.ti, y = HUD + 64;
+      if (v < 1.5 && k < 0) { const z = 1 + .7 * (1 - easeOut(clamp(v / .16, 0, 1))); c.globalAlpha = clamp(v / .1, 0, 1) * (1 - clamp((v - 1.2) / .3, 0, 1)); text(c, D.fin.title, VW / 2, y, 58 * z, '#ffe066', { weight: 900 }); }
+      if (k >= 0 && k < 1.3 && D.fin.act !== 'orbit') { const z = 1 + .8 * (1 - easeOut(clamp(k / .14, 0, 1))); c.globalAlpha = 1 - clamp((k - 1) / .3, 0, 1); text(c, 'KO!', VW / 2, y, 74 * z, '#ff4a3d', { weight: 900 }); }
+      c.globalAlpha = 1;
+    }
+  }
   // A comic-book flash: uneven white spikes with a coloured edge, then loose streaks flying off.
   function burst(c, x, y, R, q, seed, col) {
     if (q < 0 || q > 1) return;
@@ -1196,7 +1244,7 @@
   }
   // Streaks rushing in from the edges of the picture as the deciding blow lands.
   function drawRush(c, tl, t, cam) {
-    const D = tl.duels.find(d => t >= d.ti - .04 && t < d.ti + .3); if (!D) return;
+    const D = tl.duels.find(d => t >= d.ti - .04 && t < d.ti + .3); if (!D || D.fin && !D.fin.blow) return;
     const q = clamp((t - D.ti) / .3, 0, 1); c.save(); c.translate(VW / 2, (VH + HUD) / 2); c.fillStyle = '#fff'; c.globalAlpha = .5 * (1 - q) * cam.k;
     for (let j = 0; j < 34; j++) { const a = (j + hash(D.e.i + j) * .8) / 34 * 6.283, r = 430 + hash(D.e.i * 3 + j) * 190 + q * 120, w = .008 + hash(j * 7) * .014; c.beginPath(); c.moveTo(Math.cos(a) * r, Math.sin(a) * r); c.lineTo(Math.cos(a - w) * 1100, Math.sin(a - w) * 1100); c.lineTo(Math.cos(a + w) * 1100, Math.sin(a + w) * 1100); c.fill(); }
     c.restore();
@@ -1570,7 +1618,7 @@
   function shakeAt(tl, t) {
     let amp = 0;
     for (const e of tl.events) {
-      if (e.type !== 'hit' || e.ti > t) continue;
+      if (e.type !== 'hit' || e.ti > t || e.duel && e.duel.fin && !e.duel.fin.blow) continue;
       const v = t - e.ti; if (v > .35) continue;
       amp = Math.max(amp, Math.min(16, (e.absorbed || 0) / 22) * (e.ko ? 1.8 : 1) * (e.sig ? 1.3 : .6) * (1 - v / .35));
     }
@@ -1630,7 +1678,9 @@
     const pair = f => cam.k > 0 && tl.duels.some(D => (f === D.att || f === D.def) && t >= D.t0 && t < D.end + .4);
     for (const f of order) if (!pair(f)) part(c, cache, f.name, () => drawFighter(c, tl, f, t, cache.images));
     if (cam.k > 0) { c.fillStyle = 'rgba(8,10,22,' + (.74 * cam.k).toFixed(3) + ')'; c.fillRect(-60, -60, VW + 120, VH + 120); }
-    for (const f of order) if (pair(f)) part(c, cache, f.name, () => drawFighter(c, tl, f, t, cache.images));
+    const act = tl.duels.find(D => acting(D, t));
+    for (const f of order) if (pair(f) && !(act && (f === act.att || f === act.def))) part(c, cache, f.name, () => drawFighter(c, tl, f, t, cache.images));
+    if (act) part(c, cache, 'the finisher ' + act.fin.act, () => drawFinisher(c, cache, tl, act, t));
     for (const D of tl.duels) part(c, cache, 'a close-up fight', () => drawDuel(c, tl, D, t));
     for (const e of tl.events) {
       if (e.t > t) break;
@@ -1640,6 +1690,7 @@
     c.restore();
     if (cam.k > 0) part(c, cache, 'the speed lines', () => drawRush(c, tl, t, cam));
     part(c, cache, 'the scoreboard', () => drawHud(c, tl, t));
+    part(c, cache, 'the finisher title', () => drawFinisherTitle(c, tl, t));
     part(c, cache, 'the captions', () => drawOverlays(c, tl, t));
   }
 

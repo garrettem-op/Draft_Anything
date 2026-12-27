@@ -32,6 +32,7 @@
     const signature = app.DA_BRAWL_COMBAT && app.DA_BRAWL_COMBAT.signatureOf ? app.DA_BRAWL_COMBAT.signatureOf(c) : null;
     return { who: c.pool + ':' + (c.variantBase ? c.variantBase + '|' : '') + c.n, power: signature ? signature.domain : '', id: c.id, n: c.n, e: c.e || '', t: c.t || '', pool: c.pool, g: c.g || [], taxonomy: c.taxonomy || [], archetype: c.archetype || null, a: c.a,
       tags: app.characterAbilityTags ? (app.characterAbilityTags(c) || []).filter(Boolean) : [],
+      god: !!(app.DA_TIER_FILTER && app.DA_TIER_FILTER.tierOf(c) === 'god'),
       kit: c.pool === 'nba' && app.kitFor ? app.kitFor(c) : null, number: c.pool === 'nba' && app.jerseyNum ? app.jerseyNum(c) : '' };
   }
 

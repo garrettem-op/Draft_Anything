@@ -8,6 +8,7 @@ const looks = require('../battle-viewer/attack-looks.js');
 const effects = require('../battle-viewer/effects.js');
 const moves = require('../battle-viewer/moves.js');
 const viewer = require('../battle-viewer/viewer.js');
+const finishers = require('../battle-viewer/finishers.js');
 
 const app = loadApp();
 const env = app.run('({characterAbilityTags,DA_BRAWL_COMBAT})');
@@ -43,7 +44,9 @@ test('one line per character or form, and the finished pools are complete', () =
 });
 
 const fighter = (who, id, slot) => { const c = everyone[who]; return { id, name: c.n, role: 'hero', slot, maxHp: 100, endHp: 0, kos: 0, dmg: 0, powerMove: '', pool: c.pool, size: c.a[3], tags: env.characterAbilityTags(c) || [], image: '', look: describe(env, c) }; };
-function knockout(attacker, target, move, ally) {
+// These are about the attack itself, so nobody gets to use a finisher here (tests/finishers.test.cjs covers those).
+function knockout(...args) { const { pick } = finishers; finishers.pick = () => null; try { return attack(...args); } finally { finishers.pick = pick; } }
+function attack(attacker, target, move, ally) {
   const A = fighter(attacker, 'a', 'd1'), T = fighter(target, 't', ally ? 'd3' : 'd2'), other = fighter('mcu:Captain America', 'x', 'd2');
   const main = signature(everyone[attacker]);
   return viewer.build({ version: 1, field: null, winner: 0, rounds: 1, line: '', armyStart: null, armyEnd: null,
