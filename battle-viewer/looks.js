@@ -16,7 +16,7 @@
     dark: '#2a2a32', black: '#1c1c24', bone: '#e8e0d0', rust: '#a8492b', blond: '#d9b25a', ginger: '#c8642a', auburn: '#8a3a2a', toy: '#f6cf57', bronze: '#b08a3c', felt: '#56b947' };
   const KEY = { sp: 'species', hs: 'hairStyle', out: 'outfit', acc: 'accent', hg: 'headgear', h: 'height', vs: 'visorShape' };
   const SPECIES = { h: 'human', c: 'creature', r: 'robot' };
-  const COLOUR = new Set(['skin', 'hair', 'outfit', 'accent', 'helm', 'visor', 'cape', 'saber', 'sleeves', 'legs', 'belt', 'gloves', 'boots', 'mask', 'patch', 'eyes', 'chest', 'stripe', 'earTip', 'belly', 'nose', 'crest', 'collar', 'propCol', 'hornCol', 'robe', 'drape', 'shoulders', 'lapels']);
+  const COLOUR = new Set(['skin', 'hair', 'outfit', 'accent', 'helm', 'visor', 'cape', 'saber', 'sleeves', 'legs', 'belt', 'gloves', 'boots', 'mask', 'patch', 'eyes', 'chest', 'stripe', 'earTip', 'belly', 'nose', 'crest', 'collar', 'propCol', 'trim', 'hornCol', 'robe', 'drape', 'shoulders', 'lapels']);
   function parse(line) {
     const o = {};
     for (const tok of line.trim().split(/\s+/)) {
@@ -192,17 +192,17 @@
       'franklin-richards': 'hair=blond hs=short out=blue h=0.7 aura=cosmic',
       'the-watcher': 'bald out=white cape=blue back=cape bulk=1.2 h=1.25 aura=cosmic skin=#e8d8c8',
       'sentry': 'hair=blond hs=long out=yellow chest=gold cape=blue back=cape belt=blue gloves=blue boots=blue aura=cosmic',
-      'arishem-the-judge': 'hg=helmet helm=red visor=lemon vs=dots out=red chest=steel gloves=steel boots=steel bulk=1.45 h=1.25 aura=cosmic',
-      'tiamut-the-dreaming-celestial': 'hg=helmet helm=teal visor=lemon vs=dots out=teal chest=steel gloves=steel boots=steel bulk=1.45 h=1.25 aura=cosmic',
-      'eson-the-searcher': 'hg=helmet helm=indigo visor=lemon vs=dots out=indigo chest=steel gloves=steel boots=steel bulk=1.45 h=1.25 aura=cosmic',
-      'exitar-the-exterminator': 'hg=helmet helm=crimson visor=lemon vs=dots out=crimson chest=steel gloves=steel boots=steel bulk=1.45 h=1.25 aura=cosmic',
-      'nezarr-the-calculator': 'hg=helmet helm=olive visor=lemon vs=dots out=olive chest=steel gloves=steel boots=steel bulk=1.45 h=1.25 aura=cosmic',
-      'ziran-the-tester': 'hg=helmet helm=purple visor=lemon vs=dots out=purple chest=steel gloves=steel boots=steel bulk=1.45 h=1.25 aura=cosmic',
-      'jemiah-the-analyzer': 'hg=helmet helm=dkgreen visor=lemon vs=dots out=dkgreen chest=steel gloves=steel boots=steel bulk=1.45 h=1.25 aura=cosmic',
-      'gammenon-the-gatherer': 'hg=helmet helm=amber visor=lemon vs=dots out=amber chest=steel gloves=steel boots=steel bulk=1.45 h=1.25 aura=cosmic',
-      'hargen-the-measurer': 'hg=helmet helm=magenta visor=lemon vs=dots out=magenta chest=steel gloves=steel boots=steel bulk=1.45 h=1.25 aura=cosmic',
-      'oneg-the-prober': 'hg=helmet helm=blue visor=lemon vs=dots out=blue chest=steel gloves=steel boots=steel bulk=1.45 h=1.25 aura=cosmic',
-      'tefral-the-surveyor': 'hg=helmet helm=bronze visor=lemon vs=dots out=bronze chest=steel gloves=steel boots=steel bulk=1.45 h=1.25 aura=cosmic',
+      'arishem-the-judge': 'hg=helmet helm=red visor=lemon vs=six top=tower trim=gold out=red chest=steel gloves=steel boots=steel bulk=1.45 h=1.25 aura=cosmic',
+      'tiamut-the-dreaming-celestial': 'hg=helmet helm=teal visor=lemon vs=crescent top=arch trim=gold out=teal chest=steel gloves=steel boots=steel bulk=1.45 h=1.25 aura=cosmic',
+      'eson-the-searcher': 'hg=helmet helm=indigo visor=lemon vs=vee top=wings trim=silver out=indigo chest=steel gloves=steel boots=steel bulk=1.45 h=1.25 aura=cosmic',
+      'exitar-the-exterminator': 'hg=helmet helm=crimson visor=lemon vs=slits top=steps+pods trim=gold out=crimson chest=steel gloves=steel boots=steel bulk=1.45 h=1.25 aura=cosmic',
+      'nezarr-the-calculator': 'hg=helmet helm=olive visor=lemon vs=quad top=horns trim=gold out=olive chest=steel gloves=steel boots=steel bulk=1.45 h=1.25 aura=cosmic',
+      'ziran-the-tester': 'hg=helmet helm=purple visor=lemon vs=wye top=spire trim=silver out=purple chest=steel gloves=steel boots=steel bulk=1.45 h=1.25 aura=cosmic',
+      'jemiah-the-analyzer': 'hg=helmet helm=dkgreen visor=lemon vs=ring top=pods trim=gold out=dkgreen chest=steel gloves=steel boots=steel bulk=1.45 h=1.25 aura=cosmic',
+      'gammenon-the-gatherer': 'hg=helmet helm=amber visor=lemon vs=pillars top=fan trim=blue out=amber chest=steel gloves=steel boots=steel bulk=1.45 h=1.25 aura=cosmic',
+      'hargen-the-measurer': 'hg=helmet helm=magenta visor=lemon vs=triad top=fin+pods trim=silver out=magenta chest=steel gloves=steel boots=steel bulk=1.45 h=1.25 aura=cosmic',
+      'oneg-the-prober': 'hg=helmet helm=blue visor=lemon vs=bar top=fin trim=gold out=blue chest=steel gloves=steel boots=steel bulk=1.45 h=1.25 aura=cosmic',
+      'tefral-the-surveyor': 'hg=helmet helm=bronze visor=lemon vs=grate top=steps trim=teal out=bronze chest=steel gloves=steel boots=steel bulk=1.45 h=1.25 aura=cosmic',
       'valentina-allegra-de-fontaine': 'hair=black hs=long stripe=white out=dark',
     },
     dc: {

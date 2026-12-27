@@ -15,12 +15,15 @@ const env = app.run('({playGame,teamScore,rngFrom,armyCatalog,DA_ARMY_BATTLE,DA_
 const armies = env.armyCatalog.map(f => f.id);
 const rosters = (seed, pool = 'mashup') => app.run(`randomRosters('brawl',getCands('${pool}'),2,rngFrom(${seed}))`);
 const field = import('../battle-viewer/open/sim.js');
+const sizes = import('../battle-viewer/open/sizes.js');
 
 // Plays the open field to its end, without drawing.
 async function playOut(shown, seed) {
   const { createBattle } = await field;
   const cast = Object.fromEntries(shown.cast.map(c => [c.id, { name: c.n, basic: c.b, moves: c.m }]));
-  const S = createBattle({ cast, battles: [shown.battle] }, 0, seed, () => {}, { per: 8 });
+  const { metres, stature, troopStature } = await sizes, who = new Map(shown.cast.map(c => [c.id, c]));
+  const size = id => { const c = who.get(id); return 1.2 * stature(metres(c.of, c.s, c.who)); };
+  const S = createBattle({ cast, battles: [shown.battle] }, 0, seed, () => {}, { per: 8, size, troop: a => 1.1 * troopStature(a) });
   while (!S.over && S.t < 400) S.step(1 / 30);
   return S;
 }
@@ -71,7 +74,7 @@ test('surged forms, items and every character pool work too', async () => {
 
 test('no ratings are handed to the open field', () => {
   const shown = fromReplay(record(env, { rosters: rosters(2), armyIds: [armies[0], armies[1]], seed: 3 }), avatars, looks);
-  for (const c of shown.cast) assert.equal(Object.keys(c).sort().join(), 'b,base,id,m,n,s,who');
+  for (const c of shown.cast) assert.equal(Object.keys(c).sort().join(), 'b,base,id,m,n,of,s,who');
   assert.doesNotMatch(JSON.stringify(shown), /"(a|maxHp|endHp|dmg|tags|taxonomy|god)":/);
 });
 
@@ -88,4 +91,25 @@ test('every army in the game has figures and a way of fighting on the open field
     assert.ok(ARMY[id], id + ' fights');
     assert.match(dressed, new RegExp(`['\\n ]${id}'?:\\[\\{`), id + ' is dressed');
   }
+});
+
+test('people stand in true proportion, and giants stay in order', async () => {
+  const { REAL, metres, stature } = await sizes;
+  const ids = new Set(app.run("[...getCands('mashup'),...getCands('nba')]").map(c => c.id));
+  assert.equal(Object.keys(REAL).filter(id => !ids.has(id)).join(), '', 'every listed height belongs to somebody');
+  const at = (id, form) => stature(metres(id, {}, form));
+  assert.ok(Math.abs(at('mcu:hulk') / at('mcu:spider-man') - 2.45 / 1.75) < .01, 'true ratio');
+  const order = ['starwars:grogu', 'starwars:yoda', 'lotr:gimli', 'mcu:spider-man', 'starwars:chewbacca', 'mcu:groot', 'toons:the-iron-giant', 'mcu:galactus'].map(id => at(id));
+  assert.deepEqual(order, [...order].sort((a, b) => a - b));
+  for (const id of ids) if (/^mcu:(arishem|tiamut|eson|exitar|nezarr|ziran|jemiah|gammenon|hargen|oneg|tefral)-/.test(id)) assert.equal(at(id), at('mcu:galactus'), id);
+  assert.ok(at('anime:goku', 'anime:Goku|Great Ape') > 2 * at('anime:goku'), 'a form can be bigger than its base');
+});
+
+test('every Celestial has a helmet of their own, the same in 2D and 3D', () => {
+  const faces = app.run("getCands('mashup')").filter(c => /-the-(judge|dreaming-celestial|searcher|exterminator|calculator|tester|analyzer|gatherer|measurer|prober|surveyor)$/.test(c.id)).map(c => avatars.spec({ ...c, pool: 'mcu' }));
+  assert.equal(faces.length, 11);
+  assert.equal(new Set(faces.map(s => s.visorShape)).size, 11);
+  assert.ok(faces.every(s => s.headgear === 'helmet' && s.top));
+  const list = f => /const TOPS = (\{[\s\S]*?\n  \});/.exec(fs.readFileSync(path.join(__dirname, '..', 'battle-viewer', f), 'utf8'))[1];
+  assert.equal(list('avatars.js'), list('open/figure.js'));
 });

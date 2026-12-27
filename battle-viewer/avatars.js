@@ -195,7 +195,7 @@
       const kind = look.species || 'human';
       Object.assign(s, { species: kind, skin: TOY, ears: kind === 'human' ? 'human' : 'none', face: 'plain', back: null, aura: null, prop: null, headgear: null, helm: null, bare: kind === 'human' ? 0 : 1,
         tail: 0, scarf: null, emblem: null, ghostly: 0, claws: 0, number: '', sleeveless: 0, shell: 0, tentacles: 0, comb: 0, spikes: 0, crest: null, visor: null, stripe: null, cape: null,
-        eyes: null, cracks: 0, legs: null, belt: null, gloves: null, boots: null, mask: null, patch: null, chest: null, visorShape: null, arms4: 0, sleeves: null, collar: null, belly: null, earTip: null, lapels: null, robe: null, drape: null, shoulders: null });
+        eyes: null, cracks: 0, legs: null, belt: null, gloves: null, boots: null, mask: null, patch: null, chest: null, visorShape: null, arms4: 0, sleeves: null, collar: null, belly: null, earTip: null, lapels: null, top: null, trim: null, robe: null, drape: null, shoulders: null });
       if (kind !== 'human') s.hairStyle = 'none';
       Object.assign(s, look);
       if (kind !== 'human') { if (look.outfit) s.bare = look.bare || 0; else s.outfit = s.skin; }
@@ -206,6 +206,35 @@
     if (s.headgear && !s.helm) s.helm = s.outfit;
     return s;
   }
+
+  // ------------------------------------------------------------ giants' helmets
+  // Plates that rise from the helmet: [mirrored on both sides, outline, in the trim colour]. battle-viewer/open/figure.js has the same list.
+  const TOPS = {
+    tower: [[0, [[-25, -30], [-21, -62], [21, -62], [25, -30]]], [0, [[-22.5, -51], [-21.8, -56.5], [21.8, -56.5], [22.5, -51]], 1]],
+    fin: [[0, [[-5, -38], [-3.5, -65], [3.5, -65], [5, -38]], 1]],
+    wings: [[1, [[22, -32], [41, -58], [35, -17], [25, -9]]]],
+    horns: [[1, [[8, -42], [12, -64], [18, -64], [21, -36]]]],
+    pods: [[1, [[24, -31], [37, -34], [37, -5], [24, -8]], 1]],
+    steps: [[0, [[-21, -36], [-21, -51], [-11, -51], [-11, -61], [11, -61], [11, -51], [21, -51], [21, -36]]]],
+    spire: [[0, [[-15, -42], [0, -70], [15, -42]]]],
+    fan: [[0, [[-29, -26], [-37, -54], [-15, -49], [0, -64], [15, -49], [37, -54], [29, -26]], 1]],
+    arch: [[0, [[-30, -10], [-34, -44], [-20, -60], [20, -60], [34, -44], [30, -10]], 1]],
+  };
+  const box = (x, y, w, h) => [[x, y], [x + w, y], [x + w, y + h], [x, y + h]];
+  // The front of the helmet, measured from the middle of the head.
+  const HELMS = {
+    six: { plate: [[[-5, -26], [5, -26], [4, 24], [-4, 24]]], round: [-13, 13].flatMap(x => [-10, 1, 12].map(y => [x, y, 4])) },
+    slits: { plate: [[[-24, -14], [24, -14], [21, -7], [-21, -7]]], slot: [box(-18, -3, 36, 4), box(-15, 5, 30, 4), box(-11, 13, 22, 4)] },
+    bar: { slot: [[[-24, -6], [24, -6], [21, 3], [-21, 3]]], seam: [-12, -6, 0, 6, 12].map(x => [[x, 8], [x, 21]]), plate: [[[-9, -26], [9, -26], [5, -9], [-5, -9]]] },
+    ring: { plate: [[[-15, -14], [0, -20], [15, -14], [18, 2], [11, 16], [-11, 16], [-18, 2]]], round: [[0, -1, 9.5]], seam: [[[-6, 21], [6, 21]]] },
+    vee: { plate: [[[-24, -17], [0, -4], [24, -17], [24, -11], [0, 3], [-24, -11]]], slot: [[[-22, -7], [-4, 4], [-6, 9], [-21, 1]], [[22, -7], [4, 4], [6, 9], [21, 1]]], seam: [[[0, 6], [0, 24]]] },
+    pillars: { plate: [[[-24, -14], [24, -14], [24, -9], [-24, -9]]], slot: [-17, -8.5, 0, 8.5, 17].map(x => box(x - 2.2, -5, 4.4, x ? 17 : 24)) },
+    wye: { slot: [[[-22, -13], [-3, -2], [-3, 20], [-7, 20], [-9, 3], [-22, -5]], [[22, -13], [3, -2], [3, 20], [7, 20], [9, 3], [22, -5]]], seam: [[[-22, 10], [-9, 14]], [[22, 10], [9, 14]]] },
+    quad: { plate: [[[-7, -26], [7, -26], [3, 4], [-3, 4]]], slot: [box(-20, -9, 11, 6), box(9, -9, 11, 6), box(-17, 2, 9, 5), box(8, 2, 9, 5)], seam: [[[-10, 14], [10, 14]], [[-8, 18], [8, 18]]] },
+    crescent: { slot: [[[-22, -9], [-12, 1], [0, 4], [12, 1], [22, -9], [19, 5], [9, 11], [-9, 11], [-19, 5]]], seam: [[[-12, -26], [-7, -8]], [[12, -26], [7, -8]]] },
+    triad: { round: [[0, -12, 5], [-12, 5, 5], [12, 5, 5]], seam: [[[0, -5], [0, 24]], [[-6, -8], [-22, -16]], [[6, -8], [22, -16]]] },
+    grate: { plate: [[[-20, -10], [20, -10], [16, 20], [-16, 20]]], slot: [box(-15, -6, 12, 5), box(3, -6, 12, 5)], seam: [[[-13, 5], [13, 5]], [[-12, 10], [12, 10]], [[-11, 15], [11, 15]]] },
+  };
 
   // ------------------------------------------------------------ drawing
   function shade(hex, f) {
@@ -320,6 +349,8 @@
 
     // A toy's big head would hide every punch, so it is drawn a little smaller while fighting.
     if (P) { const w = 1 - .24 * joints.up; c.save(); c.translate(2 * joints.up, 9); c.scale(w, w); c.translate(0, -9); }
+    // Tall plates of a giant's helmet, behind the head shell.
+    if (s.headgear === 'helmet' && s.top) for (const t of String(s.top).split('+')) for (const [side, pts, trim] of TOPS[t] || []) for (const d of side ? [-1, 1] : [1]) { poly(pts.map(p => [p[0] * d, p[1]])); fs(trim ? s.trim || '#8d95a2' : s.helm); }
     // ears and horns sit behind the head
     const earCol = s.species === 'robot' ? '#6a7482' : skin;
     const ear = { human: () => { for (const d of [-1, 1]) { circ(d * 27, HY + 3, 5); fs(skin); } },
@@ -395,6 +426,15 @@
       if (vs === 'T') { rr(-19, HY - 5, 38, 8, 2.5); fs(vz); rr(-4.5, HY - 1, 9, 23, 2.5); fs(vz); c.fillStyle = vis(vz); c.fillRect(-3.3, HY - 3, 6.6, 6); }
       else if (vs === 'eyes') { for (const d of [-1, 1]) { poly([[d * 5, HY + 3], [d * 20, HY - 5], [d * 21, HY + 5], [d * 7, HY + 8]]); fs(vz); } c.beginPath(); c.moveTo(-7, HY + 16); c.lineTo(7, HY + 16); c.stroke(); }
       else if (vs === 'grill') { for (const d of [-1, 1]) { c.beginPath(); c.ellipse(d * 11, HY + 1, 7.5, 6.5, d * .2, 0, 7); fs(vz); } poly([[-7, HY + 10], [7, HY + 10], [0, HY + 22]]); fs(shade(vis(helm), 1.5)); for (const d of [-3, 0, 3]) { c.beginPath(); c.moveTo(d, HY + 11); c.lineTo(d * .4, HY + 19); c.lineWidth = 1; c.stroke(); c.lineWidth = bust ? 2 : 2.4; } }
+      else if (HELMS[vs]) {
+        // Giants' helmets: no face at all, only seams, a brow plate and lit openings.
+        const H = HELMS[vs], tr = s.trim || '#8d95a2';
+        for (const pts of H.plate || []) { poly(pts.map(p => [p[0], HY + p[1]])); fs(tr); }
+        c.lineWidth = 1.4; for (const l of H.seam || []) { c.beginPath(); l.forEach((p, i) => i ? c.lineTo(p[0], HY + p[1]) : c.moveTo(p[0], HY + p[1])); c.stroke(); } c.lineWidth = bust ? 1.6 : 1.9;
+        for (const [ex, ey0, r] of H.round || []) { circ(ex, HY + ey0, r); fs(vz); }
+        for (const pts of H.slot || []) { poly(pts.map(p => [p[0], HY + p[1]])); fs(vz); }
+        c.lineWidth = bust ? 2 : 2.4;
+      }
       else if (vs === 'dots') { for (const d of [-1, 1]) { circ(d * 10, HY + 1, 3.2); fs(vz); } c.beginPath(); c.moveTo(-9, HY + 13); c.quadraticCurveTo(0, HY + 9, 9, HY + 13); c.stroke(); }
       else { rr(-20, HY - 4, 40, 10, 4); fs(vz); c.beginPath(); c.moveTo(0, HY + 6); c.lineTo(0, HY + 20); c.stroke(); }
     }

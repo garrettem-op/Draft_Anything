@@ -1,6 +1,6 @@
 // Small extras for some characters, and how each army is dressed.
 export const X={ // what the plain description leaves open: base body, small extras
- 'mcu:thor':{},'mcu:captain-america':{shield:['#c9282d','#f2f2ee','#2f62c0']},'mcu:iron-man':{metal:1,facePlate:'#e0b82e',chestLight:'#d8f6ff',glowFists:'#d8f6ff'},'mcu:hulk':{},
+ 'mcu:thor':{},'mcu:captain-america':{shield:['#c9282d','#f2f2ee','#2f62c0']},'mcu:iron-man':{metal:1,facePlate:'#e0b82e'},'mcu:hulk':{},
  'mcu:spider-man':{kind:'slim'},'mcu:doctor-strange':{kind:'robe',collar:'#c9282d',glowFists:'#ff9a2e'},'mcu:loki':{gem:'#7dffb0'},'mcu:thanos':{metal:1},'mcu:wolverine':{earH:.62,earCol:'#2a2a32'},
  'mcu:storm':{kind:'slim',glowFists:'#bfe6ff'},'mcu:magneto':{glowFists:'#c08aff'},'mcu:black-panther':{kind:'slim'},'mcu:black-widow':{kind:'slim'},'mcu:deadpool':{kind:'slim',prop:'swords'},'mcu:scarlet-witch':{kind:'slim',glowFists:'#ff4d5a'},
  'toons:jafar':{kind:'robe'},'toons:genie':{glowFists:'#a8dcff'},'toons:mulan':{kind:'slim'},'games:mario':{kind:'slim',glowFists:'#ff7a3a'},'games:link':{kind:'slim',floppy:1,shield:['#a4abb4','#2f62c0','#e0b82e'],shieldShape:'Badge_Shield'},

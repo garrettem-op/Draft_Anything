@@ -1,10 +1,11 @@
 import * as T from 'three';
 import {createBattle,ARMY} from './sim.js';
+import {metres,stature,troopStature} from './sizes.js';
 import {HX,HZ,BASE,FRONTS,WATER,land,height,river,road,FOREST} from './map.js';
 import {buildWorld,blight} from './world.js';
 import {createFx} from './fx.js';
-import {Crowd,boneTexture,crowdMaterials,frameOf} from './units.js';
-import {figure,loadParts,auto as extras} from './figure.js';
+import {Crowd,boneTexture,frameOf} from './units.js';
+import {figure,loadParts,auto as extras,front} from './figure.js';
 import {X,soldier} from './wardrobe.js';
 const $=i=>document.getElementById(i),Q=new URLSearchParams(location.search),phone=matchMedia('(pointer:coarse)').matches,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const opt=phone?{per:8}:{per:13},low=phone;
@@ -26,19 +27,19 @@ async function start(){
  scene.add(new T.HemisphereLight('#c4d6f0','#5a4a34',1.25));const sun=new T.DirectionalLight('#ffe3b0',3.1),SD=new T.Vector3(-22,34,15);sun.castShadow=true;sun.shadow.mapSize.set(low?1024:2048,low?1024:2048);Object.assign(sun.shadow.camera,{left:-32,right:32,top:32,bottom:-32,near:1,far:110});sun.shadow.bias=-.0006;sun.shadow.normalBias=.05;scene.add(sun,sun.target);const rim=new T.DirectionalLight('#7fa4ff',.7);rim.position.set(20,14,-26);scene.add(rim);
  // fighters
  const bones=boneTexture(anim),K=.6,store=new Map();let crowds={},cards={},tags={},B=null,no=-1,NM={};
- // how big somebody stands: the game's own height, with giants pushed further and children, dwarves and Yoda kept small
- const GIANT={'mcu:hulk':1.8,'mcu:thanos':1.68,'lotr:sauron':1.72,'toons:genie':1.5,'games:ganondorf':1.5,'starwars:darth-vader':1.42,'games:kratos':1.42};
- opt.size=id=>{const h=WHO.get(id).s.height||1;return GIANT[WHO.get(id).base]||1.26*Math.max(.68,Math.min(1.12,h))+Math.max(0,h-1.18)*1.3};const wide=id=>Math.max(-.08,Math.min(.24,((WHO.get(id).s.bulk||1)-1.08)*.75));
- const look=id=>{const c=WHO.get(id);return figure(c.s,{...extras(c.s),...X[c.base]})},MAT={hero:crowdMaterials(bones,true),army:crowdMaterials(bones,false)};
+ // how big somebody stands: true proportions, with only the giants and the tiniest eased in (sizes.js)
+ const MAN=1.2,sz=id=>{const c=WHO.get(id);return MAN*stature(metres(c.of,c.s,c.who))};opt.size=sz;opt.troop=a=>MAN*.93*troopStature(a);
+ // each figure carries the game's own 2D drawing of that character on its front
+ const dress=(s,o)=>{const f=figure(s,o);f.front=front(s,parent.DA_AVATARS.draw);return f},look=id=>{const c=WHO.get(id);return dress(c.s,{...extras(c.s),...X[c.base]})};
  const ps=new T.Scene();ps.background=new T.Color('#2a221c');ps.add(new T.HemisphereLight('#dfe8ff','#54412c',2));const pl=new T.DirectionalLight('#ffe8c4',4);pl.position.set(-2,3,4);ps.add(pl);const pc=new T.PerspectiveCamera(26,1/.86,.1,20);
  // portraits have a small renderer of their own
- const PR=new T.WebGLRenderer({antialias:true,alpha:true});PR.setSize(140,120,false);PR.toneMapping=T.ACESFilmicToneMapping;PR.toneMappingExposure=1.12;const PM=crowdMaterials(boneTexture(anim),true),BACK=['#1f3458','#4a1f1d','#2c2620'],faces=new Map();
- function portrait(id,team,cv){const key=id+team;let p=faces.get(key);if(!p){const k=new Crowd(look(id),anim,null,1,true,PM),fr=frameOf(anim,'idle',.2),h=Math.max(1,k.top||1);k.begin();k.put(0,0,0,.35*(team===1?-1:1),fr,fr,1,K,0,0,0,wide(id));k.end();ps.add(k.mesh);ps.background.set(BACK[team]);pc.position.set(0,1.14,2.9);pc.lookAt(0,.9,0);PR.render(ps,pc);p=document.createElement('canvas');p.width=140;p.height=120;p.getContext('2d').drawImage(PR.domElement,0,0);ps.remove(k.mesh);k.geo.dispose();faces.set(key,p);if(faces.size>420)faces.delete(faces.keys().next().value)}cv.width=140;cv.height=120;cv.getContext('2d').drawImage(p,0,0)}
+ const PR=new T.WebGLRenderer({antialias:true,alpha:true});PR.setSize(140,120,false);PR.toneMapping=T.ACESFilmicToneMapping;PR.toneMappingExposure=1.12;const PB=boneTexture(anim),BACK=['#1f3458','#4a1f1d','#2c2620'],faces=new Map();
+ function portrait(id,team,cv){const key=id+team;let p=faces.get(key);if(!p){const k=new Crowd(look(id),anim,PB,1,true),fr=frameOf(anim,'idle',.2),h=Math.max(1,k.top||1);k.begin();k.put(0,0,0,.35*(team===1?-1:1),fr,fr,1,K,0,0,0,0);k.end();ps.add(k.mesh);ps.background.set(BACK[team]);pc.position.set(0,1.14,2.9);pc.lookAt(0,.9,0);PR.render(ps,pc);p=document.createElement('canvas');p.width=140;p.height=120;p.getContext('2d').drawImage(PR.domElement,0,0);ps.remove(k.mesh);k.dispose();faces.set(key,p);if(faces.size>420)faces.delete(faces.keys().next().value)}cv.width=140;cv.height=120;cv.getContext('2d').drawImage(p,0,0)}
  // bring one battle's cast on: 14 characters, two armies, their portraits and name tags
- async function cast(b){for(const k in crowds){scene.remove(crowds[k].mesh);crowds[k].geo.dispose()}crowds={};cards={};tags={};NM={};$('s0').replaceChildren();$('s1').replaceChildren();$('tags').replaceChildren();
+ async function cast(b){for(const k in crowds){scene.remove(crowds[k].mesh);crowds[k].dispose()}crowds={};cards={};tags={};NM={};$('s0').replaceChildren();$('s1').replaceChildren();$('tags').replaceChildren();
   book.battles=[b];for(const s of b.sides)for(const f of s.f){const c=book.cast[f.id];if(!c.moves.length&&f.pm)c.moves=[f.pm]}
-  const add=(k,f,cap,full)=>{if(crowds[k])return;const c=crowds[k]=new Crowd(f(),anim,bones,cap,full,full?MAT.hero:MAT.army);c.k=K;scene.add(c.mesh)};
-  for(const s of b.sides){for(const f of s.f)add(f.id,()=>look(f.id),2,true);await new Promise(r=>setTimeout(r));if(s.army)for(const k of'abf')add(s.army.id+'-'+k,()=>figure(...soldier(s.army.id,k)),k==='f'?32:170,false)}B=b;
+  const add=(k,f,cap,full)=>{if(crowds[k])return;const c=crowds[k]=new Crowd(f(),anim,bones,cap,full,full||!phone);c.k=K;scene.add(c.mesh)};
+  for(const s of b.sides){for(const f of s.f)add(f.id,()=>look(f.id),2,true);await new Promise(r=>setTimeout(r));if(s.army)for(const k of'abf')add(s.army.id+'-'+k,()=>dress(...soldier(s.army.id,k)),k==='f'?32:170,false)}B=b;
   b.sides.forEach((s,t)=>{const C=book.cast;NM[t]=s.name;$('a'+t).textContent=s.army?s.army.name:s.name;for(const f of s.f){const k=f.id,h=C[k],e=document.createElement('button'),v=document.createElement('canvas');v.width=140;v.height=120;e.className='h'+(f.role==='hero'?'':' wait');e.style.setProperty('--c',TEAM[t]);const role=f.role==='commander'?' (commander)':f.role==='reinforcement'?' (reinforcement)':'';e.title='Follow '+h.name+role;e.setAttribute('aria-label','Follow '+h.name+role);
     portrait(k,t,v);
     const em=document.createElement('em'),bar=document.createElement('i'),fill=document.createElement('b');em.textContent=h.name.split(' ').pop().length>9||/^(Doctor|Captain|Darth|Lord|Black|The|Green|Iron|Master|Scarlet|John|Wonder|Spider)/.test(h.name)?h.name:h.name.split(' ')[0];em.className=em.textContent.split(' ').some(w=>w.length>8)?'l':'';bar.append(fill);e.append(v,bar,em);$('s'+t).append(e);e.onclick=()=>follow(k);cards[k]={b:e,fill};
@@ -68,6 +69,7 @@ async function start(){
  // ---- camera
  const C={x:0,z:0,d:30,tx:0,tz:0,td:30,pitch:.92},shot={k:null,until:0};let mode='auto',intro=6.5,acc=0;
  const base=()=>innerWidth<innerHeight?43:innerHeight<480?28:33;let zoom=1;
+ const roomFor=h=>1+Math.max(0,h.size-2)*.09;
  function auto(v){mode=v?'auto':'free';if(v){focus=null;shot.until=0}$('auto').setAttribute('aria-pressed',v);mark()}
  function follow(k){const h=S.heroes.find(h=>h.hero===k);focus=k;mode='follow';intro=0;$('auto').setAttribute('aria-pressed',false);mark();if(h&&h.dead){C.tx=h.x;C.tz=h.z}}
  const mark=()=>{for(const k in cards)cards[k].b.classList.toggle('on',focus===k)};
@@ -75,10 +77,10 @@ async function start(){
   for(const h of H){const s=val(h)+(S.duel&&(S.duel.U===h||S.duel.V===h)&&S.t>S.duel.t-5?60:0);h.val=s;if(s>bs){bs=s;best=h}}if(!best)return;const cur=S.heroes.find(h=>h.hero===shot.k);
   if(hot.death&&S.t-hot.death<2.2&&cur&&Math.hypot(cur.x-hot.at[0],cur.z-hot.at[1])<14){C.tx+=(hot.at[0]-C.tx)*dt*2;C.tz+=(hot.at[1]-C.tz)*dt*2;C.td=base()*.78*zoom;return}
   if(!cur||cur.dead||cur.flee||S.t>shot.until&&best!==cur&&bs>(cur.val||0)*1.25||S.t>shot.until+9){let n=best;if(S.t>shot.until+9&&best===cur){const o=H.filter(h=>h!==cur&&Math.hypot(h.x-cur.x,h.z-cur.z)>14&&h.val>bs*.45).sort((a,b)=>b.val-a.val);if(o[0])n=o[0]}shot.k=n.hero;shot.until=S.t+7}
-  const h=S.heroes.find(h=>h.hero===shot.k);let x=h.x*2.5,z=h.z*2.5,w=2.5;for(const u of S.units)if(!u.dead){const d=Math.hypot(u.x-h.x,u.z-h.z);if(d<9){const q=u.hero?1.2:.16;x+=u.x*q;z+=u.z*q;w+=q}}C.tx=x/w;C.tz=z/w;C.td=base()*(bs>25?.92:.84)*zoom}
+  const h=S.heroes.find(h=>h.hero===shot.k);let x=h.x*2.5,z=h.z*2.5,w=2.5,big=h;for(const u of S.units)if(!u.dead){const d=Math.hypot(u.x-h.x,u.z-h.z);if(d<9){const q=u.hero?1.2*Math.max(1,u.size*.4):.16;if(u.size>big.size)big=u;x+=u.x*q;z+=u.z*q;w+=q}}C.tx=x/w;C.tz=z/w;C.td=base()*(bs>25?.92:.84)*zoom*roomFor(big)}
  const sv={x:0,z:0};
  function camera(dt){if(intro>0&&mode==='auto'){intro-=dt;const k=1-Math.max(0,intro)/6.5,e=k*k*(3-2*k);C.x=C.tx=-13+13*e;C.z=C.tz=10-10*e;C.d=C.td=62-31*e;C.pitch=.74+.18*e;sv.x=sv.z=0}
-  else{if(mode==='auto')direct(dt);else if(mode==='follow'){const h=S.heroes.find(h=>h.hero===focus);if(h&&!h.dead){C.tx=h.x;C.tz=h.z}C.td=base()*.82*zoom}else C.td=base()*zoom;
+  else{if(mode==='auto')direct(dt);else if(mode==='follow'){const h=S.heroes.find(h=>h.hero===focus);if(h&&!h.dead){C.tx=h.x;C.tz=h.z}C.td=base()*.82*zoom*(h?roomFor(h):1)}else C.td=base()*zoom;
    const far=Math.hypot(C.tx-C.x,C.tz-C.z),w=mode==='free'?14:far>26?2.6:2.1;for(const a of['x','z']){const acc=w*w*(C['t'+a]-C[a])-2*w*sv[a];sv[a]+=acc*dt;C[a]+=sv[a]*dt}C.d+=(C.td-C.d)*Math.min(1,dt*2);C.pitch+=(.92-C.pitch)*Math.min(1,dt*2)}
   C.x=Math.max(-HX,Math.min(HX,C.x));C.z=Math.max(-HZ,Math.min(HZ,C.z));const y=Math.max(0,land(C.x,C.z))*.6+.8,sh=calm?0:fx.shake*.35;
   cam.position.set(C.x+(Math.random()-.5)*sh,y+Math.sin(C.pitch)*C.d+(Math.random()-.5)*sh,C.z+Math.cos(C.pitch)*C.d);cam.lookAt(C.x,y,C.z);
@@ -88,13 +90,13 @@ async function start(){
  function people(alpha){for(const k in crowds)crowds[k].begin();cam.updateMatrixWorld();fr.setFromProjectionMatrix(pm.multiplyMatrices(cam.projectionMatrix,cam.matrixWorldInverse));let nd=0,nb=0;const pad=5;
   for(const u of S.units){if(u.gone)continue;const x=u.px+(u.x-u.px)*alpha,z=u.pz+(u.z-u.pz)*alpha;let y=u.y;let v=seen.get(u.id);if(!v)seen.set(u.id,v={a:u.anim,at:u.at,f:0,p:0,b:1});
    const c=crowds[u.kind],an=anim;if(v.at!==u.at||v.a!==u.anim){v.p=v.f;v.b=0;v.a=u.anim;v.at=u.at}v.f=frameOf(an,u.anim,(S.t-u.at)*u.rate);v.b=Math.min(1,v.b+step*(u.dead?14:8));
-   P.set(x,y+.8,z);sph.radius=pad;if(!fr.intersectsSphere(sph))continue;
+   P.set(x,y+.8,z);sph.radius=pad+u.size*1.5;if(!fr.intersectsSphere(sph))continue;
    if(u.dead&&S.t-u.dead>11&&!u.hero)y-=(S.t-u.dead-11)*.25;if(u.rise){const k=(S.t-u.rise)/.9;if(k<1)y-=(1-k)*1.3;else u.rise=0}
-   c.put(x,y,z,u.face,v.f,v.p,v.b,c.k*u.size,u.flash*(u.hero?.1:.32),u.slow>S.t&&!u.dead?(u.team?1:2):0,u.buff>S.t||u.ward>S.t?1:0,u.hero?wide(u.hero):0);
-   if(!u.dead){const q=nd++*4,h=u.hero,col=u.team?c1:c0,D=disc.a.array,E=disc.b.array;if(nd<400){D[q]=x;D[q+1]=height(x,z)+.06;D[q+2]=z;D[q+3]=h?2.3*Math.max(1,u.size*.85):1.05;E[q]=col.r;E[q+1]=col.g;E[q+2]=col.b;E[q+3]=h?.95:.36}
-    if(!h&&u.hp<u.max&&nb<400){const w=nb*4,B=bars.a.array;B[w]=x;B[w+1]=y+1.75;B[w+2]=z;B[w+3]=u.hp/u.max;bars.b.array[nb++]=u.team}}}
+   c.put(x,y,z,u.face,v.f,v.p,v.b,c.k*u.size,u.flash*(u.hero?.1:.32),u.slow>S.t&&!u.dead?(u.team?1:2):0,u.buff>S.t||u.ward>S.t?1:0,0);
+   if(!u.dead){const q=nd++*4,h=u.hero,col=u.team?c1:c0,D=disc.a.array,E=disc.b.array;if(nd<400){D[q]=x;D[q+1]=height(x,z)+.06;D[q+2]=z;D[q+3]=h?2.3*Math.max(.72,(u.size/1.2)**.75):1.05*Math.max(1,u.size);E[q]=col.r;E[q+1]=col.g;E[q+2]=col.b;E[q+3]=h?.95:.36}
+    if(!h&&u.hp<u.max&&nb<400){const w=nb*4,B=bars.a.array;B[w]=x;B[w+1]=y+.3+1.4*u.size;B[w+2]=z;B[w+3]=u.hp/u.max;bars.b.array[nb++]=u.team}}}
   for(const k in crowds)crowds[k].end();disc.g.instanceCount=Math.min(400,nd);disc.a.needsUpdate=disc.b.needsUpdate=true;bars.g.instanceCount=nb;bars.a.needsUpdate=bars.b.needsUpdate=true}
- function labels(alpha){const W=cv.clientWidth,Hh=cv.clientHeight;for(const h of S.heroes){const g=tags[h.hero];P.set(h.px+(h.x-h.px)*alpha,h.y+1.65*h.size,h.pz+(h.z-h.pz)*alpha).project(cam);const off=h.dead||P.z>1||Math.abs(P.x)>1.1||Math.abs(P.y)>1.1;if(g.off!==off){g.d.style.display=off?'none':'';g.off=off}if(!off)g.d.style.transform=`translate(${((P.x*.5+.5)*W).toFixed(1)}px,${((-P.y*.5+.5)*Hh-26).toFixed(1)}px)`;if(g.said!=null&&!off){const k=(S.t-g.said)/1.6;g.u.style.opacity=k>1||k<0?0:Math.min(1,k*7,(1-k)*3.5);g.u.style.transform=`translate(-50%,${(4-k*16).toFixed(1)}px)`;if(k>1)g.said=null}const r=Math.max(0,h.hp/h.max);if(Math.abs((g.r??-1)-r)>.004){g.r=r;g.b.style.width=cards[h.hero].fill.style.width=r*100+'%';cards[h.hero].b.classList.toggle('low',r<.3)}}}
+ function labels(alpha){const W=cv.clientWidth,Hh=cv.clientHeight;for(const h of S.heroes){const g=tags[h.hero];P.set(h.px+(h.x-h.px)*alpha,h.y+(h.size>2?1.9:1.65)*h.size,h.pz+(h.z-h.pz)*alpha).project(cam);const off=h.dead||P.z>1||Math.abs(P.x)>1.1||Math.abs(P.y)>1.1;if(g.off!==off){g.d.style.display=off?'none':'';g.off=off}if(!off)g.d.style.transform=`translate(${((P.x*.5+.5)*W).toFixed(1)}px,${((-P.y*.5+.5)*Hh-26).toFixed(1)}px)`;if(g.said!=null&&!off){const k=(S.t-g.said)/1.6;g.u.style.opacity=k>1||k<0?0:Math.min(1,k*7,(1-k)*3.5);g.u.style.transform=`translate(-50%,${(4-k*16).toFixed(1)}px)`;if(k>1)g.said=null}const r=Math.max(0,h.hp/h.max);if(Math.abs((g.r??-1)-r)>.004){g.r=r;g.b.style.width=cards[h.hero].fill.style.width=r*100+'%';cards[h.hero].b.classList.toggle('low',r<.3)}}}
  let hudT=0;function hud(){if(film?0:performance.now()-hudT<120)return;hudT=performance.now();for(const d of[...$('feed').children]){const a=S.t-d.born;if(a>7)d.remove();else d.style.opacity=a>6.3?0:1}$('n0').textContent=S.left[0];$('n1').textContent=S.left[1];$('clock').textContent=(S.t/60|0)+':'+String(S.t%60|0).padStart(2,'0');
   const W=mc.width,H=mc.height,mX=x=>(x/HX*.5+.5)*W,mZ=z=>(z/HZ*.5+.5)*H;mx.drawImage(mp,0,0,W,H);for(const u of S.units)if(!u.dead&&!u.hero){mx.fillStyle=u.team?'#ff6a5e':'#8fc0ff';mx.fillRect(mX(u.x)-2.5,mZ(u.z)-2.5,5,5)}
   for(const h of S.heroes)if(!h.dead){mx.beginPath();mx.arc(mX(h.x),mZ(h.z),9,0,7);mx.fillStyle=TEAM[h.team];mx.fill();mx.lineWidth=3;mx.strokeStyle=focus===h.hero?'#ffe08a':'#fff';mx.stroke()}else{mx.strokeStyle=TEAM[h.team];mx.lineWidth=4;const x=mX(h.x),z=mZ(h.z);mx.beginPath();mx.moveTo(x-6,z-6);mx.lineTo(x+6,z+6);mx.moveTo(x+6,z-6);mx.lineTo(x-6,z+6);mx.stroke()}
