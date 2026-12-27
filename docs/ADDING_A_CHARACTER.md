@@ -66,6 +66,7 @@ The rest are process and must be answered in the PR description.
 ## 6. Tags and synergies
 - Lore entry (short, biography, powers, feats, limitations, sources) where the pool uses lore files.
 - Chemistry groups: film/team groups, archetype groups, broad tags (Sorcerers, Colors). NBA is excluded from archetype and tag groups. Per-pool caps apply except the Sorcerers tag.
+- Story role: if the character is a villain, anti-hero, Support Staff (trainer, master, teacher, guide) or Observer (non-combatant), list them in `data/story-roles.js`. Anyone not listed counts as a hero; the NBA has no story role.
 - Sidekick or lead status for bench chemistry; specialist and commander specialties where documented.
 
 ## 7. Variants (all-or-nothing)
