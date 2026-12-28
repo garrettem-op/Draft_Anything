@@ -150,7 +150,7 @@ test('sweep: every ledger decision (196 bases x 16 tags, 47 forms x 16 tags, Inv
       cells++;
     }
   }
-  assert.equal([...grounded].filter(k=>!k.includes('|')).length,133);assert.equal([...grounded].filter(k=>k.includes('|')).length,30);
+  assert.equal([...grounded].filter(k=>!k.includes('|')).length,99);assert.equal([...grounded].filter(k=>k.includes('|')).length,31);
   assert.equal(bases,1454);assert.equal(forms,324);assert.equal(cells,1778*16);
 });
 

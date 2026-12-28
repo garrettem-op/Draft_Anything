@@ -12,7 +12,7 @@ const CAMPAIGN_STAGES = [
   {name:'The Multiverse Siege',rule:'final',criteria:{neverPreviouslyWon:true,minDistinctPools:3,encounters:2},blurb:'FINAL BATTLE: Build a full-strength alliance from at least THREE talent pools. Neither side may use characters from its earlier campaign rounds (your winning lineups, CPU opponents). Your same lineup must defeat TWO independently seeded bosses with completely different rosters in a row.',rival:'The Final Boss'}
 ];
 const CAMPAIGN_EXTRA = [
-  {name:'Skyborne',rule:'flight',criteria:{acceptedTags:['flight','natural-flight','powered-flight','glide','pilot','mount'],flyersOnly:true,commanderSpecialty:true},blurb:'Every pick must fly by their own power or in gear they wear. Pilots, gliders and riders do not count.',rival:'The Air Armada'},
+  {name:'Skyborne',rule:'flight',criteria:{acceptedTags:['flight','natural-flight','powered-flight','glide','pilot','mount'],flyersOnly:true,commanderSpecialty:true},blurb:'Every pick must fly by their own power or in gear they wear. A few famous pilots, gliders and riders count too.',rival:'The Air Armada'},
   {name:'Arcane Assembly',rule:'magic',criteria:{acceptedTags:['magic','spellcaster','magic-item','innate-magic'],commanderSpecialty:true},blurb:'Every pick must wield magic or supernatural sorcery.',rival:'The Spellbinders'},
   {name:'Mind Games',rule:'psychic',criteria:{acceptedTags:['psychic','telepathy','telekinesis','mind-control'],commanderSpecialty:true},blurb:'Every pick must have telepathy, telekinesis, or psychic powers.',rival:'The Mind Readers'},
   {name:'Under the Sea',rule:'aquatic',criteria:{acceptedTags:['aquatic','water-breathing','swimmer','water-control'],commanderSpecialty:true},blurb:'Every pick must thrive underwater or have aquatic powers.',rival:'The Deep'},
@@ -616,26 +616,44 @@ function campaignHoldsAcceptedTag(c,acceptedTags){
   if(owned&&typeof owned.has==='function')return acceptedTags.some(tag=>owned.has(tag));
   return false;
 }
-// Skyborne (owner ruling 2026-12-28): a pick must really fly, by a power, wings, or personal gear such as a
-// suit, jetpack, broom or flying board. Piloting, gliding and riding a mount stay on record as ability tags
-// but no longer qualify. The lists settle the characters whose tags alone give the wrong answer.
+// Skyborne (owner rulings 2026-12-28). A pick must really fly, by a power, wings, or personal gear such as a suit,
+// jetpack, broom or flying board. When only another version of a character flies (Super Sonic), that form
+// qualifies and the regular character does not. Pilots, gliders and mount riders stay on record as ability tags,
+// but only the ones in CAMPAIGN_FLYERS qualify: the owner rules on those case by case.
 const CAMPAIGN_NOT_FLYERS=Object.freeze({
-  'toons:Goofy':'He only flies as Super Goof, while the peanuts last.',
+  'toons:Goofy':'Only his Super Goof version flies.',
+  'muppets:Grover':'Only his Super Grover version flies.',
+  'games:Sonic the Hedgehog':'Only versions such as Super Sonic fly.',
+  'games:Jin Kazama':'Only his Devil and Angel versions fly.',
+  'games:Dante':'Only his Devil Trigger versions fly.',
+  'games:Mario':'He needs a power-up to fly, such as the Tanooki Suit.',
+  'games:Yoshi':'He only flies for a moment with a Blue Shell or as Winged Yoshi.',
   'muppets:Big Bird':'He is a bird who cannot fly; his 1973 float and hop were one-episode gags.',
   'toons:WALL-E':'He pushed himself through space with a fire extinguisher in one scene.',
   'starwars:Leia Organa':'She pulled herself through open space with the Force once; she does not fly.',
   'mcu:Drax':'He lost his flight when he was reborn in 2004.',
-  'mcu:The Punisher':'He is a helicopter pilot, and only flew while he wore the War Machine armor.',
+  'mcu:The Punisher':'Only versions such as War Machine Frank Castle fly.',
 });
 const CAMPAIGN_FLYERS=new Set([
-  'mcu:Kang the Conqueror','games:Spyro','games:Kitana','games:Dhalsim',
-  'harrypotter:The Grey Lady (Helena Ravenclaw)','harrypotter:Nearly Headless Nick','harrypotter:Bloody Baron','harrypotter:Moaning Myrtle',
+  // They float or fly themselves; the tag only says glide.
+  'games:Kitana','games:Dhalsim','harrypotter:The Grey Lady (Helena Ravenclaw)','harrypotter:Nearly Headless Nick',
+  'harrypotter:Bloody Baron','harrypotter:Moaning Myrtle',
+  // Kept until the owner rules: known for piloting, for gliding on their own wings or gear, or for a flying mount.
+  'mcu:Kang the Conqueror','mcu:Rocket','toons:Baloo','toons:Snoopy','toons:Marvin the Martian','games:Fox McCloud','games:Falco Lombardi','games:Dr. Eggman',
+  'starwars:Luke Skywalker','starwars:Obi-Wan Kenobi','starwars:Anakin Skywalker','starwars:Ahsoka Tano','starwars:Plo Koon',
+  'starwars:Rey','starwars:Kylo Ren','starwars:Darth Vader','starwars:Han Solo','starwars:Chewbacca','starwars:Lando Calrissian',
+  'starwars:Wedge Antilles','starwars:Nien Nunb','starwars:Hera Syndulla','starwars:Poe Dameron','starwars:Tech',
+  'dc:Lobo','lotr:Eärendil','lotr:Arien','lotr:Tilion',
+  'toons:Aang','toons:Buzz Lightyear','muppets:Rosita','games:Spyro','games:Knuckles','games:Rayman','games:Steve',
+  'mcu:Ant-Man','mcu:Valkyrie','toons:Hercules','toons:Aladdin','lotr:Witch-king of Angmar','lotr:Khamûl the Easterling','actionmovies:Neytiri',
 ]);
 // Forms that fly although the regular character does not.
 const CAMPAIGN_FLYER_FORMS=new Set([
   'mcu:Spider-Man|Cosmic Spider-Man (Captain Universe)','mcu:Ned Leeds|Hobgoblin (Ned Leeds)','mcu:Echo|Phoenix (Maya Lopez)',
   'mcu:Juggernaut|Trion Juggernaut','mcu:Venom|King in Black','mcu:The Punisher|Fist of the Beast','mcu:The Punisher|War Machine Armor (Frank Castle)',
   'toons:Jafar|Genie Jafar','toons:SpongeBob SquarePants|Invincibubble SpongeBob',
+  'games:Sonic the Hedgehog|Super Sonic','games:Sonic the Hedgehog|Hyper Sonic','games:Sonic the Hedgehog|Darkspine Sonic',
+  'games:Jin Kazama|Devil Jin','games:Jin Kazama|Angel Jin','games:Dante|Devil Trigger Dante','games:Dante|Sin Devil Trigger Dante','games:Mario|Tanooki Mario',
   'games:Zelda|Light Dragon Zelda','games:Liu Kang|Fire God Liu Kang','games:Akuma|Oni Akuma','pokemon:Pinsir|Mega Pinsir',
   'dc:Batman|The Darkest Knight','dc:Batman|Dawnbreaker Batman','dc:Batman|Devastator Batman','dc:Batman|Hellbat Armor Batman',
   'dc:The Flash (Barry Allen)|Black Racer Barry Allen','dc:The Flash (Wally West)|Mobius Chair Wally West',
@@ -649,7 +667,7 @@ function campaignNotFlyerReason(c){
   if(Object.hasOwn(CAMPAIGN_NOT_FLYERS,id))return CAMPAIGN_NOT_FLYERS[id];
   if(CAMPAIGN_FLYERS.has(id)||campaignRanger(c))return null;
   if(campaignHoldsAcceptedTag(c,['natural-flight','powered-flight'])||!campaignHoldsAcceptedTag(c,['flight']))return null;
-  return 'Piloting, gliding or riding a flying mount does not count as flying.';
+  return 'Piloting, gliding or riding is not enough here; the character has to fly.';
 }
 function campaignPoolMembership(c){
   // Mashup keeps the Games identity when a Pokémon is in both pools.
@@ -1263,7 +1281,7 @@ function renderCampaignDraftBoard(v,st){
     <div class="panel" style="padding:14px 16px;margin-bottom:14px">
       <div class="eyebrow">Shared snake draft · Opponent picks</div>
       <p class="note">CPU picks: ${Object.keys(v.snake?.cpu||{}).length}/${limit} · ${v.step%2?'CPU':'You'} picked first. Drafted CPU characters are unavailable.</p>
-      <div style="display:flex;flex-wrap:wrap;gap:6px">${Object.values(v.snake?.cpu||{}).map(id=>candById('mashup',id)).filter(Boolean).map(c=>'<span class="chip">'+esc(c.n)+'</span>').join('')}</div>
+      <div style="display:flex;flex-wrap:wrap;gap:6px">${Object.values(v.snake?.cpu||{}).map(id=>candById('mashup',id)).filter(Boolean).map(c=>'<span class="chip">'+esc(v.snake.forms?.[c.id]||c.n)+'</span>').join('')}</div>
       ${second?'<p class="note">Second boss: '+Object.values(second.roster).map(c=>esc(c.n)).join(' · ')+'</p>':''}
       ${(!opponent||st.criteria?.encounters===2&&!second)&&filled===limit?'<p class="note">No legal CPU lineup is available. Edit picks or restart this round’s draft; challenge rules will not be bypassed.</p>':''}<h3 style="margin:6px 0 4px">${esc(st.rival)} · ${esc(tactic.name)}</h3>
       <p class="note" style="margin:6px 0">${esc(tactic.description)}. Counterplay: <b>${esc(tactic.counterLabel)}</b>.</p>

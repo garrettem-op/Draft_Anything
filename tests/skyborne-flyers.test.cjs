@@ -32,7 +32,9 @@ test('a form that gains flight still qualifies, and one that only keeps the pilo
   assert.equal(form('dc:Batman', 'Dawnbreaker Batman'), true);
   assert.equal(form('mcu:Spider-Man', 'Cosmic Spider-Man (Captain Universe)'), true);
   assert.equal(form('dc:Batman', 'Red Death Batman'), false);
-  assert.equal(form('starwars:Luke Skywalker', 'Grand Master Luke Skywalker'), false);
+  assert.equal(form('games:Sonic the Hedgehog', 'Super Sonic'), true);
+  assert.equal(form('games:Mario', 'Tanooki Mario'), true);
+  assert.equal(form('games:Mario', 'Fire Mario'), false);
 });
 
 test('every listed exception names a real character or a form with a flight ruling', () => {

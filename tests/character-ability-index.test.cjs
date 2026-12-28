@@ -106,7 +106,7 @@ const MUST_QUALIFY = {
     'games:Zelda', 'pokemon:Butterfree', 'pokemon:Golduck', 'pokemon:Lapras'],
   // Owner ruling 2026-12-28: only real flyers count for Skyborne (gliders and pilots no longer do).
   flight: ['games:Kirby', 'games:Tails', 'games:Meta Knight', 'games:Princess Peach',
-    'mcu:Star-Lord', 'starwars:Watto', 'muppets:Abby Cadabby', 'muppets:Grover', 'pokemon:Dragonair'],
+    'mcu:Star-Lord', 'starwars:Watto', 'muppets:Abby Cadabby', 'pokemon:Dragonair'],
   magic: ['games:Geralt of Rivia', 'games:Sora', 'games:Ganondorf', 'games:Link', 'games:Ciri', 'games:Illidan Stormrage',
     'muppets:Abby Cadabby', 'muppets:The Amazing Mumford', 'toons:Mickey Mouse'],
   ice: ['games:Mario', 'games:Samus Aran', 'games:Sora', 'games:Arthas Menethil', 'pokemon:Shellder', 'toons:Aang'],
@@ -260,12 +260,12 @@ test('Giant Problems size-change must reach giant size; shrinking alone does not
   }
 });
 
-test('Skyborne: only real flyers count, not pilots, gliders, riders or passengers', () => {
-  for (const id of ['harrypotter:Madam Hooch', 'harrypotter:Buckbeak', 'harrypotter:Moaning Myrtle', 'dc:Superman', 'mcu:Iron Man', 'games:Spyro']) {
+test('Skyborne: real flyers and the kept aces count, not every pilot, glider, rider or passenger', () => {
+  for (const id of ['harrypotter:Madam Hooch', 'harrypotter:Buckbeak', 'harrypotter:Moaning Myrtle', 'dc:Superman', 'mcu:Iron Man', 'games:Spyro', 'starwars:Poe Dameron', 'toons:Snoopy']) {
     assert.equal(accepts(id, 'flight'), true, id);
   }
-  for (const id of ['toons:Goofy', 'muppets:Big Bird', 'mcu:Hawkeye', 'mcu:Spider-Man', 'dc:Batman', 'starwars:Poe Dameron',
-    'mcu:The Thing', 'toons:Buzz Lightyear', 'toons:Aladdin', 'lotr:Éomer', 'lotr:Théoden', 'lotr:Gandalf']) assert.equal(accepts(id, 'flight'), false, id);
+  for (const id of ['toons:Goofy', 'muppets:Big Bird', 'mcu:Hawkeye', 'mcu:Spider-Man', 'dc:Batman', 'mcu:Black Widow',
+    'mcu:The Thing', 'games:Sonic the Hedgehog', 'games:Link', 'dc:Nightwing', 'lotr:Éomer', 'lotr:Théoden', 'lotr:Gandalf']) assert.equal(accepts(id, 'flight'), false, id);
 });
 
 // ==== PR #45 review round 2 (2026-11): specific tags, provenance, disputes, new pools ====

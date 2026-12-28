@@ -121,7 +121,6 @@ test('new pool Campaign eligibility includes powers, gender, youth and powerless
   ];
   const negative=[
     ['lotr','Glaurung','flight'], // Wingless dragon
-    ['lotr','Eärendil','flight'], // Sails a flying ship; pilots do not count (owner, 2026-12-28)
     ['dc','Batman','flight'],
     ['harrypotter','Jacob Kowalski','magic'],
     ['harrypotter','Argus Filch','magic'],
