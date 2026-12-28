@@ -1282,6 +1282,7 @@ html.draft-active.h2h-scrollable .field-wrap .side-node{
 html.draft-active .picker.open.lobby, .picker.open.lobby.camp-keyboard { height: auto; max-height: none; min-height: 0; }
 .picker:not(.lobby) .lobby-main { display: contents; }
 .picker.lobby .lobby-main { display: flex; flex-direction: column; min-width: 0; min-height: 0; height: 100%; max-height: 100%; align-self: stretch; background: rgba(20, 24, 52, .82); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
+.lobby-grab { display: none; }
 .picker.lobby .lobby-main .picker-head { background: none; border-bottom: 1px solid var(--line); }
 .picker.lobby .lobby-main .picker-head .h { color: var(--ink); }
 .picker.lobby .lobby-main .picker-tools input { background: var(--panel2); color: var(--ink); border-color: var(--line); }
@@ -1381,6 +1382,13 @@ canvas.lobby-lineup.strip { display: none; }
   .picker.lobby .lobby-main .hero-preview .who small { font-size: 12px; }
   .picker.lobby .lobby-main .hero-preview .hero-lock { font-size: 15px; padding: 10px 14px; }
   .picker.open.lobby.camp-keyboard { bottom: var(--camp-keyboard-inset, 0px); }
+  /* The character picker drags up over the teams to full screen and swipes back down (battle-viewer/lobby.js). */
+  .lobby-grab { display: grid; place-items: center; flex: none; width: 100%; height: 24px; margin: 0 0 -8px; padding: 0; border: 0; background: none; cursor: grab; }
+  .lobby-grab i { width: 44px; height: 5px; border-radius: 3px; background: #7f88b8; }
+  .lobby-grab, .picker.lobby .picker-head, .picker.lobby .picker-current { touch-action: none; }
+  html.lobby-full .picker.open.lobby:not(.v3-lobby) .lobby-main { margin-top: calc(-1 * var(--lobby-lift, 0px)); height: calc(100% + var(--lobby-lift, 0px)); max-height: none; z-index: 2; background: #141834; transform: translateY(var(--lobby-shift, 0px)); }
+  html.lobby-full.lobby-settling .picker.open.lobby .lobby-main { transition: transform .22s ease-out; }
+  html.lobby-full:not(.lobby-moving) .picker.open.lobby:not(.v3-lobby) .lobby-team { visibility: hidden; }
 }
 
 /* ---- Hero-select look for the whole Campaign page and for the field in every mode ---- */
@@ -1590,7 +1598,7 @@ html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; heig
 <script src="data/campaign-audits/earth.js?v=20261228-jiren1"></script>
 <script src="data/campaign-audits/animal.js?v=20261228-jiren1"></script>
 <script src="data/campaign-highlights.js?v=20261227"></script>
-<script src="data/campaign.js?v=20261227-highlights"></script>
+<script src="data/campaign.js?v=20261228-drag1"></script>
 <!-- Stand-in figures, the battle viewer and the hero-select lobby. Presentation only. -->
 <script src="battle-viewer/looks.js?v=20261228-jiren1"></script>
 <script src="battle-viewer/avatars.js?v=20261228-jiren1"></script>
@@ -1602,7 +1610,7 @@ html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; heig
 <script src="battle-viewer/viewer.js?v=20261227-finishers"></script>
 <script src="battle-viewer/sounds.js?v=20261227-barrage"></script>
 <script src="battle-viewer/record.js?v=20261227-finishers"></script>
-<script src="battle-viewer/lobby.js?v=20261228-jiren1"></script>
+<script src="battle-viewer/lobby.js?v=20261228-drag1"></script>
 <script src="data/team-names.js"></script>
 <script src="data/daily-grid.js"></script>
 <script src="data/tap-one.js?v=20261214-tiers"></script>
@@ -5351,7 +5359,7 @@ function dealLobbyHTML(o) {
   }).join('');
   return `<div class="panel picker open lobby deal-lobby" role="dialog" aria-modal="true" aria-label="Choose a character from your three-card hand">
     ${lobbyTeamHTML(o.sport, o.roster, { name: o.name, key: o.key, placing: !!chosen, readOnly: !chosen })}
-    <div class="lobby-main">${o.headExtra || ''}<div class="picker-head"><div class="row" style="justify-content:space-between;flex-wrap:nowrap"><div><div class="eyebrow">${esc(o.eyebrow)}</div><h3 class="h">${chosen ? 'Place ' + esc(chosen.n) : 'Choose your character'}</h3></div>
+    <div class="lobby-main">${window.DA_HERO_LOBBY?.grabHTML?.()||''}${o.headExtra || ''}<div class="picker-head"><div class="row" style="justify-content:space-between;flex-wrap:nowrap"><div><div class="eyebrow">${esc(o.eyebrow)}</div><h3 class="h">${chosen ? 'Place ' + esc(chosen.n) : 'Choose your character'}</h3></div>
       <div class="row" style="flex-wrap:nowrap">${o.actions || ''}</div></div></div>
       ${preview}
       <div class="picker-list-shell"><div class="plist hero-grid deal-grid">${grid}</div></div></div>
@@ -5438,7 +5446,7 @@ function pickerHTML(o) {
   const pos = sp.pos.find(p => p.id === o.sel);
   // Every draft uses the full-screen hero-select lobby (Head-to-Head shows its pick clock inside it).
   return `${o.lobby ? lobbyTeamHTML(o.sportKey, o.roster, { sel: o.sel, name: o.teamName, key: o.key || 'champ' }) : ''}
-    <div class="lobby-main">${o.headExtra || ''}<div class="picker-head"><div class="row"><div><div class="eyebrow">${esc(o.title || 'Pick your')}</div><h3 class="h">${esc(pos.nm)}</h3></div>
+    <div class="lobby-main">${window.DA_HERO_LOBBY?.grabHTML?.()||''}${o.headExtra || ''}<div class="picker-head"><div class="row"><div><div class="eyebrow">${esc(o.title || 'Pick your')}</div><h3 class="h">${esc(pos.nm)}</h3></div>
       <div class="row" style="flex-wrap:nowrap">${o.canRemove ? `<button class="btn small" data-act="c-remove">Remove</button>` : ''}${o.closeAct ? `<button class="btn small" data-act="${o.closeAct}" aria-label="Close picker">Done</button>` : ''}</div></div>
       <div class="needs" title="What this role leans on most">${needsText(pos).map(n => `<span>${n}</span>`).join('')}</div></div>
     ${pickerCurrentHTML(o.roster?.[o.sel],pos,{pickAct:o.pickAct,readOnly:o.readOnly,infoAct:'char-info'})}
