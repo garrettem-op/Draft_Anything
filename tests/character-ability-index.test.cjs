@@ -13,6 +13,8 @@ const matrix = engineMatrix(game);
 const byId = new Map(game.roster.map(c => [c.id, c]));
 const get = id => { const c = byId.get(id); assert.ok(c, id + ' is not on the roster'); return c; };
 const accepts = (id, tag) => game.allowed(get(id), tag);
+// Skyborne only takes real flyers (owner ruling 2026-12-28); pilots, gliders and riders keep their ability tags.
+const grounded = (c, rule) => rule === 'flight' && !!game.ctx.campaignNotFlyerReason?.(c);
 
 test('index lists every roster character in every pool exactly once, and nobody else', () => {
   assert.equal(game.roster.filter(c => LEGACY_POOL_IDS.includes(c.pool)).length, 967);
@@ -29,7 +31,7 @@ test('index lists every roster character in every pool exactly once, and nobody 
 test('index tags are broad power ids or specific family tags, and every broad tag is honored by Campaign validation', () => {
   for (const c of game.roster) for (const tag of game.tagIndex[c.pool][c.n]) {
     assert.ok(POWER_TAGS.includes(tag) || BROAD_OF[tag], c.id + ' has unknown tag ' + tag);
-    if (POWER_TAGS.includes(tag)) assert.equal(game.allowed(c, tag), true, c.id + ' is indexed as ' + tag + ' but Campaign rejects it');
+    if (POWER_TAGS.includes(tag)) assert.equal(game.allowed(c, tag), !grounded(c, tag), c.id + ' is indexed as ' + tag + ' but Campaign rejects it');
   }
 });
 
@@ -82,7 +84,7 @@ test('disputes and research-queue entries are well formed and not silently grant
 test('evidence records are the reason a character qualifies, not just a duplicate', () => {
   // Every curated record must be reachable through characterAbilityEvidence (first record per tag).
   for (const [id, facts] of Object.entries(game.abilities)) for (const f of facts) {
-    assert.equal(accepts(id, f.tag), true, id + ' has ' + f.tag + ' evidence but is rejected');
+    assert.equal(accepts(id, f.tag), !grounded(get(id), f.tag), id + ' has ' + f.tag + ' evidence but is rejected');
   }
 });
 
@@ -102,10 +104,9 @@ const MUST_QUALIFY = {
     'starwars:Asajj Ventress', 'starwars:Savage Opress', 'starwars:Grand Inquisitor', 'starwars:Reva',
     'starwars:Supreme Leader Snoke', 'mcu:Mantis', 'mcu:Heimdall', 'games:M. Bison', 'games:Sarah Kerrigan',
     'games:Zelda', 'pokemon:Butterfree', 'pokemon:Golduck', 'pokemon:Lapras'],
-  // Owner ruling 2026-11-09: a documented glide counts for Skyborne.
-  flight: ['toons:Buzz Lightyear', 'toons:Frozone', 'games:Knuckles', 'games:Steve', 'games:Fox McCloud', 'games:Kirby', 'games:Tails', 'games:Meta Knight', 'games:Princess Peach', 'games:Rayman',
-    'mcu:Star-Lord', 'mcu:Valkyrie', 'mcu:Rocket', 'starwars:Kanan Jarrus', 'starwars:Watto', 'starwars:Leia Organa',
-    'toons:Aang', 'toons:Hercules', 'toons:Elastigirl', 'muppets:Abby Cadabby', 'muppets:Grover', 'pokemon:Dragonair'],
+  // Owner ruling 2026-12-28: only real flyers count for Skyborne (gliders and pilots no longer do).
+  flight: ['games:Kirby', 'games:Tails', 'games:Meta Knight', 'games:Princess Peach',
+    'mcu:Star-Lord', 'starwars:Watto', 'muppets:Abby Cadabby', 'muppets:Grover', 'pokemon:Dragonair'],
   magic: ['games:Geralt of Rivia', 'games:Sora', 'games:Ganondorf', 'games:Link', 'games:Ciri', 'games:Illidan Stormrage',
     'muppets:Abby Cadabby', 'muppets:The Amazing Mumford', 'toons:Mickey Mouse'],
   ice: ['games:Mario', 'games:Samus Aran', 'games:Sora', 'games:Arthas Menethil', 'pokemon:Shellder', 'toons:Aang'],
@@ -247,7 +248,7 @@ test('index emits only element-specific tags; no generic element tag can cross-q
 test('tag-criteria engine grants exactly the reviewed index: no names, keywords or descriptions', () => {
   if (game.engine !== 'tag-criteria') return;
   for (const c of game.roster) for (const rule of game.themeRules) {
-    assert.equal(game.allowed(c, rule), game.tagIndex[c.pool][c.n].includes(rule), c.id + ' ' + rule);
+    assert.equal(game.allowed(c, rule), game.tagIndex[c.pool][c.n].includes(rule) && !grounded(c, rule), c.id + ' ' + rule);
   }
 });
 
@@ -259,11 +260,12 @@ test('Giant Problems size-change must reach giant size; shrinking alone does not
   }
 });
 
-test('Skyborne: pilots and aerial mounts count, ground riders and passengers do not', () => {
-  for (const id of ['starwars:Poe Dameron', 'mcu:The Thing', 'harrypotter:Madam Hooch', 'harrypotter:Buckbeak']) {
+test('Skyborne: only real flyers count, not pilots, gliders, riders or passengers', () => {
+  for (const id of ['harrypotter:Madam Hooch', 'harrypotter:Buckbeak', 'harrypotter:Moaning Myrtle', 'dc:Superman', 'mcu:Iron Man', 'games:Spyro']) {
     assert.equal(accepts(id, 'flight'), true, id);
   }
-  for (const id of ['lotr:Éomer', 'lotr:Théoden', 'lotr:Gandalf']) assert.equal(accepts(id, 'flight'), false, id);
+  for (const id of ['toons:Goofy', 'muppets:Big Bird', 'mcu:Hawkeye', 'mcu:Spider-Man', 'dc:Batman', 'starwars:Poe Dameron',
+    'mcu:The Thing', 'toons:Buzz Lightyear', 'toons:Aladdin', 'lotr:Éomer', 'lotr:Théoden', 'lotr:Gandalf']) assert.equal(accepts(id, 'flight'), false, id);
 });
 
 // ==== PR #45 review round 2 (2026-11): specific tags, provenance, disputes, new pools ====

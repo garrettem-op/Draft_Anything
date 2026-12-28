@@ -35,7 +35,7 @@ test('Skyborne corrects seven previously rejected picks with no knowledge API ca
     present('pokemon','Articuno'),
     present('pokemon','Zapdos'),
     present('games','Alduin'),
-    present('starwars','Anakin Skywalker'),
+    present('starwars','Watto'),
     present('mcu','Ego'),
     present('starwars','Admiral Ackbar')
   ];

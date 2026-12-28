@@ -12,7 +12,7 @@ const CAMPAIGN_STAGES = [
   {name:'The Multiverse Siege',rule:'final',criteria:{neverPreviouslyWon:true,minDistinctPools:3,encounters:2},blurb:'FINAL BATTLE: Build a full-strength alliance from at least THREE talent pools. Neither side may use characters from its earlier campaign rounds (your winning lineups, CPU opponents). Your same lineup must defeat TWO independently seeded bosses with completely different rosters in a row.',rival:'The Final Boss'}
 ];
 const CAMPAIGN_EXTRA = [
-  {name:'Skyborne',rule:'flight',criteria:{acceptedTags:['flight','natural-flight','powered-flight','glide','pilot','mount'],commanderSpecialty:true},blurb:'Every pick must be a known flyer or aerial combatant.',rival:'The Air Armada'},
+  {name:'Skyborne',rule:'flight',criteria:{acceptedTags:['flight','natural-flight','powered-flight','glide','pilot','mount'],flyersOnly:true,commanderSpecialty:true},blurb:'Every pick must fly by their own power or in gear they wear. Pilots, gliders and riders do not count.',rival:'The Air Armada'},
   {name:'Arcane Assembly',rule:'magic',criteria:{acceptedTags:['magic','spellcaster','magic-item','innate-magic'],commanderSpecialty:true},blurb:'Every pick must wield magic or supernatural sorcery.',rival:'The Spellbinders'},
   {name:'Mind Games',rule:'psychic',criteria:{acceptedTags:['psychic','telepathy','telekinesis','mind-control'],commanderSpecialty:true},blurb:'Every pick must have telepathy, telekinesis, or psychic powers.',rival:'The Mind Readers'},
   {name:'Under the Sea',rule:'aquatic',criteria:{acceptedTags:['aquatic','water-breathing','swimmer','water-control'],commanderSpecialty:true},blurb:'Every pick must thrive underwater or have aquatic powers.',rival:'The Deep'},
@@ -616,6 +616,41 @@ function campaignHoldsAcceptedTag(c,acceptedTags){
   if(owned&&typeof owned.has==='function')return acceptedTags.some(tag=>owned.has(tag));
   return false;
 }
+// Skyborne (owner ruling 2026-12-28): a pick must really fly, by a power, wings, or personal gear such as a
+// suit, jetpack, broom or flying board. Piloting, gliding and riding a mount stay on record as ability tags
+// but no longer qualify. The lists settle the characters whose tags alone give the wrong answer.
+const CAMPAIGN_NOT_FLYERS=Object.freeze({
+  'toons:Goofy':'He only flies as Super Goof, while the peanuts last.',
+  'muppets:Big Bird':'He is a bird who cannot fly; his 1973 float and hop were one-episode gags.',
+  'toons:WALL-E':'He pushed himself through space with a fire extinguisher in one scene.',
+  'starwars:Leia Organa':'She pulled herself through open space with the Force once; she does not fly.',
+  'mcu:Drax':'He lost his flight when he was reborn in 2004.',
+  'mcu:The Punisher':'He is a helicopter pilot, and only flew while he wore the War Machine armor.',
+});
+const CAMPAIGN_FLYERS=new Set([
+  'mcu:Kang the Conqueror','games:Spyro','games:Kitana','games:Dhalsim',
+  'harrypotter:The Grey Lady (Helena Ravenclaw)','harrypotter:Nearly Headless Nick','harrypotter:Bloody Baron','harrypotter:Moaning Myrtle',
+]);
+// Forms that fly although the regular character does not.
+const CAMPAIGN_FLYER_FORMS=new Set([
+  'mcu:Spider-Man|Cosmic Spider-Man (Captain Universe)','mcu:Ned Leeds|Hobgoblin (Ned Leeds)','mcu:Echo|Phoenix (Maya Lopez)',
+  'mcu:Juggernaut|Trion Juggernaut','mcu:Venom|King in Black','mcu:The Punisher|Fist of the Beast','mcu:The Punisher|War Machine Armor (Frank Castle)',
+  'toons:Jafar|Genie Jafar','toons:SpongeBob SquarePants|Invincibubble SpongeBob',
+  'games:Zelda|Light Dragon Zelda','games:Liu Kang|Fire God Liu Kang','games:Akuma|Oni Akuma','pokemon:Pinsir|Mega Pinsir',
+  'dc:Batman|The Darkest Knight','dc:Batman|Dawnbreaker Batman','dc:Batman|Devastator Batman','dc:Batman|Hellbat Armor Batman',
+  'dc:The Flash (Barry Allen)|Black Racer Barry Allen','dc:The Flash (Wally West)|Mobius Chair Wally West',
+  'harrypotter:Credence Barebone|Obscurial Credence','harrypotter:Rita Skeeter|Rita Skeeter (Beetle Animagus)',
+  'anime:Tobi (Obito Uchiha)|Ten-Tails Jinchūriki Obito',
+]);
+// Rangers whose only flight is an aircraft or a flying motorbike.
+const CAMPAIGN_RANGER_PILOTS=/^(Leo Corbett · Lost Galaxy|Carter Grayson|Scott Truman|Hunter Bradley|Kai Chen|Ethan James|Will Aton|Maya · Lost Galaxy|Ronny Robinson|Kendrix Morgan · Lost Galaxy)/;
+function campaignNotFlyerReason(c){
+  const id=c.pool+':'+c.n;
+  if(Object.hasOwn(CAMPAIGN_NOT_FLYERS,id))return CAMPAIGN_NOT_FLYERS[id];
+  if(CAMPAIGN_FLYERS.has(id)||campaignRanger(c))return null;
+  if(campaignHoldsAcceptedTag(c,['natural-flight','powered-flight'])||!campaignHoldsAcceptedTag(c,['flight']))return null;
+  return 'Piloting, gliding or riding a flying mount does not count as flying.';
+}
 function campaignPoolMembership(c){
   // Mashup keeps the Games identity when a Pokémon is in both pools.
   if(c.pool==='games'&&typeof getCands==='function'&&getCands('pokemon').some(p=>p.pool==='pokemon'&&p.n===c.n))
@@ -674,6 +709,10 @@ function campaignCriteriaResult(c,criteria,rule,side='player',v=S.campaign){
         return fail(campaignDispositionNote(c,rule)||'No verified '+rule+' ability tag or approved appeal is recorded for this character.',
           campaignDispositionNote(c,rule)?'reviewed-disposition':'missing-ability-evidence');
     }
+  }
+  if(criteria.flyersOnly){
+    const why=campaignNotFlyerReason(c);
+    if(why)return fail('Reviewed: '+why,'not-a-flyer');
   }
   if(criteria.auditedTag){
     const rec=campaignAuditRecord(criteria.auditedTag,c.pool+':'+c.n);
@@ -773,6 +812,8 @@ function campaignFormEligibility(base,active,rule,pos=null,side='player',v=S.cam
   if(history)return {allowed:false,reason:history,source:'campaign-history'};
   if(base.pool==='rangers'){
     const form=variantOptions(base).find(x=>x.name===active.n);
+    if(form && campaignCriteria(rule)?.flyersOnly && CAMPAIGN_RANGER_PILOTS.test(active.n))
+      return {allowed:false,reason:'Reviewed: '+form.wearer+' flies an aircraft or a flying bike, which does not count as flying.',source:'not-a-flyer'};
     if(form && Object.hasOwn(form.eligibility,rule))return {allowed:form.eligibility[rule],source:'ranger-incarnation',reason:form.origin+' · '+form.wearer};
   }
   if(initial.source==='commander-specialty'||rule==='underdog'||rule==='women')return initial;
@@ -795,6 +836,9 @@ function campaignFormEligibility(base,active,rule,pos=null,side='player',v=S.cam
     return {allowed:false,reason:campaignDispositionNote(base,rule,active.n)||reviewed.reason,source:'missing-form-evidence'};
   const evidence=CAMPAIGN_FORM_RULES[formKey];
   if((criteria?.trait||criteria?.acceptedTags)&&typeof evidence?.[rule]==='boolean'){
+    // A form is a flyer when the regular character is one, or when the form itself gains flight.
+    if(evidence[rule]&&criteria.flyersOnly&&!initial.allowed&&!CAMPAIGN_FLYER_FORMS.has(formKey))
+      return initial.source==='not-a-flyer'?initial:{allowed:false,reason:'Reviewed: '+active.n+' does not really fly in this form.',source:'not-a-flyer'};
     const allowed=evidence[rule];
     return {allowed,reason:active.n+(allowed?' qualifies in this form.':' does not qualify in this form.')+(allowed?'':' '+(campaignDispositionNote(base,rule,active.n)||reviewed?.reason||'')).trimEnd(),source:'campaign-variant-evidence'};
   }
@@ -1428,7 +1472,7 @@ function renderCampaignRejected(){
       <ul class="campaign-reject-names">${offenders.map(({slot,c,display,detail,unverified})=>{
         const trait=campaignCriteria(rule)?.trait;
         const issueUrl="https://github.com/garrettem-op/Draft_Anything/issues/new?"+new URLSearchParams({title:"Campaign eligibility: "+display.n+" / "+campaignStage().name,body:"Character: "+c.pool+":"+c.n+"\nActive form: "+display.n+"\nChallenge: "+campaignStage().name+"\nCurrent finding: "+detail.reason+"\nSupporting source / evidence: "}).toString();
-        return `<li style="width:100%;display:block"><span>${esc(display.n)}</span><small style="display:block;margin:4px 0;color:var(--muted)">${unverified?'UNVERIFIED — evidence needed':'INELIGIBLE — rule not met'}</small><small style="display:block;margin:4px 0 8px;color:var(--muted)">${esc(detail.reason)}</small>${campaignHasTheme(rule)?`<button class="btn small" data-act="camp-dispute-open" data-slot="${esc(slot)}" aria-label="Challenge ruling for ${esc(display.n)}">Challenge ruling</button>`:trait?`<a class="btn small" target="_blank" rel="noopener noreferrer" href="${esc(issueUrl)}">${unverified?'Report missing evidence':'Report incorrect classification'}</a>`:""}</li>`;
+        return `<li style="width:100%;display:block"><span>${esc(display.n)}</span><small style="display:block;margin:4px 0;color:var(--muted)">${unverified?'UNVERIFIED — evidence needed':'INELIGIBLE — rule not met'}</small><small style="display:block;margin:4px 0 8px;color:var(--muted)">${esc(detail.reason)}</small>${detail.source==='not-a-flyer'?'':campaignHasTheme(rule)?`<button class="btn small" data-act="camp-dispute-open" data-slot="${esc(slot)}" aria-label="Challenge ruling for ${esc(display.n)}">Challenge ruling</button>`:trait?`<a class="btn small" target="_blank" rel="noopener noreferrer" href="${esc(issueUrl)}">${unverified?'Report missing evidence':'Report incorrect classification'}</a>`:""}</li>`;
       }).join('')}</ul>
       <p class="note">Eligible picks are accepted. Ineligible picks fail a rule; unverified picks lack sufficient evidence. Report a classification issue without spending AI credits, or challenge an ability ruling through the review service.</p>
       <button class="btn primary" data-act="camp-reject-close" style="width:100%;margin-top:10px">Review highlighted characters</button>
@@ -1457,7 +1501,7 @@ function renderCampaignDispute(){
     healing:'Example: heals injuries or regenerates after taking damage',
     stealth:'Example: becomes invisible or evades detection in a specific scene',
     psychic:'Example: reads minds, controls thoughts or projects mental abilities',
-    flight:'Example: flies, pilots a starfighter in combat, or personally commands an aerial/space battle from a Commander slot',
+    flight:'Example: flies by their own power or in a flying suit, or personally commands an aerial/space battle from a Commander slot',
     magic:'Example: casts a spell or performs a supernatural magical feat',
     aquatic:'Example: survives or operates effectively underwater',
     fire:'Example: generates or controls fire in a specific scene',

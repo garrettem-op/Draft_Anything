@@ -113,7 +113,7 @@ test('new pool Campaign eligibility includes powers, gender, youth and powerless
     ['dc','Batman','mortal'],['dc','Wonder Woman','women'],
     ['dc','The Flash (Barry Allen)','red'],['dc','Robin (Damian Wayne)','kids'],
     ['lotr','Gandalf','magic'],['lotr','Smaug','flight'],
-    ['lotr','Eärendil','flight'],['lotr','Galadriel','women'],
+    ['lotr','Galadriel','women'],
     ['lotr','Frodo Baggins','mortal'],['lotr','Gwaihir','flight'],
     ['harrypotter','Harry Potter','magic'],['harrypotter','Harry Potter','flight'],
     ['harrypotter','Hermione Granger','kids'],['harrypotter','Bellatrix Lestrange','magic'],
@@ -121,6 +121,8 @@ test('new pool Campaign eligibility includes powers, gender, youth and powerless
   ];
   const negative=[
     ['lotr','Glaurung','flight'], // Wingless dragon
+    ['lotr','Eärendil','flight'], // Sails a flying ship; pilots do not count (owner, 2026-12-28)
+    ['dc','Batman','flight'],
     ['harrypotter','Jacob Kowalski','magic'],
     ['harrypotter','Argus Filch','magic'],
     ['lotr','Gandalf','mortal'],

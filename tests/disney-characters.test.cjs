@@ -65,7 +65,7 @@ test('every addition has research, a guide entry, a knowledge-roster entry and a
 });
 
 test('documented Disney powers qualify for their Campaign challenges', () => {
-  for (const [n, rule] of [['Aladdin', 'flight'], ['Genie', 'flight'], ['Genie', 'magic'], ['Peter Pan', 'flight'],
+  for (const [n, rule] of [['Genie', 'flight'], ['Genie', 'magic'], ['Peter Pan', 'flight'],
     ['Jafar', 'magic'], ['Jafar', 'psychic'], ['Jafar', 'giants'], ['Jafar', 'fire'],
     ['Ariel', 'aquatic'], ['Ursula', 'aquatic'], ['Ursula', 'giants'], ['Ursula', 'magic'],
     ['King Triton', 'aquatic'], ['King Triton', 'magic'], ['Sebastian', 'aquatic'],
