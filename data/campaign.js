@@ -1203,7 +1203,7 @@ function renderCampaignDraftBoard(v,st){
   const matches=pos?[...offered].sort((a,b)=>a.n.localeCompare(b.n)):[];
   const blocked=c=>campaignPlayerPickBlocked(c,v,st.rule);
   const cpuRoster=Object.fromEntries(Object.entries(v.snake?.cpu||{}).map(([slot,id])=>[slot,candById('mashup',id)]).filter(([,c])=>c));
-  const picker=pos?`<div class="panel picker open lobby">${lobbyTeamHTML(v.sport,v.roster,{sel:pos.id,name:v.teamName,slots:allowedSet,key:'camp'})}<div class="lobby-main">
+  const picker=pos?`<div class="panel picker open lobby">${lobbyTeamHTML(v.sport,v.roster,{sel:pos.id,name:v.teamName,slots:allowedSet,key:'camp'})}<div class="lobby-main">${window.DA_HERO_LOBBY?.grabHTML?.()||''}
     <div class="picker-head"><div class="row" style="justify-content:space-between"><div><div class="eyebrow">Campaign draft</div><h3 class="h">${esc(pos.nm)}</h3></div><div class="row"><button class="btn small" data-act="camp-remove" ${v.roster[pos.id]?"":"disabled"}>Remove</button><button class="btn small" data-act="camp-close">Done</button></div></div><div class="needs">${needsText(pos).map(t=>`<span>${esc(t)}</span>`).join('')}</div></div>
     ${pickerCurrentHTML(v.roster[pos.id],pos,{pickAct:'camp-pick',infoAct:'camp-info'})}
     <div class="picker-tools"><input id="camp-query" data-input="camp-query" type="text" value="${esc(v.query)}" placeholder="Search all ${offered.length} ${wheel?esc(wheel.player)+' ':''}characters" autocomplete="off" aria-label="Search characters">${campaignPickerFilterHTML(v)}</div>
