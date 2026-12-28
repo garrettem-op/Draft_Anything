@@ -27,7 +27,7 @@ muppets
  1.1 barkley beauregard 1.6 gladys-the-cow doc 1.7 marjory-the-trash-heap 1.8 seymour bruno-the-trashman herry-monster 2 bobo-the-bear 2.3 thog doglion big-mean-carl 2.49 big-bird mr-snuffleupagus 2.6 sweetums 6.7 junior-gorg ma-gorg 7 pa-gorg
 games
  .4 meta-knight pikachu clank .5 jigglypuff pac-man ms-pac-man blinky q-bert .55 tom-nook diddy-kong .8 tails toad spyro 1 shadow-the-hedgehog knuckles amy-rose crash-bandicoot isabelle .9 rayman 1.1 sly-cooper dr-neo-cortex 1.3 ness mega-man atreus king-dedede 1.4 ash-ketchum
- 1.5 ratchet fox-mccloud falco-lombardi wario 1.55 mario yoshi sakura-kasugano ellie dr-wily 1.6 cammy jinx tracer aerith-gainsborough sora 1.65 luigi tifa-lockhart ciri jill-valentine marth chrono alyx-vance zelda chun-li 1.7 link creeper charizard mordin-solus ezreal cortana 1.75 chell cloud-strife lara-croft
+ 1.5 ratchet fox-mccloud falco-lombardi wario 1.5 mario 1.55 yoshi sakura-kasugano ellie dr-wily 1.6 cammy jinx tracer aerith-gainsborough sora 1.65 luigi tifa-lockhart ciri jill-valentine marth chrono alyx-vance zelda chun-li 1.7 link creeper charizard mordin-solus ezreal cortana 1.75 chell cloud-strife lara-croft
  1.8 steve professor-oak 1.85 dr-eggman princess-peach 1.9 samus-aran captain-falcon marcus-fenix duke-nukem kratos- sagat- garrus-vakarian blanka raiden-mk 1.95 sephiroth doomguy m-bison dovahkiin arthas-menethil 2 mewtwo pyramid-head shang-tsung goro- 2.05 donkey-kong 2.1 kratos zangief winston thrall jax spawn 2.23 reinhardt ganondorf sagat
  2.3 illidan-stormrage bayonetta wreck-it-ralph 2.4 arbiter glados 2.45 goro shao-kahn 2.6 bowser motaro 11 alduin 14 calamity-ganon
  .203 kirby .99 sonic-the-hedgehog 2.18 master-chief
