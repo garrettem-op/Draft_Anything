@@ -391,11 +391,11 @@ no("anime:Broly","Legendary Super Saiyan (Full Power)","women","Broly is a man i
 no("anime:Broly","Legendary Super Saiyan (Full Power)","red","Green-gold hair and a green aura on a hulking body; green leads the look.","https://dragonball.fandom.com/wiki/Broly_(Dragon_Ball_Super)");
 no("anime:Broly","Legendary Super Saiyan (Full Power)","kids","The roster Broly is the grown man of the 2018 film, not the baby exiled from Planet Vegeta.","https://en.wikipedia.org/wiki/Dragon_Ball_Super:_Broly");
 no("anime:Broly","Legendary Super Saiyan (Full Power)","mortal","A Saiyan with near-limitless ki and superhuman strength, far beyond an ordinary human.","https://en.wikipedia.org/wiki/Dragon_Ball_Super:_Broly");
-yes("anime:Jiren","Full Power","flight","Flies and hovers over the Tournament of Power arena while fighting Goku (Dragon Ball Wiki: Jiren).","https://dragonball.fandom.com/wiki/Jiren");
-no("anime:Jiren","Full Power","women","Jiren is a man in every depiction: Universe 11's strongest Pride Trooper.","https://dragonball.fandom.com/wiki/Jiren");
-yes("anime:Jiren","Full Power","red","Wears the red and black Pride Trooper uniform that defines his look throughout the Tournament of Power (Dragon Ball Wiki: Jiren).","https://dragonball.fandom.com/wiki/Jiren");
-no("anime:Jiren","Full Power","kids","A grown warrior and Pride Trooper who has trained for many years.","https://dragonball.fandom.com/wiki/Jiren");
-no("anime:Jiren","Full Power","mortal","A ki-wielding alien stronger than his universe's God of Destruction, far beyond an ordinary human.","https://dragonball.fandom.com/wiki/Jiren");
+yes("anime:Jiren","Full Power Jiren","flight","Flies and hovers over the Tournament of Power arena while fighting Goku (Dragon Ball Wiki: Jiren).","https://dragonball.fandom.com/wiki/Jiren");
+no("anime:Jiren","Full Power Jiren","women","Jiren is a man in every depiction: Universe 11's strongest Pride Trooper.","https://dragonball.fandom.com/wiki/Jiren");
+yes("anime:Jiren","Full Power Jiren","red","Wears the red and black Pride Trooper uniform that defines his look throughout the Tournament of Power (Dragon Ball Wiki: Jiren).","https://dragonball.fandom.com/wiki/Jiren");
+no("anime:Jiren","Full Power Jiren","kids","A grown warrior and Pride Trooper who has trained for many years.","https://dragonball.fandom.com/wiki/Jiren");
+no("anime:Jiren","Full Power Jiren","mortal","A ki-wielding alien stronger than his universe's God of Destruction, far beyond an ordinary human.","https://dragonball.fandom.com/wiki/Jiren");
 yes("anime:Future Trunks","Super Saiyan Rage","flight","Flies by ki in the Android saga and against Goku Black and Zamasu (Dragon Ball Wiki: Future Trunks).","https://dragonball.fandom.com/wiki/Future_Trunks");
 yes("anime:Future Trunks","Super Saiyan Rage","tech","Pilots Bulma's Time Machine between his ruined future and the present (Android saga; Wikipedia: Trunks).","https://en.wikipedia.org/wiki/Trunks_(Dragon_Ball)");
 no("anime:Future Trunks","Super Saiyan Rage","women","Trunks is a man in every depiction: Vegeta and Bulma's son from a ruined future, a resistance fighter.","https://en.wikipedia.org/wiki/Trunks_(Dragon_Ball)");

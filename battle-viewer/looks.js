@@ -954,7 +954,7 @@
       'majin-buu': 'sp=c skin=pink ears=none face=plain out=white chest=purple cape=purple back=cape belt=yellow boots=yellow bulk=1.7 h=1.1',
       'beerus': 'sp=c skin=purple ears=cat face=plain out=black chest=gold belt=red legs=white boots=gold tail h=1.0',
       'broly': 'hair=black hs=long out=dark chest=green legs=dark boots=dark cape=brown back=cape bulk=1.5 h=1.15',
-      'jiren': 'sp=c skin=grey ears=none face=plain out=red chest=black gloves=white boots=red bulk=1.35 h=1.15',
+      'jiren': 'sp=c skin=grey ears=none face=plain out=red chest=black belly=red sleeves=red legs=black gloves=white boots=white bulk=1.35 h=1.15',
       'future-trunks': 'hair=lilac hs=short out=blue chest=black legs=grey boots=yellow belt=brown prop=sword',
       'goku-black': 'hair=black hs=spiky out=black chest=gray belt=gray gloves=gray boots=black acc=green aura=energy',
       'android-18': 'hair=blond hs=short out=blue chest=white legs=blue boots=brown belt=dark',
@@ -997,8 +997,15 @@
     rangers: {},
   };
 
+  // Forms that change how a character looks, keyed 'pool:Base|Form'.
+  const BY_FORM = {
+    // Dragon Ball Super ep. 129-131: far bigger, the top of the uniform burned away, wrapped in a red aura.
+    'anime:Jiren|Full Power Jiren': 'sp=c skin=grey ears=none face=angry out=red bare belly=grey belt=red legs=black gloves=white boots=white bulk=1.5 h=1.4 aura=fury',
+  };
+
   const LOOKS = {};
   for (const pool in BY_POOL) for (const id in BY_POOL[pool]) LOOKS[pool + ':' + id] = parse(BY_POOL[pool][id]);
+  for (const who in BY_FORM) LOOKS[who] = parse(BY_FORM[who]);
   // The same character listed in two pools gets the same figure.
   LOOKS['games:pikachu'] = LOOKS['pokemon:pikachu'];
 

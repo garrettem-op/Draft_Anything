@@ -147,7 +147,7 @@
  "anime:Ichigo Kurosaki|Vasto Lorde Ichigo": ["no","He fights with his sword Zangetsu and never fires a gun."],
  "anime:Jinbe": ["no","He fights bare-handed with Fish-Man Karate and never fires a gun."],
  "anime:Jiren": ["no","Jiren fights with punches, ki blasts and his glare and never fires a gun or blaster in combat."],
- "anime:Jiren|Full Power": ["no","Jiren fights with punches, ki blasts and his glare and never fires a gun or blaster in combat."],
+ "anime:Jiren|Full Power Jiren": ["no","Jiren fights with punches, ki blasts and his glare and never fires a gun or blaster in combat."],
  "anime:Koro-sensei": ["no","He dodges students' guns but fires none himself."],
  "anime:Krillin": ["no","He became a police officer in Super, but in his fights he relies on ki and martial arts rather than firearms."],
  "anime:Majin Buu": ["no","Majin Buu fights with ki blasts, his rubbery body and the Candy Beam and never fires a gun or blaster in combat."],

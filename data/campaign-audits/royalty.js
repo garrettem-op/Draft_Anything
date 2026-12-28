@@ -147,7 +147,7 @@
  "anime:Ichigo Kurosaki|Vasto Lorde Ichigo": ["no","His father Isshin came from the Shiba noble clan, a noble family rather than royalty, and Ichigo holds no royal title."],
  "anime:Jinbe": ["no","Former captain and Warlord, but no royal title; he serves Queen Otohime's kingdom rather than ruling it."],
  "anime:Jiren": ["no","Jiren is Universe 11's strongest Pride Trooper, with no royal title by birth, marriage or reign."],
- "anime:Jiren|Full Power": ["no","Jiren is Universe 11's strongest Pride Trooper, with no royal title by birth, marriage or reign."],
+ "anime:Jiren|Full Power Jiren": ["no","Jiren is Universe 11's strongest Pride Trooper, with no royal title by birth, marriage or reign."],
  "anime:Koro-sensei": ["no","A homeroom teacher and former assassin, with no royal title."],
  "anime:Krillin": ["no","Krillin is Goku's best friend, a Turtle School monk turned police officer, with no royal title by birth, marriage or reign."],
  "anime:Majin Buu": ["no","Majin Buu is the magical being Bibidi created, later Mr. Satan's friend, with no royal title by birth, marriage or reign."],

@@ -3348,7 +3348,7 @@
   ],
   "anime:Jiren": [
     {
-      "name": "Full Power",
+      "name": "Full Power Jiren",
       "changes": {"str": 1, "spd": 1, "end": 1, "clu": 2},
       "origin": "Full Power Jiren, Tournament of Power (Dragon Ball Super ep. 123-131)",
       "continuity": "Dragon Ball Super anime and Toyotarou manga, Universe Survival arc (Tournament of Power)",

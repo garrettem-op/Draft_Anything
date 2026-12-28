@@ -66,7 +66,7 @@
     ["anime:Majin Buu", "Super Buu", "Human Extinction Attack", "energy", "energy,magic", "", 4, "clutch", "Absorbed fighters can be extracted."],
     ["anime:Majin Buu", "Kid Buu", "Planet Burst", "energy", "energy,magic", "", 4, "clutch", "The Spirit Bomb destroyed him."],
     ["anime:Broly", "Legendary Super Saiyan (Full Power)", "Eraser Cannon", "energy", "energy,melee", "", 5, "chaos", "Total loss of control in the full-power state."],
-    ["anime:Jiren", "Full Power", "Full Power Energy Wave", "energy", "energy,melee", "", 5, "chaos", "Overstraining leaves him exhausted."],
+    ["anime:Jiren", "Full Power Jiren", "Full Power Energy Wave", "energy", "energy,melee", "", 5, "chaos", "Overstraining leaves him exhausted."],
     ["anime:Future Trunks", "Super Saiyan Rage", "Sword of Hope", "energy", "melee,energy", "", 4, "clutch", "Zamasu's immortality outlasted him."],
     ["anime:Goku Black", "Super Saiyan Rosé", "Violent Rage", "energy", "energy,melee", "", 5, "chaos", "Arrogant contempt for mortals blinds him."],
     ["anime:Master Roshi", "MAX Power", "MAX Power Kamehameha", "energy", "energy,melee", "", 4, "clutch", "Burns through his strength quickly."],
