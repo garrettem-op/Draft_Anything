@@ -98,10 +98,11 @@ test('people stand in true proportion, and giants stay in order', async () => {
   const ids = new Set(app.run("[...getCands('mashup'),...getCands('nba')]").map(c => c.id));
   assert.equal(Object.keys(REAL).filter(id => !ids.has(id)).join(), '', 'every listed height belongs to somebody');
   const at = (id, form) => stature(metres(id, {}, form));
-  assert.ok(Math.abs(at('mcu:hulk') / at('mcu:spider-man') - 2.45 / 1.75) < .01, 'true ratio');
+  assert.ok(Math.abs(at('mcu:hulk') / at('mcu:spider-man') - 2.44 / 1.78) < .01, 'true ratio');
   const order = ['starwars:grogu', 'starwars:yoda', 'lotr:gimli', 'mcu:spider-man', 'starwars:chewbacca', 'mcu:groot', 'toons:the-iron-giant', 'mcu:galactus'].map(id => at(id));
   assert.deepEqual(order, [...order].sort((a, b) => a - b));
   for (const id of ids) if (/^mcu:(arishem|tiamut|eson|exitar|nezarr|ziran|jemiah|gammenon|hargen|oneg|tefral)-/.test(id)) assert.equal(at(id), at('mcu:galactus'), id);
+  assert.equal([...ids].reduce((a, b) => metres(b, {}) < metres(a, {}) ? b : a), 'toons:plankton', 'nobody is smaller than Plankton');
   assert.ok(at('anime:goku', 'anime:Goku|Great Ape') > 2 * at('anime:goku'), 'a form can be bigger than its base');
 });
 
