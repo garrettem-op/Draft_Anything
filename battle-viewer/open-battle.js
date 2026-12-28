@@ -10,7 +10,7 @@
  */
 (function (root) {
   'use strict';
-  const VERSION = '20261227-sizes';
+  const VERSION = '20261228-heights';
 
   // How an attack looks: only the drawing style and colour (attack-looks.js).
   function lookOf(LOOKS, who, move) {
