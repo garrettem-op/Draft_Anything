@@ -147,7 +147,7 @@
  "anime:Ichigo Kurosaki|Vasto Lorde Ichigo": ["no","A living boy overtaken by his inner Hollow; he was restored by Orihime, not a dead spirit."],
  "anime:Jinbe": ["no","A living Fish-Man warrior who has never died."],
  "anime:Jiren": ["no","Jiren lives through the story as a grey-skinned alien, never a ghost, vampire, zombie or spirit of the dead."],
- "anime:Jiren|Full Power": ["no","Jiren lives through the story as a grey-skinned alien, never a ghost, vampire, zombie or spirit of the dead."],
+ "anime:Jiren|Full Power Jiren": ["no","Jiren lives through the story as a grey-skinned alien, never a ghost, vampire, zombie or spirit of the dead."],
  "anime:Koro-sensei": ["no","A living tentacled being for the whole school year, not a ghost or undead."],
  "anime:Krillin": ["no","He died more than once but was wished back each time as a living person, which the standard excludes."],
  "anime:Majin Buu": ["no","Majin Buu lives through the story as a pink magical being, never a ghost, vampire, zombie or spirit of the dead."],

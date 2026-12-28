@@ -19,15 +19,17 @@
   let preview = null; // {slot, cid}
 
   const ready = () => !!(doc && root.DA_AVATARS && root.DA_BATTLE_RECORDER);
+  // A form can have a look of its own, so it is not kept under its base character's id.
+  const figKey = c => c.id + (c.variantBase ? '~' + c.n : '');
   function figure(c) {
-    if (!specs.has(c.id)) specs.set(c.id, root.DA_AVATARS.spec(root.DA_BATTLE_RECORDER.describe(root, c)));
-    return specs.get(c.id);
+    if (!specs.has(figKey(c))) specs.set(figKey(c), root.DA_AVATARS.spec(root.DA_BATTLE_RECORDER.describe(root, c)));
+    return specs.get(figKey(c));
   }
   // A figure portrait. `full` shows the whole toy; otherwise head and shoulders.
   function hex(c, o = {}) {
     if (!c || !ready()) return '';
-    known.set(c.id, c);
-    return '<span class="' + (o.cls || 'hero-hex') + '"><canvas class="hero-fig" data-fig="' + esc(c.id) + '"' + (o.full ? ' data-full="1"' : '') + ' width="' + (o.px || 112) + '" height="' + (o.px || 112) + '" aria-hidden="true"></canvas></span>';
+    known.set(figKey(c), c);
+    return '<span class="' + (o.cls || 'hero-hex') + '"><canvas class="hero-fig" data-fig="' + esc(figKey(c)) + '"' + (o.full ? ' data-full="1"' : '') + ' width="' + (o.px || 112) + '" height="' + (o.px || 112) + '" aria-hidden="true"></canvas></span>';
   }
   function paint(cv) {
     const c = known.get(cv.dataset.fig); cv.dataset.done = '1';
@@ -45,9 +47,9 @@
 
   function previewHTML(o) {
     if (!ready()) return '';
-    if (o.current) known.set(o.current.id, o.current);
+    if (o.current) known.set(figKey(o.current), o.current);
     return '<div class="picker-current hero-preview" aria-live="polite" data-pick-act="' + esc(o.pickAct) + '" data-info-act="' + esc(o.infoAct || '') + '" data-slot="' + esc(o.slot || '') +
-      '" data-slot-name="' + esc(o.slotName || '') + '" data-current="' + esc(o.current ? o.current.id : '') + '"' + (o.readOnly ? ' data-read-only="1"' : '') +
+      '" data-slot-name="' + esc(o.slotName || '') + '" data-current="' + esc(o.current ? figKey(o.current) : '') + '"' + (o.readOnly ? ' data-read-only="1"' : '') +
       (o.label ? ' data-label="' + esc(o.label) + '"' : '') + (o.note ? ' data-note="' + esc(o.note) + '"' : '') + '></div>';
   }
   function fillPreview(box) {
@@ -92,9 +94,9 @@
   const hash01 = (s, salt) => { let h = 2166136261 ^ salt; for (const ch of String(s)) h = Math.imul(h ^ ch.charCodeAt(0), 16777619); return ((h >>> 0) % 10007) / 10007; };
   function lineupHTML(o) {
     if (!ready()) return '';
-    for (const [, c] of o.picks) if (c) known.set(c.id, c);
+    for (const [, c] of o.picks) if (c) known.set(figKey(c), c);
     const cv = '<canvas class="lobby-lineup ' + esc(o.kind) + '" data-team="' + esc(o.team) + '" data-key="' + esc(o.key) + '" data-sel="' + esc(o.sel || '') + '" data-picks="' +
-      esc(o.picks.map(([slot, c]) => slot + '=' + (c ? c.id : '')).join('|')) + '" aria-hidden="true"></canvas>';
+      esc(o.picks.map(([slot, c]) => slot + '=' + (c ? figKey(c) : '')).join('|')) + '" aria-hidden="true"></canvas>';
     return o.kind === 'group' ? '<div class="lobby-stage">' + cv + '</div>' : cv;
   }
   // How a character carries itself on the stage: {scale, hover, entrance}.
@@ -109,13 +111,13 @@
     return { scale, hover, entrance, element, phase: hash01(c.id, 1) * 6.28, pace: .85 + hash01(c.id, 2) * .4, slow: giant || size >= 88 };
   }
   const manners = new Map();
-  const mannerOf = c => { if (!manners.has(c.id)) manners.set(c.id, manner(c)); return manners.get(c.id); };
+  const mannerOf = c => { if (!manners.has(figKey(c))) manners.set(figKey(c), manner(c)); return manners.get(figKey(c)); };
   function stageSpec(c) {
-    if (!stageSpecs.has(c.id)) stageSpecs.set(c.id, Object.assign({}, figure(c), { height: 1.12 }));
-    return stageSpecs.get(c.id);
+    if (!stageSpecs.has(figKey(c))) stageSpecs.set(figKey(c), Object.assign({}, figure(c), { height: 1.12 }));
+    return stageSpecs.get(figKey(c));
   }
   const ENTER = 1.5, GLYPH = { swoop: '➶', slam: '!', appear: '✦', flip: '♪', leap: '★', cheer: '!' };
-  const ELEMENT = { fire: '#ff8a2a', electric: '#fff36b', ice: '#9fe8ff', psychic: '#ff8fd8', cosmic: '#ffe9a0', water: '#6fb8ff', dark: '#9a6bff' };
+  const ELEMENT = { fire: '#ff8a2a', electric: '#fff36b', ice: '#9fe8ff', psychic: '#ff8fd8', cosmic: '#ffe9a0', water: '#6fb8ff', dark: '#9a6bff', fury: '#ff2f2a' };
   const ease = x => 1 - Math.pow(1 - Math.max(0, Math.min(1, x)), 3);
   // Draws one figure with its feet at (x, floor). h is the height of an average-sized figure.
   function drawActor(g, c, x, floor, h, t, since, lead) {

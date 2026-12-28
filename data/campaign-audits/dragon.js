@@ -1785,7 +1785,7 @@
  "anime:Broly": ["no", "Broly is a Saiyan raised on the wild planet Vampa, not a dragon, and never turns into one."],
  "anime:Broly|Legendary Super Saiyan (Full Power)": ["no", "Broly is a Saiyan raised on the wild planet Vampa, not a dragon, and never turns into one."],
  "anime:Jiren": ["no", "Jiren is a grey-skinned alien, not a dragon, and never turns into one."],
- "anime:Jiren|Full Power": ["no", "Jiren is a grey-skinned alien, not a dragon, and never turns into one."],
+ "anime:Jiren|Full Power Jiren": ["no", "Jiren is a grey-skinned alien, not a dragon, and never turns into one."],
  "anime:Future Trunks": ["no", "Trunks is a half-Saiyan, half-human, not a dragon, and never turns into one."],
  "anime:Future Trunks|Super Saiyan Rage": ["no", "Trunks is a half-Saiyan, half-human, not a dragon, and never turns into one."],
  "anime:Goku Black": ["no", "Goku Black is a Kai in a stolen Saiyan body, not a dragon, and never turns into one."],

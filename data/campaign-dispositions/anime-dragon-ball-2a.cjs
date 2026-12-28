@@ -505,8 +505,8 @@ module.exports = { records: {
       "mortal": d("no", "A ki-wielding alien stronger than his universe's God of Destruction, far beyond an ordinary human.", ["b0"]),
     }
   },
-  "anime:Jiren|Full Power": {
-    identity: "anime:Jiren|Full Power",
+  "anime:Jiren|Full Power Jiren": {
+    identity: "anime:Jiren|Full Power Jiren",
     continuity: "Dragon Ball Super anime and Toyotarou manga, Universe Survival arc (Tournament of Power); this record covers the Full Power form (Full Power Jiren, Tournament of Power (Dragon Ball Super ep. 123-131))",
     formDelta: { changes: "A burning red aura and greater bulk; more power at the cost of stamina. Flight and martial arts carry over.", carriesOver: "The same man, Jiren, keeps his identity, and flight carry over from the base record; traits are judged on this form's own look and age." },
     sources: {

@@ -658,7 +658,7 @@ Carries over: The same man, Broly, keeps his identity, and flight carry over fro
 | earth | no | Jiren fights with overwhelming strength, ki blasts and pressure from his glare; Jiren has no power over earth, stone or sand. |
 | animal | no | Jiren is a grey-skinned alien with no animal body, animal hybrid form or animal transformation. |
 
-## Jiren|Full Power
+## Jiren|Full Power Jiren
 
 Form changes: A burning red aura and greater bulk; more power at the cost of stamina. Flight and martial arts carry over.
 

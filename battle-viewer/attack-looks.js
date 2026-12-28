@@ -1428,7 +1428,7 @@ anime:Beerus | hand | Hakai = grip #b06cff pose:palm | Sphere of Destruction = o
 anime:Broly | brute | Gigantic Roar = sonic #7aff8a pose:roar | Vampa brawling = combo fin:slam
 anime:Broly|Legendary Super Saiyan (Full Power) | brute | Eraser Cannon = orb #7aff5a pose:palm | Berserk rush = combo #7aff5a fin:slam
 anime:Jiren | fists | Power Impact = orb #ff5a5a pose:palm | Invisible Eye Pressure = grip #ff8a8a pose:gaze
-anime:Jiren|Full Power | fists | Full Power Energy Wave = wave #ff5a5a pose:palm | Power Impact barrage = orb #ff5a5a rain
+anime:Jiren|Full Power Jiren | fists | Full Power Energy Wave = wave #ff5a5a pose:palm | Power Impact barrage = orb #ff5a5a rain
 anime:Future Trunks | blade | Shining Sword Attack = blade #8ad8ff | Burning Attack = orb #ffb04a pose:palm
 anime:Future Trunks|Super Saiyan Rage | blade | Sword of Hope = blade #8ad8ff | Final Hope Slash = blade #8ad8ff
 anime:Goku Black | combo | Black Kamehameha = wave #c05aff pose:palm | Ki blade = blade #ff8fd8

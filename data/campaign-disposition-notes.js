@@ -8391,7 +8391,7 @@ const notes={
    "A ki-wielding alien stronger than his universe's God of Destruction, far beyond an ordinary human."
   ]
  },
- "anime:Jiren|Full Power": {
+ "anime:Jiren|Full Power Jiren": {
   "magic": [
    "no",
    "His power is ki built by training and meditation, which the series treats as martial power rather than spells."

@@ -1782,7 +1782,7 @@
     "anime:Broly": ["green", "Green Legendary Super Saiyan aura"],
     "anime:Broly|Legendary Super Saiyan (Full Power)": ["green", "Green-gold hair and aura"],
     "anime:Jiren": ["red", "Red and black Pride Trooper suit"],
-    "anime:Jiren|Full Power": ["red", "Red Full Power aura"],
+    "anime:Jiren|Full Power Jiren": ["red", "Red Full Power aura"],
     "anime:Future Trunks": ["purple", "Lavender hair"],
     "anime:Future Trunks|Super Saiyan Rage": ["yellow", "Golden Super Saiyan Rage hair"],
     "anime:Goku Black": ["black", "Black gi"],

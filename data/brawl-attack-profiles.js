@@ -158,7 +158,7 @@
  ["anime:Broly", "Gigantic Roar", "energy", 4, 0.34, ["energy", "melee"], 3, "https://en.wikipedia.org/wiki/Dragon_Ball_Super:_Broly", "Rage costs him control of his power."],
  ["anime:Broly|Legendary Super Saiyan (Full Power)", "Eraser Cannon", "energy", 5, 0.4, ["energy", "melee"], 3, "https://dragonball.fandom.com/wiki/Broly_(Dragon_Ball_Super)", "Total loss of control in the full-power state."],
  ["anime:Jiren", "Power Impact", "energy", 4, 0.4, ["energy", "melee"], 3, "https://dragonball.fandom.com/wiki/Jiren", "Fights alone; teamwork beat him."],
- ["anime:Jiren|Full Power", "Full Power Energy Wave", "energy", 5, 0.4, ["energy", "melee"], 3, "https://dragonball.fandom.com/wiki/Jiren", "Overstraining leaves him exhausted."],
+ ["anime:Jiren|Full Power Jiren", "Full Power Energy Wave", "energy", 5, 0.4, ["energy", "melee"], 3, "https://dragonball.fandom.com/wiki/Jiren", "Overstraining leaves him exhausted."],
  ["anime:Future Trunks", "Shining Sword Attack", "melee", 4, 0.34, ["melee", "energy"], 3, "https://en.wikipedia.org/wiki/Trunks_(Dragon_Ball)", "Lost his timeline's fighters; bulky grades slow him."],
  ["anime:Future Trunks|Super Saiyan Rage", "Sword of Hope", "energy", 4, 0.4, ["melee", "energy"], 3, "https://dragonball.fandom.com/wiki/Super_Saiyan_Rage", "Zamasu's immortality outlasted him."],
  ["anime:Goku Black", "Black Kamehameha", "energy", 4, 0.34, ["energy", "melee"], 3, "https://dragonball.fandom.com/wiki/Goku_Black", "Arrogant contempt for mortals."],

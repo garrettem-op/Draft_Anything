@@ -28,7 +28,7 @@
     Flying: ['#9fb8ea', null], Bug: ['#9dba2c', null], Normal: ['#c9b79a', null], Ground: ['#c9a45c', null], Fighting: ['#c0543c', null], Psychic: ['#f06a9a', 'psychic'],
     Rock: ['#a8935a', null], Steel: ['#9aa7b8', null], Ice: ['#8fd8e8', 'ice'], Ghost: ['#6a5a9a', null], Dragon: ['#6a5ae0', null] };
   const HOUSE = { Gryffindor: ['#8f1f2a', '#e0a82e'], Slytherin: ['#1f6b45', '#b8c0c8'], Ravenclaw: ['#23427a', '#a8763a'], Hufflepuff: ['#e0b82e', '#2a2018'] };
-  const AURA = { fire: '#ff8a2a', ice: '#9fe8ff', electric: '#fff36b', psychic: '#ff8fd8', cosmic: '#ffe9a0', water: '#6fb8ff', dark: '#9a6bff', light: '#fff8d8', energy: '#7fd4ff' };
+  const AURA = { fire: '#ff8a2a', ice: '#9fe8ff', electric: '#fff36b', psychic: '#ff8fd8', cosmic: '#ffe9a0', water: '#6fb8ff', dark: '#9a6bff', light: '#fff8d8', energy: '#7fd4ff', fury: '#ff2f2a' };
 
   // What an emoji on a roster card says about the figure. [ears, face, colour, extra]
   const EMOJI = {
@@ -189,7 +189,8 @@
     if (extra) { const { color, ...rest } = extra; Object.assign(s, rest); if (color && !colour) { if (s.species === 'creature') s.skin = color; else s.outfit = color; } if (rest.headgear && !s.helm) s.helm = rest.headgear === 'crown' ? '#e0b82e' : '#2a2a32'; }
     if (s.species === 'creature' && ch.pool !== 'nba') { s.outfit = s.skin; s.prop = /sword|bow|shield|hammer|trident/.test(s.prop || '') ? s.prop : null; }
 
-    const look = MORE[ch.id] || LOOKS[ch.id];
+    // A form with a line of its own (keyed 'pool:Base|Form') wears it; every other form looks like its base.
+    const look = MORE[ch.who] || MORE[ch.id] || LOOKS[ch.id];
     if (look) {
       // A hand-written figure starts from a clean slate so derived extras do not pile on top of it.
       const kind = look.species || 'human';

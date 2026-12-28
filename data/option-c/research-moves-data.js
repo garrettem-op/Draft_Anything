@@ -770,7 +770,7 @@
     ["anime:Ichigo Kurosaki|Vasto Lorde Ichigo",[],[],null,null,"https://bleach.fandom.com/wiki/Ichigo_Kurosaki",null,["superhuman","Instant regeneration"],null],
     ["anime:Jinbe",[],[],null,["trained","Fish-Man Karate: shock waves through water in the air and in bodies"],"https://onepiece.fandom.com/wiki/Jinbe",null,["superhuman","Fish-Man durability",1],null],
     ["anime:Jiren",[],[],null,["master","Martial arts from Master Gicchin"],"https://dragonball.fandom.com/wiki/Jiren",null,["extreme","Near-impenetrable body",1],null],
-    ["anime:Jiren|Full Power",[],[],null,null,"https://dragonball.fandom.com/wiki/Jiren",null,["extreme","Near-impenetrable body",1,"inherited"],null],
+    ["anime:Jiren|Full Power Jiren",[],[],null,null,"https://dragonball.fandom.com/wiki/Jiren",null,["extreme","Near-impenetrable body",1,"inherited"],null],
     ["anime:Koro-sensei",[],[],null,null,"https://en.wikipedia.org/wiki/Koro-sensei",null,["superhuman","Regenerates tentacles instantly"],null],
     ["anime:Krillin",[],[],null,["trained","Turtle School martial arts"],"https://en.wikipedia.org/wiki/Krillin",null],
     ["anime:Majin Buu",[],[],null,null,"https://en.wikipedia.org/wiki/Majin_Buu",null,["superhuman","Regenerates from almost any damage"],null],
