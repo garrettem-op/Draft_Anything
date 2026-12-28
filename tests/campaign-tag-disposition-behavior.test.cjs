@@ -132,7 +132,7 @@ test('Shao Kahn and active-form General Shao both qualify for Seeing Red (owner 
 
 test('sweep: every ledger decision (196 bases x 16 tags, 47 forms x 16 tags, Invincible pool (31 bases, 1 form), Anime pool, the Marvel, Toons and mixed top-45 batches added 2026-12-14, the Black Order added 2026-12-16, Spawn and Anime batch 2A (12 Dragon Ball characters, 15 forms) added 2026-12-17, and catch-up batch 3 (59 Games characters, 17 forms) added 2026-12-17, the 100 founding Action Movies characters (catch-up 2026-12-17), and the 98 grandfathered Star Wars characters and 8 forms (catch-up 2026-12-17), and Genie Jafar added 2026-12-23) is what the evaluator does',()=>{
   const L=loadLedger().records;
-  let bases=0,forms=0,cells=0;
+  let bases=0,forms=0,cells=0;const grounded=new Set();
   for(const [key,rec] of Object.entries(L)){
     const [id,form]=key.split('|');
     const c=get(id);
@@ -143,11 +143,14 @@ test('sweep: every ledger decision (196 bases x 16 tags, 47 forms x 16 tags, Inv
       const want=entry.decision==='yes';
       for(const side of ['player','cpu']){
         const r=form?surged(c,form,RULE[tag],side):base(c,RULE[tag],side);
+        // Skyborne only takes real flyers (owner ruling 2026-12-28); the ledger keeps the pilot, glide and mount facts.
+        if(tag==='flight'&&want&&!r.allowed&&r.source==='not-a-flyer'){grounded.add(key);continue;}
         assert.equal(!!r.allowed,want,`${key} ${tag} (${side}): ledger says ${entry.decision}, evaluator ${r.allowed?'allows':'refuses'}: ${r.reason||''}`);
       }
       cells++;
     }
   }
+  assert.equal([...grounded].filter(k=>!k.includes('|')).length,99);assert.equal([...grounded].filter(k=>k.includes('|')).length,31);
   assert.equal(bases,1454);assert.equal(forms,324);assert.equal(cells,1778*16);
 });
 
@@ -189,7 +192,7 @@ test('no required identity is ever shown as unverified: every reviewed tag gives
 
 test('Ghost Rider (Johnny Blaze): hand-checked Campaign verdicts for the base and the King of Hell form',()=>{
   const gr=get('mcu:Ghost Rider (Johnny Blaze)');
-  const want={fire:true,magic:true,psychic:true,healing:true,giants:true,flight:true,teleport:true,
+  const want={fire:true,magic:true,psychic:true,healing:true,giants:true,flight:false,teleport:true, // he rides, which is not flying (owner, 2026-12-28)
     red:true, // owner ruling 2026-12-12
     aquatic:false,ice:false,electric:false,tech:false,stealth:false,women:false,kids:false,mortal:false};
   for(const [tag,ok] of Object.entries(want))for(const side of ['player','cpu']){
@@ -202,7 +205,7 @@ test('Ghost Rider forms of existing characters: hand-checked Campaign verdicts a
   // Written from research/option-c/batches/claude-mcu-20261212-ghost-rider-forms.json, not from the ledger.
   // Red is yes for every Ghost Rider form by extension of the owner ruling on Johnny Blaze (2026-12-12).
   const yes={
-    'mcu:The Punisher|Cosmic Ghost Rider':['flight','magic','psychic','fire','tech','healing','red'],
+    'mcu:The Punisher|Cosmic Ghost Rider':['magic','psychic','fire','tech','healing','red'],
     'mcu:Phil Coulson|Ghost Rider (Phil Coulson)':['fire','teleport','red'],
     'mcu:Doctor Strange|Damnation Ghost Rider':['flight','magic','psychic','fire','teleport','healing','red'],
     'mcu:Captain Marvel|Damnation Ghost Rider':['flight','fire','teleport','healing','women','red'],
