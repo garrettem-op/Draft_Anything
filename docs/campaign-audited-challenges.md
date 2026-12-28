@@ -26,6 +26,10 @@ Ten Campaign challenges added at the owner's request on 2026-12-12 (he named **S
 | Earthshakers | `earth` | controls earth, stone or sand, or has a body of rock; Ground- and Rock-type Pokémon count | throwing rocks, digging, super-strength ground pounds |
 | Animal Instincts | `animal` | is an animal or creature (real or fantastical, talking or not; Pokémon count), an animal hybrid, or can turn into an animal | animal-themed costumes or codenames (Batman, Black Panther) |
 
+| The Shorties | `shorties` | stands five feet (152 cm) or shorter, to the nearest inch, at its normal size. A published height decides; without one, its size on screen beside ordinary adults does. Pokémon go by Pokédex height | shrinking powers (Ant-Man, the Atom); four-legged animals and vehicles longer than five feet (lions, race cars); being short for a hero but over the line (Wolverine at 5'3") |
+
+The Shorties was added on 2026-12-28 at the owner's request. A form is judged at its own size, so Pettigrew's rat form counts and Mega Mario does not. Characters shown as both child and adult count when The Young Guns accepts them as a child (Jon Kent, Simba).
+
 Judgement calls the owner may overturn: lightsabers count as swords; Pokémon count as animals; Ground- and Rock-type Pokémon count for Earthshakers.
 
 ## Rollout

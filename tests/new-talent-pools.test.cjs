@@ -223,7 +223,7 @@ test('Commanders may qualify through concrete team support, without personal cha
 });
 
 
-test('every roster member is evaluated by all 45 Campaign challenges with explainable outcomes',()=>{
+test('every roster member is evaluated by all 46 Campaign challenges with explainable outcomes',()=>{
   const h=harness();
   const report=h.evaluate(`(()=>{
     const characters=getCands('mashup');
@@ -243,7 +243,7 @@ test('every roster member is evaluated by all 45 Campaign challenges with explai
     return {count:characters.length,ruleCount:stages.length,errors,coverage};
   })()`);
   assert.equal(report.count,1452);
-  assert.equal(report.ruleCount,45);
+  assert.equal(report.ruleCount,46);
   assert.deepEqual([...report.errors],[],'Every rule and character must produce one consistent explanation');
   for(const [rule,counts] of Object.entries(report.coverage))
     assert.equal(counts.eligible+counts.rejected,1452,rule+' missed characters');
@@ -433,6 +433,25 @@ test('Animal Instincts is fully audited, live, and keeps animal codenames out',(
   for(const id of ['mcu:Rocket','toons:Bugs Bunny','muppets:Kermit the Frog','pokemon:Bulbasaur','games:Sonic the Hedgehog','lotr:Smaug'])
     assert.ok(r.ok.includes(id),id);
   for(const id of ['mcu:Black Panther','dc:Batman','dc:Catwoman','mcu:Spider-Man','muppets:Animal'])
+    assert.ok(!r.ok.includes(id),id);
+  assert.equal(h.paid(),0);
+});
+
+test('The Shorties is fully audited, live, and keeps shrinkers and near misses out',()=>{
+  const h=harness();
+  h.evaluate(read('data/campaign-audits/shorties.js'));
+  const r=h.evaluate(`(()=>{
+    const ok=getCands('mashup').filter(c=>campaignAllowed(c,'shorties')).map(c=>c.pool+':'+c.n);
+    const stage=CAMPAIGN_STAGES.length+CAMPAIGN_EXTRA.findIndex(s=>s.rule==='shorties');
+    return {ok,missing:campaignAuditMissing('shorties'),live:campaignAuditLive('shorties'),inRotation:campaignEligibleStageIds('brawl').includes(stage),limit:campaignLimit('brawl','shorties')};
+  })()`);
+  assert.deepEqual([...r.missing],[]);
+  assert.equal(r.live,true);
+  assert.equal(r.inRotation,true);
+  assert.ok(r.ok.length>=2*r.limit,r.ok.length+' shorties for a limit of '+r.limit);
+  for(const id of ['starwars:Yoda','mcu:Rocket','lotr:Gimli','toons:Plankton','games:Mario','harrypotter:Dobby','anime:Krillin'])
+    assert.ok(r.ok.includes(id),id);
+  for(const id of ['mcu:Wolverine','mcu:Ant-Man','dc:The Atom (Ray Palmer)','starwars:Leia Organa','anime:Vegeta','games:Luigi'])
     assert.ok(!r.ok.includes(id),id);
   assert.equal(h.paid(),0);
 });

@@ -37,11 +37,11 @@ function harness(){
   return {ctx,make,result,api:ctx.campaignApi};
 }
 
-test('all 45 defined Campaign challenges use the one explainable evaluator',()=>{
+test('all 46 defined Campaign challenges use the one explainable evaluator',()=>{
   const h=harness();
   const stages=[...h.api.CAMPAIGN_STAGES,...h.api.CAMPAIGN_EXTRA];
-  assert.equal(stages.length,45);
-  assert.equal(new Set(stages.map(x=>x.rule)).size,45);
+  assert.equal(stages.length,46);
+  assert.equal(new Set(stages.map(x=>x.rule)).size,46);
   for(const stage of stages){
     const r=h.result('games','Blinky',stage.rule);
     assert.equal(typeof r.allowed,'boolean',stage.rule);

@@ -29,7 +29,7 @@ function harness(audits,roster,variants){
 const roster=Array.from({length:12},(_,i)=>make('games','Hero '+i));
 const yes=['yes','Fights with a sword in a documented scene (test fixture).','https://example.org/feat'];
 
-test('ten audited challenges are defined, appended after the existing ones, with unique rules',()=>{
+test('eleven audited challenges are defined, appended after the existing ones, with unique rules',()=>{
   const api=harness({},roster);
   const audited=api.CAMPAIGN_EXTRA.filter(s=>s.criteria?.auditedTag);
   assert.deepEqual([...audited.map(s=>s.rule)],tool.AUDITED_TAGS);
@@ -62,6 +62,14 @@ test('catalog forms must be audited before the challenge goes live',()=>{
   const r=api.campaignFormEligibility(base,active,'sword');
   assert.equal(r.allowed,false);
   assert.match(r.reason,/claws/);
+});
+
+test('Power Rangers forms follow their base record and do not hold a challenge back',()=>{
+  const ranger=make('rangers','Red Ranger'),list=[...roster,ranger];
+  const all=Object.fromEntries(list.map(c=>[c.id,yes]));
+  const api=harness({sword:all},list,{'rangers:Red Ranger':[{name:'Aurico · Alien Rangers · Red Aquitar Ranger'}]});
+  assert.deepEqual([...api.campaignAuditMissing('sword')],[]);
+  assert.equal(api.campaignAuditLive('sword'),true);
 });
 
 test('only audit records qualify: no legacy tags, appeals or missing data',()=>{
