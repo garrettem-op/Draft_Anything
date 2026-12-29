@@ -18,7 +18,7 @@ Version 2 is the game on `main`. It is Version 1 plus researched character profi
 
 - [Release gate: what was checked before release](docs/V2_RELEASE_GATE.md)
 - [Combat profiles](docs/option-c/COMBAT_PROFILES.md) and [fight rules](docs/option-c/FIGHT_RULES.md)
-- Development continues on `develop/v2-option-c`; [tracking issue #93](https://github.com/garrettem-op/Draft_Anything/issues/93)
+- Development happens on `main`. `develop/v2-option-c` now only collects research and Gauntlet vote data from the scheduled workflows.
 - The last Version 1 build is kept at `releases/v1.1.0` (`main` at `b38c02a`); the original freeze is `releases/v1.0.0`.
 
 ## Version 1 baseline (November 12, 2026)
