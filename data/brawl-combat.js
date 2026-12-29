@@ -38,6 +38,8 @@
   const unionOf=(a,b)=>[...new Set([...(a||[]),...(b||[])])];
   // Version 2 fight rules (2026-11-27, docs/option-c/FIGHT_RULES.md) follow the research switch:
   // with ?researchPowers=0 every one of them is off and the engine is Version 1's.
+  // The name shown in battle (data/form-names.js): 'Super Saiyan' alone does not say which Saiyan.
+  const shown=c=>root&&typeof root.daShownName==='function'?root.daShownName(c):c.n;
   const fightRulesOn=()=>{const api=root&&root.DA_RESEARCH_MOVES;return !!(api&&typeof api.enabled==='function'&&api.enabled());};
   const researchIdFor=c=>{const api=root&&root.DA_RESEARCH_MOVES;return api&&typeof api.researchIdOf==='function'?api.researchIdOf(c):'';};
   const isMachine=c=>{
@@ -1800,7 +1802,7 @@
     const strike=toon?9+.31*power+.32*attackFit+.10*dSpd*credibility:attack;
     const offenseScale=toon?.dimensions?(.65+.35*credibility):1;
     return {
-      id:c.id,name:c.n,position:row.pos.id,side,tank,
+      id:c.id,name:shown(c),position:row.pos.id,side,tank,
       shield,shieldHp:shield?shield.pool:0,shieldAbsorbed:0,
       guard:unionOf(ability?.guard,research?.guard),weakTo:unionOf(ability?.weakTo,research?.weakTo),proficiency,powerStrike,
       prophecy:rulesOn?fateApi()?.prophecyOf(c)||null:null,protection:rulesOn?fateApi()?.protectionOf(c)||null:null,
@@ -1921,7 +1923,7 @@
       if(!fightRulesOn())return null;
       const row=(t?.rows||[]).find(r=>r.cand&&r.pos&&r.pos.bench);
       const kind=row?supportOf(row.cand):null;
-      return kind?{kind,name:row.cand.n,will:.5*(Number(combatAttrs(row.cand)[KEYS.indexOf('iq')])||50)+.5*(Number(combatAttrs(row.cand)[KEYS.indexOf('clu')])||50),healed:0,shielded:0,extracted:'',held:0,uses:0}:null;
+      return kind?{kind,name:shown(row.cand),will:.5*(Number(combatAttrs(row.cand)[KEYS.indexOf('iq')])||50)+.5*(Number(combatAttrs(row.cand)[KEYS.indexOf('clu')])||50),healed:0,shielded:0,extracted:'',held:0,uses:0}:null;
     });
     const medics=supports.map(x=>x&&x.kind==='healing'?x:null);
     const supportActive=[true,true];

@@ -26,6 +26,9 @@
     }));
   }
 
+  // The name a form fights under (data/form-names.js).
+  const shown = (app, c) => typeof app.daShownName === 'function' ? app.daShownName(c) : typeof root !== 'undefined' && root.daShownName ? root.daShownName(c) : c.n;
+
   // The roster facts a stand-in figure is drawn from (see avatars.js). Plain data, no art.
   function describe(app, c) {
     // Who this is to attack-looks.js (a form has its own name there), and the kind of power behind their signature move.
@@ -113,14 +116,14 @@
       for (const row of [team.rows.find(r => r.pos.bench && r.cand), cmd]) {
         if (!row || fighters.some(f => f.id === row.cand.id)) continue;
         const c = row.cand;
-        fighters.push({ id: c.id, name: c.n, role: row.pos.bench ? 'reinforcement' : 'commander', slot: 'reserve', waiting: true, maxHp: 1, endHp: 1, kos: 0, dmg: 0, powerMove: '',
+        fighters.push({ id: c.id, name: shown(app, c), role: row.pos.bench ? 'reinforcement' : 'commander', slot: 'reserve', waiting: true, maxHp: 1, endHp: 1, kos: 0, dmg: 0, powerMove: '',
           pool: c.pool, size: c.a[3],
           tags: app.characterAbilityTags ? (app.characterAbilityTags(c) || []).filter(Boolean) : [],
           image: app.characterImage ? app.characterImage(c) : '', look: describe(app, c) });
       }
       return {
         name: names[side],
-        commander: cmd ? cmd.cand.n : '',
+        commander: cmd ? shown(app, cmd.cand) : '',
         army: force ? { id: force.id, name: force.name, units: force.deployment.units,
           unitType: force.deployment.unitType || '', commanderMatch: !!cmd && cmd.cand.id === force.commanderId,
           style: styleOf(app, cap.style && cap.style.doctrines[side]), walker: (cap.style && cap.style.walkers[side]) || null,

@@ -371,7 +371,7 @@ function campaignCommanderEffect(sport,roster,rule,baseRating){
   const focusAverage=active.reduce((sum,p)=>sum+(Number(roster[p.id].a?.[idx])||0),0)/active.length;
   // A bounded 1.5%–4% strategic advantage. No compounding and no raw stat edits.
   const percent=+(1.5+2.5*Math.max(0,Math.min(99,focusAverage))/99).toFixed(2);
-  return {name:c.n,label:specialty.label,reason:specialty.reason,focus:specialty.focus,
+  return {name:(typeof daShownName==='function'?daShownName(c):c.n),label:specialty.label,reason:specialty.reason,focus:specialty.focus,
     focusAverage:+focusAverage.toFixed(1),percent,points:+(baseRating*percent/100).toFixed(3)};
 }
 function campaignStageById(id){
@@ -1282,7 +1282,7 @@ function renderCampaignDraftBoard(v,st){
       <div class="eyebrow">Shared snake draft · Opponent picks</div>
       <p class="note">CPU picks: ${Object.keys(v.snake?.cpu||{}).length}/${limit} · ${v.step%2?'CPU':'You'} picked first. Drafted CPU characters are unavailable.</p>
       <div style="display:flex;flex-wrap:wrap;gap:6px">${Object.values(v.snake?.cpu||{}).map(id=>candById('mashup',id)).filter(Boolean).map(c=>'<span class="chip">'+esc(v.snake.forms?.[c.id]||c.n)+'</span>').join('')}</div>
-      ${second?'<p class="note">Second boss: '+Object.values(second.roster).map(c=>esc(c.n)).join(' · ')+'</p>':''}
+      ${second?'<p class="note">Second boss: '+Object.values(second.roster).map(c=>esc((typeof daShownName==='function'?daShownName(c):c.n))).join(' · ')+'</p>':''}
       ${(!opponent||st.criteria?.encounters===2&&!second)&&filled===limit?'<p class="note">No legal CPU lineup is available. Edit picks or restart this round’s draft; challenge rules will not be bypassed.</p>':''}<h3 style="margin:6px 0 4px">${esc(st.rival)} · ${esc(tactic.name)}</h3>
       <p class="note" style="margin:6px 0">${esc(tactic.description)}. Counterplay: <b>${esc(tactic.counterLabel)}</b>.</p>
       <p class="note" style="margin:6px 0 0">Both rosters obey the challenge rules. Once drafted, CPU picks are locked for retries. You can replace your own picks with unclaimed characters.</p>
@@ -1393,7 +1393,7 @@ function campaignPlay(armyId,field,cpuArmyId,itemDecision){
     const breakdownHTML=daMatchBreakdown(game.breakdown,score,oppScore,v.teamName,name,null,game.combat);
     const summary=`<p>${esc(tactics?.label||'')}${tactics?.weakness?` · ${esc(tactics.weakness)}`:''}
       ${commander?` · Commander ${esc(commander.name)} contributed a ${commander.percent}% rating lift.`:''}
-      ${variants.map(({base,form})=>' · Variant Surge: '+esc(base.n)+' → '+esc(form.name)).join('')}${Object.values(rivalRoster).filter(x=>x.variantBase).map(x=>' · Rival Surge: '+esc(x.variantBase)+' → '+esc(x.n)).join('')}</p>`;
+      ${variants.map(({base,form})=>' · Variant Surge: '+esc(base.n)+' → '+esc(form.name)).join('')}${Object.values(rivalRoster).filter(x=>x.variantBase).map(x=>' · Rival Surge: '+esc(x.variantBase)+' → '+esc((typeof daShownName==='function'?daShownName(x):x.n))).join('')}</p>`;
     // The item and army reports sit inside the report's "Full breakdown" fold for a fight.
     const report=daComparison(v.sport,score,oppScore,ourPoints,theirPoints,v.teamName||'Your team',name,gameSeed,{
       note:game.line[2],leftSide:win?0:1,rightSide:win?1:0,combat:game.combat,breakdown:breakdownHTML,summaryHTML:summary,
@@ -1490,7 +1490,7 @@ function renderCampaignRejected(){
       <ul class="campaign-reject-names">${offenders.map(({slot,c,display,detail,unverified})=>{
         const trait=campaignCriteria(rule)?.trait;
         const issueUrl="https://github.com/garrettem-op/Draft_Anything/issues/new?"+new URLSearchParams({title:"Campaign eligibility: "+display.n+" / "+campaignStage().name,body:"Character: "+c.pool+":"+c.n+"\nActive form: "+display.n+"\nChallenge: "+campaignStage().name+"\nCurrent finding: "+detail.reason+"\nSupporting source / evidence: "}).toString();
-        return `<li style="width:100%;display:block"><span>${esc(display.n)}</span><small style="display:block;margin:4px 0;color:var(--muted)">${unverified?'UNVERIFIED — evidence needed':'INELIGIBLE — rule not met'}</small><small style="display:block;margin:4px 0 8px;color:var(--muted)">${esc(detail.reason)}</small>${detail.source==='not-a-flyer'?'':campaignHasTheme(rule)?`<button class="btn small" data-act="camp-dispute-open" data-slot="${esc(slot)}" aria-label="Challenge ruling for ${esc(display.n)}">Challenge ruling</button>`:trait?`<a class="btn small" target="_blank" rel="noopener noreferrer" href="${esc(issueUrl)}">${unverified?'Report missing evidence':'Report incorrect classification'}</a>`:""}</li>`;
+        return `<li style="width:100%;display:block"><span>${esc((typeof daShownName==='function'?daShownName(display):display.n))}</span><small style="display:block;margin:4px 0;color:var(--muted)">${unverified?'UNVERIFIED — evidence needed':'INELIGIBLE — rule not met'}</small><small style="display:block;margin:4px 0 8px;color:var(--muted)">${esc(detail.reason)}</small>${detail.source==='not-a-flyer'?'':campaignHasTheme(rule)?`<button class="btn small" data-act="camp-dispute-open" data-slot="${esc(slot)}" aria-label="Challenge ruling for ${esc((typeof daShownName==='function'?daShownName(display):display.n))}">Challenge ruling</button>`:trait?`<a class="btn small" target="_blank" rel="noopener noreferrer" href="${esc(issueUrl)}">${unverified?'Report missing evidence':'Report incorrect classification'}</a>`:""}</li>`;
       }).join('')}</ul>
       <p class="note">Eligible picks are accepted. Ineligible picks fail a rule; unverified picks lack sufficient evidence. Report a classification issue without spending AI credits, or challenge an ability ruling through the review service.</p>
       <button class="btn primary" data-act="camp-reject-close" style="width:100%;margin-top:10px">Review highlighted characters</button>

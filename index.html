@@ -1563,7 +1563,7 @@ html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; heig
 <script src="data/character-abilities.js?v=20261224-obsc1"></script>
 <script src="data/campaign-eligibility.js"></script>
 <script src="data/muppet-force.js"></script>
-<script src="data/toon-force.js?v=20261127-combat-audit"></script>
+<script src="data/toon-force.js?v=20261229-names1"></script>
 <script src="data/bench-chemistry.js?v=20261130-v2"></script>
 <script src="data/brawl-exceptional-power.js?v=20261208-celestials"></script>
 <script src="data/brawl-attack-profiles.js?v=20261228-jiren1"></script>
@@ -1577,10 +1577,10 @@ html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; heig
 <script src="battle-viewer/item-art.js?v=20261211-v3e"></script>
 <script src="data/speed-classes.js?v=20261217-speed"></script>
 <script src="data/story-roles.js?v=20261227-roles2"></script>
-<script src="data/fight-chemistry.js?v=20261227-chem1"></script>
+<script src="data/fight-chemistry.js?v=20261229-names1"></script>
 <script src="data/rage.js?v=20261227-rage1"></script>
 <script src="data/regeneration.js?v=20261227-heal1"></script>
-<script src="data/brawl-combat.js?v=20261229-gods1"></script>
+<script src="data/brawl-combat.js?v=20261229-names1"></script>
 <script src="data/power-tier-filter.js?v=20261224-lotr1"></script>
 <script src="data/knowledge-engine.js"></script>
 <script src="data/variant-form-research.js?v=20261228-jiren1"></script>
@@ -1598,10 +1598,10 @@ html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; heig
 <script src="data/campaign-audits/earth.js?v=20261228-jiren1"></script>
 <script src="data/campaign-audits/animal.js?v=20261228-jiren1"></script>
 <script src="data/campaign-highlights.js?v=20261227"></script>
-<script src="data/campaign.js?v=20261228-flyers1"></script>
+<script src="data/campaign.js?v=20261229-names1"></script>
 <!-- Stand-in figures, the battle viewer and the hero-select lobby. Presentation only. -->
 <script src="battle-viewer/looks.js?v=20261228-jiren1"></script>
-<script src="battle-viewer/avatars.js?v=20261228-jiren1"></script>
+<script src="battle-viewer/avatars.js?v=20261229-names1"></script>
 <script src="battle-viewer/attack-looks.js?v=20261228-jiren1"></script>
 <script src="battle-viewer/effects.js?v=20261227-games"></script>
 <script src="battle-viewer/moves.js?v=20261227-barrage"></script>
@@ -1609,7 +1609,7 @@ html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; heig
 <script src="battle-viewer/finisher-acts.js?v=20261227-everyone"></script>
 <script src="battle-viewer/viewer.js?v=20261227-finishers"></script>
 <script src="battle-viewer/sounds.js?v=20261227-barrage"></script>
-<script src="battle-viewer/record.js?v=20261227-finishers"></script>
+<script src="battle-viewer/record.js?v=20261229-names1"></script>
 <script src="battle-viewer/lobby.js?v=20261228-drag1"></script>
 <script src="data/team-names.js"></script>
 <script src="data/daily-grid.js"></script>
@@ -1618,10 +1618,11 @@ html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; heig
 <script src="data/gauntlet-feed.js"></script>
 <script src="data/archetype-groups.js?v=20261130-v2"></script>
 <script src="data/ranger-mantles.js?v=20261224-rang1"></script>
+<script src="data/form-names.js?v=20261229-names1"></script>
 <script src="data/campaign-variant-expansion.js?v=20261228-jiren1"></script>
-<script src="data/variant-abilities.js?v=20261228-jiren1"></script>
+<script src="data/variant-abilities.js?v=20261229-names1"></script>
 <script src="data/campaign-strategy.js?v=20261219-hub-odds"></script>
-<script src="data/after-action.js?v=20261229-gods1"></script>
+<script src="data/after-action.js?v=20261229-names1"></script>
 <!-- Option C (Version 2) shadow evaluator. Default OFF; read-only; see docs/OPTION_C_SHADOW_EVALUATOR.md -->
 <script src="data/option-c/runtime.js?v=20261130-v2"></script>
 <script src="data/option-c/reviewed-capabilities.js?v=20261130-v2"></script>
@@ -3504,7 +3505,7 @@ function commanderSystemFit(coach, st, slots, attrKeys) {
     const evidence = profile[c.pool+':'+c.n] ?? profile[c.pool+':'+c.variantBase];
     const philosophy = evidence ? evidence[0] : 0;
     const contribution = .5*absolute+.3*philosophy+.2*specialization;
-    members.push({ name:c.n, weight, focus, baseline, diff, absolute, specialization, philosophy, known:!!evidence, reason:evidence?.[1]||'', contribution });
+    members.push({ name:typeof daShownName==='function'?daShownName(c):c.n, weight, focus, baseline, diff, absolute, specialization, philosophy, known:!!evidence, reason:evidence?.[1]||'', contribution });
   }
   const weightSum = members.reduce((sum,m)=>sum+m.weight,0);
   if (!weightSum) return null;
@@ -3807,7 +3808,7 @@ function playGame(sportKey, A, B, sigma, rng, playoff = false) {
     ?window.DA_BRAWL_COMBAT.resolveBrawlCombat(A,B,
       [g.ra+randomDelta/2,g.rb-randomDelta/2],rng,army?{army}:{})
     :null;
-  if(army&&combat)combat.army={...army.report(),forces:[forceA.name,forceB.name],names:[A,B].map(t=>Object.fromEntries(t.rows.filter(r=>r.cand).map(r=>[r.cand.id,r.cand.n])))};
+  if(army&&combat)combat.army={...army.report(),forces:[forceA.name,forceB.name],names:[A,B].map(t=>Object.fromEntries(t.rows.filter(r=>r.cand).map(r=>[r.cand.id,daShownName(r.cand)])))};
   const w=combat?combat.winner:(m>0?0:1);
   const result={ winner:w,margin:Math.abs(m),
     line:combat?combat.line:scoreline(sportKey,Math.abs(m),(g.ra+g.rb)/2,rng),
@@ -4787,7 +4788,7 @@ function renderField(sportKey, roster, o = {}) {
     const dis = !variantPick && (!o.interactive || (o.eligibleSlots && !o.eligibleSlots.has(p.id)) || (o.forced && o.forced !== p.id) || (o.lockFilled && c));
     const gr = '';
     const disc = c ? ((typeof heroFigure === 'function' && heroFigure(c, { cls: 'disc disc-fig', full: true, px: 168 })) || `<span class="disc">${tokenSVG(c, { team: true })}</span>`) : `<span class="disc">${p.ab}</span>`;
-    return `<button class="${cls}" style="left:${p.x}%;top:${p.y}%" data-act="${variantPick ? (o.variantAction||'h-variant-open') : 'slot'}" data-slot="${p.id}" ${dis ? 'disabled' : ''} aria-label="${esc(p.nm)}${c ? ': ' + esc(c.n) : ' (empty)'}${o.invalidSlots?.has(p.id)?' — Does not meet challenge requirements':''}${variantPick?' — Variant Surge available':''}">${disc}${c ? `<span class="tag"><b>${p.ab}</b> <span class="nm">${esc(c.n)}</span></span>` : ''}${gr}</button>`;
+    return `<button class="${cls}" style="left:${p.x}%;top:${p.y}%" data-act="${variantPick ? (o.variantAction||'h-variant-open') : 'slot'}" data-slot="${p.id}" ${dis ? 'disabled' : ''} aria-label="${esc(p.nm)}${c ? ': ' + esc(daShownName(c)) : ' (empty)'}${o.invalidSlots?.has(p.id)?' — Does not meet challenge requirements':''}${variantPick?' — Variant Surge available':''}">${disc}${c ? `<span class="tag"><b>${p.ab}</b> <span class="nm">${esc(daShownName(c))}</span></span>` : ''}${gr}</button>`;
   };
   const side = p => {
     const c = roster[p.id];
@@ -4795,7 +4796,7 @@ function renderField(sportKey, roster, o = {}) {
     const variantPick = !!(c && o.variantSlots?.has(p.id));
     const dis = !variantPick && (!o.interactive || (o.eligibleSlots && !o.eligibleSlots.has(p.id)) || (o.forced && o.forced !== p.id) || (o.lockFilled && c));
     const disc = c ? ((typeof heroFigure === 'function' && heroFigure(c, { cls: 'disc side-hex' })) || `<span class="disc">${tokenSVG(c, { team: true })}</span>`) : `<span class="disc">${p.ab}</span>`;
-    return `<button class="${cls}" data-act="${variantPick ? (o.variantAction||'h-variant-open') : 'slot'}" data-slot="${p.id}" ${dis ? 'disabled' : ''} aria-label="${esc(p.nm)}${c?': '+esc(c.n):' (empty)'}${o.invalidSlots?.has(p.id)?' — Does not meet challenge requirements':''}${variantPick?' — Variant Surge available':''}">${disc}<span class="lbl"><small>${esc(p.nm)}${p.id === 'mb2' ? ' · subs for libero' : p.bench ? ' · lifts the whole squad' : ''}</small><b>${c ? esc(c.n) : 'Open'}</b></span></button>`;
+    return `<button class="${cls}" data-act="${variantPick ? (o.variantAction||'h-variant-open') : 'slot'}" data-slot="${p.id}" ${dis ? 'disabled' : ''} aria-label="${esc(p.nm)}${c?': '+esc(daShownName(c)):' (empty)'}${o.invalidSlots?.has(p.id)?' — Does not meet challenge requirements':''}${variantPick?' — Variant Surge available':''}">${disc}<span class="lbl"><small>${esc(p.nm)}${p.id === 'mb2' ? ' · subs for libero' : p.bench ? ' · lifts the whole squad' : ''}</small><b>${c ? esc(daShownName(c)) : 'Open'}</b></span></button>`;
   };
   const sides=sp.pos.filter(p=>p.side);
   // The field wears the hero-select lobby's look in every mode: a dark stage, the drafted figures standing on it.
@@ -4882,8 +4883,8 @@ function itemChoices(action,itemId,roster,o={}){
   // What the item does depends on the position it goes to; best users are kinds of hero, never a list (data/item-users.js).
   const info=DA_ITEMS.describe(item),job=hero?DA_ITEMS.jobFor(item,slot,hero):null,U=window.DA_ITEM_USERS;
   const roleName={tank:foe?'On an enemy Tank':'On a Tank',damage:foe?'On an enemy Damage dealer':'On a Damage dealer',commander:foe?'On the enemy Commander':'On the Commander'};
-  const fitLine=!job||!job.bucket||!U?'':job.fit==='best'?esc(hero.n)+' is '+esc(U.BUCKETS[job.bucket].one)+': '+(foe?'it works better on them.':'they get more out of it than most.')
-    :esc(hero.n)+' is '+esc(U.BUCKETS[job.bucket].one)+': '+(foe?'it does less to them.':'it adds little for them.');
+  const fitLine=!job||!job.bucket||!U?'':job.fit==='best'?esc(daShownName(hero))+' is '+esc(U.BUCKETS[job.bucket].one)+': '+(foe?'it works better on them.':'they get more out of it than most.')
+    :esc(daShownName(hero))+' is '+esc(U.BUCKETS[job.bucket].one)+': '+(foe?'it does less to them.':'it adds little for them.');
   const jobs=info?'<div class="item-jobs">'+['tank','damage','commander'].map(r=>'<p class="'+(job&&job.role===r?'on':'')+'"><b>'+roleName[r]+':</b> '+esc(info[r])+'</p>').join('')+'</div>'+
     (info.best.length?'<p><b>'+(foe?'Works best on':'Best in the hands of')+':</b> '+esc(info.best.join(', '))+(info.half?' (others get half)':'')+'.</p>':'')+
     (info.less.length?'<p><b>'+(foe?'Does less to':'Adds little for')+':</b> '+esc(info.less.join(', '))+'.</p>':''):'';
@@ -4891,7 +4892,7 @@ function itemChoices(action,itemId,roster,o={}){
     '<div class="v3-preview">'+itemEmblem(item)+(hero?heroFigure(hero,{cls:'hero-stage',full:true,px:240}):'')+
       '<span class="who"><small>'+esc(item.universe)+' · '+esc(item.kind)+(info?' · '+esc(info.durationText):'')+'</small><b>'+esc(item.name)+'</b><p class="item-job">'+esc(job?job.text:info?'Its job depends on the position you give it to.':item.effectText)+'</p>'+
       (fitLine?'<p class="item-fit '+job.fit+'">'+fitLine+'</p>':'')+
-      '<small>'+(hero?(foe?'Used on ':'Goes to ')+esc(hero.n)+' · '+esc(slot.nm)+(slot.bench?' (does the Damage dealer job)':''):foe?'Tap one of the other team\'s heroes to use it on them.':'Tap one of your heroes to give it to them.')+'</small></span>'+
+      '<small>'+(hero?(foe?'Used on ':'Goes to ')+esc(daShownName(hero))+' · '+esc(slot.nm)+(slot.bench?' (does the Damage dealer job)':''):foe?'Tap one of the other team\'s heroes to use it on them.':'Tap one of your heroes to give it to them.')+'</small></span>'+
       '<span class="v3-actions"><button type="button" class="btn primary hero-lock" data-act="'+action+'" data-hero="'+esc(hero?hero.id:'')+'" '+(hero?'':'disabled')+'>Lock in</button>'+
       '<button type="button" class="btn item-decline" data-act="'+action+'" data-hero="">Decline the item</button></span></div>'+
     '<div class="v3-body">'+(hero?'':'<p class="v3-hint">'+(foe?'This one is for the other team: pick any of their heroes.':'Any hero on your team can use it.')+'</p>')+
@@ -5424,8 +5425,8 @@ function lobbyTeamHTML(sportKey, roster, o = {}) {
     const hex = `<span class="lobby-hex">${c ? heroFigure(c, { cls: 'lobby-fig' }) || '<i>' + esc(p.ab) + '</i>' : '<i>?</i>'}</span>`;
     const who = `<span class="lobby-who">${c ? `<small>${esc(p.nm)}</small>` : ''}<b>${esc(c ? c.n : p.nm)}</b></span>`;
     if (o.theirs && !o.act) return `<div class="lobby-slot ${c ? 'filled' : ''}">${who}${hex}</div>`;
-    if (o.theirs) return `<button type="button" class="lobby-slot ${c ? 'filled' : ''} ${o.sel === p.id ? 'active' : ''}" data-act="${esc(o.act)}" data-slot="${esc(p.id)}" ${c ? '' : 'disabled'} aria-label="${esc(p.nm)}${c ? ': ' + esc(c.n) : ' (open)'}" aria-pressed="${o.sel === p.id}">${who}${hex}</button>`;
-    return `<button type="button" class="lobby-slot ${c ? 'filled' : ''} ${o.sel === p.id ? 'active' : ''} ${o.placing && !c ? 'target' : ''}" data-act="${esc(o.act || 'slot')}" data-slot="${esc(p.id)}" ${o.readOnly || o.filledOnly && !c || o.placing && c ? 'disabled' : ''} aria-label="${esc(p.nm)}${c ? ': ' + esc(c.n) : ' (open)'}" aria-pressed="${o.sel === p.id}">${hex}${who}</button>`;
+    if (o.theirs) return `<button type="button" class="lobby-slot ${c ? 'filled' : ''} ${o.sel === p.id ? 'active' : ''}" data-act="${esc(o.act)}" data-slot="${esc(p.id)}" ${c ? '' : 'disabled'} aria-label="${esc(p.nm)}${c ? ': ' + esc(daShownName(c)) : ' (open)'}" aria-pressed="${o.sel === p.id}">${who}${hex}</button>`;
+    return `<button type="button" class="lobby-slot ${c ? 'filled' : ''} ${o.sel === p.id ? 'active' : ''} ${o.placing && !c ? 'target' : ''}" data-act="${esc(o.act || 'slot')}" data-slot="${esc(p.id)}" ${o.readOnly || o.filledOnly && !c || o.placing && c ? 'disabled' : ''} aria-label="${esc(p.nm)}${c ? ': ' + esc(daShownName(c)) : ' (open)'}" aria-pressed="${o.sel === p.id}">${hex}${who}</button>`;
   }).join('');
   // The live line-up (battle-viewer/lobby.js): the drafted figures standing together, animated.
   const live = !!window.DA_HERO_LOBBY?.lineupHTML;
@@ -5555,7 +5556,7 @@ function linkChips(sc, mine = true) {
 function rosterTable(sportKey, poolId, t) {
   const bat = SPORTS[sportKey].batting;
   return `<table class="t"><thead><tr><th>Pos</th><th>Pick</th>${bat ? '<th class="n" title="Spot in the batting order">Bats</th>' : ''}</tr></thead><tbody>
-    ${t.score.rows.map(r => { const c = r.cand; if (!c) return ''; return `<tr><td class="ab-cell">${r.pos.ab}</td><td><span class="pname">${avatar(c)}<span><b>${esc(c.n)}</b><br><small class="muted">${esc(c.t)}</small></span></span></td>${bat ? `<td class="n num">${r.order ? r.order + ordSuffix(r.order) : '<span class="muted">—</span>'}</td>` : ''}</tr>`; }).join('')}
+    ${t.score.rows.map(r => { const c = r.cand; if (!c) return ''; return `<tr><td class="ab-cell">${r.pos.ab}</td><td><span class="pname">${avatar(c)}<span><b>${esc(daShownName(c))}</b><br><small class="muted">${esc(c.t)}</small></span></span></td>${bat ? `<td class="n num">${r.order ? r.order + ordSuffix(r.order) : '<span class="muted">—</span>'}</td>` : ''}</tr>`; }).join('')}
   </tbody></table>`;
 }
 function ordSuffix(n) { return n % 10 === 1 && n !== 11 ? 'st' : n % 10 === 2 && n !== 12 ? 'nd' : n % 10 === 3 && n !== 13 ? 'rd' : 'th'; }
@@ -5603,7 +5604,7 @@ function champResultText() {
   const myRow = sim.standings.find(s => s.i === 0);
   const pi = c.result.perfect;
   return `Draft Anything · ${handMode() ? 'Dealt Hand · ' : ''}${season ? SEASONS[c.sport].league + '-style season · ' : ''}${sp.name} · ${getPool(c.poolId).name}\n${teams[0].name}: ${pi && pi.perfect ? 'PERFECT SEASON' : fin.title} (${recordText(c.sport, myRow, sim.format)}${pi && sim.rounds.length ? `, ${pi.pw}–${pi.pl} playoffs` : ''})\n` +
-    teams[0].score.rows.map(r => `${r.pos.ab} ${r.cand.n}`).join('\n') +
+    teams[0].score.rows.map(r => `${r.pos.ab} ${daShownName(r.cand)}`).join('\n') +
     (teams[0].score.syn.links.length ? '\nChemistry: ' + teams[0].score.syn.links.map(l => `${l.name} ×${l.count}`).join(', ') : '') +
     (c.result.recap ? '\n\n' + recapPlain(c.result.recap) : '');
 }
@@ -6307,7 +6308,7 @@ function renderH2HResult(d) {
   const winSide = g.winner === 0 ? 'host' : 'guest', loseSide = winSide === 'host' ? 'guest' : 'host';
   const sc = { host: A, guest: B };
   const iWon = winSide === me, spectator = !mySide(d);
-  const rows = sc[me].rows.map((r, i) => { const o = sc[opp].rows[i]; return `<tr><td class="ab-cell">${r.pos.ab}</td><td><span class="pname">${avatar(r.cand)}<span>${esc(r.cand.n)}</span></span></td><td><span class="pname">${avatar(o.cand)}<span>${esc(o.cand.n)}</span></span></td></tr>`; }).join('');
+  const rows = sc[me].rows.map((r, i) => { const o = sc[opp].rows[i]; return `<tr><td class="ab-cell">${r.pos.ab}</td><td><span class="pname">${avatar(r.cand)}<span>${esc(daShownName(r.cand))}</span></span></td><td><span class="pname">${avatar(o.cand)}<span>${esc(daShownName(o.cand))}</span></span></td></tr>`; }).join('');
   const title = spectator ? `${esc(contestName(d, winSide))} <em>win</em>` : iWon ? `<em>You win</em>` : 'You lose';
   const nm = sc[me].syn.links.length, no = sc[opp].syn.links.length;
 
@@ -7314,7 +7315,7 @@ function handleJoinLink() {
 </script>
 <!-- Battle Viewer: every Battle Royale result can be watched as an animated battle. Presentation only. -->
 <script src="data/terrain-music.js?v=20261219-hub"></script>
-<script src="battle-viewer/open-battle.js?v=20261228-jiren1"></script>
+<script src="battle-viewer/open-battle.js?v=20261229-names1"></script>
 <script src="battle-viewer/ingame.js?v=20261227-open"></script>
 <script src="battle-viewer/victory.js?v=20261227"></script>
 </body>
