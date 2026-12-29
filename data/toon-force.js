@@ -625,8 +625,12 @@ function toonForceCombatGate(score){
 }
 function toonForceOf(candidate){
   if(!candidate||candidate.pool!=='toons')return null;
-  const record=TOON_FORCE_PROFILES[candidate.n];
-  const facets=TOON_FORCE_FACETS[candidate.n];
+  // A Variant Surge form is still the same cartoon: without a profile of its own it keeps
+  // its base character's ToonForce (owner ruling 2026-12-27).
+  const own=TOON_FORCE_PROFILES[candidate.n]&&TOON_FORCE_FACETS[candidate.n];
+  const key=own||!candidate.variantBase?candidate.n:candidate.variantBase;
+  const record=TOON_FORCE_PROFILES[key];
+  const facets=TOON_FORCE_FACETS[key];
   if(!record||!facets)return null;
   return {type:'toonforce',score:record[0],feat:record[1],limit:record[2],combatGate:toonForceCombatGate(record[0]),
     dimensions:Object.fromEntries(TOON_FORCE_FACET_KEYS.map((key,i)=>[key,facets[i]])),
