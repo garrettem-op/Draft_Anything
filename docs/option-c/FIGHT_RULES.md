@@ -251,6 +251,26 @@ Measured on random line-ups (1,000 seeded fights per row, no armies or items; pl
 
 The longest fight took 36 rounds, against the limit of 90. One-on-one duels move much more than team fights do: with the whole `self-regeneration` tag at 3%, Cassandra Cain fell to 5% against Deathstroke and Batman to 24% against Bane, which is why the list is short and the share is 2%.
 
+## 16. God tier forms no longer sweep teams (owner request, 2026-12-29)
+
+A God tier form (Apex rank 1 or 2) used to get +570 or +730 health, x2.3 or x2.7 damage and a second action every round. One of them alone knocked out four or more opponents in a fifth of five-a-side battles. Version 2 now gives 60% of the health (+342 or +438), 75% of the damage bonus (x1.975 or x2.275) and one action a round (`APEX_V2` in `data/brawl-combat.js`). The rule covers every God tier form together.
+
+- A form of someone who already ranks among the gods (Odin, Knull, Morgoth) keeps at least the regular character's rank bonus and second action, so transforming never costs them.
+- The extra damage a cosmic or magic opponent deals to a non-cosmic form answered that bonus, so it shrinks by the same 60%.
+- Regular gods (sections above, `INTRINSIC_POWER` and `DIVINE_RANK`) are unchanged.
+
+Measured over all 122 God tier forms, 30 battles each with strong random teams, and duels against a fixed panel of 48:
+
+| | Before | After |
+|---|---|---|
+| Knocks out 4 or more alone | 19.6% of battles | 7.8% |
+| Knockouts per battle | 2.12 | 1.51 |
+| Its team wins | 84% | 78% |
+| Duels won | 90% | 87% |
+| Median health | 1,072 | 827 |
+
+For comparison, the 34 regular characters with a god's rank sweep 14.7% of battles, and Super tier characters 0.3%. With `?researchPowers=0` the Version 1 numbers still apply.
+
 ## Commanders: what the Leadership was earned leading
 Stored Leadership rates how well a character leads in their own field. A Battle Royale Commander commands fighters, so `research/option-c/leadership.json` records, by review, the 88 high-Leadership characters whose Leadership was earned elsewhere: political (60% of the rating above an untrained 50 carries over), an armed organisation such as police, intelligence or a crime family (80%), civic (50%) and sporting (50%). Battlefield commanders and anyone not listed keep the full rating; NBA players are already covered by the combat-transfer record. Only the Commander slot reads it, and it follows the research switch (Head-to-Head scores both teams with the host's setting).
 
