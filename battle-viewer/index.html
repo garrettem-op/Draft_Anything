@@ -175,9 +175,10 @@
   });
 
   // ---------------------------------------------------------------- figures
+  const figureKey = c => c.id + (c.variantBase ? '~' + c.n : ''); // a form can have a look of its own
   function figure(c) {
-    if (!specs.has(c.id)) specs.set(c.id, DA_AVATARS.spec(DA_BATTLE_RECORDER.describe(app, c)));
-    return specs.get(c.id);
+    if (!specs.has(figureKey(c))) specs.set(figureKey(c), DA_AVATARS.spec(DA_BATTLE_RECORDER.describe(app, c)));
+    return specs.get(figureKey(c));
   }
   function portrait(c, px, bust) {
     const cv = document.createElement('canvas'), w = bust ? px : px * .92;

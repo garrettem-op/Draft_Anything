@@ -24,8 +24,14 @@ test('the Campaign answers match the Ranger rulings', () => {
         tags.map(t => campaignFormEligibility(c, campaignProjectForm(c, f), t).allowed)])
     ];
   })))`));
-  for (const id of names) TAGS.forEach((tag, i) =>
-    assert.equal(got[id][i], records[id].tags[tag].decision === 'yes', id + ' ' + tag));
+  // Skyborne only takes real flyers (owner ruling 2026-12-28), so Rangers who only fly an aircraft or a bike stay out.
+  const pilots = names.filter(id => records[id].tags.flight.decision === 'yes' && !got[id][TAGS.indexOf('flight')]);
+  assert.deepEqual(pilots.map(id => id.split('|')[1].split(' · ')[0]).sort(), ['Carter Grayson', 'Ethan James', 'Hunter Bradley',
+    'Kai Chen', 'Kendrix Morgan', 'Leo Corbett', 'Maya', 'Ronny Robinson', 'Scott Truman', 'Will Aton']);
+  for (const id of names) TAGS.forEach((tag, i) => {
+    if (tag === 'flight' && pilots.includes(id)) return;
+    assert.equal(got[id][i], records[id].tags[tag].decision === 'yes', id + ' ' + tag);
+  });
 });
 
 // Hand-written from the cited pages, so a wrong ledger cannot pass by agreeing with itself.

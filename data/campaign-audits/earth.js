@@ -147,7 +147,7 @@
  "anime:Ichigo Kurosaki|Vasto Lorde Ichigo": ["no","His powers are spiritual energy and swordsmanship, with no control of earth, stone or sand."],
  "anime:Jinbe": ["no","He controls water with Fish-Man Jujutsu, not earth, stone or sand."],
  "anime:Jiren": ["no","Jiren fights with overwhelming strength, ki blasts and pressure from his glare; Jiren has no power over earth, stone or sand."],
- "anime:Jiren|Full Power": ["no","Jiren fights with overwhelming strength, ki blasts and pressure from his glare; Jiren has no power over earth, stone or sand."],
+ "anime:Jiren|Full Power Jiren": ["no","Jiren fights with overwhelming strength, ki blasts and pressure from his glare; Jiren has no power over earth, stone or sand."],
  "anime:Koro-sensei": ["no","His kit is speed, tentacles and regeneration, with no earth or stone control."],
  "anime:Krillin": ["no","Krillin fights with the Destructo Disc, Kamehameha, Solar Flare and Turtle School martial arts; Krillin has no power over earth, stone or sand."],
  "anime:Majin Buu": ["no","Majin Buu fights with a rubbery regenerating body, ki blasts and the Candy Beam; Majin Buu has no power over earth, stone or sand."],

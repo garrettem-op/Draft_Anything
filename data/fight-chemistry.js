@@ -49,7 +49,7 @@
     const tally = new Map();
     for (const r of fighters) for (const b of bondsOf(r.cand, groups, sizes)) {
       if (!tally.has(b.id)) tally.set(b.id, { ...b, members: [] });
-      tally.get(b.id).members.push(r.cand.n);
+      tally.get(b.id).members.push(root.daShownName ? root.daShownName(r.cand) : r.cand.n);
     }
     const bonds = [...tally.values()].filter(b => b.members.length > 1).map(b => ({
       id: b.id, name: b.name, count: b.members.length, members: b.members,

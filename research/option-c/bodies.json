@@ -713,6 +713,10 @@
   "mcu:Namor": {
    "grade": "superhuman",
    "mechanism": "Superhuman durability (survived a close-range explosion set off by Shuri, though badly hurt)"
+  },
+  "mcu:Hulk|Maestro Hulk": {
+   "grade": "extreme",
+   "mechanism": "Impenetrable gamma hide"
   }
  },
  "noDurability": {

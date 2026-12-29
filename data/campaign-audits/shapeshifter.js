@@ -147,7 +147,7 @@
  "anime:Ichigo Kurosaki|Vasto Lorde Ichigo": ["no","His Hollow forms change his own body; he never becomes another person, creature or object."],
  "anime:Jinbe": ["no","He keeps the same Fish-Man body; he has no Devil Fruit that changes his shape."],
  "anime:Jiren": ["no","Jiren keeps one body of his own and never changes into another person, creature or object."],
- "anime:Jiren|Full Power": ["no","Jiren keeps one body of his own and never changes into another person, creature or object."],
+ "anime:Jiren|Full Power Jiren": ["no","Jiren keeps one body of his own and never changes into another person, creature or object."],
  "anime:Koro-sensei": ["no","He wears disguises and changes color, but stays the same creature."],
  "anime:Krillin": ["no","Krillin keeps one body of his own and never changes into another person, creature or object."],
  "anime:Majin Buu": ["no","The good Buu stretches and regenerates his own body and turns others into candy, but he never becomes another person or creature himself."],

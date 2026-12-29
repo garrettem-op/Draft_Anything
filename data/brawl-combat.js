@@ -38,6 +38,8 @@
   const unionOf=(a,b)=>[...new Set([...(a||[]),...(b||[])])];
   // Version 2 fight rules (2026-11-27, docs/option-c/FIGHT_RULES.md) follow the research switch:
   // with ?researchPowers=0 every one of them is off and the engine is Version 1's.
+  // The name shown in battle (data/form-names.js): 'Super Saiyan' alone does not say which Saiyan.
+  const shown=c=>root&&typeof root.daShownName==='function'?root.daShownName(c):c.n;
   const fightRulesOn=()=>{const api=root&&root.DA_RESEARCH_MOVES;return !!(api&&typeof api.enabled==='function'&&api.enabled());};
   const researchIdFor=c=>{const api=root&&root.DA_RESEARCH_MOVES;return api&&typeof api.researchIdOf==='function'?api.researchIdOf(c):'';};
   const isMachine=c=>{
@@ -121,6 +123,20 @@
     return ability.tier>=4?1:0;
   }
 
+  // What the rank is worth in a fight. Version 1 keeps its numbers. Version 2 (owner, 2026-12-29: shrink the
+  // bonus for all God tier forms together) gives 60% of the health and 75% of the damage bonus, and an Apex
+  // form no longer attacks twice a round: one of them alone used to sweep a whole team in a fifth of battles.
+  const APEX_V1=Object.freeze({1:[570,2.3],2:[730,2.7]});
+  const APEX_V2=Object.freeze({1:[342,1.975],2:[438,2.275]});
+  const apexBonusOf=(rank,rulesOn)=>(rulesOn?APEX_V2:APEX_V1)[rank]||[0,1];
+  // A form of someone who already stands among the gods (Odin, Knull, Morgoth) is never less than the god:
+  // it keeps at least the regular character's rank bonus and second action.
+  const formGodRank=(c,apexRank)=>{
+    if(!apexRank||!c.variantBase||!fightRulesOn())return null;
+    const key=String(c.pool)+':'+String(c.variantBase),rec=DIVINE_RANK[key]||INTRINSIC_POWER[key];
+    return rec&&rec[3]!==false?{rank:rec[0],hp:rec[1],multiplier:rec[2]}:null;
+  };
+
   // Power classification is independent of selected-form action/HP bonuses.
   // The V1 typed atlas exposes one active signature domain; do not infer
   // additional cosmic capabilities from a name, stat score, or Apex label.
@@ -200,6 +216,8 @@
       // Already-enhanced attacks need a smaller multiplier to avoid stacking
       // the entire baseline counter on top of the existing 2.3/2.7x attack.
       counterMultiplier=combatRank(attacker)?1.25+.25*(attacker.ability.tier-4):3+(attacker.ability.tier-4);
+      // The counter answers the form's bonus, so it shrinks with it.
+      if(fightRulesOn())counterMultiplier=1+(counterMultiplier-1)*APEX_V2[2][0]/APEX_V1[2][0];
     }
     const baselineGuard=attacker.apexRank&&!a&&!target.apexRank&&b&&
       ['cosmic','magic','reality'].includes(target.ability.domain) ? .50 : 0;
@@ -514,6 +532,8 @@
     ["games:Pikachu|Thunderbolt", "focused"],
     ["games:Princess Peach|Heart-shaped magical blasts", "focused"],
     ["games:Princess Peach|Radiant Peach|Energy beam projection", "focused"],
+    ["games:Princess Peach|Swordfighter Peach|Rapier thrust sequence", "piercing"],
+    ["games:Princess Peach|Elephant Peach|Trunk swipe", "impact"],
     ["games:Raiden (MK)|Lightning bolt strikes", "focused"],
     ["games:Raiden|High-Frequency Blade slashes", "piercing"],
     ["games:Ratchet|RYNO missile barrage", "splash"],
@@ -545,6 +565,9 @@
     ["games:Sonic the Hedgehog|Excalibur Sonic|Armored super form granted when…", "piercing"],
     ["games:Sonic the Hedgehog|Hyper Sonic|Hyper Sonic Flash", "area"],
     ["games:Sonic the Hedgehog|Spin Dash", "trample"],
+    ["games:Sonic the Hedgehog|Sonic the Werehog|Stretchy arms and combo-based brawling", "area"],
+    ["games:Jax|Revenant Jax|Ground Pound", "area"],
+    ["pokemon:Snorlax|Gigantamax Snorlax|Giga Impact", "impact"],
     ["games:Sonic the Hedgehog|Super Sonic|Chaos Emerald Ascension", "haste"],
     ["games:Sonya Blade|Energy Rings", "focused"],
     ["games:Sora|Magic spells", "channelled"],
@@ -824,7 +847,7 @@
     ["anime:Broly|Gigantic Roar", "area"],
     ["anime:Broly|Legendary Super Saiyan (Full Power)|Eraser Cannon", "area"],
     ["anime:Jiren|Power Impact", "impact"],
-    ["anime:Jiren|Full Power|Full Power Energy Wave", "area"],
+    ["anime:Jiren|Full Power Jiren|Full Power Energy Wave", "area"],
     ["anime:Future Trunks|Shining Sword Attack", "piercing"],
     ["anime:Future Trunks|Super Saiyan Rage|Sword of Hope", "focused"],
     ["anime:Goku Black|Black Kamehameha", "area"],
@@ -1604,7 +1627,7 @@
     ["anime:Broly|Gigantic Roar", {"name": "Vampa brawling", "effect": "impact"}],
     ["anime:Broly|Legendary Super Saiyan (Full Power)|Eraser Cannon", {"name": "Berserk rush", "effect": "haste"}],
     ["anime:Jiren|Power Impact", {"name": "Invisible Eye Pressure", "effect": "disrupt"}],
-    ["anime:Jiren|Full Power|Full Power Energy Wave", {"name": "Power Impact barrage", "effect": "focused"}],
+    ["anime:Jiren|Full Power Jiren|Full Power Energy Wave", {"name": "Power Impact barrage", "effect": "focused"}],
     ["anime:Future Trunks|Shining Sword Attack", {"name": "Burning Attack", "effect": "area"}],
     ["anime:Future Trunks|Super Saiyan Rage|Sword of Hope", {"name": "Final Hope Slash", "effect": "piercing"}],
     ["anime:Goku Black|Black Kamehameha", {"name": "Ki blade", "effect": "piercing"}],
@@ -1738,11 +1761,13 @@
     const c=row.cand;
     const ability=abilityFor(c);
     const apexRank=apexRankOf(c,ability);
-    const apexHp=apexRank===2?730:apexRank?570:0;
+    const apexBonus=apexBonusOf(apexRank,rulesOn),godForm=formGodRank(c,apexRank);
+    const apexHp=Math.max(apexBonus[0],godForm?.hp||0),apexMultiplier=Math.max(apexBonus[1],godForm?.multiplier||1);
+    const secondAction=!!apexRank&&(!rulesOn||!!godForm);
     const intrinsic=intrinsicPowerOf(c,ability);
     const intrinsicRank=intrinsic?.rank||0;
     const intrinsicHp=intrinsic?.hp||0;
-    const combatMultiplier=intrinsic?.combatant===false&&!apexRank?intrinsic.multiplier:Math.max(intrinsic?.multiplier||1,apexRank===2?2.7:apexRank?2.3:1);
+    const combatMultiplier=intrinsic?.combatant===false&&!apexRank?intrinsic.multiplier:Math.max(intrinsic?.multiplier||1,apexMultiplier);
     // High-order magic/reality/cosmic entities bring limited protective power
     // even when their human/child physical stats are unexceptional. This is a
     // depleted gameplay ward, not an assertion of literal invulnerability.
@@ -1782,12 +1807,12 @@
     const strike=toon?9+.31*power+.32*attackFit+.10*dSpd*credibility:attack;
     const offenseScale=toon?.dimensions?(.65+.35*credibility):1;
     return {
-      id:c.id,name:c.n,position:row.pos.id,side,tank,
+      id:c.id,name:shown(c),position:row.pos.id,side,tank,
       shield,shieldHp:shield?shield.pool:0,shieldAbsorbed:0,
       guard:unionOf(ability?.guard,research?.guard),weakTo:unionOf(ability?.weakTo,research?.weakTo),proficiency,powerStrike,
       prophecy:rulesOn?fateApi()?.prophecyOf(c)||null:null,protection:rulesOn?fateApi()?.protectionOf(c)||null:null,
       women:rulesOn&&typeof campaignTraitAllowed==='function'&&!!campaignTraitAllowed(c,'women'),archetype:c.archetype||'',
-      speedClass:rulesOn&&!toon&&!muppet?speedClassFor(c):0,divine:isDivine(c),combatant:intrinsic?.combatant===false?false:true,ability,secondaryMove,effect,
+      speedClass:rulesOn&&!toon&&!muppet?speedClassFor(c):0,divine:isDivine(c),combatant:intrinsic?.combatant===false?false:true,secondAction,ability,secondaryMove,effect,
       mends:rulesOn&&(abilityTags.includes('heals-others')||effect==='heal'||secondaryMove?.effect==='heal'),regenerates:rulesOn&&!!regenApi()?.has(c),mended:0,regenerated:0,tactics:tacticsFor(c),physicalTier,guardTier,strikeTier,dodge,durability,ordinaryBody,wardHp,apexRank,apexHp,armorHp,armorPhysicalGuard,intrinsicRank,intrinsicHp,combatMultiplier,
       attack:strike*offenseScale*combatMultiplier,armor,fit,maxHp,hp:maxHp,credibility,attackFit,
       accuracy:acc,focus:a('iq'),speed:a('spd'),strikeSpeed:dSpd,reflex:a('ref'),agility:a('agi'),
@@ -1903,7 +1928,7 @@
       if(!fightRulesOn())return null;
       const row=(t?.rows||[]).find(r=>r.cand&&r.pos&&r.pos.bench);
       const kind=row?supportOf(row.cand):null;
-      return kind?{kind,name:row.cand.n,will:.5*(Number(combatAttrs(row.cand)[KEYS.indexOf('iq')])||50)+.5*(Number(combatAttrs(row.cand)[KEYS.indexOf('clu')])||50),healed:0,shielded:0,extracted:'',held:0,uses:0}:null;
+      return kind?{kind,name:shown(row.cand),will:.5*(Number(combatAttrs(row.cand)[KEYS.indexOf('iq')])||50)+.5*(Number(combatAttrs(row.cand)[KEYS.indexOf('clu')])||50),healed:0,shielded:0,extracted:'',held:0,uses:0}:null;
     });
     const medics=supports.map(x=>x&&x.kind==='healing'?x:null);
     const supportActive=[true,true];
@@ -2021,7 +2046,7 @@
       const overrides=formation?formationOverrides(fighters,round):null;
       // The second enhanced/intrinsic-power action follows the normal initiative pass,
       // preserving an opportunity for enemies to respond or counterattack.
-      const actions=ordered.concat(ordered.filter(x=>combatRank(x.f)&&x.f.combatant!==false)
+      const actions=ordered.concat(ordered.filter(x=>combatRank(x.f)&&x.f.combatant!==false&&(!x.f.apexRank||x.f.secondAction))
         .map(x=>({...x,action:1})))
         .concat(ordered.filter(x=>x.f.speedClass>=SPEED_GAP).map(x=>({...x,action:1,speed:true})));
       roundActions=actions;
@@ -2387,7 +2412,7 @@
           // report is byte-identical to Version 1's.
           ...(f.rulesOn?{...(f.rageful?{rage:f.rage}:{}),rebound:f.rebound||0,broken:f.broken||'',prophecy:f.prophecy?.name||'',protection:f.protection?.name||'',healed:f.healed||0,mended:f.mended,regenerated:f.regenerated,durability:f.durability?.grade||'',durabilityBasis:f.durability?.feat||'',guardTier:f.guardTier,dodge:f.dodge,finishers:f.finishers,aim:f.aim,strengthOverflow:f.overflow,parry:f.parry,wornArmor:f.wornArmor,form:Math.round((f.form||1)*1000)/1000,formSpread:Math.round((f.formSpread||0)*1000)/1000}:{}),
           proficiency:f.proficiency?.level||'',proficiencyTechnique:f.proficiency?.technique||'',powerStrike:f.powerStrike||0,weakTo:f.weakTo.slice(),guard:f.guard.slice(),
-          apexRank:f.apexRank,apexHp:f.apexHp,intrinsicRank:f.intrinsicRank,intrinsicHp:f.intrinsicHp,combatMultiplier:f.combatMultiplier,offenseCredibility:f.credibility,attackFit:f.attackFit,teamSupport:support[side],skillDomain:f.skillDomain,
+          apexRank:f.apexRank,apexHp:f.apexHp,...(f.apexRank&&!f.secondAction?{apexOneAction:true}:{}),intrinsicRank:f.intrinsicRank,intrinsicHp:f.intrinsicHp,combatMultiplier:f.combatMultiplier,offenseCredibility:f.credibility,attackFit:f.attackFit,teamSupport:support[side],skillDomain:f.skillDomain,
           powerDomain:f.ability?.domain||'',powerSource:f.ability?.source||'',
           powerLimit:f.ability?.limit||'',powerContinuity:f.ability?.continuity||'',
           wear:f.wear,koRound:f.koRound,targets:f.targets,...(gear?gear.fighterReport(f):{})

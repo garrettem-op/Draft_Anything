@@ -65,10 +65,10 @@ test('Previously denied Skyborne lineup now qualifies before rejection, with no 
   const h=harness();
   const roster=[
     ['mcu','The Wasp'],['mcu','Namor'],['mcu','Human Torch'],
-    ['toons','Snoopy'],['games','Diddy Kong'],['starwars','Hera Syndulla']
+    ['toons','Tweety'],['games','Diddy Kong'],['starwars','Watto']
   ];
   roster.forEach(([pool,name],i)=>h.ctx.S.campaign.roster['fighter'+i]=h.find(pool,name));
-  h.ctx.S.campaign.roster.commander=h.find('starwars','Poe Dameron');
+  h.ctx.S.campaign.roster.commander=h.find('starwars','Boba Fett');
   assert.equal(vm.runInContext('campaignInvalidSlots().size',h.ctx),0);
   assert.equal(vm.runInContext('campaignQualified()',h.ctx),true);
   assert.equal(h.calls.paid,0);
@@ -78,11 +78,10 @@ test('Flight text and curated aerial entries qualify without a network call',()=
   const h=harness();
   for(const [pool,name] of [
     ['mcu','The Wasp'],['mcu','Vulture'],['mcu','Human Torch'],['mcu','Sentry'],
-    ['mcu','Pepper Potts'],['toons','Tweety'],['toons','Snoopy'],
-    ['games','Diddy Kong'],['games','Falco Lombardi'],['games','Alduin'],
+    ['mcu','Pepper Potts'],['toons','Tweety'],
+    ['games','Diddy Kong'],['games','Alduin'],
     ['pokemon','Butterfree'],['pokemon','Pidgeot'],['pokemon','Zubat'],
-    ['pokemon','Aerodactyl'],['starwars','Hera Syndulla'],
-    ['starwars','Poe Dameron'],['starwars','Chewbacca']
+    ['pokemon','Aerodactyl'],['starwars','Boba Fett']
   ]) assert.ok(h.allows(pool,name,'flight'),pool+':'+name);
   assert.equal(h.calls.paid,0);
 });

@@ -683,7 +683,7 @@ function toonForceBattleEvent(team,sportKey,rng,opposingTeam=null){
     ?Math.min(5,0.8+3.9*(d[pick]/99)*spread)
     :Math.min(2.2,0.4+1.6*(d.sports/99)*spread);
   const note=isBrawl?(rangedThreat&&pick==='resilience'?'takes a ranged blast and bounces back through cartoon physics':TOON_FORCE_BRAWL_EVENTS[pick]):TOON_FORCE_SPORT_EVENTS[sportKey]||'uses an unlikely cartoon-physics moment';
-  return {character:row.cand.n,facet:pick,points:+power.toFixed(3),note,
+  return {character:typeof daShownName==='function'?daShownName(row.cand):row.cand.n,facet:pick,points:+power.toFixed(3),note,
     source:toon.feat,continuity:'Cartoon-physics gag; conditional, not guaranteed'};
 }
 if(typeof module!=='undefined'&&module.exports)module.exports={

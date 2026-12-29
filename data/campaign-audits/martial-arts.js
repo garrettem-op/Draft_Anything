@@ -147,7 +147,7 @@
  "anime:Ichigo Kurosaki|Vasto Lorde Ichigo": ["no","A street fighter turned swordsman; his fights are sword duels rather than a trained martial art."],
  "anime:Jinbe": ["yes","A master of Fish-Man Karate and Fish-Man Jujutsu, who used them against Who's-Who at Onigashima (One Piece ch. 1023-1024).","https://onepiece.fandom.com/wiki/Fish-Man_Karate"],
  "anime:Jiren": ["yes","Trained in martial arts under Master Gicchin, as his Tournament of Power flashback shows (Dragon Ball Super ep. 123).","https://dragonball.fandom.com/wiki/Jiren"],
- "anime:Jiren|Full Power": ["yes","Trained in martial arts under Master Gicchin, as his Tournament of Power flashback shows (Dragon Ball Super ep. 123).","https://dragonball.fandom.com/wiki/Jiren"],
+ "anime:Jiren|Full Power Jiren": ["yes","Trained in martial arts under Master Gicchin, as his Tournament of Power flashback shows (Dragon Ball Super ep. 123).","https://dragonball.fandom.com/wiki/Jiren"],
  "anime:Koro-sensei": ["yes","As the Reaper he was the world's top assassin, trained in killing techniques he later teaches Class 3-E (Assassination Classroom ch. 137-140).","https://en.wikipedia.org/wiki/Koro-sensei"],
  "anime:Krillin": ["yes","Trained in the Turtle School under Master Roshi from childhood and reached the 21st World Martial Arts Tournament semi-finals (Dragon Ball ch. 35-43).","https://dragonball.fandom.com/wiki/Krillin"],
  "anime:Majin Buu": ["no","He fights by instinct with a rubbery body and ki, never trained in a martial art; Mr. Satan is his teacher only in name."],

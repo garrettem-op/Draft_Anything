@@ -147,7 +147,7 @@
  "anime:Ichigo Kurosaki|Vasto Lorde Ichigo": ["no","A human with Soul Reaper, Hollow and Quincy powers; even his Hollow forms are not animals."],
  "anime:Jinbe": ["yes","A whale shark Fish-Man, half human and half whale shark (One Piece Wiki: Jinbe).","https://onepiece.fandom.com/wiki/Jinbe"],
  "anime:Jiren": ["no","Jiren is a grey-skinned alien with no animal body, animal hybrid form or animal transformation."],
- "anime:Jiren|Full Power": ["no","Jiren is a grey-skinned alien with no animal body, animal hybrid form or animal transformation."],
+ "anime:Jiren|Full Power Jiren": ["no","Jiren is a grey-skinned alien with no animal body, animal hybrid form or animal transformation."],
  "anime:Koro-sensei": ["yes","A tentacled, octopus-like creature after the antimatter experiment (Wikipedia: Koro-sensei).","https://en.wikipedia.org/wiki/Koro-sensei"],
  "anime:Krillin": ["no","Krillin is a human martial artist with no animal body, animal hybrid form or animal transformation."],
  "anime:Majin Buu": ["no","A humanoid magical being with pink skin and a head tentacle, not an animal or animal hybrid."],

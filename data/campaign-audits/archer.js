@@ -147,7 +147,7 @@
  "anime:Ichigo Kurosaki|Vasto Lorde Ichigo": ["no","He never uses a bow; that is Uryū Ishida's Quincy power."],
  "anime:Jinbe": ["no","He fights bare-handed with Fish-Man Karate and never uses a bow."],
  "anime:Jiren": ["no","Jiren fights with punches, ki blasts and his glare and never uses a bow or crossbow."],
- "anime:Jiren|Full Power": ["no","Jiren fights with punches, ki blasts and his glare and never uses a bow or crossbow."],
+ "anime:Jiren|Full Power Jiren": ["no","Jiren fights with punches, ki blasts and his glare and never uses a bow or crossbow."],
  "anime:Koro-sensei": ["no","He fights with tentacles and speed and never uses a bow."],
  "anime:Krillin": ["no","Krillin fights with ki techniques and martial arts and never uses a bow or crossbow."],
  "anime:Majin Buu": ["no","Majin Buu fights with ki blasts, his rubbery body and the Candy Beam and never uses a bow or crossbow."],

@@ -1785,7 +1785,7 @@
  "anime:Broly": ["no", "Broly fights with raw strength and ki blasts; he never swings a sword in any cited fight."],
  "anime:Broly|Legendary Super Saiyan (Full Power)": ["no", "Broly fights with raw strength and ki blasts; he never swings a sword in any cited fight."],
  "anime:Jiren": ["no", "Jiren fights with punches, ki blasts and his glare; he never swings a sword in any cited fight."],
- "anime:Jiren|Full Power": ["no", "Jiren fights with punches, ki blasts and his glare; he never swings a sword in any cited fight."],
+ "anime:Jiren|Full Power Jiren": ["no", "Jiren fights with punches, ki blasts and his glare; he never swings a sword in any cited fight."],
  "anime:Future Trunks": ["yes", "Cut Mecha Frieza and King Cold to pieces with his sword (Dragon Ball ch. 330-332) and cut Merged Zamasu in two with the Sword of Hope.", "https://dragonball.fandom.com/wiki/Future_Trunks"],
  "anime:Future Trunks|Super Saiyan Rage": ["yes", "Swung the Sword of Hope in Super Saiyan Rage to cut Merged Zamasu in two (Dragon Ball Super ep. 66).", "https://dragonball.fandom.com/wiki/Super_Saiyan_Rage"],
  "anime:Goku Black": ["yes", "Forms a blade of ki from his hand and cuts Future Trunks with it, an energy sword under the standard (Dragon Ball Super ep. 50-52).", "https://dragonball.fandom.com/wiki/Goku_Black"],

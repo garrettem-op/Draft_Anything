@@ -19,15 +19,17 @@
   let preview = null; // {slot, cid}
 
   const ready = () => !!(doc && root.DA_AVATARS && root.DA_BATTLE_RECORDER);
+  // A form can have a look of its own, so it is not kept under its base character's id.
+  const figKey = c => c.id + (c.variantBase ? '~' + c.n : '');
   function figure(c) {
-    if (!specs.has(c.id)) specs.set(c.id, root.DA_AVATARS.spec(root.DA_BATTLE_RECORDER.describe(root, c)));
-    return specs.get(c.id);
+    if (!specs.has(figKey(c))) specs.set(figKey(c), root.DA_AVATARS.spec(root.DA_BATTLE_RECORDER.describe(root, c)));
+    return specs.get(figKey(c));
   }
   // A figure portrait. `full` shows the whole toy; otherwise head and shoulders.
   function hex(c, o = {}) {
     if (!c || !ready()) return '';
-    known.set(c.id, c);
-    return '<span class="' + (o.cls || 'hero-hex') + '"><canvas class="hero-fig" data-fig="' + esc(c.id) + '"' + (o.full ? ' data-full="1"' : '') + ' width="' + (o.px || 112) + '" height="' + (o.px || 112) + '" aria-hidden="true"></canvas></span>';
+    known.set(figKey(c), c);
+    return '<span class="' + (o.cls || 'hero-hex') + '"><canvas class="hero-fig" data-fig="' + esc(figKey(c)) + '"' + (o.full ? ' data-full="1"' : '') + ' width="' + (o.px || 112) + '" height="' + (o.px || 112) + '" aria-hidden="true"></canvas></span>';
   }
   function paint(cv) {
     const c = known.get(cv.dataset.fig); cv.dataset.done = '1';
@@ -45,9 +47,9 @@
 
   function previewHTML(o) {
     if (!ready()) return '';
-    if (o.current) known.set(o.current.id, o.current);
+    if (o.current) known.set(figKey(o.current), o.current);
     return '<div class="picker-current hero-preview" aria-live="polite" data-pick-act="' + esc(o.pickAct) + '" data-info-act="' + esc(o.infoAct || '') + '" data-slot="' + esc(o.slot || '') +
-      '" data-slot-name="' + esc(o.slotName || '') + '" data-current="' + esc(o.current ? o.current.id : '') + '"' + (o.readOnly ? ' data-read-only="1"' : '') +
+      '" data-slot-name="' + esc(o.slotName || '') + '" data-current="' + esc(o.current ? figKey(o.current) : '') + '"' + (o.readOnly ? ' data-read-only="1"' : '') +
       (o.label ? ' data-label="' + esc(o.label) + '"' : '') + (o.note ? ' data-note="' + esc(o.note) + '"' : '') + '></div>';
   }
   function fillPreview(box) {
@@ -79,6 +81,7 @@
       if (seen) seen.observe(cv); else paint(cv);
     }
     startLineups();
+    syncSheet();
   }
 
   // ------------------------------------------------------------ live team line-up
@@ -92,9 +95,9 @@
   const hash01 = (s, salt) => { let h = 2166136261 ^ salt; for (const ch of String(s)) h = Math.imul(h ^ ch.charCodeAt(0), 16777619); return ((h >>> 0) % 10007) / 10007; };
   function lineupHTML(o) {
     if (!ready()) return '';
-    for (const [, c] of o.picks) if (c) known.set(c.id, c);
+    for (const [, c] of o.picks) if (c) known.set(figKey(c), c);
     const cv = '<canvas class="lobby-lineup ' + esc(o.kind) + '" data-team="' + esc(o.team) + '" data-key="' + esc(o.key) + '" data-sel="' + esc(o.sel || '') + '" data-picks="' +
-      esc(o.picks.map(([slot, c]) => slot + '=' + (c ? c.id : '')).join('|')) + '" aria-hidden="true"></canvas>';
+      esc(o.picks.map(([slot, c]) => slot + '=' + (c ? figKey(c) : '')).join('|')) + '" aria-hidden="true"></canvas>';
     return o.kind === 'group' ? '<div class="lobby-stage">' + cv + '</div>' : cv;
   }
   // How a character carries itself on the stage: {scale, hover, entrance}.
@@ -109,13 +112,13 @@
     return { scale, hover, entrance, element, phase: hash01(c.id, 1) * 6.28, pace: .85 + hash01(c.id, 2) * .4, slow: giant || size >= 88 };
   }
   const manners = new Map();
-  const mannerOf = c => { if (!manners.has(c.id)) manners.set(c.id, manner(c)); return manners.get(c.id); };
+  const mannerOf = c => { if (!manners.has(figKey(c))) manners.set(figKey(c), manner(c)); return manners.get(figKey(c)); };
   function stageSpec(c) {
-    if (!stageSpecs.has(c.id)) stageSpecs.set(c.id, Object.assign({}, figure(c), { height: 1.12 }));
-    return stageSpecs.get(c.id);
+    if (!stageSpecs.has(figKey(c))) stageSpecs.set(figKey(c), Object.assign({}, figure(c), { height: 1.12 }));
+    return stageSpecs.get(figKey(c));
   }
   const ENTER = 1.5, GLYPH = { swoop: '➶', slam: '!', appear: '✦', flip: '♪', leap: '★', cheer: '!' };
-  const ELEMENT = { fire: '#ff8a2a', electric: '#fff36b', ice: '#9fe8ff', psychic: '#ff8fd8', cosmic: '#ffe9a0', water: '#6fb8ff', dark: '#9a6bff' };
+  const ELEMENT = { fire: '#ff8a2a', electric: '#fff36b', ice: '#9fe8ff', psychic: '#ff8fd8', cosmic: '#ffe9a0', water: '#6fb8ff', dark: '#9a6bff', fury: '#ff2f2a' };
   const ease = x => 1 - Math.pow(1 - Math.max(0, Math.min(1, x)), 3);
   // Draws one figure with its feet at (x, floor). h is the height of an average-sized figure.
   function drawActor(g, c, x, floor, h, t, since, lead) {
@@ -225,7 +228,86 @@
     if (!looping) { looping = true; root.requestAnimationFrame(loop); }
   }
 
+  // ------------------------------------------------------------ the picker as a sheet (phones)
+  // Dragging the picker up covers the teams and fills the screen; swiping it down brings the teams back.
+  // The state lives on <html>, so it survives the game redrawing the lobby after every pick.
+  const SHEET = '.picker.open.lobby:not(.v3-lobby)', page = doc && doc.documentElement;
+  const isFull = () => !!page && page.classList.contains('lobby-full') && !page.classList.contains('lobby-moving');
+  const grabHTML = () => '<button type="button" class="lobby-grab" aria-expanded="' + isFull() + '" aria-label="' + (isFull() ? 'Shrink the character list' : 'Show the character list full screen') + '"><i></i></button>';
+  let lift = 0, shift = 0, settleTimer = 0, drag = null;
+  const setShift = y => { shift = y; page.style.setProperty('--lobby-shift', y + 'px'); };
+  const label = () => { for (const b of doc.querySelectorAll('.lobby-grab')) { b.setAttribute('aria-expanded', isFull()); b.setAttribute('aria-label', isFull() ? 'Shrink the character list' : 'Show the character list full screen'); } };
+  // How far up the picker can go: from its half-screen place to the top of the lobby.
+  function measure(main) {
+    const box = main.closest('.picker'), up = page.classList.contains('lobby-full') ? lift : 0;
+    lift = Math.max(0, Math.round(main.offsetTop + up - parseFloat(root.getComputedStyle(box).paddingTop)));
+    page.style.setProperty('--lobby-lift', lift + 'px');
+    return lift;
+  }
+  function rest(full) {
+    root.clearTimeout(settleTimer);
+    page.classList.remove('lobby-moving', 'lobby-settling');
+    page.classList.toggle('lobby-full', full); setShift(0); label();
+  }
+  // Lay the picker out at full height once, then only slide it, so a drag stays smooth over 1,000+ tiles.
+  function liftOff(main) {
+    root.clearTimeout(settleTimer); page.classList.remove('lobby-settling');
+    const from = page.classList.contains('lobby-full') ? shift : null;
+    measure(main); setShift(from === null ? lift : from);
+    page.classList.add('lobby-full', 'lobby-moving');
+  }
+  function settle(full) {
+    if (still) return rest(full);
+    const main = doc.querySelector(SHEET + ' .lobby-main');
+    if (main) main.getBoundingClientRect(); // start the slide from where it is now
+    page.classList.add('lobby-settling'); setShift(full ? 0 : lift);
+    settleTimer = root.setTimeout(() => rest(full), 240);
+  }
+  function watchSheet(main) {
+    main.dataset.sheet = '1';
+    main.querySelector('.lobby-grab').addEventListener('click', () => { const full = isFull(); liftOff(main); settle(!full); });
+    main.addEventListener('touchstart', e => {
+      drag = null;
+      if (e.touches.length !== 1 || root.innerWidth > 899) return;
+      const list = e.target.closest('.plist'), head = e.target.closest('.lobby-grab, .picker-head, .picker-current');
+      // On the list itself only a pull down from its very top moves the picker; anything else scrolls it.
+      if (!head && !(list && isFull() && list.scrollTop <= 0)) return;
+      const t = e.touches[0];
+      drag = { x: t.clientX, y: t.clientY, list: !head, on: false, from: 0, last: t.clientY, at: e.timeStamp, speed: 0 };
+    }, { passive: true });
+    main.addEventListener('touchmove', e => {
+      if (!drag) return;
+      const t = e.touches[0], dx = t.clientX - drag.x, dy = t.clientY - drag.y;
+      if (!drag.on) {
+        if (Math.abs(dx) < 6 && Math.abs(dy) < 6) { if (drag.list && dy > 0 && e.cancelable) e.preventDefault(); return; }
+        if (Math.abs(dx) > Math.abs(dy) || (drag.list && dy < 0)) { drag = null; return; }
+        liftOff(main); drag.on = true; drag.y = t.clientY; drag.from = shift;
+      }
+      if (e.cancelable) e.preventDefault();
+      const dt = Math.max(1, e.timeStamp - drag.at);
+      drag.speed = .6 * (t.clientY - drag.last) / dt + .4 * drag.speed; drag.last = t.clientY; drag.at = e.timeStamp;
+      setShift(Math.max(0, Math.min(lift, drag.from + t.clientY - drag.y)));
+    }, { passive: false });
+    const end = e => {
+      const d = drag; drag = null;
+      if (!d || !d.on) return;
+      const speed = e.timeStamp - d.at > 80 ? 0 : d.speed; // a finger that stopped first is not a flick
+      settle(Math.abs(speed) > .25 ? speed < 0 : shift < lift / 2);
+    };
+    main.addEventListener('touchend', end); main.addEventListener('touchcancel', end);
+  }
+  function syncSheet() {
+    if (page.classList.contains('lobby-moving')) { const m = doc.querySelector(SHEET + ' .lobby-main'); if (!m) rest(false); else if (!m.dataset.sheet && m.querySelector('.lobby-grab')) watchSheet(m); return; }
+    const main = doc.querySelector(SHEET + ' .lobby-main');
+    if (!main || !main.querySelector('.lobby-grab')) { if (page.classList.contains('lobby-full')) rest(false); return; }
+    if (!main.dataset.sheet) watchSheet(main);
+    if (!isFull()) return;
+    // A dealt card is placed on a team spot, so the teams have to be in view.
+    if (main.closest('.picker').querySelector('.lobby-slot.target')) rest(false); else measure(main);
+  }
+
   if (doc) {
+    root.addEventListener('resize', () => { if (isFull()) syncSheet(); });
     // First tap previews, second tap (or Lock in) picks. The pick itself is the game's own action.
     root.addEventListener('click', e => {
       const tile = e.target && e.target.closest && e.target.closest('.hero-grid .cand[data-cid]');
@@ -242,5 +324,5 @@
     if (doc.body) start(); else doc.addEventListener('DOMContentLoaded', start);
   }
 
-  root.DA_HERO_LOBBY = { hex, previewHTML, lineupHTML, sync, ready, lockedPreview: () => preview, lineup: () => lastReport.slice() };
+  root.DA_HERO_LOBBY = { hex, grabHTML, previewHTML, lineupHTML, sync, ready, lockedPreview: () => preview, lineup: () => lastReport.slice() };
 })(typeof window !== 'undefined' ? window : typeof globalThis !== 'undefined' ? globalThis : null);

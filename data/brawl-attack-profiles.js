@@ -117,7 +117,7 @@
  ["mcu:Knull|King in All", "Union of light and darkness", "cosmic", 5, 0.4, ["cosmic", "melee"], 4, "https://en.wikipedia.org/wiki/Queen_in_Black", "Held only at the end of Queen in Black (2026); consumed in an explosion inside Venomworld's mindscape soon after."],
 // Anime pool (2026-12-14): sourced from research/option-c/batches/claude-anime-20261214.json.
  ["anime:Goku", "Kamehameha", "energy", 4, 0.34, ["energy", "melee"], 3, "https://en.wikipedia.org/wiki/Goku", "Lets foes power up first; Kaio-ken and higher forms strain his body."],
- ["anime:Goku|Great Ape", "Great Ape mouth energy wave", "energy", 3, 0.26, ["melee"], 3, "https://dragonball.fandom.com/wiki/Great_Ape", "Loses all control; cutting the tail ends the form."],
+ ["anime:Goku|Great Ape", "Great Ape mouth energy wave", "energy", 4, 0.26, ["melee"], 3, "https://dragonball.fandom.com/wiki/Great_Ape", "Loses all control; cutting the tail ends the form."],
  ["anime:Goku|Super Saiyan", "Super Saiyan Kamehameha", "energy", 4, 0.34, ["energy", "melee"], 3, "https://dragonball.fandom.com/wiki/Super_Saiyan", "Super Saiyan 3 drains his energy quickly."],
  ["anime:Goku|Super Saiyan 4", "Super Saiyan 4 Kamehameha", "energy", 4, 0.36, ["energy", "melee"], 3, "https://comicbook.com/anime/news/dragon-ball-daima-super-saiyan-4-explained", "Tail-dependent form shown only in Daima."],
  ["anime:Goku|Super Saiyan Blue", "God Kamehameha", "energy", 5, 0.38, ["energy", "melee"], 3, "https://dragonball.fandom.com/wiki/Super_Saiyan_Blue", "Drains his stamina; Kaio-ken stacking injures him."],
@@ -158,7 +158,7 @@
  ["anime:Broly", "Gigantic Roar", "energy", 4, 0.34, ["energy", "melee"], 3, "https://en.wikipedia.org/wiki/Dragon_Ball_Super:_Broly", "Rage costs him control of his power."],
  ["anime:Broly|Legendary Super Saiyan (Full Power)", "Eraser Cannon", "energy", 5, 0.4, ["energy", "melee"], 3, "https://dragonball.fandom.com/wiki/Broly_(Dragon_Ball_Super)", "Total loss of control in the full-power state."],
  ["anime:Jiren", "Power Impact", "energy", 4, 0.4, ["energy", "melee"], 3, "https://dragonball.fandom.com/wiki/Jiren", "Fights alone; teamwork beat him."],
- ["anime:Jiren|Full Power", "Full Power Energy Wave", "energy", 5, 0.4, ["energy", "melee"], 3, "https://dragonball.fandom.com/wiki/Jiren", "Overstraining leaves him exhausted."],
+ ["anime:Jiren|Full Power Jiren", "Full Power Energy Wave", "energy", 5, 0.4, ["energy", "melee"], 3, "https://dragonball.fandom.com/wiki/Jiren", "Overstraining leaves him exhausted."],
  ["anime:Future Trunks", "Shining Sword Attack", "melee", 4, 0.34, ["melee", "energy"], 3, "https://en.wikipedia.org/wiki/Trunks_(Dragon_Ball)", "Lost his timeline's fighters; bulky grades slow him."],
  ["anime:Future Trunks|Super Saiyan Rage", "Sword of Hope", "energy", 4, 0.4, ["melee", "energy"], 3, "https://dragonball.fandom.com/wiki/Super_Saiyan_Rage", "Zamasu's immortality outlasted him."],
  ["anime:Goku Black", "Black Kamehameha", "energy", 4, 0.34, ["energy", "melee"], 3, "https://dragonball.fandom.com/wiki/Goku_Black", "Arrogant contempt for mortals."],
@@ -357,6 +357,9 @@
   // [id, kind, level, blocks ('all' = any attack, 'powers' = signature powers only), feat, source]
   ['mcu:Jean Grey','telekinetic',2,'all','Uses telekinesis to create protective force fields.','https://www.marvel.com/characters/phoenix-jean-grey'],
   ['mcu:Doctor Strange','magical',3,'all','Shield of the Seraphim and other protective shield spells; absorbed a blast of Dormammu\'s magic.','https://www.cbr.com/doctor-stranges-greatest-powers-and-abilities/'],
+  // A form's own shield, keyed 'pool:Base|Form' (2026-12-29).
+  ['mcu:Doctor Strange|Defender Strange','magical',3,'all','Eldritch armour and shields, the same sorcery as the Strange he is an alternate of (Multiverse of Madness, 2022).','https://en.wikipedia.org/wiki/Doctor_Strange_in_the_Multiverse_of_Madness'],
+  ['games:Samus Aran|Phazon Suit Samus','energy',1,'all','Phazon shielding: the suit dramatically increases her shielding.','https://en.wikipedia.org/wiki/Metroid_Prime'],
   ['harrypotter:Albus Dumbledore','magical',2,'powers','Animated the Fountain statues, which deflected Voldemort\'s Killing Curse, and was shielded by Fawkes swallowing another (Order of the Phoenix ch. 36).','https://en.wikibooks.org/wiki/Muggles%27_Guide_to_Harry_Potter/Books/Order_of_the_Phoenix/Chapter_36'],
   ['harrypotter:Lord Voldemort','magical',2,'powers','Conjured a silver shield to block Dumbledore\'s spell in the Ministry Atrium (Order of the Phoenix ch. 36).','https://www.harrypotter.com/features/ranked-most-significant-wizarding-world-duels'],
   ['starwars:Yoda','force',2,'powers','Absorbed Force lightning from Dooku and from Sidious.','https://screenrant.com/yoda-every-force-power-star-wars-canon/'],
@@ -367,8 +370,9 @@
  Object.freeze(SHIELDS);
  const SHIELD_POOL_PER_LEVEL=30,SHIELD_SHARE=.6;
  function brawlShieldOf(candidate){
-   if(!candidate||candidate.variantBase||candidate.variantAbilities)return null;
-   const rec=SHIELDS[String(candidate.pool||'')+':'+String(candidate.n||'')];
+   // A form never inherits its base's shield; it needs an entry of its own.
+   if(!candidate||(candidate.variantAbilities&&!candidate.variantBase))return null;
+   const rec=SHIELDS[String(candidate.pool||'')+':'+(candidate.variantBase?candidate.variantBase+'|':'')+String(candidate.n||'')];
    return rec?{...rec,pool:SHIELD_POOL_PER_LEVEL*rec.level,share:SHIELD_SHARE}:null;
  }
  const api={brawlAbilityOf,CORE,derivedAbilityOf,brawlShieldOf,SHIELDS};

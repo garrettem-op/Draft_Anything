@@ -78,7 +78,7 @@ function daSupportImpact(sport,score,slot,scorer){
 }
 function daBoxScore(sport,score,points,seed='',options={}) {
   const entries=(score?.rows||[]).filter(r=>r.cand).map(r=>({
-    id:r.cand.id,name:r.cand.n,role:r.pos.ab,position:r.pos.id,fit:Math.round(r.fit||0),
+    id:r.cand.id,name:typeof daShownName==='function'?daShownName(r.cand):r.cand.n,role:r.pos.ab,position:r.pos.id,fit:Math.round(r.fit||0),
     active:!r.pos.coach&&!r.pos.bench,attrs:r.cand.a||[],imp:r.pos.imp||.8,
     stats:[],impact:0,delta:0
   }));
@@ -520,8 +520,8 @@ function daComparison(sport,leftScore,rightScore,leftPoints,rightPoints,leftName
       const domainNote=log.skillDomain==='sport'?'Skill ratings come from sport, not combat: Touch, Accuracy and Game IQ count only partly in a fight; physical traits count in full.':
         log.skillDomain==='sport-trained'?'Skill ratings come from sport, with documented fight training: Touch, Accuracy and Game IQ count partly in a fight.':'';
       const why=[
-        log.apexRank===2?`Apex form: exceptional damage, a second attack per round and +${Number(log.apexHp)||0} combat HP.`:
-          log.apexRank===1?`Empowered form: enhanced damage, a second attack per round and +${Number(log.apexHp)||0} combat HP.`:'',
+        log.apexRank===2?`Apex form: exceptional damage${log.apexOneAction?'':', a second attack per round'} and +${Number(log.apexHp)||0} combat HP.`:
+          log.apexRank===1?`Empowered form: enhanced damage${log.apexOneAction?'':', a second attack per round'} and +${Number(log.apexHp)||0} combat HP.`:'',
          `${hits} hits from ${attempts} attacks over ${Number(log.roundsAlive)||0} rounds alive`+
            (Number(log.avgHitChance)>0?` (average chance to hit ${Math.round(log.avgHitChance*100)}%; each attack is rolled separately).`:'.'),
         log.intrinsicRank?`Intrinsic cosmic power: +${Number(log.intrinsicHp)||0} combat HP, ×${Number(log.combatMultiplier).toFixed(2)} attack power, up to two actions per round.`:'',

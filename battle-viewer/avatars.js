@@ -28,7 +28,7 @@
     Flying: ['#9fb8ea', null], Bug: ['#9dba2c', null], Normal: ['#c9b79a', null], Ground: ['#c9a45c', null], Fighting: ['#c0543c', null], Psychic: ['#f06a9a', 'psychic'],
     Rock: ['#a8935a', null], Steel: ['#9aa7b8', null], Ice: ['#8fd8e8', 'ice'], Ghost: ['#6a5a9a', null], Dragon: ['#6a5ae0', null] };
   const HOUSE = { Gryffindor: ['#8f1f2a', '#e0a82e'], Slytherin: ['#1f6b45', '#b8c0c8'], Ravenclaw: ['#23427a', '#a8763a'], Hufflepuff: ['#e0b82e', '#2a2018'] };
-  const AURA = { fire: '#ff8a2a', ice: '#9fe8ff', electric: '#fff36b', psychic: '#ff8fd8', cosmic: '#ffe9a0', water: '#6fb8ff', dark: '#9a6bff', light: '#fff8d8', energy: '#7fd4ff' };
+  const AURA = { fire: '#ff8a2a', ice: '#9fe8ff', electric: '#fff36b', psychic: '#ff8fd8', cosmic: '#ffe9a0', water: '#6fb8ff', dark: '#9a6bff', light: '#fff8d8', energy: '#7fd4ff', fury: '#ff2f2a' };
 
   // What an emoji on a roster card says about the figure. [ears, face, colour, extra]
   const EMOJI = {
@@ -189,7 +189,8 @@
     if (extra) { const { color, ...rest } = extra; Object.assign(s, rest); if (color && !colour) { if (s.species === 'creature') s.skin = color; else s.outfit = color; } if (rest.headgear && !s.helm) s.helm = rest.headgear === 'crown' ? '#e0b82e' : '#2a2a32'; }
     if (s.species === 'creature' && ch.pool !== 'nba') { s.outfit = s.skin; s.prop = /sword|bow|shield|hammer|trident/.test(s.prop || '') ? s.prop : null; }
 
-    const look = MORE[ch.id] || LOOKS[ch.id];
+    // A form with a line of its own (keyed 'pool:Base|Form') wears it; every other form looks like its base.
+    const look = MORE[ch.who] || MORE[ch.id] || LOOKS[ch.id];
     if (look) {
       // A hand-written figure starts from a clean slate so derived extras do not pile on top of it.
       const kind = look.species || 'human';
@@ -235,6 +236,9 @@
     triad: { round: [[0, -12, 5], [-12, 5, 5], [12, 5, 5]], seam: [[[0, -5], [0, 24]], [[-6, -8], [-22, -16]], [[6, -8], [22, -16]]] },
     grate: { plate: [[[-20, -10], [20, -10], [16, 20], [-16, 20]]], slot: [box(-15, -6, 12, 5), box(3, -6, 12, 5)], seam: [[[-13, 5], [13, 5]], [[-12, 10], [12, 10]], [[-11, 15], [11, 15]]] },
   };
+
+  // Extra heads: [x, y from the head's middle, radius]. figure.js has the same list.
+  const HEADS = { 2: [[43, 2, 21]], 3: [[-36, 9, 18], [36, 9, 18]], 6: [[-37, 12, 15], [37, 12, 15], [-24, -30, 14], [24, -30, 14], [0, -40, 13]] };
 
   // ------------------------------------------------------------ drawing
   function shade(hex, f) {
@@ -299,7 +303,8 @@
       if (s.bare && s.species === 'human') { rr(-bw, 30, bw * 2, 9, 4); fs(s.outfit); }
       if (s.chest && !s.ghostly) { rr(-bw + 3.5, 12, bw * 2 - 7, 13, 4); fs(s.chest); }
       if (s.belt && !s.ghostly) { rr(-bw, 31, bw * 2, 5.5, 2); fs(s.belt); }
-      if (s.species === 'creature' && !s.shell) { c.beginPath(); c.ellipse(0, 27, bw * .62, 9.5, 0, 0, 7); c.fillStyle = s.belly || shade(skin, 1.22); c.fill(); }
+      if (s.species === 'creature' && !s.shell && (s.bare || s.belly || s.outfit === s.skin)) { // clothes cover it
+        c.beginPath(); c.ellipse(0, 27, bw * .62, 9.5, 0, 0, 7); c.fillStyle = s.belly || shade(skin, 1.22); c.fill(); }
       if (s.stripe) { c.beginPath(); c.moveTo(-bw + 3, 12); c.lineTo(bw - 6, 30); c.strokeStyle = s.stripe; c.lineWidth = 4; c.stroke(); c.strokeStyle = INK; c.lineWidth = 2.4; }
       if (!s.bare && s.emblem === 'spider') { c.strokeStyle = s.accent; c.lineWidth = 1.5; for (const d of [-1, 1]) for (const [dy, ex, ey2] of [[-2, 8, -7], [-1, 9, -2], [1, 9, 3], [2, 7, 8]]) { c.beginPath(); c.moveTo(0, 21 + dy); c.quadraticCurveTo(d * ex * .6, 21 + dy + ey2 * .2, d * ex, 21 + ey2); c.stroke(); } c.fillStyle = s.accent; c.beginPath(); c.ellipse(0, 23, 2.6, 4.2, 0, 0, 7); c.fill(); circ(0, 17.5, 2); c.fill(); c.strokeStyle = INK; c.lineWidth = 2.4; }
       else if (!s.bare && s.emblem) { c.fillStyle = s.accent; if (s.emblem === 'circle') { circ(0, 22, 5); c.fill(); } else if (s.emblem === 'diamond') { poly([[0, 15], [6, 22], [0, 29], [-6, 22]]); c.fill(); } else if (s.emblem === 'star') { c.beginPath(); for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, r = i % 2 ? 2.8 : 6.5; c.lineTo(Math.cos(a) * r, 22 + Math.sin(a) * r); } c.fill(); } else if (s.emblem === 'bolt') { poly([[2, 14], [-5, 23], [0, 23], [-2, 31], [5, 21], [0, 21]]); c.fill(); } else if (s.emblem === 'stripe') c.fillRect(-bw + 1.5, 20, bw * 2 - 3, 4); }
@@ -331,7 +336,7 @@
       }
       if (s.prop === 'wand') { stick(px, py, px + 11, py - 15, '#6a4a2a', 1.8); c.fillStyle = '#fff6c9'; circ(px + 12, py - 17, 2.6); c.fill(); }
       if (s.prop === 'saber') { stick(px, py + 2, px + 2, py - 4, '#8d8d95', 3); c.beginPath(); c.moveTo(px + 2, py - 5); c.lineTo(px + 9, py - 38); c.lineWidth = 7; c.strokeStyle = (s.saber || '#58b8ff') + '66'; c.stroke(); c.lineWidth = 3; c.strokeStyle = s.saber || '#58b8ff'; c.stroke(); c.lineWidth = 1.2; c.strokeStyle = '#fff'; c.stroke(); c.strokeStyle = INK; c.lineWidth = 2.4; }
-      if (s.prop === 'sword') { stick(px + 1, py - 3, px + 8, py - 34, '#d8dee8', 3); stick(px - 4, py - 5, px + 7, py - 2, '#8a6a2a', 2.4); }
+      if (s.prop === 'sword') { stick(px + 1, py - 3, px + 8, py - 34, s.propCol ? vis(s.propCol) : '#d8dee8', 3); stick(px - 4, py - 5, px + 7, py - 2, '#8a6a2a', 2.4); }
       if (s.prop === 'spear') { stick(px + 3, 48, px + 3, -24, '#8a5a30', 2.2); poly([[px + 3, -34], [px + 7, -23], [px - 1, -23]]); fs('#d8dee8'); }
       if (s.prop === 'trident') { stick(px + 3, 48, px + 3, -18, '#c9a22e', 2.4); for (const d of [-5, 0, 5]) stick(px + 3 + d, -18, px + 3 + d, -30, '#c9a22e', 2); stick(px - 2, -18, px + 8, -18, '#c9a22e', 2); }
       if (s.prop === 'hammer') { stick(px + 2, py + 6, px + 2, py - 22, '#8a5a30', 2.6); rr(px - 8, py - 33, 20, 12, 2); fs('#9aa0ab'); }
@@ -370,6 +375,13 @@
     (ear[s.ears] || ear.none)();
     if (s.comb) { for (const d of [-6, 0, 6]) { circ(d, HY - 26, 5); fs('#d63a34'); } }
     if (s.spikes) for (const d of [-16, -6, 6, 16]) { poly([[d - 4, HY - 20], [d, HY - 42 + Math.abs(d) * .5], [d + 4, HY - 20]]); fs(s.helm); }
+
+    // Extra heads beside or around the main one (heads=2 a second head, 3 one on each side, 6 a cluster).
+    for (const [dx, dy, r] of (HEADS[s.heads] || [])) {
+      circ(dx, HY + dy, r); fs(skin); c.fillStyle = INK;
+      for (const d of [-1, 1]) { circ(dx + d * r * .36, HY + dy, r * .15); c.fill(); }
+      c.beginPath(); c.arc(dx, HY + dy + r * .28, r * .3, .3, 2.84); c.stroke();
+    }
 
     // head
     const mask = s.headgear === 'fullmask' || s.headgear === 'helmet';

@@ -136,6 +136,19 @@ function buildCombat() {
     if (own) { while (own.length < 9) own.push(null); own[7] = dur; }
     else byId.set(id, [id, [], [], null, null, base[5] || '', null, dur, null]);
   }
+  /* A form is also the same trained fighter (2026-12-29, owner request to re-rate forms weaker than their base):
+     a form whose own record names no fighting skill takes its base's level and wording, marked inherited.
+     A form's own reading, or a noProficiency entry (a form that loses its mind or its hands), still wins.
+     Before this, Evil Ryu fought as an untrained man beside a Ryu who is a master. */
+  for (const id of seenBodies) {
+    const bar = id.indexOf('|');
+    if (bar < 0 || noProficiency[id]) continue;
+    const own = byId.get(id), base = byId.get(id.slice(0, bar));
+    if ((own && own[4]) || !base || !base[4]) continue;
+    const prof = [base[4][0], base[4][1], base[4][2] ? 1 : 0, 'inherited'];
+    if (own) own[4] = prof;
+    else byId.set(id, [id, [], [], null, prof, base[5] || '', null]);
+  }
   for (const k of ['durability', 'noDurability', 'evasion', 'noEvasion']) for (const id of Object.keys(bodies[k])) if (!seenBodies.has(id)) throw new Error(id + ': bodies.json ' + k + ' entry for an identity with no usable record');
   for (const id of Object.keys(reviewed)) if (!byId.has(id)) throw new Error(id + ': reviewed proficiency for an identity with no usable record');
   const rows = [...byId.values()].sort((a, b) => a[0].localeCompare(b[0]));

@@ -53,7 +53,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | anime:Ichigo Kurosaki → Bankai (Tensa Zangetsu) | flight, kids | red, mortal |
 | anime:Ichigo Kurosaki → Mugetsu (Final Getsuga Tenshō) | flight, kids | red, mortal |
 | anime:Ichigo Kurosaki → Vasto Lorde Ichigo | flight, healing, kids | red, mortal |
-| anime:Jiren → Full Power | flight, red | kids, mortal |
+| anime:Jiren → Full Power Jiren | flight, red | kids, mortal |
 | anime:Majin Buu → Kid Buu | flight, magic, teleport, healing | red, kids, mortal |
 | anime:Majin Buu → Super Buu | flight, magic, healing | red, kids, mortal |
 | anime:Master Roshi → MAX Power | — | red, kids, mortal |

@@ -164,7 +164,12 @@ test('every roster character gets a drawable stand-in figure, and famous ones lo
   assert.equal(hulk.skin, '#5fae3e'); assert.ok(hulk.bulk > 1.4); assert.equal(hulk.face, 'angry');
   assert.ok(yoda.height < .8); assert.equal(yoda.prop, 'saber');
   assert.ok(jordan.number !== '' && jordan.prop === 'ball');
-  for (const id of Object.keys(avatars.LOOKS)) assert.ok(all.some(c => c.id === id), id + ' is a hand-written look for a character that is not on the roster');
+  const forms = app.run('CAMPAIGN_VARIANTS'), formed = who => { const [base, form] = who.split('|'); return (forms[base] || []).some(f => f.name === form); };
+  for (const id of Object.keys(avatars.LOOKS)) assert.ok(id.includes('|') ? formed(id) : all.some(c => c.id === id), id + ' is a hand-written look for a character that is not on the roster');
+  // A form can look unlike its base (Full Power Jiren: bigger, bare-chested, in a red aura); its base keeps its own look.
+  const jiren = all.find(c => c.id === 'anime:jiren'), full = avatars.spec(describe(game, { ...jiren, n: 'Full Power Jiren', variantBase: 'Jiren' })), calm = look('anime:jiren');
+  assert.equal(full.aura, 'fury'); assert.equal(full.bare, 1); assert.ok(full.bulk > calm.bulk && full.height > calm.height);
+  assert.ok(!calm.aura && !calm.bare);
   // Hand-written figures: helmets for the helmeted, a metal face plate where the character wears one, the right colours.
   const doom = look('mcu:doctor-doom'), mando = look('starwars:the-mandalorian'), raph = look('toons:raphael');
   assert.equal(doom.headgear, 'hood'); assert.equal(doom.face, 'metalmask'); assert.equal(doom.outfit, '#2f6b3a');

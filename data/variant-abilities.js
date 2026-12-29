@@ -43,7 +43,7 @@
     ["mcu:Venom", "King in Black", "Hive-king axe of light", "cosmic", "cosmic,melee", "", 4, "clutch", "The hive connection ages his human body rapidly."],
     ["games:Spawn", "Angel Form (Armageddon)", "Limitless necroplasm of the Mother", "cosmic", "cosmic,magic", "", 4, "clutch", "Held only for the Armageddon arc; God and Satan together killed him once, and his power level dropped afterward."],
     ["invincible:Invincible", "Emperor Mark", "Emperor's sun-forged onslaught", "melee", "melee", "", 4, "clutch", "A Viltrumite-ear frequency still drops him; his edge over Thragg came at the cost of a near-fatal fight."],
-    ["anime:Goku", "Great Ape", "Great Ape mouth energy wave", "energy", "melee", "", 3, "clutch", "Loses all control; cutting the tail ends the form."],
+    ["anime:Goku", "Great Ape", "Great Ape mouth energy wave", "energy", "melee", "", 4, "clutch", "Loses all control; cutting the tail ends the form."],
     ["anime:Goku", "Super Saiyan", "Super Saiyan Kamehameha", "energy", "energy,melee", "", 4, "clutch", "Super Saiyan 3 drains his energy quickly."],
     ["anime:Goku", "Super Saiyan 4", "Super Saiyan 4 Kamehameha", "energy", "energy,melee", "", 4, "clutch", "Tail-dependent form shown only in Daima."],
     ["anime:Goku", "Super Saiyan Blue", "God Kamehameha", "energy", "energy,melee", "", 5, "chaos", "Drains his stamina; Kaio-ken stacking injures him."],
@@ -66,7 +66,7 @@
     ["anime:Majin Buu", "Super Buu", "Human Extinction Attack", "energy", "energy,magic", "", 4, "clutch", "Absorbed fighters can be extracted."],
     ["anime:Majin Buu", "Kid Buu", "Planet Burst", "energy", "energy,magic", "", 4, "clutch", "The Spirit Bomb destroyed him."],
     ["anime:Broly", "Legendary Super Saiyan (Full Power)", "Eraser Cannon", "energy", "energy,melee", "", 5, "chaos", "Total loss of control in the full-power state."],
-    ["anime:Jiren", "Full Power", "Full Power Energy Wave", "energy", "energy,melee", "", 5, "chaos", "Overstraining leaves him exhausted."],
+    ["anime:Jiren", "Full Power Jiren", "Full Power Energy Wave", "energy", "energy,melee", "", 5, "chaos", "Overstraining leaves him exhausted."],
     ["anime:Future Trunks", "Super Saiyan Rage", "Sword of Hope", "energy", "melee,energy", "", 4, "clutch", "Zamasu's immortality outlasted him."],
     ["anime:Goku Black", "Super Saiyan Rosé", "Violent Rage", "energy", "energy,melee", "", 5, "chaos", "Arrogant contempt for mortals blinds him."],
     ["anime:Master Roshi", "MAX Power", "MAX Power Kamehameha", "energy", "energy,melee", "", 4, "clutch", "Burns through his strength quickly."],
@@ -181,7 +181,7 @@
       const exposed=form.weakTo?.filter(d=>enemies.some(enemy=>enemy.domains?.includes(d)))||[];
       const base=Math.min(7,0.9+1.22*form.tier)*strength;
       const points=+(base*(defended.length?0.42:1)*(exposed.length?0.72:1)).toFixed(2);
-      events.push({character:row.cand.n,move:form.move,points,
+      events.push({character:typeof daShownName==='function'?daShownName(row.cand):row.cand.n,move:form.move,points,
         defended,exposed,domains:form.domains,limit:form.limit});
     }
     return {points:+Math.min(9,events.reduce((n,e)=>n+e.points,0)).toFixed(2),events};

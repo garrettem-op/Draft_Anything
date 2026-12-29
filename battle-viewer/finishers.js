@@ -450,7 +450,8 @@ anime:Gohan | Father-Son Kamehameha | beam pose=palm color=#58c8ff size=1.7 say=
 anime:Broly | Eraser Cannon | bomb fly color=#8dff6a size=1.4 say="Kakarot!" | @ Broly: The Legendary Super Saiyan (1993)
 anime:Master Roshi | Original Kamehameha | beam pose=palm color=#8fd0ff size=1.3 say="Kamehameha!" | @ Dragon Ball
 anime:Goku Black | Holy Light Grenade | rush color=#ff8fc8 through | @ Dragon Ball Super
-anime:Jiren | Power Impact | onepunch color=#ff5a4b glow=#ff5a4b | @ Dragon Ball Super
+anime:Jiren | Power Impact | bomb color=#ff5a4b | @ https://en.wikipedia.org/wiki/Jiren_(Dragon_Ball) an energy ball that explodes at range
+anime:Jiren|Full Power Jiren | Power Impact | bomb fly color=#ff2f2a size=1.4 | @ Dragon Ball Super ep. 129-131, bigger
 anime:Hit | Time-Skip | rush black fists color=#a65cff | @ Dragon Ball Super
 anime:Android 18 | Arm Breaker | rush fists kick color=#ffb8dc | @ Dragon Ball Z
 anime:Ichigo Kurosaki | Getsuga Tenshō | beam pose=palm color=#58b8ff size=1.4 say="Getsuga Tenshō!" | @ Bleach

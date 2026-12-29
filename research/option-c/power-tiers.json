@@ -267,8 +267,8 @@
    "tier": 4
   },
   "games:Bayonetta|Demon Masquerade Bayonetta": {
-   "tier": 3,
-   "technique": "Infernal demon limb manifestation"
+   "tier": 4,
+   "technique": "Defeated Singularity"
   },
   "games:Bowser|Giga Bowser": {
    "tier": 3,
@@ -360,6 +360,12 @@
    "tier": 3,
    "technique": "Fel fire auras"
   },
+  "games:Jax|Revenant Jax": {
+   "tier": 2,
+   "domain": "melee",
+   "move": "Ground Pound",
+   "technique": "Ground Pound"
+  },
   "games:Jigglypuff": {
    "tier": 1
   },
@@ -428,6 +434,18 @@
   "games:Ness": {
    "tier": 3
   },
+  "games:Princess Peach|Elephant Peach": {
+   "tier": 2,
+   "domain": "melee",
+   "move": "Trunk swipe",
+   "feat": 0
+  },
+  "games:Princess Peach|Swordfighter Peach": {
+   "tier": 2,
+   "domain": "melee",
+   "move": "Rapier thrust sequence",
+   "feat": 0
+  },
   "games:Raiden": {
    "tier": 3,
    "domain": "melee",
@@ -441,12 +459,20 @@
    "move": "RYNO missile barrage",
    "technique": "RYNO missile barrage"
   },
+  "games:Ryu|Evil Ryu": {
+   "tier": 3,
+   "feat": 0
+  },
   "games:Ryu|Power of Nothingness Ryu": {
    "tier": 3
   },
   "games:Samus Aran": {
    "tier": 3,
    "feat": 1
+  },
+  "games:Samus Aran|Phazon Suit Samus": {
+   "tier": 3,
+   "technique": "Phazon Beam (Hyper-Mode)"
   },
   "games:Sarah Kerrigan": {
    "tier": 3
@@ -477,6 +503,10 @@
    "tier": 3,
    "feat": 0
   },
+  "games:Shao Kahn|General Shao": {
+   "tier": 3,
+   "feat": 0
+  },
   "games:Sonic the Hedgehog": {
    "tier": 3,
    "domain": "melee",
@@ -489,6 +519,12 @@
   "games:Sonic the Hedgehog|Excalibur Sonic": {
    "tier": 3,
    "technique": "Defeated Merlina the Dark Queen"
+  },
+  "games:Sonic the Hedgehog|Sonic the Werehog": {
+   "tier": 3,
+   "domain": "melee",
+   "move": "Stretchy arms and combo-based brawling",
+   "technique": "Greatly increased strength"
   },
   "games:Sora": {
    "tier": 3
@@ -741,6 +777,10 @@
    "domain": "melee",
    "move": "Rending masonry and metal with giant wooden limbs"
   },
+  "lotr:Saruman|Saruman of Many Colours": {
+   "tier": 3,
+   "technique": "Wizardry"
+  },
   "lotr:Smaug": {
    "tier": 3
   },
@@ -792,6 +832,10 @@
   },
   "mcu:Doctor Doom": {
    "tier": 3
+  },
+  "mcu:Doctor Strange|Defender Strange": {
+   "tier": 4,
+   "feat": 0
   },
   "mcu:Druig": {
    "tier": 3,
@@ -1103,6 +1147,12 @@
   },
   "pokemon:Slowpoke": {
    "tier": 1
+  },
+  "pokemon:Snorlax|Gigantamax Snorlax": {
+   "tier": 3,
+   "domain": "melee",
+   "move": "Giga Impact",
+   "feat": 0
   },
   "pokemon:Squirtle": {
    "tier": 1
@@ -1535,42 +1585,6 @@
   "toons:Yogi Bear": "Disguises, pranks and slapstick are cartoon comedy that ToonForce models; the record names no power that harms."
  },
  "proficiency": {
-  "invincible:Darkwing": {
-   "level": "master",
-   "technique": "Hand-to-hand combat"
-  },
-  "invincible:Darkwing II": {
-   "level": "expert",
-   "technique": "Acrobatics and martial arts"
-  },
-  "invincible:Dupli-Kate": {
-   "level": "expert",
-   "technique": "Mixed martial arts"
-  },
-  "invincible:Battle Beast": {
-   "level": "master",
-   "technique": "Mastery of unarmed and armed combat"
-  },
-  "invincible:War Woman": {
-   "level": "master",
-   "technique": "Classical armed combat with a mace"
-  },
-  "invincible:Cecil Stedman": {
-   "level": "trained",
-   "technique": "Firearms"
-  },
-  "invincible:Rex Splode": {
-   "level": "expert",
-   "technique": "Acrobatics and martial arts"
-  },
-  "invincible:Thragg": {
-   "level": "master",
-   "technique": "Training in every form of combat"
-  },
-  "invincible:Allen the Alien": {
-   "level": "expert",
-   "technique": "Armed and unarmed combat training"
-  },
   "actionmovies:Achilles": {
    "level": "master",
    "technique": "Spear thrusts and sweeps"
@@ -2175,6 +2189,10 @@
    "level": "master",
    "technique": "Wrath Hammer"
   },
+  "games:Shao Kahn|General Shao": {
+   "level": "master",
+   "technique": "Battle axe strikes"
+  },
   "games:Solid Snake": {
    "level": "master",
    "technique": "Close-quarters combat and firearms"
@@ -2290,6 +2308,42 @@
   "harrypotter:Sirius Black|Sirius (Animagus Dog)": {
    "level": "expert",
    "technique": "Grappling a werewolf"
+  },
+  "invincible:Allen the Alien": {
+   "level": "expert",
+   "technique": "Armed and unarmed combat training"
+  },
+  "invincible:Battle Beast": {
+   "level": "master",
+   "technique": "Mastery of unarmed and armed combat"
+  },
+  "invincible:Cecil Stedman": {
+   "level": "trained",
+   "technique": "Firearms"
+  },
+  "invincible:Darkwing": {
+   "level": "master",
+   "technique": "Hand-to-hand combat"
+  },
+  "invincible:Darkwing II": {
+   "level": "expert",
+   "technique": "Acrobatics and martial arts"
+  },
+  "invincible:Dupli-Kate": {
+   "level": "expert",
+   "technique": "Mixed martial arts"
+  },
+  "invincible:Rex Splode": {
+   "level": "expert",
+   "technique": "Acrobatics and martial arts"
+  },
+  "invincible:Thragg": {
+   "level": "master",
+   "technique": "Training in every form of combat"
+  },
+  "invincible:War Woman": {
+   "level": "master",
+   "technique": "Classical armed combat with a mace"
   },
   "lotr:Anárion": {
    "level": "expert",
@@ -3065,7 +3119,12 @@
   "toons:SpongeBob SquarePants": "Read on review: the wording names no fighting or weapon skill of this character.",
   "toons:Stitch": "Read on review: the wording names no fighting or weapon skill of this character.",
   "toons:Sulley": "Read on review: the wording names no fighting or weapon skill of this character.",
-  "toons:Tom": "Read on review: the wording names no fighting or weapon skill of this character."
+  "toons:Tom": "Read on review: the wording names no fighting or weapon skill of this character.",
+  "anime:Goku|Great Ape": "Read on review: this form has no hands or no mind for the regular character's fighting skill, so it does not inherit it.",
+  "anime:Ichigo Kurosaki|Vasto Lorde Ichigo": "Read on review: this form has no hands or no mind for the regular character's fighting skill, so it does not inherit it.",
+  "games:Link|Wolf Link": "Read on review: this form has no hands or no mind for the regular character's fighting skill, so it does not inherit it.",
+  "games:Ganondorf|Demon Dragon Ganondorf": "Read on review: this form has no hands or no mind for the regular character's fighting skill, so it does not inherit it.",
+  "harrypotter:Minerva McGonagall|McGonagall (Animagus Cat)": "Read on review: this form has no hands or no mind for the regular character's fighting skill, so it does not inherit it."
  },
  "proficiencyReviewedPools": [
   "actionmovies",
