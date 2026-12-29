@@ -43,7 +43,7 @@
     ["mcu:Venom", "King in Black", "Hive-king axe of light", "cosmic", "cosmic,melee", "", 4, "clutch", "The hive connection ages his human body rapidly."],
     ["games:Spawn", "Angel Form (Armageddon)", "Limitless necroplasm of the Mother", "cosmic", "cosmic,magic", "", 4, "clutch", "Held only for the Armageddon arc; God and Satan together killed him once, and his power level dropped afterward."],
     ["invincible:Invincible", "Emperor Mark", "Emperor's sun-forged onslaught", "melee", "melee", "", 4, "clutch", "A Viltrumite-ear frequency still drops him; his edge over Thragg came at the cost of a near-fatal fight."],
-    ["anime:Goku", "Great Ape", "Great Ape mouth energy wave", "energy", "melee", "", 3, "clutch", "Loses all control; cutting the tail ends the form."],
+    ["anime:Goku", "Great Ape", "Great Ape mouth energy wave", "energy", "melee", "", 4, "clutch", "Loses all control; cutting the tail ends the form."],
     ["anime:Goku", "Super Saiyan", "Super Saiyan Kamehameha", "energy", "energy,melee", "", 4, "clutch", "Super Saiyan 3 drains his energy quickly."],
     ["anime:Goku", "Super Saiyan 4", "Super Saiyan 4 Kamehameha", "energy", "energy,melee", "", 4, "clutch", "Tail-dependent form shown only in Daima."],
     ["anime:Goku", "Super Saiyan Blue", "God Kamehameha", "energy", "energy,melee", "", 5, "chaos", "Drains his stamina; Kaio-ken stacking injures him."],

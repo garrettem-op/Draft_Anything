@@ -489,8 +489,8 @@ games:Luigi|Ice Luigi | ice | Ice Ball Throw = ice pose:toss rain
 games:Luigi|Super Star Luigi | blitz #ffd25a
 games:Princess Peach | throw #ffffff | Heart-shaped magical blasts => Peach Bomber = smash #ff8fd8 fin:sidekick @ https://www.ssbwiki.com/Side_B | Calm vibe = notes #ff8fd8
 games:Princess Peach|Radiant Peach | beam #ffd9f0 pose:palm | Energy beam projection = beam #ffd9f0 pose:both
-games:Princess Peach|Swordfighter Peach | blade
-games:Princess Peach|Elephant Peach | brute
+games:Princess Peach|Swordfighter Peach | blade | Rapier thrust sequence = blade
+games:Princess Peach|Elephant Peach | brute | Trunk swipe = smash
 games:Bowser | brute | Fire breath = flame
 games:Bowser|Fury Bowser | brute | Fury Blast = beam #ff8a2a pose:roar
 games:Bowser|Dreamy Bowser | brute | Dream Power Reality Strike = smash #ff8fd8
@@ -542,7 +542,7 @@ games:Sonic the Hedgehog|Super Sonic | blitz #ffd25a | Chaos Emerald Ascension =
 games:Sonic the Hedgehog|Hyper Sonic | blitz #ffffff | Hyper Sonic Flash = cosmic #ffffff
 games:Sonic the Hedgehog|Darkspine Sonic | fire #b06cff | Flame = fire #b06cff
 games:Sonic the Hedgehog|Excalibur Sonic | blade | Armored super form granted when… => Soul Surge = blitz #ffd25a @ https://en.wikipedia.org/wiki/Sonic_and_the_Black_Knight
-games:Sonic the Hedgehog|Sonic the Werehog | beast
+games:Sonic the Hedgehog|Sonic the Werehog | beast | Stretchy arms and combo-based brawling = combo
 games:Tails | spin #ffb347
 games:Tails|Super Tails | blitz #ffd25a | Super Flight = swarm #ffd25a | Invulnerable ramming attack = blitz #ffd25a
 games:Knuckles | fists
@@ -673,7 +673,7 @@ games:Kitana|Kitana Kahn | blade | Fan Throw = throw #6fa0ff
 games:Kano | blade
 games:Sonya Blade | hand | Energy Rings = arc #ff8fd8
 games:Jax | brute
-games:Jax|Revenant Jax | brute
+games:Jax|Revenant Jax | brute | Ground Pound = quake
 games:Shang Tsung | fire | Soul Steal = drain #7dff6a
 games:Shang Tsung|Crowned Shang Tsung | fire | Soul Steal = drain #7dff6a
 games:Goro | brute | Fireball = fire #7dff6a pose:toss
@@ -1255,7 +1255,7 @@ pokemon:Kabutops | blade | Waterfall = water pose:call
 pokemon:Aerodactyl | swoop | Fire control => Rock Slide = quake rain sky @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
 pokemon:Aerodactyl|Mega Aerodactyl | swoop
 pokemon:Snorlax | brute | Fire control => Body Slam = smash fin:slam @ https://github.com/PokeAPI/pokeapi/blob/master/data/v2/csv/pokemon_moves.csv
-pokemon:Snorlax|Gigantamax Snorlax | brute
+pokemon:Snorlax|Gigantamax Snorlax | brute | Giga Impact = blitz
 pokemon:Articuno | ice | Ice Beam = beam #a8ecff pose:roar
 pokemon:Zapdos | lightning | Thunder = lightning rain sky
 pokemon:Moltres | fire | Flamethrower = flame pose:roar

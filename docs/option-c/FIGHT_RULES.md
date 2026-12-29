@@ -153,6 +153,26 @@ Where the record shows a mind or magic power working on that exact opponent (Lú
 | Sub-Zero | Scorpion | even | 1.1 | 40 to 60% |
 | Batman | Bane | even | 1.15 | 40 to 60% |
 | Superman | Darkseid | even | 1.2 | 35 to 60% |
+| Cyclops | Sabretooth | win | 1.5 | 50 to 75% |
+| Ebony Maw | Doctor Strange | win | 1.6 | 45 to 70% |
+| Gambit | Wolverine | win | 1.5 | 40 to 65% |
+| Miles Morales | Venom | win | 1.2 | 50 to 75% |
+| Count Dooku | Obi-Wan Kenobi | win | 1.3 | 50 to 75% |
+| Rey with Dyad Empowerment | Emperor Palpatine | win | 1.5 | 55 to 80% |
+| Evil Ryu | Sagat | win | 1.15 | 55 to 80% |
+| Crowned Shang Tsung | Shao Kahn | win | 1.5 | 55 to 80% |
+| Death Knight Arthas | Illidan Stormrage | win | 1.3 | 55 to 80% |
+| Sonya Blade | Scorpion | win | 1.3 | 45 to 70% |
+| Jax | Liu Kang | win | 1.4 | 40 to 65% |
+| Zangief | Ken Masters | win | 1.4 | 45 to 70% |
+| Link | Demon King Ganondorf | win | 3 | 30 to 55% |
+| Mario | Dry Bowser | win | 1.4 | 50 to 75% |
+| Murder Machine Batman | Cyborg | win | 1.2 | 55 to 80% |
+| The Darkest Knight | Perpetua | win | 2.2 | 50 to 75% |
+| Angrir, Breaker of Souls | Red Hulk | win | 1.3 | 55 to 80% |
+| Android 18 | Vegeta | win | 2.2 | 50 to 75% |
+
+The last rows (2026-12-29) also cover forms, which are identities of their own. Two documented results stay as they are, because the winner had a power the regular character lacks: Wonder Woman beat the Darkest Knight with Anti-Crisis Energy, and Mario beat Fury Bowser as Giga Cat Mario, a giant.
 
 ## 11. Gods and the god-killer (owner ruling, 2026-12-17)
 
@@ -270,6 +290,29 @@ Measured over all 122 God tier forms, 30 battles each with strong random teams, 
 | Median health | 1,072 | 827 |
 
 For comparison, the 34 regular characters with a god's rank sweep 14.7% of battles, and Super tier characters 0.3%. With `?researchPowers=0` the Version 1 numbers still apply.
+
+## 17. A form is the same trained fighter (owner request, 2026-12-29)
+
+Sixteen forms lost to the regular character they come from. The main cause: a form whose own record names no fighting skill fought as an untrained person, so Evil Ryu had no aim or parry beside a Ryu who is a master. A form now takes its base's documented proficiency, as it already takes its base's body, unless it has a reading of its own or is listed under `noProficiency` (Great Ape, Vasto Lorde Ichigo, Wolf Link, Demon Dragon Ganondorf and McGonagall as a cat: no hands or no mind for the skill). The other causes were a missing or lower-rated signature attack and a missing shield, corrected one by one from each form's own record.
+
+| Form against its regular character (200 duels) | Before | After |
+|---|---|---|
+| Maestro Hulk | 0% | 50% |
+| Sonic the Werehog | 2% | 44% |
+| Swordfighter Peach | 0% | 45% |
+| Elephant Peach | 2% | 47% |
+| Defender Strange | 3% | 46% |
+| Demon Masquerade Bayonetta | 15% | 44% |
+| Evil Ryu | 20% | 54% |
+| Phazon Suit Samus | 32% | 44% |
+| Gigantamax Snorlax | 18% | 90% |
+| Saruman of Many Colours | 23% | 41% |
+| Revenant Jax | 3% | 60% |
+| General Shao | 42% | 49% |
+| Werewolf Remus Lupin | 42% | 44% |
+| Great Ape Goku | 42% | 100% |
+
+Invincibubble SpongeBob and Big Chungus lose because forms drop their base cartoon's ToonForce; PR #907 fixes that.
 
 ## Commanders: what the Leadership was earned leading
 Stored Leadership rates how well a character leads in their own field. A Battle Royale Commander commands fighters, so `research/option-c/leadership.json` records, by review, the 88 high-Leadership characters whose Leadership was earned elsewhere: political (60% of the rating above an untrained 50 carries over), an armed organisation such as police, intelligence or a crime family (80%), civic (50%) and sporting (50%). Battlefield commanders and anyone not listed keep the full rating; NBA players are already covered by the combat-transfer record. Only the Commander slot reads it, and it follows the research switch (Head-to-Head scores both teams with the host's setting).

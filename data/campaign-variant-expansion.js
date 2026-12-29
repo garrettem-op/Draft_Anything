@@ -1446,7 +1446,9 @@
       "changes": {
         "tch": 11,
         "acc": 12,
-        "agi": 9
+        "agi": 9,
+        "str": 8,
+        "end": 8
       },
       "origin": "Princess Peach: Showtime! (2024) · Swordfighter transformation",
       "continuity": "Nintendo"
@@ -1454,9 +1456,9 @@
     {
       "name": "Elephant Peach",
       "changes": {
-        "str": 13,
-        "siz": 12,
-        "end": 10
+        "str": 15,
+        "siz": 14,
+        "end": 14
       },
       "origin": "Super Mario Bros. Wonder (2023) · Elephant Fruit",
       "continuity": "Nintendo"
@@ -1576,7 +1578,8 @@
       "changes": {
         "end": 12,
         "tch": 11,
-        "ref": 9
+        "ref": 9,
+        "str": 10
       },
       "origin": "Metroid Prime (2002) · Phazon Suit",
       "continuity": "Nintendo"
@@ -1659,8 +1662,9 @@
     {
       "name": "Sonic the Werehog",
       "changes": {
-        "str": 13,
-        "end": 11,
+        "str": 15,
+        "end": 15,
+        "siz": 10,
         "spd": -9
       },
       "origin": "Sonic Unleashed (2008) · Dark Gaia transformation",
@@ -1809,7 +1813,9 @@
       "changes": {
         "spd": 11,
         "tch": 13,
-        "ref": 10
+        "ref": 10,
+        "str": 10,
+        "end": 9
       },
       "origin": "Bayonetta 3 (2022) · Demon Masquerade",
       "continuity": "PlatinumGames"
@@ -2606,8 +2612,10 @@
     {
       "name": "Werewolf Remus Lupin",
       "changes": {
-        "str": 13,
-        "spd": 9,
+        "str": 15,
+        "spd": 12,
+        "end": 14,
+        "siz": 8,
         "clu": -14
       },
       "origin": "Harry Potter and the Prisoner of Azkaban · full moon transformation",
