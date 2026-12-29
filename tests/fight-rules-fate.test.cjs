@@ -13,7 +13,8 @@ const builder = require('../tools/build-research-moves.cjs');
 const read = (f) => JSON.parse(fs.readFileSync(path.join(__dirname, '..', f), 'utf8'));
 const DUELS = read('research/option-c/duels.json'), REVIEW = read('research/option-c/head-to-head-review.json');
 
-const DUEL = `const pos = SPORTS.brawl.pos.find(p => p.id === 'd1'), find = (s) => { const c = getCands(s.slice(0, s.indexOf(':'))).find(c => c.n === s.slice(s.indexOf(':') + 1)); if (!c) throw new Error('no ' + s); return c; };
+const DUEL = `const pos = SPORTS.brawl.pos.find(p => p.id === 'd1'), find = (s) => { const [b, form] = s.split('|'), c = getCands(b.slice(0, b.indexOf(':'))).find(c => c.n === b.slice(b.indexOf(':') + 1)); if (!c) throw new Error('no ' + s);
+    return form ? variantRoster({ sport: 'brawl', roster: { d1: c }, surge: [{ id: c.id, name: form }] }).d1 : c; };
   const T = (...cs) => ({ rating: 80, rows: cs.map((c, i) => ({ pos: SPORTS.brawl.pos.find(p => p.id === ['d1', 'd2', 'd3'][i]), cand: c, fit: fitIn('brawl', c, pos) })) });
   const duel = (a, b, n = 200, seed = 'fate') => { const ta = T(find(a)), tb = T(find(b)); let w = 0; for (let s = 0; s < n; s++) if (DA_BRAWL_COMBAT.resolveBrawlCombat(ta, tb, [80, 80], rngFrom(seed + '|' + s)).winner === 0) w++; return w / n; };`;
 const page = (body, search) => JSON.parse(loadApp(search ? { search } : {}).run(`JSON.stringify((() => { ${DUEL} ${body} })())`));

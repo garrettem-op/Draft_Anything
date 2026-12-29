@@ -13,7 +13,8 @@ for(const {batch} of pipe.loadBatches())for(const r of batch.characters||[])if(i
 const norm=s=>String(s).normalize('NFKD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/\(.*?\)/g,'').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
 const byPool={};for(const id of ids){if(id.includes('|'))continue;const [p,n]=[id.slice(0,id.indexOf(':')),id.slice(id.indexOf(':')+1)];(byPool[p]=byPool[p]||[]).push([n,norm(n)]);}
 const match=(pool,opp)=>{const o=norm(opp);if(!o||o.length<3)return null;let best=null;
- for(const [n,k] of byPool[pool]||[]){if(o===k||(k.length>=4&&(` ${o} `).includes(` ${k} `))||(o.length>=5&&(` ${k} `).includes(` ${o} `))){if(!best||k.length>best[1].length)best=[n,k];}}
+ for(const [n,k] of byPool[pool]||[]){if(o===k||(k.length>=4&&(` ${o} `).includes(` ${k} `))||(o.length>=5&&(` ${k} `).includes(` ${o} `))){if(o===k)return n; // an exact name wins: "Omni-Man" is not Kid Omni-Man
+  if(!best||k.length>best[1].length)best=[n,k];}}
  if(!best)return null;
  // reject team/army phrases
  if(/\b(army|armies|forces|team|league|avengers|squad|horde|hordes|soldiers|troops|minions|and|with)\b/.test(o)&&o!==best[1])return null;return best[0];};
