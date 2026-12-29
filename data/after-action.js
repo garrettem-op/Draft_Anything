@@ -78,7 +78,7 @@ function daSupportImpact(sport,score,slot,scorer){
 }
 function daBoxScore(sport,score,points,seed='',options={}) {
   const entries=(score?.rows||[]).filter(r=>r.cand).map(r=>({
-    id:r.cand.id,name:r.cand.n,role:r.pos.ab,position:r.pos.id,fit:Math.round(r.fit||0),
+    id:r.cand.id,name:typeof daShownName==='function'?daShownName(r.cand):r.cand.n,role:r.pos.ab,position:r.pos.id,fit:Math.round(r.fit||0),
     active:!r.pos.coach&&!r.pos.bench,attrs:r.cand.a||[],imp:r.pos.imp||.8,
     stats:[],impact:0,delta:0
   }));

@@ -181,7 +181,7 @@
       const exposed=form.weakTo?.filter(d=>enemies.some(enemy=>enemy.domains?.includes(d)))||[];
       const base=Math.min(7,0.9+1.22*form.tier)*strength;
       const points=+(base*(defended.length?0.42:1)*(exposed.length?0.72:1)).toFixed(2);
-      events.push({character:row.cand.n,move:form.move,points,
+      events.push({character:typeof daShownName==='function'?daShownName(row.cand):row.cand.n,move:form.move,points,
         defended,exposed,domains:form.domains,limit:form.limit});
     }
     return {points:+Math.min(9,events.reduce((n,e)=>n+e.points,0)).toFixed(2),events};
