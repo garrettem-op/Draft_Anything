@@ -83,7 +83,7 @@ Version 1 is not changed. The nine cosmic entities (Trigon, Anti-Monitor, the Sp
 | Etrigan | `agi=84,siz=76,tch=80` | A demon of Hell bound to Jason Blood: fierce and agile, of roughly human size. | https://en.wikipedia.org/wiki/Etrigan_the_Demon |
 | Static | `str=58,siz=56,end=80,iq=88,ldr=70` | A bright teenager with electromagnetic powers and an ordinary body. | https://en.wikipedia.org/wiki/Static_(DC_Comics) |
 | Black Lightning | `str=76,siz=72,iq=86` | An Olympic decathlete and school principal who generates electricity. | https://en.wikipedia.org/wiki/Black_Lightning |
-| King Shark | `agi=70,siz=94,tch=55,acc=50,iq=45,ldr=35` | A huge humanoid shark: strength and bite, little skill or thought. | https://en.wikipedia.org/wiki/King_Shark |
+| King Shark | `agi=70,siz=94,tch=74,acc=50,iq=45,ldr=35` | A huge humanoid shark: strength and bite, little skill or thought. Owner ruling (GMAN, editing hub set-my8936la, 2026-12-29): technique raised to 74. | https://en.wikipedia.org/wiki/King_Shark |
 | Killer Frost | `str=56,siz=52,end=80,iq=88,ldr=60` | A scientist turned heat-absorbing ice villain with an ordinary body. | https://en.wikipedia.org/wiki/Killer_Frost |
 | Captain Cold | `spd=66,agi=68,str=64,siz=68,lep=60,end=76,tch=76,iq=84,ldr=88` | An ordinary man with a cold gun and no armor, who leads the Rogues by a strict code. | https://en.wikipedia.org/wiki/Captain_Cold |
 | Gorilla Grodd | `siz=90,end=92,tch=80,acc=70,ldr=88` | A gorilla with a gorilla's mass, a telepath's mind and ambitions to rule Gorilla City. | https://en.wikipedia.org/wiki/Gorilla_Grodd |
