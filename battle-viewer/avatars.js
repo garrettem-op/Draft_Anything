@@ -237,6 +237,9 @@
     grate: { plate: [[[-20, -10], [20, -10], [16, 20], [-16, 20]]], slot: [box(-15, -6, 12, 5), box(3, -6, 12, 5)], seam: [[[-13, 5], [13, 5]], [[-12, 10], [12, 10]], [[-11, 15], [11, 15]]] },
   };
 
+  // Extra heads: [x, y from the head's middle, radius]. figure.js has the same list.
+  const HEADS = { 2: [[43, 2, 21]], 3: [[-36, 9, 18], [36, 9, 18]], 6: [[-37, 12, 15], [37, 12, 15], [-24, -30, 14], [24, -30, 14], [0, -40, 13]] };
+
   // ------------------------------------------------------------ drawing
   function shade(hex, f) {
     const n = parseInt(hex.slice(1), 16), ch = sh => clamp(Math.round(((n >> sh) & 255) * f), 0, 255);
@@ -333,7 +336,7 @@
       }
       if (s.prop === 'wand') { stick(px, py, px + 11, py - 15, '#6a4a2a', 1.8); c.fillStyle = '#fff6c9'; circ(px + 12, py - 17, 2.6); c.fill(); }
       if (s.prop === 'saber') { stick(px, py + 2, px + 2, py - 4, '#8d8d95', 3); c.beginPath(); c.moveTo(px + 2, py - 5); c.lineTo(px + 9, py - 38); c.lineWidth = 7; c.strokeStyle = (s.saber || '#58b8ff') + '66'; c.stroke(); c.lineWidth = 3; c.strokeStyle = s.saber || '#58b8ff'; c.stroke(); c.lineWidth = 1.2; c.strokeStyle = '#fff'; c.stroke(); c.strokeStyle = INK; c.lineWidth = 2.4; }
-      if (s.prop === 'sword') { stick(px + 1, py - 3, px + 8, py - 34, '#d8dee8', 3); stick(px - 4, py - 5, px + 7, py - 2, '#8a6a2a', 2.4); }
+      if (s.prop === 'sword') { stick(px + 1, py - 3, px + 8, py - 34, s.propCol ? vis(s.propCol) : '#d8dee8', 3); stick(px - 4, py - 5, px + 7, py - 2, '#8a6a2a', 2.4); }
       if (s.prop === 'spear') { stick(px + 3, 48, px + 3, -24, '#8a5a30', 2.2); poly([[px + 3, -34], [px + 7, -23], [px - 1, -23]]); fs('#d8dee8'); }
       if (s.prop === 'trident') { stick(px + 3, 48, px + 3, -18, '#c9a22e', 2.4); for (const d of [-5, 0, 5]) stick(px + 3 + d, -18, px + 3 + d, -30, '#c9a22e', 2); stick(px - 2, -18, px + 8, -18, '#c9a22e', 2); }
       if (s.prop === 'hammer') { stick(px + 2, py + 6, px + 2, py - 22, '#8a5a30', 2.6); rr(px - 8, py - 33, 20, 12, 2); fs('#9aa0ab'); }
@@ -372,6 +375,13 @@
     (ear[s.ears] || ear.none)();
     if (s.comb) { for (const d of [-6, 0, 6]) { circ(d, HY - 26, 5); fs('#d63a34'); } }
     if (s.spikes) for (const d of [-16, -6, 6, 16]) { poly([[d - 4, HY - 20], [d, HY - 42 + Math.abs(d) * .5], [d + 4, HY - 20]]); fs(s.helm); }
+
+    // Extra heads beside or around the main one (heads=2 a second head, 3 one on each side, 6 a cluster).
+    for (const [dx, dy, r] of (HEADS[s.heads] || [])) {
+      circ(dx, HY + dy, r); fs(skin); c.fillStyle = INK;
+      for (const d of [-1, 1]) { circ(dx + d * r * .36, HY + dy, r * .15); c.fill(); }
+      c.beginPath(); c.arc(dx, HY + dy + r * .28, r * .3, .3, 2.84); c.stroke();
+    }
 
     // head
     const mask = s.headgear === 'fullmask' || s.headgear === 'helmet';

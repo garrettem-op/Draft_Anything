@@ -68,6 +68,7 @@ export function figure(s,o={}){LO=!!o.lo;const P=Z(),H=(...a)=>add(P,'head',...a
  const Q=(geo,p,r,z,c,m=3)=>H(geo,p,r,z,c,m); // p from the head's own middle
  const cap=(c,g=1,y=.13,z=-.06)=>Q(BLOB(.74),[0,.476+y,z],null,[.672*g,.5*g,.565*g],c);
  Q(BLOB(.74),[0,.476,0],null,[.648,.588,.54],shut?helm:s.face==='skull'?'#f2f2ee':skin);
+ for(const[dx,dy,r]of HEADS[s.heads]||[]){const R=r*U,X=dx*U,Y=.476-dy*U;Q(SPH(14,10),[X,Y,-.04],null,[R,R,R*.9],skin);for(const d of[-1,1])Q(SPH(6,5),[X+d*R*.36,Y,R*.8-.04],null,[R*.16,R*.16,R*.1],ink)}
  if(showHair){
   if(/^(short|side|bun|long|ponytail|buns|pigtails|flat|braid)$/.test(hs))cap(hair);
   if(hs==='long'||hs==='braid'){for(const x of[-1,1])Q(CAP(.5,1),[x*.61,.2,-.08],[0,0,x*.06],[.2,.5,.42],hair);Q(BLOB(.7),[0,.16,-.36],null,[.6,.62,.24],hair)}
@@ -179,9 +180,11 @@ export function figure(s,o={}){LO=!!o.lo;const P=Z(),H=(...a)=>add(P,'head',...a
   if(s.spikes)for(let k=0;k<7;k++){const a=(k/6-.5)*2.5;H(CONE(.07,.42,5),[Math.sin(a)*.46,.9+Math.cos(a)*.22,-.05],[0,0,-a*.7],null,s.helm||'#e6dcc0')}
  }}
 // sensible defaults for what the plain description leaves open: which base body, a glow in the hands, one-handed or two-handed gun
+// Extra heads (heads=2, 3 or 6): the same list as in ../avatars.js.
+const HEADS={2:[[43,2,21]],3:[[-36,9,18],[36,9,18]],6:[[-37,12,15],[37,12,15],[-24,-30,14],[24,-30,14],[0,-40,13]]};
 export const U=.024,torsoWidth=s=>Math.min(.44,15*U*Math.max(.8,Math.min(1.5,s.bulk||1)));
 // The front of the figure as the game draws it in 2D: head on the right half, body on the left. draw = avatars.js draw().
-export function front(s,draw){const c=document.createElement('canvas');c.width=512;c.height=256;const g=c.getContext('2d'),q={skin:TOY,face:'plain',ears:'none',bulk:1,...s,height:1.12,back:null,prop:null,tail:0,shell:0,tentacles:0,arms4:0,comb:0,spikes:0,ghostly:0,shoulders:null,top:null,crest:null,claws:0};
+export function front(s,draw){const c=document.createElement('canvas');c.width=512;c.height=256;const g=c.getContext('2d'),q={skin:TOY,face:'plain',ears:'none',bulk:1,...s,height:1.12,back:null,prop:null,tail:0,shell:0,tentacles:0,heads:0,arms4:0,comb:0,spikes:0,ghostly:0,shoulders:null,top:null,crest:null,claws:0};
  const half=(x,o,f)=>{g.save();g.beginPath();g.rect(x,0,256,256);g.clip();f();draw(g,o,0,0,100,{bust:x>0});g.restore()};
  // 64 x 64 units each: the body from y -4 to 60, the head from -54 to 10 (a bust is drawn 21 lower)
  half(0,{...q,aura:null,face:'plain',headgear:null,hairStyle:'none',ears:'none',robe:s.robe||null},()=>{g.translate(128,16+22.5*4);g.scale(4.6*torsoWidth(s)/(15*U*q.bulk),4.7);g.translate(0,-24)});
