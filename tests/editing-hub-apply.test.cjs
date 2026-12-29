@@ -150,7 +150,7 @@ test('terrains: field values and background music', (t) => {
   assert.deepEqual(r.manual.map((m) => m.i), [3, 4, 5]);
   assert.match(r.manual[2].why, /read_asset/);
   const battle = read(dir, 'army-beta/battle.js');
-  assert.match(battle, /\n  \{name:'Hoth', frontage:28, range:0\.85, medium:'air'\},\n/);
+  assert.match(battle, /\n  \{name:'Hoth', frontage:28, range:1, medium:'air', space:'open'\},\n/);
   assert.match(battle, /\{name:'Dragon\\u2019s volcano', frontage:24, range:0\.45, medium:'land', space:'open', challenges:\['dragon','fire'\]\},/);
   const fields = require('node:vm').runInNewContext(/const fields = (\[[\s\S]*?\n\]);/.exec(battle)[1]);
   assert.equal(fields.length, 15); assert.equal(fields[0].name, 'Thermopylae');
