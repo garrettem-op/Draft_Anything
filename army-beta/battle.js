@@ -3,11 +3,11 @@ const {deploy,resolveCompanyEvent,loseIndependent,validateRatings}=root.DA_ARMY_
 
 const forceIds = ['spartans-300-film', 'imperial-stormtroopers', 'rebel-troopers', 'zergling-brood', 'dora-milaje', 'gungan-grand-army', 'trade-federation-b1', 'achaeans', 'last-alliance', 'pandoran-riders', 'crazy-88', 'rohirrim', 'morgul-host', 'moria-orcs', 'first-order', 'xerxes-infantry', 'chitauri', 'ultron-sentries', 'protoss-zealots', 'raynors-raiders', 'putty-patrol', 'angband-host', 'host-of-valinor'];
 const fields = [
-  {name:'Thermopylae', frontage:8, range:0.15},
-  {name:'Endor forest moon', frontage:16, range:0.45},
-  {name:'Hoth', frontage:30, range:0.85},
-  {name:'Wakanda', frontage:24, range:0.55},
-  {name:'Aiur', frontage:36, range:0.35},
+  {name:'Thermopylae', frontage:8, range:0.15, space:'close'},
+  {name:'Endor forest moon', frontage:16, range:1, space:'medium'},
+  {name:'Hoth', frontage:30, range:1, space:'open'},
+  {name:'Wakanda', frontage:24, range:0.85, space:'open'},
+  {name:'Aiur', frontage:36, range:0.35, space:'medium'},
   // Ten more grounds (owner request, 2026-12-12), from close quarters to wide open. `medium` is where the
   // fight happens: on land, under water or in the sky. `challenges` names the Campaign challenges (by rule)
   // that are always fought there. Frontage and range are game design values, not research claims.
