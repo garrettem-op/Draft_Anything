@@ -117,11 +117,12 @@ const SUPPORT = Object.freeze({
   'dora-milaje':[{kind:'beast',heavy:true,name:'War rhinos',minFrontage:16,every:3,kills:2,basis:'Wakanda: the border tribe rides rhinos'}],
 });
 const doctrineOf = id => DOCTRINES[ARMY_DOCTRINE[id]] || null;
-// What a commander is worth to the troops: their own leader lifts them, a researched rival
-// (army-beta/command.js) holds them back by the same amount. Game values, not research claims.
+// What a commander is worth to the troops: any of their own leaders lifts them, one of their own people who
+// never led them (kin) lifts them about half as much, and a researched rival holds them back as much as a leader
+// lifts (army-beta/command.js). Game values, not research claims.
 //   rivalScreen  troops led by their enemy do not throw themselves in front of his heroes: the share of
 //                a blow they take for a hero is multiplied by this. Measured in docs/V3_ARMY_MATCHUP_AUDIT.md.
-const COMMAND_EDGE = Object.freeze({affinity:0.15, rival:-0.15, rivalScreen:0.5});
+const COMMAND_EDGE = Object.freeze({affinity:0.15, kin:0.08, rival:-0.15, rivalScreen:0.5});
 // Troops against heroes (owner approval, 2026-12-30): soldiers who get past a hero's own company wear that
 // hero down and can finish them. All game values, tuned with tools/army-balance.cjs.
 //   damage   health a hero loses per telling blow from a soldier who broke through
@@ -210,10 +211,10 @@ function startBattle(forces, teams, field, rng) {
   }
   const command = teams.map((team,i)=>{
     const leader = team.rows.find(r=>r.pos.coach&&r.cand);
-    const relation = root.DA_ARMY_COMMAND?.relation(forces[i],leader?.cand.id)||
+    const relation = root.DA_ARMY_COMMAND?.relation(forces[i],leader?.cand)||
       {kind:leader&&leader.cand.id===forces[i].commanderId?'affinity':'neutral',basis:''};
     return {name:leader?.cand.n||"No commander",fit:leader?.fit||0,style:team.syn?.style?.label || null,affinity:relation.kind==='affinity',
-      rival:relation.kind==='rival',basis:relation.basis,edge:COMMAND_EDGE[relation.kind]||0};
+      rival:relation.kind==='rival',kin:relation.kind==='kin',basis:relation.basis,edge:COMMAND_EDGE[relation.kind]||0};
   });
   const heroTags = teams.map(team=>new Map(team.rows.filter(row=>row.cand).map(row=>[row.cand.id,
     globalThis.characterAbilityTags?.(row.cand) || []])));

@@ -125,7 +125,7 @@
         name: names[side],
         commander: cmd ? shown(app, cmd.cand) : '',
         army: force ? { id: force.id, name: force.name, units: force.deployment.units,
-          unitType: force.deployment.unitType || '', commanderMatch: !!cmd && cmd.cand.id === force.commanderId,
+          unitType: force.deployment.unitType || '', commanderMatch: !!cmd && (app.DA_ARMY_COMMAND ? app.DA_ARMY_COMMAND.relation(force, cmd.cand).kind === 'affinity' : cmd.cand.id === force.commanderId),
           style: styleOf(app, cap.style && cap.style.doctrines[side]), walker: (cap.style && cap.style.walkers[side]) || null,
           support: (cap.style && cap.style.supports && cap.style.supports[side]) || null,
           kit: (cap.style && cap.style.kits && cap.style.kits[side]) || null } : null,
