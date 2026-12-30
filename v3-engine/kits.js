@@ -16,7 +16,7 @@
       gear: { wand: wand('https://en.wikipedia.org/wiki/Harry_Potter_(character)') },
       moves: [
         { id: 'reducto', name: 'Reducto', kind: 'damage', needs: ['wand'], reach: 'ranged', domain: 'magic', tier: 2, power: 1, windup: 650, recover: 1150, flight: 40 },
-        { id: 'stupefy', name: 'Stupefy', kind: 'damage', needs: ['wand'], reach: 'ranged', domain: 'magic', tier: 2, power: 1.3, windup: 900, recover: 1200, cooldown: 9000, flight: 40 },
+        { id: 'stupefy', signature: true, name: 'Stupefy', kind: 'damage', needs: ['wand'], reach: 'ranged', domain: 'magic', tier: 2, power: 1.3, windup: 900, recover: 1200, cooldown: 9000, flight: 40 },
         expelliarmus,
         { id: 'fists', name: 'bare hands', kind: 'damage', needs: [], reach: 'melee', domain: 'physical', bodily: true, weapon: true, power: 0.45, windup: 450, recover: 950 },
       ],
@@ -25,7 +25,7 @@
       gear: { wand: wand('https://harrypotter.fandom.com/wiki/Draco_Malfoy') },
       moves: [
         { id: 'hex', name: 'hex', kind: 'damage', needs: ['wand'], reach: 'ranged', domain: 'magic', tier: 2, power: 1, windup: 650, recover: 1150, flight: 40 },
-        { id: 'crucio', name: 'Cruciatus Curse', kind: 'damage', needs: ['wand'], reach: 'ranged', domain: 'magic', tier: 2, power: 1.3, windup: 900, recover: 1200, cooldown: 9000, flight: 40 },
+        { id: 'crucio', signature: true, name: 'Cruciatus Curse', kind: 'damage', needs: ['wand'], reach: 'ranged', domain: 'magic', tier: 2, power: 1.3, windup: 900, recover: 1200, cooldown: 9000, flight: 40 },
         expelliarmus,
         { id: 'fists', name: 'bare hands', kind: 'damage', needs: [], reach: 'melee', domain: 'physical', bodily: true, weapon: true, power: 0.45, windup: 450, recover: 950 },
       ],
@@ -35,7 +35,7 @@
       moves: [
         { id: 'arrow', name: 'Precision archery', kind: 'damage', needs: ['bow'], reach: 'ranged', domain: 'physical', bodily: true, weapon: true, power: 1, windup: 650, recover: 1150, flight: 60 },
         // Ammunition is finite in his record; three is a game value.
-        { id: 'trick', name: 'Explosive trick arrow', kind: 'damage', needs: ['bow'], reach: 'ranged', domain: 'tech', weapon: true, power: 1.3, windup: 900, recover: 1200, cooldown: 9000, uses: 3, flight: 60 },
+        { id: 'trick', signature: true, name: 'Explosive trick arrow', kind: 'damage', needs: ['bow'], reach: 'ranged', domain: 'tech', weapon: true, power: 1.3, windup: 900, recover: 1200, cooldown: 9000, uses: 3, flight: 60 },
         { id: 'hands', name: 'hand-to-hand fighting', kind: 'damage', needs: [], reach: 'melee', domain: 'physical', bodily: true, weapon: true, power: 0.8, windup: 450, recover: 950, source: 'https://marvel.fandom.com/wiki/Clinton_Barton_(Earth-199999)' },
       ],
     },
@@ -48,17 +48,35 @@
         { id: 'hammer', name: 'Mjolnir strike', kind: 'damage', needs: ['mjolnir'], reach: 'melee', domain: 'physical', bodily: true, weapon: true, power: 1.1, windup: 600, recover: 1100 },
         { id: 'throw', name: 'Mjolnir throw', kind: 'damage', needs: ['mjolnir'], reach: 'ranged', domain: 'physical', bodily: true, weapon: true, power: 1, windup: 600, recover: 1300, cooldown: 4000, flight: 50 },
         // Thor: Ragnarok (2017): he summoned lightning without the hammer.
-        { id: 'lightning', name: 'lightning from his own body', kind: 'damage', needs: [], reach: 'ranged', domain: 'energy', tier: 3, power: 1.35, windup: 900, recover: 1200, cooldown: 6000 },
+        { id: 'lightning', signature: true, name: 'lightning from his own body', kind: 'damage', needs: [], reach: 'ranged', domain: 'energy', tier: 3, power: 1.35, windup: 900, recover: 1200, cooldown: 6000 },
         { id: 'fists', name: 'bare hands', kind: 'damage', needs: [], reach: 'melee', domain: 'physical', bodily: true, weapon: true, power: 0.85, windup: 500, recover: 1000 },
       ],
     },
     'mcu:Hela': {
       gear: {},
       moves: [
-        { id: 'swords', name: 'Necrosword barrage', kind: 'damage', needs: [], reach: 'ranged', domain: 'magic', tier: 4, power: 1.35, windup: 800, recover: 1200, cooldown: 5000, flight: 50 },
+        { id: 'swords', signature: true, name: 'Necrosword barrage', kind: 'damage', needs: [], reach: 'ranged', domain: 'magic', tier: 4, power: 1.35, windup: 800, recover: 1200, cooldown: 5000, flight: 50 },
         { id: 'blades', name: 'blade strike', kind: 'damage', needs: [], reach: 'melee', domain: 'physical', bodily: true, weapon: true, power: 1, windup: 550, recover: 1100 },
         // Used only on an item whose own entry names her as the one who broke it.
         { id: 'crush', name: 'crushing grip', kind: 'disarm', onlyNamed: true, needs: [], reach: 'ranged', domain: 'physical', tier: 4, windup: 400, recover: 900, cooldown: 8000, flight: 0, source: MJOLNIR },
+      ],
+    },
+    'dc:The Flash (Barry Allen)': {
+      // His record: super-speed depends on an active connection to the Speed Force.
+      haste: { needs: ['speedForce'], source: 'https://dc.fandom.com/wiki/Barry_Allen' },
+      gear: { speedForce: { name: 'the Speed Force', kind: 'body', source: 'https://dc.fandom.com/wiki/Barry_Allen' } },
+      moves: [
+        { id: 'blur', name: 'super-speed strikes', kind: 'damage', needs: ['speedForce'], reach: 'melee', domain: 'physical', bodily: true, weapon: true, power: 1, windup: 600, recover: 1100 },
+        { id: 'bolt', signature: true, name: 'Speed Force lightning', kind: 'damage', needs: ['speedForce'], reach: 'ranged', domain: 'energy', tier: 3, power: 1.35, windup: 900, recover: 1200, cooldown: 6000 },
+        { id: 'fists', name: 'bare hands', kind: 'damage', needs: [], reach: 'melee', domain: 'physical', bodily: true, weapon: true, power: 0.6, windup: 500, recover: 1000 },
+      ],
+    },
+    'mcu:Juggernaut': {
+      gear: {},
+      moves: [
+        { id: 'fists', name: 'crushing fists', kind: 'damage', needs: [], reach: 'melee', domain: 'physical', bodily: true, weapon: true, power: 1, windup: 600, recover: 1100 },
+        // `steady`: his record says only the Hulk as War has stopped him in motion by strength.
+        { id: 'charge', signature: true, name: 'Unstoppable charge', kind: 'damage', needs: [], reach: 'melee', domain: 'physical', bodily: true, power: 1.35, windup: 900, recover: 1200, cooldown: 6000, trample: true, steady: true, source: 'https://en.wikipedia.org/wiki/Juggernaut_(Marvel_Comics)' },
       ],
     },
     'mcu:Hulk': {

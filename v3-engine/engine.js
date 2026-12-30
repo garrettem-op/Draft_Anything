@@ -16,6 +16,7 @@
     react: 900, reactPerReflex: 6, reactJitter: 240, // first action: 900 - 6 x Reflexes, plus up to 240
     move: 4, movePerSpeed: 0.04, moveClass: [1, 2, 8, 40], // metres a second by Speed, times the documented speed class
     execBase: 1.3, execPerSkill: 0.004,     // weapon skill shortens a weapon's wind-up and recovery, never a spell's
+    haste: 0.6,                             // a hasty fighter's first reaction and wind-ups take this share of the usual time
     stagger: 0.22,                          // one blow worth this share of full health breaks a wind-up or a retrieval
     fling: [10, 20], airborne: 1000, pickUp: 600, // metres a taken weapon flies, how long it is in the air, and picking it up.
                                             // Together about five seconds out of play, the owner's own example (#725)
@@ -33,7 +34,7 @@
     for (const [id, g] of Object.entries(spec.gear || {})) gear[id] = { id, ...g, state: 'ready', losses: 0, until: 0, metres: 0 };
     for (const m of spec.moves) for (const need of m.needs || []) if (!gear[need]) throw new Error(spec.name + ': ' + m.name + ' needs unknown gear ' + need);
     if (!spec.moves.some(m => m.kind === 'damage' && !(m.needs || []).length)) throw new Error(spec.name + ' has no attack that needs nothing');
-    return { ...spec.stats, id: spec.id, name: spec.name, side, troops: spec.troops || 0, gear, moves: spec.moves,
+    return { ...spec.stats, id: spec.id, name: spec.name, side, troops: spec.troops || 0, back: !!spec.back, haste: spec.haste || null, gear, moves: spec.moves,
       hp: spec.stats.maxHp, shield: spec.stats.shield || 0, down: false, count: 0, action: null, busyUntil: 0,
       ready: {}, used: {}, close: new Set(), learned: new Set(), dealt: 0, taken: 0, hits: 0, swings: 0, kos: 0, downAt: null };
   }
@@ -59,10 +60,15 @@
     const raw = Math.max(1, Math.round(a.attack * 1.14 * move.power * strengthLeft(a) * (0.83 + 0.34 * r1) * (gapUp >= 2 ? 1 + 0.25 * gapUp : 1)));
     let block = t.defense * (0.88 + 0.24 * r2);
     if ((t.guard || []).includes(move.domain)) block += raw * 0.13;
-    if (move.bodily) block += raw * Math.min(t.guardTier > 3 ? 0.45 : 0.32, 0.11 * Math.max(0, t.guardTier - a.strikeTier));
+    // As in the live engine, only a signature power passes a tougher body; an ordinary spell or shot does not.
+    if (move.bodily || !move.signature) block += raw * Math.min(t.guardTier > 3 ? 0.45 : 0.32, 0.11 * Math.max(0, t.guardTier - a.strikeTier));
     return { raw, prevented: clamp(Math.round(block), 0, raw - 1) };
   }
-  const cycle = (a, move) => (move.windup + move.recover) * pace(a, move);
+  // Haste (the live engine's 'haste' effect) makes a fighter act sooner. It shortens the wait before a blow, not the
+  // recovery after it, and it can need something: a speedster cut off from the source of the speed loses it.
+  const hasty = a => !!a.haste && a.haste.needs.every(n => a.gear[n].state === 'ready');
+  const windupOf = (a, move) => Math.round(move.windup * pace(a, move) * (hasty(a) ? TUNING.haste : 1));
+  const cycle = (a, move) => windupOf(a, move) + move.recover * pace(a, move);
   const expected = (a, t, move) => { const d = damage(a, t, move, 0.5, 0.5); return hitChance(a, t, move) * (d.raw - d.prevented); };
   const rate = (a, t, move) => expected(a, t, move) / Math.max(cycle(a, move), move.cooldown || 0) * 1000;
 
@@ -81,16 +87,19 @@
   }
 
   // `sides` is [[spec, ...], [spec, ...]]. options.without: move ids left out, to measure what they change.
+  // It also takes 'haste' and 'trample', which switch that rule off.
   // options.open: { actorId: moveId }, a drafted order to open with that move even if the fighter would not choose it.
   function resolve(sides, seed, options = {}) {
+    const off = options.without || [];
     const clock = createClock(), roll = createDice(String(seed)), log = [], takes = [];
-    const actors = sides.flatMap((team, side) => team.map(spec => makeActor({ ...spec, moves: spec.moves.filter(m => !(options.without || []).includes(m.id)) }, side)));
+    const actors = sides.flatMap((team, side) => team.map(spec => makeActor({ ...spec, haste: off.includes('haste') ? null : spec.haste, moves: spec.moves.filter(m => !off.includes(m.id)) }, side)));
     if (new Set(actors.map(a => a.id)).size !== actors.length) throw new Error('V3: every actor needs its own id');
     if (![0, 1].every(s => actors.some(a => a.side === s))) throw new Error('V3: both sides need an actor');
     const byId = new Map(actors.map(a => [a.id, a]));
     const note = event => { const e = { id: log.length, at: clock.now, ...event }; log.push(e); return e; };
     const standing = side => actors.filter(a => a.side === side && !a.down);
-    const foes = a => standing(1 - a.side);
+    // The front rank is met first; within a rank, the order the side was fielded in.
+    const foes = a => standing(1 - a.side).sort((x, y) => x.back - y.back);
     const decideAt = (a, at) => { a.busyUntil = at; clock.schedule(at, PHASE.DECIDE, { actor: a.id, turn: ++a.count }); };
     const metresTo = (a, t) => a.close.has(t.id) ? TUNING.reach : TUNING.gap;
     const approach = (a, t, move) => move.reach === 'melee' && !a.close.has(t.id) ? travel(a, TUNING.gap - TUNING.reach) : 0;
@@ -101,18 +110,27 @@
       let best = null;
       for (const move of moves) {
         const start = approach(a, t, move);
-        const value = expected(a, t, move) / (cycle(a, move) + start * 0.5);
+        // Damage past the target's last health counts only if the move can carry it into someone behind.
+        const blow = expected(a, t, move), spare = Math.max(0, blow - t.hp);
+        const spills = move.trample && !off.includes('trample') && standing(t.side).some(x => x !== t && x.back);
+        // A charge that could run on into the rear is kept for the finishing blow, unless it would be ready again by then
+        // (its side meets the front rank together, so the target falls that much sooner).
+        const other = moves.filter(m => m !== move && !m.cooldown).sort((x, y) => rate(a, t, y) - rate(a, t, x))[0];
+        if (spills && other && blow / hitChance(a, t, move) < t.hp && t.hp / (rate(a, t, other) + helpAgainst(a, t)) * 1000 < move.cooldown) continue;
+        const value = (blow - (spills ? 0 : spare)) / (cycle(a, move) + start * 0.5);
         if (!best || value > best.value + 1e-9) best = { move, target: t, value, start };
       }
       return best;
     }
+    // What the rest of the side can do to this target each second.
+    const helpAgainst = (a, t) => standing(a.side).filter(x => x !== a).reduce((n, x) => n + Math.max(0, ...x.moves.filter(m => m.kind === 'damage' && usable(x, m, clock.now)).map(m => rate(x, t, m))), 0);
     const yieldOver = (a, t, moves, wait) => Math.max(0, ...moves.map(m => rate(a, t, m) * Math.max(0, TUNING.horizon - wait - approach(a, t, m)) / 1000));
 
     function decide(a) {
       const enemies = foes(a);
       if (!enemies.length) return;
       const now = clock.now;
-      // Stay on one opponent until it falls; ties go to the order the side was fielded in.
+      // Stay on one opponent until it falls; then the front rank comes first.
       const target = enemies.find(t => t.id === a.focusOn) || enemies[0];
       a.focusOn = target.id;
       const attacks = a.moves.filter(m => m.kind === 'damage');
@@ -140,7 +158,8 @@
       const order = a.used[options.open?.[a.id]] ? null : a.moves.find(m => m.id === options.open?.[a.id] && usable(a, m, now));
       if (order) { begin(a, { move: order, target, start: approach(a, target, order) }); return; }
       for (const move of a.moves.filter(m => m.kind !== 'damage' && usable(a, m, now))) {
-        for (const t of enemies) {
+        // Like an attack, it meets the front rank first (the live engine's lane rule).
+        for (const t of enemies.filter(x => x.back === enemies[0].back)) {
           const item = pickItem(t, move, a);
           if (!item || a.learned.has(move.id + '>' + t.id + '>' + item.id)) continue;
           // What the target would lose over the horizon if it worked: it either waits for the item or fights on without it.
@@ -166,7 +185,7 @@
     }
 
     function begin(a, { move, target, start }) {
-      const windup = Math.round(move.windup * pace(a, move));
+      const windup = windupOf(a, move);
       const e = note({ type: 'start', by: a.id, target: target.id, move: move.name, closing: start, windup });
       a.action = { turn: a.count, kind: 'move', move, target: target.id, event: e.id, closes: start > 0 };
       clock.schedule(clock.now + start + windup, PHASE.RELEASE, { actor: a.id, turn: a.count });
@@ -206,30 +225,48 @@
         a.hits++;
         landed.push({ a, t, move, turn, event });
       }
-      for (const hit of landed.filter(x => x.move.kind === 'damage')) {
-        const { a, t, move, turn, event } = hit;
-        const d = damage(a, t, move, roll(a.id, turn, 'force'), roll(a.id, turn, 'guard'));
-        let through = d.raw - d.prevented;
-        const caught = Math.min(t.shield, Math.round(through * 0.6), through - 1);
-        t.shield -= caught; through -= caught;
-        hit.through = through;
-        a.dealt += through; t.taken += through; t.hp -= through;
-        hit.log = note({ type: 'hit', by: a.id, target: t.id, move: move.name, damage: through, prevented: d.prevented + caught, hp: Math.max(0, t.hp), cause: event,
-          afterDown: a.down || undefined });
-      }
+      for (const hit of landed.filter(x => x.move.kind === 'damage')) strike(hit);
       for (const { a, t, move, turn, event } of landed.filter(x => x.move.kind !== 'damage')) interfere(a, t, move, turn, event);
-      for (const t of new Set(landed.map(x => x.t))) {
-        const blows = landed.filter(x => x.t === t && x.through);
-        if (t.hp <= 0 && !t.down) {
-          t.hp = 0; t.down = true; t.downAt = clock.now; t.action = null;
-          const last = blows.sort((x, y) => y.through - x.through || x.a.id.localeCompare(y.a.id))[0];
-          last.a.kos++;
-          note({ type: 'down', by: last.a.id, target: t.id, move: last.move.name, cause: last.log.id });
-        } else if (!t.down) {
-          const hard = blows.find(x => x.through >= TUNING.stagger * t.maxHp && t.guardTier - x.a.strikeTier < 2);
-          if (hard && (t.action?.kind === 'fetch' || t.action?.move?.steady !== true)) stop(t, 'knocked off balance by ' + hard.move.name, hard.log.id, 200);
-        }
+      for (const t of new Set(landed.map(x => x.t))) settle(t, landed.filter(x => x.t === t && x.through));
+    }
+    // One blow's damage. `carry` marks a trample's follow-through: the share of the blow still unspent, and its ceiling.
+    function strike(hit) {
+      const { a, t, move, turn, event, carry } = hit, tag = carry ? 'carry-' : '';
+      const d = damage(a, t, carry ? { ...move, power: move.power * carry.share } : move, roll(a.id, turn, tag + 'force'), roll(a.id, turn, tag + 'guard'));
+      let through = d.raw - d.prevented;
+      if (carry) through = Math.min(through, carry.most);
+      const caught = Math.max(0, Math.min(t.shield, Math.round(through * 0.6), through - 1));
+      t.shield -= caught; through -= caught;
+      hit.through = through;
+      a.dealt += through; t.taken += through; t.hp -= through;
+      hit.log = note({ type: carry ? 'trample' : 'hit', by: a.id, target: t.id, move: move.name, damage: through, prevented: d.prevented + caught, hp: Math.max(0, t.hp), cause: event,
+        afterDown: a.down || undefined });
+    }
+    function settle(t, blows) {
+      if (t.hp <= 0 && !t.down) {
+        const spare = -t.hp;
+        t.hp = 0; t.down = true; t.downAt = clock.now; t.action = null;
+        const last = blows.sort((x, y) => y.through - x.through || x.a.id.localeCompare(y.a.id))[0];
+        last.a.kos++;
+        note({ type: 'down', by: last.a.id, target: t.id, move: last.move.name, cause: last.log.id });
+        trample(last, t, Math.min(spare, last.through));
+      } else if (!t.down) {
+        const hard = blows.find(x => x.through >= TUNING.stagger * t.maxHp && t.guardTier - x.a.strikeTier < 2);
+        if (hard && (t.action?.kind === 'fetch' || t.action?.move?.steady !== true)) stop(t, 'knocked off balance by ' + hard.move.name, hard.log.id, 200);
       }
+    }
+    /* Trample, as in the live engine: a knockout's leftover damage goes on into one living fighter in the rear rank,
+     * who can still be missed and still defends, and never takes more than was left over. It goes no further. Here the
+     * unspent share of the whole blow carries on, so the rear fighter's defence is the only one it pays for. */
+    function trample(hit, fallen, spare) {
+      if (!hit.move.trample || hit.carry || spare <= 0 || off.includes('trample')) return;
+      const { a, move, turn } = hit, t = standing(fallen.side).find(x => x.back);
+      if (!t) return;
+      if (move.reach === 'melee') { a.close.add(t.id); t.close.add(a.id); }
+      if (roll(a.id, turn, 'carry-hit') >= hitChance(a, t, move)) { note({ type: 'miss', by: a.id, target: t.id, move: move.name, trampling: true, cause: hit.log.id }); return; }
+      const next = { a, t, move, turn, event: hit.log.id, carry: { share: spare / hit.through, most: spare } };
+      strike(next);
+      settle(t, [next]);
     }
 
     function interfere(a, t, move, turn, event) {
@@ -272,7 +309,7 @@
     }
 
     for (const a of actors) {
-      const quick = a.speedClass >= 2 ? 0.6 : 1;
+      const quick = (a.speedClass >= 2 ? 0.6 : 1) * (hasty(a) ? TUNING.haste : 1);
       const first = clamp(TUNING.react - TUNING.reactPerReflex * a.reflex, 120, TUNING.react) * quick + TUNING.reactJitter * roll(a.id, 'first');
       decideAt(a, Math.round(first));
     }
@@ -295,7 +332,7 @@
     const alive = [standing(0).length, standing(1).length];
     if (!end) end = !alive[0] && !alive[1] ? 'double knockout' : 'knockout';
     const winner = end === 'double knockout' ? null : end === 'knockout' ? (alive[0] ? 0 : 1) : left(0) === left(1) ? null : left(0) > left(1) ? 0 : 1;
-    const time = end === 'time' ? TUNING.cap : Math.max(0, ...log.filter(e => ['hit', 'down', 'miss', 'wasted'].includes(e.type)).map(e => e.at));
+    const time = end === 'time' ? TUNING.cap : Math.max(0, ...log.filter(e => ['hit', 'trample', 'down', 'miss', 'wasted'].includes(e.type)).map(e => e.at));
     const name = id => byId.get(id)?.name || id;
     return { winner, end, time, log, story: tell(log, name),
       takes: takes.map(x => ({ ...x, byName: name(x.by), targetName: name(x.target), outFor: ['taken', 'destroyed'].includes(x.outcome) ? (x.back ?? time) - x.at : 0,
@@ -307,7 +344,8 @@
   // The recorded events in plain words: who, to whom, what it cost, what changed.
   const SAY = {
     hit: (e, n) => `${n(e.by)}'s ${e.move} hits ${n(e.target)} for ${e.damage}${e.afterDown ? ', although ' + n(e.by) + ' is already down' : ''}.`,
-    miss: (e, n) => `${n(e.by)}'s ${e.move} misses ${n(e.target)}.`,
+    trample: (e, n) => `${n(e.by)}'s ${e.move} goes straight on into ${n(e.target)} for ${e.damage}.`,
+    miss: (e, n) => e.trampling ? `${n(e.target)} gets out of the way of ${n(e.by)}'s ${e.move}.` : `${n(e.by)}'s ${e.move} misses ${n(e.target)}.`,
     wasted: (e, n) => `${n(e.by)}'s ${e.move} arrives too late: ${n(e.target)} is already down.`,
     taken: (e, n) => `${n(e.by)}'s ${e.move} tears ${e.item} from ${n(e.target)}.`,
     destroyed: (e, n) => `${n(e.by)} destroys ${e.item}. It will not come back.`,

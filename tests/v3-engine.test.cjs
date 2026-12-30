@@ -145,6 +145,55 @@ test('a suppressed system comes back on time, a longer hold wins, and holds neve
   assert.ok(seen > 40);
 });
 
+test('haste acts sooner, and only while the fighter has what it needs', () => {
+  const flash = cast['dc:The Flash (Barry Allen)'];
+  const seeds = many(300, s => s), on = seeds.map(s => resolve([[flash], [thor]], s)), off = seeds.map(s => resolve([[flash], [thor]], s, { without: ['haste'] }));
+  const first = r => r.log.find(e => e.type === 'release' && e.by === flash.id).at;
+  on.forEach((r, i) => assert.ok(first(r) < first(off[i]), 'sooner in every fight'));
+  assert.ok(wins(on) > wins(off) + 0.05);
+  const pace = list => list.reduce((n, r) => n + r.actors[0].swings / (r.actors[0].downAt ?? r.time), 0);
+  assert.ok(pace(on) / pace(off) < 1.35, 'sooner, not twice as often');
+  // Cut off from the Speed Force he has neither his speed attacks nor his haste.
+  const cut = { id: 'cut', name: 'cut', kind: 'suppress', affects: ['body'], needs: [], reach: 'ranged', domain: 'magic', tier: 3, windup: 50, recover: 400, cooldown: 60000, lasts: 60000 };
+  let seen = 0;
+  for (const r of many(60, s => resolve([[flash], [dummy('severer', { maxHp: 900, attack: 30, reflex: 99 }, [BLOW, cut])]], s, { open: { severer: 'cut' } }))) {
+    const gone = r.log.find(e => e.type === 'suppressed');
+    if (!gone) continue;
+    for (const e of r.log.filter(x => x.type === 'start' && x.by === flash.id && x.at > gone.at && x.at < gone.at + 60000)) {
+      seen++;
+      assert.equal(e.move, 'bare hands');
+      const kit = flash.moves.find(m => m.id === 'fists');
+      assert.equal(e.windup, Math.round(kit.windup * (TUNING.execBase - TUNING.execPerSkill * flash.stats.strikeSpeed)), 'no haste');
+    }
+  }
+  assert.ok(seen > 50);
+});
+
+test('trample carries a knockout into one living fighter behind, never past what was left over', () => {
+  const jugg = cast['mcu:Juggernaut'], back = x => ({ ...x, back: true }), sides = [[jugg, back(cast['harrypotter:Draco Malfoy'])], [harry, back(hawkeye)]];
+  const fights = many(500, s => resolve(sides, s));
+  let spills = 0;
+  for (const r of fights) for (const e of r.log.filter(x => x.type === 'trample')) {
+    spills++;
+    const blow = r.log[e.cause], down = r.log.find(x => x.type === 'down' && x.cause === blow.id);
+    assert.ok(down && down.id < e.id && e.at === blow.at, 'only a knockout carries on, at that same moment');
+    assert.equal(e.target, hawkeye.id);
+    assert.equal(blow.move, 'Unstoppable charge');
+    assert.ok(e.damage > 0 && e.damage < blow.damage);
+  }
+  assert.ok(spills > 80, String(spills));
+  assert.ok(wins(fights) > wins(many(500, s => resolve(sides, s, { without: ['trample'] }))) + 0.03);
+  for (const r of many(60, s => resolve([[jugg], [harry]], s))) assert.ok(!r.log.some(e => e.type === 'trample'), 'nobody behind, nothing to trample');
+  // One charge reaches one more fighter, however much is left over.
+  const giant = dummy('giant', { attack: 1000 }, [BLOW, { ...BLOW, id: 'run', name: 'run', reach: 'melee', power: 2, trample: true, cooldown: 5000 }]);
+  const row = ['x', 'y', 'z'].map((id, i) => ({ ...dummy(id), back: i > 0 }));
+  for (const r of many(60, s => resolve([[giant], row], s, { open: { giant: 'run' } }))) for (const d of r.log.filter(e => e.type === 'down')) assert.ok(r.log.filter(e => e.type === 'trample' && e.cause === d.cause).length <= 1);
+});
+
+test('the front rank is met before the rear', () => {
+  for (const r of many(80, s => resolve([[harry], [{ ...hawkeye, back: true }, hulk]], s))) assert.equal(r.log.find(e => e.type === 'start' && e.by === harry.id).target, hulk.id);
+});
+
 test('nobody is locked out for good, and a fight that goes nowhere is decided on health', () => {
   for (const r of many(200, s => resolve([[harry], [cast['harrypotter:Draco Malfoy']]], s))) assert.ok(r.time < TUNING.cap);
   const wall = dummy('wall', { maxHp: 1e6 }), rock = dummy('rock', { maxHp: 1e6, attack: 50 });
@@ -169,7 +218,7 @@ test('a company of troops runs on the same clock, and its blows weaken as it is 
 test('every report entry points at a recorded event, and every kit names a fallback and its sources', () => {
   for (const r of many(50, s => resolve([[harry], [hawkeye]], s))) {
     r.log.forEach((e, i) => { assert.equal(e.id, i); if (e.cause !== undefined) assert.ok(e.cause < i, e.type); });
-    for (const a of r.actors) assert.equal(a.dealt, r.log.filter(e => e.type === 'hit' && e.by === a.id).reduce((n, e) => n + e.damage, 0));
+    for (const a of r.actors) assert.equal(a.dealt, r.log.filter(e => ['hit', 'trample'].includes(e.type) && e.by === a.id).reduce((n, e) => n + e.damage, 0));
     assert.ok(r.story.every(x => x.text && !/undefined|NaN/.test(x.text)));
   }
   for (const [id, kit] of Object.entries(KITS)) {

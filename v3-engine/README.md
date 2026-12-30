@@ -45,18 +45,35 @@ A documented exception in the item's own entry (`brokenBy`) skips the ward: Hela
 
 The bow is out of play for about five seconds, the example the owner gave in #725.
 
+## Haste and trample
+
+| | Live game | Pilot |
+| --- | --- | --- |
+| **Haste** | 12 extra points in the roll for who goes first, every round. Never an extra action (the Flash's extra action comes from his speed class, rule 13) | First reaction and every wind-up take 60% of the usual time. Recovery is unchanged. Acting sooner also adds up to about a fifth more attacks. It can need something: without the Speed Force the Flash has no haste |
+| **Trample** | A landed trample signature that knocks out its target sends the leftover damage into one living rear fighter, who can be missed. The leftover pays for a second defence, and is capped at what was left | The same, except that the unspent share of the whole blow carries on, so only the rear fighter's own defence reduces it. The charger ends up beside that fighter |
+
+- `back: true` on a fighter puts it in the rear rank. The front rank is met first.
+- A fighter keeps a trampling charge for the finishing blow when someone is behind, unless the charge would be ready again before the target falls. Damage beyond the target's last health counts in a fighter's plans only when it can carry on.
+- `without: ['haste']` or `['trample']` switches a rule off, to measure it on the same seeds.
+
 ## Measured
 
 4,000 seeded duels per row, stats from main at 7e84751. The live engine's column is 400 duels.
 
 | Fight | First wins, live | First wins, pilot | Pilot without the disarm | Draws | Median length | Tries that work |
 | --- | --- | --- | --- | --- | --- | --- |
-| Harry Potter vs Hawkeye | 60.3% | 28.2% | 15.7% | 5.8% | 13.3 s | 63.2% |
-| Harry Potter vs Thor | 0.0% | 2.1% | 2.1% | 0.1% | 9.4 s | does not try |
-| Harry Potter vs Thor, told to open with it | 0.0% | 0.6% | 2.1% | 0.0% | 9.4 s | 0.0% |
-| Harry Potter vs Draco Malfoy | 76.8% | 84.7% | 80.3% | 3.1% | 16.4 s | 78.6% |
-| Harry Potter vs Hulk | 6.0% | 15.4% | 15.4% | 0.8% | 12.0 s | nothing to take |
-| Hela vs Thor | 63.5% | 64.9% | 52.1% | 0.3% | 14.1 s | 61.2% |
+| Harry Potter vs Hawkeye | 60.3% | 28.6% | 16.1% | 5.5% | 13.3 s | 63.2% |
+| Harry Potter vs Thor | 0.0% | 0.0% | 0.0% | 0.0% | 9.3 s | 0.0% |
+| Harry Potter vs Draco Malfoy | 76.8% | 84.3% | 80.7% | 2.5% | 17.1 s | 75.9% |
+| Harry Potter vs Hulk | 6.0% | 0.1% | 0.1% | 0.0% | 12.0 s | nothing to take |
+| Hela vs Thor | 63.5% | 65.2% | 52.1% | 0.0% | 14.1 s | 61.2% |
+
+| Rule | Fight (front fighter first) | First side wins with it | Without it | What it did |
+| --- | --- | --- | --- | --- |
+| Haste | The Flash vs Thor | 22.3% | 8.3% | attacks 21% more often |
+| Haste | The Flash vs Hawkeye | 91.1% | 79.8% | attacks 21% more often |
+| Trample | Juggernaut and Draco vs Harry and Hawkeye | 60.3% | 47.1% | 0.47 a fight, 53 damage each |
+| Trample | Juggernaut and Harry vs Draco and Hawkeye | 77.5% | 73.8% | 0.26 a fight, 55 damage each |
 
 - "Tries that work" counts spells that reached the target.
 - Harry wins less often against Hawkeye than in the live game. The live game gives Harry's Expelliarmus a damage bonus and Hawkeye no signature; the pilot's Expelliarmus does no damage, and Hawkeye has an explosive arrow. This was left as measured, not tuned to match.
@@ -64,8 +81,8 @@ The bow is out of play for about five seconds, the example the owner gave in #72
 
 ## Not in the pilot
 
-- Form on the day, combat ranks, chemistry, items, rage, healing, finishers, counters, commanders, formations and support. The live rules for these are not contradicted, only absent, so the win rates are not comparable one for one.
+- Form on the day, combat ranks, chemistry, items, rage, healing, finishers, counters, commanders, taunts, interceptions and support. The live rules for these are not contradicted, only absent, so the win rates are not comparable one for one.
 - Healing and shield timing, a Reinforcement's entry, and environmental dependencies.
 - Armies. An actor can stand for a company of troops (`troops`) and runs on the same clock, which a fixture test shows. Whether troops should threaten heroes is still open with the owner.
-- Any roster-wide data. Six characters have kits. All times, powers and cooldowns are first-pass tuning.
+- Any roster-wide data. Eight characters have kits. All times, powers and cooldowns are first-pass tuning.
 - Speed classes change movement and first reaction only. Rule 13's extra action and dodge are not carried over.

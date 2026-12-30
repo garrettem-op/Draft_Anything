@@ -28,6 +28,14 @@ for (const [a, b, off, ordered] of [[HP, HE, 'expelliarmus'], [HP, TH, 'expellia
   console.log(`| ${cast[a].name} vs ${cast[b].name}${ordered ? ', told to open with it' : ''} | ${pct(live(a, b))} | ${pct(x.win)} | ${pct(y.win)} | ${x.median.toFixed(1)}s / ${x.p90.toFixed(1)}s | ${x.tries.toFixed(2)} | ${pct(x.success)} | ${x.out.toFixed(1)}s | ${pct(x.back)} |`);
   if (x.capped || x.draw || x.zero) console.log(`  (draws ${pct(x.draw)}, over time ${x.capped}, a fighter never acted ${pct(x.zero)})`);
 }
+const FL = 'dc:The Flash (Barry Allen)', JU = 'mcu:Juggernaut', back = id => ({ ...cast[id], back: true });
+console.log('\n| Rule | Fight | First side wins with it | Without it | Draws with it | Uses a fight |\n|---|---|---|---|---|---|');
+for (const [rule, label, sides] of [['haste', 'The Flash vs Thor', [[cast[FL]], [cast[TH]]]], ['haste', 'The Flash vs Hawkeye', [[cast[FL]], [cast[HE]]]],
+  ['trample', 'Juggernaut and Draco vs Harry and Hawkeye', [[cast[JU], back(DM)], [cast[HP], back(HE)]]], ['trample', 'Juggernaut and Harry vs Draco and Hawkeye', [[cast[JU], back(HP)], [cast[DM], back(HE)]]]]) {
+  const set = without => Array.from({ length: n }, (_, i) => resolve(sides, 'pilot-' + i, { without })), on = set([]), off = set([rule]), w = l => pct(l.filter(r => r.winner === 0).length / n);
+  const swings = l => l.reduce((s, r) => s + r.actors[0].swings / (r.actors[0].downAt ?? r.time), 0), spills = on.flatMap(r => r.log.filter(e => e.type === 'trample'));
+  console.log(`| ${rule} | ${label} | ${w(on)} | ${w(off)} | ${pct(on.filter(r => r.winner === null).length / n)} | ${rule === 'haste' ? 'attacks ' + pct(swings(on) / swings(off) - 1) + ' more often' : (spills.length / n).toFixed(2) + ', averaging ' + Math.round(spills.reduce((s, e) => s + e.damage, 0) / spills.length) + ' damage'} |`);
+}
 const t0 = process.hrtime.bigint();
 for (let i = 0; i < 2000; i++) resolve([[cast[HP]], [cast[HE]]], 'time-' + i);
 console.log(`\nOne duel takes ${(Number(process.hrtime.bigint() - t0) / 2000 / 1e6).toFixed(3)} ms.`);
