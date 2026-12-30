@@ -6,7 +6,7 @@ Owner-approved: separate proficiency, weapon power and protection. Eight univers
 
 ## Where the code stands (checked 2026-12-11)
 
-The earlier wording of this file said "numeric weapon/protection conversion remains unresolved; do not ship until implemented and tested" and "existing beta release gates in #733 remain mandatory". Both sentences were out of date: armies have been live in every Battle Royale on `main` since the owner's 2026-12-11 decisions. This section replaces them with what the code and tests actually do.
+The earlier wording of this file said "numeric weapon/protection conversion remains unresolved; do not ship until implemented and tested" and "existing beta release gates in #733 remain mandatory". Both sentences were out of date: armies have been live in Battle Royale on `main` since the owner's 2026-12-11 decisions. This section replaces them with what the code and tests actually do.
 
 **Implemented and tested**
 
@@ -32,13 +32,13 @@ The earlier wording of this file said "numeric weapon/protection conversion rema
 
 | Gate in #733 | State |
 |---|---|
-| Standalone opt-in beta, standard game unchanged | Superseded by the owner: armies are part of every Battle Royale |
+| Standalone opt-in beta, standard game unchanged | Superseded by the owner: armies are part of Battle Royale unless a player switches them off at setup (owner, 2026-12-30) |
 | Five initial forces | Superseded: 23 forces |
 | Immediate transfer of surviving units to the next living hero | Kept; the Reinforcement now takes the first fallen hero's place (owner, 2026-12-11) |
 | Commander style and chemistry hidden until after the battle | Superseded by the V3 request: the picker now says how each army stands with the Commander before the pick |
 | No innate hero stat boost from the army | Kept; troops can now hurt enemy heroes (owner, 2026-12-30) |
 | Seeded simulations, conservation, one-shot, last-stand, CPU parity, termination, no NaN or negative health | Kept and tested |
 | Terrain matchup matrix | Now `tools/army-matchup-audit.cjs` and `docs/V3_ARMY_MATCHUP_AUDIT.md` |
-| Feature-off equivalence | No longer applies: there is no off switch. Fights without an army id still resolve as before |
+| Feature-off equivalence | The Armies switch (`armySwitch` in `index.html`, `campaignSetArmies`, the Head-to-Head room rule `armies: false`) is on by default. Off: neither side gets an army id, fights resolve as they did before armies, and the Commander and Reinforcement stay on the bench. Tested in `tests/armies-toggle.test.cjs` |
 | Mobile Safari/PWA Playwright | Runs in CI only (`tests/army-beta-browser.cjs` needs WebKit) |
 | Independent review, no paid spend, no V1 or security changes | Kept |
