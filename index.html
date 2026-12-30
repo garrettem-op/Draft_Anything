@@ -1439,6 +1439,7 @@ html.lobby-page .camp-hero input.camp-team-input:focus { outline: none; border-b
 .camp-rule-head b { font-size: 16px; }
 .camp-rule .note { margin-top: 8px; }
 .camp-rule .seg button { min-height: 40px; padding: 8px 14px; font-size: 14px; }
+.camp-block > .army-rule { margin-top: 14px; }
 .tier-config .god-cap { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); }
 .camp-locked { margin-top: 12px !important; color: var(--accent-strong) !important; }
 .camp-how p { margin: 10px 0 0; color: var(--muted); }
@@ -1573,7 +1574,7 @@ html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; heig
 <script src="army-beta/battle.js?v=20261230-armies1"></script>
 <script src="army-beta/catalog.js?v=20261230-armies1"></script>
 <script src="data/item-users.js?v=20261215-powerless"></script>
-<script src="data/items.js?v=20261230-armies1"></script>
+<script src="data/items.js?v=20261230-toggle1"></script>
 <script src="battle-viewer/item-art.js?v=20261211-v3e"></script>
 <script src="data/speed-classes.js?v=20261217-speed"></script>
 <script src="data/story-roles.js?v=20261227-roles2"></script>
@@ -1598,7 +1599,7 @@ html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; heig
 <script src="data/campaign-audits/earth.js?v=20261228-jiren1"></script>
 <script src="data/campaign-audits/animal.js?v=20261228-jiren1"></script>
 <script src="data/campaign-highlights.js?v=20261227"></script>
-<script src="data/campaign.js?v=20261229-names1"></script>
+<script src="data/campaign.js?v=20261230-toggle1"></script>
 <!-- Stand-in figures, the battle viewer and the hero-select lobby. Presentation only. -->
 <script src="battle-viewer/looks.js?v=20261230-chest1"></script>
 <script src="battle-viewer/avatars.js?v=20261230-chest1"></script>
@@ -4633,6 +4634,7 @@ const S = {
   gen: null,            // pool generation progress
   tiers: DA_TIER_FILTER.load(localStorage), // power tier filter (setup option, every drafting mode)
   godCap: DA_TIER_FILTER.loadCap(localStorage), // God-tier limit: at most 2 per lineup (on by default)
+  armies: lsGet('da.armies.v1', true) !== false, // Battle Royale armies (on by default); Campaign and Head-to-Head rooms keep their own copy
 };
 function saveChamp() {
   if (S.mode === 'h2h' || S.mode === 'grid' || S.mode === 'gauntlet') return;
@@ -4701,6 +4703,15 @@ function tierFilterPanel(poolId, scope, sportKey) {
     capWho: scope === 'camp' ? 'you and the CPU' : scope === 'h' ? 'both players in this contest' : 'you and every rival team',
     disabled: scope === 'camp' && !campaignSettingsOpen(), note: scope === 'camp' ? 'Choose which kinds of characters can appear in this campaign, for you and the CPU.'
       : scope === 'h' ? 'Choose which kinds of characters can appear in this contest. Your opponent drafts under the same rule.' : undefined });
+}
+// Armies on or off, for both sides (owner request 2026-12-30). Battle Royale only. Off: nobody picks an army and the
+// drafted fighters settle it 5-on-5, so the Commander and the Reinforcement stay on the bench. scope: 'c', 'h' or 'camp'.
+function armySwitch(scope, sportKey) {
+  if (sportKey !== 'brawl') return '';
+  const camp = scope === 'camp', on = camp ? S.campaign.armies !== false : S.armies !== false, dis = camp && !campaignSettingsOpen() ? ' disabled' : '';
+  const rule = `<div class="camp-rule army-rule"><div class="camp-rule-head"><b>Armies</b><div class="seg">${[false, true].map(v => `<button type="button" data-act="armies-toggle" data-scope="${scope}" data-v="${v ? 1 : 0}" aria-pressed="${on === v}"${dis}>${v ? 'On' : 'Off'}</button>`).join('')}</div></div>
+    <p class="note">On: each side leads an army into Battle Royale. Off: no armies for ${camp ? 'you or the CPU' : scope === 'h' ? 'either player' : 'you or any rival'}, just the five fighters on each side. The Commander and Reinforcement still help their team's rating, but never step in to fight.</p></div>`;
+  return camp ? rule : `<div class="panel mashup-config army-config" role="group" aria-label="Armies">${rule}</div>`;
 }
 function poolFaces(id) {
   const all = getCands(id), n = all.length, k = Math.min(6, n);
@@ -4888,22 +4899,24 @@ function itemChoices(action,itemId,roster,o={}){
   // An item with target 'enemy' (the Poison Mushroom) is used on a hero of the other team.
   const foe=item.target==='enemy',pickFrom=foe?o.theirs||{}:roster;
   const slot=SPORTS[sportKey].pos.find(p=>p.id===itemPickSlot&&pickFrom[p.id])||null,hero=slot?pickFrom[slot.id]:null;
+  // Without armies the Commander and the Reinforcement never enter the fight, so an item would do nothing on them.
+  const noArmies=o.armies===false,benched=noArmies&&!!slot&&!!(slot.coach||slot.bench);
   // What the item does depends on the position it goes to; best users are kinds of hero, never a list (data/item-users.js).
-  const info=DA_ITEMS.describe(item),job=hero?DA_ITEMS.jobFor(item,slot,hero):null,U=window.DA_ITEM_USERS;
+  const info=DA_ITEMS.describe(item),job=hero&&!benched?DA_ITEMS.jobFor(item,slot,hero):null,U=window.DA_ITEM_USERS;
   const roleName={tank:foe?'On an enemy Tank':'On a Tank',damage:foe?'On an enemy Damage dealer':'On a Damage dealer',commander:foe?'On the enemy Commander':'On the Commander'};
   const fitLine=!job||!job.bucket||!U?'':job.fit==='best'?esc(daShownName(hero))+' is '+esc(U.BUCKETS[job.bucket].one)+': '+(foe?'it works better on them.':'they get more out of it than most.')
     :esc(daShownName(hero))+' is '+esc(U.BUCKETS[job.bucket].one)+': '+(foe?'it does less to them.':'it adds little for them.');
-  const jobs=info?'<div class="item-jobs">'+['tank','damage','commander'].map(r=>'<p class="'+(job&&job.role===r?'on':'')+'"><b>'+roleName[r]+':</b> '+esc(info[r])+'</p>').join('')+'</div>'+
+  const jobs=info?'<div class="item-jobs">'+['tank','damage',...(noArmies?[]:['commander'])].map(r=>'<p class="'+(job&&job.role===r?'on':'')+'"><b>'+roleName[r]+':</b> '+esc(info[r])+'</p>').join('')+'</div>'+
     (info.best.length?'<p><b>'+(foe?'Works best on':'Best in the hands of')+':</b> '+esc(info.best.join(', '))+(info.half?' (others get half)':'')+'.</p>':'')+
     (info.less.length?'<p><b>'+(foe?'Does less to':'Adds little for')+':</b> '+esc(info.less.join(', '))+'.</p>':''):'';
   const main='<div class="item-roll" style="display:contents"><div class="v3-head"><h2 class="h">Your item for this fight</h2><small>One roll per fight. No rerolls.</small></div>'+
     '<div class="v3-preview">'+itemEmblem(item)+(hero?heroFigure(hero,{cls:'hero-stage',full:true,px:240}):'')+
       '<span class="who"><small>'+esc(item.universe)+' · '+esc(item.kind)+(info?' · '+esc(info.durationText):'')+'</small><b>'+esc(item.name)+'</b><p class="item-job">'+esc(job?job.text:info?'Its job depends on the position you give it to.':item.effectText)+'</p>'+
       (fitLine?'<p class="item-fit '+job.fit+'">'+fitLine+'</p>':'')+
-      '<small>'+(hero?(foe?'Used on ':'Goes to ')+esc(daShownName(hero))+' · '+esc(slot.nm)+(slot.bench?' (does the Damage dealer job)':''):foe?'Tap one of the other team\'s heroes to use it on them.':'Tap one of your heroes to give it to them.')+'</small></span>'+
-      '<span class="v3-actions"><button type="button" class="btn primary hero-lock" data-act="'+action+'" data-hero="'+esc(hero?hero.id:'')+'" '+(hero?'':'disabled')+'>Lock in</button>'+
+      '<small>'+(benched?esc(daShownName(hero))+' stays on the bench in a fight without armies. Pick one of the five fighters.':hero?(foe?'Used on ':'Goes to ')+esc(daShownName(hero))+' · '+esc(slot.nm)+(slot.bench?' (does the Damage dealer job)':''):foe?'Tap one of the other team\'s heroes to use it on them.':'Tap one of your heroes to give it to them.')+'</small></span>'+
+      '<span class="v3-actions"><button type="button" class="btn primary hero-lock" data-act="'+action+'" data-hero="'+esc(hero?hero.id:'')+'" '+(hero&&!benched?'':'disabled')+'>Lock in</button>'+
       '<button type="button" class="btn item-decline" data-act="'+action+'" data-hero="">Decline the item</button></span></div>'+
-    '<div class="v3-body">'+(hero?'':'<p class="v3-hint">'+(foe?'This one is for the other team: pick any of their heroes.':'Any hero on your team can use it.')+'</p>')+
+    '<div class="v3-body">'+(hero?'':'<p class="v3-hint">'+(foe?'This one is for the other team: pick any of their '+(noArmies?'five fighters.':'heroes.'):noArmies?'Any of your five fighters can use it.':'Any hero on your team can use it.')+'</p>')+
       jobs+'<p class="item-best"><b>Most effective against:</b> '+esc(info?info.against:item.best)+'.</p>'+(job&&job.base?'<p><b>Limits.</b> '+esc(item.limits)+'</p>':'')+'<p><b>With a hero\'s own gear.</b> '+esc(item.intrinsic)+'</p>'+
       '<p><b>In its own story:</b> '+esc(item.users.slice(0,5).join(', '))+'. What it does here is a game rule, not a claim about canon.</p>'+
       '<p>This item stays the same if you leave and come back.</p>'+(o.extra||'')+
@@ -4930,6 +4943,7 @@ function itemReportHTML(combat,names){
   return '<section class="panel item-report" style="padding:12px"><h3 class="h">Items</h3>'+items.map(r=>'<p>'+line(r)+'</p>').join('')+'<p class="note">Item effects are game rules, not claims about canon.</p></section>';
 }
 function assignSeasonArmies(teams,id,rng){
+  if(!id)return; // armies are switched off: nobody brings one
   teams[0].score.armyId=id;
   for(const t of teams.slice(1))t.score.armyId=armyCpu(t.score,armyField(rng));
 }
@@ -4959,7 +4973,7 @@ function renderModal() {
     <div class="attr-grid">${ATTRS.map(a => `<div><b>${a.n}</b><span class="muted">${a.d}</span></div>`).join('')}</div>
     <p>Each position leans on a few of those traits (the chips under a position name show which). A pick's fit is mostly how well their profile matches the role, with extra weight on their weakest key trait, so a one-trick pick gets exposed. <b>Draft picks remain unranked.</b> You can inspect the optional Character Guide for research and explicitly reveal the numeric attributes if you want spoilers.</p>
     <p><b>Chemistry:</b> people with a real connection play better together: same championship team, same college, same faction or franchise, or the same archetype. Two linked picks help a little, three help more, and it never outweighs talent. Coaches add a second layer: a coach's system favors certain traits, so a Seven-Seconds-or-Less coach lifts a fast roster. Links that fire are revealed after the game. In Battle Royale, chemistry also works inside the fight: fighters who share a bond hit harder and take less damage, up to ${Math.round(DA_FIGHT_CHEMISTRY.SETTINGS.tight*100)}% for a tight group like Mortal Kombat and ${Math.round(DA_FIGHT_CHEMISTRY.SETTINGS.broad*100)}% for a broad one like Villains, True Fighters or Heroes. The bonus is biggest when all five share the bond, and each fighter uses only its best one.</p>
-    <p><b>Battle Royale:</b> a straight-up 5-on-5 fight. Two Tanks hold the front. For each Tank, size, strength and stamina form one physical-resilience rating; if all three are above 90, their average earns a 3% bonus (up to 99). If the lowest is at least 10 points below the average of the other two, use the average of those two with a 3% deduction. Otherwise use the average of all three. Physical resilience counts 95%, reflexes count 5%, and leadership does not affect Tank fit. The Commander handles team leadership. Three Damage dealers do the hurting, and they can be anything: each is judged by whichever style suits them best, Power (strength and stamina), Speed (speed, agility, reflexes) or Precision (accuracy, reflexes, smarts). The Commander calls it and the Reinforcement lifts the whole crew. Results are knockouts from simulated attacks: offense, accuracy, durability, protection and mitigated damage determine which fighters fall. Adjusted team ratings influence exchanges but do not determine KOs directly. <b>Variety pays:</b> every fighter brings one or more styles (Ranged, Flyer, Technician, Close quarters, Explosives, Powers &amp; magic), and a crew covering three, four or five different styles gets a growing bonus, about as big as strong chemistry. It's revealed after the fight. <b>Healing:</b> from the second round, healers give every wounded teammate 3% of full health back each round, and characters known for regenerating recover 3% of their own.</p>
+    <p><b>Battle Royale:</b> a straight-up 5-on-5 fight. Two Tanks hold the front. For each Tank, size, strength and stamina form one physical-resilience rating; if all three are above 90, their average earns a 3% bonus (up to 99). If the lowest is at least 10 points below the average of the other two, use the average of those two with a 3% deduction. Otherwise use the average of all three. Physical resilience counts 95%, reflexes count 5%, and leadership does not affect Tank fit. The Commander handles team leadership. Three Damage dealers do the hurting, and they can be anything: each is judged by whichever style suits them best, Power (strength and stamina), Speed (speed, agility, reflexes) or Precision (accuracy, reflexes, smarts). The Commander calls it and the Reinforcement lifts the whole crew. Each side also brings an army, unless Armies is switched off at setup. Results are knockouts from simulated attacks: offense, accuracy, durability, protection and mitigated damage determine which fighters fall. Adjusted team ratings influence exchanges but do not determine KOs directly. <b>Variety pays:</b> every fighter brings one or more styles (Ranged, Flyer, Technician, Close quarters, Explosives, Powers &amp; magic), and a crew covering three, four or five different styles gets a growing bonus, about as big as strong chemistry. It's revealed after the fight. <b>Healing:</b> from the second round, healers give every wounded teammate 3% of full health back each round, and characters known for regenerating recover 3% of their own.</p>
     <p><b>Baseball:</b> every spot but the pitcher also bats, and hitting is scored apart from fielding. A position's traits are its glove; the batting order is a second layer built from all nine hitters (contact from Reflexes and Accuracy, power from Strength), with the best bats hitting first and coming up most. Hulk can be a liability at shortstop and still hit bombs. Offense counts about as much as pitching and defense.</p>
     <p>Team strength is the importance-weighted average of every player's fit (a QB or a setter counts more than a guard or a slot receiver), scaled by the coach's Game IQ, Leadership and Clutch, plus chemistry.</p>
     <p><b>Basketball knows the NBA:</b> NBA players playing basketball blend their real prime production (their three best seasons on Basketball-Reference) into how well they fit, and NBA coaches get a bump coaching basketball. In a Championship season everyone gets a stat line: NBA players start from their real prime numbers, and everyone else is projected from the NBA players who play most like them.</p>
@@ -5085,7 +5099,7 @@ function poolPicker(cur, act, sportKey) {
       <div class="note mashup-status">${draftCands(cur).length} characters available${!selected.length ? ' · Select at least one pool to continue' : ''}</div>
     </div>`;
   })() : '';
-  return `<div class="pools">${cards}<button class="pool gen" data-act="gen-open" aria-pressed="false"><b>＋ Any topic you like</b><span>Type a topic (Harry Potter, dog breeds, your favorite show) and Claude builds a rated pool.</span></button></div>${mashupSelector}${tierFilterPanel(cur, act === 'h-pool' ? 'h' : 'c', sportKey)}${renderGen()}`;
+  return `<div class="pools">${cards}<button class="pool gen" data-act="gen-open" aria-pressed="false"><b>＋ Any topic you like</b><span>Type a topic (Harry Potter, dog breeds, your favorite show) and Claude builds a rated pool.</span></button></div>${mashupSelector}${tierFilterPanel(cur, act === 'h-pool' ? 'h' : 'c', sportKey)}${armySwitch(act === 'h-pool' ? 'h' : 'c', sportKey)}${renderGen()}`;
 }
 function champLimits() {
   const c = S.champ, n = draftCands(c.poolId).length;
@@ -5510,7 +5524,7 @@ function renderChampDraft() {
 
 // ----- Championship: simulate + results -----
 function runChampionship(armyId) {
-  if(S.champ.sport==='brawl'&&!armyId){if(!rosterFull(S.champ.sport,S.champ.roster))return;armySelection={kind:'season'};return;}
+  if(S.champ.sport==='brawl'&&!armyId&&S.armies!==false){if(!rosterFull(S.champ.sport,S.champ.roster))return;armySelection={kind:'season'};return;}
   if (!handMode()) return runPerfectSeason(armyId);
   const c = S.champ, sp = SPORTS[c.sport];
   const seed = Date.now() + ':' + Math.random();
@@ -5938,7 +5952,7 @@ function mySide(d) { const u = S.cap.uid; return !d || !u ? null : d.host === u 
 function contestName(d, side) { return (d.names && d.names[side]) || suggestedTeamName(d.poolId, side === 'host' ? 0 : 1, side === 'host' ? 'Home team' : 'Away team'); }
 function timerLabel(t) { return !t ? 'No clock' : t < 60 ? t + 's per pick' : (t / 60) + ' min per pick'; }
 function rulesSummary(r) {
-  return [timerLabel(r.timer), r.order === 'snake' ? 'Snake order' : 'Alternating order', r.style === 'hand' ? 'Dealt Hand · 3 cards' : r.style === 'position' ? 'Position by position' : 'Any open spot', r.upsets === 'off' ? 'No upsets' : r.upsets === 'low' ? 'Occasional upsets' : 'Chaos upsets'].join(' · ');
+  return [timerLabel(r.timer), r.order === 'snake' ? 'Snake order' : 'Alternating order', r.style === 'hand' ? 'Dealt Hand · 3 cards' : r.style === 'position' ? 'Position by position' : 'Any open spot', r.upsets === 'off' ? 'No upsets' : r.upsets === 'low' ? 'Occasional upsets' : 'Chaos upsets', ...(r.armies === false ? ['No armies'] : [])].join(' · ');
 }
 
 // ----- db wiring -----
@@ -5991,12 +6005,12 @@ function dbErr(e) {
   return 'Couldn’t reach the shared game storage. Try again.';
 }
 
-async function createContest() {
+async function createContest(armies = S.armies !== false) {
   const f = S.h2h.form, db = S.cap.db;
   if (!db || !S.cap.uid) return;
   S.h2h.busy = true; S.h2h.err = ''; render();
   const now = Date.now();
-  const doc = { code: makeCode(), sport: f.sport, poolId: f.poolId, poolName: getPool(f.poolId).name, rules: { timer: f.timer, order: f.order, first: f.first, style: f.style, upsets: f.upsets, ...(DA_TIER_FILTER.isAll(S.tiers) ? {} : { tiers: DA_TIER_FILTER.normalize(S.tiers) }), ...(S.godCap !== false && DA_TIER_FILTER.normalize(S.tiers).includes('god') ? { godCap: DA_TIER_FILTER.GOD_CAP } : {}), ...(typeof DA_RESEARCH_MOVES !== 'undefined' ? { researchPowers: DA_RESEARCH_MOVES.enabled() } : {}) },
+  const doc = { code: makeCode(), sport: f.sport, poolId: f.poolId, poolName: getPool(f.poolId).name, rules: { timer: f.timer, order: f.order, first: f.first, style: f.style, upsets: f.upsets, ...(f.sport === 'brawl' && !armies ? { armies: false } : {}), ...(DA_TIER_FILTER.isAll(S.tiers) ? {} : { tiers: DA_TIER_FILTER.normalize(S.tiers) }), ...(S.godCap !== false && DA_TIER_FILTER.normalize(S.tiers).includes('god') ? { godCap: DA_TIER_FILTER.GOD_CAP } : {}), ...(typeof DA_RESEARCH_MOVES !== 'undefined' ? { researchPowers: DA_RESEARCH_MOVES.enabled() } : {}) },
     status: 'waiting', host: S.cap.uid, guest: null, names: { host: ((f.teamName || '').trim() || suggestedTeamName(f.poolId, 0, 'Home team')).slice(0, 32), guest: '' }, firstSide: null, picks: [], surges: {}, powerReady: {}, deadline: 0, createdAt: now, updatedAt: now };
   try { const ref = await db.collection('contests').add(doc); S.h2h.busy = false; openRoom(ref.id); }
   catch (e) { S.h2h.busy = false; S.h2h.err = dbErr(e); render(); }
@@ -6109,7 +6123,10 @@ async function lockH2HAbilities(){
       const d=(await ref.get()).data();
       if(!d||d.status!=='powers'||d.powerReady?.[side])throw {code:'stale'};
       const ready={...(d.powerReady||{}),[side]:true};
-      await ref.update({powerReady:ready,status:ready.host&&ready.guest?(d.sport==='brawl'?'armies':'complete'):'powers',updatedAt:Date.now()});
+      const locked=ready.host&&ready.guest;
+      // A room with armies switched off (old rooms have no such rule) goes straight on to the items.
+      const next=!locked?{status:'powers'}:d.sport!=='brawl'?{status:'complete'}:d.rules?.armies===false?h2hItemStage(d):{status:'armies'};
+      await ref.update({powerReady:ready,...next,updatedAt:Date.now()});
     });
   }catch(e){if(e.code!=='stale')toast(dbErr(e));}
 }
@@ -6124,12 +6141,15 @@ async function pickH2HArmy(id){
     if(turn!==side||picks[side]||Object.values(picks).includes(id))return;
     const armies={...picks,[side]:id};
     if(!(armies.host&&armies.guest))return ref.update({armies,status:'armies',updatedAt:Date.now()});
-    // Both armies are in: roll each side's item once and store it with the contest. A side with nothing
-    // left to roll has nothing to decide.
-    const itemRolls=h2hItemRolls(d),items={};
-    for(const s of ['host','guest'])if(itemRolls[s]==null)items[s]={id:null,hero:null};
-    await ref.update({armies,itemRolls,itemsVersion:DA_ITEMS.VERSION,items,status:items.host&&items.guest?'complete':'items',updatedAt:Date.now()});
+    await ref.update({armies,...h2hItemStage(d),updatedAt:Date.now()});
   });}catch(e){toast(dbErr(e));}
+}
+// Everything before the items is settled: roll each side's item once and store it with the contest. A side
+// with nothing left to roll has nothing to decide.
+function h2hItemStage(d){
+  const itemRolls=h2hItemRolls(d),items={};
+  for(const s of ['host','guest'])if(itemRolls[s]==null)items[s]={id:null,hero:null};
+  return {itemRolls,itemsVersion:DA_ITEMS.VERSION,items,status:items.host&&items.guest?'complete':'items'};
 }
 // The contest id names the fight, and the drafted forms are locked by now, so both players and any
 // later replay compute the same two rolls. They are also stored with the contest when first revealed.
@@ -6187,7 +6207,7 @@ function renderLobby() {
   const mine = live.filter(c => c.host === uid || c.guest === uid);
   const open = live.filter(c => c.status === 'waiting' && c.host !== uid && Date.now() - (c.createdAt || 0) < 7 * 864e5);
   const enough = draftCands(f.poolId).length >= SPORTS[f.sport].pos.length * 2;
-  const row = (c, btn) => `<div class="contest"><div><b>${esc(contestName(c, 'host'))}${c.guest ? ' vs ' + esc(contestName(c, 'guest')) : ''}</b><br><small>${esc(SPORTS[c.sport]?.name || '')} · ${esc(c.poolName || '')}${c.rules?.tiers ? ' · ' + esc(DA_TIER_FILTER.summary(c.rules.tiers)) : ''}${c.rules?.godCap ? ' · Max ' + DA_TIER_FILTER.GOD_CAP + ' God tier' : ''} · <span class="code">${esc(c.code)}</span> · ${c.status === 'waiting' ? 'waiting for opponent' : c.status === 'drafting' ? 'drafting, pick ' + ((c.picks || []).length + 1) : c.status === 'powers' ? 'abilities lock-in' : 'final'}</small></div>${btn}</div>`;
+  const row = (c, btn) => `<div class="contest"><div><b>${esc(contestName(c, 'host'))}${c.guest ? ' vs ' + esc(contestName(c, 'guest')) : ''}</b><br><small>${esc(SPORTS[c.sport]?.name || '')} · ${esc(c.poolName || '')}${c.rules?.tiers ? ' · ' + esc(DA_TIER_FILTER.summary(c.rules.tiers)) : ''}${c.rules?.godCap ? ' · Max ' + DA_TIER_FILTER.GOD_CAP + ' God tier' : ''}${c.rules?.armies === false ? ' · No armies' : ''} · <span class="code">${esc(c.code)}</span> · ${c.status === 'waiting' ? 'waiting for opponent' : c.status === 'drafting' ? 'drafting, pick ' + ((c.picks || []).length + 1) : c.status === 'powers' ? 'abilities lock-in' : 'final'}</small></div>${btn}</div>`;
   return `<section class="lobby">
     <div class="stack">
       <div class="step-head"><span class="n">1</span><h2 class="h">Create a contest</h2></div>
@@ -6240,7 +6260,7 @@ function renderRoom() {
   if(d.status==='items'){
     const rolls=h2hRolls(d),other=me==='host'?'guest':'host';
     const theirs=me&&rolls[other]?'<p>'+esc(contestName(d,other))+' rolled <b>'+esc(DA_ITEMS.get(rolls[other])?.name||'an item')+'</b>'+(d.items?.[other]?' and has decided.':' and is deciding.')+'</p>':'';
-    const frame=me?{name:contestName(d,me),theirs:h2hRoster(d,other),theirName:contestName(d,other),extra:theirs}:{name:contestName(d,'host'),theirs:h2hRoster(d,'guest'),theirName:contestName(d,'guest')};
+    const frame=me?{name:contestName(d,me),theirs:h2hRoster(d,other),theirName:contestName(d,other),extra:theirs,armies:d.rules.armies!==false}:{name:contestName(d,'host'),theirs:h2hRoster(d,'guest'),theirName:contestName(d,'guest')};
     return head('')+(me&&!d.items?.[me]?itemChoices('h-item-pick',rolls[me],h2hRoster(d,me),frame):v3Lobby('<div class="v3-head"><h2 class="h">Items</h2></div><div class="v3-wait">Waiting for both players to decide on their items.</div>'+(theirs?'<div class="v3-body" style="flex:none">'+theirs+'</div>':''),{...frame,roster:h2hRoster(d,me||'host')},{readOnly:true}));
   }
   // drafting
@@ -6302,8 +6322,8 @@ function renderH2HResult(d) {
   // their own device says. The Commander's rating reads reviewed leadership domains, which follow that switch.
   const hostRules = fn => typeof DA_RESEARCH_MOVES !== 'undefined' ? DA_RESEARCH_MOVES.withEnabled(d.rules.researchPowers !== false, fn) : fn();
   const A = hostRules(() => teamScore(d.sport, h2hRoster(d, 'host'))), B = hostRules(() => teamScore(d.sport, h2hRoster(d, 'guest')));
-  if(d.sport==='brawl'&&d.armies?.host&&d.armies?.guest){
-    A.armyId=d.armies.host;B.armyId=d.armies.guest;A.armyField=armyField(rngFrom(d.id+':army-field'));
+  if(d.sport==='brawl'){
+    if(d.armies?.host&&d.armies?.guest){A.armyId=d.armies.host;B.armyId=d.armies.guest;A.armyField=armyField(rngFrom(d.id+':army-field'));}
     // The stored equip or decline decisions replay with the fight.
     // Only the hero comes from the stored decision; the item is always the one that was rolled.
     if(d.items){
@@ -6341,7 +6361,7 @@ async function rematch() {
   Object.assign(f, { sport: d.sport, poolId: d.poolId, timer: d.rules.timer, order: d.rules.order, first: d.rules.first, style: d.rules.style, upsets: d.rules.upsets, teamName: contestName(d, mySide(d)) });
   lsSet('da.h2hform', f);
   if (unsubRoom) { unsubRoom(); unsubRoom = null; }
-  await createContest();
+  await createContest(d.sport === 'brawl' ? d.rules.armies !== false : undefined);
 }
 
 // ===== Web version storage: a small Supabase-backed stand-in for Claude's shared db =====
@@ -6662,7 +6682,7 @@ function render() {
   const app = $('#app');
   const ae = document.activeElement; lastFocus = ae && ae.id ? { id: ae.id, s: ae.selectionStart, e: ae.selectionEnd } : null;
   let main;
-  if (itemSelection) main = itemChoices('item-select',itemSelection.roll,campaignVariantRoster(S.campaign),{name:S.campaign.teamName,back:'item-cancel',theirs:itemSelection.rival||null,theirName:itemSelection.rivalName});
+  if (itemSelection) main = itemChoices('item-select',itemSelection.roll,campaignVariantRoster(S.campaign),{name:S.campaign.teamName,back:'item-cancel',theirs:itemSelection.rival||null,theirName:itemSelection.rivalName,armies:S.campaign.armies!==false});
   else if (armySelection) main = armyChoices('army-select',armySelection.field,armySelection.excluded||[],armySelection.kind==='season'?'Draft your season army':'Draft your army',armyCommanderOf(armySelection.kind==='season'?S.champ.roster:campaignVariantRoster(S.campaign)),armySelection.kind==='season'?{roster:S.champ.roster,sport:S.champ.sport,name:S.champ.teamName,back:'army-cancel'}:{roster:campaignVariantRoster(S.campaign),name:S.campaign.teamName,back:'army-cancel'});
   else if (S.mode === 'gauntlet') main = Gauntlet.render(S.gauntlet || (S.gauntlet = Gauntlet.newState()));
   else if (S.mode === 'grid') main = DailyGrid.render(S.daily);
@@ -6956,8 +6976,8 @@ document.addEventListener('click', e => {
     case 'c-kind': c.campaignMode = t.dataset.v === 'campaign'; c.stage = 'setup'; break;
     case 'camp-sport':
       if (campaignSportValid(t.dataset.sport) && S.campaign.sport !== t.dataset.sport) {
-        const name = S.campaign.teamName,singleUse=S.campaign.singleUse,rotatingBoard=S.campaign.rotatingBoard;
-        S.campaign = { ...campaignDefault(), sport: t.dataset.sport, teamName: name,singleUse,rotatingBoard };
+        const name = S.campaign.teamName,singleUse=S.campaign.singleUse,rotatingBoard=S.campaign.rotatingBoard,armies=S.campaign.armies!==false;
+        S.campaign = { ...campaignDefault(), sport: t.dataset.sport, teamName: name,singleUse,rotatingBoard,armies };
       }
       break;
     case 'camp-board': { const v=S.campaign,on=t.dataset.v==='1';
@@ -7088,6 +7108,12 @@ document.addEventListener('click', e => {
       S.tiers=F.normalize(next); F.save(localStorage,S.tiers);
       if (scope==='c' && c.stage==='setup') resetDraft();
       if (scope==='tap' && typeof TapOne!=='undefined') { S.tapone=S.tapone||TapOne.newState(); TapOne.again(S.tapone); }
+      break;
+    }
+    case 'armies-toggle': {
+      const on=t.dataset.v==='1';
+      if (t.dataset.scope==='camp') { if (campaignSetArmies(S.campaign,on)) saveCampaign(); }
+      else { S.armies=on; lsSet('da.armies.v1',on); }
       break;
     }
     case 'godcap-toggle': {
