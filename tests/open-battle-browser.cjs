@@ -50,6 +50,13 @@ async function run(browser,label,context){
  assert.doesNotMatch(text,/Strength|Agility|Leadership|rating/i);
  await field.evaluate(()=>{beta.R.setAnimationLoop(null);beta.skip(34);beta.settle(40);beta.frame(1/30);});
  if(SHOTS)await page.screenshot({path:`${SHOTS}/${label}-battle.jpg`,type:'jpeg',quality:85});
+ // Every support piece can be built and drawn, whichever armies this battle has.
+ const built=await field.evaluate(async()=>{const {PIECES}=await import('./support.js'),S=beta.S,mine=S.support,C=beta.C;
+  S.support=Object.entries(PIECES).map(([name,p],i)=>({p,name,i,team:i%2,x:C.x+i-7,z:C.z,px:C.x+i-7,pz:C.z,y:0,py:0,face:i,v:2,D:i,alt:p.alt||0,yaw:.2,act:-.1,aim:null,dug:.5,show:1,climb:0,roll:0,cd:1}));
+  beta.pieces.cast(S,['#3fa2ff','#ff4b4b']);beta.pieces.draw(S,1,1/30,null);
+  const bad=[];for(const f of beta.pieces.list)f.root.traverse(o=>{if(![...o.position,...o.quaternion].every(Number.isFinite))bad.push(f.u.name);});
+  const n=beta.pieces.list.length;S.support=mine;beta.pieces.cast(S,['#3fa2ff','#ff4b4b']);beta.frame(1/30);return {n,bad,all:Object.keys(PIECES).length};});
+ assert.equal(built.n,built.all);assert.deepEqual(built.bad,[]);
  // To the end: the winner and the knockouts are the ones in the report.
  const end=await field.evaluate(()=>{const S=beta.S;while(!S.over&&S.t<400)S.step(1/30);return {winner:S.winner,down:S.done.map(d=>d[0])};});
  const told=await page.evaluate(()=>{const b=DA_OPEN_BATTLE.current().battle,sim=S.champ.result.sim;
