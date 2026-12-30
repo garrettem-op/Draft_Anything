@@ -5,7 +5,7 @@
   "continuity": "StarCraft II: Legacy of the Void",
   "status": "provisional-independent-review-required",
   "deployment": {
-    "units": 55,
+    "units": 90,
     "unitType": "Unupgraded zealots with psi blades",
     "note": "Scenario headcount for matchup testing. Ground-only melee unit with psi blades and shields. Excludes Charge and shield regeneration during an exchange."
   },

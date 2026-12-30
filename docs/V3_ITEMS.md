@@ -71,7 +71,7 @@ Where the build is simpler than the tracker's wording (same intent, plainer rule
 | Kryptonite on the Commander weakens Kryptonians near the troops | weakens Kryptonians who reach the Commander |
 | Super Star on a Damage dealer: blows cannot be blocked | blows hit harder for three rounds |
 
-Measured over 60 seeded mixed-universe battles with a Commander item on one side only (`node` script in the PR): the win rate moved from 57% to 65% with the Silmarils, to 60 to 62% with the defensive army items, and by about one point with the attack-only ones. Army damage changes troop losses much more than it changes who wins; that is how the army layer works today, not something these items can fix alone.
+_(2026-12-30: `ARMY_SCALE` went from 2.5 to 3.5 and troops can now hurt heroes, so an army item on the Commander is worth about 6 points on average instead of about 2. The rest of this paragraph is the 2026-12-11 measurement.)_ Measured over 60 seeded mixed-universe battles with a Commander item on one side only (`node` script in the PR): the win rate moved from 57% to 65% with the Silmarils, to 60 to 62% with the defensive army items, and by about one point with the attack-only ones. Army damage changes troop losses much more than it changes who wins; that is how the army layer works today, not something these items can fix alone.
 
 ### In the battle viewer
 
@@ -103,7 +103,7 @@ Measured over 60 seeded mixed-universe battles with a Commander item on one side
 
 | What | How to reproduce |
 |---|---|
-| Item changes the winner | `tests/v3-items.test.cjs`, seed `v3-item-flip-24`: Cartoons teams, Rebel troopers against the Gungan Grand Army on Endor. Without an item side 2 wins; with the Power Stone on SpongeBob side 1 wins |
+| Item changes the winner | `tests/v3-items.test.cjs`, seed `v3-item-flip-481`: Cartoons teams, Rebel troopers against the Gungan Grand Army on Endor. Without an item side 2 wins; with the Power Stone on Mulan side 1 wins |
 | Decline changes nothing | seed `v3-item-decline` |
 | Duplicate, reserved, other team's hero refused | seed `v3-item-illegal` |
 | Each effect family | seed `v3-item-families`; Time Stone rescue `v3-item-save-*`; late Commander `v3-item-late-*` |

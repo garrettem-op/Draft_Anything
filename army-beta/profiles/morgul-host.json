@@ -5,7 +5,7 @@
   "continuity": "Return of the King, siege of Minas Tirith",
   "status": "provisional-independent-review-required",
   "deployment": {
-    "units": 160,
+    "units": 120,
     "unitType": "Orc assault infantry",
     "note": "Scenario headcount for matchup testing. Orcs form part of the siege host. This infantry detachment excludes Grond, the Nazgûl and allied mûmakil."
   },

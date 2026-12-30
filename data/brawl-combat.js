@@ -2333,6 +2333,9 @@
             if(mine||theirs)incoming=root.DA_FIGHT_CHEMISTRY.strike(incoming,mine,theirs);
           }
           if(!finisher&&(f.rage||target.rage))incoming=root.DA_RAGE.strike(incoming,f.rage,target.rage);
+          // Army battles: soldiers who broke through add their own damage to their hero's settled blow.
+          const troops=!finisher&&options.army?.press?.(f.side,target,incoming)||0;
+          incoming+=troops;
           if(finisher)f.finishers++;
           const dealt=Math.min(target.hp,incoming);
           target.hp-=dealt;
@@ -2372,7 +2375,7 @@
           log({round,type:'hit',attacker:f.id,side:f.side,target:target.id,
             ...(redirected?{friendlyFire:true,controller}:{}),move:finisherMove||attackName,targeting,domain,...(effect?{effect}:{}),raw,prevented,
             counterMultiplier:interaction.counterMultiplier,baselineGuard:interaction.baselineGuard,
-            peerSignature:interaction.peerSignature,...(finisher?{finisher}:{}),
+            peerSignature:interaction.peerSignature,...(finisher?{finisher}:{}),...(troops?{troops}:{}),
             incoming,absorbed:dealt,overkill:incoming-dealt,hp:target.hp,ko:target.hp===0});
           anger(target);anger(f);
           if(!secondary&&effect==='splash'){

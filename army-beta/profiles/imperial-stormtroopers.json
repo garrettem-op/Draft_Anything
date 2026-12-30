@@ -5,7 +5,7 @@
   "continuity": "Star Wars original trilogy",
   "status": "provisional-independent-review-required",
   "deployment": {
-    "units": 120,
+    "units": 80,
     "unitType": "stormtroopers equipped with standard blaster rifles",
     "note": "Representative beta scenario size chosen for playtesting. Excludes vehicles, named heroes and external support."
   },
