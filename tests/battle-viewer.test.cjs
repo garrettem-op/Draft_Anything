@@ -297,6 +297,37 @@ test('army styles reach the replay: each side names its style, and staged tactic
   assert.ok(staged > 20, 'tactics staged: ' + staged);
 });
 
+test('support pieces: each has its own drawing, moves without jumps, and strikes only when the engine says so', () => {
+  const art = require('../battle-viewer/support-art.js'), supplied = env.DA_ARMY_BATTLE.SUPPORT, seen = new Set();
+  const named = Object.values(supplied).flat().map(s => s.name);
+  assert.ok(named.length >= 15);
+  for (const name of named) assert.ok(art.PIECES[name], name + ' has no drawing of its own in support-art.js');
+  const fields = ['Hoth', 'Colosseum', 'Atlantis', 'Open sky', 'Wakanda'];
+  Object.keys(supplied).forEach((id, i) => fields.forEach((field, j) => {
+    const foe = armies[(i * 5 + j) % armies.length], pair = foe === id ? armies[(i * 5 + j + 1) % armies.length] : foe;
+    const replay = record(env, { rosters: rosters(i + 1), armyIds: j % 2 ? [pair, id] : [id, pair], seed: i * 31 + j, fieldName: field });
+    const tl = viewer.build(replay), { ctx, state } = strictCanvas();
+    const struck = tl.tactics.filter(f => f.kinds.includes('walker') && replay.sides[f.side].army.support);
+    assert.deepEqual(tl.strikes.map(k => k.f).sort((a, b) => a.t - b.t), struck.slice().sort((a, b) => a.t - b.t), id + ' on ' + field);
+    for (const side of [0, 1]) {
+      const units = tl.supports[side]; assert.equal(units.length > 0, !!replay.sides[side].army.support);
+      for (const u of units) {
+        seen.add(u.piece.art); let last = null;
+        for (let t = 0; t <= tl.tEnd; t += .05) {
+          const s = art.state(u, t, units.field, units.shift);
+          assert.ok([s.x, s.y, s.alt].every(Number.isFinite), u.piece.art + ' at ' + t);
+          if (last && s.show && last.show) assert.ok(Math.hypot(s.x - last.x, s.y - last.y) < 90, `${u.piece.art} jumps at ${t.toFixed(2)}: ${id} on ${field}, ${Math.round(last.x)},${Math.round(last.y)} to ${Math.round(s.x)},${Math.round(s.y)} ${JSON.stringify(u.runs.filter(r => Math.abs(r.ti - t) < 4))}`);
+          last = s;
+          art.draw(ctx, u, { ...s, dug: 1 }, t, { main: '#2f80ed', dark: '#123', light: '#9cf' }); assert.equal(state.depth, 0);
+        }
+      }
+    }
+    // Thrown soldiers are ones the engine counted out in a support exchange.
+    for (const side of [0, 1]) for (const d of tl.armies[side].dots) if (d.flung) assert.ok(tl.strikes.some(k => k.side !== side && k.t === d.dieT));
+  }));
+  assert.ok(seen.size >= 13, 'pieces seen: ' + [...seen]);
+});
+
 test('Version 3 items reach the battle: each item floats by its holder, every effect has an animation cue, and mushrooms change size', () => {
   const art = require('../battle-viewer/item-art.js');
   const catalog = app.run('DA_ITEMS.CATALOG.map(i=>({id:i.id,enemy:i.target===\'enemy\'}))');
