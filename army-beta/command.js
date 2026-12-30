@@ -36,7 +36,36 @@ function relation(force,commanderId){
   const hit=(RIVALS[force.id]||[]).find(r=>r.id===commanderId);
   return hit?{kind:'rival',basis:hit.basis}:{kind:'neutral',basis:''};
 }
-const api={RIVALS,relation};
+// Who on the roster stands on an army's own side of its story: the chemistry groups that already exist for that
+// side, plus single characters. A force's rivals are never its comrades. Armies left out have none on the roster.
+const COMRADES=Object.freeze({
+  'spartans-300-film':{ids:['actionmovies:leonidas','actionmovies:gorgo','actionmovies:stelios']},
+  'xerxes-infantry':{ids:['actionmovies:xerxes']},
+  'achaeans':{ids:['actionmovies:agamemnon','actionmovies:achilles']},
+  'crazy-88':{ids:['actionmovies:o-ren-ishii','actionmovies:gogo-yubari']},
+  'imperial-stormtroopers':{groups:['starwars:galactic-empire']},
+  'rebel-troopers':{groups:['starwars:rebel-alliance']},
+  'first-order':{groups:['starwars:first-order']},
+  'trade-federation-b1':{groups:['starwars:separatists'],ids:['starwars:emperor-palpatine']},
+  'gungan-grand-army':{groups:['starwars:naboo']},
+  'dora-milaje':{groups:['mcu:wakanda']},
+  'chitauri':{ids:['mcu:loki','mcu:thanos']},
+  'ultron-sentries':{ids:['mcu:ultron']},
+  'last-alliance':{groups:['lotr:last-alliance','lotr:elves']},
+  'rohirrim':{groups:['lotr:rohan']},
+  'morgul-host':{groups:['lotr:mordor'],ids:['lotr:sauron']},
+  'moria-orcs':{groups:['lotr:orcs']},
+  'angband-host':{groups:['lotr:dark-lords'],ids:['lotr:gothmog-lord-of-balrogs','lotr:glaurung','lotr:ancalagon-the-black','lotr:carcharoth']},
+  'host-of-valinor':{groups:['lotr:valar'],ids:['lotr:finarfin','lotr:earendil']},
+  'zergling-brood':{ids:['games:sarah-kerrigan']},
+  'raynors-raiders':{ids:['games:jim-raynor']},
+});
+function comrade(force,c){
+  const side=force&&c&&COMRADES[force.id];
+  if(!side||relation(force,c.id).kind==='rival')return false;
+  return !!(side.ids?.includes(c.id)||side.groups?.some(g=>(c.g||[]).includes(g)));
+}
+const api={RIVALS,COMRADES,relation,comrade};
 if(root)root.DA_ARMY_COMMAND=api;
 if(typeof module!=='undefined'&&module.exports)module.exports=api;
 })(typeof window!=='undefined'?window:typeof globalThis!=='undefined'?globalThis:null);

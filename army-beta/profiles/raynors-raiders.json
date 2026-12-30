@@ -5,7 +5,7 @@
   "continuity": "StarCraft II: Wings of Liberty",
   "status": "provisional-independent-review-required",
   "deployment": {
-    "units": 90,
+    "units": 100,
     "unitType": "Campaign marines with C-14 gauss rifles",
     "note": "Scenario headcount for matchup testing. The marine rifle can attack ground and air targets. Excludes medics, bunkers, upgrades and Raynor personally."
   },

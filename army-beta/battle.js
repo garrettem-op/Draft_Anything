@@ -121,7 +121,24 @@ const doctrineOf = id => DOCTRINES[ARMY_DOCTRINE[id]] || null;
 // (army-beta/command.js) holds them back by the same amount. Game values, not research claims.
 //   rivalScreen  troops led by their enemy do not throw themselves in front of his heroes: the share of
 //                a blow they take for a hero is multiplied by this. Measured in docs/V3_ARMY_MATCHUP_AUDIT.md.
-const COMMAND_EDGE = Object.freeze({affinity:0.08, rival:-0.08, rivalScreen:0.5});
+const COMMAND_EDGE = Object.freeze({affinity:0.15, rival:-0.15, rivalScreen:0.5});
+// Troops against heroes (owner approval, 2026-12-30): soldiers who get past a hero's own company wear that
+// hero down and can finish them. All game values, tuned with tools/army-balance.cjs.
+//   damage   health a hero loses per telling blow from a soldier who broke through
+//   cap      the most of a hero's full health one exchange can take
+//   tier     share of that damage by power tier (data/power-tier-filter.js): God tier heroes are immune
+//   gap      multiplier for each step the troops' weapon falls short of the hero's body
+//   flank    share of a flanking company that gets past the line whatever stands in the way
+// What makes one army better than another on the day (its headcount is set so that nothing else does):
+//   lead     how much a Commander's fit above or below `par` moves the troops, up to `leadMax` either way
+//   comrade  lift for each hero on the team from the army's own side of its story, up to `comradeMax`
+//   bond     share of the team's average fight-chemistry edge that the troops feel too
+const TROOPS = {damage:8, cap:0.2, tier:{normal:1, powered:1, super:0.5, god:0}, gap:0.6, flank:0.5,
+  lead:0.6, par:70, leadMax:0.2, comrade:0.05, comradeMax:0.15, bond:0.6};
+// What one soldier counts for. Headcounts are set so that every army is about as strong as any other
+// (owner direction, 2026-12-30), so this is 1 unless an army's number is part of its name: those keep
+// their number and each soldier is worth more or less instead. Set by tools/army-balance.cjs.
+const WORTH = {'spartans-300-film':0.44, 'crazy-88':1.95};
 // The support an army brings to a battlefield, or null. The heaviest piece the ground allows is chosen.
 function supportFor(force, field) {
   const medium=MEDIUM_SUPPORT[field.medium];
@@ -156,7 +173,9 @@ function opportunity(force, field) {
     (0.65 + r.mobility / 250) * Math.sqrt(Math.min(force.deployment.units / 5, field.frontage)) * (kitFor(force, field)?.hit ?? 1);
 }
 function cpuPick(available, field, ownSupport, enemySupport) {
-  const utility = (force, support) => opportunity(force, field) * support(force);
+  // Headcounts already make the armies equal overall, so the question is which one this ground suits best.
+  const suits = force => opportunity(force, field) / (fields.reduce((sum, f) => sum + opportunity(force, f), 0) / fields.length);
+  const utility = (force, support) => suits(force) * support(force);
   const value = force => utility(force, ownSupport) - Math.max(0,...available.filter(f=>f!==force).map(f=>utility(f,enemySupport)));
   return [...available].sort((a,b)=>value(b)-value(a))[0];
 }
@@ -170,6 +189,20 @@ function startBattle(forces, teams, field, rng) {
     const attrs=[r.mobility,r.mobility,Math.max(r.meleeOffense,r.rangedOffense),50,20,r.moraleResilience,50,Math.max(r.meleeOffense,r.rangedOffense),r.meleeDefense,50,r.moraleResilience,50];
     return {cand:{id:troopIds[side],n:forces[side].name+' survivors',pool:'army',a:attrs},pos:{id:'d2'},fit:Math.max(r.meleeOffense,r.rangedOffense)};
   };
+  // Everything about the team that lifts or lowers its army, as one multiplier on what the troops do and withstand.
+  const muster=teams.map((team,i)=>{
+    const clamp=(n,lo,hi)=>Math.max(lo,Math.min(hi,n)), T=TROOPS;
+    const leader=team.rows.find(r=>r.pos.coach&&r.cand);
+    const lead=leader?clamp((leader.fit-T.par)/100*T.lead,-T.leadMax,T.leadMax):-T.leadMax;
+    const comrades=[...rows[i],reserves[i][0]].filter(r=>r?.cand&&root.DA_ARMY_COMMAND?.comrade?.(forces[i],r.cand));
+    const edges=rows[i].map(r=>team.fightChem?.edges?.[r.cand.id]?.edge||0);
+    const bond=T.bond*edges.reduce((a,b)=>a+b,0)/Math.max(1,edges.length);
+    return {lead,comrades:comrades.map(r=>r.cand.id),comrade:Math.min(T.comradeMax,T.comrade*comrades.length),bond};
+  });
+  const vigor=side=>(WORTH[forces[side].id]??1)*Math.max(0.4,1+muster[side].lead+muster[side].comrade+muster[side].bond+command[side].edge);
+  const tierOf=new Map(teams.flatMap(team=>team.rows.filter(r=>r.cand).map(r=>[r.cand.id,root.DA_TIER_FILTER?.tierOf?.(r.cand)||'normal'])));
+  // What the troops did to enemy heroes, for the report.
+  const toll=[0,0].map(()=>({damage:0,finished:0}));
   function isTroops(f){return f.id===troopIds[f.side];}
   function current(id,side){
     if(id===troopIds[side])return {alive:states[side].phase==='independent',units:states[side].independent};
@@ -207,6 +240,7 @@ function startBattle(forces, teams, field, rng) {
   });
   // What the last strike looked like, for the battle viewer. It changes nothing.
   let lastTactic=null;
+  let pending=0;
   function lose(side,id,units){
     if(units<=0)return 0;
     const c=current(id,side);
@@ -218,6 +252,7 @@ function startBattle(forces, teams, field, rng) {
   }
   function strike(attacker,target,damage,domain,finisher,effect={}) {
     const side=attacker.side, other=target.side, force=forces[side], enemy=forces[other];
+    pending=0;
     const company=current(attacker.id,side);
     const defending=current(target.id,other);
     // The surviving troops can be wiped out by army-side losses (walker fire, a guard's soak) while their
@@ -253,9 +288,9 @@ function startBattle(forces, teams, field, rng) {
     const defense=ranged?enemy.ratings.rangedDefense:enemy.ratings.meleeDefense;
     const reach=mine?.surround?Math.ceil(field.frontage*mine.surround):field.frontage;
     const active=Math.min(company.units,reach);
-    const support=isTroops(attacker)?0.75:0.75+(command[side].fit+attacker.fit)/400+command[side].edge;
+    const support=isTroops(attacker)?0.75:0.925+attacker.fit/400;
     const mobileContact=0.75+r.mobility/400;
-    let hits=active*mobileContact*(proficiency/100)*(1-defense/160)*support*(0.6+r.moraleResilience/250);
+    let hits=active*mobileContact*(proficiency/100)*(1-defense/160)*support*(0.6+r.moraleResilience/250)*vigor(side);
     // The attackers' style.
     let flanking=false;
     if(mine?.flank){flanking=rng()<mine.flank;hits*=flanking?mine.flankGain:mine.flankMiss;if(flanking)tactic.flank=true;}
@@ -279,7 +314,11 @@ function startBattle(forces, teams, field, rng) {
     const roll=rng();
     let unitLoss=compatible ? Math.floor(hits+roll) : 0;
     const mine2=gear?.[side], theirs2=gear?.[other];
-    let spared=false;
+    let spared=false, itemGain=1;
+    if(gear){
+      itemGain=1+mine2.attack;
+      if(mine2.feared?.left>0)itemGain*=1-mine2.feared.share;
+    }
     if(gear&&compatible){
       // The attackers' item: a steady edge, a harder first charge. Then any fear an enemy item put on them.
       let gain=1+mine2.attack;
@@ -299,6 +338,7 @@ function startBattle(forces, teams, field, rng) {
       const warded=Math.floor(unitLoss*theirs.ward);
       if(warded){unitLoss-=warded;tactic.warded=warded;}
     }
+    if(unitLoss&&!isTroops(target))unitLoss=Math.round(unitLoss/vigor(other));
     if(unitLoss&&theirs?.evade)unitLoss-=Math.floor(unitLoss*theirs.evade);
     if(unitLoss&&kits[other]?.evade)unitLoss-=Math.floor(unitLoss*kits[other].evade);
     // The defenders' item: troops kept standing, more of them under ranged fire, and an untouchable opening.
@@ -354,14 +394,34 @@ function startBattle(forces, teams, field, rng) {
     const losses=unitLoss+(isTroops(attacker)||spared?0:Math.floor((area?damage:diverted)/4));
     states[other]=resolveCompanyEvent(states[other],target.id,losses);
     if(riposte){const back=lose(side,attacker.id,riposte);if(back)tactic.riposte=back;}
-    // Companies reach an exposed hero only after the defending company's line falls.
-    const exposed=defending.units===0 && !(target.shieldHp>0 || target.wardHp>0);
-    const canHurt=force.equipment.penetration>=Math.max(1,target.guardTier) && !target.apexRank && !target.intrinsicRank;
-    const tags=heroTags[other].get(target.id)||[];
-    const airborne=ranged && tags.some(tag=>['natural-flight','powered-flight','self-flight'].includes(tag));
-    const engagement=airborne?r.antiAir/100:target.armorHp>0?r.antiArmor/100:1;
-    const canReach=!airborne || force.equipment.airTargets;
-    return (isTroops(attacker)?0:damage-diverted)+(exposed && canHurt && canReach ? Math.floor(hits*engagement):0);
+    if(!spared)pending=breakthrough({hits:hits*itemGain,active,standing:defending.units,flanking,ranged,force,target,other,guard:theirs2});
+    return isTroops(attacker)?0:damage-diverted;
+  }
+  // The engine adds the soldiers' damage once the hero's own blow is settled, so a hero's item, bond or rage
+  // never multiplies what his troops do. Returns the health they take now and keeps the tally for the report.
+  function press(side,target,heroBlow){
+    const through=pending;pending=0;
+    if(!through)return 0;
+    const dealt=Math.max(0,Math.min(through,target.hp-heroBlow));
+    if(!dealt)return 0;
+    toll[side].damage+=dealt;
+    if(heroBlow+dealt>=target.hp)toll[side].finished++;
+    lastTactic.through=dealt;
+    return dealt;
+  }
+  // Health a hero loses to the enemy soldiers his own company no longer holds back.
+  function breakthrough({hits,active,standing,flanking,ranged,force,target,other,guard}){
+    const T=TROOPS, share=T.tier[tierOf.get(target.id)]??1;
+    if(!share||target.apexRank||target.intrinsicRank||target.shieldHp>0||target.wardHp>0||active<=0)return 0;
+    const past=Math.max(active-standing,flanking?active*T.flank:0)/active;
+    if(past<=0)return 0;
+    const flies=(heroTags[other].get(target.id)||[]).some(tag=>['natural-flight','powered-flight','self-flight'].includes(tag));
+    if(flies&&!force.equipment.airTargets)return 0;
+    const r=force.ratings;
+    const engagement=flies&&ranged?r.antiAir/100:target.armorHp>0?r.antiArmor/100:1;
+    const weapon=T.gap**Math.max(0,(target.guardTier||1)-force.equipment.penetration);
+    const held=1-Math.min(.6,(guard?.defense||0)+(ranged?guard?.ranged||0:0));
+    return Math.floor(Math.min(hits*past*T.damage*share*engagement*weapon*held/vigor(other),T.cap*(target.maxHp||Infinity)));
   }
   function defeat(side,id) {
     if(id===troopIds[side])return null;
@@ -382,9 +442,9 @@ function startBattle(forces, teams, field, rng) {
     if(after.phase==='independent'&&before.phase!=='independent')return {row:troopRow(side),hp:after.independent*4,troops:true,transfer};
     return {transfer};
   }
-  return {strike,defeat,isTroops,tactic:()=>lastTactic,
-    report:()=>({states,command,field:field.name,medium:field.medium||'land',kits:kits.map(k=>k?{id:k.id,name:k.name,medium:k.medium}:null),doctrines:doctrine.map(d=>d?.id||null),walkers:walker.map(w=>w?.name||null),supports:walker.map(w=>w?{name:w.name,kind:w.kind,heavy:!!w.heavy,basis:w.basis}:null)})};
+  return {strike,press,defeat,isTroops,tactic:()=>lastTactic,
+    report:()=>({states,command,muster,toll,field:field.name,medium:field.medium||'land',kits:kits.map(k=>k?{id:k.id,name:k.name,medium:k.medium}:null),doctrines:doctrine.map(d=>d?.id||null),walkers:walker.map(w=>w?.name||null),supports:walker.map(w=>w?{name:w.name,kind:w.kind,heavy:!!w.heavy,basis:w.basis}:null)})};
 }
 
-root.DA_ARMY_BATTLE={COMMAND_EDGE,forceIds,fields,fieldsFor,kitFor,KITS,ARMY_KIT,validateForce,opportunity,cpuPick,startBattle,doctrineOf,walkerFor,supportFor,SUPPORT,DOCTRINES};
+root.DA_ARMY_BATTLE={COMMAND_EDGE,TROOPS,WORTH,forceIds,fields,fieldsFor,kitFor,KITS,ARMY_KIT,validateForce,opportunity,cpuPick,startBattle,doctrineOf,walkerFor,supportFor,SUPPORT,DOCTRINES};
 })(globalThis);

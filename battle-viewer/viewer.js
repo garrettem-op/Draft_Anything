@@ -597,7 +597,9 @@
     switch (e.type) {
       case 'hit': if (e.friendlyFire) return e.controller + ' turns ' + a + ' against ' + b + ' for ' + e.absorbed;
         if (e.guardLoss) return a + ' cuts down ' + e.guardLoss + ' of ' + e.guarded.name + '’s guard';
-        return e.ko ? a + ' knocks out ' + b + (e.sig ? ' with ' + e.move : '') : a + (e.sig ? ' lands ' + e.move + ' on ' : ' hits ') + b + ' for ' + e.absorbed;
+        // Soldiers who broke through the hero's own company add to the blow; when it falls, they may be why.
+        if (e.ko && e.troops && e.troops >= e.absorbed / 2) return a + '’s troops break through and bring down ' + b;
+        return (e.ko ? a + ' knocks out ' + b + (e.sig ? ' with ' + e.move : '') : a + (e.sig ? ' lands ' + e.move + ' on ' : ' hits ') + b + ' for ' + e.absorbed) + (e.troops ? (e.ko ? ', with troops breaking through' : ' (' + e.troops + ' from troops breaking through)') : '');
       case 'miss': return a + ' misses ' + b;
       case 'rebound': return b + ' is hurt by ' + a + '’s ' + (e.by || 'protection') + ' (' + e.amount + ')';
       case 'heal': return e.by + ' heals ' + x + ' for ' + e.amount;

@@ -1569,18 +1569,18 @@ html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; heig
 <script src="data/brawl-attack-profiles.js?v=20261229-forms1"></script>
 <script src="data/brawl-combat-transfer.js?v=20261130-v2"></script>
 <script src="army-beta/core.js?v=20261211-reinforcement"></script>
-<script src="army-beta/command.js?v=20261211-v3b"></script>
-<script src="army-beta/battle.js?v=20261212-terrains"></script>
-<script src="army-beta/catalog.js?v=20261203-expansion"></script>
+<script src="army-beta/command.js?v=20261230-armies1"></script>
+<script src="army-beta/battle.js?v=20261230-armies1"></script>
+<script src="army-beta/catalog.js?v=20261230-armies1"></script>
 <script src="data/item-users.js?v=20261215-powerless"></script>
-<script src="data/items.js?v=20261211-v3g"></script>
+<script src="data/items.js?v=20261230-armies1"></script>
 <script src="battle-viewer/item-art.js?v=20261211-v3e"></script>
 <script src="data/speed-classes.js?v=20261217-speed"></script>
 <script src="data/story-roles.js?v=20261227-roles2"></script>
 <script src="data/fight-chemistry.js?v=20261229-names1"></script>
 <script src="data/rage.js?v=20261227-rage1"></script>
 <script src="data/regeneration.js?v=20261227-heal1"></script>
-<script src="data/brawl-combat.js?v=20261229-forms1"></script>
+<script src="data/brawl-combat.js?v=20261230-armies1"></script>
 <script src="data/power-tier-filter.js?v=20261224-lotr1"></script>
 <script src="data/knowledge-engine.js"></script>
 <script src="data/variant-form-research.js?v=20261228-jiren1"></script>
@@ -1608,9 +1608,9 @@ html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; heig
 <script src="battle-viewer/finishers.js?v=20261228-jiren1"></script>
 <script src="battle-viewer/finisher-acts.js?v=20261227-everyone"></script>
 <script src="battle-viewer/support-art.js?v=20261230-support1"></script>
-<script src="battle-viewer/viewer.js?v=20261230-support1"></script>
+<script src="battle-viewer/viewer.js?v=20261230-armies1"></script>
 <script src="battle-viewer/sounds.js?v=20261227-barrage"></script>
-<script src="battle-viewer/record.js?v=20261229-names1"></script>
+<script src="battle-viewer/record.js?v=20261230-armies1"></script>
 <script src="battle-viewer/lobby.js?v=20261228-drag1"></script>
 <script src="data/team-names.js"></script>
 <script src="data/daily-grid.js"></script>
@@ -4816,7 +4816,7 @@ function armyFirstSide(id){return rngFrom(id+':army-first')()<.5?'host':'guest';
 function armyCommanderOf(roster){const slot=SPORTS.brawl.pos.find(p=>p.coach)?.id;return slot&&roster?.[slot]||null;}
 // What the player can know before picking: how the army fights, what it brings to this ground, and
 // how it stands with the Commander they drafted. Words only; the numbers stay in the engine.
-function armyNotes(force,field,commander){
+function armyNotes(force,field,commander,roster=null){
   const doctrine=DA_ARMY_BATTLE.doctrineOf(force.id),support=field?DA_ARMY_BATTLE.supportFor(force,field):null,kit=field&&DA_ARMY_BATTLE.kitFor?DA_ARMY_BATTLE.kitFor(force,field):null;
   const relation=commander?DA_ARMY_COMMAND.relation(force,commander.id):{kind:'neutral'};
   return [doctrine?doctrine.name+'. '+doctrine.summary:'',
@@ -4824,7 +4824,13 @@ function armyNotes(force,field,commander){
     kit?kit.name+'. '+kit.summary:'',
     field&&!force.equipment.airTargets?'Cannot reach flying heroes.':'',
     relation.kind==='affinity'?commander.n+' is their own commander. They fight harder under '+commander.n+'.':
-    relation.kind==='rival'?'They fight worse under '+commander.n+'. '+relation.basis+'.':''].filter(Boolean);
+    relation.kind==='rival'?'They fight worse under '+commander.n+'. '+relation.basis+'.':'',
+    armyComrades(force,roster)].filter(Boolean);
+}
+// Heroes on the team from the army's own side of its story, who lift its troops (army-beta/command.js).
+function armyComrades(force,roster){
+  const names=SPORTS.brawl.pos.filter(p=>!p.coach).map(p=>roster?.[p.id]).filter(c=>c&&DA_ARMY_COMMAND.comrade(force,c)).map(c=>c.n);
+  return names.length?'They fight harder beside '+(names.length>1?names.slice(0,-1).join(', ')+' and '+names[names.length-1]:names[0])+'.':'';
 }
 // Both Version 3 screens use the hero-select lobby's frame: your team down the side, a large preview in
 // the centre, a grid to choose from and Lock in. `o`: {roster, sport, name, theirs, theirName, back}.
@@ -4850,7 +4856,7 @@ function armyChoices(action,field,excluded=[],heading='Choose your army',command
       '<span class="who"><small>'+esc(shown.continuity)+'</small><b>'+esc(shown.name)+'</b><small>'+shown.deployment.units+' troops · '+esc(shown.deployment.unitType)+'</small></span>'+
       '<span class="v3-actions"><button type="button" class="btn primary hero-lock" data-act="'+action+'" data-id="'+esc(shown.id)+'">Lock in</button></span></div>'
     :'<div class="v3-preview"><span class="who"><small>'+(field?'Battlefield · '+esc(field.name):'Season army')+'</small><b>'+esc(heading)+'</b><small>Tap an army to see how it fights, then lock in.</small></span></div>';
-  const notes=shown?armyNotes(shown,field,commander).map(n=>'<p class="note">'+esc(n)+'</p>').join(''):'';
+  const notes=shown?armyNotes(shown,field,commander,o.roster).map(n=>'<p class="note">'+esc(n)+'</p>').join(''):'';
   const grid='<div class="v3-grid">'+forces.map(f=>{
     const relation=relationOf(f);
     return '<button type="button" class="v3-tile army-tile'+(shown===f?' sel':'')+'" data-act="army-preview" data-id="'+esc(f.id)+'" data-relation="'+relation+'" aria-pressed="'+(shown===f)+'">'+armyEmblem(f)+'<b>'+esc(f.name)+'</b>'+(tag[relation]?'<em>'+tag[relation]+'</em>':'')+'</button>';
@@ -4862,7 +4868,8 @@ function armyChoices(action,field,excluded=[],heading='Choose your army',command
 function armyCpu(score,field,excluded=[]){
   const cmd=score.rows.find(r=>r.pos.coach)?.cand?.id;
   // The CPU weighs the same commander relationships the player is shown.
-  const edge=f=>({affinity:1.3,rival:.5})[DA_ARMY_COMMAND.relation(f,cmd).kind]||1;
+  const own=score.rows.filter(r=>r.cand&&!r.pos.coach).map(r=>r.cand);
+  const edge=f=>(({affinity:1.3,rival:.5})[DA_ARMY_COMMAND.relation(f,cmd).kind]||1)*(1+.1*Math.min(3,own.filter(c=>DA_ARMY_COMMAND.comrade(f,c)).length));
   return DA_ARMY_BATTLE.cpuPick(armyCatalog.filter(f=>!excluded.includes(f.id)),field,edge,()=>1).id;
 }
 // ----- Version 3 items: one roll per side per fight, equip to one drafted hero or decline -----
@@ -4928,7 +4935,7 @@ function assignSeasonArmies(teams,id,rng){
 }
 function armyReportHTML(combat,names){
   const a=combat?.army;if(!a)return '';
-  return '<section class="panel" style="padding:12px"><h3 class="h">'+esc(a.field)+'</h3>'+a.states.map((s,i)=>'<p><b>'+esc(names[i])+' · '+esc(a.forces[i])+'</b><br>'+s.casualties+' / '+s.initial+' casualties · '+(s.initial-s.casualties)+' survivors'+(a.command?.[i]?.affinity?'<br>Led by their own commander, '+esc(a.command[i].name)+'.':a.command?.[i]?.rival?'<br>Fought worse under '+esc(a.command[i].name)+'. '+esc(a.command[i].basis)+'.':'')+'</p><ul>'+s.companies.map(c=>'<li>'+esc(a.names[i][c.id]||c.id)+' · '+esc(c.role)+' · '+(c.active?'standing':c.alive?'reserve':'defeated')+' · '+c.units+' troops</li>').join('')+'</ul>'+ (s.transfers.some(t=>t.units)?'<p>'+s.transfers.filter(t=>t.units).map(t=>t.units+' from '+esc(a.names[i][t.from])+' to '+esc(t.to?a.names[i][t.to]:'independent resistance')).join('<br>')+'</p>':'')).join('')+'</section>';
+  return '<section class="panel" style="padding:12px"><h3 class="h">'+esc(a.field)+'</h3>'+a.states.map((s,i)=>'<p><b>'+esc(names[i])+' · '+esc(a.forces[i])+'</b><br>'+s.casualties+' / '+s.initial+' casualties · '+(s.initial-s.casualties)+' survivors'+(a.toll?.[i]?.damage?'<br>Their troops broke through for '+a.toll[i].damage+' damage to enemy heroes'+(a.toll[i].finished?' and brought down '+a.toll[i].finished:'')+'.':'')+(a.command?.[i]?.affinity?'<br>Led by their own commander, '+esc(a.command[i].name)+'.':a.command?.[i]?.rival?'<br>Fought worse under '+esc(a.command[i].name)+'. '+esc(a.command[i].basis)+'.':'')+'</p><ul>'+s.companies.map(c=>'<li>'+esc(a.names[i][c.id]||c.id)+' · '+esc(c.role)+' · '+(c.active?'standing':c.alive?'reserve':'defeated')+' · '+c.units+' troops</li>').join('')+'</ul>'+ (s.transfers.some(t=>t.units)?'<p>'+s.transfers.filter(t=>t.units).map(t=>t.units+' from '+esc(a.names[i][t.from])+' to '+esc(t.to?a.names[i][t.to]:'independent resistance')).join('<br>')+'</p>':'')).join('')+'</section>';
 }
 function renderTop() {
   return `<header class="top">
