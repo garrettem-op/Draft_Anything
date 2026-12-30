@@ -303,7 +303,7 @@
       if (s.bare && s.species === 'human') { rr(-bw, 30, bw * 2, 9, 4); fs(s.outfit); }
       if (s.chest && !s.ghostly) { rr(-bw + 3.5, 12, bw * 2 - 7, 13, 4); fs(s.chest); }
       if (s.belt && !s.ghostly) { rr(-bw, 31, bw * 2, 5.5, 2); fs(s.belt); }
-      if (s.species === 'creature' && !s.shell && (s.bare || s.belly || s.outfit === s.skin)) { // clothes cover it
+      if (s.species === 'creature' && !s.shell && (s.bare || s.outfit === s.skin)) { // clothes cover it, whatever its colour
         c.beginPath(); c.ellipse(0, 27, bw * .62, 9.5, 0, 0, 7); c.fillStyle = s.belly || shade(skin, 1.22); c.fill(); }
       if (s.stripe) { c.beginPath(); c.moveTo(-bw + 3, 12); c.lineTo(bw - 6, 30); c.strokeStyle = s.stripe; c.lineWidth = 4; c.stroke(); c.strokeStyle = INK; c.lineWidth = 2.4; }
       if (!s.bare && s.emblem === 'spider') { c.strokeStyle = s.accent; c.lineWidth = 1.5; for (const d of [-1, 1]) for (const [dy, ex, ey2] of [[-2, 8, -7], [-1, 9, -2], [1, 9, 3], [2, 7, 8]]) { c.beginPath(); c.moveTo(0, 21 + dy); c.quadraticCurveTo(d * ex * .6, 21 + dy + ey2 * .2, d * ex, 21 + ey2); c.stroke(); } c.fillStyle = s.accent; c.beginPath(); c.ellipse(0, 23, 2.6, 4.2, 0, 0, 7); c.fill(); circ(0, 17.5, 2); c.fill(); c.strokeStyle = INK; c.lineWidth = 2.4; }
