@@ -184,8 +184,8 @@ test('the game ships no terrain music the map does not point at', () => {
 test('audited Campaign switches cover every audited challenge, The Shorties included', () => {
   const dir = scratch();
   const r = run({ id: 'set-shorties', ops: [
-    { t: 'char', k: 'mcu:Wolverine', f: 'camp', key: 'shorties', from: 0, to: 1, why: 'Owner ruling: five foot three is short enough for this test.' },
+    { t: 'char', k: 'anime:Vegeta', f: 'camp', key: 'shorties', from: 0, to: 1, why: 'Owner ruling: five foot five is short enough for this test.' },
   ] }, dir, snap);
   assert.deepEqual(r.manual, []);
-  assert.match(read(dir, 'data/campaign-audits/shorties.js'), /"mcu:Wolverine": \["yes",/);
+  assert.match(read(dir, 'data/campaign-audits/shorties.js'), /"anime:Vegeta": \["yes",/);
 });

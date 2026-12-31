@@ -450,9 +450,9 @@ test('The Shorties is fully audited, live, and keeps shrinkers and near misses o
   assert.equal(r.live,true);
   assert.equal(r.inRotation,true);
   assert.ok(r.ok.length>=2*r.limit,r.ok.length+' shorties for a limit of '+r.limit);
-  for(const id of ['starwars:Yoda','mcu:Rocket','lotr:Gimli','toons:Plankton','games:Mario','harrypotter:Dobby','anime:Krillin'])
+  for(const id of ['starwars:Yoda','mcu:Rocket','lotr:Gimli','toons:Plankton','games:Mario','harrypotter:Dobby','anime:Krillin','mcu:Wolverine','starwars:Leia Organa','anime:Frieza','dc:Penguin'])
     assert.ok(r.ok.includes(id),id);
-  for(const id of ['mcu:Wolverine','mcu:Ant-Man','dc:The Atom (Ray Palmer)','starwars:Leia Organa','anime:Vegeta','games:Luigi'])
+  for(const id of ['mcu:Ant-Man','dc:The Atom (Ray Palmer)','dc:Robin (Damian Wayne)','anime:Vegeta','games:Luigi'])
     assert.ok(!r.ok.includes(id),id);
   assert.equal(h.paid(),0);
 });

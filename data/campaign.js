@@ -57,7 +57,7 @@ const CAMPAIGN_EXTRA = [
   // Add new challenges at the end: saved stage orders and the rotation history refer to challenges by position.
   {name:'Color Wheel',rule:'color-wheel',criteria:{colorWheel:true},blurb:'Spin the wheel. Every pick must have the main color it lands on, coach included. The CPU drafts a different color.',rival:'The Other Side of the Wheel'},
   // The Shorties (owner request 2026-12-28): audited like the ten above, standard in docs/campaign-audited-challenges.md.
-  {name:'The Shorties',rule:'shorties',criteria:{auditedTag:'shorties'},blurb:'Every pick must stand five feet tall or shorter at their normal size. Shrinking powers do not count.',rival:'The Small Fries'}
+  {name:'The Shorties',rule:'shorties',criteria:{auditedTag:'shorties'},blurb:'Every pick must stand 5 foot 3 or shorter at their normal size. Shrinking powers do not count.',rival:'The Small Fries'}
 ];
 // Challenge data is the sole source of accepted tags and numeric constraints.
 // Broad tags remain accepted while Claude adds granular ability sub-tags.
