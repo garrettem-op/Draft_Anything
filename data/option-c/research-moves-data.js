@@ -1251,6 +1251,7 @@
     ["lotr:Haleth",[],[],null,["expert","Battle-axe fighting",1],"https://tolkiengateway.net/wiki/Haleth_(son_of_Helm)",["heavy","Heavy mail armor"]],
     ["lotr:Háma",[],[],null,["trained","Swordsmanship",1],"https://tolkiengateway.net/wiki/H%C3%A1ma_(son_of_Helm)",["standard","Mail armor"]],
     ["lotr:Helm Hammerhand",[],[],null,["master","Bare-fisted fighting",1],"https://tolkiengateway.net/wiki/Helm",["standard","Mail and royal armor"],["hardy","Endured cold, hunger and wounds through a winter siege",1],null],
+    ["lotr:Helm Hammerhand|Wraith of the Hornburg",[],[],null,["master","Bare-fisted fighting",1,"inherited"],"https://tolkiengateway.net/wiki/Helm",null,["hardy","Endured cold, hunger and wounds through a winter siege",1,"inherited"],null],
     ["lotr:Héra",[],[],null,["expert","Swordsmanship",1],"https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim",["standard","Shield"]],
     ["lotr:Huan the Hound",[],[],null,null,"https://en.wikipedia.org/wiki/Huan",null,["superhuman","Divine vigor and resilience",1],null],
     ["lotr:Húrin Thalion",[],[],null,["master","Heavy battle-axe strikes (\"Aure entuluva!\")",1],"https://en.wikipedia.org/wiki/H%C3%BArin",["heavy","Heavy plate and mail armor"],["hardy","Unbreakable morale and divine resilience",1],null],

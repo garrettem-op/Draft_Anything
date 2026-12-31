@@ -1811,6 +1811,7 @@
  "actionmovies:Maturin": ["no", "Maturin fights with cosmic power and his voice and never uses a bow or crossbow."],
  "anime:Kurama": ["no", "Kurama fights with Tailed Beast Balls, claws, jaws and nine tails and never uses a bow or crossbow."],
  "lotr:Helm Hammerhand": ["no", "Helm Hammerhand does not fight with a bow or crossbow."],
+ "lotr:Helm Hammerhand|Wraith of the Hornburg": ["no", "On these hunts he carries no weapon at all, so no bow."],
  "lotr:Héra": ["yes", "The War of the Rohirrim (2024): with a mûmak at her heels, Héra shoots an arrow to rouse the lake creature that destroys it.", "https://themoviespoiler.com/?p=4420"],
  "lotr:Wulf": ["yes", "The War of the Rohirrim (2024): Wulf shoots Prince Haleth with a bow in the battle for Edoras.", "https://listofdeaths.fandom.com/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim"],
  "lotr:Fréaláf Hildeson": ["yes", "The War of the Rohirrim (2024): Fréaláf shoots Dunlendings with his bow.", "https://listofdeaths.fandom.com/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim"],

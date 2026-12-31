@@ -1811,6 +1811,7 @@
  "actionmovies:Maturin": ["no", "He is a Guardian of the Beam, a cosmic duty; no story gives the Turtle a crown, throne or royal title."],
  "anime:Kurama": ["no", "The strongest of the Tailed Beasts, but the nine have no king and it holds no royal title."],
  "lotr:Helm Hammerhand": ["yes", "The Return of the King, Appendix A: Helm reigns as the ninth King of Rohan.", "https://tolkiengateway.net/wiki/Helm"],
+ "lotr:Helm Hammerhand|Wraith of the Hornburg": ["yes", "The Return of the King, Appendix A: the hunter in the snow is the reigning ninth King of Rohan.", "https://tolkiengateway.net/wiki/Helm"],
  "lotr:Héra": ["yes", "The War of the Rohirrim (2024): Héra is the daughter of King Helm, a princess of Rohan by birth who is offered the crown and declines it.", "https://tolkiengateway.net/wiki/Helm%27s_daughter"],
  "lotr:Wulf": ["no", "Wulf only calls himself King of Rohan after seizing Edoras by force; he has no royal birth and was never crowned."],
  "lotr:Fréaláf Hildeson": ["yes", "The Return of the King, Appendix A: Fréaláf is crowned the tenth King of Rohan.", "https://tolkiengateway.net/wiki/Fr%C3%A9al%C3%A1f"],

@@ -925,13 +925,13 @@
   },
   "totals": {
     "characters": 1508,
-    "forms": 336,
+    "forms": 337,
     "abilityGranted": 2583,
     "abilityMissing": 15513,
     "traitGranted": 1114,
     "traitRejected": 168,
     "traitUnreviewed": 4750,
-    "formTagsPending": 5376
+    "formTagsPending": 5392
   },
   "byPool": {
     "nba": {
@@ -70094,6 +70094,67 @@
         "origin": "The Fellowship of the Ring · Saruman of Many Colours",
         "continuity": "Tolkien books",
         "combatAbilityRegistered": false,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
+      }
+    ],
+    "lotr:Helm Hammerhand": [
+      {
+        "name": "Wraith of the Hornburg",
+        "origin": "The Long Winter siege: Helm hunts Wulf's camp alone at night until the Dunlendings take him for a wraith (Appendix A; The War of the Rohirrim, 2024)",
+        "continuity": "The War of the Rohirrim (2024) and The Lord of the Rings, Appendix A",
+        "combatAbilityRegistered": true,
         "abilityTags": {
           "flight": {
             "decision": "needs-form-specific-review"

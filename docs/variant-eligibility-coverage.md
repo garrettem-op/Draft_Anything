@@ -12,9 +12,9 @@ and need no record.
 
 | | Count |
 | --- | ---: |
-| Catalog forms | 336 |
-| Forms with at least one reviewed decision | 336 |
-| Reviewed form decisions | 4156 |
+| Catalog forms | 337 |
+| Forms with at least one reviewed decision | 337 |
+| Reviewed form decisions | 4171 |
 | Forms with no reviewed decision (follow-up) | 0 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -197,6 +197,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | lotr:Gandalf → Gandalf the White | magic, psychic, fire, healing | flight, aquatic, ice, electric, tech, stealth, teleport, giants, red, kids, mortal |
 | lotr:Gandalf → Olórin (Uncloaked Maia) | magic, psychic, fire, stealth | flight, aquatic, ice, electric, tech, teleport, healing, giants, red, kids, mortal |
 | lotr:Gollum (Sméagol) → Sméagol (Before the Ring) | aquatic, mortal | stealth, flight, magic, psychic, fire, ice, electric, tech, teleport, healing, giants, red, kids |
+| lotr:Helm Hammerhand → Wraith of the Hornburg | stealth, mortal | flight, magic, psychic, aquatic, fire, ice, electric, tech, teleport, healing, giants, red, kids |
 | lotr:Morgoth (Melkor) → Melkor Unbound | magic, psychic, fire, ice, giants | mortal, flight, aquatic, electric, tech, stealth, teleport, healing, red, kids |
 | lotr:Saruman → Saruman of Many Colours | magic, psychic, fire, electric, tech | mortal, flight, aquatic, ice, stealth, teleport, healing, giants, red, kids |
 | lotr:Sauron → Annatar, Lord of Gifts | stealth, magic, psychic | mortal, flight, aquatic, fire, ice, electric, tech, teleport, healing, giants, red, kids |

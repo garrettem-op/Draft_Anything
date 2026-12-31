@@ -2511,6 +2511,15 @@
       "continuity": "Tolkien books"
     }
   ],
+  "lotr:Helm Hammerhand": [
+    {
+      "name": "Wraith of the Hornburg",
+      "changes": {"str": 3, "end": 3, "agi": 6, "spd": 3, "ref": 6, "acc": 6, "clu": 4, "iq": 8, "ldr": -12},
+      "origin": "The Long Winter siege: Helm hunts Wulf's camp alone at night until the Dunlendings take him for a wraith (Appendix A; The War of the Rohirrim, 2024)",
+      "continuity": "The War of the Rohirrim (2024) and The Lord of the Rings, Appendix A",
+      "source": "https://tolkiengateway.net/wiki/Helm"
+    }
+  ],
   "lotr:Beorn": [
     {
       "name": "Beorn (Bear Form)",

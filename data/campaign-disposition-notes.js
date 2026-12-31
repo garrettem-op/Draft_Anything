@@ -40233,6 +40233,64 @@ const notes={
    "Helm Hammerhand is a grown man who takes a full part in the war, not a child or a student hero."
   ]
  },
+ "lotr:Helm Hammerhand|Wraith of the Hornburg": {
+  "flight": [
+   "no",
+   "He goes on foot through the snow by a hidden way out of the fortress; the wraith never flies, whatever frightened men say."
+  ],
+  "magic": [
+   "no",
+   "The wraith is a story his enemies tell. Helm is a living man with bare hands, no spell and no enchanted thing."
+  ],
+  "psychic": [
+   "no",
+   "The dread he spreads is ordinary fear of a killer in the dark; he reads no minds and controls nobody by thought."
+  ],
+  "aquatic": [
+   "no",
+   "He hunts across snowfields and through a siege camp; he neither fights under water nor commands it."
+  ],
+  "fire": [
+   "no",
+   "He kills with his bare hands in the cold and dark; he neither throws nor commands flame."
+  ],
+  "ice": [
+   "no",
+   "The Long Winter is weather he endures and hides in; he does not command cold, and it kills him in the end."
+  ],
+  "electric": [
+   "no",
+   "He has only his bare hands on these hunts; no lightning and no shock weapon."
+  ],
+  "tech": [
+   "no",
+   "He carries no weapon at all on the hunts, let alone a gadget, powered armor or electronics."
+  ],
+  "teleport": [
+   "no",
+   "He seems to come from nowhere because he uses hidden passages and the dark; he walks every step of the way."
+  ],
+  "healing": [
+   "no",
+   "He goes out wounded and starving and gets no better; he closes no wounds, his own or other people's."
+  ],
+  "giants": [
+   "no",
+   "In his last stand he is drawn towering over the Dunlendings at more than seven feet, still short of the roughly eight-foot giants line, and he is a man of ordinary kind."
+  ],
+  "women": [
+   "no",
+   "Helm is male and is called king and he in the book and the film, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "He is clad in white; the blood on his hands does not make red the color of his costume or body."
+  ],
+  "kids": [
+   "no",
+   "Helm is an old king with grown children, not a child or a student hero."
+  ]
+ },
  "lotr:Huan the Hound": {
   "flight": [
    "no",
