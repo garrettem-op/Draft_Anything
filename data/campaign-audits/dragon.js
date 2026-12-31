@@ -1793,6 +1793,13 @@
  "anime:Android 18": ["no", "Android 18 is a human-based cyborg, not a dragon, and never turns into one."],
  "anime:Krillin": ["no", "Krillin is a human martial artist, not a dragon, and never turns into one."],
  "anime:Master Roshi": ["no", "Roshi is an elderly human martial artist, not a dragon, and never turns into one."],
- "anime:Master Roshi|MAX Power": ["no", "Roshi is an elderly human martial artist, not a dragon, and never turns into one."]
+ "anime:Master Roshi|MAX Power": ["no", "Roshi is an elderly human martial artist, not a dragon, and never turns into one."],
+ "games:Sun Wukong": ["no", "Wukong is an immortal monkey born from a magic stone, not a dragon, and never turns into one."],
+ "games:Sun Wukong|Law of Heaven and Earth": ["no", "Wukong is an immortal monkey born from a magic stone, not a dragon, and never turns into one."],
+ "actionmovies:Godzilla": ["no", "Godzilla is an ancient amphibious Titan, a giant reptile-like animal, not a dragon, and never turns into one."],
+ "actionmovies:Godzilla|Thermonuclear Godzilla": ["no", "Godzilla is an ancient amphibious Titan, a giant reptile-like animal, not a dragon, and never turns into one."],
+ "actionmovies:Godzilla|Evolved Godzilla": ["no", "Godzilla is an ancient amphibious Titan, a giant reptile-like animal, not a dragon, and never turns into one."],
+ "actionmovies:Maturin": ["no", "Maturin is a cosmic turtle older than the universe, not a dragon, and never turns into one."],
+ "anime:Kurama": ["no", "Kurama is a giant nine-tailed fox made of chakra, not a dragon, and never turns into one."]
 };
 })(typeof window!=='undefined'?window:globalThis);

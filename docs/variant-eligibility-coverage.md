@@ -12,9 +12,9 @@ and need no record.
 
 | | Count |
 | --- | ---: |
-| Catalog forms | 327 |
-| Forms with at least one reviewed decision | 327 |
-| Reviewed form decisions | 4109 |
+| Catalog forms | 330 |
+| Forms with at least one reviewed decision | 330 |
+| Reviewed form decisions | 4132 |
 | Forms with no reviewed decision (follow-up) | 0 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -36,6 +36,8 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | actionmovies:Connor MacLeod → Dark Quickening | healing | red, kids, mortal |
 | actionmovies:Connor MacLeod → Sorcerer’s Quickening | magic, healing | red, kids, mortal |
 | actionmovies:Connor MacLeod → Winner of the Prize | psychic | red, kids, mortal, healing |
+| actionmovies:Godzilla → Evolved Godzilla | aquatic, healing, giants | red, kids, mortal |
+| actionmovies:Godzilla → Thermonuclear Godzilla | aquatic, fire, healing, giants | red, kids, mortal |
 | anime:Broly → Legendary Super Saiyan (Full Power) | flight | red, kids, mortal |
 | anime:Cell → Super Perfect Cell | flight, teleport, healing | red, kids, mortal |
 | anime:Frieza → Black Frieza | flight, psychic | red, kids, mortal |
@@ -173,6 +175,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | games:Sonic the Hedgehog → Sonic the Werehog | flight, teleport, kids | giants, magic, psychic, aquatic, fire, ice, electric, tech, stealth, healing, red, mortal |
 | games:Sonic the Hedgehog → Super Sonic | flight, teleport, kids | magic, psychic, aquatic, fire, ice, electric, tech, stealth, healing, giants, red, mortal |
 | games:Spawn → Angel Form (Armageddon) | flight, magic, psychic, fire, teleport, healing | stealth, red, kids, mortal |
+| games:Sun Wukong → Law of Heaven and Earth | flight, magic, aquatic, fire, healing, giants | stealth, red, kids, mortal |
 | games:Tails → Super Tails | flight, aquatic, tech, kids | magic, psychic, fire, ice, electric, stealth, teleport, healing, giants, red, mortal |
 | games:Winston → Primal Rage Winston | — | tech, flight, magic, psychic, aquatic, fire, ice, electric, stealth, teleport, healing, giants, red, kids, mortal |
 | games:Zelda → Light Dragon Zelda | flight, giants, magic, psychic, teleport | aquatic, fire, ice, electric, tech, stealth, healing, red, kids, mortal |

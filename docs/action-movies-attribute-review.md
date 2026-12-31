@@ -237,3 +237,49 @@ Storm Shadow (Lee Byung-hun) in G.I. Joe: The Rise of Cobra (2009) and G.I. Joe:
 | ldr | 80 | Leads the Arashikage after the Hard Master |
 
 [Storm Shadow (G.I. Joe)](https://en.wikipedia.org/wiki/Storm_Shadow_(G.I._Joe))
+
+### Godzilla
+
+Godzilla (2014 film) and its MonsterVerse sequels King of the Monsters (2019), Godzilla vs. Kong (2021) and Godzilla x Kong: The New Empire (2024), with the MonsterVerse comics. Toho's Godzillas, Shin Godzilla and Godzilla Minus One are separate continuities and are not counted
+
+MonsterVerse films: 108.2 m tall, survives a hydrogen bomb, kills the MUTOs, King Ghidorah, Scylla and Tiamat. Slow and heavy on land; other Titans bow to him, so Leadership is high.
+
+| Attribute | Rating | Basis |
+| --- | ---: | --- |
+| spd | 62 | Movement speed |
+| agi | 42 | Agility |
+| str | 98 | Strength |
+| siz | 99 | Body size |
+| lep | 30 | Jumping |
+| end | 98 | Durability and stamina |
+| tch | 72 | Fighting technique |
+| acc | 84 | Accuracy |
+| ref | 66 | Reactions |
+| iq | 66 | Tactical sense and knowledge |
+| clu | 95 | Composure under pressure |
+| ldr | 90 | Leadership |
+
+[Wikizilla](https://wikizilla.org/wiki/Godzilla_(GVK)) · [Heroes Wiki](https://hero.fandom.com/wiki/Godzilla_(MonsterVerse)) · [Wikizilla](https://wikizilla.org/wiki/Justice_League_vs._Godzilla_vs._Kong_issue_2)
+
+### Maturin
+
+It: Welcome to Derry (2025 film-universe series
+
+Stephen King's It and The Dark Tower, with It: Welcome to Derry: created the universe, beat It before the Earth existed and guards a Beam of the Dark Tower. Vast, ancient and wise, but slow and reluctant to act.
+
+| Attribute | Rating | Basis |
+| --- | ---: | --- |
+| spd | 14 | Movement speed |
+| agi | 10 | Agility |
+| str | 96 | Strength |
+| siz | 99 | Body size |
+| lep | 8 | Jumping |
+| end | 98 | Durability and stamina |
+| tch | 62 | Fighting technique |
+| acc | 74 | Accuracy |
+| ref | 42 | Reactions |
+| iq | 98 | Tactical sense and knowledge |
+| clu | 90 | Composure under pressure |
+| ldr | 82 | Leadership |
+
+[SYFY](https://www.syfy.com/syfy-wire/it-welcome-to-derry-bonus-episode-shows-pennywise-mortal-enemy-maturin) · [TVLine](https://www.tvline.com/2305038/it-welcome-to-derry-halloween-special-episode-recap-ending-explained/) · [Stephen King Wiki](https://stephenking.fandom.com/wiki/Maturin) · [LitCharts](https://www.litcharts.com/lit/it/characters/the-turtle) · [FandomWire](https://fandomwire.com/it-welcome-to-derry-halloween-special-explains-how-pennywise-was-trapped/) · [SlashFilm](https://www.slashfilm.com/2303352/it-welcome-to-derry-halloween-episode-stephen-king-maturin-debut/)

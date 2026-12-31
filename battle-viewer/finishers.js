@@ -126,6 +126,8 @@ games:Shao Kahn|General Shao | Spin Cycle | whirl color=#d63a34 word="SPIN CYCLE
 games:Motaro | Brain Blast | beam color=#5dff7a size=1.1 | @ https://www.shacknews.com/article/137049/fatalities-mortal-kombat-1
 games:Kratos | Blades of Chaos | rush color=#ff8a2a through | @ God of War; guest in Mortal Kombat (2011)
 games:Spawn | Hellspawn | toasty color=#46ff6a word="HELLFIRE!" | @ Spawn; guest in Mortal Kombat 11
+games:Sun Wukong | As You Will, Gold-Banded Staff | monkeyking | @ Black Myth: Wukong (2024): hair clones, Immobilize and the pillar slam; Journey to the West
+games:Sun Wukong|Law of Heaven and Earth | Pillar of Heaven | monkeyking giant | @ Journey to the West, ch. 3 and 6
 // Guest fighters
 actionmovies:T-800 (Terminator 2) | I'll Be Back | shoot say="I'll be back." walk | @ https://www.denofgeek.com/games/mortal-kombat-fatalities/
 actionmovies:T-1000 | Liquid Blades | rush color=#c8d2dc through | @ Terminator 2: Judgment Day (1991); guest in Mortal Kombat 1
@@ -413,6 +415,10 @@ actionmovies:Leonidas | This Is Sparta | pit say="This is Sparta!" | @ 300 (2006
 actionmovies:John Wick | Yeah, I'm Back | shoot walk say="Yeah. I'm thinking I'm back." | @ John Wick (2014)
 actionmovies:Imhotep | Life Drain | souls close color=#d8a45a | @ The Mummy (1999)
 actionmovies:Pennywise | You'll Float Too | chomp kind=plain color=#f4f1e8 self say="You'll float too!" | @ It (2017)
+actionmovies:Godzilla | Kiss of Death | atomic kiss color=#7fd0ff | @ Godzilla (2014), the end of the female MUTO
+actionmovies:Godzilla|Thermonuclear Godzilla | Thermonuclear Pulse | atomic pulse color=#ff8a2a | @ Godzilla: King of the Monsters (2019), Boston
+actionmovies:Godzilla|Evolved Godzilla | Evolved Atomic Breath | atomic charge color=#ff5ad0 | @ Godzilla x Kong: The New Empire (2024)
+actionmovies:Maturin | Cage of the Falling Star | fallingstar color=#c9a8ff | @ It: Welcome to Derry, A Story of Derry (2026); his line is from It (1986)
 actionmovies:Maximus Decimus Meridius | Are You Not Entertained? | iai cuts=1 neck color=#dfe7f2 say="Are you not entertained?" | @ Gladiator (2000)
 actionmovies:Achilles | Is There No One Else? | champion | @ (GMAN) Troy (2004), against Boagrius in the opening
 actionmovies:Jason Bourne | Treadstone | flurry | @ (GMAN) The Bourne Identity (2002)
@@ -438,6 +444,7 @@ actionmovies:Frankenstein's Monster | It's Alive | piledriver | @ Frankenstein (
 // Anime
 anime:Saitama | Serious Punch | onepunch size=1.2 color=#ffffff word="SERIOUS PUNCH!" say="OK." | @ https://www.ranker.com/list/instant-finish-anime-techniques/anna-lindwasser
 anime:Beerus | Hakai | dust palm color=#c98bff say="Hakai." | @ https://www.ranker.com/list/instant-finish-anime-techniques/anna-lindwasser
+anime:Kurama | Tailed Beast Ball | beastbomb color=#9a4ae0 | @ Naruto; https://naruto.fandom.com/wiki/Kurama
 anime:Satoru Gojo | Hollow Purple | beam pose=point color=#a65cff size=1.7 say="Hollow Purple." | @ Jujutsu Kaisen
 anime:Frieza | Death Ball | squash obj=ball color=#ff5a2a size=1.8 pose=point | @ Dragon Ball Z
 anime:Vegeta | Final Flash | beam pose=palm color=#ffe45c size=1.6 say="Final Flash!" | @ https://tvtropes.org/pmwiki/pmwiki.php/Main/Fatality

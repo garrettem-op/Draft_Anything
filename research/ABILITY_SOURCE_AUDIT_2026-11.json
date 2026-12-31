@@ -1,19 +1,19 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "8015d4ba30062f106674d367b31806657f5eeab877aef0f42468f5b77fbc833b",
- "grants": 2535,
+ "indexDigest": "7f657c00a165de4f72e201da6e63b53124f20a67c0ee3318c9e1745d0346f82a",
+ "grants": 2550,
  "totals": {
   "owner-ruling": 38,
   "corroborated": 11,
-  "credible": 1476,
+  "credible": 1491,
   "needs-review": 755,
   "investigate": 0,
   "unsourced": 255
  },
  "checkedBy": {
   "owner": 38,
-  "review": 449,
+  "review": 464,
   "automated": 1793,
   "none": 255
  },
@@ -53,7 +53,7 @@
   "games": {
    "owner-ruling": 2,
    "corroborated": 0,
-   "credible": 254,
+   "credible": 260,
    "needs-review": 79,
    "investigate": 0,
    "unsourced": 17
@@ -101,7 +101,7 @@
   "anime": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 49,
+   "credible": 53,
    "needs-review": 0,
    "investigate": 0,
    "unsourced": 0
@@ -117,7 +117,7 @@
   "actionmovies": {
    "owner-ruling": 1,
    "corroborated": 0,
-   "credible": 63,
+   "credible": 68,
    "needs-review": 0,
    "investigate": 0,
    "unsourced": 0
@@ -127,7 +127,7 @@
   "flight": {
    "owner-ruling": 6,
    "corroborated": 0,
-   "credible": 237,
+   "credible": 238,
    "needs-review": 125,
    "investigate": 0,
    "unsourced": 73
@@ -135,7 +135,7 @@
   "magic": {
    "owner-ruling": 5,
    "corroborated": 2,
-   "credible": 180,
+   "credible": 181,
    "needs-review": 50,
    "investigate": 0,
    "unsourced": 14
@@ -143,7 +143,7 @@
   "psychic": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 131,
+   "credible": 133,
    "needs-review": 68,
    "investigate": 0,
    "unsourced": 21
@@ -151,7 +151,7 @@
   "aquatic": {
    "owner-ruling": 1,
    "corroborated": 4,
-   "credible": 40,
+   "credible": 42,
    "needs-review": 32,
    "investigate": 0,
    "unsourced": 38
@@ -159,7 +159,7 @@
   "fire": {
    "owner-ruling": 1,
    "corroborated": 3,
-   "credible": 114,
+   "credible": 116,
    "needs-review": 30,
    "investigate": 0,
    "unsourced": 15
@@ -191,7 +191,7 @@
   "stealth": {
    "owner-ruling": 8,
    "corroborated": 0,
-   "credible": 147,
+   "credible": 148,
    "needs-review": 94,
    "investigate": 0,
    "unsourced": 4
@@ -207,7 +207,7 @@
   "healing": {
    "owner-ruling": 1,
    "corroborated": 0,
-   "credible": 104,
+   "credible": 107,
    "needs-review": 122,
    "investigate": 0,
    "unsourced": 12
@@ -215,7 +215,7 @@
   "giants": {
    "owner-ruling": 6,
    "corroborated": 2,
-   "credible": 70,
+   "credible": 73,
    "needs-review": 28,
    "investigate": 0,
    "unsourced": 7
@@ -224,16 +224,16 @@
  "communityOnly": {
   "owner-ruling": 31,
   "corroborated": 1,
-  "credible": 1179,
+  "credible": 1191,
   "needs-review": 693,
   "investigate": 0,
   "unsourced": 0
  },
  "hosts": {
   "community\tminecraft.wiki": 7,
-  "community\ten.wikipedia.org": 673,
+  "community\ten.wikipedia.org": 677,
   "official\ttombraider.com": 1,
-  "community\t*.fandom.com": 1001,
+  "community\t*.fandom.com": 1006,
   "official\tstarwars.com": 33,
   "official\tmarvel.com": 13,
   "community\tvimeo.com": 1,
@@ -247,7 +247,7 @@
   "community\tzeldawiki.wiki": 12,
   "official\td23.com": 8,
   "official\tpixar.com": 1,
-  "editorial\tsyfy.com": 1,
+  "editorial\tsyfy.com": 2,
   "editorial\tsideshow.com": 1,
   "editorial\tthemarysue.com": 1,
   "editorial\tfxguide.com": 1,
@@ -280,7 +280,7 @@
   "community\tthewitcher3.wiki.fextralife.com": 2,
   "community\twikirby.com": 13,
   "community\tgame8.co": 1,
-  "community\tgamerguides.com": 1,
+  "community\tgamerguides.com": 2,
   "community\twikibound.info": 2,
   "community\traymanpc.com": 2,
   "official\tcsassets.nintendo.com": 1,
@@ -318,7 +318,10 @@
   "editorial\tfilmsite.org": 6,
   "dialogue\tthinkmovies.it": 1,
   "editorial\tgamerant.com": 3,
-  "community\tamericanliterature.com": 1
+  "community\tamericanliterature.com": 1,
+  "editorial\tpcgamer.com": 1,
+  "community\twikizilla.org": 2,
+  "editorial\ttvline.com": 1
  },
  "conditions": [
   {
@@ -17558,6 +17561,84 @@
    "source": "https://www.cbr.com/spawn-overpowered-90s-icon/"
   },
   {
+   "id": "games:Sun Wukong",
+   "pool": "games",
+   "character": "Sun Wukong",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://www.pcgamer.com/au/games/action/black-myth-wukong-has-the-most-bombastic-action-game-opening-since-2010s-greats-god-of-war-3-and-asuras-wrath/"
+  },
+  {
+   "id": "games:Sun Wukong",
+   "pool": "games",
+   "character": "Sun Wukong",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Sun_Wukong"
+  },
+  {
+   "id": "games:Sun Wukong",
+   "pool": "games",
+   "character": "Sun Wukong",
+   "tag": "aquatic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Sun_Wukong"
+  },
+  {
+   "id": "games:Sun Wukong",
+   "pool": "games",
+   "character": "Sun Wukong",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://gamerguides.com/black-myth-wukong/guide/walkthrough/chapter-6/the-great-sage-s-broken-shell-boss-guide"
+  },
+  {
+   "id": "games:Sun Wukong",
+   "pool": "games",
+   "character": "Sun Wukong",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Sun_Wukong"
+  },
+  {
+   "id": "games:Sun Wukong",
+   "pool": "games",
+   "character": "Sun Wukong",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Sun_Wukong"
+  },
+  {
    "id": "pokemon:Bulbasaur",
    "pool": "pokemon",
    "character": "Bulbasaur",
@@ -34328,6 +34409,58 @@
    "source": "https://dragonball.fandom.com/wiki/Krillin"
   },
   {
+   "id": "anime:Kurama",
+   "pool": "anime",
+   "character": "Kurama",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://naruto.fandom.com/wiki/Kurama"
+  },
+  {
+   "id": "anime:Kurama",
+   "pool": "anime",
+   "character": "Kurama",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://naruto.fandom.com/wiki/Kurama"
+  },
+  {
+   "id": "anime:Kurama",
+   "pool": "anime",
+   "character": "Kurama",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://naruto.fandom.com/wiki/Kurama"
+  },
+  {
+   "id": "anime:Kurama",
+   "pool": "anime",
+   "character": "Kurama",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://naruto.fandom.com/wiki/Kurama"
+  },
+  {
    "id": "invincible:Invincible",
    "pool": "invincible",
    "character": "Invincible",
@@ -35847,6 +35980,71 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Storm_Shadow_(G.I._Joe)"
+  },
+  {
+   "id": "actionmovies:Godzilla",
+   "pool": "actionmovies",
+   "character": "Godzilla",
+   "tag": "aquatic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://hero.fandom.com/wiki/Godzilla_(MonsterVerse)"
+  },
+  {
+   "id": "actionmovies:Godzilla",
+   "pool": "actionmovies",
+   "character": "Godzilla",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://wikizilla.org/wiki/Godzilla_(GVK)"
+  },
+  {
+   "id": "actionmovies:Godzilla",
+   "pool": "actionmovies",
+   "character": "Godzilla",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://wikizilla.org/wiki/Godzilla_(GVK)"
+  },
+  {
+   "id": "actionmovies:Maturin",
+   "pool": "actionmovies",
+   "character": "Maturin",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://www.tvline.com/2305038/it-welcome-to-derry-halloween-special-episode-recap-ending-explained/"
+  },
+  {
+   "id": "actionmovies:Maturin",
+   "pool": "actionmovies",
+   "character": "Maturin",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://www.syfy.com/syfy-wire/it-welcome-to-derry-bonus-episode-shows-pennywise-mortal-enemy-maturin"
   }
  ]
 }

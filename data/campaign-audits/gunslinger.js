@@ -1793,6 +1793,13 @@
  "toons:Yogi Bear": ["no","Yogi Bear does not fire a handheld firearm or blaster in combat."],
  "toons:Yosemite Sam": ["yes","Hare Trigger (1945) onward: Yosemite Sam fights Bugs Bunny with his twin six-shooters.","https://en.wikipedia.org/wiki/Yosemite_Sam"],
  "toons:Zuko": ["no","Zuko does not fire a handheld firearm or blaster in combat."],
- "toons:Zuko|Blue Spirit Zuko": ["no","Blue Spirit Zuko, a form of Zuko: does not fire a handheld firearm or blaster in this form."]
+ "toons:Zuko|Blue Spirit Zuko": ["no","Blue Spirit Zuko, a form of Zuko: does not fire a handheld firearm or blaster in this form."],
+ "games:Sun Wukong": ["no", "Wukong fights with the size-changing staff Ruyi Jingu Bang and spells and never fires a handheld gun or blaster in combat."],
+ "games:Sun Wukong|Law of Heaven and Earth": ["no", "Wukong fights with the size-changing staff Ruyi Jingu Bang and spells and never fires a handheld gun or blaster in combat."],
+ "actionmovies:Godzilla": ["no", "Godzilla fights with atomic breath, claws, jaws and tail and never fires a handheld gun or blaster in combat."],
+ "actionmovies:Godzilla|Thermonuclear Godzilla": ["no", "Godzilla fights with atomic breath, claws, jaws and tail and never fires a handheld gun or blaster in combat."],
+ "actionmovies:Godzilla|Evolved Godzilla": ["no", "Godzilla fights with atomic breath, claws, jaws and tail and never fires a handheld gun or blaster in combat."],
+ "actionmovies:Maturin": ["no", "Maturin fights with cosmic power and his voice and never fires a handheld gun or blaster in combat."],
+ "anime:Kurama": ["no", "Kurama fights with Tailed Beast Balls, claws, jaws and nine tails and never fires a handheld gun or blaster in combat."]
 };
 })(typeof window!=='undefined'?window:globalThis);

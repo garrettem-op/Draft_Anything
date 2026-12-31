@@ -1,0 +1,159 @@
+{
+ "batchId": "Claude manual-research batch anime-20261231-beasts",
+ "schemaVersion": 1,
+ "pool": "anime",
+ "researchedBy": "Claude (claude-opus-5-6), 2026-12-31",
+ "method": "Wikipedia, the franchise wikis, game guides and press coverage. Each feat names its game, novel, film, episode or chapter.",
+ "characters": [
+  {
+   "id": "anime:Kurama",
+   "continuity": "Masashi Kishimoto's Naruto and Boruto manga and anime; Kurama as the free, full-size Nine-Tailed Fox. Naruto's chakra modes belong to Naruto and are not counted as its forms",
+   "summary": "Kurama is the Nine-Tailed Fox, the strongest of the nine Tailed Beasts made by the Sage of Six Paths. Hunted for its power, it was controlled by Madara's Sharingan, beaten by Hashirama and sealed into Naruto on the night it attacked Konoha. After years of hatred it came to trust Naruto, fought beside him in the Fourth Shinobi World War and gave its life in Baryon Mode against Isshiki.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy",
+     "elemental"
+    ],
+    "techniques": [
+     "Tailed Beast Ball",
+     "Nine-tail sweep",
+     "Shockwave roar",
+     "Fire and Wind Release",
+     "Healing chakra",
+     "Sensing hatred and distant chakra"
+    ],
+    "range": "melee / long-range bomb"
+   },
+   "defense": {
+    "mechanisms": [
+     "Heals its own injuries within seconds",
+     "A chakra body the size of the Hokage Rock"
+    ]
+   },
+   "weaknesses": [
+    "The Sharingan can seize control of it",
+    "Sealing jutsu"
+   ],
+   "depictions": [
+    {
+     "title": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "kind": "source"
+    },
+    {
+     "title": "Naruto Shippuden anime and The Last / Boruto films",
+     "kind": "sequel"
+    },
+    {
+     "title": "Boruto: Naruto Next Generations manga and anime (2016-)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Deceptively fast for its size"
+   ],
+   "limitations": [
+    "Killed by Baryon Mode; it was later reborn as a cub"
+   ],
+   "sources": [
+    {
+     "url": "https://naruto.fandom.com/wiki/Kurama",
+     "supports": "Naruto Wiki: Kurama: size, chakra, Tailed Beast Ball, healing, emotion sensing, fire and wind, its history with Madara, Hashirama, Minato and Naruto."
+    },
+    {
+     "url": "https://www.cbr.com/naruto-tailed-beasts-ranked/",
+     "supports": "CBR: the Tailed Beasts ranked: Kurama is the strongest and smartest of the nine, and fires a barrage of Tailed Beast Bombs."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Its roar knocked back five Tailed Beasts at once.",
+     "citation": "Naruto ch. 571, Fourth Shinobi World War (Naruto Wiki: Kurama)",
+     "depiction": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "source": 0
+    },
+    {
+     "claim": "Attacked Konoha under Obito's control until Minato sealed it into Naruto.",
+     "citation": "Naruto, the night of Naruto's birth (Naruto Wiki: Kurama)",
+     "depiction": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "source": 0
+    },
+    {
+     "claim": "Blasted Toneri's giant golem into space with a Tailed Beast Ball.",
+     "citation": "The Last: Naruto the Movie (2014) (Naruto Wiki: Kurama)",
+     "depiction": "Naruto Shippuden anime and The Last / Boruto films",
+     "source": 0
+    },
+    {
+     "claim": "Its roar alone breaks city blocks and scattered a massive Rasengan.",
+     "citation": "Naruto Shippuden (Naruto Wiki: Kurama)",
+     "depiction": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Five controlled Tailed Beasts",
+     "result": "win",
+     "citation": "See source",
+     "note": "Fourth Shinobi World War, ch. 571",
+     "depiction": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "source": 0
+    },
+    {
+     "opponent": "Hashirama Senju",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Subdued at the Valley of the End while under Madara's control",
+     "depiction": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "source": 0
+    },
+    {
+     "opponent": "Tobi (Obito Uchiha)",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Pulled from Kushina and put under his Sharingan the night Naruto was born",
+     "depiction": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "source": 0
+    },
+    {
+     "opponent": "Minato Namikaze",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Split and sealed at Konoha",
+     "depiction": "Naruto and Naruto Shippuden manga (Masashi Kishimoto, 1999-2014)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "psychic",
+     "claim": "Senses hatred and ill will in others and speaks mind to mind with Naruto, Himawari and the other Tailed Beasts in a shared inner world (Naruto Wiki: Kurama).",
+     "source": 0
+    },
+    {
+     "tag": "fire",
+     "claim": "Breathes fire with Fire Release and stirs up twisters with Wind Release in the anime (Naruto Wiki: Kurama).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Mends injuries in itself and others within seconds, and healed Naruto's fatal wound at the Valley of the End (Naruto Wiki: Kurama).",
+     "source": 0
+    },
+    {
+     "tag": "giants",
+     "claim": "About the size of the Hokage Rock: the giant toad Gamabunta only matches its torso (Naruto Wiki: Kurama).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Boruto: Two Blue Vortex is still being serialized; the reborn cub inside Himawari is not rated here."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-31. Campaign rulings are in data/campaign-dispositions/screenshot-beasts.cjs."
+  }
+ ]
+}

@@ -1793,6 +1793,13 @@
  "toons:Yogi Bear": ["no","Yogi Bear cannot change into other people, creatures or objects."],
  "toons:Yosemite Sam": ["no","Yosemite Sam cannot change into other people, creatures or objects."],
  "toons:Zuko": ["no","Zuko cannot change into other people, creatures or objects."],
- "toons:Zuko|Blue Spirit Zuko": ["no","Blue Spirit Zuko, a form of Zuko: cannot change into other people, creatures or objects in this form."]
+ "toons:Zuko|Blue Spirit Zuko": ["no","Blue Spirit Zuko, a form of Zuko: cannot change into other people, creatures or objects in this form."],
+ "games:Sun Wukong": ["yes", "Black Myth: Wukong (2024): turns into animals in his prologue duel with Erlang Shen, using his 72 Transformations.", "https://www.pcgamer.com/au/games/action/black-myth-wukong-has-the-most-bombastic-action-game-opening-since-2010s-greats-god-of-war-3-and-asuras-wrath/"],
+ "games:Sun Wukong|Law of Heaven and Earth": ["yes", "Journey to the West, chapter 6: the cosmic body is itself one of his changes, worn mid-duel between his animal shapes.", "https://journeytothewestresearch.com/tag/vishnu/"],
+ "actionmovies:Godzilla": ["no", "Godzilla keeps one body of his own and never changes into another person, creature or object."],
+ "actionmovies:Godzilla|Thermonuclear Godzilla": ["no", "Godzilla keeps one body of his own and never changes into another person, creature or object."],
+ "actionmovies:Godzilla|Evolved Godzilla": ["no", "Godzilla keeps one body of his own and never changes into another person, creature or object."],
+ "actionmovies:Maturin": ["no", "Maturin keeps one body of his own and never changes into another person, creature or object."],
+ "anime:Kurama": ["no", "Kurama keeps one body of its own and never changes into another person, creature or object."]
 };
 })(typeof window!=='undefined'?window:globalThis);
