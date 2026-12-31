@@ -196,7 +196,7 @@
       const kind = look.species || 'human';
       Object.assign(s, { species: kind, skin: TOY, ears: kind === 'human' ? 'human' : 'none', face: 'plain', back: null, aura: null, prop: null, headgear: null, helm: null, bare: kind === 'human' ? 0 : 1,
         tail: 0, scarf: null, emblem: null, ghostly: 0, claws: 0, number: '', sleeveless: 0, shell: 0, tentacles: 0, comb: 0, spikes: 0, horn: 0, crest: null, visor: null, stripe: null, cape: null,
-        eyes: null, cracks: 0, legs: null, belt: null, gloves: null, boots: null, mask: null, patch: null, chest: null, visorShape: null, arms4: 0, sleeves: null, collar: null, belly: null, earTip: null, lapels: null, top: null, trim: null, robe: null, drape: null, shoulders: null, tails: 0, dorsal: null, crackCol: null, fur: null, ruff: null, gown: 0, bell: 0, moon: null, hatCol: null, knife: 0 });
+        eyes: null, cracks: 0, legs: null, belt: null, gloves: null, boots: null, mask: null, patch: null, chest: null, visorShape: null, arms4: 0, sleeves: null, collar: null, belly: null, earTip: null, lapels: null, top: null, trim: null, robe: null, drape: null, shoulders: null, tails: 0, dorsal: null, crackCol: null, fur: null, ruff: null, gown: 0, bell: 0, moon: null, hatCol: null, knife: 0, serpent: 0, soft: 0, mane: null, orb: null, tuft: null, whisk: null, horns: null, brow: null, noArms: 0, tailFire: null, wing: null });
       if (kind !== 'human') s.hairStyle = 'none';
       Object.assign(s, look);
       if (kind !== 'human') { if (look.outfit) s.bare = look.bare || 0; else s.outfit = s.skin; }
@@ -256,6 +256,7 @@
     const circ = (px, py, r) => { c.beginPath(); c.arc(px, py, r, 0, 7); };
     const poly = pts => { c.beginPath(); pts.forEach((p, i) => i ? c.lineTo(p[0], p[1]) : c.moveTo(p[0], p[1])); c.closePath(); };
     const bw = 15 * s.bulk, HY = -20, skin = s.skin, ghost = s.ghostly ? .78 : 1;
+    const lizard = s.face === 'lizard', dragon = s.face === 'dragon', seahorse = s.face === 'seahorse', serpent = seahorse || dragon && !!s.serpent, wings = dragon && s.back === 'wings'; // the great reptiles, drawn side on
     // A fighting pose (moves.js) replaces the still arms and legs with jointed ones. The lowest foot stays on
     // the ground, so bending the knees lowers the body and a long stance raises it.
     const P = !bust && o.pose, RAD = Math.PI / 180, joints = {};
@@ -287,13 +288,40 @@
     if (!bust) {
       // behind the body
       if (s.back === 'cape') { poly([[-bw + 2, 8], [bw - 2, 8], [bw + 12, 47], [-bw - 12, 47]]); fs(s.cape || shade(s.outfit, .7)); }
-      if (s.back === 'wings') for (const d of [-1, 1]) { c.beginPath(); c.moveTo(d * (bw - 2), 12); c.quadraticCurveTo(d * (bw + 34), -14, d * (bw + 30), 12); c.quadraticCurveTo(d * (bw + 22), 16, d * (bw + 22), 24); c.quadraticCurveTo(d * (bw + 12), 22, d * (bw + 10), 30); c.quadraticCurveTo(d * bw, 26, d * (bw - 2), 12); fs(s.wing || shade(s.skin === TOY ? '#e8e6df' : s.skin, .82)); }
+      // A dragon's wings: long finger bones with skin stretched between them.
+      if (wings) for (const d of [-1, 1]) {
+        const w = s.wing || shade(skin, .78), z = s.soft ? .72 : 1, at = (x, y) => [d * (bw - 6 + x * z), 14 + (y - 14) * z], tips = [[72, -14], [66, 10], [50, 26], [28, 34]];
+        c.beginPath(); c.moveTo(...at(0, 12)); c.quadraticCurveTo(...at(14, -26), ...at(38, -44)); c.quadraticCurveTo(...at(62, -36), ...at(...tips[0]));
+        for (const [cx, cy, i] of [[56, -4, 1], [48, 10, 2], [31, 20, 3]]) c.quadraticCurveTo(...at(cx, cy), ...at(...tips[i]));
+        c.quadraticCurveTo(...at(14, 24), ...at(0, 30)); c.closePath(); fs(w);
+        c.lineWidth = 3; c.strokeStyle = shade(skin, .6); for (const p of tips.slice(1)) { c.beginPath(); c.moveTo(...at(38, -43)); c.quadraticCurveTo(...at((38 + p[0]) / 2 + 5, (p[1] - 43) / 2), ...at(...p)); c.stroke(); }
+        c.strokeStyle = INK; c.lineWidth = 2.4; const [hx, hy] = at(38, -44); poly([[hx - 3, hy + 3], [hx + d * 2, hy - 10], [hx + 4, hy + 3]]); fs('#e8e0c8');
+      }
+      else if (s.back === 'wings') for (const d of [-1, 1]) { c.beginPath(); c.moveTo(d * (bw - 2), 12); c.quadraticCurveTo(d * (bw + 34), -14, d * (bw + 30), 12); c.quadraticCurveTo(d * (bw + 22), 16, d * (bw + 22), 24); c.quadraticCurveTo(d * (bw + 12), 22, d * (bw + 10), 30); c.quadraticCurveTo(d * bw, 26, d * (bw - 2), 12); fs(s.wing || shade(s.skin === TOY ? '#e8e6df' : s.skin, .82)); }
       if (s.back === 'jet') for (const d of [-1, 1]) { poly([[d * 7 - 4, 47], [d * 7 + 4, 47], [d * 7, 60]]); c.fillStyle = '#ffb02e'; c.fill(); }
+      // The long body of a serpent dragon: a thick coil on the ground that thins out to the tail.
+      if (serpent) {
+        const K = seahorse ? [[-5, -8], [2, 5], [4, 19], [-5, 31], [-10, 42], [-2, 50], [9, 46], [8, 37], [1, 40]] : [[0, -6], [-13, 8], [-26, 22], [-20, 37], [4, 42], [30, 41], [45, 29], [42, 12], [53, 0], [68, -7]], N = 90, pt = [];
+        for (let i = 0; i <= N; i++) { const q = i / N * (K.length - 1), j = Math.min(K.length - 2, Math.floor(q)), t = q - j, [a, b, e, g] = [K[Math.max(0, j - 1)], K[j], K[j + 1], K[Math.min(K.length - 1, j + 2)]], cr = n => .5 * (2 * b[n] + (e[n] - a[n]) * t + (2 * a[n] - 5 * b[n] + 4 * e[n] - g[n]) * t * t + (3 * b[n] - a[n] - 3 * e[n] + g[n]) * t * t * t); pt.push([cr(0), cr(1), seahorse ? 2.4 + 11.5 * Math.pow(Math.max(0, Math.cos((i / N - .16) * 1.75)), 1.7) : 10.5 * (1 - Math.pow(i / N, 2.2) * .86)]); }
+        const side = (i, k) => { const p = pt[i], a = pt[Math.max(0, i - 1)], b = pt[Math.min(N, i + 1)], l = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1; return [p[0] - (b[1] - a[1]) / l * p[2] * k, p[1] + (b[0] - a[0]) / l * p[2] * k, (b[0] - a[0]) / l, (b[1] - a[1]) / l]; };
+        if (seahorse) { poly([[-6, 2], [-30, -4], [-25, 5], [-34, 11], [-25, 15], [-28, 25], [-5, 22]]); fs(s.dorsal || s.belly || shade(skin, 1.3)); c.lineWidth = 1.4; for (const [x, y] of [[-25, 5], [-25, 15]]) { c.beginPath(); c.moveTo(-6, 12); c.lineTo(x, y); c.stroke(); } c.lineWidth = 2.4; }
+        const mane = seahorse ? s.spikes && skin : s.mane || s.dorsal;
+        if (mane) for (let i = 3; i < N - 4; i += 5) { const [x, y, tx, ty] = side(i, .8), h = (s.mane ? 11 : 8) * (1 - i / N * .5); poly([[x - tx * 5, y - ty * 5], [x + tx * 5, y + ty * 5], [x + tx * 6 - ty * h, y + ty * 6 + tx * h]]); fs(mane); }
+        if (s.tuft || s.mane) { const e = pt[N]; for (const a of [-.9, -.35, .2]) { c.beginPath(); c.ellipse(e[0] + Math.cos(a) * 7, e[1] + Math.sin(a) * 7, 8, 3.6, a, 0, 7); fs(s.tuft || s.mane); } }
+        c.fillStyle = INK; for (const [x, y, w] of pt) { circ(x, y, w + 2.2); c.fill(); }
+        c.fillStyle = vis(skin); for (const [x, y, w] of pt) { circ(x, y, w); c.fill(); }
+        c.lineCap = 'butt'; c.strokeStyle = s.belly || shade(skin, 1.3); for (let i = 0; i < N; i += 1) { const [x, y] = side(i, -.5), [u, v] = side(i + 1, -.5); c.lineWidth = pt[i][2] * .75; c.beginPath(); c.moveTo(x, y); c.lineTo(u + (u - x) * .4, v + (v - y) * .4); c.stroke(); }
+        c.lineCap = 'round'; c.lineWidth = 1.1; c.strokeStyle = shade(skin, .6); for (let i = 4; i < N - 6; i += 5) { const a = side(i, -.15), b = side(i, -.86); c.beginPath(); c.moveTo(a[0], a[1]); c.lineTo(b[0], b[1]); c.stroke(); }
+        if (s.orb) { circ(-29, 27, 4.6); fs(s.orb); circ(56, -2, 4); fs(s.orb); }
+        c.strokeStyle = INK; c.lineWidth = 2.4;
+      }
       // A great reptile's tail, thick at the hips and tapering out behind, with small plates along the top.
-      if (s.face === 'lizard') {
+      if (lizard || dragon && !serpent) {
         const u = -bw;
         if (s.dorsal) for (const [x, y, z, a] of [[-1, 13, .72, -52], [-13, 22, .62, -34], [-25, 31, .5, -22], [-37, 35, .38, -12]]) plate(u + x, y, z, a);
         c.beginPath(); c.moveTo(u + 12, 16); c.bezierCurveTo(u - 6, 22, u - 16, 38, u - 36, 37); c.quadraticCurveTo(u - 50, 36, u - 54, 22); c.quadraticCurveTo(u - 60, 44, u - 38, 48); c.bezierCurveTo(u - 14, 52, u + 2, 48, u + 16, 42); c.closePath(); fs(shade(skin, .92));
+        if (s.tailFire) { for (const [k, col] of [[1, s.tailFire], [.55, '#fff3b0']]) { c.beginPath(); c.moveTo(u - 54 - 8 * k, 24); c.quadraticCurveTo(u - 54 - 12 * k, 24 - 16 * k, u - 54 + 2, 24 - 27 * k); c.quadraticCurveTo(u - 54 + 12 * k, 24 - 10 * k, u - 54 + 7 * k, 25); c.quadraticCurveTo(u - 54, 24 + 7 * k, u - 54 - 8 * k, 24); c.closePath(); if (k === 1) fs(col); else { c.fillStyle = col; c.fill(); } } }
+        else if (dragon && !s.soft) { poly([[u - 54, 6], [u - 63, 21], [u - 54, 25], [u - 46, 20]]); fs(s.dorsal || shade(skin, .7)); }
         c.lineWidth = 1.2; for (const [x, y] of [[-10, 38], [-20, 42], [-31, 43]]) { c.beginPath(); c.moveTo(u + x, y - 4); c.quadraticCurveTo(u + x - 4, y, u + x - 1, y + 5); c.stroke(); } c.lineWidth = 2.4;
       }
       else if (s.tail) { c.beginPath(); c.moveTo(bw - 3, 34); c.quadraticCurveTo(bw + 22, 38, bw + 18, 20); c.lineWidth = 6; c.strokeStyle = INK; c.stroke(); c.lineWidth = 3.2; c.strokeStyle = skin; c.stroke(); c.strokeStyle = INK; c.lineWidth = 2.4; }
@@ -305,7 +333,7 @@
         c.beginPath(); c.moveTo(...at(.8, 5.6)); c.quadraticCurveTo(...at(.92, 4.4), ...tip); c.quadraticCurveTo(...at(.92, -4.4), ...at(.8, -5.6)); c.closePath(); c.fillStyle = s.earTip || shade(skin, .6); c.fill();
       }
       // Jagged plates down the back, glowing at the edges: dorsal=<colour>.
-      if (s.dorsal) for (const [x, y, z, a] of s.face === 'lizard' ? [[-15, -38, .7, -28], [-bw - 1, -4, 1, -58], [-23, -22, 1.15, -46]] : [[-31, 14, .72, -58], [31, 14, .72, 58], [-26, -14, .95, -40], [26, -14, .95, 40], [-13, -34, 1.1, -16], [13, -34, 1.1, 16], [0, -38, 1.3, 0]]) plate(x, y, z, a);
+      if (s.dorsal) for (const [x, y, z, a] of serpent ? [] : dragon ? [[-bw + 1, 2, .6, -58], [-23, -10, .7, -52], [-21, -26, .6, -62]] : lizard ? [[-15, -38, .7, -28], [-bw - 1, -4, 1, -58], [-23, -22, 1.15, -46]] : [[-31, 14, .72, -58], [31, 14, .72, 58], [-26, -14, .95, -40], [26, -14, .95, 40], [-13, -34, 1.1, -16], [13, -34, 1.1, 16], [0, -38, 1.3, 0]]) plate(x, y, z, a);
       if (s.tentacles) for (let i = -2; i <= 2; i++) { c.beginPath(); c.moveTo(i * 6, 38); c.quadraticCurveTo(i * 9 + 4, 48, i * 10, 54); c.lineWidth = 6; c.stroke(); c.lineWidth = 3.4; c.strokeStyle = skin; c.stroke(); c.strokeStyle = INK; c.lineWidth = 2.4; }
       if (s.shell) { c.beginPath(); c.ellipse(0, 26, bw + 7, 20, 0, 0, 7); fs(s.shellCol || shade(skin, .6)); }
       // shell=2: a great domed shell that rises behind the head, ringed with plates and flecked with stars.
@@ -318,9 +346,9 @@
       // legs, arms, torso
       const legs = s.legs || (s.bare || s.species !== 'human' ? skin : shade(s.outfit, .62));
       const boots = s.boots || (s.species === 'human' ? INK : shade(skin, .75)), hands = s.gloves || (s.claws && s.species === 'creature' ? shade(skin, .8) : skin);
-      if (P) { if (!s.tentacles && !s.ghostly) { drawLimb(joints.lb, 9, legs, boots, true); drawLimb(joints.lf, 9, legs, boots, true); } }
-      else if (!s.tentacles && !s.ghostly) for (const d of [-1, 1]) { rr(d * (bw * .5) - 5.5, 36, 11, 13, 4); fs(legs); rr(d * (bw * .5) - 7, 45, 14, 6, 3); fs(s.boots || (s.species === 'human' ? INK : shade(skin, .75))); }
-      if (s.face === 'lizard') {
+      if (P) { if (!s.tentacles && !s.ghostly && !serpent) { drawLimb(joints.lb, 9, legs, boots, true); drawLimb(joints.lf, 9, legs, boots, true); } }
+      else if (!s.tentacles && !s.ghostly && !serpent) for (const d of [-1, 1]) { rr(d * (bw * .5) - 5.5, 36, 11, 13, 4); fs(legs); rr(d * (bw * .5) - 7, 45, 14, 6, 3); fs(s.boots || (s.species === 'human' ? INK : shade(skin, .75))); }
+      if (lizard || dragon && !serpent) {
         if (!P) for (const d of [-1, 1]) { c.beginPath(); c.ellipse(d * bw * .62, 35, 10.5, 11, d * -.2, 0, 7); fs(skin); }
         if (!P) for (const d of [-1, 1]) for (let i = -1; i <= 1; i++) { const x = d * (bw * .5) + i * 4.6; poly([[x - 2, 48], [x + 2, 48], [x, 53]]); c.fillStyle = '#f2ecd8'; c.fill(); c.lineWidth = 1; c.stroke(); c.lineWidth = 2.4; }
       }
@@ -329,21 +357,24 @@
       else if (s.robe) { poly([[-bw + 1, 28], [bw - 1, 28], [bw + 5, 50], [-bw - 5, 50]]); fs(s.robe); poly([[-4, 34], [4, 34], [7, 50], [-7, 50]]); c.fillStyle = s.belt || shade(vis(s.robe), 1.4); c.fill(); }
       const sleeve = s.sleeves || (s.bare || s.sleeveless || s.species !== 'human' ? skin : s.outfit);
       if (s.arms4) for (const d of [-1, 1]) { c.beginPath(); c.ellipse(d * (bw + 5), 30, 5.5 * Math.min(1.25, s.bulk), 10, d * -.5, 0, 7); fs(sleeve); circ(d * (bw + 10), 38, 4.4); fs(s.gloves || skin); }
-      if (P) { drawLimb(joints.ab, 7.5 * Math.min(1.25, s.bulk), sleeve, hands); nearArm = () => drawLimb(joints.af, 7.5 * Math.min(1.25, s.bulk), sleeve, hands); } // the near arm goes over the head, last
+      if (seahorse || serpent && s.noArms) { /* a water serpent has none */ }
+      else if (P) { drawLimb(joints.ab, 7.5 * Math.min(1.25, s.bulk), sleeve, hands); nearArm = () => drawLimb(joints.af, 7.5 * Math.min(1.25, s.bulk), sleeve, hands); } // the near arm goes over the head, last
       else for (const d of s.prop === 'cobra' ? [-1] : [-1, 1]) { c.beginPath(); c.ellipse(d * (bw + 4), 22, 5.5 * Math.min(1.25, s.bulk), 12, d * -.18, 0, 7); fs(sleeve); circ(d * (bw + 6), 33, 4.6); fs(s.gloves || (s.claws && s.species === 'creature' ? shade(skin, .8) : skin)); }
       // Wide bell sleeves that open towards the hand: bell=1.
       if (s.bell && !P) for (const d of [-1, 1]) { c.beginPath(); c.moveTo(d * (bw - 4), 11); c.quadraticCurveTo(d * (bw + 11), 14, d * (bw + 15), 35); c.quadraticCurveTo(d * (bw + 7), 42, d * (bw - 3), 35); c.closePath(); fs(sleeve); if (d < 0 || !s.moon) { circ(d * (bw + 8), 38, 4.4); fs(hands); } }
       if (s.claws && s.species === 'human' && !P) for (const d of [-1, 1]) for (let i = -1; i <= 1; i++) { c.beginPath(); c.moveTo(d * (bw + 6) + i * 2.2, 36); c.lineTo(d * (bw + 7) + i * 2.6, 47); c.strokeStyle = '#d8dee8'; c.lineWidth = 1.6; c.stroke(); c.strokeStyle = INK; c.lineWidth = 2.4; }
       if (s.ghostly) { c.beginPath(); c.moveTo(-bw, 12); c.lineTo(bw, 12); c.lineTo(bw + 3, 50); c.lineTo(bw / 2, 44); c.lineTo(0, 50); c.lineTo(-bw / 2, 44); c.lineTo(-bw - 3, 50); c.closePath(); fs(s.outfit); }
-      else if (s.face === 'lizard') { // sloping shoulders, wide hips
+      else if (serpent) { /* the coil is the body */ }
+      else if (lizard || dragon) { // sloping shoulders, wide hips
         c.beginPath(); c.moveTo(-15, 2); c.quadraticCurveTo(-bw, 8, -bw - 1, 27); c.quadraticCurveTo(-bw - 1, 42, -bw + 11, 42); c.lineTo(bw - 11, 42); c.quadraticCurveTo(bw + 1, 42, bw + 1, 27); c.quadraticCurveTo(bw, 8, 15, 2); c.closePath(); fs(skin); }
       else { rr(-bw, 9, bw * 2, 30, 8); fs(s.bare ? skin : s.outfit); }
       if (s.bare && s.species === 'human') { rr(-bw, 30, bw * 2, 9, 4); fs(s.outfit); }
       if (s.chest && !s.ghostly) { rr(-bw + 3.5, 12, bw * 2 - 7, 13, 4); fs(s.chest); }
       if (s.belt && !s.ghostly) { rr(-bw, 31, bw * 2, 5.5, 2); fs(s.belt); }
       // Banded belly scales of a reptile, or a turtle's plated underside.
-      if (s.face === 'lizard' || s.face === 'turtle') {
-        const w = bw * .6, t = s.face === 'lizard' ? 4 : 12, b = s.face === 'lizard' ? 40 : 37;
+      if (serpent) { /* drawn with the coil */ }
+      else if (lizard || dragon || s.face === 'turtle') {
+        const w = bw * .6, t = s.face === 'turtle' ? 12 : 4, b = s.face === 'turtle' ? 37 : 40;
         c.beginPath(); c.moveTo(-w * .7, t); c.quadraticCurveTo(-w * 1.25, (t + b) / 2, -w * .7, b); c.lineTo(w * .7, b); c.quadraticCurveTo(w * 1.25, (t + b) / 2, w * .7, t); c.closePath(); c.fillStyle = s.belly || shade(skin, 1.22); c.fill();
         c.lineWidth = 1.3; c.strokeStyle = shade(skin, .7); for (let y = t + 7; y < b - 2; y += 7) { c.beginPath(); c.moveTo(-w * .85, y); c.quadraticCurveTo(0, y + 3, w * .85, y); c.stroke(); } if (s.face === 'turtle') { c.beginPath(); c.moveTo(0, t); c.lineTo(0, b); c.stroke(); } c.strokeStyle = INK; c.lineWidth = 2.4;
       }
@@ -434,7 +465,7 @@
     if (s.comb) { for (const d of [-6, 0, 6]) { circ(d, HY - 26, 5); fs('#d63a34'); } }
     // One big horn on the brow, curving back: horn=1.
     if (s.horn) { c.beginPath(); c.moveTo(-8, HY - 22); c.quadraticCurveTo(-6, HY - 46, 15, HY - 56); c.quadraticCurveTo(7, HY - 40, 9, HY - 22); c.closePath(); fs(s.hornCol || s.helm || '#e6dcc0'); }
-    if (s.spikes) for (const d of [-16, -6, 6, 16]) { poly([[d - 4, HY - 20], [d, HY - 42 + Math.abs(d) * .5], [d + 4, HY - 20]]); fs(s.helm); }
+    if (s.spikes && !seahorse) for (const d of [-16, -6, 6, 16]) { poly([[d - 4, HY - 20], [d, HY - 42 + Math.abs(d) * .5], [d + 4, HY - 20]]); fs(s.helm); }
 
     // Extra heads beside or around the main one (heads=2 a second head, 3 one on each side, 6 a cluster).
     for (const [dx, dy, r] of (HEADS[s.heads] || [])) {
@@ -462,9 +493,73 @@
       c.restore(); c.strokeStyle = INK; c.lineWidth = bust ? 2 : 2.4;
     };
 
+    // A dragon's head from the side, on a long arched neck: a wedge of a skull, horns swept back, nostril ridge, spines behind the jaw.
+    // soft = friendly (closed mouth, round eye, no teeth). horns= swept, antlers, small or none; whisk = long whiskers; mane = hair.
+    const dragonHead = () => {
+      const edge = bust ? 2 : 2.4, soft = s.soft, horn = s.hornCol || '#e8e0c8', kind = s.horns || (soft ? 'small' : 'swept');
+      c.save(); c.translate(0, HY);
+      const horns = back => {
+        const o = back ? 7 : 0, col = back ? shade(horn[0] === '#' ? horn : '#e8e0c8', .75) : horn;
+        if (kind === 'swept') { c.beginPath(); c.moveTo(-10 + o, -13 - o * .3); c.quadraticCurveTo(-22 + o, -22, -42 + o, -36); c.quadraticCurveTo(-30 + o, -14, -16 + o, -5); c.closePath(); fs(col); }
+        if (kind === 'small') { c.beginPath(); c.moveTo(-9 + o, -15); c.quadraticCurveTo(-13 + o, -26, -22 + o, -32); c.quadraticCurveTo(-21 + o, -18, -16 + o, -9); c.closePath(); fs(col); }
+        if (kind === 'antlers') for (const [w, cc] of [[6.4, INK], [3, col]]) { c.lineWidth = w; c.strokeStyle = cc; c.beginPath(); c.moveTo(-9 + o, -14); c.quadraticCurveTo(-14 + o, -28, -30 + o, -40); c.moveTo(-15 + o, -27); c.lineTo(-12 + o, -40); c.moveTo(-22 + o, -34); c.lineTo(-34 + o, -31); c.stroke(); c.strokeStyle = INK; c.lineWidth = edge; }
+        if (kind === 'feelers') { for (const [w, cc] of [[5, INK], [2.2, skin]]) { c.lineWidth = w; c.strokeStyle = cc; c.beginPath(); c.moveTo(-4 + o, -16); c.quadraticCurveTo(-6 + o, -34, -20 + o, -36); c.stroke(); } c.strokeStyle = INK; c.lineWidth = edge; }
+        if (kind === 'fins') { poly([[-10 + o, -10], [-17 + o, -34], [-23 + o, -22], [-33 + o, -24], [-29 + o, -13], [-37 + o, -8], [-16 + o, 2]]); fs(s.hornCol || '#f2f2ee'); }
+      };
+      horns(1);
+      if (s.mane) for (const [x, y, a, l] of [[-8, -15, -2.5, 20], [-15, -7, -2.75, 24], [-18, 3, 3.1, 24], [-18, 13, 2.8, 23], [-14, 23, 2.55, 20]]) { c.save(); c.translate(x, y); c.rotate(a); c.beginPath(); c.moveTo(-5, -8); c.quadraticCurveTo(l * .7, -8, l, 1); c.quadraticCurveTo(l * .5, 9, -5, 8); c.closePath(); fs(s.mane); c.restore(); }
+      // neck and lower jaw
+      const foot = serpent ? 23 : 34;
+      c.beginPath(); c.moveTo(-14, foot); c.quadraticCurveTo(-29, 10, -18, -8); c.lineTo(4, -4); c.quadraticCurveTo(-4, 12, 12, foot); c.fillStyle = vis(skin); c.fill();
+      c.beginPath(); c.moveTo(-14, foot); c.quadraticCurveTo(-29, 10, -18, -8); c.moveTo(4, -4); c.quadraticCurveTo(-4, 12, 12, foot); c.stroke();
+      if (!serpent) { c.beginPath(); c.moveTo(-1, 9); c.quadraticCurveTo(-3, 20, 9, foot - 1.2); c.lineTo(0, foot - 1.2); c.quadraticCurveTo(-11, 20, -6, 8); c.closePath(); c.fillStyle = s.belly || shade(skin, 1.22); c.fill(); }
+      const teeth = (x0, x1, n, y, h) => { c.fillStyle = '#f6f2e4'; c.lineWidth = 1; for (let i = 0; i < n; i++) { const x = x0 + (x1 - x0) * i / (n - 1), q = y(x); poly([[x - 2, q], [x + 2, q], [x + .6, q + h]]); c.fill(); c.stroke(); } c.lineWidth = edge; };
+      if (!soft) {
+        c.beginPath(); c.moveTo(2, 2); c.lineTo(40, 3); c.lineTo(34, 13); c.lineTo(4, 12); c.closePath(); c.fillStyle = '#7a2230'; c.fill();
+        c.beginPath(); c.moveTo(-8, 5); c.quadraticCurveTo(10, 13, 37, 10); c.quadraticCurveTo(38, 16, 28, 17); c.quadraticCurveTo(8, 21, -8, 12); c.closePath(); fs(shade(skin, .88));
+        teeth(14, 33, 4, () => 11.6, -4.4);
+        for (const [x, y, a] of [[-10, 10, 2.6], [-13, 3, 2.95]]) { c.save(); c.translate(x, y); c.rotate(a); poly([[0, -4], [13, 0], [0, 4]]); fs(s.dorsal || horn); c.restore(); } // spines behind the jaw
+      } else { c.beginPath(); c.moveTo(-8, 4); c.quadraticCurveTo(6, 17, 28, 11); c.quadraticCurveTo(35, 8, 32, 3); c.closePath(); fs(shade(skin, .92)); }
+      // skull and upper jaw
+      c.beginPath(); c.moveTo(-18, 2); c.quadraticCurveTo(-21, -14, -6, -18);
+      if (soft) { c.quadraticCurveTo(8, -21, 15, -11); c.quadraticCurveTo(26, -10, 32, -7); c.quadraticCurveTo(38, -2, 33, 4); c.quadraticCurveTo(18, 9, 2, 5); }
+      else { c.quadraticCurveTo(5, -20, 11, -13); c.lineTo(27, -9); c.quadraticCurveTo(32, -15, 36, -10); c.quadraticCurveTo(46, -7, 43, 1); c.quadraticCurveTo(42, 5, 38, 4); c.quadraticCurveTo(20, 2, 3, 5); }
+      c.quadraticCurveTo(-4, 11, -11, 9); c.closePath(); fs(skin);
+      if (!soft) teeth(12, 39, 6, x => 3.4 + (x > 36 ? .6 : 0), 5);
+      c.fillStyle = INK; c.beginPath(); c.ellipse(soft ? 29 : 38, soft ? -3 : -6, 1.8, 1.2, -.5, 0, 7); c.fill();
+      if (s.whisk) for (const [y, dx, dy] of [[-3, 24, -20], [0, 25, 14]]) for (const [w, cc] of [[4.2, INK], [1.8, s.whisk]]) { c.lineWidth = w; c.strokeStyle = cc; c.beginPath(); c.moveTo(soft ? 30 : 38, y); c.bezierCurveTo(38 + dx * .5, y + dy * .1, 34 + dx, y + dy, 38 + dx * 1.1, y + dy * 1.1); c.stroke(); }
+      c.strokeStyle = INK; c.lineWidth = edge;
+      // eye
+      if (s.eyes && !soft) { c.beginPath(); c.ellipse(4, -7, 8, 6.4, 0, 0, 7); c.fillStyle = s.eyes + '55'; c.fill(); }
+      if (soft) { c.beginPath(); c.ellipse(5, -7, 5, 6, 0, 0, 7); c.fillStyle = '#fff'; c.fill(); c.lineWidth = 1.4; c.stroke(); c.beginPath(); c.ellipse(6.4, -6.6, 3.2, 4.4, 0, 0, 7); c.fillStyle = s.eyes || INK; c.fill(); c.beginPath(); c.ellipse(6.8, -6.4, 1.6, 2.7, 0, 0, 7); c.fillStyle = INK; c.fill(); c.fillStyle = '#fff'; circ(5.4, -8.6, 1.2); c.fill(); }
+      else { c.beginPath(); c.ellipse(4.6, -7, 4.6, 3.5, .15, 0, 7); c.fillStyle = s.eyes || '#f2d24a'; c.fill(); c.lineWidth = 1.3; c.stroke(); c.beginPath(); c.ellipse(5.4, -7, 1.1, 3, 0, 0, 7); c.fillStyle = INK; c.fill(); c.lineWidth = 3.4; c.beginPath(); c.moveTo(-4, -14); c.lineTo(11, -9.4); c.stroke(); }
+      if (s.brow) { c.beginPath(); c.moveTo(-5, -11); c.quadraticCurveTo(3, -22, 14, -15); c.quadraticCurveTo(8, -12, 4, -11); c.closePath(); c.lineWidth = 1.6; fs(s.brow); }
+      if (kind === 'fins' && s.orb) { poly([[7, -15], [9, -29], [14, -12]]); fs('#f2f2ee'); }
+      c.lineWidth = edge; horns(0); c.restore(); c.strokeStyle = INK; c.lineWidth = edge;
+    };
+
+    // A seahorse's head from the side: round, tipped down a little, with a long tube of a snout and a crown of fins.
+    const seahorseHead = () => {
+      c.save(); c.translate(-2, HY + 4); c.lineWidth = bust ? 2 : 2.4;
+      const fin = s.dorsal || s.belly || shade(skin, 1.3);
+      poly(s.spikes ? [[4, -16], [6, -38], [-5, -24], [-14, -40], [-15, -22], [-33, -31], [-24, -14], [-41, -9], [-25, -3], [-36, 10], [-14, 11]] : [[2, -16], [0, -31], [-9, -22], [-20, -31], [-20, -17], [-33, -14], [-24, -5], [-30, 6], [-14, 9]]); fs(s.spikes ? skin : fin);
+      c.beginPath(); c.moveTo(-14, 6); c.lineTo(-13, 24); c.lineTo(9, 24); c.lineTo(9, 8); c.closePath(); c.fillStyle = vis(skin); c.fill();
+      c.beginPath(); c.moveTo(-15, 7); c.quadraticCurveTo(-17, 16, -14, 22); c.moveTo(9, 10); c.quadraticCurveTo(8, 16, 12, 22); c.stroke();
+      c.beginPath(); c.moveTo(10, -4); c.quadraticCurveTo(22, 1, 37, 0); c.lineTo(40, -3); c.quadraticCurveTo(45, 4, 41, 12); c.lineTo(37, 10); c.quadraticCurveTo(22, 11, 8, 12); c.closePath(); fs(skin);
+      c.beginPath(); c.ellipse(41, 4.6, 2.2, 5, .1, 0, 7); c.fillStyle = '#2a2030'; c.fill();
+      c.beginPath(); c.ellipse(-3, -2, 18, 16.5, 0, 0, 7); fs(skin);
+      c.save(); c.beginPath(); c.moveTo(12, -3); c.lineTo(24, 1); c.lineTo(24, 10); c.lineTo(9, 10.5); c.closePath(); c.fillStyle = vis(skin); c.fill(); c.restore(); // snout runs into the face
+      c.beginPath(); c.ellipse(3, -5, 5.4, 6.4, 0, 0, 7); c.fillStyle = '#fff'; c.fill(); c.lineWidth = 1.4; c.stroke();
+      c.beginPath(); c.ellipse(4.6, -4.6, 3, 4.4, 0, 0, 7); c.fillStyle = s.eyes || '#b03a3a'; c.fill(); c.fillStyle = INK; circ(5, -4.4, 1.7); c.fill(); c.fillStyle = '#fff'; circ(3.8, -6.6, 1.2); c.fill();
+      if (s.spikes) { c.lineWidth = 3; c.beginPath(); c.moveTo(-3, -13); c.lineTo(10, -9); c.stroke(); }
+      c.restore(); c.strokeStyle = INK; c.lineWidth = 2.4;
+    };
+
     // head
     const mask = s.headgear === 'fullmask' || s.headgear === 'helmet';
-    if (s.face === 'lizard') lizardHead();
+    if (lizard) lizardHead();
+    else if (dragon) dragonHead();
+    else if (seahorse) seahorseHead();
     else { rr(-27, HY - 25, 54, 49, 21); fs(mask ? s.helm : s.face === 'skull' ? '#f2f2ee' : skin); }
 
     // hair
@@ -540,7 +635,7 @@
       for (const d of [-1, 1]) { rr(d * 11 - 6.5, ey - 3.5, 13, 6.5, 2); c.fillStyle = INK; c.fill(); circ(d * 17, HY - 6, 1.3); c.fill(); circ(d * 16, HY + 16, 1.3); c.fill(); }
       rr(-8, HY + 10, 16, 7.5, 1.5); c.lineWidth = 1.4; c.stroke(); for (const d of [-4, 0, 4]) { c.beginPath(); c.moveTo(d, HY + 10); c.lineTo(d, HY + 17.5); c.stroke(); } c.lineWidth = bust ? 2 : 2.4;
     }
-    else if (f === 'lizard') { /* its whole head is drawn above */ }
+    else if (lizard || dragon || seahorse) { /* its whole head is drawn above */ }
     else if (f === 'robot') { rr(-19, HY - 5, 38, 13, 5); fs('#1c2430'); c.fillStyle = '#6fe8ff'; circ(-9, HY + 1.5, 3.6); c.fill(); circ(9, HY + 1.5, 3.6); c.fill(); c.beginPath(); c.moveTo(-8, HY + 15); c.lineTo(8, HY + 15); c.stroke(); }
     else if (f === 'skull') { eye(-10, ey, 7, '#15151c'); eye(10, ey, 7, '#15151c'); poly([[0, HY + 9], [-3, HY + 14], [3, HY + 14]]); c.fillStyle = INK; c.fill(); for (let i = -2; i <= 2; i++) { c.beginPath(); c.moveTo(i * 4, HY + 17); c.lineTo(i * 4, HY + 22); c.stroke(); } }
     else if (f === 'ghost') { eye(-10, ey, 6.5, '#15151c'); eye(10, ey, 6.5, '#15151c'); c.beginPath(); c.ellipse(0, HY + 15, 4, 5, 0, 0, 7); c.fillStyle = INK; c.fill(); }
