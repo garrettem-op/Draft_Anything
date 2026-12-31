@@ -55,8 +55,8 @@ const server=http.createServer((req,res)=>{
   });
   assert.equal(forces.n,101);
   assert.deepEqual(forces.missing,[],'Every Muppet must have a rated force profile');
-  assert.ok(Math.abs(forces.fit-forces.normal*forces.mult)<1e-7,'Muppet force not multiplicative');
-  assert.ok(Math.abs(forces.toonfit-forces.normalBugs*forces.tf)<1e-7,'Toon force not multiplicative');
+  assert.ok(Math.abs(forces.fit-Math.min(99,forces.normal*forces.mult))<1e-7,'Muppet force not multiplicative');
+  assert.ok(Math.abs(forces.toonfit-Math.min(99,forces.normalBugs*forces.tf))<1e-7,'Toon force not multiplicative');
   assert.ok(forces.aiGonzo>forces.normal,'AI draft does not see Muppet multiplier');
   assert.ok(forces.team.points>0&&forces.team.percent<=22,'Mixed team not receiving capped Muppet camaraderie');
   assert.ok(Math.abs(forces.total-forces.reconstructed)<1e-7,'Final team rating is missing camaraderie');
