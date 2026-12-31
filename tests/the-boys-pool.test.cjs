@@ -59,3 +59,12 @@ test('fights the show settled hold, and close ones stay close', () => {
   assert.ok(r.hughie > .95, 'Homelander vs Hughie ' + r.hughie);
   assert.ok(r.noir > .52, 'Black Noir vs Kimiko ' + r.noir);
 });
+
+test('everyone has a height of their own, and only Giant Emma stands as a giant', async () => {
+  const { REAL, metres } = await import('../battle-viewer/open/sizes.js');
+  for (const n of NAMES) {
+    const id = 'theboys:' + n.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+    assert.ok(REAL[id] >= 1.4 && REAL[id] <= 2, id + ' ' + REAL[id]);
+    for (const f of FORMS[n] || []) assert.equal(metres(id, {}, `theboys:${n}|${f}`), f === 'Giant Emma' ? 6 : REAL[id], f);
+  }
+});
