@@ -466,7 +466,7 @@
       'ungoliant': 'sp=c skin=black ears=none face=fangs arms4 bulk=1.6 h=1.1 aura=dark',
       'durin-s-bane': 'sp=c skin=#5a1c1c ears=horns face=fangs back=wings aura=fire bulk=1.5 h=1.25 prop=whip propCol=orange',
       'gothmog-lord-of-balrogs': 'sp=c skin=#4a1818 ears=horns face=fangs back=wings aura=fire bulk=1.55 h=1.25 prop=axe',
-      'ancalagon-the-black': 'sp=c ears=none face=dragon skin=#26262e belly=#3c3a44 dorsal=#8a2a22 hornCol=#5a5a66 back=wings wing=#3a1c20 eyes=orange claws bulk=1.5 h=1.45 aura=fire',
+      'ancalagon-the-black': 'sp=c vast ears=none face=dragon skin=#26262e belly=#3c3a44 dorsal=#8a2a22 hornCol=#5a5a66 back=wings wing=#3a1c20 eyes=orange claws bulk=1.5 h=1.45 aura=fire',
       'glaurung': 'sp=c ears=none face=dragon skin=#c99a2e belly=#f0d880 dorsal=#8a5a1c hornCol=#6a4a22 eyes=lime claws bulk=1.5 h=1.45 aura=fire',
       'smaug': 'sp=c ears=none face=dragon skin=#a8321f belly=gold dorsal=#e0a02c hornCol=#4a2a1c back=wings wing=#c8562c eyes=amber claws bulk=1.4 h=1.45 aura=fire',
       'thorin-oakenshield': 'hair=black hs=long face=beard out=navy chest=steel collar=dkbrown h=0.8 bulk=1.2 prop=sword',

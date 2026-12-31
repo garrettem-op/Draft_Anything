@@ -29,7 +29,7 @@ async function start(){
  // fighters
  const bones=boneTexture(anim),K=.6,store=new Map();let crowds={},cards={},tags={},B=null,no=-1,NM={};
  // how big somebody stands: true proportions, with only the giants and the tiniest eased in (sizes.js)
- const MAN=1.2,sz=id=>{const c=WHO.get(id);return MAN*stature(metres(c.of,c.s,c.who))};opt.size=sz;opt.troop=a=>MAN*.93*troopStature(a);
+ const MAN=1.2,sz=id=>{const c=WHO.get(id);return MAN*stature(metres(c.of,c.s,c.who),c.of)};opt.size=sz;opt.troop=a=>MAN*.93*troopStature(a);
  // each figure carries the game's own 2D drawing of that character on its front
  const dress=(s,o)=>{const f=figure(s,o);f.front=front(s,parent.DA_AVATARS.draw);return f},look=id=>{const c=WHO.get(id);return dress(c.s,{...extras(c.s),...X[c.base]})};
  const ps=new T.Scene();ps.background=new T.Color('#2a221c');ps.add(new T.HemisphereLight('#dfe8ff','#54412c',2));const pl=new T.DirectionalLight('#ffe8c4',4);pl.position.set(-2,3,4);ps.add(pl);const pc=new T.PerspectiveCamera(26,1/.86,.1,20);
