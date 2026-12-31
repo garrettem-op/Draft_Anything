@@ -10,13 +10,12 @@ const form=(pool,key,tag)=>load().pools[pool].forms[key].decisions[tag];
 
 test('all source characters and forms have exactly 16 decisions',()=>{
  const r=load();
- assert.equal(r.summary.base,1496);
- assert.equal(r.summary.forms,336); // 330 -> 336 on 2026-12-31: the six forms of The Boys pool
- // 327 -> 330 on 2026-12-31: Law of Heaven and Earth (Sun Wukong), Thermonuclear and Evolved Godzilla
+ assert.equal(r.summary.base,1472);
+ assert.equal(r.summary.forms,330); // 327 -> 330 on 2026-12-31: Law of Heaven and Earth (Sun Wukong), Thermonuclear and Evolved Godzilla
  //  318 -> 327 on 2026-12-24: Goliath (Clint Barton), Hobgoblin (Ned Leeds), Angrir, Breaker of Souls, Fist of the Beast, War Machine Armor (Frank Castle), Overkill, Red Onslaught, Phoenix (Maya Lopez), Batman (Superheavy)
  // 317 -> 318 on 2026-12-24: The Outsider (Alfred Pennyworth)
- assert.equal(r.summary.cells,(1496+336)*16);
- assert.equal(Object.keys(r.pools).length,14);
+ assert.equal(r.summary.cells,(1472+330)*16);
+ assert.equal(Object.keys(r.pools).length,13);
  for(const [pool,items] of Object.entries(r.pools)){
    for(const [name,c] of Object.entries(items.base))
      assert.deepEqual(Object.keys(c.decisions).sort(),r.rules.slice().sort(),pool+':'+name);

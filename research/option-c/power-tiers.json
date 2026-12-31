@@ -3100,6 +3100,46 @@
   "games:Sun Wukong": {
    "level": "master",
    "technique": "Ruyi Jingu Bang staff forms: smash, pillar and thrust stances"
+  },
+  "lotr:Helm Hammerhand": {
+   "level": "master",
+   "technique": "Bare-fisted fighting"
+  },
+  "lotr:Héra": {
+   "level": "expert",
+   "technique": "Swordsmanship"
+  },
+  "lotr:Wulf": {
+   "level": "expert",
+   "technique": "Swordsmanship"
+  },
+  "lotr:Fréaláf Hildeson": {
+   "level": "expert",
+   "technique": "Swordsmanship"
+  },
+  "lotr:Olwyn": {
+   "level": "expert",
+   "technique": "Shield and dagger fighting"
+  },
+  "lotr:Haleth": {
+   "level": "expert",
+   "technique": "Battle-axe fighting"
+  },
+  "lotr:Háma": {
+   "level": "trained",
+   "technique": "Swordsmanship"
+  },
+  "lotr:Freca": {
+   "level": "trained",
+   "technique": "Brawling"
+  },
+  "lotr:General Targg": {
+   "level": "expert",
+   "technique": "Close combat"
+  },
+  "lotr:Wrot": {
+   "level": "trained",
+   "technique": "Brawling"
   }
  },
  "noProficiency": {
@@ -3168,7 +3208,9 @@
   "anime:Ichigo Kurosaki|Vasto Lorde Ichigo": "Read on review: this form has no hands or no mind for the regular character's fighting skill, so it does not inherit it.",
   "games:Link|Wolf Link": "Read on review: this form has no hands or no mind for the regular character's fighting skill, so it does not inherit it.",
   "games:Ganondorf|Demon Dragon Ganondorf": "Read on review: this form has no hands or no mind for the regular character's fighting skill, so it does not inherit it.",
-  "harrypotter:Minerva McGonagall|McGonagall (Animagus Cat)": "Read on review: this form has no hands or no mind for the regular character's fighting skill, so it does not inherit it."
+  "harrypotter:Minerva McGonagall|McGonagall (Animagus Cat)": "Read on review: this form has no hands or no mind for the regular character's fighting skill, so it does not inherit it.",
+  "lotr:Lord Thorne": "Read on review: the record names no trained fighting skill of this character.",
+  "lotr:Shank": "Read on review: the record names no trained fighting skill of this character."
  },
  "proficiencyReviewedPools": [
   "actionmovies",

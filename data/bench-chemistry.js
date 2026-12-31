@@ -164,6 +164,12 @@ const SIDEKICK_ROSTER = Object.freeze({
     'Dwalin': [['Thorin Oakenshield'], 'Thorin\'s loyal companion.'],
     'Gríma Wormtongue': [['Saruman'], 'Saruman\'s servant at Théoden\'s court.'],
     'Mouth of Sauron': [['Sauron'], 'Sauron\'s lieutenant and messenger at the Black Gate.'],
+    'Olwyn': [['Héra'], 'Héra\'s guardian and mentor.'],
+    'Haleth': [['Helm Hammerhand','Héra'], 'Helm\'s elder son and Héra\'s brother.'],
+    'Háma': [['Helm Hammerhand','Haleth','Héra'], 'Helm\'s younger son.'],
+    'General Targg': [['Wulf','Freca'], 'Freca\'s commander, then Wulf\'s general.'],
+    'Lord Thorne': [['Wulf'], 'The lord of Rohan who sold Helm out to Wulf.'],
+    'Wrot': [['Shank'], 'Shank\'s slow-witted partner.'],
     'Gwaihir': [['Gandalf'], 'The Windlord who rescued Gandalf.'],
   },
   harrypotter: {

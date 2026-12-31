@@ -924,14 +924,14 @@
     "needsIndividualReview": "no sufficient independent yes/no decision yet"
   },
   "totals": {
-    "characters": 1496,
-    "forms": 336,
-    "abilityGranted": 2581,
-    "abilityMissing": 15371,
-    "traitGranted": 1100,
+    "characters": 1472,
+    "forms": 330,
+    "abilityGranted": 2552,
+    "abilityMissing": 15112,
+    "traitGranted": 1090,
     "traitRejected": 168,
-    "traitUnreviewed": 4716,
-    "formTagsPending": 5376
+    "traitUnreviewed": 4630,
+    "formTagsPending": 5280
   },
   "byPool": {
     "nba": {
@@ -44162,6 +44162,444 @@
           },
           "mortal": {
             "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Helm Hammerhand": {
+        "abilities": {
+          "granted": [
+            "stealth"
+          ],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "yes",
+            "basis": "https://tolkiengateway.net/wiki/Helm",
+            "reason": "Helm Hammerhand is a mortal human who fights with bare fists and a war hammer and has no special power."
+          }
+        }
+      },
+      "Héra": {
+        "abilities": {
+          "granted": [],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim",
+            "reason": "Héra is a woman, written and voiced as she throughout the film."
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim",
+            "reason": "Héra is a mortal human who fights with sword, borrowed shield and a fast horse and has no special power."
+          }
+        }
+      },
+      "Wulf": {
+        "abilities": {
+          "granted": [],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "yes",
+            "basis": "https://tolkiengateway.net/wiki/Wulf",
+            "reason": "Wulf is a mortal human who fights with sword, bow and dagger and has no special power."
+          }
+        }
+      },
+      "Fréaláf Hildeson": {
+        "abilities": {
+          "granted": [
+            "stealth"
+          ],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "yes",
+            "basis": "https://tolkiengateway.net/wiki/Fr%C3%A9al%C3%A1f",
+            "reason": "Fréaláf Hildeson is a mortal human who fights with sword, bow and cavalry charges and has no special power."
+          }
+        }
+      },
+      "Olwyn": {
+        "abilities": {
+          "granted": [],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "yes",
+            "basis": "https://tolkiengateway.net/wiki/Olwyn",
+            "reason": "Olwyn is a woman, written and voiced as she throughout the film."
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "yes",
+            "basis": "https://tolkiengateway.net/wiki/Olwyn",
+            "reason": "Olwyn is a mortal human who fights with shield and dagger and has no special power."
+          }
+        }
+      },
+      "Haleth": {
+        "abilities": {
+          "granted": [],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "yes",
+            "basis": "https://tolkiengateway.net/wiki/Haleth_(son_of_Helm)",
+            "reason": "Haleth is a mortal human who fights with a battle axe and has no special power."
+          }
+        }
+      },
+      "Háma": {
+        "abilities": {
+          "granted": [],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "yes",
+            "basis": "https://tolkiengateway.net/wiki/H%C3%A1ma_(son_of_Helm)",
+            "reason": "Háma is a mortal human who fights with sword, bow and dagger and has no special power."
+          }
+        }
+      },
+      "Freca": {
+        "abilities": {
+          "granted": [],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "yes",
+            "basis": "https://tolkiengateway.net/wiki/Freca",
+            "reason": "Freca is a mortal human who fights with his fists and his weight and has no special power."
+          }
+        }
+      },
+      "General Targg": {
+        "abilities": {
+          "granted": [],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "yes",
+            "basis": "https://lotr.fandom.com/wiki/Targg",
+            "reason": "General Targg is a mortal human who fights with close combat and disciplined troops and has no special power."
+          }
+        }
+      },
+      "Lord Thorne": {
+        "abilities": {
+          "granted": [],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "yes",
+            "basis": "https://warhammer-community.com/en-us/articles/t7mylyut/lord-thorne-of-the-woldtm-defies-his-liege-helm-hammerhand-in-the-middle-earthtm-strategy-battle-game",
+            "reason": "Lord Thorne is a mortal human who fights with treachery and hired men and has no special power."
+          }
+        }
+      },
+      "Shank": {
+        "abilities": {
+          "granted": [],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "yes",
+            "basis": "https://warhammer-community.com/en-gb/articles/n1jde2dn/shanktm-wrottm-and-the-snow-troll-scavengers-from-the-white-mountains",
+            "reason": "Shank is a mortal orc who fights with a knife and a snow troll at his call and has no special power."
+          }
+        }
+      },
+      "Wrot": {
+        "abilities": {
+          "granted": [],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "yes",
+            "basis": "https://warhammer-community.com/en-gb/articles/n1jde2dn/shanktm-wrottm-and-the-snow-troll-scavengers-from-the-white-mountains",
+            "reason": "Wrot is a mortal orc who fights with brute strength and has no special power."
           }
         }
       }

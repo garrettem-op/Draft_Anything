@@ -22,6 +22,9 @@ test('a leader, one of their own, a rival and a stranger each stand differently 
   assert.equal(relation('rohirrim','lotr:eomer'),'affinity');
   assert.equal(relation('rohirrim','lotr:theoden'),'affinity');
   assert.equal(relation('rohirrim','lotr:eowyn'),'kin');
+  for(const id of ['helm-hammerhand','hera','frealaf-hildeson'])assert.equal(relation('rohirrim','lotr:'+id),'affinity',id);
+  for(const id of ['olwyn','haleth','hama'])assert.equal(relation('rohirrim','lotr:'+id),'kin',id);
+  for(const id of ['wulf','freca','general-targg','lord-thorne'])assert.equal(relation('rohirrim','lotr:'+id),'rival',id);
   assert.equal(relation('rohirrim','lotr:saruman'),'rival');
   assert.equal(relation('rohirrim','mcu:thor'),'neutral');
   assert.equal(relation('dora-milaje','mcu:black-panther'),'affinity');

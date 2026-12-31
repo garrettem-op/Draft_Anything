@@ -971,6 +971,18 @@ lotr:Isildur | The Broken Blade | iai color=#dfe7f2 cuts=1 | @ The Fellowship of
 lotr:Elendil | Narsil | greatsword color=#ffe9a8 | @ The Silmarillion
 lotr:Anárion | Siege of Barad-dûr | squash obj=meteor color=#ff8a2a pose=point | @ The Silmarillion
 lotr:Éomer | Riders of Rohan | rampage ride=horse color=#c9a05a word="ROHAN!" | @ The Two Towers (2002)
+lotr:Helm Hammerhand | White Avalanche | avalanche color=#dff1ff | @ original move made for the game
+lotr:Héra | Full Gallop | rampage ride=horse self color=#7fb06a word="GALLOP!" | @ original move made for the game
+lotr:Wulf | Crossed Steel | crosscut color=#c8d2dc | @ original move made for the game
+lotr:Fréaláf Hildeson | Arrow Rain | airstrike obj=arrow color=#ffe9a8 pose=call | @ original move made for the game
+lotr:Olwyn | Shield Drill | bulwark color=#b98a4a | @ original move made for the game
+lotr:Haleth | Doorwarden | plant color=#b98a4a word="HOLD!" | @ original move made for the game
+lotr:Háma | Covering Fire | airstrike obj=arrow color=#cfe6b0 pose=point | @ original move made for the game
+lotr:Freca | Heavyweight | squash obj=boot color=#6a4a2a size=1.4 self | @ original move made for the game
+lotr:General Targg | Siege Engine | squash obj=meteor color=#8d8d92 pose=point | @ original move made for the game
+lotr:Lord Thorne | Turncoat | vanish color=#8aa06a say="Nothing personal." | @ original move made for the game
+lotr:Shank | Finders Keepers | vanish color=#c9a05a say="I'll keep that." | @ original move made for the game
+lotr:Wrot | Belly Flop | flail | @ original move made for the game
 lotr:Gríma Wormtongue | Poisoned Words | lullaby color=#8dff6a say="You look tired..." | @ The Two Towers (2002)
 lotr:Quickbeam | Hasty for an Ent | tree wood=#8a6a42 color=#5a9a3a say="Hoom!" | @ The Two Towers
 lotr:Khamûl the Easterling | Morgul Blade | souls color=#8dffc9 | @ Unfinished Tales
