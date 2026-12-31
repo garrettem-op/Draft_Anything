@@ -195,6 +195,8 @@ const server=http.createServer((req,res)=>{
   });
   assert.ok(styles.good.pts>0.15&&styles.good.match==='Good fit','Expected compatible roster to get a positive style fit');
   assert.ok(styles.poor.pts<-.15&&styles.poor.match==='Poor fit','Expected mismatched roster to be penalized');
+  // The page holds forms the Node harness does not load, so the audited challenges are checked here too.
+  assert.deepEqual(await page.evaluate(()=>CAMPAIGN_EXTRA.filter(s=>s.criteria.auditedTag&&!campaignAuditLive(s.criteria.auditedTag)).map(s=>s.rule)),[],'Every audited Campaign challenge must be live');
   await page.locator('button[data-act="c-kind"][data-v="campaign"]').click();
   await page.locator('button[data-act="camp-start"]').click();
   // A Color Wheel round opens on its wheel: spin, then draft (tests/campaign-color-wheel.test.cjs covers the rules).

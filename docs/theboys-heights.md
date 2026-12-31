@@ -45,4 +45,4 @@ Checked 2026-12-31. The show does not state heights, so each one is its performe
 ## Campaign
 
 - **Giant Problems** (about eight feet and up): only the Giant Emma form qualifies. Regular Emma does not, following the owner's rule that a version can qualify while the regular character does not.
-- **The Shorties** (five feet or shorter, PR 918, not live yet): only Ryan Butcher would qualify. Kimiko, Stormfront and Emma are 5'1". Emma's shrinking does not count, as with Ant-Man.
+- **The Shorties** (5'3" or shorter): Ryan Butcher, Kimiko, Stormfront, Emma, Victoria Neuman and Sister Sage qualify. Emma counts for her normal 5'1"; her shrinking does not count, as with Ant-Man.

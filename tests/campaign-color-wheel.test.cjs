@@ -37,12 +37,13 @@ function harness(campaign={}){
   return {ctx,cands,run};
 }
 
-test('Color Wheel is the last Campaign challenge and is separate from Seeing Red',()=>{
+test('Color Wheel keeps its saved position and is separate from Seeing Red',()=>{
   const h=harness();
   const extra=h.run('CAMPAIGN_EXTRA');
-  const last=extra[extra.length-1];
-  assert.equal(last.rule,'color-wheel');
-  assert.deepEqual({...last.criteria},{colorWheel:true});
+  // Saved campaigns refer to challenges by position, so later ones go after it.
+  const wheel=extra[34];
+  assert.equal(wheel.rule,'color-wheel');
+  assert.deepEqual({...wheel.criteria},{colorWheel:true});
   const red=h.run("CAMPAIGN_STAGES.find(s=>s.rule==='red')");
   assert.equal(red.criteria.trait,'red','Seeing Red keeps its own trait rule');
 });
