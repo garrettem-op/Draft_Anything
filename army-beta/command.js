@@ -26,7 +26,7 @@ const RIVALS=Object.freeze({
   'moria-orcs':[rival('lotr:gimli','The Fellowship of the Ring: Durin\'s folk, whose kin they slaughtered in Moria'),rival('lotr:gandalf','The Fellowship of the Ring: fights through them in the Chamber of Mazarbul'),rival('lotr:dain-ii-ironfoot','The Lord of the Rings, Appendix A: slew Azog before the gate of Moria')],
   'chitauri':[rival('mcu:iron-man','The Avengers (2012): destroys their fleet'),rival('mcu:captain-america','The Avengers (2012): leads the defence of New York'),rival('mcu:thor','The Avengers (2012): fights them in New York'),rival('mcu:hulk','The Avengers (2012): fights them in New York')],
   'ultron-sentries':[rival('mcu:iron-man','Avengers: Age of Ultron: Ultron\'s maker and first enemy'),rival('mcu:vision','Avengers: Age of Ultron: destroys the last sentry')],
-  'putty-patrol':['red','blue','black','yellow','pink','white'].map(c=>rival('rangers:'+c+'-ranger','Mighty Morphin Power Rangers: the Rangers they are made to fight')),
+  'putty-patrol':['red','blue','black','yellow','pink','white'].map(c=>rival('rangers:'+c+'-ranger','Mighty Morphin Power Rangers: the Rangers they are made to fight')).concat(rival('rangers:zordon','Mighty Morphin Power Rangers: sealed Rita away and sends the Rangers against them')),
   'angband-host':[rival('lotr:tulkas','The Silmarillion: wrestled Morgoth down and chained him'),rival('lotr:fingolfin','The Silmarillion: High King of the Noldor at war with Angband')],
   'host-of-valinor':[rival('lotr:morgoth-melkor','The Silmarillion, War of Wrath: the host marched to cast him down'),rival('lotr:sauron','The Silmarillion: Morgoth\'s lieutenant'),rival('lotr:gothmog-lord-of-balrogs','The Silmarillion: Lord of Balrogs, captain of Angband')],
 });
@@ -48,6 +48,7 @@ const LEADERS=Object.freeze({
   'morgul-host':[own('lotr:sauron','The Return of the King: the lord of Mordor they march for'),own('lotr:gorbag','The Two Towers: captain of the Orcs of Minas Morgul')],
   'moria-orcs':[own('lotr:azog','The Lord of the Rings, Appendix A: the Orc-chieftain who ruled Moria')],
   'angband-host':[own('lotr:sauron','The Silmarillion: Morgoth\'s chief lieutenant, who held Angband for him'),own('lotr:gothmog-lord-of-balrogs','The Silmarillion: high-captain of Angband'),own('lotr:glaurung','The Silmarillion: leads the host of Angband that sacks Nargothrond')],
+  'putty-patrol':[own('rangers:rita-repulsa','Mighty Morphin Power Rangers (1993): the sorceress they were made to serve'),own('rangers:goldar','Mighty Morphin Power Rangers (1993): the general who summons them and leads them into battle')],
   'host-of-valinor':[own('lotr:manwe','The Silmarillion, War of Wrath: the king whose host it is'),own('lotr:finarfin','The Silmarillion, War of Wrath: leads the Noldor of Valinor in the host')],
 });
 // How a commander stands with a force: one of its own leaders, one of its own people, a rival, or none of these.
@@ -101,6 +102,7 @@ const ALLIES=Object.freeze({
   'moria-orcs':[own('lotr:sauron','The Lord of the Rings, Appendix B: peoples Moria with his creatures'),own('lotr:durin-s-bane','The Fellowship of the Ring: comes with them against the Fellowship in Moria')],
   'angband-host':[own('lotr:durin-s-bane','The Lord of the Rings, Appendix A: a Balrog of Morgoth that fled the fall of Angband')],
   'host-of-valinor':[own('lotr:thorondor','The Silmarillion, War of Wrath: leads the great birds against the dragons')],
+  'putty-patrol':[own('rangers:scorpina','Mighty Morphin Power Rangers (1993): fights the Rangers beside them for Rita'),own('rangers:lord-zedd','Mighty Morphin Power Rangers (1994): takes command of Rita\'s forces')],
   'pandoran-riders':[own('actionmovies:neytiri','Avatar (2009): an ikran rider who fights with them in the Hallelujah Mountains')],
   'protoss-zealots':[own('games:jim-raynor','StarCraft: fights beside Tassadar and Fenix for Aiur')],
 });

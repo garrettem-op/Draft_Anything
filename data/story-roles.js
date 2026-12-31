@@ -21,6 +21,9 @@
   });
   const members = {
     villain: {
+      rangers: [
+        "Rita Repulsa", "Lord Zedd", "Goldar", "Scorpina", "Ivan Ooze", "King Mondo", "Divatox",
+      ],
       mcu: [
         "Taserface", "Killmonger", "Attuma", "Hela", "Gorr the God Butcher", "Thanos", "Ultron", "Red Skull",
         "Vulture", "Mysterio", "Green Goblin", "Doc Ock", "Electro", "Sandman", "Kang the Conqueror", "Ego",
@@ -147,6 +150,7 @@
       ],
     },
     support: {
+      rangers: ["Zordon", "Alpha 5"],
       mcu: [
         "Pepper Potts", "Happy Hogan", "Howard Stark", "Hank Pym", "Nick Fury", "Maria Hill", "The Ancient One",
         "Professor X", "Stick", "Ajak", "H.E.R.B.I.E.",

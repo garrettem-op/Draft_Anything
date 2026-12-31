@@ -1396,6 +1396,16 @@ rangers:Black Ranger | Megazord Power Sword | megazord color=#3a3a46 | @ Mighty 
 rangers:Yellow Ranger | Megazord Power Sword | megazord color=#f2c81e trim=#f4f8ff | @ Mighty Morphin Power Rangers (1993)
 rangers:Pink Ranger | Megazord Power Sword | megazord color=#ff7ab8 | @ Mighty Morphin Power Rangers (1993)
 rangers:White Ranger | White Tigerzord | megazord color=#f4f4f8 | @ Mighty Morphin Power Rangers (1994)
+// Titles and animations below are our own inventions, not scenes from the shows.
+rangers:Rita Repulsa | Out of Time | hourglass color=#c9a2ff | @ original design
+rangers:Lord Zedd | Storm Warning | tempest color=#ff5a5a | @ original design
+rangers:Goldar | Golden Dive | talons color=#ffd23f | @ original design
+rangers:Scorpina | Sting in the Tail | lash color=#ffcf5a | @ original design
+rangers:Ivan Ooze | Swallowed Whole | engulf color=#a35cff | @ original design
+rangers:King Mondo | Ground Down | cogs color=#ffc24a | @ original design
+rangers:Divatox | Buried Treasure | seachest color=#ff7ad0 | @ original design
+rangers:Zordon | First Light | dawn color=#7fb8ff | @ original design
+rangers:Alpha 5 | Spare Parts | toolbox color=#ff5a4a | @ original design
 
 // Action movies, second batch
 actionmovies:Hector | Honorable Duel | disarm color=#c9a05a | @ Troy (2004)

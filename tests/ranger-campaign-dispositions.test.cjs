@@ -8,8 +8,8 @@ const app = loadApp();
 const names = JSON.parse(app.run(`JSON.stringify(getCands('rangers').flatMap(c =>
   ['rangers:' + c.n, ...variantOptions(c).map(f => 'rangers:' + c.n + '|' + f.name)]))`));
 
-test('every Ranger mantle and wearer form has a valid sourced ruling on all 16 Campaign tags', () => {
-  assert.equal(names.length, 133);
+test('every Ranger mantle, wearer form, villain and mentor has a valid sourced ruling on all 16 Campaign tags', () => {
+  assert.equal(names.length, 147);
   assert.deepEqual(Object.keys(records).sort(), [...names].sort());
   const roster = {all: new Set(names)};
   for (const id of names) assert.deepEqual(validateRecord(id, records[id], roster), [], id);

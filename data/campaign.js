@@ -569,7 +569,7 @@ function campaignTraitEvidence(c,trait){
   if(!c?.n||!c?.pool)return null;
   const ranger=campaignRanger(c);
   if(ranger){
-    if(Object.hasOwn(ranger.eligibility,trait))return {allowed:ranger.eligibility[trait],source:'ranger-incarnation',reason:ranger.wearer+' in Mighty Morphin Power Rangers.'};
+    if(Object.hasOwn(ranger.eligibility,trait))return {allowed:ranger.eligibility[trait],source:'ranger-incarnation',reason:ranger.wearer+' in '+(ranger.work||'Mighty Morphin Power Rangers')+'.'};
   }
   if(trait==='mortal'&&c.pool==='nba')
     return {allowed:true,source:'nba-pool',reason:'Basketball participants have ordinary human bodies.'};

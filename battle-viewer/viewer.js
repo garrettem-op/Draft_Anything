@@ -289,7 +289,9 @@
     // ------------------------------------------------------------ armies
     const armies = replay.armyStart ? [0, 1].map(side => buildArmy(replay, side, events, byKey, { laneGap, slotPos })) : null;
     // The line of contact leans toward the side that is losing troops faster.
-    const push = armies ? t => clamp(armies[0].ratio(t) - armies[1].ratio(t), -1, 1) * 70 : () => 0;
+    // It glides over about half a second: troops lost in one blow would otherwise make everybody hop sideways at once.
+    const LEAN = .06, leans = new Map(), lean = i => { let v = leans.get(i); if (v === undefined) leans.set(i, v = clamp(armies[0].ratio(i * LEAN) - armies[1].ratio(i * LEAN), -1, 1)); return v; };
+    const push = armies ? t => { const i = Math.floor(t / LEAN); let sum = lerp(lean(i - 7), lean(i + 1), t / LEAN - i); for (let j = 0; j < 7; j++) sum += lean(i - j); return sum / 8 * 70; } : () => 0;
     // How the armies fought each exchange (a flank, a volley, a warded blow, walker fire...), as the engine reported it.
     const tactics = [];
     if (armies) {

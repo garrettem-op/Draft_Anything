@@ -1880,6 +1880,20 @@ rangers:White Ranger|Trent Fernandez-Mercer · Dino Thunder · White Dino Ranger
 rangers:White Ranger|Udonna · Mystic Force · White Mystic Ranger | ice pose:aim | Snow Staff = ice pose:aim
 rangers:White Ranger|Dominick Hargan · Jungle Fury · White Rhino Ranger | combo | Rhino Morpher = smash #eef4ff fin:cross
 rangers:White Ranger|Hayley Foster · Ninja Steel · White Ninja Steel Ranger | blade #eef4ff | Ninja Star Blade = blade #eef4ff
+rangers:Rita Repulsa | hand | Magic wand bolts = spell #c9a2ff | Growth spell = quake
+rangers:Rita Repulsa|Mistress Vile | hand | Mistress of darkness blast = shadow
+rangers:Rita Repulsa|Mystic Mother | hand | Empress of good magic = beam #ffffff pose:both
+rangers:Lord Zedd | hand | Staff lightning = lightning pose:aim | Monster-making curse = spell #ff5a4a
+rangers:Goldar | blade #ffd23f | Golden sword = blade #ffd23f | Eye fireballs = fire pose:gaze
+rangers:Goldar|Goldar Maximus | blade #ffd23f | Lightning broadsword = blade #ffd23f
+rangers:Scorpina | blade #ffcf5a | Crescent blade = blade #ffcf5a | Bouncing energy ball = orb #ffcf5a
+rangers:Scorpina|Scorpion Form | blade #ffcf5a | Electrified stinger = lightning pose:aim
+rangers:Ivan Ooze | hand | Ooze lightning = lightning #b46aff pose:both | Hypnotic slime = toxin
+rangers:Ivan Ooze|Ivan-Ecto Morphicon | hand | War-machine rampage = smash #b46aff fin:cutDown
+rangers:King Mondo | smash #ffc24a | Royal war staff = smash #ffc24a fin:cutDown | Damocles Sword = blade #ffe27a
+rangers:Divatox | beam #ff7ad0 pose:aim | Detonator barrage = missile | Laser blast = beam #ff7ad0 pose:aim
+rangers:Zordon | beam #7fb8ff pose:palm | Wave of light = beam #7fb8ff pose:both | Morphing Grid shield = orb #7fb8ff pose:palm
+rangers:Alpha 5 | throw #ffd23f | Freeze device = ice | Emergency barrier = orb #ffd23f pose:palm
 // NBA (every player, 2026-12-27): the ball; the great shooters rain ten
 nba:Michael Jordan | ball
 nba:LeBron James | ball

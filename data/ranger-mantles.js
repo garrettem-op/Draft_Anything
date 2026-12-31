@@ -5234,6 +5234,534 @@
     }
   ]
 };
+  // Villains, Zordon and Alpha 5 (owner request 2026-12-30). Not Ranger mantles: `work` names their show and
+  // `groups` their chemistry groups. Ratings: docs/power-rangers-attribute-review.md.
+  const cast = {
+ "Rita Repulsa": {
+  "wearer": "Rita Repulsa",
+  "work": "Mighty Morphin Power Rangers",
+  "blurb": "Space sorceress whose magic makes monsters grow",
+  "groups": [
+   "Power Rangers Villains",
+   "Rita's Forces",
+   "United Alliance of Evil"
+  ],
+  "signature": {
+   "name": "Magic wand bolts",
+   "kind": "chaos"
+  },
+  "attributes": [55,52,48,58,60,78,84,78,70,84,62,84],
+  "eligibility": {
+   "flight": false,
+   "magic": true,
+   "psychic": true,
+   "aquatic": false,
+   "fire": false,
+   "ice": false,
+   "electric": false,
+   "tech": false,
+   "stealth": false,
+   "teleport": true,
+   "healing": false,
+   "giants": true,
+   "women": true,
+   "red": false,
+   "kids": false,
+   "mortal": false
+  },
+  "source": "https://en.wikipedia.org/wiki/Rita_Repulsa"
+ },
+ "Lord Zedd": {
+  "wearer": "Lord Zedd",
+  "work": "Mighty Morphin Power Rangers",
+  "blurb": "Emperor of evil who rules through fear and lightning",
+  "groups": [
+   "Power Rangers Villains",
+   "Rita's Forces",
+   "United Alliance of Evil"
+  ],
+  "signature": {
+   "name": "Staff lightning",
+   "kind": "chaos"
+  },
+  "attributes": [64,62,86,70,62,92,82,88,82,90,78,95],
+  "eligibility": {
+   "flight": false,
+   "magic": true,
+   "psychic": true,
+   "aquatic": false,
+   "fire": false,
+   "ice": false,
+   "electric": true,
+   "tech": true,
+   "stealth": false,
+   "teleport": true,
+   "healing": false,
+   "giants": true,
+   "women": false,
+   "red": true,
+   "kids": false,
+   "mortal": false
+  },
+  "source": "https://powerrangers.fandom.com/wiki/Z_Staff"
+ },
+ "Goldar": {
+  "wearer": "Goldar",
+  "work": "Mighty Morphin Power Rangers",
+  "blurb": "Winged golden swordsman and general",
+  "groups": [
+   "Power Rangers Villains",
+   "Rita's Forces",
+   "United Alliance of Evil"
+  ],
+  "signature": {
+   "name": "Golden sword",
+   "kind": "lift"
+  },
+  "attributes": [76,78,90,74,86,90,84,80,83,70,70,76],
+  "eligibility": {
+   "flight": true,
+   "magic": false,
+   "psychic": false,
+   "aquatic": false,
+   "fire": true,
+   "ice": false,
+   "electric": false,
+   "tech": true,
+   "stealth": false,
+   "teleport": true,
+   "healing": false,
+   "giants": true,
+   "women": false,
+   "red": false,
+   "kids": false,
+   "mortal": false
+  },
+  "source": "https://villains.fandom.com/wiki/Goldar_(Power_Rangers)"
+ },
+ "Scorpina": {
+  "wearer": "Scorpina",
+  "work": "Mighty Morphin Power Rangers",
+  "blurb": "Golden-armored swordswoman with a scorpion side",
+  "groups": [
+   "Power Rangers Villains",
+   "Rita's Forces"
+  ],
+  "signature": {
+   "name": "Crescent blade",
+   "kind": "clutch"
+  },
+  "attributes": [80,88,78,62,80,82,88,84,88,76,80,66],
+  "eligibility": {
+   "flight": false,
+   "magic": false,
+   "psychic": false,
+   "aquatic": false,
+   "fire": false,
+   "ice": false,
+   "electric": true,
+   "tech": false,
+   "stealth": false,
+   "teleport": true,
+   "healing": false,
+   "giants": true,
+   "women": true,
+   "red": false,
+   "kids": false,
+   "mortal": false
+  },
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/MightyMorphinPowerRangersVillains"
+ },
+ "Ivan Ooze": {
+  "wearer": "Ivan Ooze",
+  "work": "Mighty Morphin Power Rangers: The Movie",
+  "blurb": "Shapeshifting tyrant of living slime",
+  "groups": [
+   "Power Rangers Villains"
+  ],
+  "signature": {
+   "name": "Ooze lightning",
+   "kind": "chaos"
+  },
+  "attributes": [72,74,84,70,72,92,84,84,78,88,70,90],
+  "eligibility": {
+   "flight": false,
+   "magic": true,
+   "psychic": true,
+   "aquatic": false,
+   "fire": false,
+   "ice": false,
+   "electric": true,
+   "tech": true,
+   "stealth": false,
+   "teleport": true,
+   "healing": false,
+   "giants": true,
+   "women": false,
+   "red": false,
+   "kids": false,
+   "mortal": false
+  },
+  "source": "https://powerrangers.fandom.com/wiki/Ivan_Ooze"
+ },
+ "King Mondo": {
+  "wearer": "King Mondo",
+  "work": "Power Rangers Zeo",
+  "blurb": "Robot king of the Machine Empire",
+  "groups": [
+   "Power Rangers Villains",
+   "United Alliance of Evil"
+  ],
+  "signature": {
+   "name": "Royal war staff",
+   "kind": "unbreakable"
+  },
+  "attributes": [48,46,92,76,42,94,64,78,62,82,70,90],
+  "eligibility": {
+   "flight": false,
+   "magic": false,
+   "psychic": false,
+   "aquatic": false,
+   "fire": false,
+   "ice": false,
+   "electric": false,
+   "tech": true,
+   "stealth": false,
+   "teleport": true,
+   "healing": false,
+   "giants": true,
+   "women": false,
+   "red": false,
+   "kids": false,
+   "mortal": false
+  },
+  "source": "https://neoencyclopedia.fandom.com/wiki/King_Mondo"
+ },
+ "Divatox": {
+  "wearer": "Divatox",
+  "work": "Power Rangers Turbo",
+  "blurb": "Space pirate captain who loves a bomb",
+  "groups": [
+   "Power Rangers Villains",
+   "United Alliance of Evil"
+  ],
+  "signature": {
+   "name": "Detonator barrage",
+   "kind": "chaos"
+  },
+  "attributes": [62,66,60,60,58,70,74,80,70,74,66,82],
+  "eligibility": {
+   "flight": false,
+   "magic": false,
+   "psychic": false,
+   "aquatic": false,
+   "fire": false,
+   "ice": false,
+   "electric": false,
+   "tech": true,
+   "stealth": false,
+   "teleport": true,
+   "healing": false,
+   "giants": false,
+   "women": true,
+   "red": false,
+   "kids": false,
+   "mortal": false
+  },
+  "source": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/PowerRangersTurbo"
+ },
+ "Zordon": {
+  "wearer": "Zordon",
+  "work": "Mighty Morphin Power Rangers",
+  "blurb": "Ancient sage who guides the Rangers",
+  "groups": [
+   "Mighty Morphin Power Rangers"
+  ],
+  "signature": {
+   "name": "Wave of light",
+   "kind": "lift"
+  },
+  "attributes": [12,12,30,88,10,97,70,82,84,98,97,98],
+  "eligibility": {
+   "flight": false,
+   "magic": true,
+   "psychic": false,
+   "aquatic": false,
+   "fire": false,
+   "ice": false,
+   "electric": false,
+   "tech": true,
+   "stealth": false,
+   "teleport": true,
+   "healing": true,
+   "giants": true,
+   "women": false,
+   "red": false,
+   "kids": false,
+   "mortal": false
+  },
+  "source": "https://en.wikipedia.org/wiki/Zordon"
+ },
+ "Alpha 5": {
+  "wearer": "Alpha 5",
+  "work": "Mighty Morphin Power Rangers",
+  "blurb": "Anxious robot who keeps the Command Center running",
+  "groups": [
+   "Mighty Morphin Power Rangers"
+  ],
+  "signature": {
+   "name": "Freeze device",
+   "kind": "lift"
+  },
+  "attributes": [34,32,40,36,18,74,86,62,48,93,58,62],
+  "eligibility": {
+   "flight": false,
+   "magic": false,
+   "psychic": false,
+   "aquatic": false,
+   "fire": false,
+   "ice": false,
+   "electric": false,
+   "tech": true,
+   "stealth": false,
+   "teleport": true,
+   "healing": false,
+   "giants": false,
+   "women": false,
+   "red": true,
+   "kids": false,
+   "mortal": false
+  },
+  "source": "https://en.wikipedia.org/wiki/Alpha_5_(Power_Rangers)"
+ }
+};
+  const castForms = {
+ "rangers:Rita Repulsa": [
+  {
+   "name": "Mistress Vile",
+   "wearer": "Rita Repulsa",
+   "origin": "Mighty Morphin Power Rangers #102 (BOOM! Studios)",
+   "continuity": "BOOM! Studios Mighty Morphin Power Rangers comics",
+   "source": "https://comicbookrevolution.com/mighty-morphin-power-rangers-102-review-rita-repulsa-no-more",
+   "changes": {
+    "str": 12,
+    "end": 8,
+    "spd": 6,
+    "clu": 10
+   },
+   "ability": {
+    "move": "Mistress of darkness blast",
+    "domains": [
+     "magic"
+    ],
+    "guards": [],
+    "weakTo": [],
+    "tier": 3,
+    "kind": "chaos",
+    "limit": "She overwhelmed two Rangers with Vessel at her side; no lone win over a full team is claimed."
+   },
+   "eligibility": {
+    "flight": false,
+    "magic": true,
+    "psychic": true,
+    "aquatic": false,
+    "fire": false,
+    "ice": false,
+    "electric": false,
+    "tech": false,
+    "stealth": false,
+    "teleport": true,
+    "healing": false,
+    "giants": false,
+    "women": true,
+    "red": false,
+    "kids": false,
+    "mortal": false
+   }
+  },
+  {
+   "name": "Mystic Mother",
+   "wearer": "Rita Repulsa",
+   "origin": "Power Rangers Mystic Force (2006)",
+   "continuity": "US live-action television, Mystic Force and Cosmic Fury",
+   "source": "https://en.wikipedia.org/wiki/Rita_Repulsa",
+   "changes": {
+    "ldr": 8,
+    "iq": 6,
+    "clu": 14,
+    "end": 6
+   },
+   "ability": {
+    "move": "Empress of good magic",
+    "domains": [
+     "magic"
+    ],
+    "guards": [],
+    "weakTo": [],
+    "tier": 3,
+    "kind": "lift",
+    "limit": "She works mostly behind the scenes; her part is granting power and help, with no recorded duel."
+   },
+   "eligibility": {
+    "flight": false,
+    "magic": true,
+    "psychic": false,
+    "aquatic": false,
+    "fire": false,
+    "ice": false,
+    "electric": false,
+    "tech": false,
+    "stealth": false,
+    "teleport": true,
+    "healing": false,
+    "giants": false,
+    "women": true,
+    "red": false,
+    "kids": false,
+    "mortal": false
+   }
+  }
+ ],
+ "rangers:Goldar": [
+  {
+   "name": "Goldar Maximus",
+   "wearer": "Goldar",
+   "origin": "Power Rangers Beast Morphers",
+   "continuity": "US live-action television, Beast Morphers (2020)",
+   "source": "https://villains.fandom.com/wiki/Goldar_(Power_Rangers)",
+   "changes": {
+    "str": 6,
+    "end": 6,
+    "spd": 3,
+    "clu": 8
+   },
+   "ability": {
+    "move": "Lightning broadsword",
+    "domains": [
+     "melee",
+     "elemental"
+    ],
+    "guards": [],
+    "weakTo": [],
+    "tier": 3,
+    "kind": "lift",
+    "limit": "The Dino Power Ultra Blaster of three Ranger teams destroyed him."
+   },
+   "eligibility": {
+    "flight": false,
+    "magic": false,
+    "psychic": false,
+    "aquatic": false,
+    "fire": false,
+    "ice": false,
+    "electric": true,
+    "tech": false,
+    "stealth": false,
+    "teleport": true,
+    "healing": false,
+    "giants": false,
+    "women": false,
+    "red": false,
+    "kids": false,
+    "mortal": false
+   }
+  }
+ ],
+ "rangers:Scorpina": [
+  {
+   "name": "Scorpion Form",
+   "wearer": "Scorpina",
+   "origin": "Green with Evil, Mighty Morphin Power Rangers (1993)",
+   "continuity": "US live-action television, seasons one and two",
+   "source": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/MightyMorphinPowerRangersVillains",
+   "changes": {
+    "str": 14,
+    "siz": 30,
+    "end": 9,
+    "agi": -10,
+    "tch": -12
+   },
+   "ability": {
+    "move": "Electrified stinger",
+    "domains": [
+     "elemental",
+     "melee"
+    ],
+    "guards": [],
+    "weakTo": [],
+    "tier": 3,
+    "kind": "chaos",
+    "limit": "Only taken at giant size; the Megazord teams beat it every time."
+   },
+   "eligibility": {
+    "flight": false,
+    "magic": false,
+    "psychic": false,
+    "aquatic": false,
+    "fire": false,
+    "ice": false,
+    "electric": true,
+    "tech": false,
+    "stealth": false,
+    "teleport": true,
+    "healing": false,
+    "giants": true,
+    "women": true,
+    "red": false,
+    "kids": false,
+    "mortal": false
+   }
+  }
+ ],
+ "rangers:Ivan Ooze": [
+  {
+   "name": "Ivan-Ecto Morphicon",
+   "wearer": "Ivan Ooze",
+   "origin": "Mighty Morphin Power Rangers: The Movie (1995)",
+   "continuity": "The 1995 film and its video games",
+   "source": "https://powerrangers.fandom.com/wiki/Ivan_Ooze",
+   "changes": {
+    "str": 12,
+    "siz": 29,
+    "end": 7,
+    "spd": -12,
+    "agi": -20,
+    "tch": -20
+   },
+   "ability": {
+    "move": "War-machine rampage",
+    "domains": [
+     "melee",
+     "tech"
+    ],
+    "guards": [],
+    "weakTo": [],
+    "tier": 3,
+    "kind": "chaos",
+    "limit": "The Rangers' combined Zords fought him evenly and kicked him into the path of a comet."
+   },
+   "eligibility": {
+    "flight": false,
+    "magic": false,
+    "psychic": false,
+    "aquatic": false,
+    "fire": false,
+    "ice": false,
+    "electric": true,
+    "tech": true,
+    "stealth": false,
+    "teleport": true,
+    "healing": false,
+    "giants": true,
+    "women": false,
+    "red": false,
+    "kids": false,
+    "mortal": false
+   }
+  }
+ ]
+};
+  Object.assign(bases, cast); Object.assign(forms, castForms);
   root.DA_RANGERS = {bases, forms};
-  root.DA_ADDED_POOLS.rangers = {id:"rangers",name:"Power Rangers",short:"Rangers",blurb:"Six Ranger colors for a mixed-universe draft", entries:Object.entries(bases).map(([name,b])=>[name,"",b.wearer+" · Mighty Morphin Power Rangers",b.attributes,["Mighty Morphin Power Rangers"]])};
+  root.DA_ADDED_POOLS.rangers = {id:"rangers",name:"Power Rangers",short:"Rangers",blurb:"Six Ranger colors, their mentors and their greatest villains", entries:Object.entries(bases).map(([name,b])=>[name,"",b.blurb?b.blurb+" · "+b.work:b.wearer+" · Mighty Morphin Power Rangers",b.attributes,b.groups||["Mighty Morphin Power Rangers"]])};
 })(window);
