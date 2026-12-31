@@ -84,6 +84,7 @@ The rest are process and must be answered in the PR description.
 - `node tools/character-completeness.cjs` lists nothing under NEW.
 - `node tools/campaign-tag-completeness.cjs` reports `incomplete 0` and no OPEN (new) tags, and the PR description carries the 16-tag Campaign eligibility table for the base and every form (section 4).
 - `node tools/character-colors.cjs` exits 0 (every base and form has a main color).
+- Real height: every new base, and every form that changes size, is in `battle-viewer/open/sizes.js` in metres (owner ruling 2026-12-31). Use the figure its source gives, or a close estimate and say in the PR that it is one. Building-sized giants also need `h=1.45` in `battle-viewer/looks.js`, so that they tower over the others in the 2D viewer.
 - `node tools/character-sources.cjs` exits 0 (every draftable character names where they are from).
 - `node --test tests/*.test.cjs`, `node tests/browser-smoke.cjs`, and regenerate the roster explorer data.
 - Roster additions made later by ChatGPT or Gemini batches follow the same list. The PR states what was and was not tested.

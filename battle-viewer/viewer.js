@@ -166,16 +166,18 @@
 
     const fighters = [], byKey = new Map();
     replay.sides.forEach((s, side) => s.fighters.forEach(f => {
-      const giant = f.tags.includes('giants') || f.tags.includes('giant-sized');
+      const giant = f.tags.includes('giants') || f.tags.includes('giant-sized'), figure = f.look && AV ? AV.spec(f.look) : null;
+      // Giants stand over everyone; the building-sized ones (h=1.45 or more in looks.js) over the other giants too.
+      const tower = giant && !!figure && figure.height >= 1.45;
       const o = {
         ...f, key: side + '|' + f.id, side,
         // The Reinforcement and the Commander stand behind the five from the start.
         early: f.role !== 'troops',
         home: slotPos(f.slot !== 'reserve' ? f.slot : f.role === 'commander' ? 'rearCommander' : f.role === 'reinforcement' ? 'rearReinforcement' : f.role, side),
         giant, flyer: f.tags.some(t => FLY.includes(t)), blink: f.tags.includes('teleport') || f.tags.includes('self-teleport'),
-        r: f.role === 'troops' ? 24 : Math.round((21 + clamp(f.size, 20, 100) / 100 * 9) * (giant ? 1.5 : 1)),
+        r: f.role === 'troops' ? 24 : Math.round((21 + clamp(f.size, 20, 100) / 100 * 9) * (tower ? 2.2 : giant ? 1.5 : 1)),
         who: f.look && f.look.who || '',
-        figure: f.look && AV ? AV.spec(f.look) : null,
+        figure,
         jointed: !!(f.look && AV && MOVES),
         figureOut: f.look && AV ? greyed(AV.spec(f.look)) : null,
         enterT: f.role === 'hero' ? 0 : Infinity, showT: 0, koT: Infinity, hp: [[0, f.maxHp]], duels: [], moves: [], attacks: [], hitsTaken: [], scales: [], rage: [], item: null, curse: null,

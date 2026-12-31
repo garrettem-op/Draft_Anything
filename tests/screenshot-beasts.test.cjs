@@ -39,3 +39,15 @@ test('every one of them, forms included, has a finisher of their own and the par
   const env = app.run('({characterAbilityTags,DA_BRAWL_COMBAT,DA_TIER_FILTER})'), look = (pool, n) => spec(describe(env, app.run(`getCands('${pool}').find(c => c.n === '${n}')`)));
   assert.equal(look('anime', 'Kurama').tails, 9); assert.ok(look('actionmovies', 'Godzilla').dorsal); assert.equal(look('actionmovies', 'Maturin').shell, 2); assert.equal(look('games', 'Sun Wukong').prop, 'staff');
 });
+
+test('the real heights are on record, and the giants tower over everyone in the battle viewer', async () => {
+  const { metres } = await import('../battle-viewer/open/sizes.js');
+  for (const [id, m, form] of [['games:sun-wukong', 1.3], ['actionmovies:godzilla', 108.2], ['actionmovies:maturin', 300], ['anime:kurama', 100],
+    ['games:sun-wukong', 300, 'games:Sun Wukong|Law of Heaven and Earth'], ['actionmovies:godzilla', 119.8, 'actionmovies:Godzilla|Thermonuclear Godzilla'], ['actionmovies:godzilla', 119.8, 'actionmovies:Godzilla|Evolved Godzilla']]) assert.equal(metres(id, null, form), m, form || id);
+  const viewer = require('../battle-viewer/viewer.js'), env = app.run('({characterAbilityTags,DA_BRAWL_COMBAT,DA_TIER_FILTER})');
+  const F = (pool, n, slot) => { const c = app.run(`getCands('${pool}').find(c => c.n === '${n}')`); return { id: c.id, name: n, role: 'hero', slot, maxHp: 100, endHp: 100, kos: 0, dmg: 0, pool, size: c.a[3], tags: env.characterAbilityTags(c) || [], image: '', look: describe(env, c) }; };
+  const side = fighters => ({ name: 'x', commander: '', army: null, fighters });
+  const tl = viewer.build({ version: 1, field: null, winner: 0, rounds: 1, line: '', armyStart: null, armyEnd: null, events: [], sides: [side([F('actionmovies', 'Godzilla', 'tk1'), F('actionmovies', 'Maturin', 'tk2'), F('anime', 'Kurama', 'd1')]), side([F('mcu', 'Hulk', 'tk1'), F('mcu', 'Iron Man', 'tk2')])] });
+  const r = n => tl.fighters.find(f => f.name === n).r;
+  for (const n of ['Godzilla', 'Maturin', 'Kurama']) { assert.ok(r(n) > r('Hulk') * 1.3, n + ' over Hulk'); assert.ok(r(n) > r('Iron Man') * 2, n + ' over a man'); }
+});
