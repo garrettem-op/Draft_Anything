@@ -81,6 +81,12 @@ The rest are process and must be answered in the PR description.
    - 16 Phase 1 decisions for the form **[test]**.
 4. Regenerate `docs/variant-eligibility-coverage.md` (`node tools/variant-eligibility-coverage.cjs --write`).
 
+### Height
+
+Owner rule 2026-12-31: every new character has a height, so they are animated at the right size and judged fairly in size-based
+Campaign challenges. Add their metres to `battle-viewer/open/sizes.js` (and to `FORMS` there for a form that changes size), a
+matching `h=` (metres / 1.78) in `battle-viewer/looks.js`, and check the `giants` ruling against it: about eight feet or more is a yes.
+
 ## 8. Before opening the PR
 - `node tools/character-completeness.cjs` lists nothing under NEW.
 - `node tools/campaign-tag-completeness.cjs` reports `incomplete 0` and no OPEN (new) tags, and the PR description carries the 16-tag Campaign eligibility table for the base and every form (section 4).
