@@ -1109,7 +1109,7 @@
     // Toys of our own, built from what each one is (sorceress, warlord, pirate...), not from the costumes on screen.
     rangers: {
       'rita-repulsa': 'hair=silver hs=long hg=wizard helm=plum face=angry eyes=violet out=plum robe=plum belt=amber gloves=amber collar=amber prop=staff aura=dark',
-      'lord-zedd': 'hg=helmet helm=silver visor=red vs=eyes spikes out=crimson sleeves=crimson legs=crimson belt=steel shoulders=silver gloves=steel boots=steel cape=black back=cape prop=spear propCol=silver aura=electric bulk=1.3 h=1.12',
+      'lord-zedd': 'hg=helmet helm=silver visor=black spikes out=crimson sleeves=crimson legs=crimson belt=steel shoulders=silver gloves=steel boots=steel cape=black back=cape prop=spear propCol=silver aura=electric bulk=1.3 h=1.12',
       'goldar': 'sp=c skin=brown face=muzzle ears=round hair=dkbrown hs=mane out=gold chest=amber belt=dkbrown gloves=bronze boots=bronze back=wings prop=sword bulk=1.35 h=1.12',
       'scorpina': 'hair=black hs=ponytail hg=headband helm=rust out=amber chest=bronze sleeves=rust legs=rust belt=dark gloves=bronze boots=dark tail prop=sword',
       'ivan-ooze': 'sp=c skin=violet face=fangs ears=none eyes=lime belly=lilac tentacles hg=crown helm=purple bulk=1.35 h=1.08 aura=dark',
