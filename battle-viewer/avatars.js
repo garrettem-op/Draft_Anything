@@ -196,7 +196,7 @@
       const kind = look.species || 'human';
       Object.assign(s, { species: kind, skin: TOY, ears: kind === 'human' ? 'human' : 'none', face: 'plain', back: null, aura: null, prop: null, headgear: null, helm: null, bare: kind === 'human' ? 0 : 1,
         tail: 0, scarf: null, emblem: null, ghostly: 0, claws: 0, number: '', sleeveless: 0, shell: 0, tentacles: 0, comb: 0, spikes: 0, horn: 0, crest: null, visor: null, stripe: null, cape: null,
-        eyes: null, cracks: 0, legs: null, belt: null, gloves: null, boots: null, mask: null, patch: null, chest: null, visorShape: null, arms4: 0, sleeves: null, collar: null, belly: null, earTip: null, lapels: null, top: null, trim: null, robe: null, drape: null, shoulders: null, tails: 0, dorsal: null, crackCol: null, fur: null, knife: 0 });
+        eyes: null, cracks: 0, legs: null, belt: null, gloves: null, boots: null, mask: null, patch: null, chest: null, visorShape: null, arms4: 0, sleeves: null, collar: null, belly: null, earTip: null, lapels: null, top: null, trim: null, robe: null, drape: null, shoulders: null, tails: 0, dorsal: null, crackCol: null, fur: null, ruff: null, gown: 0, bell: 0, moon: null, hatCol: null, knife: 0 });
       if (kind !== 'human') s.hairStyle = 'none';
       Object.assign(s, look);
       if (kind !== 'human') { if (look.outfit) s.bare = look.bare || 0; else s.outfit = s.skin; }
@@ -312,11 +312,15 @@
       const boots = s.boots || (s.species === 'human' ? INK : shade(skin, .75)), hands = s.gloves || (s.claws && s.species === 'creature' ? shade(skin, .8) : skin);
       if (P) { if (!s.tentacles && !s.ghostly) { drawLimb(joints.lb, 9, legs, boots, true); drawLimb(joints.lf, 9, legs, boots, true); } }
       else if (!s.tentacles && !s.ghostly) for (const d of [-1, 1]) { rr(d * (bw * .5) - 5.5, 36, 11, 13, 4); fs(legs); rr(d * (bw * .5) - 7, 45, 14, 6, 3); fs(s.boots || (s.species === 'human' ? INK : shade(skin, .75))); }
-      if (s.robe) { poly([[-bw + 1, 28], [bw - 1, 28], [bw + 5, 50], [-bw - 5, 50]]); fs(s.robe); poly([[-4, 34], [4, 34], [7, 50], [-7, 50]]); c.fillStyle = s.belt || shade(vis(s.robe), 1.4); c.fill(); }
+      // A full-length gown that hides the feet: gown=1 with robe=<colour>.
+      if (s.robe && s.gown) { c.beginPath(); c.moveTo(-bw + 2, 24); c.quadraticCurveTo(-bw - 5, 38, -bw - 14, 54); c.quadraticCurveTo(0, 60, bw + 14, 54); c.quadraticCurveTo(bw + 5, 38, bw - 2, 24); c.closePath(); fs(s.robe); c.strokeStyle = shade(vis(s.robe), .72); c.lineWidth = 1.8; for (const x of [-.55, 0, .55]) { c.beginPath(); c.moveTo(x * bw * .8, 38); c.lineTo(x * (bw + 13), 54); c.stroke(); } c.strokeStyle = INK; c.lineWidth = 2.4; }
+      else if (s.robe) { poly([[-bw + 1, 28], [bw - 1, 28], [bw + 5, 50], [-bw - 5, 50]]); fs(s.robe); poly([[-4, 34], [4, 34], [7, 50], [-7, 50]]); c.fillStyle = s.belt || shade(vis(s.robe), 1.4); c.fill(); }
       const sleeve = s.sleeves || (s.bare || s.sleeveless || s.species !== 'human' ? skin : s.outfit);
       if (s.arms4) for (const d of [-1, 1]) { c.beginPath(); c.ellipse(d * (bw + 5), 30, 5.5 * Math.min(1.25, s.bulk), 10, d * -.5, 0, 7); fs(sleeve); circ(d * (bw + 10), 38, 4.4); fs(s.gloves || skin); }
       if (P) { drawLimb(joints.ab, 7.5 * Math.min(1.25, s.bulk), sleeve, hands); nearArm = () => drawLimb(joints.af, 7.5 * Math.min(1.25, s.bulk), sleeve, hands); } // the near arm goes over the head, last
       else for (const d of s.prop === 'cobra' ? [-1] : [-1, 1]) { c.beginPath(); c.ellipse(d * (bw + 4), 22, 5.5 * Math.min(1.25, s.bulk), 12, d * -.18, 0, 7); fs(sleeve); circ(d * (bw + 6), 33, 4.6); fs(s.gloves || (s.claws && s.species === 'creature' ? shade(skin, .8) : skin)); }
+      // Wide bell sleeves that open towards the hand: bell=1.
+      if (s.bell && !P) for (const d of [-1, 1]) { c.beginPath(); c.moveTo(d * (bw - 4), 11); c.quadraticCurveTo(d * (bw + 11), 14, d * (bw + 15), 35); c.quadraticCurveTo(d * (bw + 7), 42, d * (bw - 3), 35); c.closePath(); fs(sleeve); if (d < 0 || !s.moon) { circ(d * (bw + 8), 38, 4.4); fs(hands); } }
       if (s.claws && s.species === 'human' && !P) for (const d of [-1, 1]) for (let i = -1; i <= 1; i++) { c.beginPath(); c.moveTo(d * (bw + 6) + i * 2.2, 36); c.lineTo(d * (bw + 7) + i * 2.6, 47); c.strokeStyle = '#d8dee8'; c.lineWidth = 1.6; c.stroke(); c.strokeStyle = INK; c.lineWidth = 2.4; }
       if (s.ghostly) { c.beginPath(); c.moveTo(-bw, 12); c.lineTo(bw, 12); c.lineTo(bw + 3, 50); c.lineTo(bw / 2, 44); c.lineTo(0, 50); c.lineTo(-bw / 2, 44); c.lineTo(-bw - 3, 50); c.closePath(); fs(s.outfit); }
       else { rr(-bw, 9, bw * 2, 30, 8); fs(s.bare ? skin : s.outfit); }
@@ -337,6 +341,9 @@
       if (s.shoulders) for (const d of [-1, 1]) { c.beginPath(); c.moveTo(d * (bw - 7), 9); c.quadraticCurveTo(d * (bw + 14), 14, d * (bw + 23), -7); c.quadraticCurveTo(d * (bw + 27), 14, d * (bw + 10), 22); c.quadraticCurveTo(d * (bw - 2), 22, d * (bw - 7), 9); c.closePath(); fs(s.shoulders); }
       // A ragged fur mantle: a ring of tufts from shoulder to shoulder.
       if (s.fur) { const n = 7, w = bw + 7; c.beginPath(); c.moveTo(-w + 5, 6); c.lineTo(-w, 12); for (let i = 0; i < n; i++) { const a = -w + i * 2 * w / n, b = a + 2 * w / n, dip = 5 * (1 - Math.abs((a + b) / 2) / w); c.lineTo((a + b) / 2, 20 + dip); c.lineTo(b, i < n - 1 ? 14 + dip : 12); } c.lineTo(w - 5, 6); c.closePath(); fs(s.fur); }
+      // A stiff collar of long points that stands out past both shoulders: ruff=<colour>.
+      if (s.ruff) { rr(-9, 2, 18, 12, 3); fs(s.chest || shade(s.outfit, .6)); }
+      if (s.ruff) for (const d of [-1, 1]) { poly([[d * 7, 9], [d * (bw - 5), 19], [d * (bw + 5), 15], [d * (bw + 17), 17], [d * (bw + 13), 9], [d * (bw + 25), 6], [d * (bw + 17), 1], [d * (bw + 25), -7], [d * (bw + 13), -6], [d * 9, 2]]); fs(s.ruff); }
       if (s.collar) { poly([[-12, 8], [-6, 15], [0, 9], [6, 15], [12, 8]]); fs(s.collar); }
       // what the figure carries (always in its left hand, the viewer's right)
       const px = bw + 8, py = 31;
@@ -346,6 +353,8 @@
       const stick = (x1, y1, x2, y2, col, w) => { c.beginPath(); c.moveTo(x1, y1); c.lineTo(x2, y2); c.lineWidth = w + 2.4; c.strokeStyle = INK; c.stroke(); c.lineWidth = w; c.strokeStyle = col; c.stroke(); c.strokeStyle = INK; c.lineWidth = 2.4; };
       // With a colour of its own it is a fighting staff: a dark iron rod with bright bands at both ends.
       if (s.prop === 'staff' && s.propCol && s.species !== 'human') { stick(px + 3, 50, px + 3, -30, '#3a2026', 4); stick(px + 3, 50, px + 3, 38, s.propCol, 4.6); stick(px + 3, -18, px + 3, -30, s.propCol, 4.6); }
+      // A moon staff: an open crescent on a tall rod, with a small gem set under it. moon=<gem colour>, propCol=<metal>.
+      else if (s.prop === 'staff' && s.moon) { const x = px + 10, y = -76, m = s.propCol || '#8d95a2'; stick(x, 52, x, -62, '#3a3038', 3); c.beginPath(); c.arc(x, y - 2, 15, -1, 4.14); c.quadraticCurveTo(x - 9, y + 5, x, y + 6); c.quadraticCurveTo(x + 9, y + 5, x + 8, y - 14.6); c.closePath(); fs(m); circ(x, y + 17, 4); fs(s.moon); if (!P) { circ(x, 33, 4.6); fs(hands); } }
       else if (s.prop === 'staff') { stick(px + 3, 48, px + 3, -22, '#8a5a30', 2.6); circ(px + 3, -25, 4.5); fs(AURA[s.aura] || '#bfe9ff'); }
       // A gold staff topped with a rearing cobra: wide hood, narrow head, glowing red eyes.
       if (s.prop === 'cobra') {
@@ -434,6 +443,8 @@
     const hg = s.headgear, helm = s.helm;
     if (hg === 'hood') { c.beginPath(); c.moveTo(-30, HY + 22); c.quadraticCurveTo(-36, HY - 34, 0, HY - 33); c.quadraticCurveTo(36, HY - 34, 30, HY + 22); c.quadraticCurveTo(22, HY - 16, 0, HY - 17); c.quadraticCurveTo(-22, HY - 16, -30, HY + 22); fs(helm); }
     if (hg === 'wizard') { poly([[-17, HY - 22], [4, HY - 66], [17, HY - 22]]); fs(helm); c.beginPath(); c.ellipse(0, HY - 21, 34, 7, 0, 0, 7); fs(helm); }
+    // A soft cap whose two sides sweep out into wide points, with a dark band: hg=twopoint, hatCol=<band>, trim=<tips>.
+    if (hg === 'twopoint') { for (const d of [-1, 1]) { c.beginPath(); c.moveTo(d * 6, HY - 36); c.quadraticCurveTo(d * 30, HY - 38, d * 52, HY - 34); c.quadraticCurveTo(d * 44, HY - 20, d * 25, HY - 7); c.closePath(); fs(helm); c.beginPath(); c.moveTo(d * 44, HY - 36); c.quadraticCurveTo(d * 55, HY - 35, d * 58, HY - 45); c.quadraticCurveTo(d * 62, HY - 30, d * 47, HY - 25); c.closePath(); fs(s.trim || '#c4c9d2'); } c.beginPath(); c.moveTo(-28, HY - 8); c.quadraticCurveTo(-26, HY - 38, 0, HY - 37); c.quadraticCurveTo(26, HY - 38, 28, HY - 8); c.quadraticCurveTo(0, HY - 18, -28, HY - 8); c.closePath(); fs(helm); c.beginPath(); c.moveTo(-28, HY - 6); c.quadraticCurveTo(0, HY - 17, 28, HY - 6); c.lineTo(27, HY - 13); c.quadraticCurveTo(0, HY - 25, -27, HY - 13); c.closePath(); fs(s.hatCol || shade(vis(helm), .6)); }
     if (hg === 'cap') { c.beginPath(); c.moveTo(-27, HY - 8); c.quadraticCurveTo(-28, HY - 32, 0, HY - 31); c.quadraticCurveTo(28, HY - 32, 27, HY - 8); c.closePath(); fs(helm); rr(-4, HY - 12, 34, 6, 3); fs(shade(helm, .8)); }
     if (hg === 'cowl') { c.beginPath(); c.moveTo(-27, HY + 6); c.quadraticCurveTo(-29, HY - 30, 0, HY - 29); c.quadraticCurveTo(29, HY - 30, 27, HY + 6); c.lineTo(14, HY + 6); c.quadraticCurveTo(0, HY - 2, -14, HY + 6); c.closePath(); fs(helm); if (s.cowlEars) for (const d of [-1, 1]) { poly([[d * 12, HY - 24], [d * 21, HY - 42], [d * 25, HY - 18]]); fs(helm); } }
     // Short cat ears on a full mask (Black Panther, Killmonger): the whole face stays covered.

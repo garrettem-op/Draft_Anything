@@ -22413,7 +22413,7 @@ module.exports = { records: {
    },
    "giants": {
     "decision": "no",
-    "why": "Alpha 5 stays at human height, and home-made gadgets do not change that in any battle.",
+    "why": "Alpha 5 is only about four feet tall, and none of his gadgets makes him grow in any battle.",
     "src": [
      "s1"
     ]
