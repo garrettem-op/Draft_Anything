@@ -1800,6 +1800,18 @@
  "actionmovies:Godzilla|Thermonuclear Godzilla": ["no", "Godzilla keeps one body of his own and never changes into another person, creature or object."],
  "actionmovies:Godzilla|Evolved Godzilla": ["no", "Godzilla keeps one body of his own and never changes into another person, creature or object."],
  "actionmovies:Maturin": ["no", "Maturin keeps one body of his own and never changes into another person, creature or object."],
- "anime:Kurama": ["no", "Kurama keeps one body of its own and never changes into another person, creature or object."]
+ "anime:Kurama": ["no", "Kurama keeps one body of its own and never changes into another person, creature or object."],
+ "lotr:Helm Hammerhand": ["no", "Helm Hammerhand cannot change into other people, creatures or objects."],
+ "lotr:Héra": ["no", "Héra cannot change into other people, creatures or objects."],
+ "lotr:Wulf": ["no", "Wulf cannot change into other people, creatures or objects."],
+ "lotr:Fréaláf Hildeson": ["no", "Fréaláf Hildeson cannot change into other people, creatures or objects."],
+ "lotr:Olwyn": ["no", "Olwyn cannot change into other people, creatures or objects."],
+ "lotr:Haleth": ["no", "Haleth cannot change into other people, creatures or objects."],
+ "lotr:Háma": ["no", "Háma cannot change into other people, creatures or objects."],
+ "lotr:Freca": ["no", "Freca cannot change into other people, creatures or objects."],
+ "lotr:General Targg": ["no", "General Targg cannot change into other people, creatures or objects."],
+ "lotr:Lord Thorne": ["no", "Lord Thorne cannot change into other people, creatures or objects."],
+ "lotr:Shank": ["no", "Shank cannot change into other people, creatures or objects."],
+ "lotr:Wrot": ["no", "Wrot cannot change into other people, creatures or objects."]
 };
 })(typeof window!=='undefined'?window:globalThis);

@@ -1800,6 +1800,18 @@
  "actionmovies:Godzilla|Thermonuclear Godzilla": ["no", "Godzilla fights with atomic breath, claws, jaws and tail, by size and instinct rather than any named martial art or formal training."],
  "actionmovies:Godzilla|Evolved Godzilla": ["no", "Godzilla fights with atomic breath, claws, jaws and tail, by size and instinct rather than any named martial art or formal training."],
  "actionmovies:Maturin": ["no", "Maturin fights with cosmic power and his voice, by size and instinct rather than any named martial art or formal training."],
- "anime:Kurama": ["no", "Kurama fights with Tailed Beast Balls, claws, jaws and nine tails, by size and instinct rather than any named martial art or formal training."]
+ "anime:Kurama": ["no", "Kurama fights with Tailed Beast Balls, claws, jaws and nine tails, by size and instinct rather than any named martial art or formal training."],
+ "lotr:Helm Hammerhand": ["no", "Helm wins by raw strength and temper in a brawl, not by a trained fighting art."],
+ "lotr:Héra": ["no", "Héra does not fight with a named martial art or a formal hand-to-hand style."],
+ "lotr:Wulf": ["no", "Wulf does not fight with a named martial art or a formal hand-to-hand style."],
+ "lotr:Fréaláf Hildeson": ["no", "Fréaláf Hildeson does not fight with a named martial art or a formal hand-to-hand style."],
+ "lotr:Olwyn": ["no", "Olwyn does not fight with a named martial art or a formal hand-to-hand style."],
+ "lotr:Haleth": ["no", "Haleth does not fight with a named martial art or a formal hand-to-hand style."],
+ "lotr:Háma": ["no", "Háma does not fight with a named martial art or a formal hand-to-hand style."],
+ "lotr:Freca": ["no", "Freca does not fight with a named martial art or a formal hand-to-hand style."],
+ "lotr:General Targg": ["no", "General Targg does not fight with a named martial art or a formal hand-to-hand style."],
+ "lotr:Lord Thorne": ["no", "Lord Thorne does not fight with a named martial art or a formal hand-to-hand style."],
+ "lotr:Shank": ["no", "Shank does not fight with a named martial art or a formal hand-to-hand style."],
+ "lotr:Wrot": ["no", "Wrot does not fight with a named martial art or a formal hand-to-hand style."]
 };
 })(typeof window!=='undefined'?window:globalThis);

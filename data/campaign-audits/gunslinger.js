@@ -1800,6 +1800,18 @@
  "actionmovies:Godzilla|Thermonuclear Godzilla": ["no", "Godzilla fights with atomic breath, claws, jaws and tail and never fires a handheld gun or blaster in combat."],
  "actionmovies:Godzilla|Evolved Godzilla": ["no", "Godzilla fights with atomic breath, claws, jaws and tail and never fires a handheld gun or blaster in combat."],
  "actionmovies:Maturin": ["no", "Maturin fights with cosmic power and his voice and never fires a handheld gun or blaster in combat."],
- "anime:Kurama": ["no", "Kurama fights with Tailed Beast Balls, claws, jaws and nine tails and never fires a handheld gun or blaster in combat."]
+ "anime:Kurama": ["no", "Kurama fights with Tailed Beast Balls, claws, jaws and nine tails and never fires a handheld gun or blaster in combat."],
+ "lotr:Helm Hammerhand": ["no", "Helm Hammerhand lives in a world without guns or blasters."],
+ "lotr:Héra": ["no", "Héra lives in a world without guns or blasters."],
+ "lotr:Wulf": ["no", "Wulf lives in a world without guns or blasters."],
+ "lotr:Fréaláf Hildeson": ["no", "Fréaláf Hildeson lives in a world without guns or blasters."],
+ "lotr:Olwyn": ["no", "Olwyn lives in a world without guns or blasters."],
+ "lotr:Haleth": ["no", "Haleth lives in a world without guns or blasters."],
+ "lotr:Háma": ["no", "Háma lives in a world without guns or blasters."],
+ "lotr:Freca": ["no", "Freca lives in a world without guns or blasters."],
+ "lotr:General Targg": ["no", "General Targg lives in a world without guns or blasters."],
+ "lotr:Lord Thorne": ["no", "Lord Thorne lives in a world without guns or blasters."],
+ "lotr:Shank": ["no", "Shank lives in a world without guns or blasters."],
+ "lotr:Wrot": ["no", "Wrot lives in a world without guns or blasters."]
 };
 })(typeof window!=='undefined'?window:globalThis);

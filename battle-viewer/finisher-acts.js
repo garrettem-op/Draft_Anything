@@ -1660,6 +1660,38 @@
       S.def({ pose: S.pose([[0, 'guard'], [.7, 'guard'], [1.2, 'stand']]), alpha: 1 - k, tint: S.s > 1.5 ? '+empty' : null, noShadow: k > .3 }); S.slash(G - 8, chest(S), 58, -1.8, 1.4, S.q(1.62, 1.92), col, 20);
       if (k > 0) { const d = S.o(1.8, 2.4); S.shape([[G - 28, 0], [G - 20 + 4 * (1 - d), -12 - 50 * (1 - d)], [G + 2, -17 - 62 * (1 - d)], [G + 22 - 4 * (1 - d), -10 - 50 * (1 - d)], [G + 30, 0]], '#8a6a44', k); S.line([[G - 12, -3], [G - 4, -13], [G + 10, -4]], 2, '#5a4228', d); S.box(G + 22, -6, 20, 6, 2, '#b8c0c8', d); for (let j = 0; j < 16; j++) { const v = S.q(1.75 + S.hash(j) * .5, 2.8 + S.hash(j) * .5); if (v > 0 && v < 1) S.dot(G + (S.hash(j + 4) - .5) * 60, -20 - v * 150, 3, '#bfe6ff', pulse(v)); } } if (p.say) S.say('A', p.say, .15, 1.2);
     } },
+    /* A stamp on the ground shakes a snow slope loose: it rolls over the victim, who is left in a drift with a hat of snow. */
+    avalanche: { dur: 4.2, ko: 2.1, hits: [[.55, 'hit', 'stomp', 'rocks'], [1, 'cast', 'quake'], [1.5, 'cast', 'wind'], [2.1, 'hit', 'smash', 'rocks'], [3.9, 'fall']], draw(S, p) {
+      const col = p.color || '#e6f4ff', shade = '#a9cfe8', front = lerp(G + 330, G - 34, S.q(1, 2.1) ** 1.5), rest = S.e(2.1, 2.6), melt = S.e(3.5, 3.95), shake = S.on(.55, 2.3) ? 3 * Math.sin(S.s * 60) : 0;
+      S.att({ pose: S.pose([[0, 'guard'], [.35, 'armsUp'], [.55, 'slam', 'snap'], [1.1, 'slam'], [1.6, 'point'], [2.6, 'point'], [3.1, 'stand']]) });
+      S.land(-G + 20, .55, 54); S.word(p.word || 'RUMBLE!', 0, -150, .8, '#8fd0ff', 26, 1);
+      if (S.s < 2.1) S.def({ x: G + shake, pose: S.pose([[0, 'dazed'], [1.2, 'dazed'], [1.6, 'armsUp']]) }); else if (melt < 1) { S.c.save(); S.c.beginPath(); S.c.rect(-1500, -1100, 3000, 1100); S.c.clip(); S.def({ up: -S.HB * .42 * (1 - melt), pose: 'dazed', tint: 'ice', noShadow: 1 }); S.c.restore(); } else S.fall(G, 1);
+      if (S.on(1, 2.6)) for (let j = 0; j < 26; j++) { const back = S.hash(j) * 210, r = 15 + 22 * S.hash(j * 3), x = front + back + r * .4, y = -r * .5 - back * .62 * (1 - rest) * S.hash(j * 5) - 6 * Math.abs(Math.sin(S.s * 11 + j)); S.oval(x, y, r, r * .85, j % 4 ? col : shade, 1 - rest, '#7fa8c4', 1.6); }
+      if (rest > 0 && melt < 1) { const h = 58 * rest * (1 - melt); S.shape([[G - 74, 2], [G - 52, -h * .5], [G - 22, -h * .92], [G + 8, -h], [G + 40, -h * .7], [G + 78, 2]], col, 1, '#7fa8c4'); S.line([[G - 40, -h * .3], [G - 10, -h * .5], [G + 22, -h * .36]], 3, shade); const top = -S.HB * .58 * (1 - melt); S.oval(G, top - 3, 15, 7, '#ffffff', 1 - melt, '#7fa8c4', 1.6); S.dizzy(G, top - 16, S.s > 2.7 ? 1 - melt : 0); }
+      S.burst(G, -44, 104, S.q(2.1, 2.5), '#ffffff', 18); S.flash(2.1, .2, '#e8f6ff', .7);
+      for (let j = 0; j < 30; j++) { const v = (S.s * (.35 + .3 * S.hash(j)) + S.hash(j * 7)) % 1; S.dot((S.hash(j * 3) - .5) * 460 - v * 40, -230 + v * 230, 1.6 + 1.8 * S.hash(j * 9), '#ffffff', .85 * S.e(.9, 1.5) * (1 - S.e(3.4, 4))); }
+      if (p.say) S.say('A', p.say, 2.6, 1);
+    } },
+    /* Two cuts that cross: down through from either side, a still beat, and the X lights up. */
+    crosscut: { dur: 3.5, ko: 2.05, hits: [[.55, 'cast', 'blade'], [.95, 'cast', 'blade'], [2.05, 'hit', 'blade', 'star'], [3.3, 'fall']], draw(S, p) {
+      const col = p.color || '#c8d2dc', first = S.e(.35, .6), second = S.e(.75, 1), ax = lerp(-G, G + 58, first) - 116 * second - (G - (G - 58) + 14) * S.e(2.6, 3.1), y = chest(S), lit = S.q(1.75, 2.05), gone = 1 - S.q(2.2, 2.7);
+      S.fill('#07070d', .45 * S.e(.2, .5) * (1 - S.e(2.1, 2.5)));
+      if (S.s < 2.05) S.def({ x: G + (S.s > 1.75 ? 2.5 * Math.sin(S.s * 70) : 0), pose: S.pose([[0, 'dazed'], [.55, 'reel', 'snap'], [1.3, 'dazed']]), tint: S.on(1.98, 2.05) ? 'white' : null }); else S.fall(G, S.q(2.6, 3.3));
+      S.att({ x: ax, face: second > .5 || first < .5 ? 1 : -1, pose: S.pose([[0, 'cutHigh'], [.35, 'cutHigh'], [.58, 'cutDown', 'snap'], [.75, 'cutHigh'], [.98, 'cutDown', 'snap'], [1.9, 'cutDown'], [2.5, 'stand']]) });
+      if (S.on(.35, .62)) S.streaks(ax, -50, 120, 60, col); S.slash(G, y, 62, -2.5, .6, S.q(.42, .75), col, 18); S.slash(G, y, 62, -.6, -3.7, S.q(.82, 1.15), col, 18);
+      if (S.s > 1.1 && gone > 0) for (const d of [-1, 1]) { const L = 26 + 46 * lit; S.line([[G - L * d, y - L], [G + L * d, y + L]], 4 + 10 * lit, col, (.35 + .5 * lit) * gone); S.line([[G - L * d, y - L], [G + L * d, y + L]], 1.6 + 3 * lit, '#ffffff', gone); }
+      S.glow(G, y, 110 * lit, '#ffffff', .6 * gone); S.burst(G, y, 112, S.q(2.05, 2.45), col, 16); S.flash(2.05, .18); S.word(p.word || 'SHINNG!', G - 6, -S.HB - 34, 2.08, '#8fd0ff', 28, .8); if (p.say) S.say('A', p.say, 2.45, .95);
+    } },
+    /* Shield work by the numbers: left, right, up under the chin, and the shield comes down flat on top. */
+    bulwark: { dur: 3.9, ko: 2.45, hits: [[.7, 'hit', 'smash', 'star'], [1.15, 'hit', 'smash', 'star'], [1.65, 'hit', 'smash', 'star'], [2.45, 'hit', 'smash', 'rocks'], [3.65, 'fall']], draw(S, p) {
+      const col = p.color || '#b98a4a', near = S.e(.2, .55) * (1 - S.e(3, 3.5)), ax = lerp(-G, G - 62, near), beats = [.7, 1.15, 1.65], up = S.on(1.65, 2.45) ? 96 * Math.sin(S.q(1.65, 2.45) * Math.PI * .92) : 0, flat = S.on(2.45, 3.15) ? 1 - .5 * (1 - S.e(2.75, 3.15)) : 1, push = beats.map(t => pulse(S.q(t - .16, t + .16)));
+      if (S.s < 3.15) S.def({ x: G + 9 * push[0] + 13 * push[1], up, rot: up ? -.35 * S.q(1.65, 2.1) + .35 * S.q(2.1, 2.45) : 0, mid: 1, sy: flat, sx: 2 - flat, pose: S.pose([[0, 'dazed'], [.7, 'reel', 'snap'], [1, 'dazed'], [1.15, 'reel', 'snap'], [1.5, 'dazed'], [1.65, 'star', 'snap'], [2.45, 'dazed', 'snap']]) }); else S.fall(G, S.q(3.15, 3.65));
+      S.att({ x: ax, up: 34 * pulse(S.q(2.05, 2.5)), tint: '+empty', pose: S.pose([[0, 'guard'], [.54, 'windup'], [.7, 'cross', 'snap'], [.98, 'windup'], [1.15, 'cross', 'snap'], [1.45, 'windup'], [1.65, 'fist', 'snap'], [2.05, 'armsUp'], [2.45, 'slam', 'snap'], [2.9, 'slam'], [3.2, 'stand']]) });
+      const low = S.s < 1.45 ? 0 : S.s < 2.05 ? 1 : 2, sx = ax + 24 + 20 * (push[0] + push[1]), sy = low === 1 ? -58 - 44 * S.o(1.5, 1.7) : low === 2 ? lerp(-150, -S.HB * .62, S.q(2.25, 2.45) ** 2) : -58, x = low === 2 && S.s < 3 ? lerp(sx, G - 6, S.e(2.05, 2.3)) : sx, thin = low === 2 && S.s < 3 ? .28 : 1;
+      S.oval(x, sy, 25, 25 * thin, col, 1, '#0c0c12', 3); S.oval(x, sy, 18, 18 * thin, null, 1, '#5a3c1c', 2.2); S.oval(x, sy, 6.5, 6.5 * Math.max(.5, thin), '#d8dee8', 1, '#0c0c12', 2);
+      beats.forEach((t, j) => { S.burst(G - 14, j === 2 ? -S.HB * .8 : chest(S), 52 + 8 * j, S.q(t, t + .28), '#ffe45c', 12); S.word(['ONE', 'TWO', 'THREE'][j], G - 4, -S.HB - 26, t, '#ffd23f', 19 + 4 * j, .4); });
+      S.burst(G, -S.HB * .5, 104, S.q(2.45, 2.85), '#ffffff', 18); S.land(G, 2.45, 66); S.word(p.word || 'CLANG!', G - 4, -S.HB - 34, 2.47, '#ff8a4b', 32, .8); if (p.say) S.say('A', p.say, 2.85, .9);
+    } },
   };
   function heart(S, x, y, r, col, a = 1) { if (a <= 0 || r <= 0) return; const c = S.c; c.globalAlpha = Math.min(1, a); c.beginPath(); c.moveTo(x, y + r); c.bezierCurveTo(x - r * 1.7, y - r * .2, x - r * .9, y - r * 1.4, x, y - r * .45); c.bezierCurveTo(x + r * .9, y - r * 1.4, x + r * 1.7, y - r * .2, x, y + r); c.closePath(); c.fillStyle = col; c.fill(); c.strokeStyle = '#0c0c12'; c.lineWidth = 2.2; c.stroke(); c.globalAlpha = 1; }
 

@@ -1800,6 +1800,18 @@
  "actionmovies:Godzilla|Thermonuclear Godzilla": ["no", "Godzilla fights with atomic breath, claws, jaws and tail and never uses a bow or crossbow."],
  "actionmovies:Godzilla|Evolved Godzilla": ["no", "Godzilla fights with atomic breath, claws, jaws and tail and never uses a bow or crossbow."],
  "actionmovies:Maturin": ["no", "Maturin fights with cosmic power and his voice and never uses a bow or crossbow."],
- "anime:Kurama": ["no", "Kurama fights with Tailed Beast Balls, claws, jaws and nine tails and never uses a bow or crossbow."]
+ "anime:Kurama": ["no", "Kurama fights with Tailed Beast Balls, claws, jaws and nine tails and never uses a bow or crossbow."],
+ "lotr:Helm Hammerhand": ["no", "Helm Hammerhand does not fight with a bow or crossbow."],
+ "lotr:Héra": ["yes", "The War of the Rohirrim (2024): with a mûmak at her heels, Héra shoots an arrow to rouse the lake creature that destroys it.", "https://themoviespoiler.com/?p=4420"],
+ "lotr:Wulf": ["yes", "The War of the Rohirrim (2024): Wulf shoots Prince Haleth with a bow in the battle for Edoras.", "https://listofdeaths.fandom.com/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim"],
+ "lotr:Fréaláf Hildeson": ["yes", "The War of the Rohirrim (2024): Fréaláf shoots Dunlendings with his bow.", "https://listofdeaths.fandom.com/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim"],
+ "lotr:Olwyn": ["no", "Olwyn does not fight with a bow or crossbow."],
+ "lotr:Haleth": ["no", "Haleth does not fight with a bow or crossbow."],
+ "lotr:Háma": ["yes", "The War of the Rohirrim (2024): Háma shoots Dunlendings with a bow.", "https://listofdeaths.fandom.com/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim"],
+ "lotr:Freca": ["no", "Freca does not fight with a bow or crossbow."],
+ "lotr:General Targg": ["no", "General Targg does not fight with a bow or crossbow."],
+ "lotr:Lord Thorne": ["no", "Lord Thorne does not fight with a bow or crossbow."],
+ "lotr:Shank": ["no", "Shank does not fight with a bow or crossbow."],
+ "lotr:Wrot": ["no", "Wrot does not fight with a bow or crossbow."]
 };
 })(typeof window!=='undefined'?window:globalThis);
