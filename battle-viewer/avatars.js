@@ -126,7 +126,7 @@
     if (ch.pool === 'nba') { s.skin = BRONZE; s.hair = '#8a5a30'; s.hairStyle = pick(['short', 'bald', 'short', 'curly'], seed, 6); s.outfit = (ch.kit && ch.kit[0]) || s.outfit; s.accent = (ch.kit && ch.kit[1]) || '#f4f4f4'; s.number = ch.number || ''; s.prop = 'ball'; s.emblem = null; s.sleeveless = 1; if (hash(seed + 9) < .3) s.headgear = 'headband'; s.helm = s.accent; }
     if (ch.pool === 'muppets') { creature(); s.skin = colour || pick(FELT, seed, 7); s.hair = pick(FELT, seed, 8); s.hairStyle = pick(['fuzzy', 'none', 'fuzzy', 'spiky'], seed, 9); s.face = 'nose'; s.nose = pick(FELT, seed, 10); }
     if (ch.pool === 'pokemon') { creature(); s.skin = colour || '#c9b79a'; s.ears = pick(['pointy', 'round', 'none', 'long'], seed, 11); s.tail = 1; s.height = clamp(s.height * .85, .62, 1.1); }
-    if (ch.pool === 'rangers') { const c = Object.keys(TAG_COLOR).find(k => name.includes(k)) || (name.includes('white') ? 'white' : name.includes('black') ? 'black' : 'red'); s.helm = c === 'white' ? '#f2f2ee' : c === 'black' ? '#1c1c24' : TAG_COLOR[c]; s.headgear = 'helmet'; s.visor = '#15151c'; s.outfit = s.helm; s.accent = '#f4f4f4'; s.emblem = 'diamond'; }
+    if (ch.pool === 'rangers' && /ranger/i.test(String(ch.id || '').replace(/^rangers:/, '') + ' ' + name)) { const c = Object.keys(TAG_COLOR).find(k => name.includes(k)) || (name.includes('white') ? 'white' : name.includes('black') ? 'black' : 'red'); s.helm = c === 'white' ? '#f2f2ee' : c === 'black' ? '#1c1c24' : TAG_COLOR[c]; s.headgear = 'helmet'; s.visor = '#15151c'; s.outfit = s.helm; s.accent = '#f4f4f4'; s.emblem = 'diamond'; }
     if (colour && s.species === 'human' && ch.pool !== 'nba' && ch.pool !== 'rangers') s.outfit = colour;
 
     // Taxonomy groups.

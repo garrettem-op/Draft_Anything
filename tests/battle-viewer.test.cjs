@@ -402,12 +402,14 @@ test('one broken drawing does not stop the battle', () => {
   const { canvas, ctx, state } = strictCanvas();
   const player = viewer.create(canvas, record(env, { rosters: rosters(3), armyIds: null, seed: 5 }));
   const drawn = [], warn = console.warn; ctx.fillText = s => drawn.push(s); console.warn = () => {};
+  // Two moments with the whole field in view: a close-up shows only the two who are in it.
+  const quiet = []; for (let t = viewer.INTRO + 1; quiet.length < 2; t += .5) if (!player.timeline.duels.some(D => t > D.t0 - .6 && t < D.end + .6)) quiet.push(t);
   // Somebody who is not attacking at the moments looked at: an attack is drawn from its attacker's figure, and would be reported too.
-  const busy = f => player.timeline.events.some(e => (e.A === f || e.T === f) && [6, 7].some(t => t >= e.t - .5 && t <= e.t + e.d + 1.5));
+  const busy = f => player.timeline.events.some(e => (e.A === f || e.T === f) && quiet.some(t => t >= e.t - .5 && t <= e.t + e.d + 1.5));
   const broken = player.timeline.fighters.find(f => !busy(f)), rest = player.timeline.fighters.filter(f => f !== broken); let left = 0;
   // Fails after opening several layers, the way a bad colour did.
   Object.defineProperty(broken, 'figure', { get() { ctx.save(); ctx.save(); left++; throw new SyntaxError('bad colour'); } });
-  try { player.seek(6); player.seek(7); } finally { console.warn = warn; }
+  try { for (const t of quiet) player.seek(t); } finally { console.warn = warn; }
   assert.ok(left >= 2); assert.equal(state.depth, 0, 'the canvas is put back as it was');
   assert.equal(player.problems.length, 1, 'reported once');
   for (const f of rest.filter(f => f.role !== 'troops')) assert.ok(drawn.includes(f.name), f.name + ' is still drawn');

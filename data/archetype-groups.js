@@ -2008,6 +2008,30 @@
           basis: "Dual-wields curved Medjai blades."
         },
         {
+          pool: "rangers",
+          name: "Goldar",
+          evidence: "credible",
+          sources: [
+            {
+              title: "Villains Wiki: Goldar",
+              url: "https://villains.fandom.com/wiki/Goldar_(Power_Rangers)"
+            }
+          ],
+          basis: "Fights with a golden sword as his main weapon."
+        },
+        {
+          pool: "rangers",
+          name: "Scorpina",
+          evidence: "credible",
+          sources: [
+            {
+              title: "CBR: Scorpina in the Power Rangers comics",
+              url: "https://www.cbr.com/power-rangers-comics-scorpina/"
+            }
+          ],
+          basis: "Fights with a curved golden blade."
+        },
+        {
           pool: "invincible",
           name: "Battle Beast",
           evidence: "credible",
@@ -4237,6 +4261,18 @@
             }
           ],
           basis: "White magic in Kingdom Hearts."
+        },
+        {
+          pool: "rangers",
+          name: "Rita Repulsa",
+          evidence: "credible",
+          sources: [
+            {
+              title: "Wikipedia: Rita Repulsa",
+              url: "https://en.wikipedia.org/wiki/Rita_Repulsa"
+            }
+          ],
+          basis: "Space sorceress who casts spells through her wand."
         },
         {
           pool: "games",

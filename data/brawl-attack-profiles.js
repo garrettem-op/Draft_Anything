@@ -5,6 +5,16 @@
 (function(root){
  'use strict';
  const entries=[
+ // Power Rangers villains, Zordon and Alpha 5 (2026-12-31).
+ ["rangers:Rita Repulsa","Magic wand bolts","magic",3,0.23,["magic"],3,"https://en.wikipedia.org/wiki/Rita_Repulsa","Loses most of her power when her staff is destroyed, as Zedd showed when he took it from her."],
+ ["rangers:Lord Zedd","Staff lightning","elemental",3,0.26,["elemental"],3,"https://powerrangers.fandom.com/wiki/Z_Staff","His staff can be struck from his hand: Tommy broke its shape with one blow of Saba. Ivan Ooze shrugged off his attack."],
+ ["rangers:Goldar","Golden sword","melee",2,0.21,["melee"],3,"https://villains.fandom.com/wiki/Goldar_(Power_Rangers)","Tommy beat him again and again, and he is weaker without his sword."],
+ ["rangers:Scorpina","Crescent blade","melee",2,0.2,["melee"],3,"https://tvtropes.org/pmwiki/pmwiki.php/Characters/MightyMorphinPowerRangersVillains","She is at her strongest beside Goldar, and the Rangers held them off each time."],
+ ["rangers:Ivan Ooze","Ooze lightning","elemental",3,0.27,["elemental","magic"],3,"https://powerrangers.fandom.com/wiki/Ivan_Ooze","A comet destroyed him, and the Rangers with new powers could stand up to him."],
+ ["rangers:King Mondo","Royal war staff","melee",2,0.22,["melee"],3,"https://neoencyclopedia.fandom.com/wiki/King_Mondo","The Super Zeo Megazord destroyed him and his sword, and a bomb from Rita and Zedd wrecked his whole court."],
+ ["rangers:Divatox","Detonator barrage","tech",2,0.19,["tech"],3,"https://tvtropes.org/pmwiki/pmwiki.php/Characters/PowerRangersTurbo","Her bombs are often found and disarmed in time, and her crew lets her down."],
+ ["rangers:Zordon","Wave of light","energy",3,0.24,["energy","magic"],3,"https://en.wikipedia.org/wiki/Zordon","He is bound to his energy tube, and the wave that swept away the villains cost him his life."],
+ ["rangers:Alpha 5","Freeze device","tech",1,0.12,["tech"],3,"https://en.wikipedia.org/wiki/Alpha_5_(Power_Rangers)","He is no fighter: a computer virus or one electric shock puts him out of action."],
  // December 14 roster additions and distinct forms.
  ["mcu:Blade", "Daywalker katana", "melee", 2, 0.19, ["melee"], 3, "https://marvel.fandom.com/wiki/Eric_Brooks_(Earth-616)", "His dhampir recovery is finite. The base profile uses his katana and regular equipment."],
  ["actionmovies:Connor MacLeod", "Ramírez’s katana", "melee", 1, 0.15, ["melee"], 3, "https://catalog.afi.com/Film/57357-", "Decapitation can end his immortality. Quickening is a transfer after a duel, with no repeatable ranged lightning attack established."],
