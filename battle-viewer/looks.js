@@ -17,7 +17,7 @@
     dark: '#2a2a32', black: '#1c1c24', bone: '#e8e0d0', rust: '#a8492b', blond: '#d9b25a', ginger: '#c8642a', auburn: '#8a3a2a', toy: '#f6cf57', bronze: '#b08a3c', felt: '#56b947' };
   const KEY = { sp: 'species', hs: 'hairStyle', out: 'outfit', acc: 'accent', hg: 'headgear', h: 'height', vs: 'visorShape' };
   const SPECIES = { h: 'human', c: 'creature', r: 'robot' };
-  const COLOUR = new Set(['skin', 'hair', 'outfit', 'accent', 'helm', 'visor', 'cape', 'saber', 'sleeves', 'legs', 'belt', 'gloves', 'boots', 'mask', 'patch', 'eyes', 'chest', 'stripe', 'earTip', 'belly', 'nose', 'crest', 'collar', 'propCol', 'shellCol', 'trim', 'hornCol', 'robe', 'drape', 'shoulders', 'lapels']);
+  const COLOUR = new Set(['skin', 'hair', 'outfit', 'accent', 'helm', 'visor', 'cape', 'saber', 'sleeves', 'legs', 'belt', 'gloves', 'boots', 'mask', 'patch', 'eyes', 'chest', 'stripe', 'earTip', 'belly', 'nose', 'crest', 'collar', 'propCol', 'shellCol', 'trim', 'hornCol', 'robe', 'drape', 'shoulders', 'lapels', 'dorsal', 'crackCol']);
   function parse(line) {
     const o = {};
     for (const tok of line.trim().split(/\s+/)) {
@@ -541,6 +541,8 @@
       'the-professor': 'hair=dkbrown hs=short face=glasses out=tan lapels=cream legs=brown prop=gun',
       'hellboy': 'skin=#b8322a hair=black hs=bun ears=horns out=brown gloves=gray prop=gun bulk=1.35 h=1.15',
       'pennywise': 'skin=#f2f2ee hair=orange hs=curly face=grin out=white collar=white prop=balloon h=1.05',
+      'godzilla': 'sp=c skin=#4a5058 ears=none face=maw belly=#5e656e tail dorsal=#7fd0ff claws bulk=1.7 h=1.45 aura=energy',
+      'maturin': 'sp=c skin=#8a78c8 ears=none face=snout shell=2 shellCol=#5a3f9a belly=#c8b8f0 eyes=lemon bulk=1.7 h=1.45 aura=cosmic',
       'frankenstein-s-monster': 'skin=#8fa58a hair=black hs=flat out=black bulk=1.35 h=1.15',
       'robocop': 'sp=r skin=#9aa0aa hg=helmet helm=grey out=grey chest=grey prop=gun bulk=1.2',
       'neytiri': 'skin=#4a7fc8 hair=black hs=braid ears=pointed out=dkbrown prop=bow h=1.35',
@@ -605,6 +607,7 @@
       'dr-neo-cortex': 'skin=yellow hair=black hs=side face=beard out=white gloves=black boots=black prop=gun h=0.8',
       'chrono': 'hair=red hs=spiky hg=headband helm=white out=teal belt=brown boots=brown prop=sword',
       'spawn': 'skin=#1c1c24 hg=mask helm=black face=mask mask=black out=black gloves=white cape=red back=cape boots=black prop=whip propCol=steel aura=dark bulk=1.25 h=1.1',
+      'sun-wukong': 'sp=c skin=#a8743a ears=side earTip=#f0cf9a belly=#f0cf9a face=monkey hair=brown hs=spiky hg=tiara helm=gold out=gold chest=gold belt=crimson legs=crimson boots=black tail prop=staff propCol=gold h=0.95',
       'wario': 'hair=brown face=mustache hg=cap helm=yellow out=yellow legs=purple gloves=white boots=green bulk=1.35 h=0.9',
       'mario': 'hair=dkbrown hg=cap helm=red out=royal sleeves=red gloves=white boots=brown face=moustache bulk=1.15 h=0.85',
       'luigi': 'hair=dkbrown hg=cap helm=green out=royal sleeves=green gloves=white boots=brown face=moustache h=0.95',
@@ -1005,6 +1008,7 @@
       'shenron': 'sp=c skin=green ears=pointy face=fangs crest=lime tail h=1.4 bulk=1.4 aura=energy',
       'koro-sensei': 'sp=c skin=yellow ears=none face=plain hg=crown helm=black out=black collar=lime h=1.2 bulk=1.3',
       'doraemon': 'sp=r skin=blue out=white belly=white ears=none face=plain collar=red nose=red h=0.7 bulk=1.3',
+      'kurama': 'sp=c skin=#e8702a ears=pointy earTip=black face=muzzle belly=#f0a05a eyes=red patch=black tails=9 claws bulk=1.5 h=1.45 aura=fire',
       'vegeta': 'hair=black hs=spiky out=blue chest=white gloves=white boots=white bulk=1.1 aura=energy',
       'gohan': 'hair=black hs=spiky out=purple belt=red cape=white back=cape boots=brown aura=energy',
       'cell': 'sp=c skin=green ears=none face=plain hg=crown helm=black out=green tail boots=black wings h=1.1',
@@ -1056,6 +1060,9 @@
 
   // Forms that change how a character looks, keyed 'pool:Base|Form'.
   const BY_FORM = {
+    'games:Sun Wukong|Law of Heaven and Earth': 'sp=c skin=#4a78b8 ears=side face=fangs hair=red hs=spiky hg=tiara helm=gold eyes=gold out=gold chest=gold belt=crimson legs=crimson boots=black tail prop=staff propCol=gold bulk=1.6 h=1.45 aura=cosmic',
+    'actionmovies:Godzilla|Thermonuclear Godzilla': 'sp=c skin=#3c3230 ears=none face=maw belly=#ff7a2a tail dorsal=#ff8a2a eyes=orange cracks crackCol=#ff8a2a claws bulk=1.7 h=1.45 aura=fire',
+    'actionmovies:Godzilla|Evolved Godzilla': 'sp=c skin=#454250 ears=none face=maw belly=#5c5468 tail dorsal=#ff5ad0 eyes=hotpink claws bulk=1.55 h=1.45',
     // Dragon Ball Super ep. 129-131: far bigger, the top of the uniform burned away, wrapped in a red aura.
     // God tier forms (2026-12-29), from general cues of each form: palette, hair, silhouette, glow.
     'mcu:Thor|Rune King Thor': 'hair=blond hs=long face=eyepatch out=dark chest=gold sleeves=silver cape=crimson back=cape belt=gold gloves=gold boots=gold prop=hammer aura=light bulk=1.3',

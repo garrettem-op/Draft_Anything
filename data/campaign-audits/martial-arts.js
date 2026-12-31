@@ -1793,6 +1793,13 @@
  "toons:Yogi Bear": ["no","Yogi Bear does not fight with a trained martial art or formal hand-to-hand combat."],
  "toons:Yosemite Sam": ["no","Yosemite Sam does not fight with a trained martial art or formal hand-to-hand combat."],
  "toons:Zuko": ["yes","Avatar: The Last Airbender (2005): Zuko fights with firebending, a martial art modelled on Northern Shaolin kung fu, trained by Iroh.","https://en.wikipedia.org/wiki/Zuko"],
- "toons:Zuko|Blue Spirit Zuko": ["no","Blue Spirit Zuko, a form of Zuko: does not fight with a trained martial art in this form."]
+ "toons:Zuko|Blue Spirit Zuko": ["no","Blue Spirit Zuko, a form of Zuko: does not fight with a trained martial art in this form."],
+ "games:Sun Wukong": ["yes", "Journey to the West: trained by the Taoist martial artist Subodhi; in Black Myth: Wukong he fights Erlang with a formal staff art.", "https://en.wikipedia.org/wiki/Sun_Wukong"],
+ "games:Sun Wukong|Law of Heaven and Earth": ["yes", "Journey to the West: trained by the Taoist martial artist Subodhi; in Black Myth: Wukong he fights Erlang with a formal staff art.", "https://en.wikipedia.org/wiki/Sun_Wukong"],
+ "actionmovies:Godzilla": ["no", "Godzilla fights with atomic breath, claws, jaws and tail, by size and instinct rather than any named martial art or formal training."],
+ "actionmovies:Godzilla|Thermonuclear Godzilla": ["no", "Godzilla fights with atomic breath, claws, jaws and tail, by size and instinct rather than any named martial art or formal training."],
+ "actionmovies:Godzilla|Evolved Godzilla": ["no", "Godzilla fights with atomic breath, claws, jaws and tail, by size and instinct rather than any named martial art or formal training."],
+ "actionmovies:Maturin": ["no", "Maturin fights with cosmic power and his voice, by size and instinct rather than any named martial art or formal training."],
+ "anime:Kurama": ["no", "Kurama fights with Tailed Beast Balls, claws, jaws and nine tails, by size and instinct rather than any named martial art or formal training."]
 };
 })(typeof window!=='undefined'?window:globalThis);

@@ -119,7 +119,7 @@
         "Oscar the Grouch",
       ],
       anime: [
-        "Vegeta", "Hit", "Beerus", "Broly",
+        "Vegeta", "Hit", "Beerus", "Broly", "Kurama",
       ],
       invincible: [
         "Omni-Man", "Battle Beast", "Darkwing II", "Robot",
@@ -132,7 +132,7 @@
         "Severus Snape", "Draco Malfoy", "Narcissa Malfoy", "Regulus Black", "Credence Barebone", "Kreacher",
       ],
       actionmovies: [
-        "Achilles", "Conan", "John Wick", "John Rambo", "Max Rockatansky", "The Bride (Beatrix Kiddo)", "Jen Yu",
+        "Godzilla", "Achilles", "Conan", "John Wick", "John Rambo", "Max Rockatansky", "The Bride (Beatrix Kiddo)", "Jen Yu",
         "Jack Sparrow", "Storm Shadow", "Ilsa Faust", "Frankenstein's Monster", "Proximo", "Imperator Furiosa",
       ],
       pokemon: [

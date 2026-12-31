@@ -3056,6 +3056,10 @@
   "toons:Zuko|Blue Spirit Zuko": {
    "level": "expert",
    "technique": "Throwing knives"
+  },
+  "games:Sun Wukong": {
+   "level": "master",
+   "technique": "Ruyi Jingu Bang staff forms: smash, pillar and thrust stances"
   }
  },
  "noProficiency": {

@@ -1,0 +1,497 @@
+{
+ "batchId": "Claude manual-research batch actionmovies-20261231-beasts",
+ "schemaVersion": 1,
+ "pool": "actionmovies",
+ "researchedBy": "Claude (claude-opus-5-6), 2026-12-31",
+ "method": "Wikipedia, the franchise wikis, game guides and press coverage. Each feat names its game, novel, film, episode or chapter.",
+ "characters": [
+  {
+   "id": "actionmovies:Godzilla",
+   "continuity": "Godzilla (2014 film) and its MonsterVerse sequels King of the Monsters (2019), Godzilla vs. Kong (2021) and Godzilla x Kong: The New Empire (2024), with the MonsterVerse comics. Toho's Godzillas, Shin Godzilla and Godzilla Minus One are separate continuities and are not counted",
+   "summary": "Godzilla is the Alpha Titan of the MonsterVerse, a 108-meter amphibious survivor of an age when the Earth was far more radioactive. He killed the MUTOs in San Francisco in 2014, brought down King Ghidorah in Boston, beat Kong in Hong Kong and then joined him against Mechagodzilla and the Skar King. He guards the balance of nature and is only an enemy of those who threaten it.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Atomic Breath",
+     "Kiss of Death: atomic breath fired down an enemy's throat",
+     "Tail swipe",
+     "Nuclear pulse",
+     "Alpha call that commands other Titans"
+    ],
+    "range": "melee / long-range beam"
+   },
+   "defense": {
+    "mechanisms": [
+     "Hide that shrugs off missiles, tank shells and a hydrogen bomb",
+     "Absorbs radiation to heal and recharge"
+    ]
+   },
+   "weaknesses": [
+    "The Oxygen Destroyer",
+    "Tires after heavy use of his atomic breath",
+    "Gills are a soft spot"
+   ],
+   "depictions": [
+    {
+     "title": "Godzilla (2014 film)",
+     "kind": "source"
+    },
+    {
+     "title": "Godzilla: King of the Monsters (2019), Godzilla vs. Kong (2021) and Godzilla x Kong: The New Empire (2024)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Justice League vs. Godzilla vs. Kong (DC / Legendary comic, 2023-2024)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Swims the oceans and Hollow Earth tunnels"
+   ],
+   "limitations": [
+    "Needs radiation to recharge"
+   ],
+   "sources": [
+    {
+     "url": "https://wikizilla.org/wiki/Godzilla_(GVK)",
+     "supports": "Wikizilla: MonsterVerse Godzilla: height and weight by film, forms, every battle and its result."
+    },
+    {
+     "url": "https://hero.fandom.com/wiki/Godzilla_(MonsterVerse)",
+     "supports": "Heroes Wiki: Alpha Titan, atomic breath, nuclear pulse, accelerated healing, gills, energy absorption, alpha call and weaknesses."
+    },
+    {
+     "url": "https://wikizilla.org/wiki/Justice_League_vs._Godzilla_vs._Kong_issue_2",
+     "supports": "Wikizilla: Justice League vs. Godzilla vs. Kong #2: the fight with Superman in Metropolis."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Killed both MUTOs in San Francisco, the female by firing his atomic breath down her throat.",
+     "citation": "Godzilla (2014) (Wikizilla: Godzilla)",
+     "depiction": "Godzilla (2014 film)",
+     "source": 0
+    },
+    {
+     "claim": "Defeated King Ghidorah in Boston.",
+     "citation": "Godzilla: King of the Monsters (2019) (Wikizilla: Godzilla)",
+     "depiction": "Godzilla: King of the Monsters (2019), Godzilla vs. Kong (2021) and Godzilla x Kong: The New Empire (2024)",
+     "source": 0
+    },
+    {
+     "claim": "Drilled a hole from Hong Kong to the Hollow Earth with his atomic breath and beat Kong in their fight.",
+     "citation": "Godzilla vs. Kong (2021) (Wikizilla: Godzilla)",
+     "depiction": "Godzilla: King of the Monsters (2019), Godzilla vs. Kong (2021) and Godzilla x Kong: The New Empire (2024)",
+     "source": 0
+    },
+    {
+     "claim": "Met Superman's heat vision with his atomic breath in Metropolis and left him gravely wounded.",
+     "citation": "Justice League vs. Godzilla vs. Kong #2 (2023) (Wikizilla)",
+     "depiction": "Justice League vs. Godzilla vs. Kong (DC / Legendary comic, 2023-2024)",
+     "source": 2
+    },
+    {
+     "claim": "Survived the 1954 hydrogen bomb tests that were meant to kill him.",
+     "citation": "Godzilla (2014) (Wikizilla: Godzilla)",
+     "depiction": "Godzilla (2014 film)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "MUTOs",
+     "result": "win",
+     "citation": "See source",
+     "note": "San Francisco, 2014",
+     "depiction": "Godzilla (2014 film)",
+     "source": 0
+    },
+    {
+     "opponent": "King Ghidorah",
+     "result": "win",
+     "citation": "See source",
+     "note": "Boston, 2019, with Mothra's help",
+     "depiction": "Godzilla: King of the Monsters (2019), Godzilla vs. Kong (2021) and Godzilla x Kong: The New Empire (2024)",
+     "source": 0
+    },
+    {
+     "opponent": "Kong",
+     "result": "win",
+     "citation": "See source",
+     "note": "Hong Kong, 2021",
+     "depiction": "Godzilla: King of the Monsters (2019), Godzilla vs. Kong (2021) and Godzilla x Kong: The New Empire (2024)",
+     "source": 0
+    },
+    {
+     "opponent": "Mechagodzilla",
+     "result": "win",
+     "citation": "See source",
+     "note": "Hong Kong, 2021, together with Kong",
+     "depiction": "Godzilla: King of the Monsters (2019), Godzilla vs. Kong (2021) and Godzilla x Kong: The New Empire (2024)",
+     "source": 0
+    },
+    {
+     "opponent": "Skar King",
+     "result": "win",
+     "citation": "See source",
+     "note": "Rio de Janeiro, 2024, together with Kong",
+     "depiction": "Godzilla: King of the Monsters (2019), Godzilla vs. Kong (2021) and Godzilla x Kong: The New Empire (2024)",
+     "source": 0
+    },
+    {
+     "opponent": "Superman",
+     "result": "win",
+     "citation": "See source",
+     "note": "Metropolis: Superman was shielding Billy Batson from the blast",
+     "depiction": "Justice League vs. Godzilla vs. Kong (DC / Legendary comic, 2023-2024)",
+     "source": 2
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "aquatic",
+     "claim": "An amphibious Titan with gills who lives in the deep ocean and hunts the MUTOs across the Pacific (Godzilla, 2014).",
+     "source": 1
+    },
+    {
+     "tag": "healing",
+     "claim": "Absorbs radiation to heal his wounds, recovering from the Oxygen Destroyer in his radioactive undersea lair (King of the Monsters, 2019).",
+     "source": 0
+    },
+    {
+     "tag": "giants",
+     "claim": "Stands 108.2 m (355 ft) tall and weighs 90,000 tons in Godzilla (2014), and 119.8 m by 2019.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "How far his understanding of humans goes is never settled in the films."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-31. Campaign rulings are in data/campaign-dispositions/screenshot-beasts.cjs."
+  },
+  {
+   "id": "actionmovies:Godzilla|Thermonuclear Godzilla",
+   "continuity": "Godzilla (2014 film) and its MonsterVerse sequels King of the Monsters (2019), Godzilla vs. Kong (2021) and Godzilla x Kong: The New Empire (2024), with the MonsterVerse comics. Toho's Godzillas, Shin Godzilla and Godzilla Minus One are separate continuities and are not counted; form: Thermonuclear Godzilla (Burning state in the Battle of Boston, Godzilla: King of the Monsters (2019))",
+   "summary": "Fed by Serizawa's warhead and Mothra's last energy, Godzilla overloaded in Boston. Glowing orange cracks spread over his body, buildings melted as he passed, and two nuclear pulses burned away King Ghidorah's wings and heads.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Thermonuclear Pulse",
+     "Meltdown stomp"
+    ],
+    "range": "melee / long-range beam"
+   },
+   "defense": {
+    "mechanisms": [
+     "Heat that melts what comes near"
+    ]
+   },
+   "weaknesses": [
+    "Minutes from exploding: the radiation runs out of control"
+   ],
+   "depictions": [
+    {
+     "title": "Godzilla (2014 film)",
+     "kind": "source"
+    },
+    {
+     "title": "Godzilla: King of the Monsters (2019), Godzilla vs. Kong (2021) and Godzilla x Kong: The New Empire (2024)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Justice League vs. Godzilla vs. Kong (DC / Legendary comic, 2023-2024)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Swims the oceans and Hollow Earth tunnels"
+   ],
+   "limitations": [
+    "Needs radiation to recharge"
+   ],
+   "sources": [
+    {
+     "url": "https://wikizilla.org/wiki/Godzilla_(GVK)",
+     "supports": "Wikizilla: the 2019 burning state: orange patterns, melting surroundings, two nuclear pulses and the end of King Ghidorah."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Burned off King Ghidorah's wings with one nuclear pulse and destroyed two of his heads with the next.",
+     "citation": "Godzilla: King of the Monsters (2019) (Wikizilla: Godzilla)",
+     "depiction": "Godzilla: King of the Monsters (2019), Godzilla vs. Kong (2021) and Godzilla x Kong: The New Empire (2024)",
+     "source": 0
+    },
+    {
+     "claim": "Stomped on Ghidorah's chest and released a blast that consumed the heart of Boston in fire.",
+     "citation": "Godzilla: King of the Monsters (2019) (Wikizilla: Godzilla)",
+     "depiction": "Godzilla: King of the Monsters (2019), Godzilla vs. Kong (2021) and Godzilla x Kong: The New Empire (2024)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "aquatic",
+     "claim": "An amphibious Titan with gills who lives in the deep ocean and hunts the MUTOs across the Pacific (Godzilla, 2014).",
+     "source": 0
+    },
+    {
+     "tag": "fire",
+     "claim": "Burns so hot that Boston's buildings melt around him, and his last pulse consumes the city center in fire (King of the Monsters, 2019).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Absorbs radiation to heal his wounds, recovering from the Oxygen Destroyer in his radioactive undersea lair (King of the Monsters, 2019).",
+     "source": 0
+    },
+    {
+     "tag": "giants",
+     "claim": "Stands 108.2 m (355 ft) tall and weighs 90,000 tons in Godzilla (2014), and 119.8 m by 2019.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "How far his understanding of humans goes is never settled in the films."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-31. Campaign rulings are in data/campaign-dispositions/screenshot-beasts.cjs.",
+   "formDifferences": "Orange-red cracks across his hide and heat that melts the city around him. He gains burning heat and the full thermonuclear pulse, at the price of being minutes from exploding. Water, healing and size carry over."
+  },
+  {
+   "id": "actionmovies:Godzilla|Evolved Godzilla",
+   "continuity": "Godzilla (2014 film) and its MonsterVerse sequels King of the Monsters (2019), Godzilla vs. Kong (2021) and Godzilla x Kong: The New Empire (2024), with the MonsterVerse comics. Toho's Godzillas, Shin Godzilla and Godzilla Minus One are separate continuities and are not counted; form: Evolved Godzilla (Evolved in Tiamat's Arctic lair, Godzilla x Kong: The New Empire (2024))",
+   "summary": "After killing Tiamat in the Arctic and feeding on her lair's energy, Godzilla came out of the ice changed: heavier in the shoulders, his dorsal plates swept back and glowing magenta. He fought Kong in Egypt, then joined him to beat the Skar King and Shimo.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Evolved Atomic Breath, magenta and far stronger",
+     "Charging tackle"
+    ],
+    "range": "melee / long-range beam"
+   },
+   "defense": {
+    "mechanisms": [
+     "Denser hide charged with Tiamat's energy"
+    ]
+   },
+   "weaknesses": [
+    "Shimo's frost breath slowed him"
+   ],
+   "depictions": [
+    {
+     "title": "Godzilla (2014 film)",
+     "kind": "source"
+    },
+    {
+     "title": "Godzilla: King of the Monsters (2019), Godzilla vs. Kong (2021) and Godzilla x Kong: The New Empire (2024)",
+     "kind": "sequel"
+    },
+    {
+     "title": "Justice League vs. Godzilla vs. Kong (DC / Legendary comic, 2023-2024)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Swims the oceans and Hollow Earth tunnels"
+   ],
+   "limitations": [
+    "Needs radiation to recharge"
+   ],
+   "sources": [
+    {
+     "url": "https://wikizilla.org/wiki/Godzilla_(GVK)",
+     "supports": "Wikizilla: the 2024 evolved design: upper-body bulk, plates that curve backward and glow magenta, and the battles in the Arctic, Egypt and Rio."
+    },
+    {
+     "url": "https://slashfilm.com/1602382/godzilla-x-kong-godzilla-new-look-explained",
+     "supports": "SlashFilm: the filmmakers on the new look: leaner, more muscular, pink scales."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Killed Tiamat in her Arctic lair and came out of the ice evolved.",
+     "citation": "Godzilla x Kong: The New Empire (2024) (Wikizilla: Godzilla)",
+     "depiction": "Godzilla: King of the Monsters (2019), Godzilla vs. Kong (2021) and Godzilla x Kong: The New Empire (2024)",
+     "source": 0
+    },
+    {
+     "claim": "Defeated the Skar King and Shimo together with Kong.",
+     "citation": "Godzilla x Kong: The New Empire (2024) (Wikizilla: Godzilla)",
+     "depiction": "Godzilla: King of the Monsters (2019), Godzilla vs. Kong (2021) and Godzilla x Kong: The New Empire (2024)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "aquatic",
+     "claim": "An amphibious Titan with gills who lives in the deep ocean and hunts the MUTOs across the Pacific (Godzilla, 2014).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Absorbs radiation to heal his wounds, recovering from the Oxygen Destroyer in his radioactive undersea lair (King of the Monsters, 2019).",
+     "source": 0
+    },
+    {
+     "tag": "giants",
+     "claim": "Stands 108.2 m (355 ft) tall and weighs 90,000 tons in Godzilla (2014), and 119.8 m by 2019.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "How far his understanding of humans goes is never settled in the films."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-31. Campaign rulings are in data/campaign-dispositions/screenshot-beasts.cjs.",
+   "formDifferences": "A leaner, more muscular body with slimmer legs, swept-back plates and a magenta glow in place of blue, rated a little quicker than the heavy 2014 build. Water, healing and size carry over."
+  },
+  {
+   "id": "actionmovies:Maturin",
+   "continuity": "It: Welcome to Derry (2025 film-universe series; Maturin first appears in its 2026 Halloween special, A Story of Derry), continuing the It films, with Stephen King's novel It (1986) and The Dark Tower books",
+   "summary": "Maturin is the Turtle, a being older than the universe, which he once threw up when his stomach hurt. He is the natural enemy of It: long before the Earth existed he defeated the monster and sealed it inside a falling star. He mostly stays in his shell and gives advice, guiding young Bill Denbrough through the Ritual of Chüd and, in It: Welcome to Derry, showing Kino the stones that cage Pennywise.",
+   "offense": {
+    "domains": [
+     "cosmic",
+     "psychic"
+    ],
+    "techniques": [
+     "Cage of the Falling Star: sealing an enemy inside a star and casting it down",
+     "Voice of the Turtle: speaking into dreams and minds across the void",
+     "Breathing out a universe",
+     "Guarding a Beam of the Dark Tower"
+    ],
+    "range": "cosmic"
+   },
+   "defense": {
+    "mechanisms": [
+     "A colossal shell older than the universe"
+    ]
+   },
+   "weaknesses": [
+    "Takes no stand: he would rather stay in his shell than act",
+    "Slow and very old"
+   ],
+   "depictions": [
+    {
+     "title": "It: Welcome to Derry, \"A Story of Derry\" (HBO Max Halloween special, 2026)",
+     "kind": "source"
+    },
+    {
+     "title": "It (Stephen King novel, 1986)",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Dark Tower series (Stephen King, 1982-2012)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Drifts through the void between worlds"
+   ],
+   "limitations": [
+    "His war with It is told by others, not shown blow by blow"
+   ],
+   "sources": [
+    {
+     "url": "https://www.syfy.com/syfy-wire/it-welcome-to-derry-bonus-episode-shows-pennywise-mortal-enemy-maturin",
+     "supports": "SYFY: Maturin in the Welcome to Derry special: a giant turtle of glowing purple light, the only being Pennywise fears."
+    },
+    {
+     "url": "https://www.tvline.com/2305038/it-welcome-to-derry-halloween-special-episode-recap-ending-explained/",
+     "supports": "TVLine: the special's recap: the cosmic war with It, the falling star, the stones that cage it, and Kino's vision."
+    },
+    {
+     "url": "https://stephenking.fandom.com/wiki/Maturin",
+     "supports": "Stephen King Wiki: Maturin: vast wisdom and power, vomited out the universe, advised Bill in the Ritual of Chüd, Guardian of the Beam."
+    },
+    {
+     "url": "https://www.litcharts.com/lit/it/characters/the-turtle",
+     "supports": "LitCharts: the Turtle in It: speaks to Bill in the void, \"I take no stand in these matters\"."
+    },
+    {
+     "url": "https://fandomwire.com/it-welcome-to-derry-halloween-special-explains-how-pennywise-was-trapped/",
+     "supports": "FandomWire: how Maturin defeated It before the Earth existed and sealed it in a prison."
+    },
+    {
+     "url": "https://www.slashfilm.com/2303352/it-welcome-to-derry-halloween-episode-stephen-king-maturin-debut/",
+     "supports": "SlashFilm: his first live-action appearance, an ethereal turtle in a dream."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Defeated It before the Earth existed and sealed it inside a falling star.",
+     "citation": "It: Welcome to Derry, A Story of Derry (2026), told by Mitig (TVLine and FandomWire)",
+     "depiction": "It: Welcome to Derry, \"A Story of Derry\" (HBO Max Halloween special, 2026)",
+     "source": 4
+    },
+    {
+     "claim": "Appeared to Kino in a dream of root smoke and led him to the thirteen stones that cage Pennywise.",
+     "citation": "It: Welcome to Derry, A Story of Derry (2026) (TVLine)",
+     "depiction": "It: Welcome to Derry, \"A Story of Derry\" (HBO Max Halloween special, 2026)",
+     "source": 1
+    },
+    {
+     "claim": "Brought the universe into being.",
+     "citation": "It (1986 novel) (Stephen King Wiki: Maturin)",
+     "depiction": "It (Stephen King novel, 1986)",
+     "source": 2
+    },
+    {
+     "claim": "Told Bill Denbrough how to fight It during the first Ritual of Chüd.",
+     "citation": "It (1986 novel) (Stephen King Wiki: Maturin)",
+     "depiction": "It (Stephen King novel, 1986)",
+     "source": 2
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Pennywise",
+     "result": "win",
+     "citation": "See source",
+     "note": "The war before the Earth: It was beaten and sealed in a falling star",
+     "depiction": "It: Welcome to Derry, \"A Story of Derry\" (HBO Max Halloween special, 2026)",
+     "source": 4
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "psychic",
+     "claim": "Speaks into minds: he guides Kino through a dream vision in It: Welcome to Derry and Bill through the Ritual of Chüd in the novel.",
+     "source": 1
+    },
+    {
+     "tag": "giants",
+     "claim": "A turtle of cosmic size with a colossal shell, shown towering over Kino in A Story of Derry (2026).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The books and the series only tell of his war with It; no scene shows how he fights.",
+    "In the 1986 novel It says the Turtle has died in his shell; the Welcome to Derry version is alive."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-31. Campaign rulings are in data/campaign-dispositions/screenshot-beasts.cjs."
+  }
+ ]
+}

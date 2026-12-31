@@ -1793,6 +1793,13 @@
  "toons:Yogi Bear": ["no","Yogi Bear does not fight with a bow or crossbow."],
  "toons:Yosemite Sam": ["no","Yosemite Sam does not fight with a bow or crossbow."],
  "toons:Zuko": ["no","Zuko does not fight with a bow or crossbow."],
- "toons:Zuko|Blue Spirit Zuko": ["no","Blue Spirit Zuko, a form of Zuko: does not fight with a bow or crossbow in this form."]
+ "toons:Zuko|Blue Spirit Zuko": ["no","Blue Spirit Zuko, a form of Zuko: does not fight with a bow or crossbow in this form."],
+ "games:Sun Wukong": ["no", "Wukong fights with the size-changing staff Ruyi Jingu Bang and spells and never uses a bow or crossbow."],
+ "games:Sun Wukong|Law of Heaven and Earth": ["no", "Wukong fights with the size-changing staff Ruyi Jingu Bang and spells and never uses a bow or crossbow."],
+ "actionmovies:Godzilla": ["no", "Godzilla fights with atomic breath, claws, jaws and tail and never uses a bow or crossbow."],
+ "actionmovies:Godzilla|Thermonuclear Godzilla": ["no", "Godzilla fights with atomic breath, claws, jaws and tail and never uses a bow or crossbow."],
+ "actionmovies:Godzilla|Evolved Godzilla": ["no", "Godzilla fights with atomic breath, claws, jaws and tail and never uses a bow or crossbow."],
+ "actionmovies:Maturin": ["no", "Maturin fights with cosmic power and his voice and never uses a bow or crossbow."],
+ "anime:Kurama": ["no", "Kurama fights with Tailed Beast Balls, claws, jaws and nine tails and never uses a bow or crossbow."]
 };
 })(typeof window!=='undefined'?window:globalThis);

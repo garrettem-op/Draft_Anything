@@ -61,7 +61,8 @@ const VAGUE_LONG = 'He has the power to fly through the sky at will.';
 // Moved 2026-12-22: owner ruling: Doctor Strange healing (Gorgerell self-healing spell).
 // Moved 2026-12-23: Mind Games rulings: Lucifer Morningstar, Mister Mxyzptlk and Anti-Monitor psychic.
 // Moved 2026-12-24: owner ruling: the Obscurus counts as magic.
-const PINNED_INDEX_DIGEST = '8015d4ba30062f106674d367b31806657f5eeab877aef0f42468f5b77fbc833b';
+// Moved 2026-12-31: Sun Wukong, Godzilla, Maturin and Kurama added with their forms (CHARACTER_ABILITY_RECORDS_BEASTS).
+const PINNED_INDEX_DIGEST = '7f657c00a165de4f72e201da6e63b53124f20a67c0ee3318c9e1745d0346f82a';
 
 test('every host cited by an evidence record has a source type', () => {
   const types = new Set(CHARACTER_ABILITY_SOURCE_TYPES);

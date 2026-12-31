@@ -1793,6 +1793,13 @@
  "anime:Android 18": ["no", "She fights with ki blasts and martial arts and never swings a sword in any cited fight."],
  "anime:Krillin": ["no", "Krillin fights with ki techniques and martial arts; he never swings a sword in any cited fight."],
  "anime:Master Roshi": ["no", "Roshi fights with the Kamehameha, the Evil Containment Wave and Turtle School martial arts; he never swings a sword in any cited fight."],
- "anime:Master Roshi|MAX Power": ["no", "Roshi fights with the Kamehameha, the Evil Containment Wave and Turtle School martial arts; he never swings a sword in any cited fight."]
+ "anime:Master Roshi|MAX Power": ["no", "Roshi fights with the Kamehameha, the Evil Containment Wave and Turtle School martial arts; he never swings a sword in any cited fight."],
+ "games:Sun Wukong": ["no", "His weapon is the iron-bound staff Ruyi Jingu Bang, which he smashes, plants and thrusts; a staff is not a sword."],
+ "games:Sun Wukong|Law of Heaven and Earth": ["no", "His weapon is the iron-bound staff Ruyi Jingu Bang, which he smashes, plants and thrusts; a staff is not a sword."],
+ "actionmovies:Godzilla": ["no", "Godzilla fights with atomic breath, claws, jaws and tail; he never swings a sword in any cited fight."],
+ "actionmovies:Godzilla|Thermonuclear Godzilla": ["no", "Godzilla fights with atomic breath, claws, jaws and tail; he never swings a sword in any cited fight."],
+ "actionmovies:Godzilla|Evolved Godzilla": ["no", "Godzilla fights with atomic breath, claws, jaws and tail; he never swings a sword in any cited fight."],
+ "actionmovies:Maturin": ["no", "Maturin fights with cosmic power and his voice; he never swings a sword in any cited fight."],
+ "anime:Kurama": ["no", "Kurama fights with Tailed Beast Balls, claws, jaws and nine tails; it never swings a sword in any cited fight."]
 };
 })(typeof window!=='undefined'?window:globalThis);

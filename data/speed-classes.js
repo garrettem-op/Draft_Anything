@@ -60,6 +60,7 @@
     'invincible:Red Rush':[2,'Speedster who perceives the world as frozen, yet was caught by Omni-Man',W+'Invincible_(comics)'],
     'invincible:Kid Omni-Man':[2,'Half-Viltrumite child with Viltrumite flight',W+'Invincible_(comics)'],
     'anime:Koro-sensei':[2,'Flies at Mach 20',W+'Koro-sensei'],
+    'games:Sun Wukong':[2,'Cloud Somersault: 108,000 li in a single leap (Journey to the West)',W+'Sun_Wukong'],
     'anime:Hit':[2,'Time-skip assassin whose blows land in stopped time',W+'List_of_Dragon_Ball_characters'],
     'invincible:Atom Eve':[2,'Flies beside Invincible at his speeds and fights him evenly in the show',W+'Atom_Eve'],
     'mcu:Iron Man':[2,'His armours fly faster than sound and fight in the air at those speeds',W+'Iron_Man'],

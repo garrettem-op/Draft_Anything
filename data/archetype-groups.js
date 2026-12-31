@@ -686,6 +686,42 @@
             }
           ],
           basis: "Mixes judo and jiu-jitsu with gunfighting in John Wick."
+        },
+        {
+          pool: "games",
+          name: "Sun Wukong",
+          evidence: "credible",
+          sources: [
+            {
+              title: "Wikipedia: Sun Wukong",
+              url: "https://en.wikipedia.org/wiki/Sun_Wukong"
+            }
+          ],
+          basis: "Staff fighter trained by the Taoist martial artist Subodhi."
+        },
+        {
+          pool: "anime",
+          name: "Beerus",
+          evidence: "credible",
+          sources: [
+            {
+              title: "Dragon Ball Wiki: Beerus",
+              url: "https://dragonball.fandom.com/wiki/Beerus"
+            }
+          ],
+          basis: "God of Destruction whose attendant Whis is his martial arts teacher."
+        },
+        {
+          pool: "invincible",
+          name: "Battle Beast",
+          evidence: "credible",
+          sources: [
+            {
+              title: "Dexerto: Invincible: Who is Battle Beast?",
+              url: "https://dexerto.com/tv-movies/invincible-battle-beast-powers-backstory-explained-3130640"
+            }
+          ],
+          basis: "Highly trained in hand-to-hand combat."
         }
       ]
     },
@@ -1970,6 +2006,18 @@
             }
           ],
           basis: "Dual-wields curved Medjai blades."
+        },
+        {
+          pool: "invincible",
+          name: "Battle Beast",
+          evidence: "credible",
+          sources: [
+            {
+              title: "Dexerto: Invincible: Who is Battle Beast?",
+              url: "https://dexerto.com/tv-movies/invincible-battle-beast-powers-backstory-explained-3130640"
+            }
+          ],
+          basis: "Master of any weapon, and of his own claws and fangs."
         }
       ]
     },
@@ -2258,6 +2306,42 @@
             }
           ],
           basis: "Traumatized veteran who fights the police in First Blood."
+        },
+        {
+          pool: "actionmovies",
+          name: "Godzilla",
+          evidence: "credible",
+          sources: [
+            {
+              title: "Heroes Wiki: Godzilla (MonsterVerse)",
+              url: "https://hero.fandom.com/wiki/Godzilla_(MonsterVerse)"
+            }
+          ],
+          basis: "Destructive Titan who fights for the balance of nature, not for people."
+        },
+        {
+          pool: "anime",
+          name: "Kurama",
+          evidence: "credible",
+          sources: [
+            {
+              title: "Naruto Wiki: Kurama",
+              url: "https://naruto.fandom.com/wiki/Kurama"
+            }
+          ],
+          basis: "Attacked Konoha and hated humans before it became Naruto's partner."
+        },
+        {
+          pool: "anime",
+          name: "Beerus",
+          evidence: "credible",
+          sources: [
+            {
+              title: "Dragon Ball Wiki: Beerus",
+              url: "https://dragonball.fandom.com/wiki/Beerus"
+            }
+          ],
+          basis: "Destroyer of worlds who has also saved the Earth."
         }
       ]
     },
@@ -4153,6 +4237,18 @@
             }
           ],
           basis: "White magic in Kingdom Hearts."
+        },
+        {
+          pool: "games",
+          name: "Sun Wukong",
+          evidence: "credible",
+          sources: [
+            {
+              title: "Maxroll: Black Myth: Wukong spell guide",
+              url: "https://maxroll.gg/black-myth-wukong/guides/black-myth-wukong-spell-guide"
+            }
+          ],
+          basis: "Casts Immobilize, Ring of Fire and clone spells."
         }
       ],
       perPoolCap: null
@@ -5114,6 +5210,18 @@
             }
           ],
           basis: "Orange fur, chosen by elimination."
+        },
+        {
+          pool: "anime",
+          name: "Kurama",
+          evidence: "credible",
+          sources: [
+            {
+              title: "Naruto Wiki: Kurama",
+              url: "https://naruto.fandom.com/wiki/Kurama"
+            }
+          ],
+          basis: "Red-orange fur."
         }
       ]
     },
@@ -5170,6 +5278,30 @@
             }
           ],
           basis: "Purple skin, lightened for the films."
+        },
+        {
+          pool: "actionmovies",
+          name: "Maturin",
+          evidence: "credible",
+          sources: [
+            {
+              title: "SYFY: Pennywise's mortal enemy Maturin",
+              url: "https://www.syfy.com/syfy-wire/it-welcome-to-derry-bonus-episode-shows-pennywise-mortal-enemy-maturin"
+            }
+          ],
+          basis: "A giant turtle of glowing purple light."
+        },
+        {
+          pool: "anime",
+          name: "Beerus",
+          evidence: "credible",
+          sources: [
+            {
+              title: "Dragon Ball Wiki: Beerus",
+              url: "https://dragonball.fandom.com/wiki/Beerus"
+            }
+          ],
+          basis: "Purple, hairless cat-like god."
         }
       ]
     },

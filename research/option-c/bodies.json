@@ -717,6 +717,22 @@
   "mcu:Hulk|Maestro Hulk": {
    "grade": "extreme",
    "mechanism": "Impenetrable gamma hide"
+  },
+  "games:Sun Wukong": {
+   "grade": "extreme",
+   "mechanism": "Diamond Body: nearly invulnerable to blades, mallets, lightning, fire and poison"
+  },
+  "actionmovies:Godzilla": {
+   "grade": "extreme",
+   "mechanism": "Hide that shrugs off missiles, tank shells and a hydrogen bomb"
+  },
+  "actionmovies:Maturin": {
+   "grade": "extreme",
+   "mechanism": "A colossal shell older than the universe"
+  },
+  "anime:Kurama": {
+   "grade": "superhuman",
+   "mechanism": "A chakra body the size of the Hokage Rock"
   }
  },
  "noDurability": {
