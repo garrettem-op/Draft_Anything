@@ -53,9 +53,11 @@ const CAMPAIGN_EXTRA = [
   {name:'Earthshakers',rule:'earth',criteria:{auditedTag:'earth'},blurb:'Every pick must control earth, stone or sand, or have a body of rock.',rival:'The Landslide'},
   {name:'Animal Instincts',rule:'animal',criteria:{auditedTag:'animal'},blurb:'Every pick must be an animal or creature, an animal hybrid, or able to turn into an animal.',rival:'The Pack'},
   // Color Wheel (owner request 2026-12-17). Each side drafts only its own main color
-  // (data/character-colors.js, "Primary Color"). Seeing Red stays a separate challenge. Keep this entry last:
-  // saved stage orders and the rotation history refer to challenges by position.
-  {name:'Color Wheel',rule:'color-wheel',criteria:{colorWheel:true},blurb:'Spin the wheel. Every pick must have the main color it lands on, coach included. The CPU drafts a different color.',rival:'The Other Side of the Wheel'}
+  // (data/character-colors.js, "Primary Color"). Seeing Red stays a separate challenge.
+  // Add new challenges at the end: saved stage orders and the rotation history refer to challenges by position.
+  {name:'Color Wheel',rule:'color-wheel',criteria:{colorWheel:true},blurb:'Spin the wheel. Every pick must have the main color it lands on, coach included. The CPU drafts a different color.',rival:'The Other Side of the Wheel'},
+  // The Shorties (owner request 2026-12-28): audited like the ten above, standard in docs/campaign-audited-challenges.md.
+  {name:'The Shorties',rule:'shorties',criteria:{auditedTag:'shorties'},blurb:'Every pick must stand 5 foot 3 or shorter at their normal size. Shrinking powers do not count.',rival:'The Small Fries'}
 ];
 // Challenge data is the sole source of accepted tags and numeric constraints.
 // Broad tags remain accepted while Claude adds granular ability sub-tags.
@@ -391,7 +393,8 @@ function campaignAuditRecord(tag,id){
 function campaignAuditMissing(tag){
   const ids=(typeof getCands==='function'?getCands('mashup'):[]).map(c=>c.pool+':'+c.n);
   const variants=typeof CAMPAIGN_VARIANTS!=='undefined'?CAMPAIGN_VARIANTS:null;
-  if(variants)for(const id of [...ids])for(const f of variants[id]||[])ids.push(id+'|'+f.name);
+  // Power Rangers forms are other wearers of the same suit and follow their base's record.
+  if(variants)for(const id of [...ids])if(!id.startsWith('rangers:'))for(const f of variants[id]||[])ids.push(id+'|'+f.name);
   return ids.filter(id=>!campaignAuditRecord(tag,id));
 }
 // An audited challenge joins the rotation only once nobody in the roster is unaudited.
@@ -403,7 +406,13 @@ function campaignEligibleStageIds(sport){
   return [...CAMPAIGN_STAGES.slice(0,-1).map((_,i)=>i),
     ...CAMPAIGN_EXTRA.map((_,i)=>CAMPAIGN_STAGES.length+i)]
     .filter(i=>{const tag=campaignStageById(i).criteria?.auditedTag;return !tag||campaignAuditLive(tag);})
-    .filter(i=>campaignCandidates(campaignStageById(i).rule).length>=2*campaignLimit(sport,campaignStageById(i).rule));
+    .filter(i=>campaignUsableCount(campaignCandidates(campaignStageById(i).rule))>=2*campaignLimit(sport,campaignStageById(i).rule));
+}
+// With the God-tier limit on, both lineups together can only use so many God-tier characters.
+function campaignUsableCount(cands,v=S.campaign){
+  if(v?.godCap===false||typeof DA_TIER_FILTER==='undefined')return cands.length;
+  const gods=cands.filter(DA_TIER_FILTER.isGod).length;
+  return cands.length-gods+Math.min(gods,2*DA_TIER_FILTER.GOD_CAP);
 }
 function campaignStages(){
   return S.campaign?.stageOrder?.map(campaignStageById).filter(Boolean)||CAMPAIGN_STAGES;
@@ -1135,7 +1144,8 @@ function campaignGodCapBlocks(c,v=S.campaign,slot=v?.selected){
 function campaignSetGodCap(v,on){
   if(!campaignSettingsOpen(v)||(v.godCap!==false)===!!on)return false;
   v.godCap=!!on;
-  v.roster={};v.snake=null;v.board=null;v.stageUsage=null;v.surge=null;v.variantTarget=null;v.selected=null;v.validation='';v.validationOpen=false;
+  // The limit decides which challenges can fill two lineups, so the challenges are redrawn too.
+  v.roster={};v.snake=null;v.board=null;v.stageUsage=null;v.surge=null;v.variantTarget=null;v.selected=null;v.validation='';v.validationOpen=false;v.stageOrder=null;v.opponents={};
   return true;
 }
 // Battle Royale armies for both sides. On by default; locked with the other campaign rules. No pick depends on it.

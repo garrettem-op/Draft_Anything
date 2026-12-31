@@ -771,6 +771,18 @@
             "records": "data/character-colors.js"
           }
         ]
+      },
+      {
+        "name": "The Shorties",
+        "rule": "shorties",
+        "conditions": [
+          {
+            "kind": "audited",
+            "key": "shorties",
+            "scope": "character",
+            "records": "data/campaign-audits/shorties.js"
+          }
+        ]
       }
     ],
     "abilityTags": [
@@ -913,7 +925,8 @@
       "undead",
       "earth",
       "animal",
-      "color-wheel"
+      "color-wheel",
+      "shorties"
     ]
   },
   "status": "PHASE_1_IN_PROGRESS",

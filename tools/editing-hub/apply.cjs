@@ -18,7 +18,7 @@ const path = require('node:path');
 
 const ATTRS = ['spd', 'agi', 'str', 'siz', 'lep', 'end', 'tch', 'acc', 'ref', 'iq', 'clu', 'ldr'];
 const BUILTIN = ['nba', 'mcu', 'toons', 'muppets', 'games', 'pokemon', 'starwars'];
-const AUDITED = ['sword', 'dragon', 'archer', 'gunslinger', 'martial-arts', 'shapeshifter', 'royalty', 'undead', 'earth', 'animal'];
+const { AUDITED_TAGS: AUDITED } = require('../campaign-audited-challenges.cjs');
 const ARMY_RATINGS = ['meleeOffense', 'rangedOffense', 'meleeDefense', 'rangedDefense', 'antiAir', 'antiArmor', 'mobility', 'moraleResilience'];
 
 class Manual extends Error {}

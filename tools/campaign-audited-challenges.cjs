@@ -17,7 +17,7 @@ const { liveIdentities } = require('./campaign-tag-disposition-lib.cjs');
 
 const DIR = path.join(ROOT, 'data', 'campaign-audits');
 // Same order as the audited stages in data/campaign.js.
-const AUDITED_TAGS = ['sword', 'dragon', 'archer', 'gunslinger', 'martial-arts', 'shapeshifter', 'royalty', 'undead', 'earth', 'animal'];
+const AUDITED_TAGS = ['sword', 'dragon', 'archer', 'gunslinger', 'martial-arts', 'shapeshifter', 'royalty', 'undead', 'earth', 'animal', 'shorties'];
 // A "no" must give a reason about the character, not about the research.
 const WEAK_NO = /\b(?:not (?:listed|documented|known|found|recorded)|unknown|no (?:evidence|record|source)s?|unclear|unverified)\b/i;
 
