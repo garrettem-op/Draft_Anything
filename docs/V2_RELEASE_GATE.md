@@ -21,6 +21,7 @@ Version 2 is Version 1's code with documented additions, not a rewrite. `tests/v
 | `data/bench-chemistry.js` | Owner-approved bench rework (2026-11-15) |
 | `data/pool-lore-dc.js` | Kilowog’s character lore and draft-card description |
 | `data/pools-action-movies.js` | Connor MacLeod joins Action Movies with his sourced Highlander portrayal |
+| `data/pool-lore-middle-earth.js` | Lore for the War of the Rohirrim characters (2026-12-31) |
 | `data/pools-dc.js`, `data/pools-middle-earth.js`, `data/pools-harry-potter.js` | Attribute reviews |
 | `index.html` | Loads Option C and archetype groups; research switch; Head-to-Head host setting; three hand-authored attribute rows |
 

@@ -17931,9 +17931,697 @@ const CHARACTER_ABILITY_RECORDS_VERIFY_OPEN_1 = {
     }
   ]
 };
+const CHARACTER_ABILITY_RECORDS_BEASTS = {
+  "games:Sun Wukong": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies on his own summoned cloud with the Cloud Somersault; he surfs the clouds in the Black Myth: Wukong prologue and his Broken Shell flies the final arena on it.",
+      "source": "https://www.pcgamer.com/au/games/action/black-myth-wukong-has-the-most-bombastic-action-game-opening-since-2010s-greats-god-of-war-3-and-asuras-wrath/",
+      "continuity": "Black Myth: Wukong (2024 game) and the novel it continues, Journey to the West",
+      "verification": "credible",
+      "audit": "2026-12-beasts",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    },
+    {
+      "tag": "magic",
+      "tags": [
+        "spellcaster"
+      ],
+      "kind": "spellcaster",
+      "feat": "A trained spellcaster: Immobilize, hair clones, Ring of Fire and the 72 Transformations, learned from the Patriarch Subodhi (Black Myth: Wukong; Journey to the West).",
+      "source": "https://en.wikipedia.org/wiki/Sun_Wukong",
+      "continuity": "Black Myth: Wukong (2024 game) and the novel it continues, Journey to the West",
+      "verification": "credible",
+      "audit": "2026-12-beasts",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    },
+    {
+      "tag": "aquatic",
+      "tags": [
+        "water-breathing"
+      ],
+      "kind": "water-breathing",
+      "feat": "His Water Avoidance Spell lets him travel under the sea to the Dragon King's palace, although he cannot fight at his best down there (Journey to the West).",
+      "source": "https://en.wikipedia.org/wiki/Sun_Wukong",
+      "continuity": "Black Myth: Wukong (2024 game) and the novel it continues, Journey to the West",
+      "verification": "credible",
+      "audit": "2026-12-beasts",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "Casts Ring of Fire in Black Myth: Wukong; his Broken Shell surrounds itself with flames to strengthen its blows in the last fight.",
+      "source": "https://gamerguides.com/black-myth-wukong/guide/walkthrough/chapter-6/the-great-sage-s-broken-shell-boss-guide",
+      "continuity": "Black Myth: Wukong (2024 game) and the novel it continues, Journey to the West",
+      "verification": "credible",
+      "audit": "2026-12-beasts",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "invisibility"
+      ],
+      "kind": "invisibility",
+      "feat": "Turns invisible with the Method of Bodily Concealment to slip into Heaven, and with Cloud Step in the game, where he leaves a decoy behind.",
+      "source": "https://en.wikipedia.org/wiki/Sun_Wukong",
+      "continuity": "Black Myth: Wukong (2024 game) and the novel it continues, Journey to the West",
+      "verification": "credible",
+      "audit": "2026-12-beasts",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "His Immortal Breath heals wounds in the novel, and Ring of Fire restores health inside its circle in Black Myth: Wukong.",
+      "source": "https://en.wikipedia.org/wiki/Sun_Wukong",
+      "continuity": "Black Myth: Wukong (2024 game) and the novel it continues, Journey to the West",
+      "verification": "credible",
+      "audit": "2026-12-beasts",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    }
+  ],
+  "actionmovies:Godzilla": [
+    {
+      "tag": "aquatic",
+      "tags": [
+        "water-breathing"
+      ],
+      "kind": "water-breathing",
+      "feat": "An amphibious Titan with gills who lives in the deep ocean and hunts the MUTOs across the Pacific (Godzilla, 2014).",
+      "source": "https://hero.fandom.com/wiki/Godzilla_(MonsterVerse)",
+      "continuity": "Godzilla (2014 film) and its MonsterVerse sequels King of the Monsters (2019), Godzilla vs. Kong (2021) and Godzilla x Kong: The New Empire (2024), with the Mon",
+      "verification": "credible",
+      "audit": "2026-12-beasts",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Absorbs radiation to heal his wounds, recovering from the Oxygen Destroyer in his radioactive undersea lair (King of the Monsters, 2019).",
+      "source": "https://wikizilla.org/wiki/Godzilla_(GVK)",
+      "continuity": "Godzilla (2014 film) and its MonsterVerse sequels King of the Monsters (2019), Godzilla vs. Kong (2021) and Godzilla x Kong: The New Empire (2024), with the Mon",
+      "verification": "credible",
+      "audit": "2026-12-beasts",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "Stands 108.2 m (355 ft) tall and weighs 90,000 tons in Godzilla (2014), and 119.8 m by 2019.",
+      "source": "https://wikizilla.org/wiki/Godzilla_(GVK)",
+      "continuity": "Godzilla (2014 film) and its MonsterVerse sequels King of the Monsters (2019), Godzilla vs. Kong (2021) and Godzilla x Kong: The New Empire (2024), with the Mon",
+      "verification": "credible",
+      "audit": "2026-12-beasts",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    }
+  ],
+  "actionmovies:Maturin": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "Speaks into minds: he guides Kino through a dream vision in It: Welcome to Derry and Bill through the Ritual of Chüd in the novel.",
+      "source": "https://www.tvline.com/2305038/it-welcome-to-derry-halloween-special-episode-recap-ending-explained/",
+      "continuity": "It: Welcome to Derry (2025 film-universe series",
+      "verification": "credible",
+      "audit": "2026-12-beasts",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "A turtle of cosmic size with a colossal shell, shown towering over Kino in A Story of Derry (2026).",
+      "source": "https://www.syfy.com/syfy-wire/it-welcome-to-derry-bonus-episode-shows-pennywise-mortal-enemy-maturin",
+      "continuity": "It: Welcome to Derry (2025 film-universe series",
+      "verification": "credible",
+      "audit": "2026-12-beasts",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    }
+  ],
+  "anime:Kurama": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "Senses hatred and ill will in others and speaks mind to mind with Naruto, Himawari and the other Tailed Beasts in a shared inner world (Naruto Wiki: Kurama).",
+      "source": "https://naruto.fandom.com/wiki/Kurama",
+      "continuity": "Masashi Kishimoto's Naruto and Boruto manga and anime",
+      "verification": "credible",
+      "audit": "2026-12-beasts",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "Breathes fire with Fire Release and stirs up twisters with Wind Release in the anime (Naruto Wiki: Kurama).",
+      "source": "https://naruto.fandom.com/wiki/Kurama",
+      "continuity": "Masashi Kishimoto's Naruto and Boruto manga and anime",
+      "verification": "credible",
+      "audit": "2026-12-beasts",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Mends injuries in itself and others within seconds, and healed Naruto's fatal wound at the Valley of the End (Naruto Wiki: Kurama).",
+      "source": "https://naruto.fandom.com/wiki/Kurama",
+      "continuity": "Masashi Kishimoto's Naruto and Boruto manga and anime",
+      "verification": "credible",
+      "audit": "2026-12-beasts",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "About the size of the Hokage Rock: the giant toad Gamabunta only matches its torso (Naruto Wiki: Kurama).",
+      "source": "https://naruto.fandom.com/wiki/Kurama",
+      "continuity": "Masashi Kishimoto's Naruto and Boruto manga and anime",
+      "verification": "credible",
+      "audit": "2026-12-beasts",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    }
+  ]
+};
+const CHARACTER_ABILITY_RECORDS_ROHIRRIM = {
+  "lotr:Helm Hammerhand": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He slips out of the besieged Hornburg by a hidden way at night, stalks the enemy camp unseen and kills before the alarm is raised.",
+      "source": "https://tolkiengateway.net/wiki/Helm",
+      "continuity": "The War of the Rohirrim (2024), a prequel to the Peter Jackson films, and The Lord of the Rings, Appendix A, counted the same",
+      "verification": "credible",
+      "audit": "2026-12-31-rohirrim"
+    }
+  ],
+  "lotr:Fréaláf Hildeson": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "He comes down from Dunharrow with a small band in the snow, enters Edoras unlooked-for and takes the hall by surprise.",
+      "source": "https://tolkiengateway.net/wiki/Fr%C3%A9al%C3%A1f",
+      "continuity": "The War of the Rohirrim (2024), a prequel to the Peter Jackson films, and The Lord of the Rings, Appendix A, counted the same",
+      "verification": "credible",
+      "audit": "2026-12-31-rohirrim"
+    }
+  ]
+};
+const CHARACTER_ABILITY_RECORDS_THEBOYS = {
+  "theboys:Homelander": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies faster than sound, at a cited top speed of about 1,200 miles per hour, and brings down a jet in the air (S1E1).",
+      "source": "https://www.cbr.com/the-boys-best-powers-ranked/",
+      "continuity": "Homelander of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Uranium radiation shuts his powers down for a time (S5E4)"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Heals from wounds far faster than a human; superhuman healing is among his listed powers.",
+      "source": "https://the-boys.fandom.com/wiki/Homelander",
+      "continuity": "Homelander of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Uranium radiation shuts his powers down for a time (S5E4)"
+    }
+  ],
+  "theboys:Starlight": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Lifts off on her own light against Soldier Boy (S3E8) and flies with more control in season 5.",
+      "source": "https://en.wikipedia.org/wiki/Starlight_(The_Boys)",
+      "continuity": "Starlight of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Weaker with no electricity nearby"
+    },
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-control"
+      ],
+      "kind": "electric-control",
+      "feat": "Draws electricity out of nearby power lines and lamps and turns it into blasts.",
+      "source": "https://en.wikipedia.org/wiki/Starlight_(The_Boys)",
+      "continuity": "Starlight of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Weaker with no electricity nearby"
+    }
+  ],
+  "theboys:Frenchie": [
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "Builds the Boys' weapons and traps: explosives, an electrified cage for Translucent (S1) and the uranium rig that changes Kimiko (S5E7).",
+      "source": "https://the-boys.fandom.com/wiki/Frenchie",
+      "continuity": "Frenchie of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Drugs and guilt"
+    }
+  ],
+  "theboys:Kimiko": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Regrows from almost anything: a snapped neck (S2E8), bullets, and being lasered in two by Homelander (S5E1).",
+      "source": "https://the-boys.fandom.com/wiki/Kimiko_Miyashiro",
+      "continuity": "Kimiko of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Loses her powers to Soldier Boy's blast (S3E4)"
+    }
+  ],
+  "theboys:A-Train": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Superhuman healing is among his listed powers and closes his injuries far faster than a human's.",
+      "source": "https://the-boys.fandom.com/wiki/A-Train",
+      "continuity": "A-Train of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "A weak heart"
+    }
+  ],
+  "theboys:The Deep": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "Talks with fish, dolphins, whales and octopuses mind to mind and calls them to fight (same ruling as Aquaman and Namor).",
+      "source": "https://en.wikipedia.org/wiki/The_Deep_(The_Boys)",
+      "continuity": "The Deep of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Of little use far from water"
+    },
+    {
+      "tag": "aquatic",
+      "tags": [
+        "water-breathing"
+      ],
+      "kind": "water-breathing",
+      "feat": "Breathes underwater through gills on his body and swims at superhuman speed.",
+      "source": "https://en.wikipedia.org/wiki/The_Deep_(The_Boys)",
+      "continuity": "The Deep of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Of little use far from water"
+    }
+  ],
+  "theboys:Black Noir": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Vought's silent assassin: he slips into guarded places without a sound and kills the bomber Naqib in his own hideout (S2E1).",
+      "source": "https://en.wikipedia.org/wiki/Black_Noir",
+      "continuity": "Black Noir of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Severe tree-nut allergy"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Superhuman healing is among his listed powers; he walks away from an explosion that burned him.",
+      "source": "https://en.wikipedia.org/wiki/Black_Noir",
+      "continuity": "Black Noir of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Severe tree-nut allergy"
+    }
+  ],
+  "theboys:Black Noir II": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Unlike the first Black Noir he can fly, and does so in his fights in season 4 and Gen V season 2.",
+      "source": "https://the-boys.fandom.com/wiki/Black_Noir_II",
+      "continuity": "Black Noir II of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Narcolepsy: falls asleep without warning"
+    }
+  ],
+  "theboys:Soldier Boy": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Ageless since V-One, he recovers from decades of experiments and shakes off the supe-killing virus (S5E2).",
+      "source": "https://the-boys.fandom.com/wiki/Soldier_Boy",
+      "continuity": "Soldier Boy of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Old Russian music can set off his blast"
+    }
+  ],
+  "theboys:Stormfront": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies under her own power through her fights in season 2, chasing Kenji through an apartment block (S2E3).",
+      "source": "https://en.wikipedia.org/wiki/Stormfront_(The_Boys)",
+      "continuity": "Stormfront of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Overreaches once her past is exposed"
+    },
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-control"
+      ],
+      "kind": "electric-control",
+      "feat": "Throws purple lightning from her hands, strong enough to bring down buildings and level crowds.",
+      "source": "https://en.wikipedia.org/wiki/Stormfront_(The_Boys)",
+      "continuity": "Stormfront of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Overreaches once her past is exposed"
+    }
+  ],
+  "theboys:Ryan Butcher": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Learns to fly and crosses from Russia to the United States in moments in season 5.",
+      "source": "https://www.looper.com/2149335/the-boys-season-5-ryan-butcher-power-explained/",
+      "continuity": "Ryan Butcher of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Poor control when he is upset"
+    }
+  ],
+  "theboys:Firecracker": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Superhuman healing is among her listed powers; she is soon back on air after Starlight beats her.",
+      "source": "https://the-boys.fandom.com/wiki/Firecracker",
+      "continuity": "Firecracker of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Her powers are weak for the Seven"
+    }
+  ],
+  "theboys:Sister Sage": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Her brain regrows from any damage, even a bullet through the head (S4E6).",
+      "source": "https://the-boys.fandom.com/wiki/Sister_Sage",
+      "continuity": "Sister Sage of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "No special strength"
+    }
+  ],
+  "theboys:Lamplighter": [
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "Takes any flame, from a lighter to his lamp staff, and throws it as a blaze hot enough to melt a steel door (S2E6).",
+      "source": "https://the-boys.fandom.com/wiki/Lamplighter",
+      "continuity": "Lamplighter of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Cannot make fire: he needs a flame to start from"
+    }
+  ],
+  "theboys:Translucent": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "invisibility"
+      ],
+      "kind": "invisibility",
+      "feat": "Turns completely invisible, which he uses to spy on people and strike unseen (S1E1).",
+      "source": "https://the-boys.fandom.com/wiki/Translucent",
+      "continuity": "Translucent of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Electricity stuns him"
+    }
+  ],
+  "theboys:Crimson Countess": [
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "Throws explosive red fireballs from her hands; one hits the wrong target at the theme park (S3E2).",
+      "source": "https://the-boys.fandom.com/wiki/Crimson_Countess",
+      "continuity": "Crimson Countess of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Needs a hand gesture to throw"
+    }
+  ],
+  "theboys:Mindstorm": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "Reads minds for miles around and locks people in endless nightmares with one look (S3E7).",
+      "source": "https://the-boys.fandom.com/wiki/Mindstorm",
+      "continuity": "Mindstorm of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Needs eye contact"
+    }
+  ],
+  "theboys:Tek Knight": [
+    {
+      "tag": "flight",
+      "tags": [
+        "powered-flight"
+      ],
+      "kind": "powered-flight",
+      "feat": "The jet pack on the comic Tek-Knight's armored suit carries him through the air (judgement call: comic only).",
+      "source": "https://looper.com/1425813/gen-v-how-tek-knight-really-look-according-the-boys-comic",
+      "continuity": "Tek Knight of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "His own tastes"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "powered-armor"
+      ],
+      "kind": "powered-armor",
+      "feat": "The comic Tek-Knight has no powers and fights in an armored battle suit packed with gadgets; the show mentions the suit without showing it.",
+      "source": "https://looper.com/1425813/gen-v-how-tek-knight-really-look-according-the-boys-comic",
+      "continuity": "Tek Knight of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "His own tastes"
+    }
+  ],
+  "theboys:Bombsight": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies at speed and comes down on his enemies like a falling bomb, the move that gave him his name.",
+      "source": "https://nerdist.com/article/the-boys-vought-rising-supe-character-bombsight-explained/",
+      "continuity": "Bombsight of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Golden Geisha"
+    }
+  ],
+  "theboys:Marie Moreau": [
+    {
+      "tag": "healing",
+      "tags": [
+        "heals-others"
+      ],
+      "kind": "heals-others",
+      "feat": "Closes other people's wounds and restarts bodies by controlling their blood, first shown with her friend at Godolkin.",
+      "source": "https://the-boys.fandom.com/wiki/Marie_Moreau",
+      "continuity": "Marie Moreau of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Often has to cut herself to start"
+    }
+  ],
+  "theboys:Emma Meyer": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Shrinks to insect size to slip unseen into the secret prison called the Woods and find Sam (Gen V S1E4).",
+      "source": "https://the-boys.fandom.com/wiki/Emma_Meyer",
+      "continuity": "Emma Meyer of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Her size is tied to eating and to how she feels"
+    }
+  ],
+  "theboys:Cate Dunlap": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "Pushes commands into minds by touch, and later by voice and thought, and can read and erase memories.",
+      "source": "https://the-boys.fandom.com/wiki/Cate_Dunlap",
+      "continuity": "Cate Dunlap of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Overuse hurts her and drains her"
+    }
+  ],
+  "theboys:Golden Boy": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Takes off on jets of flame from his feet and flies at high speed (Gen V S1E1).",
+      "source": "https://the-boys.fandom.com/wiki/Golden_Boy",
+      "continuity": "Golden Boy of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "His memories have been tampered with"
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "Wraps his whole body in flame, throws it from his hands and is immune to heat (Gen V S1E1).",
+      "source": "https://the-boys.fandom.com/wiki/Golden_Boy",
+      "continuity": "Golden Boy of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "His memories have been tampered with"
+    }
+  ],
+  "theboys:Cipher": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "Takes over other people's bodies by will alone, running one man for years and Jordan in the middle of a fight (Gen V S2E4).",
+      "source": "https://www.gamesradar.com/entertainment/superhero-shows/gen-v-season-2-episode-4-explained-who-wins-the-fight-what-is-ciphers-power/",
+      "continuity": "Cipher of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "His real body is burned and helpless until Marie heals it"
+    }
+  ]
+};
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS, CHARACTER_ABILITY_RECORDS_EDITING_HUB, CHARACTER_ABILITY_RECORDS_VERIFY_DC_1, CHARACTER_ABILITY_RECORDS_VERIFY_DC_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_1, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_4, CHARACTER_ABILITY_RECORDS_VERIFY_FLASH_THOR, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_1, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_2, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_1, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_2, CHARACTER_ABILITY_RECORDS_VERIFY_HARRYPOTTER_1, CHARACTER_ABILITY_RECORDS_VERIFY_LOTR_1, CHARACTER_ABILITY_RECORDS_VERIFY_POKEMON_1, CHARACTER_ABILITY_RECORDS_VERIFY_MUPPETS_1, CHARACTER_ABILITY_RECORDS_VERIFY_OPEN_1]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS, CHARACTER_ABILITY_RECORDS_EDITING_HUB, CHARACTER_ABILITY_RECORDS_VERIFY_DC_1, CHARACTER_ABILITY_RECORDS_VERIFY_DC_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_1, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_4, CHARACTER_ABILITY_RECORDS_VERIFY_FLASH_THOR, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_1, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_2, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_1, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_2, CHARACTER_ABILITY_RECORDS_VERIFY_HARRYPOTTER_1, CHARACTER_ABILITY_RECORDS_VERIFY_LOTR_1, CHARACTER_ABILITY_RECORDS_VERIFY_POKEMON_1, CHARACTER_ABILITY_RECORDS_VERIFY_MUPPETS_1, CHARACTER_ABILITY_RECORDS_VERIFY_OPEN_1, CHARACTER_ABILITY_RECORDS_BEASTS, CHARACTER_ABILITY_RECORDS_ROHIRRIM, CHARACTER_ABILITY_RECORDS_THEBOYS]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -18775,6 +19463,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Motaro": ["teleport", "self-teleport", "giants", "giant-sized"],
     "Wario": ["flight", "powered-flight", "fire", "fire-weapon"],
     "Spawn": ["flight", "powered-flight", "magic", "innate-magic", "psychic", "mind-control", "fire", "fire-control", "stealth", "invisibility", "teleport", "self-teleport", "healing", "self-regeneration"],
+    "Sun Wukong": ["flight", "natural-flight", "magic", "spellcaster", "aquatic", "water-breathing", "fire", "fire-control", "stealth", "invisibility", "healing", "self-regeneration"],
   }),
   pokemon: Object.freeze({
     "Bulbasaur": ["healing", "self-regeneration"],
@@ -19262,6 +19951,18 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Uinen": ["magic", "spellcaster", "aquatic", "water-control"],
     "Arien": ["flight", "pilot", "fire", "fire-control"],
     "Tilion": ["flight", "pilot"],
+    "Helm Hammerhand": ["stealth", "infiltration"],
+    "Héra": [],
+    "Wulf": [],
+    "Fréaláf Hildeson": ["stealth", "infiltration"],
+    "Olwyn": [],
+    "Haleth": [],
+    "Háma": [],
+    "Freca": [],
+    "General Targg": [],
+    "Lord Thorne": [],
+    "Shank": [],
+    "Wrot": [],
   }),
   harrypotter: Object.freeze({
     "Harry Potter": ["flight", "powered-flight", "magic", "spellcaster", "psychic", "mind-control", "stealth", "invisibility", "teleport", "self-teleport", "teleports-others"],
@@ -19396,6 +20097,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Android 18": ["flight", "natural-flight", "tech", "cyborg"],
     "Krillin": ["flight", "natural-flight"],
     "Master Roshi": [],
+    "Kurama": ["psychic", "telepathy", "fire", "fire-control", "healing", "self-regeneration", "giants", "giant-sized"],
   }),
   invincible: Object.freeze({
     "Invincible": ["flight", "natural-flight"],
@@ -19429,6 +20131,44 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Green Ghost": ["flight", "natural-flight"],
     "Darkwing II": ["tech", "gadgets", "stealth", "infiltration", "teleport", "dimensional-transport"],
     "Mauler Twins": ["tech", "inventor"],
+  }),
+  theboys: Object.freeze({
+    "Homelander": ["flight", "natural-flight", "healing", "self-regeneration"],
+    "Billy Butcher": [],
+    "Hughie Campbell": [],
+    "Starlight": ["flight", "natural-flight", "electric", "electric-control"],
+    "Mother's Milk": [],
+    "Frenchie": ["tech", "gadgets"],
+    "Kimiko": ["healing", "self-regeneration"],
+    "A-Train": ["healing", "self-regeneration"],
+    "The Deep": ["psychic", "telepathy", "aquatic", "water-breathing"],
+    "Queen Maeve": [],
+    "Black Noir": ["stealth", "infiltration", "healing", "self-regeneration"],
+    "Black Noir II": ["flight", "natural-flight"],
+    "Soldier Boy": ["healing", "self-regeneration"],
+    "Stormfront": ["flight", "natural-flight", "electric", "electric-control"],
+    "Ryan Butcher": ["flight", "natural-flight"],
+    "Victoria Neuman": [],
+    "Firecracker": ["healing", "self-regeneration"],
+    "Sister Sage": ["healing", "self-regeneration"],
+    "Lamplighter": ["fire", "fire-control"],
+    "Translucent": ["stealth", "invisibility"],
+    "Crimson Countess": ["fire", "fire-control"],
+    "Gunpowder": [],
+    "Mindstorm": ["psychic", "telepathy"],
+    "Tek Knight": ["flight", "powered-flight", "tech", "powered-armor"],
+    "Oh Father": [],
+    "Bombsight": ["flight", "natural-flight"],
+    "Marie Moreau": ["healing", "heals-others"],
+    "Jordan Li": [],
+    "Emma Meyer": ["stealth", "infiltration"],
+    "Cate Dunlap": ["psychic", "mind-control"],
+    "Sam Riordan": [],
+    "Golden Boy": ["flight", "natural-flight", "fire", "fire-control"],
+    "Andre Anderson": [],
+    "Cipher": ["psychic", "mind-control"],
+    "Stan Edgar": [],
+    "Grace Mallory": [],
   }),
   actionmovies: Object.freeze({
     "Achilles": [],
@@ -19539,6 +20279,8 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Neytiri": ["flight", "mount", "stealth", "infiltration", "giants", "giant-sized"],
     "Snake Eyes": ["stealth", "infiltration"],
     "Storm Shadow": ["stealth", "infiltration"],
+    "Godzilla": ["aquatic", "water-breathing", "healing", "self-regeneration", "giants", "giant-sized"],
+    "Maturin": ["psychic", "telepathy", "giants", "giant-sized"],
   }),
 });
 /* END GENERATED ABILITY INDEX */
@@ -19568,7 +20310,7 @@ const CHARACTER_ABILITY_SOURCE_TIERS = Object.freeze({
   'imsdb.com':'dialogue', 'sellingyourscreenplay.com':'dialogue', 'assets.scriptslug.com':'dialogue', 'thinkmovies.it':'dialogue', 'imdb.com':'dialogue', 'moviemistakes.com':'dialogue',
   // editorial: professionally edited press, film reference and academic publications
   'syfy.com':'editorial', 'comicbook.com':'editorial', 'thewrap.com':'editorial', 'themarysue.com':'editorial', 'tcm.com':'editorial',
-  'nbclosangeles.com':'editorial', 'journals.le.ac.uk':'editorial',
+  'nbclosangeles.com':'editorial', 'nerdist.com':'editorial', 'slashfilm.com':'editorial', 'tvline.com':'editorial', 'denofgeek.com':'editorial', 'fandomwire.com':'editorial', 'screenrant.com':'editorial', 'journals.le.ac.uk':'editorial',
   'sideshow.com':'editorial', 'looper.com':'editorial', 'seibertron.com':'community', 'americanliterature.com':'community',
   'catalog.afi.com':'editorial', 'imfdb.org':'editorial', 'cbr.com':'editorial', 'gamerant.com':'editorial', 'gamesradar.com':'editorial', 'filmsite.org':'editorial',
   // community: open-edit wikis, fan sites and guide aggregators
@@ -19579,6 +20321,7 @@ const CHARACTER_ABILITY_SOURCE_TIERS = Object.freeze({
   'wiki.leagueoflegends.com':'community', 'en.uesp.net':'community', 'warcraft.wiki.gg':'community',
   'wikibound.info':'community', 'looneytuneswiki.com':'community', 'doomwiki.org':'community', 'raymanpc.com':'community',
   'starwars.archivum.wiki':'community', 'thewitcher3.wiki.fextralife.com':'community', 'masseffect2.wiki.fextralife.com':'community', 'masseffect3.wiki.fextralife.com':'community', 'zeldadungeon.net':'community', 'assassinscreedwiki.accesstheanimus.com':'community', 'giantbomb.com':'editorial', 'game8.co':'community',
+  'journeytothewestresearch.com':'community', 'wikizilla.org':'community', 'maxroll.gg':'community', 'litcharts.com':'editorial', 'pcgamer.com':'editorial', 'tvline.com':'editorial', 'slashfilm.com':'editorial', 'fandomwire.com':'editorial',
   'gamerguides.com':'community', 'comicbasics.com':'community', 'fortressofsolitude.co.za':'community',
   'ranker.com':'community', 'autoassembly.org.uk':'community', 'dcuguide.com':'community', 'minecraft.wiki':'community',
   'mightyavengers.net':'community', 'marvelcodex.com':'community', 'uncannyxmen.net':'community', 'comicbookrealm.com':'community',

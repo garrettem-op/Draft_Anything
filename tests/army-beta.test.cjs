@@ -125,9 +125,11 @@ test('every army has a fighting style, and the style shows up in how its exchang
   const {doctrineOf,walkerFor,DOCTRINES}=globalThis.DA_ARMY_BATTLE;
   for(const id of forceIds)assert.ok(doctrineOf(id)&&DOCTRINES[doctrineOf(id).id]&&doctrineOf(id).summary,'no style for '+id);
   const force=id=>require('../army-beta/profiles/'+id+'.json'),field=name=>fields.find(f=>f.name===name);
-  // Walkers need open ground: none in the pass, light ones in the forest, heavy ones on the open plain.
+  // Walkers need open ground: none in the pass, light ones where shots are short (Aiur), heavy ones where the
+  // range is long. Endor's range is 1 since editing hub set-my8995jn (owner, 2026-12-29), so AT-ATs come there
+  // too, as at the Endor landing platform in Return of the Jedi.
   assert.equal(walkerFor(force('imperial-stormtroopers'),field('Thermopylae')),null);
-  assert.deepEqual([walkerFor(force('imperial-stormtroopers'),field('Endor forest moon')).name,walkerFor(force('imperial-stormtroopers'),field('Hoth')).name],['AT-ST walker','AT-AT walker']);
+  assert.deepEqual(['Aiur','Endor forest moon','Hoth'].map(n=>walkerFor(force('imperial-stormtroopers'),field(n)).name),['AT-ST walker','AT-AT walker','AT-AT walker']);
   assert.equal(walkerFor(force('rebel-troopers'),field('Hoth')).name,'Snowspeeder');
   assert.equal(walkerFor(force('rebel-troopers'),field('Endor forest moon')),null);
   const app=loadApp(),combat=app.sandbox.DA_BRAWL_COMBAT;
@@ -156,7 +158,9 @@ test('every army has a fighting style, and the style shows up in how its exchang
   assert.ok(pass['riposte:1']>0,'the phalanx cuts down attackers who strike it: '+JSON.stringify(pass));
   assert.ok(!pass['warded:0']&&!pass['riposte:0'],'a swarm has no shield line');
   const hoth=seen('imperial-stormtroopers','rebel-troopers','Hoth');
-  assert.ok(hoth['walker:0']>hoth['walker:1'],'the Empire\'s walkers fire more than the Rebels\' snowspeeders: '+JSON.stringify(hoth));
+  // By the troops they bring down: how often each side fires also depends on whose troops are still standing.
+  const kills=(id,shots)=>shots*walkerFor(force(id),field('Hoth')).kills;
+  assert.ok(kills('imperial-stormtroopers',hoth['walker:0'])>kills('rebel-troopers',hoth['walker:1']),'the Empire\'s walkers do more than the Rebels\' snowspeeders: '+JSON.stringify(hoth));
   assert.ok(hoth['flank:1']>0&&!hoth['flank:0'],'the rebels flank: '+JSON.stringify(hoth));
   const narrow=seen('imperial-stormtroopers','rebel-troopers','Thermopylae');
   assert.ok(!narrow['walker:0'],'no walkers in close quarters');

@@ -32,6 +32,7 @@ export function createFx(scene,low){
  const spark=(x,y,z,col,o={})=>{C.set(col).convertLinearToSRGB().convertSRGBToLinear();glow.add({x,y,z,vx:o.vx||0,vy:o.vy||0,vz:o.vz||0,r:C.r,gg:C.g,b:C.b,a:o.a??1,s:o.s||.3,grow:o.grow||0,g:o.g||0,drag:o.drag||0,life:o.life||.5,t:0,fadeIn:o.fadeIn})};
  const puff=(x,y,z,col,o={})=>{C.set(col);smoke.add({x,y,z,vx:o.vx||0,vy:o.vy||0,vz:o.vz||0,r:C.r,gg:C.g,b:C.b,a:o.a??.5,s:o.s||.8,grow:o.grow??1.6,g:o.g||0,drag:o.drag??1.5,life:o.life||1,t:0,fadeIn:1})};
  const spray=(n,x,y,z,col,sp,o={})=>{n=Math.ceil(n*q);for(let i=0;i<n;i++){const a=rnd(TAU),v=sp*rnd(.4,1);(o.puff?puff:spark)(x,y,z,Array.isArray(col)?col[i%col.length]:col,{...o,vx:Math.cos(a)*v+(o.dx||0),vz:Math.sin(a)*v+(o.dz||0),vy:rnd(.2,1)*(o.up??sp),life:(o.life||.5)*rnd(.6,1.2),s:(o.s||.2)*rnd(.6,1.3)})}};
+ F.spark=spark;F.puff=puff;
  // ground marks follow the slope of the land
  const decals=[];const mkDecal=()=>{const g=new T.PlaneGeometry(2,2,14,14);g.rotateX(-Math.PI/2);const m=new T.ShaderMaterial({transparent:true,depthWrite:false,side:T.DoubleSide,polygonOffset:true,polygonOffsetFactor:-4,polygonOffsetUnits:-4,uniforms:{uB:{value:1},k:{value:0},kind:{value:0},seed:{value:0},col:{value:new T.Color()}},vertexShader:'varying vec2 u;void main(){u=uv*2.-1.;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',fragmentShader:DECAL});const M=new T.Mesh(g,m);M.frustumCulled=false;M.visible=false;M.renderOrder=2;scene.add(M);return{M,m,t:1,T:0}};
  for(let i=0;i<(low?20:44);i++)decals.push(mkDecal());let di=0;
@@ -88,6 +89,16 @@ export function createFx(scene,low){
   mend(o){spark(o.x+rnd(-.5,.5),o.y+rnd(.2,1),o.z+rnd(-.5,.5),'#8dffb0',{vy:1.6,s:.35,life:.9})},
   splash(o){const c=o.col?[lite(o.col,.6),o.col]:COL[o.kind];spray(o.kind==='bolt'?2:8,o.x,o.y,o.z,c,3,{g:5,s:.22,life:.4});if(o.kind!=='bolt'){spark(o.x,o.y,o.z,c[0],{s:1.3,life:.18,grow:.6})}},
   die(o){const u=o.u;if(u.hero){const c=u.d.color;mark('ring',u.x,u.z,6,c,.9);mark('scorch',u.x,u.z,2.2,'#0a0808',14);wave(u.x,u.z,1.3,7,c,1.2);spray(40,u.x,u.y+.8,u.z,['#ffffff',c],5,{s:.35,up:6,g:3,life:1.4});flash(u.x,u.y+2,u.z,c,50,.8);F.shake=Math.max(F.shake,.4)}else spray(4,u.x,u.y+.3,u.z,'#9a8768',1.4,{puff:1,s:.5,up:.6,life:.7,a:.35})}};
+ // what the army support pieces fire (support.js): a shot that travels, and what it does where it lands
+ F.on.shell=o=>{const[x,y,z]=o.from,[X,Y,Z]=o.to,c=[lite(o.color,.7),o.color],up=o.look==='shell'?3.2:0;let t=0;spark(x,y,z,c[0],{s:o.look==='beam'?3.4:2,life:.14,grow:.8});spray(7,x,y,z,c,4,{s:.3,life:.25,up:2});flash(x,y,z,o.color,24,.16);
+  if(o.look==='beam'){beams.push({P:[[x,y,z],[X,Y,Z]],col:o.color,w:.24,t:0,T:.42});return}
+  if(o.look==='shell')spray(6,x,y,z,'#8a8078',2,{puff:1,s:1,up:1.4,life:1,a:.4});
+  const p=k=>[x+(X-x)*k,y+(Y-y)*k+Math.sin(k*Math.PI)*up,z+(Z-z)*k];
+  over(o.t,dt=>{t+=dt;const k=Math.min(1,t/o.t),[a,b,d]=p(k);if(o.look==='bolt'){const L=1.5/Math.max(1,Math.hypot(X-x,Z-z));beams.push({P:[p(Math.max(0,k-L)),[a,b,d]],col:o.color,w:.1,t:0,T:Math.max(.02,dt*1.5)})}else{spark(a,b,d,c[0],{s:o.look==='orb'?1.5:.8,life:.08});spark(a,b,d,c[1],{s:o.look==='orb'?1.9:1,life:.24});if(o.look==='shell')puff(a,b,d,'#8a8078',{s:.45,a:.35,life:.7})}})};
+ F.on.blast=o=>{const y=height(o.x,o.z),c=[lite(o.color,.75),lite(o.color,.25),o.color],k=o.big?1.5:1;if(o.look!=='orb')mark('scorch',o.x,o.z,o.r*.8,'#120a06',6);mark('ring',o.x,o.z,o.r*1.25,c[1],.45);spray(15*k,o.x,y+.3,o.z,c,o.r*2.4,{g:10,s:.3,up:8,life:.65});spray(7*k,o.x,y+.3,o.z,c.slice(1),o.r*1.4,{s:1.2*k,up:2.4,life:.36,drag:3});spray(7*k,o.x,y+.3,o.z,['#6a5a48','#8f7a5c'],o.r*1.5,{puff:1,s:1.1*k,up:2.6,life:1.1,a:.45});flash(o.x,y+1.4,o.z,c[1],26*k,.3);F.shake=Math.max(F.shake,o.big?.3:.14)};
+ F.on.acid=o=>{const y=height(o.x,o.z),c=[lite(o.color,.5),o.color];mark('frost',o.x,o.z,o.r*1.1,o.color,4);mark('ring',o.x,o.z,o.r*1.3,o.color,.4);spray(26,o.x,y+.4,o.z,c,o.r*2.4,{g:11,s:.36,up:8,life:.8});spray(9,o.x,y+.3,o.z,'#6f9a2a',o.r*1.2,{puff:1,s:1.2,up:1.2,life:1.2,a:.42});flash(o.x,y+1,o.z,o.color,24,.35)};
+ F.on.rake=o=>{spray(o.big?9:4,o.x,o.y+.3,o.z,'#a8936f',o.big?4:2,{puff:1,s:o.big?.9:.5,up:o.big?2:1,life:.7,a:.4});spray(o.big?8:4,o.x,o.y+.8,o.z,['#fff0c0','#ffd9a0'],o.big?4:2.6,{g:9,s:.18,life:.35,up:3})};
+ F.on.burrow=o=>spray(8,o.x,height(o.x,o.z)+.1,o.z,'#8f7a5c',2,{puff:1,s:.6,up:1.6,life:.7,a:.45});
  F.on.enter=o=>F.on.rally({x:o.u.x,z:o.u.z,r:3.4});
  F.on.back=o=>F.on.rally({x:o.u.x,z:o.u.z,r:3});
  F.tick=(dt,S,cam,px)=>{glow.u.px.value=smoke.u.px.value=px;

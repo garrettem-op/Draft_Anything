@@ -1,0 +1,1228 @@
+{
+ "batchId": "Claude manual-research batch theboys-20261231-supes (The Boys pool)",
+ "schemaVersion": 1,
+ "pool": "theboys",
+ "researchedBy": "Claude (claude-opus-5-6), 2026-12-31",
+ "method": "Wikipedia character, season and Gen V pages, The Boys Wiki (the-boys.fandom.com) and named press articles, read on 2026-12-31. The Prime Video series is the source; Gen V and the Ennis and Robertson comics count as depictions. Each feat names its season and episode.",
+ "characters": [
+  {
+   "id": "theboys:Victoria Neuman",
+   "continuity": "Victoria Neuman of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+   "summary": "Nadia grew up in a Vought home for gifted orphans, adopted by Stan Edgar and renamed Victoria Neuman. In public she is the congresswoman who fights Vought. In secret she can burst heads by controlling blood, and she uses that power to climb. She reaches for the White House and tries to make peace with the Boys, but Butcher finds her first.",
+   "offense": {
+    "domains": [
+     "blood control"
+    ],
+    "techniques": [
+     "Blood control at a distance",
+     "Superhuman strength",
+     "Political maneuvering"
+    ],
+    "range": "ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Bulletproof skin"
+    ]
+   },
+   "weaknesses": [
+    "Needs to see and focus on her target",
+    "Her daughter Zoe"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "On foot"
+   ],
+   "limitations": [
+    "Torn apart by Butcher's tentacles (S4E8)"
+   ],
+   "sources": [
+    {
+     "url": "https://the-boys.fandom.com/wiki/Victoria_Neuman",
+     "supports": "The Boys Wiki: Victoria Neuman, blood control, durability, victims and history."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_The_Boys_characters",
+     "supports": "Wikipedia: List of The Boys characters, Victoria Neuman, Stan Edgar's adopted daughter."
+    },
+    {
+     "url": "https://www.tvline.com/2252343/the-boys-main-characters-deaths-explained/",
+     "supports": "TVLine: the main deaths, with Neuman killed by Butcher in the season 4 finale."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Took out a whole congressional hearing without leaving her seat.",
+     "citation": "S2E7 (The Boys Wiki: Victoria Neuman)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "claim": "Killed the CIA's Susan Raynor in front of the Boys without being seen.",
+     "citation": "S2E1 (The Boys Wiki: Victoria Neuman)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Compound V Butcher",
+     "result": "loss",
+     "citation": "See source",
+     "note": "S4E8",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 2
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs."
+  },
+  {
+   "id": "theboys:Firecracker",
+   "continuity": "Firecracker of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+   "summary": "Misty Tucker Gray is Firecracker, a small-time supe who built a following on conspiracy theories and grudges. Sister Sage picks her for the Seven because people believe her. Her real war is with Starlight, who once ruined her pageant career, and her devotion to Homelander is repaid the way he repays everyone.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical"
+    ],
+    "techniques": [
+     "Finger-snap sparks",
+     "Super strength",
+     "Quick-draw pistol",
+     "Working up a crowd"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Superhuman durability"
+    ]
+   },
+   "weaknesses": [
+    "Her powers are weak for the Seven",
+    "Obsessed with Starlight"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "On foot"
+   ],
+   "limitations": [
+    "Killed by Homelander (S5E5)"
+   ],
+   "sources": [
+    {
+     "url": "https://the-boys.fandom.com/wiki/Firecracker",
+     "supports": "The Boys Wiki: Firecracker, sparks, strength, durability, healing, pistol and fights by episode."
+    },
+    {
+     "url": "https://tvline.com/news/the-boys-season-4-sister-sage-firecracker-costume-photos-1234884934/",
+     "supports": "TVLine: first look at Firecracker and Sister Sage in costume."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Boys_season_5",
+     "supports": "Wikipedia: The Boys season 5, her death at Homelander's hands."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Dropped Kimiko for a moment with gunfire.",
+     "citation": "S4E2 (The Boys Wiki: Firecracker)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Starlight",
+     "result": "loss",
+     "citation": "See source",
+     "note": "S4E4",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "opponent": "Homelander",
+     "result": "loss",
+     "citation": "See source",
+     "note": "S5E5",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 2
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "healing",
+     "claim": "Superhuman healing is among her listed powers; she is soon back on air after Starlight beats her.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs."
+  },
+  {
+   "id": "theboys:Sister Sage",
+   "continuity": "Sister Sage of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+   "summary": "Jessica Bradley is Sister Sage, whose power is being the smartest person in the world. Ignored all her life, she joins the Seven to run Homelander's takeover like a chess game, and dulls her own mind for a rest between moves. She changes sides at the end, helps arm Kimiko, and is happy to lose her powers.",
+   "offense": {
+    "domains": [
+     "strategy"
+    ],
+    "techniques": [
+     "Genius-level strategy",
+     "Predicting what people will do",
+     "Turning enemies on each other"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "A brain that regrows after any injury"
+    ]
+   },
+   "weaknesses": [
+    "No special strength",
+    "Contempt for everyone slower than her"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "On foot"
+   ],
+   "limitations": [
+    "Misreads what people do for love"
+   ],
+   "sources": [
+    {
+     "url": "https://the-boys.fandom.com/wiki/Sister_Sage",
+     "supports": "The Boys Wiki: Sister Sage, intelligence, brain regeneration, hearing and story."
+    },
+    {
+     "url": "https://tvline.com/news/the-boys-season-4-sister-sage-firecracker-costume-photos-1234884934/",
+     "supports": "TVLine: first look at Sister Sage and Firecracker in costume."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Boys_season_5",
+     "supports": "Wikipedia: The Boys season 5, her change of sides and loss of powers."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Planned Homelander's takeover of the United States.",
+     "citation": "S4E8 (The Boys Wiki: Sister Sage)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "claim": "Walked away after a bullet to the head.",
+     "citation": "S4E6 (The Boys Wiki: Sister Sage)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Mother's Milk",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Shot in the head, S4E6; she recovers",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "healing",
+     "claim": "Her brain regrows from any damage, even a bullet through the head (S4E6).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs."
+  },
+  {
+   "id": "theboys:Lamplighter",
+   "continuity": "Lamplighter of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+   "summary": "Lamplighter was one of the Seven until, on Homelander's orders, he burned the wrong people in Grace Mallory's house. Vought hid him at a secret hospital, burning the evidence. Haunted by what he did, he helps Hughie break into Vought Tower and then turns his own fire on himself.",
+   "offense": {
+    "domains": [
+     "fire"
+    ],
+    "techniques": [
+     "Fire control from any flame",
+     "Lamp staff"
+    ],
+    "range": "ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Resists his own fire"
+    ]
+   },
+   "weaknesses": [
+    "Cannot make fire: he needs a flame to start from",
+    "Guilt and despair"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "On foot"
+   ],
+   "limitations": [
+    "Ends his own life (S2E7)"
+   ],
+   "sources": [
+    {
+     "url": "https://the-boys.fandom.com/wiki/Lamplighter",
+     "supports": "The Boys Wiki: Lamplighter, control of existing fire, lamp staff and story by episode."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_The_Boys_characters",
+     "supports": "Wikipedia: List of The Boys characters, Lamplighter on TV and his torch in the comics."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Melted through a sealed steel door at Sage Grove.",
+     "citation": "S2E6 (The Boys Wiki: Lamplighter)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "fire",
+     "claim": "Takes any flame, from a lighter to his lamp staff, and throws it as a blaze hot enough to melt a steel door (S2E6).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs."
+  },
+  {
+   "id": "theboys:Translucent",
+   "continuity": "Translucent of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+   "summary": "Translucent is the Seven's invisible man, whose skin bends light and stops bullets. He has to go naked to disappear, and mostly uses the gift to spy where he should not. He follows Hughie, beats up Butcher, and becomes the first of the Seven to die, because his insides were never bulletproof.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Invisibility",
+     "Super strength",
+     "Unseen strikes"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Carbon-metamaterial skin that stops bullets"
+    ]
+   },
+   "weaknesses": [
+    "Electricity stuns him",
+    "Only his skin is tough"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Walking unseen"
+   ],
+   "limitations": [
+    "Cannot hide clothes or anything he carries"
+   ],
+   "sources": [
+    {
+     "url": "https://the-boys.fandom.com/wiki/Translucent",
+     "supports": "The Boys Wiki: Translucent, invisibility, carbon-metamaterial skin, weaknesses and fight with the Boys."
+    },
+    {
+     "url": "https://www.denofgeek.com/tv/the-boys-what-is-every-supes-power",
+     "supports": "Den of Geek: what every supe's power is, with Translucent's invisibility."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Overpowered Butcher while unseen.",
+     "citation": "S1E1 (The Boys Wiki: Translucent)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "claim": "Took a diamond-tipped .50-caliber round without a mark.",
+     "citation": "S1E2 (The Boys Wiki: Translucent)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Hughie Campbell",
+     "result": "loss",
+     "citation": "See source",
+     "note": "S1E2",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "opponent": "Billy Butcher",
+     "result": "loss",
+     "citation": "See source",
+     "note": "S1E1, stunned with electricity",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "stealth",
+     "claim": "Turns completely invisible, which he uses to spy on people and strike unseen (S1E1).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs."
+  },
+  {
+   "id": "theboys:Crimson Countess",
+   "continuity": "Crimson Countess of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+   "summary": "Crimson Countess fought beside Soldier Boy in Payback and was his girlfriend, until she helped hand him to the Russians and took nothing for it because she hated him. Decades later she sings at a Vought theme park and lives in a trailer. When Soldier Boy comes back, she is the first of his old team he visits.",
+   "offense": {
+    "domains": [
+     "energy",
+     "fire"
+    ],
+    "techniques": [
+     "Explosive red fireballs",
+     "Singing"
+    ],
+    "range": "ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Superhuman durability"
+    ]
+   },
+   "weaknesses": [
+    "Needs a hand gesture to throw",
+    "Past her prime"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "On foot"
+   ],
+   "limitations": [
+    "Killed by Soldier Boy (S3E5)"
+   ],
+   "sources": [
+    {
+     "url": "https://the-boys.fandom.com/wiki/Crimson_Countess",
+     "supports": "The Boys Wiki: Crimson Countess, explosive projectiles, Payback history and fights by episode."
+    },
+    {
+     "url": "https://slashfilm.com/906329/the-boys-every-supe-from-paybacks-name-powers-history-explained",
+     "supports": "SlashFilm: every Payback supe's powers and history."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Fought her way past Kimiko and Frenchie at Vought's theme park.",
+     "citation": "S3E2 (The Boys Wiki: Crimson Countess)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "claim": "Helped Payback overpower Soldier Boy.",
+     "citation": "Nicaragua, 1984, shown in S3E7 (The Boys Wiki: Crimson Countess)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Kimiko",
+     "result": "win",
+     "citation": "See source",
+     "note": "Escapes her at the theme park, S3E2",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "opponent": "Soldier Boy",
+     "result": "loss",
+     "citation": "See source",
+     "note": "S3E5",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "fire",
+     "claim": "Throws explosive red fireballs from her hands; one hits the wrong target at the theme park (S3E2).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs."
+  },
+  {
+   "id": "theboys:Gunpowder",
+   "continuity": "Gunpowder of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+   "summary": "Gunpowder joined Payback as a teenager and was mistreated by the hero he looked up to, Soldier Boy. Now he sells guns and speeches at conventions. Butcher corners him to learn what really happened in Nicaragua, loses the shootout, and comes back with something new in his blood.",
+   "offense": {
+    "domains": [
+     "tech",
+     "physical"
+    ],
+    "techniques": [
+     "Ricochet trick shots",
+     "Superhuman aim",
+     "Quick draw"
+    ],
+    "range": "ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Superhuman durability"
+    ]
+   },
+   "weaknesses": [
+    "Old shame about Payback"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "On foot"
+   ],
+   "limitations": [
+    "Killed by Temp V Butcher (S3E2)"
+   ],
+   "sources": [
+    {
+     "url": "https://the-boys.fandom.com/wiki/Gunpowder",
+     "supports": "The Boys Wiki: Gunpowder, superhuman aim, ricochets, guns and the fight with Butcher."
+    },
+    {
+     "url": "https://slashfilm.com/906329/the-boys-every-supe-from-paybacks-name-powers-history-explained",
+     "supports": "SlashFilm: every Payback supe's powers and history."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Pinned Butcher down with bullets bounced around corners.",
+     "citation": "S3E2 (The Boys Wiki: Gunpowder)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Temp V Butcher",
+     "result": "loss",
+     "citation": "See source",
+     "note": "S3E2",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "opponent": "Billy Butcher",
+     "result": "win",
+     "citation": "See source",
+     "note": "First shootout, S3E2",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs."
+  },
+  {
+   "id": "theboys:Mindstorm",
+   "continuity": "Mindstorm of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+   "summary": "Mindstorm was Payback's mind reader and one of the team who gave Soldier Boy to the Russians. The noise of other people's thoughts drove him to live alone in the woods behind a ring of traps. He catches Butcher in a loop of his worst childhood memory, and offers Soldier Boy a truth to save his own life.",
+   "offense": {
+    "domains": [
+     "psychic"
+    ],
+    "techniques": [
+     "Nightmare trance through eye contact",
+     "Mind reading across miles",
+     "Mind control"
+    ],
+    "range": "ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Hears enemies' thoughts coming"
+    ]
+   },
+   "weaknesses": [
+    "Needs eye contact",
+    "An ordinary body"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "On foot"
+   ],
+   "limitations": [
+    "Killed by Soldier Boy's shield (S3E7)"
+   ],
+   "sources": [
+    {
+     "url": "https://the-boys.fandom.com/wiki/Mindstorm",
+     "supports": "The Boys Wiki: Mindstorm, telepathy, nightmare trance, range and fights by episode."
+    },
+    {
+     "url": "https://slashfilm.com/906329/the-boys-every-supe-from-paybacks-name-powers-history-explained",
+     "supports": "SlashFilm: every Payback supe's powers and history."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Locked Butcher in a deadly nightmare with one look.",
+     "citation": "S3E7 (The Boys Wiki: Mindstorm)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Billy Butcher",
+     "result": "win",
+     "citation": "See source",
+     "note": "S3E7, until he is made to undo it",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "opponent": "Soldier Boy",
+     "result": "loss",
+     "citation": "See source",
+     "note": "S3E7",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "psychic",
+     "claim": "Reads minds for miles around and locks people in endless nightmares with one look (S3E7).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs."
+  },
+  {
+   "id": "theboys:Tek Knight",
+   "continuity": "Tek Knight of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+   "summary": "Robert Vernon is Tek Knight, a famous detective whose senses pick up sweat, heartbeat and fear. He sent innocent people to the prisons his family owns, and digs into the events at Godolkin University. He invites the wrong Webweaver to his mansion and is finished off by his own butler.",
+   "offense": {
+    "domains": [
+     "tech",
+     "physical"
+    ],
+    "techniques": [
+     "Superhuman senses",
+     "Detective reasoning",
+     "Armored suit and gadgets (comics)"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Armored suit (comics)"
+    ]
+   },
+   "weaknesses": [
+    "His own tastes",
+    "A brain tumor that ruins his judgement"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Jet pack (comics)"
+   ],
+   "limitations": [
+    "Killed by his butler Elijah (S4E6)"
+   ],
+   "sources": [
+    {
+     "url": "https://www.denofgeek.com/tv/gen-v-what-are-tek-knights-powers",
+     "supports": "Den of Geek: Tek Knight's super perception on TV and battle suit in the comics."
+    },
+    {
+     "url": "https://looper.com/1425813/gen-v-how-tek-knight-really-look-according-the-boys-comic",
+     "supports": "Looper: Tek Knight in the comics, with an armored suit, jet pack and gadgets and no powers."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_The_Boys_characters",
+     "supports": "Wikipedia: List of The Boys characters, Tek Knight's role in Gen V and The Boys."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Saw through the cover story about Golden Boy's death by reading faces.",
+     "citation": "Gen V S1E4 (Den of Geek: Tek Knight)",
+     "depiction": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "source": 0
+    },
+    {
+     "claim": "Captured Hughie at his mansion.",
+     "citation": "S4E6 (Wikipedia: List of The Boys characters)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 2
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Hughie Campbell",
+     "result": "win",
+     "citation": "See source",
+     "note": "Captures him, S4E6",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 2
+    },
+    {
+     "opponent": "Starlight",
+     "result": "loss",
+     "citation": "See source",
+     "note": "S4E6, with Kimiko",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 2
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "The jet pack on the comic Tek-Knight's armored suit carries him through the air (judgement call: comic only).",
+     "source": 1
+    },
+    {
+     "tag": "tech",
+     "claim": "The comic Tek-Knight has no powers and fights in an armored battle suit packed with gadgets; the show mentions the suit without showing it.",
+     "source": 1
+    }
+   ],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs."
+  },
+  {
+   "id": "theboys:Oh Father",
+   "continuity": "Oh Father of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+   "summary": "Oh Father is the supe pastor who turns his church into a temple for Homelander. He can raise his voice to fill a stadium or to throw people across a room. He beats Starlight in season 5, then meets Mother's Milk, a gag that will not break, and the full force of his own scream.",
+   "offense": {
+    "domains": [
+     "sonic"
+    ],
+    "techniques": [
+     "Sonic sermon",
+     "Voice that fills a stadium",
+     "Working up a crowd"
+    ],
+    "range": "ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Superhuman durability"
+    ]
+   },
+   "weaknesses": [
+    "Useless if he cannot open his mouth"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "On foot"
+   ],
+   "limitations": [
+    "Destroyed by his own gagged scream (S5E8)"
+   ],
+   "sources": [
+    {
+     "url": "https://nerdist.com/article/daveed-diggs-character-oh-father-in-the-boys-comic-history-tv/",
+     "supports": "Nerdist: Oh Father, his voice, white suit with gold crosses, church and comic history."
+    },
+    {
+     "url": "https://looper.com/2165601/the-boys-season-5-episode-6-oh-father-deep-bombsight-power-levels/",
+     "supports": "Looper: how strong Oh Father, the Deep and Bombsight are in season 5."
+    },
+    {
+     "url": "https://www.slashfilm.com/2177564/the-boys-series-finale-deaths-explained/",
+     "supports": "SlashFilm: the finale deaths, with Mother's Milk gagging Oh Father."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Beat Starlight with his voice.",
+     "citation": "S5E6 (Looper: Oh Father's power)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Starlight",
+     "result": "win",
+     "citation": "See source",
+     "note": "S5E6",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 1
+    },
+    {
+     "opponent": "Mother's Milk",
+     "result": "loss",
+     "citation": "See source",
+     "note": "S5E8",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 2
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs."
+  },
+  {
+   "id": "theboys:Bombsight",
+   "continuity": "Bombsight of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+   "summary": "Bombsight was one of Vought's first heroes in the 1950s, kept ageless by V-One. He has hidden himself away for love of the singer Golden Geisha, who grew old without him. When the hunt for V-One leads to his door he knocks Butcher cold, then loses to Soldier Boy and gladly gives up his powers to grow old with her.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Dive-bomb landing",
+     "Flight",
+     "Super strength",
+     "Superhuman speed"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Bulletproof, ageless V-One body"
+    ]
+   },
+   "weaknesses": [
+    "Golden Geisha",
+    "Tired of living forever"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Flight"
+   ],
+   "limitations": [
+    "Loses his powers to Soldier Boy's blast (S5E6)"
+   ],
+   "sources": [
+    {
+     "url": "https://nerdist.com/article/the-boys-vought-rising-supe-character-bombsight-explained/",
+     "supports": "Nerdist: Bombsight explained, V-One, flight, strength, speed and Golden Geisha."
+    },
+    {
+     "url": "https://looper.com/2165601/the-boys-season-5-episode-6-oh-father-deep-bombsight-power-levels/",
+     "supports": "Looper: how strong Bombsight is in season 5, episode 6."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Boys_season_5",
+     "supports": "Wikipedia: The Boys season 5, episode 6: Butcher, Soldier Boy and Bombsight."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Knocked Compound V Butcher out cold with one throw.",
+     "citation": "S5E6 (Wikipedia: The Boys season 5)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 2
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Compound V Butcher",
+     "result": "win",
+     "citation": "See source",
+     "note": "S5E6",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 2
+    },
+    {
+     "opponent": "Soldier Boy",
+     "result": "loss",
+     "citation": "See source",
+     "note": "S5E6",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 2
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies at speed and comes down on his enemies like a falling bomb, the move that gave him his name.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs."
+  },
+  {
+   "id": "theboys:Stan Edgar",
+   "continuity": "Stan Edgar of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+   "summary": "Stan Edgar runs Vought and knows that the company sells drugs, not heroes. He is the only person who can talk down to Homelander and make him listen. Pushed out when his adopted daughter Victoria Neuman turns on him, he survives prison and capture and is back in the chief executive's chair when the dust settles.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Corporate strategy",
+     "Knowing everyone's secrets",
+     "Never losing his nerve"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Always has something his enemy needs"
+    ]
+   },
+   "weaknesses": [
+    "No combat ability at all"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Company car"
+   ],
+   "limitations": [
+    "Loses Vought to Homelander for two years"
+   ],
+   "sources": [
+    {
+     "url": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/TheBoys2019VoughtInternational",
+     "supports": "TV Tropes: Vought International in The Boys, Stan Edgar's character and story."
+    },
+    {
+     "url": "https://nerdist.com/article/the-boys-series-finale-character-endings-explained-who-is-dead-alive/",
+     "supports": "Nerdist: where every character ends up, with Edgar back as interim chief executive."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Faced down Homelander with nothing but words.",
+     "citation": "S2E2 (TV Tropes: Vought International)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "claim": "Returned to run Vought after Homelander's fall.",
+     "citation": "S5E8 (Nerdist: character endings)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 1
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs."
+  },
+  {
+   "id": "theboys:Grace Mallory",
+   "continuity": "Grace Mallory of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+   "summary": "Colonel Grace Mallory saw Payback destroy her camp in Nicaragua in 1984 and never forgave Vought. As deputy director of the CIA she founded the Boys and recruited Butcher, and paid for it with the lives of her grandchildren. She spends her last years hiding and guiding Homelander's son Ryan.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Field command",
+     "Marksmanship",
+     "Intelligence work"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Decades of field experience"
+    ]
+   },
+   "weaknesses": [
+    "Grief for her grandchildren",
+    "No powers"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "On foot"
+   ],
+   "limitations": [
+    "Killed by accident when Ryan pushes her (S4E8)"
+   ],
+   "sources": [
+    {
+     "url": "https://the-boys.fandom.com/wiki/Grace_Mallory",
+     "supports": "The Boys Wiki: Grace Mallory, CIA career, Nicaragua, founding of the Boys and story."
+    },
+    {
+     "url": "https://www.tvline.com/2252343/the-boys-main-characters-deaths-explained/",
+     "supports": "TVLine: the main deaths, with Mallory killed by Ryan in the season 4 finale."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Founded the Boys and trained Butcher.",
+     "citation": "Before S1 (The Boys Wiki: Grace Mallory)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "claim": "Fought through the attack on her camp in Nicaragua.",
+     "citation": "1984, shown in S3E3 (The Boys Wiki: Grace Mallory)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Ryan Butcher",
+     "result": "loss",
+     "citation": "See source",
+     "note": "S4E8, by accident",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 1
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs."
+  }
+ ]
+}

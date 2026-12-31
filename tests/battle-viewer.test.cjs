@@ -297,6 +297,37 @@ test('army styles reach the replay: each side names its style, and staged tactic
   assert.ok(staged > 20, 'tactics staged: ' + staged);
 });
 
+test('support pieces: each has its own drawing, moves without jumps, and strikes only when the engine says so', () => {
+  const art = require('../battle-viewer/support-art.js'), supplied = env.DA_ARMY_BATTLE.SUPPORT, seen = new Set();
+  const named = Object.values(supplied).flat().map(s => s.name);
+  assert.ok(named.length >= 15);
+  for (const name of named) assert.ok(art.PIECES[name], name + ' has no drawing of its own in support-art.js');
+  const fields = ['Hoth', 'Colosseum', 'Atlantis', 'Open sky', 'Wakanda'];
+  Object.keys(supplied).forEach((id, i) => fields.forEach((field, j) => {
+    const foe = armies[(i * 5 + j) % armies.length], pair = foe === id ? armies[(i * 5 + j + 1) % armies.length] : foe;
+    const replay = record(env, { rosters: rosters(i + 1), armyIds: j % 2 ? [pair, id] : [id, pair], seed: i * 31 + j, fieldName: field });
+    const tl = viewer.build(replay), { ctx, state } = strictCanvas();
+    const struck = tl.tactics.filter(f => f.kinds.includes('walker') && replay.sides[f.side].army.support);
+    assert.deepEqual(tl.strikes.map(k => k.f).sort((a, b) => a.t - b.t), struck.slice().sort((a, b) => a.t - b.t), id + ' on ' + field);
+    for (const side of [0, 1]) {
+      const units = tl.supports[side]; assert.equal(units.length > 0, !!replay.sides[side].army.support);
+      for (const u of units) {
+        seen.add(u.piece.art); let last = null;
+        for (let t = 0; t <= tl.tEnd; t += .05) {
+          const s = art.state(u, t, units.field, units.shift);
+          assert.ok([s.x, s.y, s.alt].every(Number.isFinite), u.piece.art + ' at ' + t);
+          if (last && s.show && last.show) assert.ok(Math.hypot(s.x - last.x, s.y - last.y) < 90, `${u.piece.art} jumps at ${t.toFixed(2)}: ${id} on ${field}, ${Math.round(last.x)},${Math.round(last.y)} to ${Math.round(s.x)},${Math.round(s.y)} ${JSON.stringify(u.runs.filter(r => Math.abs(r.ti - t) < 4))}`);
+          last = s;
+          art.draw(ctx, u, { ...s, dug: 1 }, t, { main: '#2f80ed', dark: '#123', light: '#9cf' }); assert.equal(state.depth, 0);
+        }
+      }
+    }
+    // Thrown soldiers are ones the engine counted out in a support exchange.
+    for (const side of [0, 1]) for (const d of tl.armies[side].dots) if (d.flung) assert.ok(tl.strikes.some(k => k.side !== side && k.t === d.dieT));
+  }));
+  assert.ok(seen.size >= 13, 'pieces seen: ' + [...seen]);
+});
+
 test('Version 3 items reach the battle: each item floats by its holder, every effect has an animation cue, and mushrooms change size', () => {
   const art = require('../battle-viewer/item-art.js');
   const catalog = app.run('DA_ITEMS.CATALOG.map(i=>({id:i.id,enemy:i.target===\'enemy\'}))');
@@ -371,12 +402,14 @@ test('one broken drawing does not stop the battle', () => {
   const { canvas, ctx, state } = strictCanvas();
   const player = viewer.create(canvas, record(env, { rosters: rosters(3), armyIds: null, seed: 5 }));
   const drawn = [], warn = console.warn; ctx.fillText = s => drawn.push(s); console.warn = () => {};
+  // Two moments with the whole field in view: a close-up shows only the two who are in it.
+  const quiet = []; for (let t = viewer.INTRO + 1; quiet.length < 2; t += .5) if (!player.timeline.duels.some(D => t > D.t0 - .6 && t < D.end + .6)) quiet.push(t);
   // Somebody who is not attacking at the moments looked at: an attack is drawn from its attacker's figure, and would be reported too.
-  const busy = f => player.timeline.events.some(e => (e.A === f || e.T === f) && [6, 7].some(t => t >= e.t - .5 && t <= e.t + e.d + 1.5));
+  const busy = f => player.timeline.events.some(e => (e.A === f || e.T === f) && quiet.some(t => t >= e.t - .5 && t <= e.t + e.d + 1.5));
   const broken = player.timeline.fighters.find(f => !busy(f)), rest = player.timeline.fighters.filter(f => f !== broken); let left = 0;
   // Fails after opening several layers, the way a bad colour did.
   Object.defineProperty(broken, 'figure', { get() { ctx.save(); ctx.save(); left++; throw new SyntaxError('bad colour'); } });
-  try { player.seek(6); player.seek(7); } finally { console.warn = warn; }
+  try { for (const t of quiet) player.seek(t); } finally { console.warn = warn; }
   assert.ok(left >= 2); assert.equal(state.depth, 0, 'the canvas is put back as it was');
   assert.equal(player.problems.length, 1, 'reported once');
   for (const f of rest.filter(f => f.role !== 'troops')) assert.ok(drawn.includes(f.name), f.name + ' is still drawn');

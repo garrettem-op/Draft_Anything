@@ -17,9 +17,10 @@
     games: ['Dante', 'Albert Wesker', 'Sarah Kerrigan', 'Spawn'],
     pokemon: ['Staryu', 'Starmie'],
     starwars: ['Darth Bane'],
-    anime: ['Majin Buu', 'Cell', 'Piccolo', 'Koro-sensei', 'Satoru Gojo'],
+    anime: ['Majin Buu', 'Cell', 'Piccolo', 'Koro-sensei', 'Satoru Gojo', 'Kurama'],
     invincible: ['Monster Girl'],
-    actionmovies: ['T-1000', 'Connor MacLeod', 'Hellboy', 'Pennywise'],
+    theboys: ['Kimiko'],
+    actionmovies: ['T-1000', 'Connor MacLeod', 'Hellboy', 'Pennywise', 'Godzilla'],
   };
   const has = c => !!c && (WHO[c.pool] || []).includes(c.variantBase || c.n);
   const api = { WHO, has };

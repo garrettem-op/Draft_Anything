@@ -1,5 +1,6 @@
 'use strict';
-/* Campaign rulings for the six Ranger mantles and their 127 wearer forms (2026-12-24, hourly campaign check).
+/* Campaign rulings for the six Ranger mantles and their 127 wearer forms (2026-12-24, hourly campaign check),
+ * and for the villains, Zordon and Alpha 5 (2026-12-31).
  * Rangers are outside the main ledger's roster, so they are kept here. The game reads the eligibility values in
  * data/ranger-mantles.js; tests/ranger-campaign-dispositions.test.cjs keeps the two in step. */
 module.exports = { records: {
@@ -20533,6 +20534,1919 @@ module.exports = { records: {
   "formDelta": {
    "changes": "A different wearer or suit of the White Ranger mantle, with athletics and the Ninja Star Blade.",
    "carriesOver": "Only the mantle color and draft identity carry over; powers are ruled for this wearer and season."
+  }
+ },
+ "rangers:Rita Repulsa": {
+  "identity": "rangers:Rita Repulsa",
+  "continuity": "Mighty Morphin Power Rangers (1993) and the shows, film and comics that continue it, Rita Repulsa",
+  "sources": {
+   "s1": {
+    "url": "https://en.wikipedia.org/wiki/Rita_Repulsa",
+    "locator": "Fictional character biography and powers"
+   },
+   "s2": {
+    "url": "https://powerrangers.fandom.com/wiki/Teleportation",
+    "locator": "Opening section: villains teleport by their own power or devices in every season"
+   },
+   "x": {
+    "url": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/MightyMorphinPowerRangersVillains",
+    "locator": "Lord Zedd entry: the giant-sized rampage"
+   }
+  },
+  "tags": {
+   "flight": {
+    "decision": "no",
+    "why": "Rita Repulsa fights on foot with staff sorcery and energy blasts; she has neither wings nor a power that carries her through the air.",
+    "src": [
+     "s1"
+    ]
+   },
+   "magic": {
+    "decision": "yes",
+    "why": "She is a sorceress: her staff casts binding spells and makes monsters grow to giant size through all of season one.",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "psychic": {
+    "decision": "yes",
+    "why": "She brainwashed Tommy Oliver into her evil Green Ranger and later turned Katherine Hillard, a lasting control of the mind.",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "aquatic": {
+    "decision": "no",
+    "why": "Rita Repulsa fights on land and in space with staff sorcery and energy blasts; none of it commands water or allows a life beneath it.",
+    "src": [
+     "s1"
+    ]
+   },
+   "fire": {
+    "decision": "no",
+    "why": "Rita Repulsa attacks with staff sorcery and energy blasts; those land as blows, blasts or shocks and not as flames.",
+    "src": [
+     "s1"
+    ]
+   },
+   "ice": {
+    "decision": "no",
+    "why": "Rita Repulsa attacks with staff sorcery and energy blasts, and none of these freezes an enemy or brings down cold.",
+    "src": [
+     "s1"
+    ]
+   },
+   "electric": {
+    "decision": "no",
+    "why": "The lightning that enlarges monsters in season three comes from crossing staffs with Zedd; her own attacks are spells.",
+    "src": [
+     "s1"
+    ]
+   },
+   "tech": {
+    "decision": "no",
+    "why": "Rita Repulsa depends on staff sorcery and energy blasts, personal gifts and hand weapons with no machine or device behind them.",
+    "src": [
+     "s1"
+    ]
+   },
+   "stealth": {
+    "decision": "no",
+    "why": "Rita Repulsa announces herself loudly and attacks in the open with staff sorcery and energy blasts, without hiding or turning invisible.",
+    "src": [
+     "s1"
+    ]
+   },
+   "teleport": {
+    "decision": "yes",
+    "why": "She crosses between the Moon and Earth by short-range teleportation, a power on her own record.",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "healing": {
+    "decision": "no",
+    "why": "Her long life comes from being sealed in a space dumpster; her spells bind, blast and enlarge, and close no wounds.",
+    "src": [
+     "s1"
+    ]
+   },
+   "giants": {
+    "decision": "yes",
+    "why": "She grew to giant size with Zedd, Goldar and Rito in a rampage that Master Vile ended by shrinking them.",
+    "src": [
+     "x"
+    ]
+   },
+   "women": {
+    "decision": "yes",
+    "why": "Rita is a woman, the daughter of Master Vile and the wife of Lord Zedd.",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "red": {
+    "decision": "no",
+    "why": "Rita Repulsa has a mainly brown design (tan and brown gown), so red is not what defines the look.",
+    "src": [
+     "s1"
+    ]
+   },
+   "kids": {
+    "decision": "no",
+    "why": "Rita Repulsa is an ancient or full-grown being who commands or serves for years, and is neither a child nor a teenager.",
+    "src": [
+     "s1"
+    ]
+   },
+   "mortal": {
+    "decision": "no",
+    "why": "Rita Repulsa is not an ordinary human: staff sorcery and energy blasts and an origin beyond Earth set this character apart.",
+    "src": [
+     "s1"
+    ]
+   }
+  }
+ },
+ "rangers:Rita Repulsa|Mistress Vile": {
+  "identity": "rangers:Rita Repulsa|Mistress Vile",
+  "continuity": "BOOM! Studios Mighty Morphin Power Rangers comics (Mistress Vile)",
+  "sources": {
+   "s1": {
+    "url": "https://comicbookrevolution.com/mighty-morphin-power-rangers-102-review-rita-repulsa-no-more",
+    "locator": "Mistress Vile entry or issue review"
+   },
+   "s2": {
+    "url": "https://en.wikipedia.org/wiki/Rita_Repulsa",
+    "locator": "Fictional character biography and powers"
+   },
+   "s3": {
+    "url": "https://powerrangers.fandom.com/wiki/Teleportation",
+    "locator": "Opening section: villains teleport by their own power or devices in every season"
+   }
+  },
+  "tags": {
+   "flight": {
+    "decision": "no",
+    "why": "Mistress Vile fights on foot with staff sorcery and energy blasts; she has neither wings nor a power that carries her through the air.",
+    "src": [
+     "s1"
+    ]
+   },
+   "magic": {
+    "decision": "yes",
+    "why": "She is a sorceress: her staff casts binding spells and makes monsters grow to giant size through all of season one.",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "psychic": {
+    "decision": "yes",
+    "why": "She brainwashed Tommy Oliver into her evil Green Ranger and later turned Katherine Hillard, a lasting control of the mind.",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "aquatic": {
+    "decision": "no",
+    "why": "Mistress Vile fights on land and in space with staff sorcery and energy blasts; none of it commands water or allows a life beneath it.",
+    "src": [
+     "s1"
+    ]
+   },
+   "fire": {
+    "decision": "no",
+    "why": "Mistress Vile attacks with staff sorcery and energy blasts; those land as blows, blasts or shocks and not as flames.",
+    "src": [
+     "s1"
+    ]
+   },
+   "ice": {
+    "decision": "no",
+    "why": "Mistress Vile attacks with staff sorcery and energy blasts, and none of these freezes an enemy or brings down cold.",
+    "src": [
+     "s1"
+    ]
+   },
+   "electric": {
+    "decision": "no",
+    "why": "The lightning that enlarges monsters in season three comes from crossing staffs with Zedd; her own attacks are spells.",
+    "src": [
+     "s1"
+    ]
+   },
+   "tech": {
+    "decision": "no",
+    "why": "Mistress Vile depends on staff sorcery and energy blasts, personal gifts and hand weapons with no machine or device behind them.",
+    "src": [
+     "s1"
+    ]
+   },
+   "stealth": {
+    "decision": "no",
+    "why": "Mistress Vile announces herself loudly and attacks in the open with staff sorcery and energy blasts, without hiding or turning invisible.",
+    "src": [
+     "s1"
+    ]
+   },
+   "teleport": {
+    "decision": "yes",
+    "why": "She crosses between the Moon and Earth by short-range teleportation, a power on her own record.",
+    "src": [
+     "s3"
+    ]
+   },
+   "healing": {
+    "decision": "no",
+    "why": "Her long life comes from being sealed in a space dumpster; her spells bind, blast and enlarge, and close no wounds.",
+    "src": [
+     "s1"
+    ]
+   },
+   "giants": {
+    "decision": "no",
+    "why": "This comic form fights at human height beside Vessel; the giant rampage belongs to the television Rita.",
+    "src": [
+     "s1"
+    ]
+   },
+   "women": {
+    "decision": "yes",
+    "why": "Rita is a woman, the daughter of Master Vile and the wife of Lord Zedd.",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "red": {
+    "decision": "no",
+    "why": "Mistress Vile has a mainly brown design (tan and brown gown), so red is not what defines the look.",
+    "src": [
+     "s1"
+    ]
+   },
+   "kids": {
+    "decision": "no",
+    "why": "Mistress Vile is an ancient or full-grown being who commands or serves for years, and is neither a child nor a teenager.",
+    "src": [
+     "s1"
+    ]
+   },
+   "mortal": {
+    "decision": "no",
+    "why": "Mistress Vile is not an ordinary human: staff sorcery and energy blasts and an origin beyond Earth set this character apart.",
+    "src": [
+     "s1"
+    ]
+   }
+  },
+  "formDelta": {
+   "changes": "A reborn, stronger Rita who beats the White and Pink Rangers together and leaves Lord Zedd badly hurt.",
+   "carriesOver": "Sorcery, her command of monsters and her identity carry over; giant growth is left with the television version."
+  }
+ },
+ "rangers:Rita Repulsa|Mystic Mother": {
+  "identity": "rangers:Rita Repulsa|Mystic Mother",
+  "continuity": "US live-action television, Mystic Force and Cosmic Fury (Mystic Mother)",
+  "sources": {
+   "s1": {
+    "url": "https://en.wikipedia.org/wiki/Rita_Repulsa",
+    "locator": "Mystic Mother entry or issue review"
+   },
+   "s2": {
+    "url": "https://powerrangers.fandom.com/wiki/Teleportation",
+    "locator": "Opening section: villains teleport by their own power or devices in every season"
+   }
+  },
+  "tags": {
+   "flight": {
+    "decision": "no",
+    "why": "Mystic Mother fights on foot with staff sorcery and energy blasts; she has neither wings nor a power that carries her through the air.",
+    "src": [
+     "s1"
+    ]
+   },
+   "magic": {
+    "decision": "yes",
+    "why": "She is a sorceress: her staff casts binding spells and makes monsters grow to giant size through all of season one.",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "psychic": {
+    "decision": "no",
+    "why": "As the empress of good magic she grants powers and guides others; brainwashing belongs to her wicked past.",
+    "src": [
+     "s1"
+    ]
+   },
+   "aquatic": {
+    "decision": "no",
+    "why": "Mystic Mother fights on land and in space with staff sorcery and energy blasts; none of it commands water or allows a life beneath it.",
+    "src": [
+     "s1"
+    ]
+   },
+   "fire": {
+    "decision": "no",
+    "why": "Mystic Mother attacks with staff sorcery and energy blasts; those land as blows, blasts or shocks and not as flames.",
+    "src": [
+     "s1"
+    ]
+   },
+   "ice": {
+    "decision": "no",
+    "why": "Mystic Mother attacks with staff sorcery and energy blasts, and none of these freezes an enemy or brings down cold.",
+    "src": [
+     "s1"
+    ]
+   },
+   "electric": {
+    "decision": "no",
+    "why": "The lightning that enlarges monsters in season three comes from crossing staffs with Zedd; her own attacks are spells.",
+    "src": [
+     "s1"
+    ]
+   },
+   "tech": {
+    "decision": "no",
+    "why": "Mystic Mother depends on staff sorcery and energy blasts, personal gifts and hand weapons with no machine or device behind them.",
+    "src": [
+     "s1"
+    ]
+   },
+   "stealth": {
+    "decision": "no",
+    "why": "Mystic Mother announces herself loudly and attacks in the open with staff sorcery and energy blasts, without hiding or turning invisible.",
+    "src": [
+     "s1"
+    ]
+   },
+   "teleport": {
+    "decision": "yes",
+    "why": "She crosses between the Moon and Earth by short-range teleportation, a power on her own record.",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "healing": {
+    "decision": "no",
+    "why": "Her long life comes from being sealed in a space dumpster; her spells bind, blast and enlarge, and close no wounds.",
+    "src": [
+     "s1"
+    ]
+   },
+   "giants": {
+    "decision": "no",
+    "why": "She appears at human height in Mystic Force and Cosmic Fury; the giant rampage belongs to her wicked past.",
+    "src": [
+     "s1"
+    ]
+   },
+   "women": {
+    "decision": "yes",
+    "why": "Rita is a woman, the daughter of Master Vile and the wife of Lord Zedd.",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "red": {
+    "decision": "no",
+    "why": "Mystic Mother has a mainly brown design (tan and brown gown), so red is not what defines the look.",
+    "src": [
+     "s1"
+    ]
+   },
+   "kids": {
+    "decision": "no",
+    "why": "Mystic Mother is an ancient or full-grown being who commands or serves for years, and is neither a child nor a teenager.",
+    "src": [
+     "s1"
+    ]
+   },
+   "mortal": {
+    "decision": "no",
+    "why": "Mystic Mother is not an ordinary human: staff sorcery and energy blasts and an origin beyond Earth set this character apart.",
+    "src": [
+     "s1"
+    ]
+   }
+  },
+  "formDelta": {
+   "changes": "Rita after Zordon purified her: ruler of good magic, who links Rangers to the Morphing Grid and gives Clare her powers.",
+   "carriesOver": "She is the same woman and still a great sorceress; the wicked mind control and monster rampages are gone."
+  }
+ },
+ "rangers:Lord Zedd": {
+  "identity": "rangers:Lord Zedd",
+  "continuity": "Mighty Morphin Power Rangers (1994) and the shows, film and comics that continue it, Lord Zedd",
+  "sources": {
+   "s1": {
+    "url": "https://powerrangers.fandom.com/wiki/Z_Staff",
+    "locator": "Powers and history sections"
+   },
+   "s2": {
+    "url": "https://www.cbr.com/power-rangers-things-fans-need-know-lord-zedd/",
+    "locator": "Titles, powers and Serpentera entries"
+   },
+   "s3": {
+    "url": "https://powerrangers.fandom.com/wiki/Teleportation",
+    "locator": "Opening section: villains teleport by their own power or devices in every season"
+   },
+   "x": {
+    "url": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/MightyMorphinPowerRangersVillains",
+    "locator": "Lord Zedd entry: the giant-sized rampage"
+   }
+  },
+  "tags": {
+   "flight": {
+    "decision": "no",
+    "why": "Lord Zedd fights on foot with a lightning staff and dark curses; he has neither wings nor a power that carries him through the air.",
+    "src": [
+     "s1"
+    ]
+   },
+   "magic": {
+    "decision": "yes",
+    "why": "His staff turns ordinary objects into living monsters and lays curses on things, such as the glasses in \"Putty on the Brain\".",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "psychic": {
+    "decision": "yes",
+    "why": "His staff brainwashed Tommy in \"The Green Dream\", and a curse of his made its victim see friends as enemies.",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "aquatic": {
+    "decision": "no",
+    "why": "Lord Zedd fights on land and in space with a lightning staff and dark curses; none of it commands water or allows a life beneath it.",
+    "src": [
+     "s1"
+    ]
+   },
+   "fire": {
+    "decision": "no",
+    "why": "Lord Zedd attacks with a lightning staff and dark curses; those land as blows, blasts or shocks and not as flames.",
+    "src": [
+     "s1"
+    ]
+   },
+   "ice": {
+    "decision": "no",
+    "why": "Lord Zedd attacks with a lightning staff and dark curses, and none of these freezes an enemy or brings down cold.",
+    "src": [
+     "s1"
+    ]
+   },
+   "electric": {
+    "decision": "yes",
+    "why": "He fires white lightning from his staff, and one bolt struck Tommy down in their single combat.",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "tech": {
+    "decision": "yes",
+    "why": "He commands Serpentera, a colossal war machine, and renews his own strength in a recharging machine.",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "stealth": {
+    "decision": "no",
+    "why": "Lord Zedd announces himself loudly and attacks in the open with a lightning staff and dark curses, without hiding or turning invisible.",
+    "src": [
+     "s1"
+    ]
+   },
+   "teleport": {
+    "decision": "yes",
+    "why": "He travels between his palace on the Moon and the battlefield by teleporting under his own power.",
+    "src": [
+     "s3"
+    ]
+   },
+   "healing": {
+    "decision": "no",
+    "why": "A machine recharges his energy once a century; that restores power and does not mend wounds in or after a fight.",
+    "src": [
+     "s1"
+    ]
+   },
+   "giants": {
+    "decision": "yes",
+    "why": "He grew to giant size with Rita, Goldar and Rito in a rampage that Master Vile ended by shrinking them.",
+    "src": [
+     "x"
+    ]
+   },
+   "women": {
+    "decision": "no",
+    "why": "Lord Zedd is written and voiced as a male character throughout Power Rangers.",
+    "src": [
+     "s1"
+    ]
+   },
+   "red": {
+    "decision": "yes",
+    "why": "His whole body is exposed red muscle under silver plating, so he is distinctively red in design.",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "kids": {
+    "decision": "no",
+    "why": "Lord Zedd is an ancient or full-grown being who commands or serves for years, and is neither a child nor a teenager.",
+    "src": [
+     "s1"
+    ]
+   },
+   "mortal": {
+    "decision": "no",
+    "why": "Lord Zedd is not an ordinary human: a lightning staff and dark curses and an origin beyond Earth set this character apart.",
+    "src": [
+     "s1"
+    ]
+   }
+  }
+ },
+ "rangers:Goldar": {
+  "identity": "rangers:Goldar",
+  "continuity": "Mighty Morphin Power Rangers (1993) and the shows, film and comics that continue it, Goldar",
+  "sources": {
+   "s1": {
+    "url": "https://villains.fandom.com/wiki/Goldar_(Power_Rangers)",
+    "locator": "Powers and abilities, arsenal and history"
+   },
+   "s2": {
+    "url": "https://en.wikipedia.org/wiki/Goldar",
+    "locator": "Character history"
+   },
+   "s3": {
+    "url": "https://powerrangers.fandom.com/wiki/Teleportation",
+    "locator": "Opening section: villains teleport by their own power or devices in every season"
+   }
+  },
+  "tags": {
+   "flight": {
+    "decision": "yes",
+    "why": "He flies on his own wings from \"Day of the Dumpster\" on; Rita took the wings away and Zedd gave them back in \"The Mutiny\".",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "magic": {
+    "decision": "no",
+    "why": "His growth comes from Rita and Zedd casting it on him; his own strength lies in sword, wings and fireballs.",
+    "src": [
+     "s1"
+    ]
+   },
+   "psychic": {
+    "decision": "no",
+    "why": "Goldar wins with a golden sword, wings and fireballs, all of which act on the body and leave an enemy's mind untouched.",
+    "src": [
+     "s1"
+    ]
+   },
+   "aquatic": {
+    "decision": "no",
+    "why": "Goldar fights on land and in space with a golden sword, wings and fireballs; none of it commands water or allows a life beneath it.",
+    "src": [
+     "s1"
+    ]
+   },
+   "fire": {
+    "decision": "yes",
+    "why": "He shoots exploding fireballs from his eyes, and his sword throws waves and ropes of flame.",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "ice": {
+    "decision": "no",
+    "why": "Goldar attacks with a golden sword, wings and fireballs, and none of these freezes an enemy or brings down cold.",
+    "src": [
+     "s1"
+    ]
+   },
+   "electric": {
+    "decision": "no",
+    "why": "Goldar does damage with a golden sword, wings and fireballs, which hurts in other ways than lightning or electric shock.",
+    "src": [
+     "s1"
+    ]
+   },
+   "tech": {
+    "decision": "yes",
+    "why": "He pilots the war machines Cyclopsis and Serpentera alone, and flew the captured Dragonzord.",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "stealth": {
+    "decision": "no",
+    "why": "Goldar announces himself loudly and attacks in the open with a golden sword, wings and fireballs, without hiding or turning invisible.",
+    "src": [
+     "s1"
+    ]
+   },
+   "teleport": {
+    "decision": "yes",
+    "why": "He vanishes to dodge attacks and strikes from behind with it in \"The Green Candle\".",
+    "src": [
+     "s3"
+    ]
+   },
+   "healing": {
+    "decision": "no",
+    "why": "Goldar has a golden sword, wings and fireballs to attack and defend with; these neither mend wounds nor help allies recover.",
+    "src": [
+     "s1"
+    ]
+   },
+   "giants": {
+    "decision": "yes",
+    "why": "He grows to giant size to fight the Megazord hand to hand, for example in \"A Star Is Born\".",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "women": {
+    "decision": "no",
+    "why": "Goldar is written and voiced as a male character throughout Power Rangers.",
+    "src": [
+     "s1"
+    ]
+   },
+   "red": {
+    "decision": "no",
+    "why": "Goldar has a mainly yellow design (gold armor from head to foot), so red is not what defines the look.",
+    "src": [
+     "s1"
+    ]
+   },
+   "kids": {
+    "decision": "no",
+    "why": "Goldar is an ancient or full-grown being who commands or serves for years, and is neither a child nor a teenager.",
+    "src": [
+     "s1"
+    ]
+   },
+   "mortal": {
+    "decision": "no",
+    "why": "Goldar is not an ordinary human: a golden sword, wings and fireballs and an origin beyond Earth set this character apart.",
+    "src": [
+     "s1"
+    ]
+   }
+  }
+ },
+ "rangers:Goldar|Goldar Maximus": {
+  "identity": "rangers:Goldar|Goldar Maximus",
+  "continuity": "US live-action television, Beast Morphers (2020) (Goldar Maximus)",
+  "sources": {
+   "s1": {
+    "url": "https://villains.fandom.com/wiki/Goldar_(Power_Rangers)",
+    "locator": "Goldar Maximus entry or issue review"
+   },
+   "s2": {
+    "url": "https://en.wikipedia.org/wiki/Goldar",
+    "locator": "Character history"
+   },
+   "s3": {
+    "url": "https://powerrangers.fandom.com/wiki/Teleportation",
+    "locator": "Opening section: villains teleport by their own power or devices in every season"
+   }
+  },
+  "tags": {
+   "flight": {
+    "decision": "no",
+    "why": "This revived form fights on foot with kicks and a broadsword; the wings belong to his first life.",
+    "src": [
+     "s1"
+    ]
+   },
+   "magic": {
+    "decision": "no",
+    "why": "His growth comes from Rita and Zedd casting it on him; his own strength lies in sword, wings and fireballs.",
+    "src": [
+     "s1"
+    ]
+   },
+   "psychic": {
+    "decision": "no",
+    "why": "Goldar Maximus wins with a golden sword, wings and fireballs, all of which act on the body and leave an enemy's mind untouched.",
+    "src": [
+     "s1"
+    ]
+   },
+   "aquatic": {
+    "decision": "no",
+    "why": "Goldar Maximus fights on land and in space with a golden sword, wings and fireballs; none of it commands water or allows a life beneath it.",
+    "src": [
+     "s1"
+    ]
+   },
+   "fire": {
+    "decision": "no",
+    "why": "His broadsword throws lightning and energy waves; the eye fireballs belong to his first life.",
+    "src": [
+     "s1"
+    ]
+   },
+   "ice": {
+    "decision": "no",
+    "why": "Goldar Maximus attacks with a golden sword, wings and fireballs, and none of these freezes an enemy or brings down cold.",
+    "src": [
+     "s1"
+    ]
+   },
+   "electric": {
+    "decision": "yes",
+    "why": "His broadsword fires a bolt of lightning that destroyed Sledge in one hit in Beast Morphers.",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "tech": {
+    "decision": "no",
+    "why": "He fights in person with broadsword and shockwave kicks; the war machines belong to his first life.",
+    "src": [
+     "s1"
+    ]
+   },
+   "stealth": {
+    "decision": "no",
+    "why": "Goldar Maximus announces himself loudly and attacks in the open with a golden sword, wings and fireballs, without hiding or turning invisible.",
+    "src": [
+     "s1"
+    ]
+   },
+   "teleport": {
+    "decision": "yes",
+    "why": "He vanishes to dodge attacks and strikes from behind with it in \"The Green Candle\".",
+    "src": [
+     "s3"
+    ]
+   },
+   "healing": {
+    "decision": "no",
+    "why": "Goldar Maximus has a golden sword, wings and fireballs to attack and defend with; these neither mend wounds nor help allies recover.",
+    "src": [
+     "s1"
+    ]
+   },
+   "giants": {
+    "decision": "no",
+    "why": "He is beaten at human height by three Ranger teams; the giant battles belong to his first life.",
+    "src": [
+     "s1"
+    ]
+   },
+   "women": {
+    "decision": "no",
+    "why": "Goldar Maximus is written and voiced as a male character throughout Power Rangers.",
+    "src": [
+     "s1"
+    ]
+   },
+   "red": {
+    "decision": "no",
+    "why": "Goldar Maximus has a mainly yellow design (gold armor from head to foot), so red is not what defines the look.",
+    "src": [
+     "s1"
+    ]
+   },
+   "kids": {
+    "decision": "no",
+    "why": "Goldar Maximus is an ancient or full-grown being who commands or serves for years, and is neither a child nor a teenager.",
+    "src": [
+     "s1"
+    ]
+   },
+   "mortal": {
+    "decision": "no",
+    "why": "Goldar Maximus is not an ordinary human: a golden sword, wings and fireballs and an origin beyond Earth set this character apart.",
+    "src": [
+     "s1"
+    ]
+   }
+  },
+  "formDelta": {
+   "changes": "Revived and strengthened by Scrozzle: his broadsword throws lightning that destroys Sledge, and he beats four Rangers at once.",
+   "carriesOver": "He is still Goldar, a great swordsman in gold armor; wings, eye fireballs and war machines belong to his first life."
+  }
+ },
+ "rangers:Scorpina": {
+  "identity": "rangers:Scorpina",
+  "continuity": "Mighty Morphin Power Rangers (1993) and the shows, film and comics that continue it, Scorpina",
+  "sources": {
+   "s1": {
+    "url": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/MightyMorphinPowerRangersVillains",
+    "locator": "Scorpina entry"
+   },
+   "s2": {
+    "url": "https://www.cbr.com/power-rangers-comics-scorpina/",
+    "locator": "Powers and comic history"
+   },
+   "s3": {
+    "url": "https://powerrangers.fandom.com/wiki/Teleportation",
+    "locator": "Opening section: villains teleport by their own power or devices in every season"
+   }
+  },
+  "tags": {
+   "flight": {
+    "decision": "no",
+    "why": "Scorpina fights on foot with a curved throwing blade and energy bursts; she has neither wings nor a power that carries her through the air.",
+    "src": [
+     "s1"
+    ]
+   },
+   "magic": {
+    "decision": "no",
+    "why": "Scorpina relies on a curved throwing blade and energy bursts, which is a matter of body, blade or machine and involves no spells.",
+    "src": [
+     "s1"
+    ]
+   },
+   "psychic": {
+    "decision": "no",
+    "why": "Scorpina wins with a curved throwing blade and energy bursts, all of which act on the body and leave an enemy's mind untouched.",
+    "src": [
+     "s1"
+    ]
+   },
+   "aquatic": {
+    "decision": "no",
+    "why": "Scorpina fights on land and in space with a curved throwing blade and energy bursts; none of it commands water or allows a life beneath it.",
+    "src": [
+     "s1"
+    ]
+   },
+   "fire": {
+    "decision": "no",
+    "why": "Scorpina attacks with a curved throwing blade and energy bursts; those land as blows, blasts or shocks and not as flames.",
+    "src": [
+     "s1"
+    ]
+   },
+   "ice": {
+    "decision": "no",
+    "why": "Scorpina attacks with a curved throwing blade and energy bursts, and none of these freezes an enemy or brings down cold.",
+    "src": [
+     "s1"
+    ]
+   },
+   "electric": {
+    "decision": "yes",
+    "why": "Her scorpion form carries an electrified stinger that shocked the Megazord in \"Green with Evil\".",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "tech": {
+    "decision": "no",
+    "why": "Scorpina depends on a curved throwing blade and energy bursts, personal gifts and hand weapons with no machine or device behind them.",
+    "src": [
+     "s1"
+    ]
+   },
+   "stealth": {
+    "decision": "no",
+    "why": "She once posed as a teenager to lure victims, which is a disguise and a trick; in battle she attacks in the open.",
+    "src": [
+     "s1"
+    ]
+   },
+   "teleport": {
+    "decision": "yes",
+    "why": "She appears and vanishes on the battlefield by teleporting, as the villains of every season do.",
+    "src": [
+     "s3"
+    ]
+   },
+   "healing": {
+    "decision": "no",
+    "why": "Scorpina has a curved throwing blade and energy bursts to attack and defend with; these neither mend wounds nor help allies recover.",
+    "src": [
+     "s1"
+    ]
+   },
+   "giants": {
+    "decision": "yes",
+    "why": "She becomes a giant scorpion monster to fight the Megazord beside Goldar.",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "women": {
+    "decision": "yes",
+    "why": "Scorpina is a woman, played by actresses in the first two seasons.",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "red": {
+    "decision": "no",
+    "why": "Scorpina has a mainly yellow design (gold scorpion-themed armor), so red is not what defines the look.",
+    "src": [
+     "s1"
+    ]
+   },
+   "kids": {
+    "decision": "no",
+    "why": "Scorpina is an ancient or full-grown being who commands or serves for years, and is neither a child nor a teenager.",
+    "src": [
+     "s1"
+    ]
+   },
+   "mortal": {
+    "decision": "no",
+    "why": "Scorpina is not an ordinary human: a curved throwing blade and energy bursts and an origin beyond Earth set this character apart.",
+    "src": [
+     "s1"
+    ]
+   }
+  }
+ },
+ "rangers:Scorpina|Scorpion Form": {
+  "identity": "rangers:Scorpina|Scorpion Form",
+  "continuity": "US live-action television, seasons one and two (Scorpion Form)",
+  "sources": {
+   "s1": {
+    "url": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/MightyMorphinPowerRangersVillains",
+    "locator": "Scorpion Form entry or issue review"
+   },
+   "s2": {
+    "url": "https://www.cbr.com/power-rangers-comics-scorpina/",
+    "locator": "Powers and comic history"
+   },
+   "s3": {
+    "url": "https://powerrangers.fandom.com/wiki/Teleportation",
+    "locator": "Opening section: villains teleport by their own power or devices in every season"
+   }
+  },
+  "tags": {
+   "flight": {
+    "decision": "no",
+    "why": "Scorpion Form fights on foot with a curved throwing blade and energy bursts; she has neither wings nor a power that carries her through the air.",
+    "src": [
+     "s1"
+    ]
+   },
+   "magic": {
+    "decision": "no",
+    "why": "Scorpion Form relies on a curved throwing blade and energy bursts, which is a matter of body, blade or machine and involves no spells.",
+    "src": [
+     "s1"
+    ]
+   },
+   "psychic": {
+    "decision": "no",
+    "why": "Scorpion Form wins with a curved throwing blade and energy bursts, all of which act on the body and leave an enemy's mind untouched.",
+    "src": [
+     "s1"
+    ]
+   },
+   "aquatic": {
+    "decision": "no",
+    "why": "Scorpion Form fights on land and in space with a curved throwing blade and energy bursts; none of it commands water or allows a life beneath it.",
+    "src": [
+     "s1"
+    ]
+   },
+   "fire": {
+    "decision": "no",
+    "why": "Scorpion Form attacks with a curved throwing blade and energy bursts; those land as blows, blasts or shocks and not as flames.",
+    "src": [
+     "s1"
+    ]
+   },
+   "ice": {
+    "decision": "no",
+    "why": "Scorpion Form attacks with a curved throwing blade and energy bursts, and none of these freezes an enemy or brings down cold.",
+    "src": [
+     "s1"
+    ]
+   },
+   "electric": {
+    "decision": "yes",
+    "why": "Her scorpion form carries an electrified stinger that shocked the Megazord in \"Green with Evil\".",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "tech": {
+    "decision": "no",
+    "why": "Scorpion Form depends on a curved throwing blade and energy bursts, personal gifts and hand weapons with no machine or device behind them.",
+    "src": [
+     "s1"
+    ]
+   },
+   "stealth": {
+    "decision": "no",
+    "why": "She once posed as a teenager to lure victims, which is a disguise and a trick; in battle she attacks in the open.",
+    "src": [
+     "s1"
+    ]
+   },
+   "teleport": {
+    "decision": "yes",
+    "why": "She appears and vanishes on the battlefield by teleporting, as the villains of every season do.",
+    "src": [
+     "s3"
+    ]
+   },
+   "healing": {
+    "decision": "no",
+    "why": "Scorpion Form has a curved throwing blade and energy bursts to attack and defend with; these neither mend wounds nor help allies recover.",
+    "src": [
+     "s1"
+    ]
+   },
+   "giants": {
+    "decision": "yes",
+    "why": "She becomes a giant scorpion monster to fight the Megazord beside Goldar.",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "women": {
+    "decision": "yes",
+    "why": "Scorpina is a woman, played by actresses in the first two seasons.",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "red": {
+    "decision": "no",
+    "why": "Scorpion Form has a mainly yellow design (gold scorpion-themed armor), so red is not what defines the look.",
+    "src": [
+     "s1"
+    ]
+   },
+   "kids": {
+    "decision": "no",
+    "why": "Scorpion Form is an ancient or full-grown being who commands or serves for years, and is neither a child nor a teenager.",
+    "src": [
+     "s1"
+    ]
+   },
+   "mortal": {
+    "decision": "no",
+    "why": "Scorpion Form is not an ordinary human: a curved throwing blade and energy bursts and an origin beyond Earth set this character apart.",
+    "src": [
+     "s1"
+    ]
+   }
+  },
+  "formDelta": {
+   "changes": "She becomes a giant scorpion monster with a claw for one hand, a shocking stinger and exploding balls of light.",
+   "carriesOver": "Her identity, skill beside Goldar and teleporting carry over; the curved blade is replaced by claw and stinger."
+  }
+ },
+ "rangers:Ivan Ooze": {
+  "identity": "rangers:Ivan Ooze",
+  "continuity": "Mighty Morphin Power Rangers: The Movie (1995) and the shows, film and comics that continue it, Ivan Ooze",
+  "sources": {
+   "s1": {
+    "url": "https://powerrangers.fandom.com/wiki/Ivan_Ooze",
+    "locator": "Powers and abilities"
+   },
+   "s2": {
+    "url": "https://en.wikipedia.org/wiki/Power_Rangers:_The_Movie",
+    "locator": "Plot section"
+   },
+   "s3": {
+    "url": "https://powerrangers.fandom.com/wiki/Teleportation",
+    "locator": "Opening section: villains teleport by their own power or devices in every season"
+   }
+  },
+  "tags": {
+   "flight": {
+    "decision": "no",
+    "why": "Ivan Ooze fights on foot with living slime, lightning and spells; he has neither wings nor a power that carries him through the air.",
+    "src": [
+     "s1"
+    ]
+   },
+   "magic": {
+    "decision": "yes",
+    "why": "He makes objects from nothing, shrinks Rita and Zedd into a snow globe and conjures warriors from slime.",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "psychic": {
+    "decision": "yes",
+    "why": "His slime hypnotizes the parents of Angel Grove, who then obey him.",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "aquatic": {
+    "decision": "no",
+    "why": "Ivan Ooze fights on land and in space with living slime, lightning and spells; none of it commands water or allows a life beneath it.",
+    "src": [
+     "s1"
+    ]
+   },
+   "fire": {
+    "decision": "no",
+    "why": "Ivan Ooze attacks with living slime, lightning and spells; those land as blows, blasts or shocks and not as flames.",
+    "src": [
+     "s1"
+    ]
+   },
+   "ice": {
+    "decision": "no",
+    "why": "Ivan Ooze attacks with living slime, lightning and spells, and none of these freezes an enemy or brings down cold.",
+    "src": [
+     "s1"
+    ]
+   },
+   "electric": {
+    "decision": "yes",
+    "why": "He throws lightning that moves objects, traps things in fields of energy and starts up his war machines.",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "tech": {
+    "decision": "yes",
+    "why": "He digs up two giant war machines built in his reign and takes control of the second himself.",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "stealth": {
+    "decision": "no",
+    "why": "Ivan Ooze announces himself loudly and attacks in the open with living slime, lightning and spells, without hiding or turning invisible.",
+    "src": [
+     "s1"
+    ]
+   },
+   "teleport": {
+    "decision": "yes",
+    "why": "He moves from place to place at will as the villains of this story do, and slips past sealed doors as liquid.",
+    "src": [
+     "s3"
+    ]
+   },
+   "healing": {
+    "decision": "no",
+    "why": "He laughs off a blast from Zedd through sheer toughness, and turning liquid lets him pass doors; no wounds are shown closing.",
+    "src": [
+     "s1"
+    ]
+   },
+   "giants": {
+    "decision": "yes",
+    "why": "He merges with his giant war machine Hornitor to battle the Rangers' combined Zords.",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "women": {
+    "decision": "no",
+    "why": "Ivan Ooze is written and voiced as a male character throughout Power Rangers.",
+    "src": [
+     "s1"
+    ]
+   },
+   "red": {
+    "decision": "no",
+    "why": "Ivan Ooze has a mainly purple design (purple skin and robes), so red is not what defines the look.",
+    "src": [
+     "s1"
+    ]
+   },
+   "kids": {
+    "decision": "no",
+    "why": "Ivan Ooze is an ancient or full-grown being who commands or serves for years, and is neither a child nor a teenager.",
+    "src": [
+     "s1"
+    ]
+   },
+   "mortal": {
+    "decision": "no",
+    "why": "Ivan Ooze is not an ordinary human: living slime, lightning and spells and an origin beyond Earth set this character apart.",
+    "src": [
+     "s1"
+    ]
+   }
+  }
+ },
+ "rangers:Ivan Ooze|Ivan-Ecto Morphicon": {
+  "identity": "rangers:Ivan Ooze|Ivan-Ecto Morphicon",
+  "continuity": "The 1995 film and its video games (Ivan-Ecto Morphicon)",
+  "sources": {
+   "s1": {
+    "url": "https://powerrangers.fandom.com/wiki/Ivan_Ooze",
+    "locator": "Ivan-Ecto Morphicon entry or issue review"
+   },
+   "s2": {
+    "url": "https://en.wikipedia.org/wiki/Power_Rangers:_The_Movie",
+    "locator": "Plot section"
+   },
+   "s3": {
+    "url": "https://powerrangers.fandom.com/wiki/Teleportation",
+    "locator": "Opening section: villains teleport by their own power or devices in every season"
+   }
+  },
+  "tags": {
+   "flight": {
+    "decision": "no",
+    "why": "Ivan-Ecto Morphicon fights on foot with living slime, lightning and spells; he has neither wings nor a power that carries him through the air.",
+    "src": [
+     "s1"
+    ]
+   },
+   "magic": {
+    "decision": "no",
+    "why": "In this shape he attacks with the machine's claws and weapons; the spells belong to his ordinary form.",
+    "src": [
+     "s1"
+    ]
+   },
+   "psychic": {
+    "decision": "no",
+    "why": "Merged with his machine he fights by brute force; the hypnotic slime was his plan on the ground before this.",
+    "src": [
+     "s1"
+    ]
+   },
+   "aquatic": {
+    "decision": "no",
+    "why": "Ivan-Ecto Morphicon fights on land and in space with living slime, lightning and spells; none of it commands water or allows a life beneath it.",
+    "src": [
+     "s1"
+    ]
+   },
+   "fire": {
+    "decision": "no",
+    "why": "Ivan-Ecto Morphicon attacks with living slime, lightning and spells; those land as blows, blasts or shocks and not as flames.",
+    "src": [
+     "s1"
+    ]
+   },
+   "ice": {
+    "decision": "no",
+    "why": "Ivan-Ecto Morphicon attacks with living slime, lightning and spells, and none of these freezes an enemy or brings down cold.",
+    "src": [
+     "s1"
+    ]
+   },
+   "electric": {
+    "decision": "yes",
+    "why": "He throws lightning that moves objects, traps things in fields of energy and starts up his war machines.",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "tech": {
+    "decision": "yes",
+    "why": "He digs up two giant war machines built in his reign and takes control of the second himself.",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "stealth": {
+    "decision": "no",
+    "why": "Ivan-Ecto Morphicon announces himself loudly and attacks in the open with living slime, lightning and spells, without hiding or turning invisible.",
+    "src": [
+     "s1"
+    ]
+   },
+   "teleport": {
+    "decision": "yes",
+    "why": "He moves from place to place at will as the villains of this story do, and slips past sealed doors as liquid.",
+    "src": [
+     "s3"
+    ]
+   },
+   "healing": {
+    "decision": "no",
+    "why": "He laughs off a blast from Zedd through sheer toughness, and turning liquid lets him pass doors; no wounds are shown closing.",
+    "src": [
+     "s1"
+    ]
+   },
+   "giants": {
+    "decision": "yes",
+    "why": "He merges with his giant war machine Hornitor to battle the Rangers' combined Zords.",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "women": {
+    "decision": "no",
+    "why": "Ivan-Ecto Morphicon is written and voiced as a male character throughout Power Rangers.",
+    "src": [
+     "s1"
+    ]
+   },
+   "red": {
+    "decision": "no",
+    "why": "Ivan-Ecto Morphicon has a mainly purple design (purple skin and robes), so red is not what defines the look.",
+    "src": [
+     "s1"
+    ]
+   },
+   "kids": {
+    "decision": "no",
+    "why": "Ivan-Ecto Morphicon is an ancient or full-grown being who commands or serves for years, and is neither a child nor a teenager.",
+    "src": [
+     "s1"
+    ]
+   },
+   "mortal": {
+    "decision": "no",
+    "why": "Ivan-Ecto Morphicon is not an ordinary human: living slime, lightning and spells and an origin beyond Earth set this character apart.",
+    "src": [
+     "s1"
+    ]
+   }
+  },
+  "formDelta": {
+   "changes": "He fuses in rage with Hornitor, his second war machine, and fights the Rangers' combined Zords at giant size.",
+   "carriesOver": "His mind, malice and power over his machines carry over; hypnosis and disguise play no part in this last battle."
+  }
+ },
+ "rangers:King Mondo": {
+  "identity": "rangers:King Mondo",
+  "continuity": "Power Rangers Zeo (1996) and the shows, film and comics that continue it, King Mondo",
+  "sources": {
+   "s1": {
+    "url": "https://neoencyclopedia.fandom.com/wiki/King_Mondo",
+    "locator": "Character history"
+   },
+   "s2": {
+    "url": "https://en.wikipedia.org/wiki/Power_Rangers_Zeo",
+    "locator": "Episode list: \"Mondo's Last Stand\", \"Good as Gold\""
+   },
+   "s3": {
+    "url": "https://powerrangers.fandom.com/wiki/Teleportation",
+    "locator": "Opening section: villains teleport by their own power or devices in every season"
+   }
+  },
+  "tags": {
+   "flight": {
+    "decision": "no",
+    "why": "King Mondo fights on foot with a staff, a mystical sword and a metal body; he has neither wings nor a power that carries him through the air.",
+    "src": [
+     "s1"
+    ]
+   },
+   "magic": {
+    "decision": "no",
+    "why": "The Damocles Sword is a mystical object he fetches and swings; the king himself is a machine and casts nothing.",
+    "src": [
+     "s1"
+    ]
+   },
+   "psychic": {
+    "decision": "no",
+    "why": "King Mondo wins with a staff, a mystical sword and a metal body, all of which act on the body and leave an enemy's mind untouched.",
+    "src": [
+     "s1"
+    ]
+   },
+   "aquatic": {
+    "decision": "no",
+    "why": "King Mondo fights on land and in space with a staff, a mystical sword and a metal body; none of it commands water or allows a life beneath it.",
+    "src": [
+     "s1"
+    ]
+   },
+   "fire": {
+    "decision": "no",
+    "why": "King Mondo attacks with a staff, a mystical sword and a metal body; those land as blows, blasts or shocks and not as flames.",
+    "src": [
+     "s1"
+    ]
+   },
+   "ice": {
+    "decision": "no",
+    "why": "King Mondo attacks with a staff, a mystical sword and a metal body, and none of these freezes an enemy or brings down cold.",
+    "src": [
+     "s1"
+    ]
+   },
+   "electric": {
+    "decision": "no",
+    "why": "Sparks fly from his ears when he loses his temper, which is a comic malfunction and not an attack.",
+    "src": [
+     "s1"
+    ]
+   },
+   "tech": {
+    "decision": "yes",
+    "why": "He is a robot king whose body, soldiers and war beasts are all machines.",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "stealth": {
+    "decision": "no",
+    "why": "King Mondo announces himself loudly and attacks in the open with a staff, a mystical sword and a metal body, without hiding or turning invisible.",
+    "src": [
+     "s1"
+    ]
+   },
+   "teleport": {
+    "decision": "yes",
+    "why": "He travels from his base on the Moon to battle by teleporting, as the villains of this era do.",
+    "src": [
+     "s3"
+    ]
+   },
+   "healing": {
+    "decision": "no",
+    "why": "His servants rebuild him after his destruction; that is a repair in a workshop, and no wound closes on its own.",
+    "src": [
+     "s1"
+    ]
+   },
+   "giants": {
+    "decision": "yes",
+    "why": "With the Damocles Sword he grows to the height of a tall building in \"Mondo's Last Stand\".",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "women": {
+    "decision": "no",
+    "why": "King Mondo is written and voiced as a male character throughout Power Rangers.",
+    "src": [
+     "s1"
+    ]
+   },
+   "red": {
+    "decision": "no",
+    "why": "King Mondo has a mainly yellow design (gold and brass machine body), so red is not what defines the look.",
+    "src": [
+     "s1"
+    ]
+   },
+   "kids": {
+    "decision": "no",
+    "why": "King Mondo is an ancient or full-grown being who commands or serves for years, and is neither a child nor a teenager.",
+    "src": [
+     "s1"
+    ]
+   },
+   "mortal": {
+    "decision": "no",
+    "why": "King Mondo is not an ordinary human: a staff, a mystical sword and a metal body and an origin beyond Earth set this character apart.",
+    "src": [
+     "s1"
+    ]
+   }
+  }
+ },
+ "rangers:Divatox": {
+  "identity": "rangers:Divatox",
+  "continuity": "Power Rangers Turbo (1997) and the shows, film and comics that continue it, Divatox",
+  "sources": {
+   "s1": {
+    "url": "https://tvtropes.org/pmwiki/pmwiki.php/Characters/PowerRangersTurbo",
+    "locator": "Divatox entry"
+   },
+   "s2": {
+    "url": "https://en.wikipedia.org/wiki/Divatox",
+    "locator": "Characters and episode list"
+   },
+   "s3": {
+    "url": "https://powerrangers.fandom.com/wiki/Teleportation",
+    "locator": "Opening section: villains teleport by their own power or devices in every season"
+   }
+  },
+  "tags": {
+   "flight": {
+    "decision": "no",
+    "why": "Divatox fights on foot with bombs, torpedoes and laser fire; she has neither wings nor a power that carries her through the air.",
+    "src": [
+     "s1"
+    ]
+   },
+   "magic": {
+    "decision": "no",
+    "why": "Divatox relies on bombs, torpedoes and laser fire, which is a matter of body, blade or machine and involves no spells.",
+    "src": [
+     "s1"
+    ]
+   },
+   "psychic": {
+    "decision": "no",
+    "why": "Divatox wins with bombs, torpedoes and laser fire, all of which act on the body and leave an enemy's mind untouched.",
+    "src": [
+     "s1"
+    ]
+   },
+   "aquatic": {
+    "decision": "no",
+    "why": "She lives aboard a submarine and stays dry inside it; the vessel travels under water and she has no power over it.",
+    "src": [
+     "s1"
+    ]
+   },
+   "fire": {
+    "decision": "no",
+    "why": "Divatox attacks with bombs, torpedoes and laser fire; those land as blows, blasts or shocks and not as flames.",
+    "src": [
+     "s1"
+    ]
+   },
+   "ice": {
+    "decision": "no",
+    "why": "Divatox attacks with bombs, torpedoes and laser fire, and none of these freezes an enemy or brings down cold.",
+    "src": [
+     "s1"
+    ]
+   },
+   "electric": {
+    "decision": "no",
+    "why": "Divatox does damage with bombs, torpedoes and laser fire, which hurts in other ways than lightning or electric shock.",
+    "src": [
+     "s1"
+    ]
+   },
+   "tech": {
+    "decision": "yes",
+    "why": "Her favorite weapon is a bomb on a timer, and she fights with torpedoes and lasers from her submarine.",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "stealth": {
+    "decision": "no",
+    "why": "Divatox announces herself loudly and attacks in the open with bombs, torpedoes and laser fire, without hiding or turning invisible.",
+    "src": [
+     "s1"
+    ]
+   },
+   "teleport": {
+    "decision": "yes",
+    "why": "She steps from her submarine to the shore by teleporting, and used a teleporting ray in \"Trouble by the Slice\".",
+    "src": [
+     "s3"
+    ]
+   },
+   "healing": {
+    "decision": "no",
+    "why": "Divatox has bombs, torpedoes and laser fire to attack and defend with; these neither mend wounds nor help allies recover.",
+    "src": [
+     "s1"
+    ]
+   },
+   "giants": {
+    "decision": "no",
+    "why": "Her torpedoes enlarge her monsters while she stays aboard at human height.",
+    "src": [
+     "s1"
+    ]
+   },
+   "women": {
+    "decision": "yes",
+    "why": "Divatox is a woman, sister of General Havoc and daughter of Mama D.",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "red": {
+    "decision": "no",
+    "why": "Divatox has a mainly black design (black pirate outfit), so red is not what defines the look.",
+    "src": [
+     "s1"
+    ]
+   },
+   "kids": {
+    "decision": "no",
+    "why": "Divatox is an ancient or full-grown being who commands or serves for years, and is neither a child nor a teenager.",
+    "src": [
+     "s1"
+    ]
+   },
+   "mortal": {
+    "decision": "no",
+    "why": "Divatox is not an ordinary human: bombs, torpedoes and laser fire and an origin beyond Earth set this character apart.",
+    "src": [
+     "s1"
+    ]
+   }
+  }
+ },
+ "rangers:Zordon": {
+  "identity": "rangers:Zordon",
+  "continuity": "Mighty Morphin Power Rangers (1993) and the shows, film and comics that continue it, Zordon",
+  "sources": {
+   "s1": {
+    "url": "https://en.wikipedia.org/wiki/Zordon",
+    "locator": "Character biography"
+   },
+   "s2": {
+    "url": "https://hero.fandom.com/wiki/Power_Rangers",
+    "locator": "Zordon entry"
+   },
+   "s3": {
+    "url": "https://en.wikipedia.org/wiki/Unlimited_Power_(comics)",
+    "locator": "Issue summaries, Mighty Morphin #12-16"
+   }
+  },
+  "tags": {
+   "flight": {
+    "decision": "no",
+    "why": "Zordon fights on foot with the energy of the Morphing Grid; he has neither wings nor a power that carries him through the air.",
+    "src": [
+     "s1"
+    ]
+   },
+   "magic": {
+    "decision": "yes",
+    "why": "He is an ancient sage who sealed Rita away in their duel 10,000 years ago and channels the Morphing Grid to grant powers.",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "psychic": {
+    "decision": "no",
+    "why": "He senses danger and speaks from his tube aloud; he teaches and persuades people and never takes over a mind.",
+    "src": [
+     "s1"
+    ]
+   },
+   "aquatic": {
+    "decision": "no",
+    "why": "Zordon fights on land and in space with the energy of the Morphing Grid; none of it commands water or allows a life beneath it.",
+    "src": [
+     "s1"
+    ]
+   },
+   "fire": {
+    "decision": "no",
+    "why": "Zordon attacks with the energy of the Morphing Grid; those land as blows, blasts or shocks and not as flames.",
+    "src": [
+     "s1"
+    ]
+   },
+   "ice": {
+    "decision": "no",
+    "why": "Zordon attacks with the energy of the Morphing Grid, and none of these freezes an enemy or brings down cold.",
+    "src": [
+     "s1"
+    ]
+   },
+   "electric": {
+    "decision": "no",
+    "why": "Zordon does damage with the energy of the Morphing Grid, which hurts in other ways than lightning or electric shock.",
+    "src": [
+     "s1"
+    ]
+   },
+   "tech": {
+    "decision": "yes",
+    "why": "He made the Command Center, the Power Morphers and the Power Coins that the Rangers use.",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "stealth": {
+    "decision": "no",
+    "why": "Zordon announces himself loudly and attacks in the open with the energy of the Morphing Grid, without hiding or turning invisible.",
+    "src": [
+     "s1"
+    ]
+   },
+   "teleport": {
+    "decision": "yes",
+    "why": "His Command Center carries the Rangers to him and into battle, so he sends others by teleport.",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "healing": {
+    "decision": "yes",
+    "why": "His last wave of energy cleansed Rita, Zedd and Divatox of evil and made them human in \"Countdown to Destruction\".",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "giants": {
+    "decision": "yes",
+    "why": "He appears as an enormous face in a column of light, far larger than the Rangers who stand before him.",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "women": {
+    "decision": "no",
+    "why": "Zordon is written and voiced as a male character throughout Power Rangers.",
+    "src": [
+     "s1"
+    ]
+   },
+   "red": {
+    "decision": "no",
+    "why": "Zordon has a mainly blue design (glowing blue face in a column of light), so red is not what defines the look.",
+    "src": [
+     "s1"
+    ]
+   },
+   "kids": {
+    "decision": "no",
+    "why": "Zordon is an ancient or full-grown being who commands or serves for years, and is neither a child nor a teenager.",
+    "src": [
+     "s1"
+    ]
+   },
+   "mortal": {
+    "decision": "no",
+    "why": "Zordon is not an ordinary human: the energy of the Morphing Grid and an origin beyond Earth set this character apart.",
+    "src": [
+     "s1"
+    ]
+   }
+  }
+ },
+ "rangers:Alpha 5": {
+  "identity": "rangers:Alpha 5",
+  "continuity": "Mighty Morphin Power Rangers (1993) and the shows, film and comics that continue it, Alpha 5",
+  "sources": {
+   "s1": {
+    "url": "https://en.wikipedia.org/wiki/Alpha_5_(Power_Rangers)",
+    "locator": "Character history"
+   },
+   "s2": {
+    "url": "https://hero.fandom.com/wiki/Power_Rangers",
+    "locator": "Alpha 5 entry"
+   },
+   "s3": {
+    "url": "https://powerrangers.fandom.com/wiki/Teleportation",
+    "locator": "Opening section: villains teleport by their own power or devices in every season"
+   }
+  },
+  "tags": {
+   "flight": {
+    "decision": "no",
+    "why": "Alpha 5 fights on foot with home-made gadgets; he has neither wings nor a power that carries him through the air.",
+    "src": [
+     "s1"
+    ]
+   },
+   "magic": {
+    "decision": "no",
+    "why": "He uses the Morphing Grid through his instruments as a technician; robots like him cast no spells.",
+    "src": [
+     "s1"
+    ]
+   },
+   "psychic": {
+    "decision": "no",
+    "why": "Alpha 5 wins with home-made gadgets, all of which act on the body and leave an enemy's mind untouched.",
+    "src": [
+     "s1"
+    ]
+   },
+   "aquatic": {
+    "decision": "no",
+    "why": "Alpha 5 fights on land and in space with home-made gadgets; none of it commands water or allows a life beneath it.",
+    "src": [
+     "s1"
+    ]
+   },
+   "fire": {
+    "decision": "no",
+    "why": "Alpha 5 attacks with home-made gadgets; those land as blows, blasts or shocks and not as flames.",
+    "src": [
+     "s1"
+    ]
+   },
+   "ice": {
+    "decision": "no",
+    "why": "The device he used on Goldar held him still like a paused picture; it brought no cold and made no ice.",
+    "src": [
+     "s1"
+    ]
+   },
+   "electric": {
+    "decision": "no",
+    "why": "Alpha 5 does damage with home-made gadgets, which hurts in other ways than lightning or electric shock.",
+    "src": [
+     "s1"
+    ]
+   },
+   "tech": {
+    "decision": "yes",
+    "why": "He is a self-aware robot and a technician who builds and maintains the Rangers' weapons.",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "stealth": {
+    "decision": "no",
+    "why": "Alpha 5 announces himself loudly and attacks in the open with home-made gadgets, without hiding or turning invisible.",
+    "src": [
+     "s1"
+    ]
+   },
+   "teleport": {
+    "decision": "yes",
+    "why": "He works the controls that teleport the Rangers in and out of the Command Center, sending others.",
+    "src": [
+     "s3"
+    ]
+   },
+   "healing": {
+    "decision": "no",
+    "why": "Alpha 5 has home-made gadgets to attack and defend with; these neither mend wounds nor help allies recover.",
+    "src": [
+     "s1"
+    ]
+   },
+   "giants": {
+    "decision": "no",
+    "why": "Alpha 5 stays at human height, and home-made gadgets do not change that in any battle.",
+    "src": [
+     "s1"
+    ]
+   },
+   "women": {
+    "decision": "no",
+    "why": "Alpha 5 is written and voiced as a male character throughout Power Rangers.",
+    "src": [
+     "s1"
+    ]
+   },
+   "red": {
+    "decision": "yes",
+    "why": "His body is mostly red with a gold dome, so he is a distinctively red design.",
+    "src": [
+     "s1",
+     "s2"
+    ]
+   },
+   "kids": {
+    "decision": "no",
+    "why": "Alpha 5 is an ancient or full-grown being who commands or serves for years, and is neither a child nor a teenager.",
+    "src": [
+     "s1"
+    ]
+   },
+   "mortal": {
+    "decision": "no",
+    "why": "Alpha 5 is not an ordinary human: home-made gadgets and an origin beyond Earth set this character apart.",
+    "src": [
+     "s1"
+    ]
+   }
   }
  }
 } };

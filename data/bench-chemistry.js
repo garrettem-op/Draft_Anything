@@ -164,6 +164,12 @@ const SIDEKICK_ROSTER = Object.freeze({
     'Dwalin': [['Thorin Oakenshield'], 'Thorin\'s loyal companion.'],
     'Gríma Wormtongue': [['Saruman'], 'Saruman\'s servant at Théoden\'s court.'],
     'Mouth of Sauron': [['Sauron'], 'Sauron\'s lieutenant and messenger at the Black Gate.'],
+    'Olwyn': [['Héra'], 'Héra\'s guardian and mentor.'],
+    'Haleth': [['Helm Hammerhand','Héra'], 'Helm\'s elder son and Héra\'s brother.'],
+    'Háma': [['Helm Hammerhand','Haleth','Héra'], 'Helm\'s younger son.'],
+    'General Targg': [['Wulf','Freca'], 'Freca\'s commander, then Wulf\'s general.'],
+    'Lord Thorne': [['Wulf'], 'The lord of Rohan who sold Helm out to Wulf.'],
+    'Wrot': [['Shank'], 'Shank\'s slow-witted partner.'],
     'Gwaihir': [['Gandalf'], 'The Windlord who rescued Gandalf.'],
   },
   harrypotter: {
@@ -183,6 +189,16 @@ const SIDEKICK_ROSTER = Object.freeze({
     'Bellatrix Lestrange': [['Lord Voldemort'], 'Voldemort\'s most devoted lieutenant.'],
     'Nagini': [['Lord Voldemort'], 'Voldemort\'s snake.'],
     'Kreacher': [['Regulus Black'], 'The Black family house-elf devoted to Regulus.'],
+  },
+  theboys: {
+    "Mother's Milk": [["Billy Butcher"], "Butcher's steady second in command, who keeps the Boys on the rails."],
+    "Frenchie": [["Billy Butcher", "Kimiko"], "The Boys' weapons man and Kimiko's closest friend."],
+    "Hughie Campbell": [["Billy Butcher", "Starlight"], "Butcher's canary and Starlight's partner, the heart of the Boys."],
+    "Black Noir": [["Homelander"], "Homelander's silent right hand in the Seven."],
+    "The Deep": [["Homelander"], "Does whatever Homelander says to keep his seat in the Seven."],
+    "Gunpowder": [["Soldier Boy"], "Soldier Boy's sidekick in Payback."],
+    "Emma Meyer": [["Marie Moreau"], "Marie's roommate and most loyal friend at Godolkin."],
+    "Firecracker": [["Homelander", "Sister Sage"], "Homelander's most devoted follower, picked by Sage."],
   },
 });
 

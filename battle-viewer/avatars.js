@@ -126,7 +126,7 @@
     if (ch.pool === 'nba') { s.skin = BRONZE; s.hair = '#8a5a30'; s.hairStyle = pick(['short', 'bald', 'short', 'curly'], seed, 6); s.outfit = (ch.kit && ch.kit[0]) || s.outfit; s.accent = (ch.kit && ch.kit[1]) || '#f4f4f4'; s.number = ch.number || ''; s.prop = 'ball'; s.emblem = null; s.sleeveless = 1; if (hash(seed + 9) < .3) s.headgear = 'headband'; s.helm = s.accent; }
     if (ch.pool === 'muppets') { creature(); s.skin = colour || pick(FELT, seed, 7); s.hair = pick(FELT, seed, 8); s.hairStyle = pick(['fuzzy', 'none', 'fuzzy', 'spiky'], seed, 9); s.face = 'nose'; s.nose = pick(FELT, seed, 10); }
     if (ch.pool === 'pokemon') { creature(); s.skin = colour || '#c9b79a'; s.ears = pick(['pointy', 'round', 'none', 'long'], seed, 11); s.tail = 1; s.height = clamp(s.height * .85, .62, 1.1); }
-    if (ch.pool === 'rangers') { const c = Object.keys(TAG_COLOR).find(k => name.includes(k)) || (name.includes('white') ? 'white' : name.includes('black') ? 'black' : 'red'); s.helm = c === 'white' ? '#f2f2ee' : c === 'black' ? '#1c1c24' : TAG_COLOR[c]; s.headgear = 'helmet'; s.visor = '#15151c'; s.outfit = s.helm; s.accent = '#f4f4f4'; s.emblem = 'diamond'; }
+    if (ch.pool === 'rangers' && /ranger/i.test(String(ch.id || '').replace(/^rangers:/, '') + ' ' + name)) { const c = Object.keys(TAG_COLOR).find(k => name.includes(k)) || (name.includes('white') ? 'white' : name.includes('black') ? 'black' : 'red'); s.helm = c === 'white' ? '#f2f2ee' : c === 'black' ? '#1c1c24' : TAG_COLOR[c]; s.headgear = 'helmet'; s.visor = '#15151c'; s.outfit = s.helm; s.accent = '#f4f4f4'; s.emblem = 'diamond'; }
     if (colour && s.species === 'human' && ch.pool !== 'nba' && ch.pool !== 'rangers') s.outfit = colour;
 
     // Taxonomy groups.
@@ -195,8 +195,8 @@
       // A hand-written figure starts from a clean slate so derived extras do not pile on top of it.
       const kind = look.species || 'human';
       Object.assign(s, { species: kind, skin: TOY, ears: kind === 'human' ? 'human' : 'none', face: 'plain', back: null, aura: null, prop: null, headgear: null, helm: null, bare: kind === 'human' ? 0 : 1,
-        tail: 0, scarf: null, emblem: null, ghostly: 0, claws: 0, number: '', sleeveless: 0, shell: 0, tentacles: 0, comb: 0, spikes: 0, crest: null, visor: null, stripe: null, cape: null,
-        eyes: null, cracks: 0, legs: null, belt: null, gloves: null, boots: null, mask: null, patch: null, chest: null, visorShape: null, arms4: 0, sleeves: null, collar: null, belly: null, earTip: null, lapels: null, top: null, trim: null, robe: null, drape: null, shoulders: null });
+        tail: 0, scarf: null, emblem: null, ghostly: 0, claws: 0, number: '', sleeveless: 0, shell: 0, tentacles: 0, comb: 0, spikes: 0, horn: 0, crest: null, visor: null, stripe: null, cape: null,
+        eyes: null, cracks: 0, legs: null, belt: null, gloves: null, boots: null, mask: null, patch: null, chest: null, visorShape: null, arms4: 0, sleeves: null, collar: null, belly: null, earTip: null, lapels: null, top: null, trim: null, robe: null, drape: null, shoulders: null, tails: 0, dorsal: null, crackCol: null, fur: null, knife: 0 });
       if (kind !== 'human') s.hairStyle = 'none';
       Object.assign(s, look);
       if (kind !== 'human') { if (look.outfit) s.bare = look.bare || 0; else s.outfit = s.skin; }
@@ -285,8 +285,28 @@
       if (s.back === 'wings') for (const d of [-1, 1]) { c.beginPath(); c.moveTo(d * (bw - 2), 12); c.quadraticCurveTo(d * (bw + 34), -14, d * (bw + 30), 12); c.quadraticCurveTo(d * (bw + 22), 16, d * (bw + 22), 24); c.quadraticCurveTo(d * (bw + 12), 22, d * (bw + 10), 30); c.quadraticCurveTo(d * bw, 26, d * (bw - 2), 12); fs(s.wing || shade(s.skin === TOY ? '#e8e6df' : s.skin, .82)); }
       if (s.back === 'jet') for (const d of [-1, 1]) { poly([[d * 7 - 4, 47], [d * 7 + 4, 47], [d * 7, 60]]); c.fillStyle = '#ffb02e'; c.fill(); }
       if (s.tail) { c.beginPath(); c.moveTo(bw - 3, 34); c.quadraticCurveTo(bw + 22, 38, bw + 18, 20); c.lineWidth = 6; c.strokeStyle = INK; c.stroke(); c.lineWidth = 3.2; c.strokeStyle = skin; c.stroke(); c.strokeStyle = INK; c.lineWidth = 2.4; }
+      // A fan of big fox tails behind everything, dark at the tips: tails=9.
+      if (s.tails) for (let i = 0; i < s.tails; i++) {
+        const k = s.tails > 1 ? i / (s.tails - 1) : .5, a = (-172 + 164 * k) * RAD, bend = (k - .5) * .8, L = 92 - 34 * Math.abs(k - .5), at = (q, w) => { const b = a + bend * q, n = b + Math.PI / 2; return [Math.cos(b) * L * q + Math.cos(n) * w, 32 + Math.sin(b) * L * q + Math.sin(n) * w]; };
+        const tip = at(1.06, 0), body = at(0, 3), other = at(0, -3), cp = at(.62, 13), cq = at(.62, -13);
+        c.beginPath(); c.moveTo(...body); c.quadraticCurveTo(...cp, ...tip); c.quadraticCurveTo(...cq, ...other); c.closePath(); fs(shade(skin, i % 2 ? .9 : 1));
+        c.beginPath(); c.moveTo(...at(.8, 5.6)); c.quadraticCurveTo(...at(.92, 4.4), ...tip); c.quadraticCurveTo(...at(.92, -4.4), ...at(.8, -5.6)); c.closePath(); c.fillStyle = s.earTip || shade(skin, .6); c.fill();
+      }
+      // Jagged plates down the back, glowing at the edges: dorsal=<colour>.
+      if (s.dorsal) for (const [x, y, z, a] of [[-31, 14, .72, -58], [31, 14, .72, 58], [-26, -14, .95, -40], [26, -14, .95, 40], [-13, -34, 1.1, -16], [13, -34, 1.1, 16], [0, -38, 1.3, 0]]) {
+        c.save(); c.translate(x, y); c.rotate(a * RAD); c.scale(z, z);
+        poly([[-10, 12], [-13, -3], [-8, -1], [-8, -13], [-3, -8], [0, -23], [3, -8], [8, -13], [8, -1], [13, -3], [10, 12]]); fs(s.dorsal);
+        poly([[-6, 12], [-7, 1], [-3, -1], [0, -11], [3, -1], [7, 1], [6, 12]]); c.fillStyle = shade(skin, .8); c.fill(); c.restore();
+      }
       if (s.tentacles) for (let i = -2; i <= 2; i++) { c.beginPath(); c.moveTo(i * 6, 38); c.quadraticCurveTo(i * 9 + 4, 48, i * 10, 54); c.lineWidth = 6; c.stroke(); c.lineWidth = 3.4; c.strokeStyle = skin; c.stroke(); c.strokeStyle = INK; c.lineWidth = 2.4; }
-      if (s.shell) { c.beginPath(); c.ellipse(0, 26, bw + 7, 20, 0, 0, 7); fs(shade(skin, .6)); }
+      if (s.shell) { c.beginPath(); c.ellipse(0, 26, bw + 7, 20, 0, 0, 7); fs(s.shellCol || shade(skin, .6)); }
+      // shell=2: a great domed shell that rises behind the head, ringed with plates and flecked with stars.
+      if (s.shell > 1) {
+        const dome = s.shellCol || shade(skin, .6);
+        c.beginPath(); c.ellipse(0, 4, bw + 29, 45, 0, 0, 7); fs(shade(dome, .75)); c.beginPath(); c.ellipse(0, 2, bw + 23, 39, 0, 0, 7); fs(dome);
+        for (let i = 0; i < 12; i++) { const a = i / 12 * Math.PI * 2; c.beginPath(); c.moveTo(Math.cos(a) * (bw + 23), 2 + Math.sin(a) * 39); c.lineTo(Math.cos(a) * (bw + 13), 2 + Math.sin(a) * 29); c.lineWidth = 1.6; c.stroke(); circ(Math.cos(a + .26) * (bw + 18), 2 + Math.sin(a + .26) * 34, i % 3 ? 1.2 : 2); c.fillStyle = '#fff6d0'; c.fill(); }
+        c.lineWidth = 2.4;
+      }
       // legs, arms, torso
       const legs = s.legs || (s.bare || s.species !== 'human' ? skin : shade(s.outfit, .62));
       const boots = s.boots || (s.species === 'human' ? INK : shade(skin, .75)), hands = s.gloves || (s.claws && s.species === 'creature' ? shade(skin, .8) : skin);
@@ -303,8 +323,9 @@
       if (s.bare && s.species === 'human') { rr(-bw, 30, bw * 2, 9, 4); fs(s.outfit); }
       if (s.chest && !s.ghostly) { rr(-bw + 3.5, 12, bw * 2 - 7, 13, 4); fs(s.chest); }
       if (s.belt && !s.ghostly) { rr(-bw, 31, bw * 2, 5.5, 2); fs(s.belt); }
-      if (s.species === 'creature' && !s.shell && (s.bare || s.belly || s.outfit === s.skin)) { // clothes cover it
+      if (s.species === 'creature' && !s.shell && (s.bare || s.outfit === s.skin)) { // clothes cover it, whatever its colour
         c.beginPath(); c.ellipse(0, 27, bw * .62, 9.5, 0, 0, 7); c.fillStyle = s.belly || shade(skin, 1.22); c.fill(); }
+      if (s.crackCol) { c.strokeStyle = s.crackCol; c.lineWidth = 2; for (const d of [-1, 1]) { c.beginPath(); c.moveTo(d * (bw - 2), 14); c.lineTo(d * (bw - 7), 18); c.lineTo(d * (bw - 4), 24); c.lineTo(d * (bw - 9), 30); c.lineTo(d * (bw - 5), 36); c.stroke(); } c.strokeStyle = INK; c.lineWidth = 2.4; }
       if (s.stripe) { c.beginPath(); c.moveTo(-bw + 3, 12); c.lineTo(bw - 6, 30); c.strokeStyle = s.stripe; c.lineWidth = 4; c.stroke(); c.strokeStyle = INK; c.lineWidth = 2.4; }
       if (!s.bare && s.emblem === 'spider') { c.strokeStyle = s.accent; c.lineWidth = 1.5; for (const d of [-1, 1]) for (const [dy, ex, ey2] of [[-2, 8, -7], [-1, 9, -2], [1, 9, 3], [2, 7, 8]]) { c.beginPath(); c.moveTo(0, 21 + dy); c.quadraticCurveTo(d * ex * .6, 21 + dy + ey2 * .2, d * ex, 21 + ey2); c.stroke(); } c.fillStyle = s.accent; c.beginPath(); c.ellipse(0, 23, 2.6, 4.2, 0, 0, 7); c.fill(); circ(0, 17.5, 2); c.fill(); c.strokeStyle = INK; c.lineWidth = 2.4; }
       else if (!s.bare && s.emblem) { c.fillStyle = s.accent; if (s.emblem === 'circle') { circ(0, 22, 5); c.fill(); } else if (s.emblem === 'diamond') { poly([[0, 15], [6, 22], [0, 29], [-6, 22]]); c.fill(); } else if (s.emblem === 'star') { c.beginPath(); for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, r = i % 2 ? 2.8 : 6.5; c.lineTo(Math.cos(a) * r, 22 + Math.sin(a) * r); } c.fill(); } else if (s.emblem === 'bolt') { poly([[2, 14], [-5, 23], [0, 23], [-2, 31], [5, 21], [0, 21]]); c.fill(); } else if (s.emblem === 'stripe') c.fillRect(-bw + 1.5, 20, bw * 2 - 3, 4); }
@@ -314,14 +335,18 @@
       if (s.lapels) { poly([[-11, 9], [11, 9], [0, 31]]); fs(s.lapels); }
       // Tall shoulder pieces that sweep out and curl up to a point.
       if (s.shoulders) for (const d of [-1, 1]) { c.beginPath(); c.moveTo(d * (bw - 7), 9); c.quadraticCurveTo(d * (bw + 14), 14, d * (bw + 23), -7); c.quadraticCurveTo(d * (bw + 27), 14, d * (bw + 10), 22); c.quadraticCurveTo(d * (bw - 2), 22, d * (bw - 7), 9); c.closePath(); fs(s.shoulders); }
+      // A ragged fur mantle: a ring of tufts from shoulder to shoulder.
+      if (s.fur) { const n = 7, w = bw + 7; c.beginPath(); c.moveTo(-w + 5, 6); c.lineTo(-w, 12); for (let i = 0; i < n; i++) { const a = -w + i * 2 * w / n, b = a + 2 * w / n, dip = 5 * (1 - Math.abs((a + b) / 2) / w); c.lineTo((a + b) / 2, 20 + dip); c.lineTo(b, i < n - 1 ? 14 + dip : 12); } c.lineTo(w - 5, 6); c.closePath(); fs(s.fur); }
       if (s.collar) { poly([[-12, 8], [-6, 15], [0, 9], [6, 15], [12, 8]]); fs(s.collar); }
       // what the figure carries (always in its left hand, the viewer's right)
       const px = bw + 8, py = 31;
       // In a fighting pose it goes where the hand goes, turning with the forearm.
-      const held = P && s.prop && !/^(shield|ball)$/.test(s.prop);
+      const held = P && s.prop && (s.knife || !/^(shield|ball)$/.test(s.prop));
       if (held) { const j = joints.af; c.save(); c.translate(j[4], j[5]); c.rotate((P.af[1] + 45) * RAD * (/^(staff|spear|trident|cobra|bow|gun)$/.test(s.prop) ? .45 : 1)); c.translate(s.prop === 'cobra' ? -43 : -px, s.prop === 'cobra' ? -23 : -py); }
       const stick = (x1, y1, x2, y2, col, w) => { c.beginPath(); c.moveTo(x1, y1); c.lineTo(x2, y2); c.lineWidth = w + 2.4; c.strokeStyle = INK; c.stroke(); c.lineWidth = w; c.strokeStyle = col; c.stroke(); c.strokeStyle = INK; c.lineWidth = 2.4; };
-      if (s.prop === 'staff') { stick(px + 3, 48, px + 3, -22, '#8a5a30', 2.6); circ(px + 3, -25, 4.5); fs(AURA[s.aura] || '#bfe9ff'); }
+      // With a colour of its own it is a fighting staff: a dark iron rod with bright bands at both ends.
+      if (s.prop === 'staff' && s.propCol && s.species !== 'human') { stick(px + 3, 50, px + 3, -30, '#3a2026', 4); stick(px + 3, 50, px + 3, 38, s.propCol, 4.6); stick(px + 3, -18, px + 3, -30, s.propCol, 4.6); }
+      else if (s.prop === 'staff') { stick(px + 3, 48, px + 3, -22, '#8a5a30', 2.6); circ(px + 3, -25, 4.5); fs(AURA[s.aura] || '#bfe9ff'); }
       // A gold staff topped with a rearing cobra: wide hood, narrow head, glowing red eyes.
       if (s.prop === 'cobra') {
         const gold = s.propCol || '#d9a82e', sx = 43;
@@ -337,6 +362,7 @@
       if (s.prop === 'wand') { stick(px, py, px + 11, py - 15, '#6a4a2a', 1.8); c.fillStyle = '#fff6c9'; circ(px + 12, py - 17, 2.6); c.fill(); }
       if (s.prop === 'saber') { stick(px, py + 2, px + 2, py - 4, '#8d8d95', 3); c.beginPath(); c.moveTo(px + 2, py - 5); c.lineTo(px + 9, py - 38); c.lineWidth = 7; c.strokeStyle = (s.saber || '#58b8ff') + '66'; c.stroke(); c.lineWidth = 3; c.strokeStyle = s.saber || '#58b8ff'; c.stroke(); c.lineWidth = 1.2; c.strokeStyle = '#fff'; c.stroke(); c.strokeStyle = INK; c.lineWidth = 2.4; }
       if (s.prop === 'sword') { stick(px + 1, py - 3, px + 8, py - 34, s.propCol ? vis(s.propCol) : '#d8dee8', 3); stick(px - 4, py - 5, px + 7, py - 2, '#8a6a2a', 2.4); }
+      if (s.prop === 'knife' || s.knife) { stick(px + 1, py - 3, px + 5, py - 19, '#d8dee8', 3); stick(px - 3, py - 5, px + 5, py - 3, '#6a4a2a', 2.2); }
       if (s.prop === 'spear') { stick(px + 3, 48, px + 3, -24, '#8a5a30', 2.2); poly([[px + 3, -34], [px + 7, -23], [px - 1, -23]]); fs('#d8dee8'); }
       if (s.prop === 'trident') { stick(px + 3, 48, px + 3, -18, '#c9a22e', 2.4); for (const d of [-5, 0, 5]) stick(px + 3 + d, -18, px + 3 + d, -30, '#c9a22e', 2); stick(px - 2, -18, px + 8, -18, '#c9a22e', 2); }
       if (s.prop === 'hammer') { stick(px + 2, py + 6, px + 2, py - 22, '#8a5a30', 2.6); rr(px - 8, py - 33, 20, 12, 2); fs('#9aa0ab'); }
@@ -363,6 +389,7 @@
       elfbig: () => { for (const d of [-1, 1]) { poly([[d * 22, HY - 2], [d * 50, HY - 6], [d * 25, HY + 11]]); fs(skin); } },
       trumpet: () => { for (const d of [-1, 1]) { rr(d * 26 - (d < 0 ? 9 : 0), HY - 16, 9, 8, 3); fs(skin); } },
       round: () => { for (const d of [-1, 1]) { circ(d * 20, HY - 23, 10); fs(skin); circ(d * 20, HY - 23, 5); c.fillStyle = shade(skin, 1.25); c.fill(); } },
+      side: () => { for (const d of [-1, 1]) { circ(d * 29, HY - 2, 9); fs(skin); circ(d * 30, HY - 2, 5); c.fillStyle = s.earTip || shade(skin, 1.25); c.fill(); } },
       pointy: () => { for (const d of [-1, 1]) { poly([[d * 9, HY - 22], [d * 23, HY - 43], [d * 27, HY - 14]]); fs(skin); } },
       long: () => { for (const d of [-1, 1]) { c.beginPath(); c.ellipse(d * 13, HY - 40, 6.5, 21, d * .16, 0, 7); fs(skin); if (s.earTip) { c.beginPath(); c.ellipse(d * 15, HY - 54, 5, 7, d * .16, 0, 7); c.fillStyle = s.earTip; c.fill(); } } },
       floppy: () => { for (const d of [-1, 1]) { c.beginPath(); c.ellipse(d * 27, HY - 2, 7, 15, d * .35, 0, 7); fs(shade(skin, .78)); } },
@@ -374,6 +401,8 @@
       none: () => {} };
     (ear[s.ears] || ear.none)();
     if (s.comb) { for (const d of [-6, 0, 6]) { circ(d, HY - 26, 5); fs('#d63a34'); } }
+    // One big horn on the brow, curving back: horn=1.
+    if (s.horn) { c.beginPath(); c.moveTo(-8, HY - 22); c.quadraticCurveTo(-6, HY - 46, 15, HY - 56); c.quadraticCurveTo(7, HY - 40, 9, HY - 22); c.closePath(); fs(s.hornCol || s.helm || '#e6dcc0'); }
     if (s.spikes) for (const d of [-16, -6, 6, 16]) { poly([[d - 4, HY - 20], [d, HY - 42 + Math.abs(d) * .5], [d + 4, HY - 20]]); fs(s.helm); }
 
     // Extra heads beside or around the main one (heads=2 a second head, 3 one on each side, 6 a cluster).
@@ -431,6 +460,8 @@
     if (hg === 'helmet' && s.crest) { c.beginPath(); c.moveTo(-5, HY - 24); c.quadraticCurveTo(0, HY - 50, 20, HY - 30); c.quadraticCurveTo(6, HY - 34, 5, HY - 24); c.closePath(); fs(s.crest); }
 
     // face
+    // A monkey's pale face: round the eyes and down over the mouth.
+    if (s.face === 'monkey') { c.fillStyle = s.belly || shade(skin, 1.4); for (const d of [-9, 9]) { circ(d, HY + 1, 11); c.fill(); } c.beginPath(); c.ellipse(0, HY + 11, 16, 11, 0, 0, 7); c.fill(); }
     const eye = (px, py, r, col) => { if (s.eyes && !col) { c.beginPath(); c.ellipse(px, py, r * 1.9, r * 1.9, 0, 0, 7); c.fillStyle = s.eyes + '55'; c.fill(); c.beginPath(); c.ellipse(px, py, r * .95, r * .8, 0, 0, 7); c.fillStyle = s.eyes; c.fill(); return; } c.beginPath(); c.ellipse(px, py, r * .86, r, 0, 0, 7); c.fillStyle = col || INK; c.fill(); if (!col || col === INK) { c.fillStyle = '#fff'; circ(px - r * .3, py - r * .35, r * .3); c.fill(); } };
     const f = s.face, ey = HY + 3, white = (hg === 'fullmask' || hg === 'cowl' || f === 'domino') && !s.eyes;
     if (hg === 'helmet') {
@@ -470,7 +501,7 @@
       if (f === 'angry' || f === 'tusks') { c.lineWidth = 3; c.beginPath(); c.moveTo(-18, ey - 11); c.lineTo(-5, ey - 6); c.moveTo(18, ey - 11); c.lineTo(5, ey - 6); c.stroke(); c.lineWidth = 2.4; }
       if (f === 'glasses') { c.lineWidth = 1.8; for (const d of [-11, 11]) { circ(d, ey, 8.2); c.stroke(); } c.beginPath(); c.moveTo(-3, ey); c.lineTo(3, ey); c.stroke(); c.lineWidth = 2.4; }
       if (f === 'mask') { c.globalAlpha = ghost; rr(-27, HY + 8, 54, 16, 8); fs(s.helm || '#2a2a32'); }
-      if (s.cracks) { c.lineWidth = 1.3; c.strokeStyle = 'rgba(0,0,0,.45)'; c.beginPath(); c.moveTo(-22, HY - 8); c.lineTo(-15, HY - 2); c.lineTo(-19, HY + 6); c.moveTo(21, HY - 10); c.lineTo(15, HY - 3); c.moveTo(-9, HY + 12); c.lineTo(-13, HY + 19); c.moveTo(9, HY + 11); c.lineTo(14, HY + 18); c.lineTo(11, HY + 22); c.moveTo(-3, HY - 16); c.lineTo(2, HY - 11); c.stroke(); c.strokeStyle = INK; c.lineWidth = bust ? 2 : 2.4; c.beginPath(); c.moveTo(-10, HY + 16); c.lineTo(10, HY + 16); c.stroke(); }
+      if (s.cracks) { c.lineWidth = 1.3; c.strokeStyle = s.crackCol || 'rgba(0,0,0,.45)'; c.beginPath(); c.moveTo(-22, HY - 8); c.lineTo(-15, HY - 2); c.lineTo(-19, HY + 6); c.moveTo(21, HY - 10); c.lineTo(15, HY - 3); c.moveTo(-9, HY + 12); c.lineTo(-13, HY + 19); c.moveTo(9, HY + 11); c.lineTo(14, HY + 18); c.lineTo(11, HY + 22); c.moveTo(-3, HY - 16); c.lineTo(2, HY - 11); c.stroke(); c.strokeStyle = INK; c.lineWidth = bust ? 2 : 2.4; c.beginPath(); c.moveTo(-10, HY + 16); c.lineTo(10, HY + 16); c.stroke(); }
       if (f === 'eyepatch') { c.beginPath(); c.moveTo(-26, ey - 13); c.lineTo(26, ey + 4); c.lineWidth = 1.8; c.stroke(); c.lineWidth = bust ? 2 : 2.4; circ(-11, ey, 7.6); c.fillStyle = INK; c.fill(); }
       if (f === 'scar') { c.beginPath(); c.moveTo(8, ey - 12); c.lineTo(14, ey + 11); c.lineWidth = 1.8; c.strokeStyle = '#b5483c'; c.stroke(); c.strokeStyle = INK; c.lineWidth = bust ? 2 : 2.4; }
       if (f === 'clown' || f === 'smile') { c.beginPath(); c.moveTo(-13, HY + 11); c.quadraticCurveTo(0, HY + 23, 13, HY + 11); c.lineWidth = f === 'clown' ? 3.4 : 2; c.strokeStyle = f === 'clown' ? '#c9282d' : INK; c.stroke(); c.strokeStyle = INK; c.lineWidth = bust ? 2 : 2.4; }
@@ -490,9 +521,12 @@
       if (f === 'fangs') for (const d of [-1, 1]) { poly([[d * 3, HY + 13], [d * 5.5, HY + 20], [d * 8, HY + 13]]); fs('#f2f2ee'); }
       if (f === 'nose') { c.beginPath(); c.ellipse(0, HY + 11, 7, 5.5, 0, 0, 7); fs(s.nose || '#e0589a'); }
       if (f === 'cheeks') { c.fillStyle = '#e0483c'; circ(-19, HY + 12, 5); c.fill(); circ(19, HY + 12, 5); c.fill(); c.fillStyle = INK; poly([[-2, HY + 9], [2, HY + 9], [0, HY + 11.5]]); c.fill(); }
+      if (f === 'monkey') { c.fillStyle = INK; for (const d of [-2.4, 2.4]) { circ(d, HY + 9, 1.3); c.fill(); } c.beginPath(); c.moveTo(-6, HY + 14); c.quadraticCurveTo(0, HY + 18, 6, HY + 14); c.stroke(); }
       if (f === 'muzzle' || f === 'longmuzzle' || f === 'panda') { if (f === 'panda') { c.fillStyle = '#1c1c24'; for (const d of [-11, 11]) { c.beginPath(); c.ellipse(d, ey, 8, 9.5, d * .03, 0, 7); c.fill(); } c.fillStyle = '#fff'; circ(-11, ey, 2.6); c.fill(); circ(11, ey, 2.6); c.fill(); } c.beginPath(); c.ellipse(0, HY + (f === 'longmuzzle' ? 16 : 14), f === 'longmuzzle' ? 11 : 12, f === 'longmuzzle' ? 12 : 8.5, 0, 0, 7); fs(s.belly || shade(skin, 1.28)); c.beginPath(); c.ellipse(0, HY + 10.5, 4.2, 3, 0, 0, 7); c.fillStyle = INK; c.fill(); }
       if (f === 'pig') { c.beginPath(); c.ellipse(0, HY + 13, 10, 7, 0, 0, 7); fs(shade(skin, .86)); c.fillStyle = INK; circ(-3.5, HY + 13, 1.8); c.fill(); circ(3.5, HY + 13, 1.8); c.fill(); }
       if (f === 'snout') { rr(-11, HY + 8, 22, 14, 6); fs(shade(skin, 1.18)); c.fillStyle = INK; circ(-4, HY + 12, 1.5); c.fill(); circ(4, HY + 12, 1.5); c.fill(); }
+      // A heavy reptile jaw with a row of teeth.
+      if (f === 'maw') { rr(-15, HY + 5, 30, 18, 7); fs(shade(skin, 1.14)); c.fillStyle = INK; circ(-5, HY + 9, 1.5); c.fill(); circ(5, HY + 9, 1.5); c.fill(); c.fillStyle = '#f6f2e4'; c.beginPath(); c.moveTo(-13, HY + 14); for (let i = 0; i < 6; i++) { c.lineTo(-11 + i * 4.33, HY + 19); c.lineTo(-8.7 + i * 4.33, HY + 14); } c.closePath(); c.fill(); c.lineWidth = 1.4; c.stroke(); c.lineWidth = 2.4; }
       if (f === 'beak') { poly([[-7, HY + 8], [7, HY + 8], [0, HY + 21]]); fs('#f0a02c'); }
       if (f === 'bill') { c.beginPath(); c.ellipse(0, HY + 14, 14, 6.5, 0, 0, 7); fs('#f0a02c'); }
       if (f === 'trunk') { c.beginPath(); c.moveTo(-6, HY + 8); c.quadraticCurveTo(-7, HY + 34, 7, HY + 36); c.quadraticCurveTo(12, HY + 30, 5, HY + 28); c.quadraticCurveTo(4, HY + 18, 6, HY + 8); c.closePath(); fs(skin); }

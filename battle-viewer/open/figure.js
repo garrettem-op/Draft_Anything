@@ -114,7 +114,7 @@ export function figure(s,o={}){LO=!!o.lo;const P=Z(),H=(...a)=>add(P,'head',...a
   if(f==='nose')H(SPH(12,9),[0,.22,.56],null,[.17,.135,.15],s.nose||'#e0589a');
   if(/^(muzzle|panda|longmuzzle)$/.test(f)){const L=f==='longmuzzle';Q(SPH(16,12),[0,L?.1:.15,.42],null,[L?.27:.29,L?.29:.205,L?.36:.26],s.belly||dark(skin,1.28));H(SPH(10,7),[0,.24,L?.72:.64],null,[.1,.072,.06],ink)}
   if(f==='pig')Q(CYL(.24,.24,.24,16),[0,.18,.52],[PI/2,0,0],[1,1,.7],dark(skin,.86));
-  if(f==='snout')Q(BLOB(.65),[0,.12,.56],null,[.265,.17,.27],dark(skin,1.18));
+  if(f==='snout'||f==='maw')Q(BLOB(.65),[0,.12,.56],null,[.265,.17,.27],dark(skin,1.18));
   if(f==='beak')H(CONE(.2,.5,7),[0,.18,.7],[PI/2+.3,0,0],[1,1,.75],'#f0a02c');
   if(f==='bill'){H(BLOB(.8),[0,.17,.66],[.08,0,0],[.34,.09,.3],'#f0a02c');H(BLOB(.8),[0,.08,.6],[.16,0,0],[.27,.06,.24],'#d98a1c')}
   if(f==='trunk')for(let k=0;k<8;k++)H(SPH(10,8),[k>5?(k-5)*.06:0,.27-k*.1,.56+Math.sin(k*.45)*.13],null,[.16-k*.008,.11,.15-k*.008],skin);
@@ -130,6 +130,7 @@ export function figure(s,o={}){LO=!!o.lo;const P=Z(),H=(...a)=>add(P,'head',...a
  if(o.collar)for(const x of[-1,1])H(SPH(10,6),[x*.42,-.02,-.2],[0,x*-.5,x*-.5],[.12,.42,.34],o.collar);
  if(o.chestLight)Ch(SPH(8,6),[0,.12,.32],null,[.075,.075,.05],o.chestLight,2);
  if(s.scarf){for(let k=0;k<3;k++)Ch(TOR(.27,.075,5,14),[0,.24+k*.05,.02],[PI/2,0,0],null,s.scarf[k%2]);for(let k=0;k<4;k++)Ch(BOX(.13,.09,.05),[.12,.16-k*.09,.33],null,null,s.scarf[k%2])}
+ if(s.fur)for(let k=0;k<10;k++){const a=k/10*PI*2;Ch(BLOB(.7),[Math.cos(a)*.36,.27,Math.sin(a)*.25],[0,-a,0],[.16,.15,.14],k%2?s.fur:dark(s.fur,1.15))}
  if(s.back==='jet'){for(const x of[-1,1])Ch(CYL(.09,.12,.42),[x*.14,.1,-.36],null,null,s.jet||'#6a7078',1)}
  if(o.pauldron)for(const x of[-1,1])Ch(SPH(10,7),[x*.36,.22,0],null,[.2,.17,.22],o.pauldron,1);
  // ---- weapons
@@ -139,8 +140,8 @@ export function figure(s,o={}){LO=!!o.lo;const P=Z(),H=(...a)=>add(P,'head',...a
  if(pr==='shield'||o.shield){const c=o.shield||[ST,WD];knight(o.shieldShape||'Round_Shield','handslotl',v=>v.c===11?[c[0],1]:v.c===13?[c[1],1]:[c[2]||WD,0])}
  if(pr==='axe')part(P,'Barbarian',q=>q==='2H_Axe',v=>v.c===11||v.c===16?[ST,1]:v.c===18?[pc||'#6a2a22',0]:[WD,0]);
  if(pr==='axe1')part(P,'Barbarian',q=>q==='1H_Axe',v=>v.c===11?[ST,1]:[WD,0]);
- if(pr==='knife')part(P,'Rogue',q=>q==='Knife',v=>v.c===11?[ST,1]:[GR,0]);
- if(pr==='staff'||pr==='cobra'){Rh(CYL(.035,.045,2,7),[0,.25,0],null,null,pr==='cobra'?'#c99a2e':s.staffCol||WD,pr==='cobra'?1:0);if(pr==='cobra'){Rh(SPH(9,7),[0,1.24,.02],null,[.2,.16,.09],'#c99a2e',1);Rh(SPH(8,6),[0,1.4,.07],[.4,0,0],[.09,.1,.13],'#e0b84a',1);for(const x of[-1,1])Rh(SPH(6,4),[x*.05,1.43,.16],null,[.025,.03,.02],'#ff3a3a',2)}else{Rh(SPH(10,8),[0,1.32,0],null,[.11,.13,.11],o.gem||'#eaf4ff',2);Rh(TOR(.16,.03,5,12),[0,1.32,0],null,null,s.staffCol||WD)}}
+ if(pr==='knife'||s.knife&&o.prop===undefined)part(P,'Rogue',q=>q==='Knife',v=>v.c===11?[ST,1]:[GR,0]);
+ if(pr==='staff'&&s.propCol&&s.species!=='human'){Rh(CYL(.05,.05,2,8),[0,.25,0],null,null,'#3a2026',1);for(const y of[-.62,1.12])Rh(CYL(.066,.066,.28,8),[0,y,0],null,null,s.propCol,1)}else if(pr==='staff'||pr==='cobra'){Rh(CYL(.035,.045,2,7),[0,.25,0],null,null,pr==='cobra'?'#c99a2e':s.staffCol||WD,pr==='cobra'?1:0);if(pr==='cobra'){Rh(SPH(9,7),[0,1.24,.02],null,[.2,.16,.09],'#c99a2e',1);Rh(SPH(8,6),[0,1.4,.07],[.4,0,0],[.09,.1,.13],'#e0b84a',1);for(const x of[-1,1])Rh(SPH(6,4),[x*.05,1.43,.16],null,[.025,.03,.02],'#ff3a3a',2)}else{Rh(SPH(10,8),[0,1.32,0],null,[.11,.13,.11],o.gem||'#eaf4ff',2);Rh(TOR(.16,.03,5,12),[0,1.32,0],null,null,s.staffCol||WD)}}
  if(pr==='wand')Rh(CYL(.012,.03,.62,6),[0,.36,0],null,null,'#7a4a2c');
  if(pr==='hammer'){Rh(CYL(.035,.04,.7),[0,.25,0],null,null,'#5a3e26');Rh(BOX(.46,.28,.28),[0,.68,0],null,null,'#9aa2ac',1);for(const x of[-1,1])Rh(BOX(.05,.32,.32),[x*.2,.68,0],null,null,'#7c848e',1)}
  if(pr==='saber'||pr==='saber2'){const c=dark(s.saber||'#58b8ff',.62),L=pr==='saber2'?1:1.15;Rh(CYL(.035,.035,pr==='saber2'?.5:.28),[0,0,0],null,null,'#8a929e',1);Rh(CAP(.04,L),[0,(pr==='saber2'?.28:.18)+L/2,0],null,null,c,2);if(pr==='saber2')Rh(CAP(.04,L),[0,-.28-L/2,0],null,null,c,2)}
@@ -158,6 +159,7 @@ export function figure(s,o={}){LO=!!o.lo;const P=Z(),H=(...a)=>add(P,'head',...a
  if(o.flag){const pole=CYL(.03,.03,2.6,5);Ch(pole,[-.16,1,-.3],null,null,'#604630');Ch(CONE(.07,.2,5),[-.16,2.38,-.3],null,null,'#d6aa50',1);const f=new T.PlaneGeometry(.8,.95,4,4),p=f.attributes.position;for(let i=0;i<p.count;i++){const x=p.getX(i),y=p.getY(i);p.setZ(i,Math.sin((x+.4)*5)*.06);if(y<-.4)p.setY(i,y-(.22-Math.abs(x)*.5))}for(const k of[1,-1]){if(k<0){const ix=f.index.array;for(let i=0;i<ix.length;i+=3)[ix[i],ix[i+1]]=[ix[i+1],ix[i]]}f.computeVertexNormals();Ch(f,[.26,1.78,-.3],null,null,v=>v.y>.1?o.flag[1]:o.flag[0])}}
  return finish(P);
  function ears(e){const b=dark(skin,.8),pink=dark(skin,1.3);
+  if(e==='side')for(const x of[-1,1]){H(SPH(12,8),[x*.6,.52,-.02],null,[.2,.22,.1],skin);H(SPH(10,7),[x*.62,.52,.06],null,[.12,.14,.06],s.earTip||pink)}
   if(e==='round')for(const x of[-1,1]){H(SPH(12,8),[x*.42,.97,-.04],null,[.2,.2,.1],skin);H(SPH(10,7),[x*.42,.97,.04],null,[.12,.12,.06],pink)}
   if(/^(pointy|cat|pointed)$/.test(e)){if(plush||e!=='pointed')for(const x of[-1,1]){H(CONE(.17,.44,4),[x*.34,1.13,-.03],[0,PI/4,x*-.28],[1,1,.6],skin);H(CONE(.1,.28,4),[x*.33,1.1,.05],[0,PI/4,x*-.28],[1,1,.5],pink)}else for(const x of[-1,1])H(CONE(.09,.3,5),[x*.62,.52,-.04],[0,0,x*-.9],[1,1,.5],skin)}
   if(e==='long')for(const x of[-1,1]){H(SPH(10,10),[x*.22,1.38,-.06],[-.1,0,x*-.16],[.12,.46,.08],v=>s.earTip&&v.y>.42?s.earTip:skin);if(!s.earTip)H(SPH(9,8),[x*.22,1.36,.0],[-.1,0,x*-.16],[.065,.34,.05],pink)}
@@ -173,10 +175,14 @@ export function figure(s,o={}){LO=!!o.lo;const P=Z(),H=(...a)=>add(P,'head',...a
  function extras(){
   if(s.back==='wings'||s.wings){const w=s.wing||(skin===TOY?'#ece6d6':dark(skin,.86));for(const x of[-1,1]){Ch(FLAT('wing',[[0,.1],[.3,.62],[.95,.86],[1.2,.6],[1.02,.4],[1.06,.12],[.78,.08],[.74,-.2],[.48,-.16],[.36,-.42],[0,-.2]],.05),[x*.1,.12,-.33],[0,x*.22,0],[x,1,1],w)}}
   if(s.tail)Hi(shape('tail',()=>new T.TubeGeometry(new T.CatmullRomCurve3([[0,.08,-.2],[.05,-.04,-.5],[.14,.08,-.82],[.16,.42,-.95],[.06,.66,-.86]].map(p=>new T.Vector3(...p))),10,.062,6)),[0,0,0],null,null,dark(skin,.95));if(s.tail)Hi(SPH(8,6),[.06,.68,-.85],null,[.09,.12,.09],s.earTip||dark(skin,.8));
+  if(s.tails)for(let k=0;k<s.tails;k++){const a=s.tails>1?(k/(s.tails-1)-.5)*2.7:0,L=1.6-.35*Math.abs(a)/1.35,x=Math.sin(a),y=Math.cos(a);Hi(SPH(8,8),[x*L*.5,.1+y*L*.5,-.42],[.25,0,-a],[.15,L*.56,.13],k%2?dark(skin,.9):skin);Hi(CONE(.11,.34,7),[x*L*1.02,.1+y*L*1.02,-.55],[.25,0,-a],null,s.earTip||dark(skin,.6))}
+  if(s.dorsal){for(const[y,z,h]of[[.38,-.36,.75],[.04,-.44,.95],[-.3,-.4,.7]])for(const x of[-.17,0,.17])Ch(CONE(.2,h*(x?.7:1),4),[x,y,z-.14],[-.75,0,-x*2.2],[1,1,.4],s.dorsal,1);H(CONE(.2,.62,4),[0,1,-.4],[-.6,0,0],[1,1,.4],s.dorsal,1)}
   if(s.tentacles)for(let k=0;k<7;k++){const a=k/7*PI*2;Hi(shape('tent'+LO,()=>new T.TubeGeometry(new T.CatmullRomCurve3([[.12,.1,0],[.24,-.12,0],[.32,-.28,0],[.52,-.35,0],[.66,-.27,0]].map(p=>new T.Vector3(...p))),LO?6:10,.085,6)),[0,0,0],[0,a+.2,0],null,k%2?dark(skin,.88):skin)}
-  if(s.shell){Ch(SPH(16,12),[0,-.18,-.24],null,[.44,.5,.27],s.shellCol||dark(skin,.55));Ch(TOR(.42,.05,5,20),[0,-.18,-.14],null,[1,1.12,1],dark(skin,.8))}
+  if(s.shell){const sh=s.shell>1?1.6:1;Ch(SPH(16,12),[0,-.18,-.24-(sh-1)*.22],null,[.44*sh,.5*sh,.27*sh],s.shellCol||dark(skin,.55));Ch(TOR(.42,.05,5,20),[0,-.18,-.14-(sh-1)*.22],null,[sh,1.12*sh,1],dark(skin,.8))}
   if(s.arms4)for(const x of[-1,1]){const c=plush||bare?skin:sleeve;Ch(CAP(.08,.26),[x*.42,-.16,.06],[.5,0,x*.75],null,c);Ch(SPH(8,6),[x*.55,-.31,.16],null,[.1,.1,.1],s.gloves||skin)}
   if(s.comb)for(let k=0;k<4;k++)H(SPH(7,5),[0,1.08+Math.sin(k*1.1)*.06,.26-k*.17],null,[.06,.14,.11],'#d63a34');
+  if(s.horn)H(CONE(.13,.85,9),[0,1.28,.08],[-.22,0,0],null,s.hornCol||s.helm||'#e6dcc0');
+  if(s.shoulders)for(const x of[-1,1]){Ch(SPH(10,7),[x*.36,.2,0],null,[.17,.12,.17],s.shoulders);Ch(CONE(.1,.42,7),[x*.52,.36,0],[0,0,-x*.75],null,s.shoulders)}
   if(s.spikes)for(let k=0;k<7;k++){const a=(k/6-.5)*2.5;H(CONE(.07,.42,5),[Math.sin(a)*.46,.9+Math.cos(a)*.22,-.05],[0,0,-a*.7],null,s.helm||'#e6dcc0')}
  }}
 // sensible defaults for what the plain description leaves open: which base body, a glow in the hands, one-handed or two-handed gun
@@ -184,7 +190,7 @@ export function figure(s,o={}){LO=!!o.lo;const P=Z(),H=(...a)=>add(P,'head',...a
 const HEADS={2:[[43,2,21]],3:[[-36,9,18],[36,9,18]],6:[[-37,12,15],[37,12,15],[-24,-30,14],[24,-30,14],[0,-40,13]]};
 export const U=.024,torsoWidth=s=>Math.min(.44,15*U*Math.max(.8,Math.min(1.5,s.bulk||1)));
 // The front of the figure as the game draws it in 2D: head on the right half, body on the left. draw = avatars.js draw().
-export function front(s,draw){const c=document.createElement('canvas');c.width=512;c.height=256;const g=c.getContext('2d'),q={skin:TOY,face:'plain',ears:'none',bulk:1,...s,height:1.12,back:null,prop:null,tail:0,shell:0,tentacles:0,heads:0,arms4:0,comb:0,spikes:0,ghostly:0,shoulders:null,top:null,crest:null,claws:0};
+export function front(s,draw){const c=document.createElement('canvas');c.width=512;c.height=256;const g=c.getContext('2d'),q={skin:TOY,face:'plain',ears:'none',bulk:1,...s,height:1.12,back:null,prop:null,tail:0,shell:0,tentacles:0,heads:0,arms4:0,comb:0,spikes:0,horn:0,ghostly:0,shoulders:null,top:null,crest:null,claws:0};
  const half=(x,o,f)=>{g.save();g.beginPath();g.rect(x,0,256,256);g.clip();f();draw(g,o,0,0,100,{bust:x>0});g.restore()};
  // 64 x 64 units each: the body from y -4 to 60, the head from -54 to 10 (a bust is drawn 21 lower)
  half(0,{...q,aura:null,face:'plain',headgear:null,hairStyle:'none',ears:'none',robe:s.robe||null},()=>{g.translate(128,16+22.5*4);g.scale(4.6*torsoWidth(s)/(15*U*q.bulk),4.7);g.translate(0,-24)});

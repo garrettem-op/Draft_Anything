@@ -592,7 +592,7 @@ const AGAINST={'power-stone':'high-health tanks','space-stone':'flanking armies 
 const DURATION_TEXT={permanent:'Lasts the whole battle',cost:'Lasts the whole battle, at a cost',single:'Single use',role:'Lasts the whole battle, job by position',charges:'A few charges'};
 const BEST_MULT=1.5,LESS_MULT=.4,OTHERS_MULT=.5;
 // The army numbers in ROLE_RULES are relative sizes; this turns them into shares of the army's blows and losses.
-const ARMY_SCALE=2.5;
+const ARMY_SCALE=3.5;
 const users=()=>root?.DA_ITEM_USERS||(typeof require==='function'?(()=>{try{return require('./item-users.js');}catch{return null;}})():null);
 // Which job a hero in this position does with an item.
 const roleOf=pos=>pos?.coach||pos?.id==='cmd'?'commander':pos?.tank?'tank':'damage';
@@ -698,7 +698,8 @@ function cpuEquip(itemId,rows,enemyRoster,options={}){
   const order=(a,b)=>b.score-a.score||(Number(b.row.fit)||0)-(Number(a.row.fit)||0)||String(a.row.cand.id).localeCompare(String(b.row.cand.id));
   const scored=rows.filter(r=>r.cand&&!r.pos?.bench).map(row=>{
     const job=jobFor(item,row.pos,row.cand);
-    if(job.role==='commander')return {row,score:job.army&&options.army?1.4:useless(job.effect)?0:.2};
+    // Without armies the Commander never fights.
+    if(job.role==='commander')return {row,score:options.army===false?0:job.army&&options.army?1.4:useless(job.effect)?0:.2};
     if(useless(job.effect))return {row,score:0};
     const protective=Object.keys(job.effect).every(k=>DEFENSIVE.includes(k)||k==='regen'||k==='vigor'||k==='drain');
     // A shield belongs at the front, a weapon with the damage dealers.

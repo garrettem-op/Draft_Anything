@@ -69,6 +69,7 @@ const POOL_SOURCES={
  harrypotter:'Harry Potter books and films',
  anime:'the manga and anime series the character comes from',
  invincible:'Robert Kirkman\'s Invincible comic (Image Comics, 2003-2018), its Invincible Universe titles and the Prime Video series',
+ theboys:'the Prime Video series The Boys (2019-2026) and its continuation Gen V (2023-2025)',
  nba:'NBA career',
 };
 const inScope=id=>!SCOPE_EXEMPT_POOLS.has(String(id).split(':')[0]);

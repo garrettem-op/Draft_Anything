@@ -10,7 +10,7 @@
  */
 (function (root) {
   'use strict';
-  const VERSION = '20261229-figs1';
+  const VERSION = '20261231-rohirrim2';
 
   // How an attack looks: only the drawing style and colour (attack-looks.js).
   function lookOf(LOOKS, who, move) {
@@ -28,7 +28,9 @@
     const people = new Map(), cast = [], armies = replay.sides.every(s => s.army);
     const sides = replay.sides.map((s, side) => ({
       name: s.name,
-      army: armies ? { id: s.army.id, name: s.army.name, units: s.army.units } : null,
+      army: armies ? { id: s.army.id, name: s.army.name, units: s.army.units,
+        // The walkers, tanks, beasts or flyers the engine gave this army on this battlefield (open/support.js).
+        ...(s.army.support ? { support: { name: s.army.support.name, kind: s.army.support.kind, heavy: !!s.army.support.heavy } } : {}) } : null,
       f: s.fighters.filter(f => f.look).map(f => {
         const id = side + '/' + f.id, who = f.look.who, spec = {};
         for (const [k, v] of Object.entries(AV.spec(f.look))) if (v !== null && v !== undefined && v !== 0 && v !== '' && k !== 'seed') spec[k] = v;

@@ -93,6 +93,24 @@ test('every army in the game has figures and a way of fighting on the open field
   }
 });
 
+test('support pieces: all of them take the field, fight soldiers only, and change nothing the engine decided', async () => {
+  const { PIECES } = await import('../battle-viewer/open/support.js');
+  const supplied = env.DA_ARMY_BATTLE.SUPPORT, ids = Object.keys(supplied), seen = new Set();
+  for (const s of Object.values(supplied).flat()) assert.ok(PIECES[s.name], s.name + ' has a line of its own in open/support.js');
+  for (let i = 0; i < ids.length; i++) {
+    const replay = record(env, { rosters: rosters(i + 30), armyIds: [ids[i], ids[(i + 5) % ids.length]], seed: i + 3, fieldName: ['Hoth', 'Colosseum'][i % 2] });
+    const shown = await holds(replay, ids[i]);
+    const S = await playOut(shown, i + 8);
+    replay.sides.forEach((s, side) => {
+      const brought = s.army.support, here = S.support.filter(u => u.team === side);
+      assert.equal(here.length, brought ? PIECES[brought.name].n : 0, ids[i] + ': pieces on side ' + side);
+      for (const u of here) { seen.add(u.name); assert.ok([u.x, u.z, u.y, u.alt, u.face].every(Number.isFinite), u.name); }
+    });
+    assert.ok(S.heroes.every(h => !(h.last && h.last.sup) && !(h.tgt && h.tgt.sup)), 'no hero is hurt by a support piece or goes after one');
+  }
+  assert.ok(seen.size >= 12, 'seen: ' + [...seen]);
+});
+
 test('people stand in true proportion, and giants stay in order', async () => {
   const { REAL, metres, stature } = await sizes;
   const ids = new Set(app.run("[...getCands('mashup'),...getCands('nba')]").map(c => c.id));

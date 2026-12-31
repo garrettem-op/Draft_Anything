@@ -1,0 +1,285 @@
+{
+ "batchId": "Claude manual-research batch games-20261231-beasts",
+ "schemaVersion": 1,
+ "pool": "games",
+ "researchedBy": "Claude (claude-opus-5-6), 2026-12-31",
+ "method": "Wikipedia, the franchise wikis, game guides and press coverage. Each feat names its game, novel, film, episode or chapter.",
+ "characters": [
+  {
+   "id": "games:Sun Wukong",
+   "continuity": "Black Myth: Wukong (2024 game) and the novel it continues, Journey to the West; Sun Wukong himself as the prologue shows him, not the Destined One the player controls. The Marvel, DC and other separate Monkey Kings are not counted",
+   "summary": "Sun Wukong is the Monkey King, born from a magic stone on Mount Huaguo. He learned 72 transformations and the cloud somersault from the Patriarch Subodhi, took the size-changing Ruyi Jingu Bang from the Dragon King, and fought the armies of Heaven to a standstill as the Great Sage, Heaven's Equal. In Black Myth: Wukong he gives up Buddhahood, duels Erlang Shen above Mount Huaguo and is sealed in stone when his circlet tightens.",
+   "offense": {
+    "domains": [
+     "physical",
+     "magic",
+     "elemental"
+    ],
+    "techniques": [
+     "Ruyi Jingu Bang staff forms: smash, pillar and thrust stances",
+     "Pillar Slam: the staff grown to a giant column and brought down",
+     "Immobilize: the body-fixing spell that freezes a foe in place",
+     "A Pluck of Many: plucked hairs become fighting clones",
+     "72 Transformations into animals, people and objects",
+     "Ring of Fire",
+     "Cloud Somersault"
+    ],
+    "range": "melee / staff extends to long range"
+   },
+   "defense": {
+    "mechanisms": [
+     "Diamond Body: nearly invulnerable to blades, mallets, lightning, fire and poison",
+     "Rock Solid: turns to stone to deflect a blow",
+     "Cloud Step: turns invisible and leaves a decoy"
+    ]
+   },
+   "weaknesses": [
+    "The golden circlet, which tightens and disables him",
+    "True Samadhi Fire",
+    "Cannot fight properly under water",
+    "Pride: lost his wager with the Buddha"
+   ],
+   "depictions": [
+    {
+     "title": "Black Myth: Wukong (Game Science, 2024)",
+     "kind": "source"
+    },
+    {
+     "title": "Journey to the West (16th-century novel the game continues)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Cloud Somersault: 108,000 li in one leap"
+   ],
+   "limitations": [
+    "Spells need a sign or spoken word"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Black_Myth:_Wukong",
+     "supports": "Wikipedia: the game's story, the prologue duel with Erlang Shen, the circlet, the stone seal, staff stances and spells."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Sun_Wukong",
+     "supports": "Wikipedia: birth from stone, Subodhi's training, 72 transformations, cloud somersault, Diamond Body, hair clones, invisibility, the war on Heaven, Erlang and the Buddha."
+    },
+    {
+     "url": "https://gamerguides.com/black-myth-wukong/guide/walkthrough/chapter-6/the-great-sage-s-broken-shell-boss-guide",
+     "supports": "Gamer Guides: the final boss, the Great Sage's Broken Shell, his staff combos, Ring of Fire, exploding clone, staff barrage and Somersault Cloud flight."
+    },
+    {
+     "url": "https://maxroll.gg/black-myth-wukong/guides/black-myth-wukong-spell-guide",
+     "supports": "Maxroll: the game's spells: Immobilize, Ring of Fire, Cloud Step, Rock Solid, A Pluck of Many."
+    },
+    {
+     "url": "https://www.pcgamer.com/au/games/action/black-myth-wukong-has-the-most-bombastic-action-game-opening-since-2010s-greats-god-of-war-3-and-asuras-wrath/",
+     "supports": "PC Gamer: the opening, where Wukong surfs on clouds, turns into animals, makes clones and freezes warriors."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Fought Erlang Shen across the clouds above Mount Huaguo, surfing on cloud, turning into animals and freezing warriors in place, until his circlet disabled him.",
+     "citation": "Black Myth: Wukong (2024), prologue (Wikipedia and PC Gamer)",
+     "depiction": "Black Myth: Wukong (Game Science, 2024)",
+     "source": 4
+    },
+    {
+     "claim": "Defeated the heavenly army led by Li Jing and Nezha in spite of their celestial weapons.",
+     "citation": "Journey to the West (Wikipedia: Sun Wukong)",
+     "depiction": "Journey to the West (16th-century novel the game continues)",
+     "source": 1
+    },
+    {
+     "claim": "Took the Ruyi Jingu Bang from the Dragon King, a staff of 13,500 jin (about 7,960 kg) that grows and shrinks at his word.",
+     "citation": "Journey to the West (Wikipedia: Sun Wukong)",
+     "depiction": "Journey to the West (16th-century novel the game continues)",
+     "source": 1
+    },
+    {
+     "claim": "Crosses 108,000 li in a single cloud somersault.",
+     "citation": "Journey to the West (Wikipedia: Sun Wukong)",
+     "depiction": "Journey to the West (16th-century novel the game continues)",
+     "source": 1
+    },
+    {
+     "claim": "His Broken Shell fights the Destined One with staff combos, a Ring of Fire, an exploding clone and flight on the Somersault Cloud.",
+     "citation": "Black Myth: Wukong (2024), chapter 6 (Gamer Guides)",
+     "depiction": "Black Myth: Wukong (Game Science, 2024)",
+     "source": 2
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Nezha",
+     "result": "win",
+     "citation": "See source",
+     "note": "Journey to the West, the war on Heaven",
+     "depiction": "Journey to the West (16th-century novel the game continues)",
+     "source": 1
+    },
+    {
+     "opponent": "Erlang Shen",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Black Myth: Wukong prologue: disabled by his circlet, then sealed in stone",
+     "depiction": "Black Myth: Wukong (Game Science, 2024)",
+     "source": 0
+    },
+    {
+     "opponent": "The Buddha",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Journey to the West: could not leap out of the Buddha's palm",
+     "depiction": "Journey to the West (16th-century novel the game continues)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies on his own summoned cloud with the Cloud Somersault; he surfs the clouds in the Black Myth: Wukong prologue and his Broken Shell flies the final arena on it.",
+     "source": 4
+    },
+    {
+     "tag": "magic",
+     "claim": "A trained spellcaster: Immobilize, hair clones, Ring of Fire and the 72 Transformations, learned from the Patriarch Subodhi (Black Myth: Wukong; Journey to the West).",
+     "source": 1
+    },
+    {
+     "tag": "aquatic",
+     "claim": "His Water Avoidance Spell lets him travel under the sea to the Dragon King's palace, although he cannot fight at his best down there (Journey to the West).",
+     "source": 1
+    },
+    {
+     "tag": "fire",
+     "claim": "Casts Ring of Fire in Black Myth: Wukong; his Broken Shell surrounds itself with flames to strengthen its blows in the last fight.",
+     "source": 2
+    },
+    {
+     "tag": "stealth",
+     "claim": "Turns invisible with the Method of Bodily Concealment to slip into Heaven, and with Cloud Step in the game, where he leaves a decoy behind.",
+     "source": 1
+    },
+    {
+     "tag": "healing",
+     "claim": "His Immortal Breath heals wounds in the novel, and Ring of Fire restores health inside its circle in Black Myth: Wukong.",
+     "source": 1
+    }
+   ],
+   "unknowns": [
+    "The game never shows how the living Wukong would have fared without the circlet."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-31. Campaign rulings are in data/campaign-dispositions/screenshot-beasts.cjs."
+  },
+  {
+   "id": "games:Sun Wukong|Law of Heaven and Earth",
+   "continuity": "Black Myth: Wukong (2024 game) and the novel it continues, Journey to the West; form: Law of Heaven and Earth (Fatian Xiangdi, the cosmic body he takes against Erlang Shen and the Bull Demon King in Journey to the West (chapters 3, 6 and 61))",
+   "summary": "With the word \"Grow!\" Wukong uses the method of modeling Heaven on Earth and becomes a giant ten thousand zhang tall, his head like Mount Tai, his face blue and fanged, his staff a pillar that reaches from the underworld to the highest heaven. He fought Erlang Shen in this body for more than 300 rounds without a winner.",
+   "offense": {
+    "domains": [
+     "physical",
+     "magic",
+     "elemental"
+    ],
+    "techniques": [
+     "Pillar of Heaven: the staff as a column from the underworld to the thirty-third heaven",
+     "Mountain-crushing stomp"
+    ],
+    "range": "melee / staff extends to long range"
+   },
+   "defense": {
+    "mechanisms": [
+     "Diamond Body at mountain size"
+    ]
+   },
+   "weaknesses": [
+    "Too huge to hide or dodge"
+   ],
+   "depictions": [
+    {
+     "title": "Black Myth: Wukong (Game Science, 2024)",
+     "kind": "source"
+    },
+    {
+     "title": "Journey to the West (16th-century novel the game continues)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Cloud Somersault: 108,000 li in one leap"
+   ],
+   "limitations": [
+    "Spells need a sign or spoken word"
+   ],
+   "sources": [
+    {
+     "url": "https://journeytothewestresearch.com/tag/vishnu/",
+     "supports": "Journey to the West Research: the Monkey King's cosmic body, Fatian Xiangdi, in chapters 3, 6 and 61, with its height, look and opponents."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Sun_Wukong",
+     "supports": "Wikipedia: the Method of Modelling Heaven and Earth: 10,000 zhang tall, blue face, fangs and red hair."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Fought Erlang Shen giant against giant for more than 300 rounds without either winning.",
+     "citation": "Journey to the West, chapter 6 (Journey to the West Research)",
+     "depiction": "Journey to the West (16th-century novel the game continues)",
+     "source": 0
+    },
+    {
+     "claim": "Met the Bull Demon King, a white bull over ten thousand zhang long, as a giant with a head like Mount Tai.",
+     "citation": "Journey to the West, chapter 61 (Journey to the West Research)",
+     "depiction": "Journey to the West (16th-century novel the game continues)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies on his own summoned cloud with the Cloud Somersault; he surfs the clouds in the Black Myth: Wukong prologue and his Broken Shell flies the final arena on it.",
+     "source": 0
+    },
+    {
+     "tag": "magic",
+     "claim": "A trained spellcaster: Immobilize, hair clones, Ring of Fire and the 72 Transformations, learned from the Patriarch Subodhi (Black Myth: Wukong; Journey to the West).",
+     "source": 0
+    },
+    {
+     "tag": "aquatic",
+     "claim": "His Water Avoidance Spell lets him travel under the sea to the Dragon King's palace, although he cannot fight at his best down there (Journey to the West).",
+     "source": 0
+    },
+    {
+     "tag": "fire",
+     "claim": "Casts Ring of Fire in Black Myth: Wukong; his Broken Shell surrounds itself with flames to strengthen its blows in the last fight.",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "His Immortal Breath heals wounds in the novel, and Ring of Fire restores health inside its circle in Black Myth: Wukong.",
+     "source": 0
+    },
+    {
+     "tag": "giants",
+     "claim": "Grows to ten thousand zhang, with a head like Mount Tai and a staff that reaches the thirty-third heaven (Journey to the West, chapters 3, 6 and 61).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The game never shows how the living Wukong would have fared without the circlet."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2026-12-31. Campaign rulings are in data/campaign-dispositions/screenshot-beasts.cjs.",
+   "formDifferences": "A mountain-high giant with a blue, fanged face and red hair, whose staff becomes the pillar of Heaven. He gains giant size and strength and gives up his small body's quickness and any hope of hiding."
+  }
+ ]
+}

@@ -446,7 +446,7 @@ for (const n of ['Leia Organa','Padmé Amidala','Rey','Ahsoka Tano','Aayla Secur
 for (const n of ['Darth Maul','Charmeleon','Krabby','Kingler','Magmar','Voltorb','Electrode','Paras','Parasect','Vileplume','Jynx','Flareon']) CAMPAIGN_RED.add(n);
 for (const n of ['Grogu','Omega','Ezra Bridger']) CAMPAIGN_KIDS.add(n);
 for (const n of ['Han Solo','Lando Calrissian','Wedge Antilles','Nien Nunb','Admiral Ackbar','Mon Mothma','Bail Organa','Padmé Amidala','Jyn Erso','Cassian Andor','Saw Gerrera','Baze Malbus','Hera Syndulla','Sabine Wren','Poe Dameron','Finn','Rose Tico','Admiral Holdo','Grand Moff Tarkin','Grand Admiral Thrawn','Director Krennic','Moff Gideon','Stormtrooper','Death Trooper','Captain Phasma','General Hux','Boba Fett','Jango Fett','The Mandalorian','Bo-Katan Kryze','Cad Bane','Fennec Shand','Aurra Sing','Greedo','Cara Dune','Cobb Vanth','Greef Karga','Kuiil','Migs Mayfeld','Captain Rex','Commander Cody',"Qi'ra",'Tobias Beckett','Enfys Nest']) CAMPAIGN_MORTAL.add(n);
-function campaignDefault(){return {status:'setup',defeat:null,step:0,sport:'basketball',teamName:'The Challengers',roster:{},selected:null,query:'',infoId:null,history:[],result:null,stageOrder:null,seed:Date.now().toString(36)+':'+Math.random().toString(36).slice(2),opponents:{},attempts:{},singleUse:false,rotatingBoard:false,godCap:true,board:null,snake:null,stageUsage:null,surge:null,variantTarget:null,validation:'',validationOpen:false,disputeSlot:null,disputeClaim:'',disputeSource:'',disputeBusy:false,disputeResult:null,disputeError:''};}
+function campaignDefault(){return {status:'setup',defeat:null,step:0,sport:'basketball',teamName:'The Challengers',roster:{},selected:null,query:'',infoId:null,history:[],result:null,stageOrder:null,seed:Date.now().toString(36)+':'+Math.random().toString(36).slice(2),opponents:{},attempts:{},singleUse:false,rotatingBoard:false,godCap:true,armies:true,board:null,snake:null,stageUsage:null,surge:null,variantTarget:null,validation:'',validationOpen:false,disputeSlot:null,disputeClaim:'',disputeSource:'',disputeBusy:false,disputeResult:null,disputeError:''};}
 // The Campaign's own log for the highlight screens (data/campaign-highlights.js). It only watches.
 function campaignStats(){return typeof DA_CAMPAIGN_STATS==='undefined'?null:DA_CAMPAIGN_STATS;}
 function campaignClock(){
@@ -468,6 +468,7 @@ function loadCampaign(){
   v.singleUse=v.singleUse===true;
   v.rotatingBoard=v.rotatingBoard===true;
   v.godCap=v.godCap!==false;
+  v.armies=v.armies!==false;
   v.tiers=campaignTierSetting(v.tiers);
   if(!v.rotatingBoard||v.board?.step!==v.step||!Array.isArray(v.board?.ids))v.board=null;
   campaignStats()?.ensure(v);
@@ -482,7 +483,7 @@ function loadCampaign(){
 }
 function saveCampaign(){
   const v=S.campaign;
-  lsSet('da.campaign.v1',{status:v.status,defeat:v.defeat||null,step:v.step,sport:v.sport,teamName:v.teamName,roster:Object.fromEntries(Object.entries(v.roster||{}).map(([p,c])=>[p,c.id])),history:v.history,result:v.result,stageOrder:v.stageOrder,seed:v.seed,opponents:v.opponents||{},attempts:v.attempts||{},singleUse:!!v.singleUse,rotatingBoard:!!v.rotatingBoard,godCap:v.godCap!==false,tiers:v.tiers||null,board:v.board||null,snake:v.snake||null,stageUsage:v.stageUsage||null,surge:v.surge||null,itemRolls:v.itemRolls||{},stats:v.stats||null,colorWheel:v.colorWheel||null,...(v.itemCarry!==undefined?{itemCarry:v.itemCarry}:{})});
+  lsSet('da.campaign.v1',{status:v.status,defeat:v.defeat||null,step:v.step,sport:v.sport,teamName:v.teamName,roster:Object.fromEntries(Object.entries(v.roster||{}).map(([p,c])=>[p,c.id])),history:v.history,result:v.result,stageOrder:v.stageOrder,seed:v.seed,opponents:v.opponents||{},attempts:v.attempts||{},singleUse:!!v.singleUse,rotatingBoard:!!v.rotatingBoard,godCap:v.godCap!==false,armies:v.armies!==false,tiers:v.tiers||null,board:v.board||null,snake:v.snake||null,stageUsage:v.stageUsage||null,surge:v.surge||null,itemRolls:v.itemRolls||{},stats:v.stats||null,colorWheel:v.colorWheel||null,...(v.itemCarry!==undefined?{itemCarry:v.itemCarry}:{})});
 }
 function campaignStage(){return campaignStages()[Math.min(9,S.campaign.step)];}
 function campaignSlots(sport,rule){
@@ -577,7 +578,7 @@ function campaignTraitEvidence(c,trait){
   if(!c?.n||!c?.pool)return null;
   const ranger=campaignRanger(c);
   if(ranger){
-    if(Object.hasOwn(ranger.eligibility,trait))return {allowed:ranger.eligibility[trait],source:'ranger-incarnation',reason:ranger.wearer+' in Mighty Morphin Power Rangers.'};
+    if(Object.hasOwn(ranger.eligibility,trait))return {allowed:ranger.eligibility[trait],source:'ranger-incarnation',reason:ranger.wearer+' in '+(ranger.work||'Mighty Morphin Power Rangers')+'.'};
   }
   if(trait==='mortal'&&c.pool==='nba')
     return {allowed:true,source:'nba-pool',reason:'Basketball participants have ordinary human bodies.'};
@@ -1147,6 +1148,12 @@ function campaignSetGodCap(v,on){
   v.roster={};v.snake=null;v.board=null;v.stageUsage=null;v.surge=null;v.variantTarget=null;v.selected=null;v.validation='';v.validationOpen=false;v.stageOrder=null;v.opponents={};
   return true;
 }
+// Battle Royale armies for both sides. On by default; locked with the other campaign rules. No pick depends on it.
+function campaignSetArmies(v,on){
+  if(!campaignSettingsOpen(v)||(v.armies!==false)===!!on)return false;
+  v.armies=!!on;
+  return true;
+}
 function campaignSetSingleUse(v,on){
   if(!campaignSettingsOpen(v))return false;
   v.singleUse=!!on;
@@ -1174,6 +1181,7 @@ function renderCampaignSetup(){
       <div class="camp-rule"><div class="camp-rule-head"><b>Single Use</b>${sw('camp-single-use',v.singleUse,['Off','On'])}</div><p class="note">On: once either side uses a character in a finished challenge, nobody can draft them again. Variants count as the same character.</p></div>
       <div class="camp-rule"><div class="camp-rule-head"><b>Draft Board</b>${sw('camp-board',v.rotatingBoard,['Classic','Rotating Board'])}</div><p class="note">Rotating Board: both teams draft from the same randomized board each challenge.${open&&picks?' Switching boards restarts your challenge 1 draft.':''}</p></div>
       ${typeof tierFilterPanel==='function'?tierFilterPanel('mashup','camp',v.sport):''}
+      ${typeof armySwitch==='function'?armySwitch('camp',v.sport):''}
       ${lockNote}
     </div>
     <details class="panel da-aux camp-how"><summary>How Campaign works</summary>
@@ -1322,7 +1330,7 @@ function campaignPlay(armyId,field,cpuArmyId,itemDecision){
     if(!second)return toast('No legal second opponent is available for this challenge.');
     encounters.push({name:'The Nexus Champion',opponent:second});
   }
-  if(v.sport==='brawl'&&!armyId){
+  if(v.sport==='brawl'&&!armyId&&v.armies!==false){
     const attempt=(Number(v.attempts?.[v.step])||0)+1;
     const rng=rngFrom(campaignCombatSeed(v,0,attempt));
     const field=campaignArmyField(st,rng);
@@ -1379,8 +1387,10 @@ function campaignPlay(armyId,field,cpuArmyId,itemDecision){
     score.rating+=tactics.yourPoints;
     oppScore.rating+=tactics.rivalPoints;
     if(v.sport==='brawl'){
-      score.armyId=armyId;score.armyField=index===0?field:campaignArmyField(st,rngFrom(gameSeed+':field'));
-      oppScore.armyId=index===0&&cpuArmyId?cpuArmyId:armyCpu(oppScore,score.armyField,[armyId]);
+      if(armyId){
+        score.armyId=armyId;score.armyField=index===0?field:campaignArmyField(st,rngFrom(gameSeed+':field'));
+        oppScore.armyId=index===0&&cpuArmyId?cpuArmyId:armyCpu(oppScore,score.armyField,[armyId]);
+      }
       if(itemRoll){
         // The player's item and decision carry through both fights of a two-fight finale; each rival rolls its own.
         score.item={id:itemRoll.mine,hero:itemRoll.decision.slot?rivalRoster[itemRoll.decision.slot]?.id||null:itemRoll.decision.hero};
@@ -1645,11 +1655,11 @@ function renderCampaign(){
   return S.campaign.defeat||status==='defeated'?renderCampaignDefeat():status==='draft'?renderCampaignDraft():status==='results'?renderCampaignResults():status==='complete'?renderCampaignComplete():renderCampaignSetup();
 }
 function campaignReset(){
-  const {sport,teamName,singleUse,rotatingBoard}=S.campaign,old=S.campaign;
+  const {sport,teamName,singleUse,rotatingBoard}=S.campaign,armies=S.campaign.armies!==false,old=S.campaign;
   // No rerolls: an item revealed for the first challenge before any fight was played comes along to the new run.
   const shown=old.step===0&&!old.attempts?.[0]?old.itemRolls?.['0:1']:null;
   const itemCarry=shown?shown.mine:old.step===0&&!old.attempts?.[0]?old.itemCarry:undefined;
-  S.campaign={...campaignDefault(),sport,teamName,singleUse,rotatingBoard};
+  S.campaign={...campaignDefault(),sport,teamName,singleUse,rotatingBoard,armies};
   if(itemCarry!==undefined)S.campaign.itemCarry=itemCarry;
   S.campaign.stageOrder=campaignNewOrder(sport);saveCampaign();
 }

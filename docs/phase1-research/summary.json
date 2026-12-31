@@ -21,25 +21,25 @@
   ],
   "policy": "No-knowledge means needs-review; a no decision requires concrete negative evidence or NBA class review.",
   "summary": {
-    "base": 1456,
-    "forms": 327,
-    "cells": 28528,
-    "yes": 4844,
-    "no": 23618,
+    "base": 1508,
+    "forms": 336,
+    "cells": 29504,
+    "yes": 4951,
+    "no": 24487,
     "needsReview": 66,
-    "existingSourceYes": 2280,
+    "existingSourceYes": 2328,
     "existingCarryoverYes": 255,
-    "existingTraitYes": 936,
-    "individualFormYes": 1169,
-    "individualFormNo": 3060,
+    "existingTraitYes": 974,
+    "individualFormYes": 1190,
+    "individualFormNo": 3095,
     "explicitDisputeNo": 29,
     "formIdentityYes": 33,
     "formIdentityNo": 174,
     "classReviewNBA": 2010,
-    "positiveEvidenceDerivedNo": 414,
+    "positiveEvidenceDerivedNo": 421,
     "formHolds": 0,
-    "ledgerYes": 4835,
-    "ledgerNo": 23613,
+    "ledgerYes": 4942,
+    "ledgerNo": 24482,
     "ledgerUnresolved": 0,
     "individualTraitYes": 6,
     "individualTraitNo": 936,
@@ -73,10 +73,10 @@
         "needsReview": 0
       },
       "games": {
-        "characters": 137,
-        "forms": 71,
-        "yes": 739,
-        "no": 2589,
+        "characters": 138,
+        "forms": 72,
+        "yes": 751,
+        "no": 2609,
         "needsReview": 0
       },
       "pokemon": {
@@ -101,10 +101,10 @@
         "needsReview": 0
       },
       "lotr": {
-        "characters": 115,
+        "characters": 127,
         "forms": 8,
-        "yes": 206,
-        "no": 1762,
+        "yes": 222,
+        "no": 1938,
         "needsReview": 0
       },
       "harrypotter": {
@@ -115,10 +115,10 @@
         "needsReview": 0
       },
       "anime": {
-        "characters": 24,
+        "characters": 25,
         "forms": 27,
-        "yes": 110,
-        "no": 706,
+        "yes": 114,
+        "no": 718,
         "needsReview": 0
       },
       "invincible": {
@@ -128,11 +128,18 @@
         "no": 441,
         "needsReview": 0
       },
+      "theboys": {
+        "characters": 36,
+        "forms": 6,
+        "yes": 63,
+        "no": 609,
+        "needsReview": 0
+      },
       "actionmovies": {
-        "characters": 108,
-        "forms": 3,
-        "yes": 182,
-        "no": 1594,
+        "characters": 110,
+        "forms": 5,
+        "yes": 194,
+        "no": 1646,
         "needsReview": 0
       }
     }

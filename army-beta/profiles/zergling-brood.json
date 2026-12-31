@@ -5,7 +5,7 @@
   "continuity": "StarCraft II: Legacy of the Void",
   "status": "provisional-independent-review-required",
   "deployment": {
-    "units": 240,
+    "units": 175,
     "unitType": "unupgraded zerglings",
     "note": "Representative beta scenario size chosen for playtesting. Excludes vehicles, named heroes and external support."
   },
