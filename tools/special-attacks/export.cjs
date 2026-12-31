@@ -34,7 +34,7 @@ const REAL = {
   'Blue light energy blasts': 'https://en.wikipedia.org/wiki/Saint_Walker',
 };
 
-const POOLS = { mcu: 'Marvel', dc: 'DC', toons: 'Cartoons', muppets: 'Muppets', nba: 'NBA', games: 'Video Games', pokemon: 'Pokémon', starwars: 'Star Wars', lotr: 'Middle-earth', harrypotter: 'Harry Potter', actionmovies: 'Action Movies', anime: 'Anime', invincible: 'Invincible', rangers: 'Power Rangers' };
+const POOLS = { mcu: 'Marvel', dc: 'DC', toons: 'Cartoons', muppets: 'Muppets', nba: 'NBA', games: 'Video Games', pokemon: 'Pokémon', starwars: 'Star Wars', lotr: 'Middle-earth', harrypotter: 'Harry Potter', actionmovies: 'Action Movies', anime: 'Anime', invincible: 'Invincible', theboys: 'The Boys', rangers: 'Power Rangers' };
 const rows = [['Game ID', 'Character', 'Variant', 'Pool', 'Status', 'Special attack', 'Animation', 'Second attack', 'Second animation', 'Ordinary attack', 'Name check', 'Engine name (if replaced)', 'Name source']];
 const count = { Done: 0, 'To do': 0, 'Needs research': 0 };
 for (const [who, c] of everyone) {

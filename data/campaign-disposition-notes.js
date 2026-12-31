@@ -89639,6 +89639,2526 @@ const notes={
    "Zeb is a Lasat whose species strength outmatches human troopers, and in Rebels 'Legends of the Lasat' he guides the Ghost by the Ashla, so he is not a No Powers pick."
   ]
  },
+ "theboys:A-Train": {
+  "flight": [
+   "no",
+   "A-Train gets around by running faster than sound and cannot take to the air under his own power."
+  ],
+  "magic": [
+   "no",
+   "A-Train relies on Compound V given to him as a child; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "A-Train reads no minds and moves nothing by thought; he fights with running blows at more than a thousand miles an hour."
+  ],
+  "aquatic": [
+   "no",
+   "A-Train has no water-breathing or swimming power; water is only terrain for his running blows at more than a thousand miles an hour."
+  ],
+  "fire": [
+   "no",
+   "A-Train never projects or commands flame; his attacks are running blows at more than a thousand miles an hour."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how A-Train fights, which is with running blows at more than a thousand miles an hour."
+  ],
+  "electric": [
+   "no",
+   "A-Train does not generate or channel electricity; his way of fighting is running blows at more than a thousand miles an hour."
+  ],
+  "tech": [
+   "no",
+   "A-Train relies on Compound V given to him as a child, not on a powered suit, signature gadget or machine he built."
+  ],
+  "stealth": [
+   "no",
+   "A-Train works in the open with running blows at more than a thousand miles an hour; hiding and invisibility are not how he wins."
+  ],
+  "teleport": [
+   "no",
+   "A-Train travels by running faster than sound and never vanishes from one place to appear in another."
+  ],
+  "giants": [
+   "no",
+   "A-Train is a lean man of ordinary height, well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "A-Train is a man, written as he and him in every episode in which the character appears."
+  ],
+  "red": [
+   "no",
+   "A-Train is pictured in blue and white; red is not the signature color of the design."
+  ],
+  "kids": [
+   "no",
+   "A-Train is an adult (the fastest member of the Seven) in every season of the story in which the character appears."
+  ],
+  "mortal": [
+   "no",
+   "A-Train is a supe with powers (running blows at more than a thousand miles an hour), so he is no ordinary mortal."
+  ]
+ },
+ "theboys:Andre Anderson": {
+  "flight": [
+   "no",
+   "Andre Anderson gets around by running and cannot take to the air under his own power."
+  ],
+  "magic": [
+   "no",
+   "Andre Anderson relies on Compound V and his father's powers; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Andre Anderson reads no minds and moves nothing by thought; he fights with metal moved by magnetism."
+  ],
+  "aquatic": [
+   "no",
+   "Andre Anderson has no water-breathing or swimming power; water is only terrain for his metal moved by magnetism."
+  ],
+  "fire": [
+   "no",
+   "Andre Anderson never projects or commands flame; his attacks are metal moved by magnetism."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Andre Anderson fights, which is with metal moved by magnetism."
+  ],
+  "electric": [
+   "no",
+   "Andre moves metal by magnetism and never throws electricity; borrowed taser shocks are not his own power (judgement call)."
+  ],
+  "tech": [
+   "no",
+   "Andre Anderson relies on Compound V and his father's powers, not on a powered suit, signature gadget or machine he built."
+  ],
+  "stealth": [
+   "no",
+   "Andre Anderson works in the open with metal moved by magnetism; hiding and invisibility are not how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Andre Anderson travels by running and never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Andre Anderson neither regrows wounds in a fight nor heals others; injuries stay with him like any supe."
+  ],
+  "giants": [
+   "no",
+   "Andre Anderson is a tall young man of ordinary human size, well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Andre Anderson is a man, written as he and him in every episode in which the character appears."
+  ],
+  "red": [
+   "no",
+   "Andre Anderson is pictured in student clothes and streetwear; red is not the signature color of the design."
+  ],
+  "kids": [
+   "no",
+   "Andre is a senior university student and a grown man in every one of his episodes of Gen V."
+  ],
+  "mortal": [
+   "no",
+   "Andre Anderson is a supe with powers (metal moved by magnetism), so he is no ordinary mortal."
+  ]
+ },
+ "theboys:Billy Butcher": {
+  "flight": [
+   "no",
+   "Billy Butcher gets around by car and on foot and cannot take to the air under his own power."
+  ],
+  "magic": [
+   "no",
+   "Billy Butcher relies on SAS training and pure hatred; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Billy Butcher reads no minds and moves nothing by thought; he fights with a crowbar, a rifle and special-forces fighting."
+  ],
+  "aquatic": [
+   "no",
+   "Billy Butcher has no water-breathing or swimming power; water is only terrain for his a crowbar, a rifle and special-forces fighting."
+  ],
+  "fire": [
+   "no",
+   "Billy Butcher never projects or commands flame; his attacks are a crowbar, a rifle and special-forces fighting."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Billy Butcher fights, which is with a crowbar, a rifle and special-forces fighting."
+  ],
+  "electric": [
+   "no",
+   "Billy Butcher does not generate or channel electricity; his way of fighting is a crowbar, a rifle and special-forces fighting."
+  ],
+  "tech": [
+   "no",
+   "Billy Butcher relies on SAS training and pure hatred, not on a powered suit, signature gadget or machine he built."
+  ],
+  "stealth": [
+   "no",
+   "Billy Butcher works in the open with a crowbar, a rifle and special-forces fighting; hiding and invisibility are not how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Billy Butcher travels by car and on foot and never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Billy Butcher neither regrows wounds in a fight nor heals others; injuries stay with him like any human without powers."
+  ],
+  "giants": [
+   "no",
+   "Billy Butcher is a tall, broad man of ordinary build, well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Billy Butcher is a man, written as he and him in every episode in which the character appears."
+  ],
+  "red": [
+   "no",
+   "Billy Butcher is pictured in a long black coat; red is not the signature color of the design."
+  ],
+  "kids": [
+   "no",
+   "Billy Butcher is an adult (leader of the Boys) in every season of the story in which the character appears."
+  ]
+ },
+ "theboys:Billy Butcher|Compound V Butcher": {
+  "flight": [
+   "no",
+   "Billy Butcher gets around by car and on foot and cannot take to the air under his own power."
+  ],
+  "magic": [
+   "no",
+   "Billy Butcher relies on SAS training and pure hatred; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Billy Butcher reads no minds and moves nothing by thought; he fights with a crowbar, a rifle and special-forces fighting."
+  ],
+  "aquatic": [
+   "no",
+   "Billy Butcher has no water-breathing or swimming power; water is only terrain for his a crowbar, a rifle and special-forces fighting."
+  ],
+  "fire": [
+   "no",
+   "Billy Butcher never projects or commands flame; his attacks are a crowbar, a rifle and special-forces fighting."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Billy Butcher fights, which is with a crowbar, a rifle and special-forces fighting."
+  ],
+  "electric": [
+   "no",
+   "Billy Butcher does not generate or channel electricity; his way of fighting is a crowbar, a rifle and special-forces fighting."
+  ],
+  "tech": [
+   "no",
+   "Billy Butcher relies on SAS training and pure hatred, not on a powered suit, signature gadget or machine he built."
+  ],
+  "stealth": [
+   "no",
+   "Billy Butcher works in the open with a crowbar, a rifle and special-forces fighting; hiding and invisibility are not how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Billy Butcher travels by car and on foot and never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Billy Butcher neither regrows wounds in a fight nor heals others; injuries stay with him like any human without powers."
+  ],
+  "giants": [
+   "no",
+   "Billy Butcher is a tall, broad man of ordinary build, well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Billy Butcher is a man, written as he and him in every episode in which the character appears."
+  ],
+  "red": [
+   "no",
+   "Billy Butcher is pictured in a long black coat; red is not the signature color of the design."
+  ],
+  "kids": [
+   "no",
+   "Billy Butcher is an adult (leader of the Boys) in every season of the story in which the character appears."
+  ],
+  "mortal": [
+   "no",
+   "Permanent Compound V has given him tentacles and super strength, so this version is no ordinary mortal."
+  ]
+ },
+ "theboys:Billy Butcher|Temp V Butcher": {
+  "flight": [
+   "no",
+   "Billy Butcher gets around by car and on foot and cannot take to the air under his own power."
+  ],
+  "magic": [
+   "no",
+   "Billy Butcher relies on SAS training and pure hatred; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Billy Butcher reads no minds and moves nothing by thought; he fights with a crowbar, a rifle and special-forces fighting."
+  ],
+  "aquatic": [
+   "no",
+   "Billy Butcher has no water-breathing or swimming power; water is only terrain for his a crowbar, a rifle and special-forces fighting."
+  ],
+  "fire": [
+   "no",
+   "Temp V gives him heat vision, a beam from the eyes; he neither makes nor commands flame (same ruling as Superman)."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Billy Butcher fights, which is with a crowbar, a rifle and special-forces fighting."
+  ],
+  "electric": [
+   "no",
+   "Billy Butcher does not generate or channel electricity; his way of fighting is a crowbar, a rifle and special-forces fighting."
+  ],
+  "tech": [
+   "no",
+   "Billy Butcher relies on SAS training and pure hatred, not on a powered suit, signature gadget or machine he built."
+  ],
+  "stealth": [
+   "no",
+   "Billy Butcher works in the open with a crowbar, a rifle and special-forces fighting; hiding and invisibility are not how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Billy Butcher travels by car and on foot and never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Billy Butcher neither regrows wounds in a fight nor heals others; injuries stay with him like any human without powers."
+  ],
+  "giants": [
+   "no",
+   "Billy Butcher is a tall, broad man of ordinary build, well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Billy Butcher is a man, written as he and him in every episode in which the character appears."
+  ],
+  "red": [
+   "no",
+   "Billy Butcher is pictured in a long black coat; red is not the signature color of the design."
+  ],
+  "kids": [
+   "no",
+   "Billy Butcher is an adult (leader of the Boys) in every season of the story in which the character appears."
+  ],
+  "mortal": [
+   "no",
+   "On Temp V Butcher has heat vision, super strength and tough skin, so this version is no ordinary mortal."
+  ]
+ },
+ "theboys:Black Noir": {
+  "flight": [
+   "no",
+   "Black Noir gets around by moving in silence on foot and cannot take to the air under his own power."
+  ],
+  "magic": [
+   "no",
+   "Black Noir relies on Compound V and decades of combat; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Black Noir reads no minds and moves nothing by thought; he fights with knives, silence and trained hand-to-hand fighting."
+  ],
+  "aquatic": [
+   "no",
+   "Black Noir has no water-breathing or swimming power; water is only terrain for his knives, silence and trained hand-to-hand fighting."
+  ],
+  "fire": [
+   "no",
+   "Black Noir never projects or commands flame; his attacks are knives, silence and trained hand-to-hand fighting."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Black Noir fights, which is with knives, silence and trained hand-to-hand fighting."
+  ],
+  "electric": [
+   "no",
+   "Black Noir does not generate or channel electricity; his way of fighting is knives, silence and trained hand-to-hand fighting."
+  ],
+  "tech": [
+   "no",
+   "Black Noir relies on Compound V and decades of combat, not on a powered suit, signature gadget or machine he built."
+  ],
+  "teleport": [
+   "no",
+   "Black Noir travels by moving in silence on foot and never vanishes from one place to appear in another."
+  ],
+  "giants": [
+   "no",
+   "Black Noir is a man of ordinary human size, well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Black Noir is a man, written as he and him in every episode in which the character appears."
+  ],
+  "red": [
+   "no",
+   "Black Noir is pictured in solid black; red is not the signature color of the design."
+  ],
+  "kids": [
+   "no",
+   "Black Noir is an adult (the Seven's silent assassin) in every season of the story in which the character appears."
+  ],
+  "mortal": [
+   "no",
+   "Black Noir is a supe with powers (knives, silence and trained hand-to-hand fighting), so he is no ordinary mortal."
+  ]
+ },
+ "theboys:Black Noir II": {
+  "magic": [
+   "no",
+   "Black Noir II relies on Compound V; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Black Noir II reads no minds and moves nothing by thought; he fights with super strength and flight behind a borrowed mask."
+  ],
+  "aquatic": [
+   "no",
+   "Black Noir II has no water-breathing or swimming power; water is only terrain for his super strength and flight behind a borrowed mask."
+  ],
+  "fire": [
+   "no",
+   "Black Noir II never projects or commands flame; his attacks are super strength and flight behind a borrowed mask."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Black Noir II fights, which is with super strength and flight behind a borrowed mask."
+  ],
+  "electric": [
+   "no",
+   "Black Noir II does not generate or channel electricity; his way of fighting is super strength and flight behind a borrowed mask."
+  ],
+  "tech": [
+   "no",
+   "Black Noir II relies on Compound V, not on a powered suit, signature gadget or machine he built."
+  ],
+  "stealth": [
+   "no",
+   "Black Noir II works in the open with super strength and flight behind a borrowed mask; hiding and invisibility are not how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Black Noir II travels by flight and never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Black Noir II neither regrows wounds in a fight nor heals others; injuries stay with him like any supe."
+  ],
+  "giants": [
+   "no",
+   "Black Noir II is a man of ordinary human size, well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Black Noir II is a man, written as he and him in every episode in which the character appears."
+  ],
+  "red": [
+   "no",
+   "Black Noir II is pictured in solid black; red is not the signature color of the design."
+  ],
+  "kids": [
+   "no",
+   "Black Noir II is an adult (the actor who replaces the first Black Noir) in every season of the story in which the character appears."
+  ],
+  "mortal": [
+   "no",
+   "Black Noir II is a supe with powers (super strength and flight behind a borrowed mask), so he is no ordinary mortal."
+  ]
+ },
+ "theboys:Bombsight": {
+  "magic": [
+   "no",
+   "Bombsight relies on V-One, the first Compound V; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Bombsight reads no minds and moves nothing by thought; he fights with dive-bombing punches from the sky."
+  ],
+  "aquatic": [
+   "no",
+   "Bombsight has no water-breathing or swimming power; water is only terrain for his dive-bombing punches from the sky."
+  ],
+  "fire": [
+   "no",
+   "Bombsight never projects or commands flame; his attacks are dive-bombing punches from the sky."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Bombsight fights, which is with dive-bombing punches from the sky."
+  ],
+  "electric": [
+   "no",
+   "Bombsight does not generate or channel electricity; his way of fighting is dive-bombing punches from the sky."
+  ],
+  "tech": [
+   "no",
+   "Bombsight relies on V-One, the first Compound V, not on a powered suit, signature gadget or machine he built."
+  ],
+  "stealth": [
+   "no",
+   "Bombsight works in the open with dive-bombing punches from the sky; hiding and invisibility are not how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Bombsight travels by flight and never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Bombsight neither regrows wounds in a fight nor heals others; injuries stay with him like any supe."
+  ],
+  "giants": [
+   "no",
+   "Bombsight is a tall man of ordinary human size, well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Bombsight is a man, written as he and him in every episode in which the character appears."
+  ],
+  "red": [
+   "no",
+   "Bombsight is pictured in a blue and silver wartime costume; red is not the signature color of the design."
+  ],
+  "kids": [
+   "no",
+   "Bombsight is an adult (a hero of the 1950s in hiding) in every season of the story in which the character appears."
+  ],
+  "mortal": [
+   "no",
+   "Bombsight is a supe with powers (dive-bombing punches from the sky), so he is no ordinary mortal."
+  ]
+ },
+ "theboys:Cate Dunlap": {
+  "flight": [
+   "no",
+   "Cate Dunlap gets around by on foot and cannot take to the air under her own power."
+  ],
+  "magic": [
+   "no",
+   "Cate Dunlap relies on Compound V; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "aquatic": [
+   "no",
+   "Cate Dunlap has no water-breathing or swimming power; water is only terrain for her commands given by touch."
+  ],
+  "fire": [
+   "no",
+   "Cate Dunlap never projects or commands flame; her attacks are commands given by touch."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Cate Dunlap fights, which is with commands given by touch."
+  ],
+  "electric": [
+   "no",
+   "Cate Dunlap does not generate or channel electricity; her way of fighting is commands given by touch."
+  ],
+  "tech": [
+   "no",
+   "Cate Dunlap relies on Compound V, not on a powered suit, signature gadget or machine she built."
+  ],
+  "stealth": [
+   "no",
+   "Cate Dunlap works in the open with commands given by touch; hiding and invisibility are not how she wins."
+  ],
+  "teleport": [
+   "no",
+   "Cate Dunlap travels by on foot and never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Cate Dunlap neither regrows wounds in a fight nor heals others; injuries stay with her like any supe."
+  ],
+  "giants": [
+   "no",
+   "Cate Dunlap is a young woman of ordinary human size, well under the eight-foot line used for the giants challenge."
+  ],
+  "red": [
+   "no",
+   "Cate Dunlap is pictured in white gloves and elegant student clothes; red is not the signature color of the design."
+  ],
+  "kids": [
+   "no",
+   "Cate is a senior student and an adult throughout both seasons of Gen V."
+  ],
+  "mortal": [
+   "no",
+   "Cate Dunlap is a supe with powers (commands given by touch), so she is no ordinary mortal."
+  ]
+ },
+ "theboys:Cipher": {
+  "flight": [
+   "no",
+   "Cipher gets around by walking in borrowed bodies and cannot take to the air under his own power."
+  ],
+  "magic": [
+   "no",
+   "Cipher relies on Compound V he made himself; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "aquatic": [
+   "no",
+   "Cipher has no water-breathing or swimming power; water is only terrain for his moving other people's bodies like puppets."
+  ],
+  "fire": [
+   "no",
+   "Cipher never projects or commands flame; his attacks are moving other people's bodies like puppets."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Cipher fights, which is with moving other people's bodies like puppets."
+  ],
+  "electric": [
+   "no",
+   "Cipher does not generate or channel electricity; his way of fighting is moving other people's bodies like puppets."
+  ],
+  "tech": [
+   "no",
+   "Cipher relies on Compound V he made himself, not on a powered suit, signature gadget or machine he built."
+  ],
+  "stealth": [
+   "no",
+   "Cipher works in the open with moving other people's bodies like puppets; hiding and invisibility are not how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Cipher travels by walking in borrowed bodies and never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Cipher neither regrows wounds in a fight nor heals others; injuries stay with him like any supe."
+  ],
+  "giants": [
+   "no",
+   "Cipher is a man of ordinary human size, well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Cipher is a man, written as he and him in every episode in which the character appears."
+  ],
+  "red": [
+   "no",
+   "Cipher is pictured in a neat dark suit; red is not the signature color of the design."
+  ],
+  "kids": [
+   "no",
+   "Cipher is an adult (founder and secret dean of Godolkin University) in every season of the story in which the character appears."
+  ],
+  "mortal": [
+   "no",
+   "Cipher is a supe with powers (moving other people's bodies like puppets), so he is no ordinary mortal."
+  ]
+ },
+ "theboys:Crimson Countess": {
+  "flight": [
+   "no",
+   "Crimson Countess gets around by on foot and cannot take to the air under her own power."
+  ],
+  "magic": [
+   "no",
+   "Crimson Countess relies on Compound V; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Crimson Countess reads no minds and moves nothing by thought; she fights with explosive red fireballs thrown from her hands."
+  ],
+  "aquatic": [
+   "no",
+   "Crimson Countess has no water-breathing or swimming power; water is only terrain for her explosive red fireballs thrown from her hands."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Crimson Countess fights, which is with explosive red fireballs thrown from her hands."
+  ],
+  "electric": [
+   "no",
+   "Crimson Countess does not generate or channel electricity; her way of fighting is explosive red fireballs thrown from her hands."
+  ],
+  "tech": [
+   "no",
+   "Crimson Countess relies on Compound V, not on a powered suit, signature gadget or machine she built."
+  ],
+  "stealth": [
+   "no",
+   "Crimson Countess works in the open with explosive red fireballs thrown from her hands; hiding and invisibility are not how she wins."
+  ],
+  "teleport": [
+   "no",
+   "Crimson Countess travels by on foot and never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Crimson Countess neither regrows wounds in a fight nor heals others; injuries stay with her like any supe."
+  ],
+  "giants": [
+   "no",
+   "Crimson Countess is a woman of ordinary human size, well under the eight-foot line used for the giants challenge."
+  ],
+  "kids": [
+   "no",
+   "Crimson Countess is an adult (a Payback veteran turned theme-park singer) in every season of the story in which the character appears."
+  ],
+  "mortal": [
+   "no",
+   "Crimson Countess is a supe with powers (explosive red fireballs thrown from her hands), so she is no ordinary mortal."
+  ]
+ },
+ "theboys:Emma Meyer": {
+  "flight": [
+   "no",
+   "Emma Meyer gets around by running at any size and cannot take to the air under her own power."
+  ],
+  "magic": [
+   "no",
+   "Emma Meyer relies on Compound V given to her as a baby; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Emma Meyer reads no minds and moves nothing by thought; she fights with shrinking to the size of an insect."
+  ],
+  "aquatic": [
+   "no",
+   "Emma Meyer has no water-breathing or swimming power; water is only terrain for her shrinking to the size of an insect."
+  ],
+  "fire": [
+   "no",
+   "Emma Meyer never projects or commands flame; her attacks are shrinking to the size of an insect."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Emma Meyer fights, which is with shrinking to the size of an insect."
+  ],
+  "electric": [
+   "no",
+   "Emma Meyer does not generate or channel electricity; her way of fighting is shrinking to the size of an insect."
+  ],
+  "tech": [
+   "no",
+   "Emma Meyer relies on Compound V given to her as a baby, not on a powered suit, signature gadget or machine she built."
+  ],
+  "teleport": [
+   "no",
+   "Emma Meyer travels by running at any size and never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Emma Meyer neither regrows wounds in a fight nor heals others; injuries stay with her like any supe."
+  ],
+  "giants": [
+   "no",
+   "This Emma is the shrinking Little Cricket; growing as big as a house belongs to her Giant Emma version (judgement call)."
+  ],
+  "red": [
+   "no",
+   "Emma Meyer is pictured in bright, casual student clothes; red is not the signature color of the design."
+  ],
+  "kids": [
+   "no",
+   "Emma is a university student, eighteen or older, throughout both seasons of Gen V."
+  ],
+  "mortal": [
+   "no",
+   "Emma Meyer is a supe with powers (shrinking to the size of an insect), so she is no ordinary mortal."
+  ]
+ },
+ "theboys:Emma Meyer|Giant Emma": {
+  "flight": [
+   "no",
+   "Emma Meyer gets around by running at any size and cannot take to the air under her own power."
+  ],
+  "magic": [
+   "no",
+   "Emma Meyer relies on Compound V given to her as a baby; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Emma Meyer reads no minds and moves nothing by thought; she fights with shrinking to the size of an insect."
+  ],
+  "aquatic": [
+   "no",
+   "Emma Meyer has no water-breathing or swimming power; water is only terrain for her shrinking to the size of an insect."
+  ],
+  "fire": [
+   "no",
+   "Emma Meyer never projects or commands flame; her attacks are shrinking to the size of an insect."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Emma Meyer fights, which is with shrinking to the size of an insect."
+  ],
+  "electric": [
+   "no",
+   "Emma Meyer does not generate or channel electricity; her way of fighting is shrinking to the size of an insect."
+  ],
+  "tech": [
+   "no",
+   "Emma Meyer relies on Compound V given to her as a baby, not on a powered suit, signature gadget or machine she built."
+  ],
+  "stealth": [
+   "no",
+   "As tall as a two-story house, this version of Emma cannot hide from anybody."
+  ],
+  "teleport": [
+   "no",
+   "Emma Meyer travels by running at any size and never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Emma Meyer neither regrows wounds in a fight nor heals others; injuries stay with her like any supe."
+  ],
+  "red": [
+   "no",
+   "Emma Meyer is pictured in bright, casual student clothes; red is not the signature color of the design."
+  ],
+  "kids": [
+   "no",
+   "Emma is a university student, eighteen or older, throughout both seasons of Gen V."
+  ],
+  "mortal": [
+   "no",
+   "Emma Meyer is a supe with powers (shrinking to the size of an insect), so she is no ordinary mortal."
+  ]
+ },
+ "theboys:Firecracker": {
+  "flight": [
+   "no",
+   "Firecracker gets around by on foot and cannot take to the air under her own power."
+  ],
+  "magic": [
+   "no",
+   "Firecracker relies on Compound V; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Firecracker reads no minds and moves nothing by thought; she fights with sparks snapped from her fingers and a pistol."
+  ],
+  "aquatic": [
+   "no",
+   "Firecracker has no water-breathing or swimming power; water is only terrain for her sparks snapped from her fingers and a pistol."
+  ],
+  "fire": [
+   "no",
+   "Firecracker snaps sparks from her fingers but never throws or commands flame (judgement call)."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Firecracker fights, which is with sparks snapped from her fingers and a pistol."
+  ],
+  "electric": [
+   "no",
+   "Firecracker does not generate or channel electricity; her way of fighting is sparks snapped from her fingers and a pistol."
+  ],
+  "tech": [
+   "no",
+   "Firecracker relies on Compound V, not on a powered suit, signature gadget or machine she built."
+  ],
+  "stealth": [
+   "no",
+   "Firecracker works in the open with sparks snapped from her fingers and a pistol; hiding and invisibility are not how she wins."
+  ],
+  "teleport": [
+   "no",
+   "Firecracker travels by on foot and never vanishes from one place to appear in another."
+  ],
+  "giants": [
+   "no",
+   "Firecracker is a woman of ordinary human size, well under the eight-foot line used for the giants challenge."
+  ],
+  "kids": [
+   "no",
+   "Firecracker is an adult (a conspiracy broadcaster who joins the Seven) in every season of the story in which the character appears."
+  ],
+  "mortal": [
+   "no",
+   "Firecracker is a supe with powers (sparks snapped from her fingers and a pistol), so she is no ordinary mortal."
+  ]
+ },
+ "theboys:Frenchie": {
+  "flight": [
+   "no",
+   "Frenchie gets around by car and on foot and cannot take to the air under his own power."
+  ],
+  "magic": [
+   "no",
+   "Frenchie relies on a gift for chemistry and weapons; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Frenchie reads no minds and moves nothing by thought; he fights with homemade explosives, chemistry and firearms."
+  ],
+  "aquatic": [
+   "no",
+   "Frenchie has no water-breathing or swimming power; water is only terrain for his homemade explosives, chemistry and firearms."
+  ],
+  "fire": [
+   "no",
+   "Frenchie never projects or commands flame; his attacks are homemade explosives, chemistry and firearms."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Frenchie fights, which is with homemade explosives, chemistry and firearms."
+  ],
+  "electric": [
+   "no",
+   "Frenchie does not generate or channel electricity; his way of fighting is homemade explosives, chemistry and firearms."
+  ],
+  "stealth": [
+   "no",
+   "Frenchie works in the open with homemade explosives, chemistry and firearms; hiding and invisibility are not how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Frenchie travels by car and on foot and never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Frenchie neither regrows wounds in a fight nor heals others; injuries stay with him like any human without powers."
+  ],
+  "giants": [
+   "no",
+   "Frenchie is an ordinary-sized man, well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Frenchie is a man, written as he and him in every episode in which the character appears."
+  ],
+  "red": [
+   "no",
+   "Frenchie is pictured in black shirts and tattoos; red is not the signature color of the design."
+  ],
+  "kids": [
+   "no",
+   "Frenchie is an adult (weapons expert and chemist of the Boys) in every season of the story in which the character appears."
+  ]
+ },
+ "theboys:Golden Boy": {
+  "magic": [
+   "no",
+   "Golden Boy relies on Compound V and secret transfusions from his brother; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Golden Boy reads no minds and moves nothing by thought; he fights with a body wrapped in white-hot flame."
+  ],
+  "aquatic": [
+   "no",
+   "Golden Boy has no water-breathing or swimming power; water is only terrain for his a body wrapped in white-hot flame."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Golden Boy fights, which is with a body wrapped in white-hot flame."
+  ],
+  "electric": [
+   "no",
+   "Golden Boy does not generate or channel electricity; his way of fighting is a body wrapped in white-hot flame."
+  ],
+  "tech": [
+   "no",
+   "Golden Boy relies on Compound V and secret transfusions from his brother, not on a powered suit, signature gadget or machine he built."
+  ],
+  "stealth": [
+   "no",
+   "Golden Boy works in the open with a body wrapped in white-hot flame; hiding and invisibility are not how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Golden Boy travels by flight on jets of flame and never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Golden Boy neither regrows wounds in a fight nor heals others; injuries stay with him like any supe."
+  ],
+  "giants": [
+   "no",
+   "Golden Boy is a tall young man of ordinary human size, well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Golden Boy is a man, written as he and him in every episode in which the character appears."
+  ],
+  "red": [
+   "no",
+   "Golden Boy is pictured in golden flame; red is not the signature color of the design."
+  ],
+  "kids": [
+   "no",
+   "Luke is a senior university student, a grown man about to graduate to the Seven."
+  ],
+  "mortal": [
+   "no",
+   "Golden Boy is a supe with powers (a body wrapped in white-hot flame), so he is no ordinary mortal."
+  ]
+ },
+ "theboys:Grace Mallory": {
+  "flight": [
+   "no",
+   "Grace Mallory gets around by car and on foot and cannot take to the air under her own power."
+  ],
+  "magic": [
+   "no",
+   "Grace Mallory relies on a career in the CIA; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Grace Mallory reads no minds and moves nothing by thought; she fights with field command and a steady pistol."
+  ],
+  "aquatic": [
+   "no",
+   "Grace Mallory has no water-breathing or swimming power; water is only terrain for her field command and a steady pistol."
+  ],
+  "fire": [
+   "no",
+   "Grace Mallory never projects or commands flame; her attacks are field command and a steady pistol."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Grace Mallory fights, which is with field command and a steady pistol."
+  ],
+  "electric": [
+   "no",
+   "Grace Mallory does not generate or channel electricity; her way of fighting is field command and a steady pistol."
+  ],
+  "tech": [
+   "no",
+   "Grace Mallory relies on a career in the CIA, not on a powered suit, signature gadget or machine she built."
+  ],
+  "stealth": [
+   "no",
+   "Grace Mallory works in the open with field command and a steady pistol; hiding and invisibility are not how she wins."
+  ],
+  "teleport": [
+   "no",
+   "Grace Mallory travels by car and on foot and never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Grace Mallory neither regrows wounds in a fight nor heals others; injuries stay with her like any human without powers."
+  ],
+  "giants": [
+   "no",
+   "Grace Mallory is a woman of ordinary human size, well under the eight-foot line used for the giants challenge."
+  ],
+  "red": [
+   "no",
+   "Grace Mallory is pictured in practical field jackets; red is not the signature color of the design."
+  ],
+  "kids": [
+   "no",
+   "Grace Mallory is an adult (CIA officer and founder of the Boys) in every season of the story in which the character appears."
+  ]
+ },
+ "theboys:Gunpowder": {
+  "flight": [
+   "no",
+   "Gunpowder gets around by on foot and cannot take to the air under his own power."
+  ],
+  "magic": [
+   "no",
+   "Gunpowder relies on Compound V; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Gunpowder reads no minds and moves nothing by thought; he fights with trick shots with a pair of pistols."
+  ],
+  "aquatic": [
+   "no",
+   "Gunpowder has no water-breathing or swimming power; water is only terrain for his trick shots with a pair of pistols."
+  ],
+  "fire": [
+   "no",
+   "Gunpowder never projects or commands flame; his attacks are trick shots with a pair of pistols."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Gunpowder fights, which is with trick shots with a pair of pistols."
+  ],
+  "electric": [
+   "no",
+   "Gunpowder does not generate or channel electricity; his way of fighting is trick shots with a pair of pistols."
+  ],
+  "tech": [
+   "no",
+   "Gunpowder relies on Compound V, not on a powered suit, signature gadget or machine he built."
+  ],
+  "stealth": [
+   "no",
+   "Gunpowder works in the open with trick shots with a pair of pistols; hiding and invisibility are not how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Gunpowder travels by on foot and never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Gunpowder neither regrows wounds in a fight nor heals others; injuries stay with him like any supe."
+  ],
+  "giants": [
+   "no",
+   "Gunpowder is a man of ordinary human size, well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Gunpowder is a man, written as he and him in every episode in which the character appears."
+  ],
+  "red": [
+   "no",
+   "Gunpowder is pictured in a brown and tan western vest; red is not the signature color of the design."
+  ],
+  "kids": [
+   "no",
+   "Gunpowder is an adult (Soldier Boy's former sidekick) in every season of the story in which the character appears."
+  ],
+  "mortal": [
+   "no",
+   "Gunpowder is a supe with powers (trick shots with a pair of pistols), so he is no ordinary mortal."
+  ]
+ },
+ "theboys:Homelander": {
+  "magic": [
+   "no",
+   "Homelander relies on Compound V given to him before birth; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Homelander reads no minds and moves nothing by thought; he fights with heat vision, super strength and supersonic flight."
+  ],
+  "aquatic": [
+   "no",
+   "Homelander has no water-breathing or swimming power; water is only terrain for his heat vision, super strength and supersonic flight."
+  ],
+  "fire": [
+   "no",
+   "Homelander burns things with heat vision, a beam from his eyes; he neither makes nor commands flame (same ruling as Superman)."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Homelander fights, which is with heat vision, super strength and supersonic flight."
+  ],
+  "electric": [
+   "no",
+   "Homelander does not generate or channel electricity; his way of fighting is heat vision, super strength and supersonic flight."
+  ],
+  "tech": [
+   "no",
+   "Homelander relies on Compound V given to him before birth, not on a powered suit, signature gadget or machine he built."
+  ],
+  "stealth": [
+   "no",
+   "Homelander works in the open with heat vision, super strength and supersonic flight; hiding and invisibility are not how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Homelander travels by supersonic flight and never vanishes from one place to appear in another."
+  ],
+  "giants": [
+   "no",
+   "Homelander is about six feet tall, well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Homelander is a man, written as he and him in every episode in which the character appears."
+  ],
+  "kids": [
+   "no",
+   "Homelander is an adult (leader of the Seven and Vought's flagship hero) in every season of the story in which the character appears."
+  ],
+  "mortal": [
+   "no",
+   "Homelander is a supe with powers (heat vision, super strength and supersonic flight), so he is no ordinary mortal."
+  ]
+ },
+ "theboys:Homelander|V-One Homelander": {
+  "magic": [
+   "no",
+   "Homelander relies on Compound V given to him before birth; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Homelander reads no minds and moves nothing by thought; he fights with heat vision, super strength and supersonic flight."
+  ],
+  "aquatic": [
+   "no",
+   "Homelander has no water-breathing or swimming power; water is only terrain for his heat vision, super strength and supersonic flight."
+  ],
+  "fire": [
+   "no",
+   "Homelander burns things with heat vision, a beam from his eyes; he neither makes nor commands flame (same ruling as Superman)."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Homelander fights, which is with heat vision, super strength and supersonic flight."
+  ],
+  "electric": [
+   "no",
+   "Homelander does not generate or channel electricity; his way of fighting is heat vision, super strength and supersonic flight."
+  ],
+  "tech": [
+   "no",
+   "Homelander relies on Compound V given to him before birth, not on a powered suit, signature gadget or machine he built."
+  ],
+  "stealth": [
+   "no",
+   "Homelander works in the open with heat vision, super strength and supersonic flight; hiding and invisibility are not how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Homelander travels by supersonic flight and never vanishes from one place to appear in another."
+  ],
+  "giants": [
+   "no",
+   "Homelander is about six feet tall, well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Homelander is a man, written as he and him in every episode in which the character appears."
+  ],
+  "kids": [
+   "no",
+   "Homelander is an adult (leader of the Seven and Vought's flagship hero) in every season of the story in which the character appears."
+  ],
+  "mortal": [
+   "no",
+   "Homelander is a supe with powers (heat vision, super strength and supersonic flight), so he is no ordinary mortal."
+  ]
+ },
+ "theboys:Hughie Campbell": {
+  "flight": [
+   "no",
+   "Hughie Campbell gets around by car and on foot and cannot take to the air under his own power."
+  ],
+  "magic": [
+   "no",
+   "Hughie Campbell relies on nerve and what he learned selling electronics; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Hughie Campbell reads no minds and moves nothing by thought; he fights with quick thinking and electronics know-how."
+  ],
+  "aquatic": [
+   "no",
+   "Hughie Campbell has no water-breathing or swimming power; water is only terrain for his quick thinking and electronics know-how."
+  ],
+  "fire": [
+   "no",
+   "Hughie Campbell never projects or commands flame; his attacks are quick thinking and electronics know-how."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Hughie Campbell fights, which is with quick thinking and electronics know-how."
+  ],
+  "electric": [
+   "no",
+   "Hughie Campbell does not generate or channel electricity; his way of fighting is quick thinking and electronics know-how."
+  ],
+  "tech": [
+   "no",
+   "Hughie Campbell relies on nerve and what he learned selling electronics, not on a powered suit, signature gadget or machine he built."
+  ],
+  "stealth": [
+   "no",
+   "Hughie Campbell works in the open with quick thinking and electronics know-how; hiding and invisibility are not how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Hughie Campbell travels by car and on foot and never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Hughie Campbell neither regrows wounds in a fight nor heals others; injuries stay with him like any human without powers."
+  ],
+  "giants": [
+   "no",
+   "Hughie Campbell is a tall, thin man of ordinary build, well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Hughie Campbell is a man, written as he and him in every episode in which the character appears."
+  ],
+  "red": [
+   "no",
+   "Hughie Campbell is pictured in jackets and band shirts; red is not the signature color of the design."
+  ],
+  "kids": [
+   "no",
+   "Hughie Campbell is an adult (the heart of the Boys) in every season of the story in which the character appears."
+  ]
+ },
+ "theboys:Hughie Campbell|Temp V Hughie": {
+  "flight": [
+   "no",
+   "Hughie Campbell gets around by car and on foot and cannot take to the air under his own power."
+  ],
+  "magic": [
+   "no",
+   "Hughie Campbell relies on nerve and what he learned selling electronics; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Hughie Campbell reads no minds and moves nothing by thought; he fights with quick thinking and electronics know-how."
+  ],
+  "aquatic": [
+   "no",
+   "Hughie Campbell has no water-breathing or swimming power; water is only terrain for his quick thinking and electronics know-how."
+  ],
+  "fire": [
+   "no",
+   "Hughie Campbell never projects or commands flame; his attacks are quick thinking and electronics know-how."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Hughie Campbell fights, which is with quick thinking and electronics know-how."
+  ],
+  "electric": [
+   "no",
+   "Hughie Campbell does not generate or channel electricity; his way of fighting is quick thinking and electronics know-how."
+  ],
+  "tech": [
+   "no",
+   "Hughie Campbell relies on nerve and what he learned selling electronics, not on a powered suit, signature gadget or machine he built."
+  ],
+  "stealth": [
+   "no",
+   "Hughie Campbell works in the open with quick thinking and electronics know-how; hiding and invisibility are not how he wins."
+  ],
+  "healing": [
+   "no",
+   "Hughie Campbell neither regrows wounds in a fight nor heals others; injuries stay with him like any human without powers."
+  ],
+  "giants": [
+   "no",
+   "Hughie Campbell is a tall, thin man of ordinary build, well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Hughie Campbell is a man, written as he and him in every episode in which the character appears."
+  ],
+  "red": [
+   "no",
+   "Hughie Campbell is pictured in jackets and band shirts; red is not the signature color of the design."
+  ],
+  "kids": [
+   "no",
+   "Hughie Campbell is an adult (the heart of the Boys) in every season of the story in which the character appears."
+  ],
+  "mortal": [
+   "no",
+   "On Temp V he teleports and punches through a man, so this version is no ordinary mortal."
+  ]
+ },
+ "theboys:Jordan Li": {
+  "flight": [
+   "no",
+   "Jordan Li gets around by running and cannot take to the air under their own power."
+  ],
+  "magic": [
+   "no",
+   "Jordan Li relies on Compound V given to them as a baby; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Jordan Li reads no minds and moves nothing by thought; they fight with one body that cannot be hurt and one that throws energy."
+  ],
+  "aquatic": [
+   "no",
+   "Jordan Li has no water-breathing or swimming power; water is only terrain for their one body that cannot be hurt and one that throws energy."
+  ],
+  "fire": [
+   "no",
+   "Jordan Li never projects or commands flame; their attacks are one body that cannot be hurt and one that throws energy."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Jordan Li fights, which is with one body that cannot be hurt and one that throws energy."
+  ],
+  "electric": [
+   "no",
+   "Jordan Li does not generate or channel electricity; their way of fighting is one body that cannot be hurt and one that throws energy."
+  ],
+  "tech": [
+   "no",
+   "Jordan Li relies on Compound V given to them as a baby, not on a powered suit, signature gadget or machine they built."
+  ],
+  "stealth": [
+   "no",
+   "Jordan Li works in the open with one body that cannot be hurt and one that throws energy; hiding and invisibility are not how they win."
+  ],
+  "teleport": [
+   "no",
+   "Jordan Li travels by running and never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Jordan Li neither regrows wounds in a fight nor heals others; injuries stay with them like any supe."
+  ],
+  "giants": [
+   "no",
+   "Jordan Li is a student of ordinary human size, well under the eight-foot line used for the giants challenge."
+  ],
+  "red": [
+   "no",
+   "Jordan Li is pictured in a dark jacket and white shirt; red is not the signature color of the design."
+  ],
+  "kids": [
+   "no",
+   "Jordan Li is an adult (a teaching assistant at Godolkin University) in every season of the story in which the character appears."
+  ],
+  "mortal": [
+   "no",
+   "Jordan Li is a supe with powers (one body that cannot be hurt and one that throws energy), which rules out the ordinary-mortal label."
+  ]
+ },
+ "theboys:Kimiko": {
+  "flight": [
+   "no",
+   "Kimiko gets around by sprinting and leaping and cannot take to the air under her own power."
+  ],
+  "magic": [
+   "no",
+   "Kimiko relies on Compound V injected by a terror cell; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Kimiko reads no minds and moves nothing by thought; she fights with bare-handed super strength and a body that will not stay broken."
+  ],
+  "aquatic": [
+   "no",
+   "Kimiko has no water-breathing or swimming power; water is only terrain for her bare-handed super strength and a body that will not stay broken."
+  ],
+  "fire": [
+   "no",
+   "Kimiko never projects or commands flame; her attacks are bare-handed super strength and a body that will not stay broken."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Kimiko fights, which is with bare-handed super strength and a body that will not stay broken."
+  ],
+  "electric": [
+   "no",
+   "Kimiko does not generate or channel electricity; her way of fighting is bare-handed super strength and a body that will not stay broken."
+  ],
+  "tech": [
+   "no",
+   "Kimiko relies on Compound V injected by a terror cell, not on a powered suit, signature gadget or machine she built."
+  ],
+  "stealth": [
+   "no",
+   "Kimiko charges in with her bare hands; her silence is trauma, not a method of hiding from an enemy."
+  ],
+  "teleport": [
+   "no",
+   "Kimiko travels by sprinting and leaping and never vanishes from one place to appear in another."
+  ],
+  "giants": [
+   "no",
+   "Kimiko is a small woman, a little over five feet, well under the eight-foot line used for the giants challenge."
+  ],
+  "red": [
+   "no",
+   "Kimiko is pictured in black street clothes; red is not the signature color of the design."
+  ],
+  "kids": [
+   "no",
+   "Kimiko is an adult (the Boys' fighter) in every season of the story in which the character appears."
+  ],
+  "mortal": [
+   "no",
+   "Kimiko is a supe with powers (bare-handed super strength and a body that will not stay broken), so she is no ordinary mortal."
+  ]
+ },
+ "theboys:Kimiko|Irradiated Kimiko": {
+  "flight": [
+   "no",
+   "Kimiko gets around by sprinting and leaping and cannot take to the air under her own power."
+  ],
+  "magic": [
+   "no",
+   "Kimiko relies on Compound V injected by a terror cell; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Kimiko reads no minds and moves nothing by thought; she fights with bare-handed super strength and a body that will not stay broken."
+  ],
+  "aquatic": [
+   "no",
+   "Kimiko has no water-breathing or swimming power; water is only terrain for her bare-handed super strength and a body that will not stay broken."
+  ],
+  "fire": [
+   "no",
+   "Kimiko never projects or commands flame; her attacks are bare-handed super strength and a body that will not stay broken."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Kimiko fights, which is with bare-handed super strength and a body that will not stay broken."
+  ],
+  "electric": [
+   "no",
+   "Kimiko does not generate or channel electricity; her way of fighting is bare-handed super strength and a body that will not stay broken."
+  ],
+  "tech": [
+   "no",
+   "Kimiko relies on Compound V injected by a terror cell, not on a powered suit, signature gadget or machine she built."
+  ],
+  "stealth": [
+   "no",
+   "Kimiko charges in with her bare hands; her silence is trauma, not a method of hiding from an enemy."
+  ],
+  "teleport": [
+   "no",
+   "Kimiko travels by sprinting and leaping and never vanishes from one place to appear in another."
+  ],
+  "giants": [
+   "no",
+   "Kimiko is a small woman, a little over five feet, well under the eight-foot line used for the giants challenge."
+  ],
+  "red": [
+   "no",
+   "Kimiko is pictured in black street clothes; red is not the signature color of the design."
+  ],
+  "kids": [
+   "no",
+   "Kimiko is an adult (the Boys' fighter) in every season of the story in which the character appears."
+  ],
+  "mortal": [
+   "no",
+   "Kimiko is a supe with powers (bare-handed super strength and a body that will not stay broken), so she is no ordinary mortal."
+  ]
+ },
+ "theboys:Lamplighter": {
+  "flight": [
+   "no",
+   "On screen Lamplighter only ever walks; the torch that carries his comic counterpart through the air has no place in the show (judgement call)."
+  ],
+  "magic": [
+   "no",
+   "Lamplighter relies on Compound V; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Lamplighter reads no minds and moves nothing by thought; he fights with fire drawn out through his lamp staff."
+  ],
+  "aquatic": [
+   "no",
+   "Lamplighter has no water-breathing or swimming power; water is only terrain for his fire drawn out through his lamp staff."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Lamplighter fights, which is with fire drawn out through his lamp staff."
+  ],
+  "electric": [
+   "no",
+   "Lamplighter does not generate or channel electricity; his way of fighting is fire drawn out through his lamp staff."
+  ],
+  "tech": [
+   "no",
+   "Lamplighter relies on Compound V, not on a powered suit, signature gadget or machine he built."
+  ],
+  "stealth": [
+   "no",
+   "Lamplighter works in the open with fire drawn out through his lamp staff; hiding and invisibility are not how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Lamplighter travels by on foot and never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Lamplighter neither regrows wounds in a fight nor heals others; injuries stay with him like any supe."
+  ],
+  "giants": [
+   "no",
+   "Lamplighter is a man of ordinary human size, well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Lamplighter is a man, written as he and him in every episode in which the character appears."
+  ],
+  "red": [
+   "no",
+   "Lamplighter is pictured in dark leather and firelight; red is not the signature color of the design."
+  ],
+  "kids": [
+   "no",
+   "Lamplighter is an adult (a retired member of the Seven) in every season of the story in which the character appears."
+  ],
+  "mortal": [
+   "no",
+   "Lamplighter is a supe with powers (fire drawn out through his lamp staff), so he is no ordinary mortal."
+  ]
+ },
+ "theboys:Marie Moreau": {
+  "flight": [
+   "no",
+   "Marie learns to lift herself off the ground for a moment in season 2, but she does not travel or fight in the air (judgement call)."
+  ],
+  "magic": [
+   "no",
+   "Marie Moreau relies on Compound V given to her as a baby; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Marie Moreau reads no minds and moves nothing by thought; she fights with whips and blades of blood."
+  ],
+  "aquatic": [
+   "no",
+   "Marie Moreau has no water-breathing or swimming power; water is only terrain for her whips and blades of blood."
+  ],
+  "fire": [
+   "no",
+   "Marie Moreau never projects or commands flame; her attacks are whips and blades of blood."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Marie Moreau fights, which is with whips and blades of blood."
+  ],
+  "electric": [
+   "no",
+   "Marie Moreau does not generate or channel electricity; her way of fighting is whips and blades of blood."
+  ],
+  "tech": [
+   "no",
+   "Marie Moreau relies on Compound V given to her as a baby, not on a powered suit, signature gadget or machine she built."
+  ],
+  "stealth": [
+   "no",
+   "Marie Moreau works in the open with whips and blades of blood; hiding and invisibility are not how she wins."
+  ],
+  "teleport": [
+   "no",
+   "Marie Moreau travels by running, and lifting herself for a moment on her own blood and never vanishes from one place to appear in another."
+  ],
+  "giants": [
+   "no",
+   "Marie Moreau is a young woman of ordinary human size, well under the eight-foot line used for the giants challenge."
+  ],
+  "red": [
+   "no",
+   "Her weapon is red blood, but Marie dresses in dark student clothes (judgement call)."
+  ],
+  "kids": [
+   "no",
+   "Marie is eighteen when she starts at Godolkin University and older in every later appearance."
+  ],
+  "mortal": [
+   "no",
+   "Marie Moreau is a supe with powers (whips and blades of blood), so she is no ordinary mortal."
+  ]
+ },
+ "theboys:Mindstorm": {
+  "flight": [
+   "no",
+   "Mindstorm gets around by on foot and cannot take to the air under his own power."
+  ],
+  "magic": [
+   "no",
+   "Mindstorm relies on Compound V; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "aquatic": [
+   "no",
+   "Mindstorm has no water-breathing or swimming power; water is only terrain for his trapping people inside their worst memories."
+  ],
+  "fire": [
+   "no",
+   "Mindstorm never projects or commands flame; his attacks are trapping people inside their worst memories."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Mindstorm fights, which is with trapping people inside their worst memories."
+  ],
+  "electric": [
+   "no",
+   "Mindstorm does not generate or channel electricity; his way of fighting is trapping people inside their worst memories."
+  ],
+  "tech": [
+   "no",
+   "Mindstorm relies on Compound V, not on a powered suit, signature gadget or machine he built."
+  ],
+  "stealth": [
+   "no",
+   "Mindstorm works in the open with trapping people inside their worst memories; hiding and invisibility are not how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Mindstorm travels by on foot and never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Mindstorm neither regrows wounds in a fight nor heals others; injuries stay with him like any supe."
+  ],
+  "giants": [
+   "no",
+   "Mindstorm is a man of ordinary human size, well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Mindstorm is a man, written as he and him in every episode in which the character appears."
+  ],
+  "red": [
+   "no",
+   "Mindstorm is pictured in a worn coat and wild hair; red is not the signature color of the design."
+  ],
+  "kids": [
+   "no",
+   "Mindstorm is an adult (a Payback veteran in hiding) in every season of the story in which the character appears."
+  ],
+  "mortal": [
+   "no",
+   "Mindstorm is a supe with powers (trapping people inside their worst memories), so he is no ordinary mortal."
+  ]
+ },
+ "theboys:Mother's Milk": {
+  "flight": [
+   "no",
+   "Mother's Milk gets around by car and on foot and cannot take to the air under his own power."
+  ],
+  "magic": [
+   "no",
+   "Mother's Milk relies on army training and an ordinary man's discipline; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Mother's Milk reads no minds and moves nothing by thought; he fights with field medicine, close combat and a steady gun hand."
+  ],
+  "aquatic": [
+   "no",
+   "Mother's Milk has no water-breathing or swimming power; water is only terrain for his field medicine, close combat and a steady gun hand."
+  ],
+  "fire": [
+   "no",
+   "Mother's Milk never projects or commands flame; his attacks are field medicine, close combat and a steady gun hand."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Mother's Milk fights, which is with field medicine, close combat and a steady gun hand."
+  ],
+  "electric": [
+   "no",
+   "Mother's Milk does not generate or channel electricity; his way of fighting is field medicine, close combat and a steady gun hand."
+  ],
+  "tech": [
+   "no",
+   "Mother's Milk relies on army training and an ordinary man's discipline, not on a powered suit, signature gadget or machine he built."
+  ],
+  "stealth": [
+   "no",
+   "Mother's Milk works in the open with field medicine, close combat and a steady gun hand; hiding and invisibility are not how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Mother's Milk travels by car and on foot and never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Mother's Milk neither regrows wounds in a fight nor heals others; injuries stay with him like any human without powers."
+  ],
+  "giants": [
+   "no",
+   "Mother's Milk is a big man of ordinary human size, well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Mother's Milk is a man, written as he and him in every episode in which the character appears."
+  ],
+  "red": [
+   "no",
+   "Mother's Milk is pictured in plain dark clothes and hip-hop shirts; red is not the signature color of the design."
+  ],
+  "kids": [
+   "no",
+   "Mother's Milk is an adult (second in command of the Boys and later its leader) in every season of the story in which the character appears."
+  ]
+ },
+ "theboys:Oh Father": {
+  "flight": [
+   "no",
+   "Oh Father gets around by on foot and cannot take to the air under his own power."
+  ],
+  "magic": [
+   "no",
+   "Oh Father relies on Compound V; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Oh Father reads no minds and moves nothing by thought; he fights with a sermon loud enough to break bones."
+  ],
+  "aquatic": [
+   "no",
+   "Oh Father has no water-breathing or swimming power; water is only terrain for his a sermon loud enough to break bones."
+  ],
+  "fire": [
+   "no",
+   "Oh Father never projects or commands flame; his attacks are a sermon loud enough to break bones."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Oh Father fights, which is with a sermon loud enough to break bones."
+  ],
+  "electric": [
+   "no",
+   "Oh Father does not generate or channel electricity; his way of fighting is a sermon loud enough to break bones."
+  ],
+  "tech": [
+   "no",
+   "Oh Father relies on Compound V, not on a powered suit, signature gadget or machine he built."
+  ],
+  "stealth": [
+   "no",
+   "Oh Father works in the open with a sermon loud enough to break bones; hiding and invisibility are not how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Oh Father travels by on foot and never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Oh Father neither regrows wounds in a fight nor heals others; injuries stay with him like any supe."
+  ],
+  "giants": [
+   "no",
+   "Oh Father is a man of ordinary human size, well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Oh Father is a man, written as he and him in every episode in which the character appears."
+  ],
+  "red": [
+   "no",
+   "Oh Father is pictured in a white suit with gold crosses; red is not the signature color of the design."
+  ],
+  "kids": [
+   "no",
+   "Oh Father is an adult (pastor of the Democratic Church of America) in every season of the story in which the character appears."
+  ],
+  "mortal": [
+   "no",
+   "Oh Father is a supe with powers (a sermon loud enough to break bones), so he is no ordinary mortal."
+  ]
+ },
+ "theboys:Queen Maeve": {
+  "flight": [
+   "no",
+   "The TV Maeve cannot fly: she leaps, and falls from Vought Tower with Soldier Boy (S3E8)."
+  ],
+  "magic": [
+   "no",
+   "Queen Maeve relies on Compound V given to her as a child; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Queen Maeve reads no minds and moves nothing by thought; she fights with a short sword, super strength and years of training."
+  ],
+  "aquatic": [
+   "no",
+   "Queen Maeve has no water-breathing or swimming power; water is only terrain for her a short sword, super strength and years of training."
+  ],
+  "fire": [
+   "no",
+   "Queen Maeve never projects or commands flame; her attacks are a short sword, super strength and years of training."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Queen Maeve fights, which is with a short sword, super strength and years of training."
+  ],
+  "electric": [
+   "no",
+   "Queen Maeve does not generate or channel electricity; her way of fighting is a short sword, super strength and years of training."
+  ],
+  "tech": [
+   "no",
+   "Queen Maeve relies on Compound V given to her as a child, not on a powered suit, signature gadget or machine she built."
+  ],
+  "stealth": [
+   "no",
+   "Queen Maeve works in the open with a short sword, super strength and years of training; hiding and invisibility are not how she wins."
+  ],
+  "teleport": [
+   "no",
+   "Queen Maeve travels by leaping and on foot and never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Queen Maeve neither regrows wounds in a fight nor heals others; injuries stay with her like any supe."
+  ],
+  "giants": [
+   "no",
+   "Queen Maeve is a tall woman of ordinary human size, well under the eight-foot line used for the giants challenge."
+  ],
+  "kids": [
+   "no",
+   "Queen Maeve is an adult (Homelander's second in the Seven) in every season of the story in which the character appears."
+  ],
+  "mortal": [
+   "no",
+   "Queen Maeve is a supe with powers (a short sword, super strength and years of training), so she is no ordinary mortal."
+  ]
+ },
+ "theboys:Ryan Butcher": {
+  "magic": [
+   "no",
+   "Ryan Butcher relies on his father Homelander's blood; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Ryan Butcher reads no minds and moves nothing by thought; he fights with heat vision, super strength and flight."
+  ],
+  "aquatic": [
+   "no",
+   "Ryan Butcher has no water-breathing or swimming power; water is only terrain for his heat vision, super strength and flight."
+  ],
+  "fire": [
+   "no",
+   "Ryan has his father's heat vision, a beam from the eyes; he neither makes nor commands flame (same ruling as Superman)."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Ryan Butcher fights, which is with heat vision, super strength and flight."
+  ],
+  "electric": [
+   "no",
+   "Ryan Butcher does not generate or channel electricity; his way of fighting is heat vision, super strength and flight."
+  ],
+  "tech": [
+   "no",
+   "Ryan Butcher relies on his father Homelander's blood, not on a powered suit, signature gadget or machine he built."
+  ],
+  "stealth": [
+   "no",
+   "Ryan Butcher works in the open with heat vision, super strength and flight; hiding and invisibility are not how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Ryan Butcher travels by flight and never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Ryan Butcher neither regrows wounds in a fight nor heals others; injuries stay with him like any supe."
+  ],
+  "giants": [
+   "no",
+   "Ryan Butcher is a boy who grows into a teenager over the show, well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Ryan Butcher is a man, written as he and him in every episode in which the character appears."
+  ],
+  "red": [
+   "no",
+   "Ryan Butcher is pictured in a plain hoodie and jeans; red is not the signature color of the design."
+  ],
+  "mortal": [
+   "no",
+   "Ryan Butcher is a supe with powers (heat vision, super strength and flight), so he is no ordinary mortal."
+  ]
+ },
+ "theboys:Sam Riordan": {
+  "flight": [
+   "no",
+   "Sam Riordan gets around by running and huge leaps and cannot take to the air under his own power."
+  ],
+  "magic": [
+   "no",
+   "Sam Riordan relies on Compound V and years of Vought experiments; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Sam Riordan reads no minds and moves nothing by thought; he fights with raw strength that never seems to end."
+  ],
+  "aquatic": [
+   "no",
+   "Sam Riordan has no water-breathing or swimming power; water is only terrain for his raw strength that never seems to end."
+  ],
+  "fire": [
+   "no",
+   "Sam Riordan never projects or commands flame; his attacks are raw strength that never seems to end."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Sam Riordan fights, which is with raw strength that never seems to end."
+  ],
+  "electric": [
+   "no",
+   "Sam Riordan does not generate or channel electricity; his way of fighting is raw strength that never seems to end."
+  ],
+  "tech": [
+   "no",
+   "Sam Riordan relies on Compound V and years of Vought experiments, not on a powered suit, signature gadget or machine he built."
+  ],
+  "stealth": [
+   "no",
+   "Sam Riordan works in the open with raw strength that never seems to end; hiding and invisibility are not how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Sam Riordan travels by running and huge leaps and never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Sam Riordan neither regrows wounds in a fight nor heals others; injuries stay with him like any supe."
+  ],
+  "giants": [
+   "no",
+   "Sam Riordan is a young man of ordinary human size, well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Sam Riordan is a man, written as he and him in every episode in which the character appears."
+  ],
+  "red": [
+   "no",
+   "Sam Riordan is pictured in a grey hospital sweatshirt; red is not the signature color of the design."
+  ],
+  "kids": [
+   "no",
+   "Sam is a young adult; he was locked away as a boy but is grown in every fight of Gen V."
+  ],
+  "mortal": [
+   "no",
+   "Sam Riordan is a supe with powers (raw strength that never seems to end), so he is no ordinary mortal."
+  ]
+ },
+ "theboys:Sister Sage": {
+  "flight": [
+   "no",
+   "Sister Sage gets around by car and on foot and cannot take to the air under her own power."
+  ],
+  "magic": [
+   "no",
+   "Sister Sage relies on Compound V, which gave her the best mind alive; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Sister Sage reads no minds and moves nothing by thought; she fights with out-thinking everyone in the room."
+  ],
+  "aquatic": [
+   "no",
+   "Sister Sage has no water-breathing or swimming power; water is only terrain for her out-thinking everyone in the room."
+  ],
+  "fire": [
+   "no",
+   "Sister Sage never projects or commands flame; her attacks are out-thinking everyone in the room."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Sister Sage fights, which is with out-thinking everyone in the room."
+  ],
+  "electric": [
+   "no",
+   "Sister Sage does not generate or channel electricity; her way of fighting is out-thinking everyone in the room."
+  ],
+  "tech": [
+   "no",
+   "Sister Sage relies on Compound V, which gave her the best mind alive, not on a powered suit, signature gadget or machine she built."
+  ],
+  "stealth": [
+   "no",
+   "Sister Sage works in the open with out-thinking everyone in the room; hiding and invisibility are not how she wins."
+  ],
+  "teleport": [
+   "no",
+   "Sister Sage travels by car and on foot and never vanishes from one place to appear in another."
+  ],
+  "giants": [
+   "no",
+   "Sister Sage is a woman of ordinary human size, well under the eight-foot line used for the giants challenge."
+  ],
+  "red": [
+   "no",
+   "Sister Sage is pictured in a purple and gold hooded coat; red is not the signature color of the design."
+  ],
+  "kids": [
+   "no",
+   "Sister Sage is an adult (strategist of the Seven) in every season of the story in which the character appears."
+  ],
+  "mortal": [
+   "no",
+   "Sister Sage is a supe with powers (out-thinking everyone in the room), so she is no ordinary mortal."
+  ]
+ },
+ "theboys:Soldier Boy": {
+  "flight": [
+   "no",
+   "Soldier Boy gets around by running and leaping and cannot take to the air under his own power."
+  ],
+  "magic": [
+   "no",
+   "Soldier Boy relies on V-One, the first Compound V; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Soldier Boy reads no minds and moves nothing by thought; he fights with a shield, super strength and a radioactive chest blast."
+  ],
+  "aquatic": [
+   "no",
+   "Soldier Boy has no water-breathing or swimming power; water is only terrain for his a shield, super strength and a radioactive chest blast."
+  ],
+  "fire": [
+   "no",
+   "His chest releases radiation in one huge blast; he does not make or steer flame as a power."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Soldier Boy fights, which is with a shield, super strength and a radioactive chest blast."
+  ],
+  "electric": [
+   "no",
+   "Soldier Boy does not generate or channel electricity; his way of fighting is a shield, super strength and a radioactive chest blast."
+  ],
+  "tech": [
+   "no",
+   "Soldier Boy relies on V-One, the first Compound V, not on a powered suit, signature gadget or machine he built."
+  ],
+  "stealth": [
+   "no",
+   "Soldier Boy works in the open with a shield, super strength and a radioactive chest blast; hiding and invisibility are not how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Soldier Boy travels by running and leaping and never vanishes from one place to appear in another."
+  ],
+  "giants": [
+   "no",
+   "Soldier Boy is a man of ordinary human size, well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Soldier Boy is a man, written as he and him in every episode in which the character appears."
+  ],
+  "red": [
+   "no",
+   "Soldier Boy is pictured in dark green and gold; red is not the signature color of the design."
+  ],
+  "kids": [
+   "no",
+   "Soldier Boy is an adult (leader of Payback and Vought's first hero) in every season of the story in which the character appears."
+  ],
+  "mortal": [
+   "no",
+   "Soldier Boy is a supe with powers (a shield, super strength and a radioactive chest blast), so he is no ordinary mortal."
+  ]
+ },
+ "theboys:Stan Edgar": {
+  "flight": [
+   "no",
+   "Stan Edgar gets around by company car and cannot take to the air under his own power."
+  ],
+  "magic": [
+   "no",
+   "Stan Edgar relies on decades at the top of Vought; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Stan Edgar reads no minds and moves nothing by thought; he fights with power, secrets and perfect calm."
+  ],
+  "aquatic": [
+   "no",
+   "Stan Edgar has no water-breathing or swimming power; water is only terrain for his power, secrets and perfect calm."
+  ],
+  "fire": [
+   "no",
+   "Stan Edgar never projects or commands flame; his attacks are power, secrets and perfect calm."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Stan Edgar fights, which is with power, secrets and perfect calm."
+  ],
+  "electric": [
+   "no",
+   "Stan Edgar does not generate or channel electricity; his way of fighting is power, secrets and perfect calm."
+  ],
+  "tech": [
+   "no",
+   "Stan Edgar relies on decades at the top of Vought, not on a powered suit, signature gadget or machine he built."
+  ],
+  "stealth": [
+   "no",
+   "Stan Edgar works in the open with power, secrets and perfect calm; hiding and invisibility are not how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Stan Edgar travels by company car and never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Stan Edgar neither regrows wounds in a fight nor heals others; injuries stay with him like any human without powers."
+  ],
+  "giants": [
+   "no",
+   "Stan Edgar is a man of ordinary human size, well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Stan Edgar is a man, written as he and him in every episode in which the character appears."
+  ],
+  "red": [
+   "no",
+   "Stan Edgar is pictured in a flawless business suit; red is not the signature color of the design."
+  ],
+  "kids": [
+   "no",
+   "Stan Edgar is an adult (chief executive of Vought) in every season of the story in which the character appears."
+  ]
+ },
+ "theboys:Starlight": {
+  "magic": [
+   "no",
+   "Starlight relies on Compound V given to her as a baby; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Starlight reads no minds and moves nothing by thought; she fights with blasts of light, a blinding glow and super strength."
+  ],
+  "aquatic": [
+   "no",
+   "Starlight has no water-breathing or swimming power; water is only terrain for her blasts of light, a blinding glow and super strength."
+  ],
+  "fire": [
+   "no",
+   "Starlight never projects or commands flame; her attacks are blasts of light, a blinding glow and super strength."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Starlight fights, which is with blasts of light, a blinding glow and super strength."
+  ],
+  "tech": [
+   "no",
+   "Starlight relies on Compound V given to her as a baby, not on a powered suit, signature gadget or machine she built."
+  ],
+  "stealth": [
+   "no",
+   "Starlight works in the open with blasts of light, a blinding glow and super strength; hiding and invisibility are not how she wins."
+  ],
+  "teleport": [
+   "no",
+   "Starlight travels by flight on her own light and never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Starlight neither regrows wounds in a fight nor heals others; injuries stay with her like any supe."
+  ],
+  "giants": [
+   "no",
+   "Starlight is 5'6\", well under the eight-foot line used for the giants challenge."
+  ],
+  "red": [
+   "no",
+   "Starlight is pictured in white and gold; red is not the signature color of the design."
+  ],
+  "kids": [
+   "no",
+   "Starlight is an adult (a member of the Seven who turns on Vought) in every season of the story in which the character appears."
+  ],
+  "mortal": [
+   "no",
+   "Starlight is a supe with powers (blasts of light, a blinding glow and super strength), so she is no ordinary mortal."
+  ]
+ },
+ "theboys:Stormfront": {
+  "magic": [
+   "no",
+   "Stormfront relies on V-One given to her by its inventor; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Stormfront reads no minds and moves nothing by thought; she fights with bolts of purple lightning, flight and super strength."
+  ],
+  "aquatic": [
+   "no",
+   "Stormfront has no water-breathing or swimming power; water is only terrain for her bolts of purple lightning, flight and super strength."
+  ],
+  "fire": [
+   "no",
+   "Her weapon is plasma-like lightning; she neither makes nor commands flame."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Stormfront fights, which is with bolts of purple lightning, flight and super strength."
+  ],
+  "tech": [
+   "no",
+   "Stormfront relies on V-One given to her by its inventor, not on a powered suit, signature gadget or machine she built."
+  ],
+  "stealth": [
+   "no",
+   "Stormfront works in the open with bolts of purple lightning, flight and super strength; hiding and invisibility are not how she wins."
+  ],
+  "teleport": [
+   "no",
+   "Stormfront travels by flight and never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Stormfront neither regrows wounds in a fight nor heals others; injuries stay with her like any supe."
+  ],
+  "giants": [
+   "no",
+   "Stormfront is a woman of ordinary human size, well under the eight-foot line used for the giants challenge."
+  ],
+  "red": [
+   "no",
+   "Stormfront is pictured in black and purple; red is not the signature color of the design."
+  ],
+  "kids": [
+   "no",
+   "Stormfront is an adult (a century-old Nazi posing as a modern hero) in every season of the story in which the character appears."
+  ],
+  "mortal": [
+   "no",
+   "Stormfront is a supe with powers (bolts of purple lightning, flight and super strength), so she is no ordinary mortal."
+  ]
+ },
+ "theboys:Tek Knight": {
+  "magic": [
+   "no",
+   "Tek Knight relies on Compound V in the show and an armored suit in the comics; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Tek Knight reads no minds and moves nothing by thought; he fights with super-sharp senses and a fortune in gadgets."
+  ],
+  "aquatic": [
+   "no",
+   "Tek Knight has no water-breathing or swimming power; water is only terrain for his super-sharp senses and a fortune in gadgets."
+  ],
+  "fire": [
+   "no",
+   "Tek Knight never projects or commands flame; his attacks are super-sharp senses and a fortune in gadgets."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Tek Knight fights, which is with super-sharp senses and a fortune in gadgets."
+  ],
+  "electric": [
+   "no",
+   "Tek Knight does not generate or channel electricity; his way of fighting is super-sharp senses and a fortune in gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Tek Knight works in the open with super-sharp senses and a fortune in gadgets; hiding and invisibility are not how he wins."
+  ],
+  "teleport": [
+   "no",
+   "Tek Knight travels by on foot, or by jet pack in the comics and never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Tek Knight neither regrows wounds in a fight nor heals others; injuries stay with him like any supe."
+  ],
+  "giants": [
+   "no",
+   "Tek Knight is a man of ordinary human size, well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Tek Knight is a man, written as he and him in every episode in which the character appears."
+  ],
+  "red": [
+   "no",
+   "Tek Knight is pictured in a black mask and dark suit; red is not the signature color of the design."
+  ],
+  "kids": [
+   "no",
+   "Tek Knight is an adult (a celebrity detective and prison owner) in every season of the story in which the character appears."
+  ],
+  "mortal": [
+   "no",
+   "Tek Knight is a supe with powers (super-sharp senses and a fortune in gadgets), so he is no ordinary mortal."
+  ]
+ },
+ "theboys:The Deep": {
+  "flight": [
+   "no",
+   "The Deep gets around by swimming and on foot and cannot take to the air under his own power."
+  ],
+  "magic": [
+   "no",
+   "The Deep relies on Compound V given to him as a child; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "fire": [
+   "no",
+   "The Deep never projects or commands flame; his attacks are the creatures of the sea and super strength."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how The Deep fights, which is with the creatures of the sea and super strength."
+  ],
+  "electric": [
+   "no",
+   "The Deep does not generate or channel electricity; his way of fighting is the creatures of the sea and super strength."
+  ],
+  "tech": [
+   "no",
+   "The Deep relies on Compound V given to him as a child, not on a powered suit, signature gadget or machine he built."
+  ],
+  "stealth": [
+   "no",
+   "The Deep works in the open with the creatures of the sea and super strength; hiding and invisibility are not how he wins."
+  ],
+  "teleport": [
+   "no",
+   "The Deep travels by swimming and on foot and never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "The Deep neither regrows wounds in a fight nor heals others; injuries stay with him like any supe."
+  ],
+  "giants": [
+   "no",
+   "The Deep is about six feet tall, well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "The Deep is a man, written as he and him in every episode in which the character appears."
+  ],
+  "red": [
+   "no",
+   "The Deep is pictured in green and gold; red is not the signature color of the design."
+  ],
+  "kids": [
+   "no",
+   "The Deep is an adult (the Seven's lord of the seas) in every season of the story in which the character appears."
+  ],
+  "mortal": [
+   "no",
+   "The Deep is a supe with powers (the creatures of the sea and super strength), so he is no ordinary mortal."
+  ]
+ },
+ "theboys:Translucent": {
+  "flight": [
+   "no",
+   "Translucent gets around by walking unseen and cannot take to the air under his own power."
+  ],
+  "magic": [
+   "no",
+   "Translucent relies on Compound V that turned his skin into a carbon metamaterial; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Translucent reads no minds and moves nothing by thought; he fights with invisible ambushes and bulletproof skin."
+  ],
+  "aquatic": [
+   "no",
+   "Translucent has no water-breathing or swimming power; water is only terrain for his invisible ambushes and bulletproof skin."
+  ],
+  "fire": [
+   "no",
+   "Translucent never projects or commands flame; his attacks are invisible ambushes and bulletproof skin."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Translucent fights, which is with invisible ambushes and bulletproof skin."
+  ],
+  "electric": [
+   "no",
+   "Translucent does not generate or channel electricity; his way of fighting is invisible ambushes and bulletproof skin."
+  ],
+  "tech": [
+   "no",
+   "Translucent relies on Compound V that turned his skin into a carbon metamaterial, not on a powered suit, signature gadget or machine he built."
+  ],
+  "teleport": [
+   "no",
+   "Translucent travels by walking unseen and never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Translucent neither regrows wounds in a fight nor heals others; injuries stay with him like any supe."
+  ],
+  "giants": [
+   "no",
+   "Translucent is a man of ordinary human size, well under the eight-foot line used for the giants challenge."
+  ],
+  "women": [
+   "no",
+   "Translucent is a man, written as he and him in every episode in which the character appears."
+  ],
+  "red": [
+   "no",
+   "Translucent is pictured in nothing at all; red is not the signature color of the design."
+  ],
+  "kids": [
+   "no",
+   "Translucent is an adult (a member of the Seven) in every season of the story in which the character appears."
+  ],
+  "mortal": [
+   "no",
+   "Translucent is a supe with powers (invisible ambushes and bulletproof skin), so he is no ordinary mortal."
+  ]
+ },
+ "theboys:Victoria Neuman": {
+  "flight": [
+   "no",
+   "Victoria Neuman gets around by car and on foot and cannot take to the air under her own power."
+  ],
+  "magic": [
+   "no",
+   "Victoria Neuman relies on Compound V given to her as an orphan; none of that is spellcasting, sorcery or a magic item."
+  ],
+  "psychic": [
+   "no",
+   "Victoria Neuman reads no minds and moves nothing by thought; she fights with bursting blood vessels at a distance."
+  ],
+  "aquatic": [
+   "no",
+   "Victoria Neuman has no water-breathing or swimming power; water is only terrain for her bursting blood vessels at a distance."
+  ],
+  "fire": [
+   "no",
+   "Victoria Neuman never projects or commands flame; her attacks are bursting blood vessels at a distance."
+  ],
+  "ice": [
+   "no",
+   "Cold and freezing play no part in how Victoria Neuman fights, which is with bursting blood vessels at a distance."
+  ],
+  "electric": [
+   "no",
+   "Victoria Neuman does not generate or channel electricity; her way of fighting is bursting blood vessels at a distance."
+  ],
+  "tech": [
+   "no",
+   "Victoria Neuman relies on Compound V given to her as an orphan, not on a powered suit, signature gadget or machine she built."
+  ],
+  "stealth": [
+   "no",
+   "Victoria Neuman works in the open with bursting blood vessels at a distance; hiding and invisibility are not how she wins."
+  ],
+  "teleport": [
+   "no",
+   "Victoria Neuman travels by car and on foot and never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Victoria is tough and shrugs off bullets, but she neither regrows wounds in a fight nor heals others."
+  ],
+  "giants": [
+   "no",
+   "Victoria Neuman is a woman of ordinary human size, well under the eight-foot line used for the giants challenge."
+  ],
+  "red": [
+   "no",
+   "Victoria Neuman is pictured in sharp business suits; red is not the signature color of the design."
+  ],
+  "kids": [
+   "no",
+   "Victoria Neuman is an adult (a congresswoman and later vice president-elect) in every season of the story in which the character appears."
+  ],
+  "mortal": [
+   "no",
+   "Victoria Neuman is a supe with powers (bursting blood vessels at a distance), so she is no ordinary mortal."
+  ]
+ },
  "toons:Aang": {
   "magic": [
    "no",

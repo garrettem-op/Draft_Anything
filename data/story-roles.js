@@ -69,6 +69,9 @@
       invincible: [
         "Thragg", "Conquest", "Anissa", "Kregg", "Angstrom Levy", "Dinosaurus", "Powerplex", "Mauler Twins",
       ],
+      theboys: [
+        "Homelander", "The Deep", "Black Noir", "Black Noir II", "Stormfront", "Victoria Neuman", "Firecracker", "Translucent", "Crimson Countess", "Gunpowder", "Mindstorm", "Tek Knight", "Oh Father", "Cipher", "Stan Edgar",
+      ],
       lotr: [
         "Saruman", "Gríma Wormtongue", "Sauron", "Witch-king of Angmar", "Khamûl the Easterling", "Mouth of Sauron",
         "Shelob", "Durin's Bane", "Smaug", "Azog", "Bolg", "Uglúk", "Shagrat", "Gorbag", "Troll Chieftain",
@@ -125,6 +128,9 @@
       invincible: [
         "Omni-Man", "Battle Beast", "Darkwing II", "Robot",
       ],
+      theboys: [
+        "Billy Butcher", "A-Train", "Soldier Boy", "Sister Sage", "Lamplighter", "Cate Dunlap", "Sam Riordan", "Golden Boy",
+      ],
       lotr: [
         "Gollum (Sméagol)", "Denethor II", "Fëanor", "Maedhros", "Maglor", "Celegorm", "Caranthir", "Curufin", "Amrod",
         "Amras", "Túrin Turambar",
@@ -166,6 +172,9 @@
       ],
       invincible: [
         "Cecil Stedman",
+      ],
+      theboys: [
+        "Grace Mallory",
       ],
       lotr: [
         "Gandalf", "Radagast", "Elrond", "Círdan the Shipwright", "Celebrimbor", "Melian",
