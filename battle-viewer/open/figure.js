@@ -114,7 +114,9 @@ export function figure(s,o={}){LO=!!o.lo;const P=Z(),H=(...a)=>add(P,'head',...a
   if(f==='nose')H(SPH(12,9),[0,.22,.56],null,[.17,.135,.15],s.nose||'#e0589a');
   if(/^(muzzle|panda|longmuzzle)$/.test(f)){const L=f==='longmuzzle';Q(SPH(16,12),[0,L?.1:.15,.42],null,[L?.27:.29,L?.29:.205,L?.36:.26],s.belly||dark(skin,1.28));H(SPH(10,7),[0,.24,L?.72:.64],null,[.1,.072,.06],ink)}
   if(f==='pig')Q(CYL(.24,.24,.24,16),[0,.18,.52],[PI/2,0,0],[1,1,.7],dark(skin,.86));
-  if(f==='snout'||f==='maw')Q(BLOB(.65),[0,.12,.56],null,[.265,.17,.27],dark(skin,1.18));
+  if(f==='lizard'){Q(BLOB(.6),[0,.25,.66],[.1,0,0],[.42,.21,.6],skin);Q(BLOB(.6),[0,-.04,.56],[.2,0,0],[.35,.11,.5],dark(skin,.85));H(BLOB(.7),[0,.08,.6],[.12,0,0],[.33,.07,.5],'#7a2230');for(const x of[-1,1]){for(let k=0;k<4;k++)H(CONE(.045,.13,4),[x*(.36-.045*k),.08,.5+k*.2],[PI,0,0],null,'#f6f2e4');H(SPH(6,5),[x*.14,.4,1.16],null,[.035,.03,.03],ink)}}
+  if(f==='turtle')Q(CONE(.3,.42,8),[0,.13,.62],[PI/2+.55,0,0],[1.25,1,.62],s.belly||dark(skin,1.2));
+  if(f==='snout')Q(BLOB(.65),[0,.12,.56],null,[.265,.17,.27],dark(skin,1.18));
   if(f==='beak')H(CONE(.2,.5,7),[0,.18,.7],[PI/2+.3,0,0],[1,1,.75],'#f0a02c');
   if(f==='bill'){H(BLOB(.8),[0,.17,.66],[.08,0,0],[.34,.09,.3],'#f0a02c');H(BLOB(.8),[0,.08,.6],[.16,0,0],[.27,.06,.24],'#d98a1c')}
   if(f==='trunk')for(let k=0;k<8;k++)H(SPH(10,8),[k>5?(k-5)*.06:0,.27-k*.1,.56+Math.sin(k*.45)*.13],null,[.16-k*.008,.11,.15-k*.008],skin);
@@ -162,6 +164,7 @@ export function figure(s,o={}){LO=!!o.lo;const P=Z(),H=(...a)=>add(P,'head',...a
   if(e==='side')for(const x of[-1,1]){H(SPH(12,8),[x*.6,.52,-.02],null,[.2,.22,.1],skin);H(SPH(10,7),[x*.62,.52,.06],null,[.12,.14,.06],s.earTip||pink)}
   if(e==='round')for(const x of[-1,1]){H(SPH(12,8),[x*.42,.97,-.04],null,[.2,.2,.1],skin);H(SPH(10,7),[x*.42,.97,.04],null,[.12,.12,.06],pink)}
   if(/^(pointy|cat|pointed)$/.test(e)){if(plush||e!=='pointed')for(const x of[-1,1]){H(CONE(.17,.44,4),[x*.34,1.13,-.03],[0,PI/4,x*-.28],[1,1,.6],skin);H(CONE(.1,.28,4),[x*.33,1.1,.05],[0,PI/4,x*-.28],[1,1,.5],pink)}else for(const x of[-1,1])H(CONE(.09,.3,5),[x*.62,.52,-.04],[0,0,x*-.9],[1,1,.5],skin)}
+  if(e==='tallcat')for(const x of[-1,1]){H(CONE(.17,.85,5),[x*.38,1.3,-.03],[0,0,x*-.24],[1,1,.45],skin);H(CONE(.1,.6,5),[x*.375,1.25,.045],[0,0,x*-.24],[1,1,.4],s.earTip||pink)}
   if(e==='long')for(const x of[-1,1]){H(SPH(10,10),[x*.22,1.38,-.06],[-.1,0,x*-.16],[.12,.46,.08],v=>s.earTip&&v.y>.42?s.earTip:skin);if(!s.earTip)H(SPH(9,8),[x*.22,1.36,.0],[-.1,0,x*-.16],[.065,.34,.05],pink)}
   if(e==='floppy')for(const x of[-1,1])H(SPH(10,8),[x*.58,.42,-.02],[0,0,x*.22],[.09,.34,.17],s.earTip||b);
   if(e==='bigfloppy')for(const x of[-1,1])H(SPH(12,9),[x*.76,.5,-.08],[0,x*.35,x*.12],[.34,.44,.06],b);
@@ -174,7 +177,8 @@ export function figure(s,o={}){LO=!!o.lo;const P=Z(),H=(...a)=>add(P,'head',...a
  // what grows from the body: wings, tail, shell, tentacles, a second pair of arms, a badge on the chest
  function extras(){
   if(s.back==='wings'||s.wings){const w=s.wing||(skin===TOY?'#ece6d6':dark(skin,.86));for(const x of[-1,1]){Ch(FLAT('wing',[[0,.1],[.3,.62],[.95,.86],[1.2,.6],[1.02,.4],[1.06,.12],[.78,.08],[.74,-.2],[.48,-.16],[.36,-.42],[0,-.2]],.05),[x*.1,.12,-.33],[0,x*.22,0],[x,1,1],w)}}
-  if(s.tail)Hi(shape('tail',()=>new T.TubeGeometry(new T.CatmullRomCurve3([[0,.08,-.2],[.05,-.04,-.5],[.14,.08,-.82],[.16,.42,-.95],[.06,.66,-.86]].map(p=>new T.Vector3(...p))),10,.062,6)),[0,0,0],null,null,dark(skin,.95));if(s.tail)Hi(SPH(8,6),[.06,.68,-.85],null,[.09,.12,.09],s.earTip||dark(skin,.8));
+  if(s.face==='lizard'){for(let k=0;k<9;k++){const u=k/8,r=.3*(1-u)+.05,z=-.25-1.35*u,y=.02-.2*Math.sin(u*PI*.8)+.34*Math.max(0,u-.6);Hi(SPH(10,8),[.22*u*u,y,z],null,[r,r,r*1.15],dark(skin,.95));if(s.dorsal&&k&&k<8)Hi(CONE(.12,.42*(1-u)+.12,4),[.22*u*u,y+r+.04,z],[-.5,0,0],[.5,1,1],s.dorsal,1)}}
+  else if(s.tail)Hi(shape('tail',()=>new T.TubeGeometry(new T.CatmullRomCurve3([[0,.08,-.2],[.05,-.04,-.5],[.14,.08,-.82],[.16,.42,-.95],[.06,.66,-.86]].map(p=>new T.Vector3(...p))),10,.062,6)),[0,0,0],null,null,dark(skin,.95));if(s.tail&&s.face!=='lizard')Hi(SPH(8,6),[.06,.68,-.85],null,[.09,.12,.09],s.earTip||dark(skin,.8));
   if(s.tails)for(let k=0;k<s.tails;k++){const a=s.tails>1?(k/(s.tails-1)-.5)*2.7:0,L=1.6-.35*Math.abs(a)/1.35,x=Math.sin(a),y=Math.cos(a);Hi(SPH(8,8),[x*L*.5,.1+y*L*.5,-.42],[.25,0,-a],[.15,L*.56,.13],k%2?dark(skin,.9):skin);Hi(CONE(.11,.34,7),[x*L*1.02,.1+y*L*1.02,-.55],[.25,0,-a],null,s.earTip||dark(skin,.6))}
   if(s.dorsal){for(const[y,z,h]of[[.38,-.36,.75],[.04,-.44,.95],[-.3,-.4,.7]])for(const x of[-.17,0,.17])Ch(CONE(.2,h*(x?.7:1),4),[x,y,z-.14],[-.75,0,-x*2.2],[1,1,.4],s.dorsal,1);H(CONE(.2,.62,4),[0,1,-.4],[-.6,0,0],[1,1,.4],s.dorsal,1)}
   if(s.tentacles)for(let k=0;k<7;k++){const a=k/7*PI*2;Hi(shape('tent'+LO,()=>new T.TubeGeometry(new T.CatmullRomCurve3([[.12,.1,0],[.24,-.12,0],[.32,-.28,0],[.52,-.35,0],[.66,-.27,0]].map(p=>new T.Vector3(...p))),LO?6:10,.085,6)),[0,0,0],[0,a+.2,0],null,k%2?dark(skin,.88):skin)}
@@ -194,7 +198,7 @@ export function front(s,draw){const c=document.createElement('canvas');c.width=5
  const half=(x,o,f)=>{g.save();g.beginPath();g.rect(x,0,256,256);g.clip();f();draw(g,o,0,0,100,{bust:x>0});g.restore()};
  // 64 x 64 units each: the body from y -4 to 60, the head from -54 to 10 (a bust is drawn 21 lower)
  half(0,{...q,aura:null,face:'plain',headgear:null,hairStyle:'none',ears:'none',robe:s.robe||null},()=>{g.translate(128,16+22.5*4);g.scale(4.6*torsoWidth(s)/(15*U*q.bulk),4.7);g.translate(0,-24)});
- half(256,{...q,ears:'none',aura:s.aura==='psychic'?'psychic':null,headgear:/halo|dome/.test(s.headgear||'')?null:s.headgear},()=>{g.translate(384,216-84);g.scale(4,4)});return c}
+ half(256,{...q,ears:'none',face:s.face==='lizard'?'angry':s.face==='turtle'?'plain':q.face,aura:s.aura==='psychic'?'psychic':null,headgear:/halo|dome/.test(s.headgear||'')?null:s.headgear},()=>{g.translate(384,216-84);g.scale(4,4)});return c}
 export function auto(s){const o={},hg=s.headgear||'',p=s.prop||'';
  if(s.species==='human'&&!s.bare){o.kind=s.ghostly||/^(staff|wand|cobra)$/.test(p)||hg==='wizard'||hg==='hood'&&/saber|^$/.test(p)||s.face==='longbeard'&&s.height>.85||hg==='turban'?'robe':/helmet/.test(hg)||s.bulk>1.18||/axe|hammer|shield|club|spear/.test(p)?'suit':'slim';
   if(/helmet/.test(hg))o.metal=1;if(p==='gun'&&hg!=='helmet')o.pistol=1}
