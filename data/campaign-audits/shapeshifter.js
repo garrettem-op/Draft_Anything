@@ -1811,6 +1811,7 @@
  "actionmovies:Maturin": ["no", "Maturin keeps one body of his own and never changes into another person, creature or object."],
  "anime:Kurama": ["no", "Kurama keeps one body of its own and never changes into another person, creature or object."],
  "lotr:Helm Hammerhand": ["no", "Helm Hammerhand cannot change into other people, creatures or objects."],
+ "lotr:Helm Hammerhand|Wraith of the Hornburg": ["no", "He only seems a wraith to frightened men; his body never changes."],
  "lotr:Héra": ["no", "Héra cannot change into other people, creatures or objects."],
  "lotr:Wulf": ["no", "Wulf cannot change into other people, creatures or objects."],
  "lotr:Fréaláf Hildeson": ["no", "Fréaláf Hildeson cannot change into other people, creatures or objects."],

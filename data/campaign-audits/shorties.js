@@ -746,6 +746,7 @@
  "lotr:Gwaihir": ["no","Gwaihir stands over 5'3\"."],
  "lotr:Haleth": ["no","Haleth stands over 5'3\"."],
  "lotr:Helm Hammerhand": ["no","Helm Hammerhand stands over 5'3\"."],
+ "lotr:Helm Hammerhand|Wraith of the Hornburg": ["no","Helm stands about seven feet tall in this form."],
  "lotr:Huan the Hound": ["no","Huan the Hound stands over 5'3\"."],
  "lotr:Háma": ["no","Háma stands over 5'3\"."],
  "lotr:Héra": ["no","Héra stands over 5'3\"."],

@@ -1811,6 +1811,7 @@
  "actionmovies:Maturin": ["no", "Maturin fights with cosmic power and his voice; he never swings a sword in any cited fight."],
  "anime:Kurama": ["no", "Kurama fights with Tailed Beast Balls, claws, jaws and nine tails; it never swings a sword in any cited fight."],
  "lotr:Helm Hammerhand": ["no", "Helm is known for killing with his bare hands, and in the film with a war hammer, never with a sword."],
+ "lotr:Helm Hammerhand|Wraith of the Hornburg": ["no", "He bore no weapon on the hunts and killed with his bare hands."],
  "lotr:Héra": ["yes", "The War of the Rohirrim (2024): Héra fights Wulf sword to sword in the duel that ends the siege.", "https://themoviespoiler.com/?p=4420"],
  "lotr:Wulf": ["yes", "The War of the Rohirrim (2024): Wulf fights Héra with a sword in the duel that ends the siege.", "https://themoviespoiler.com/?p=4420"],
  "lotr:Fréaláf Hildeson": ["yes", "The War of the Rohirrim (2024): Fréaláf cuts down Dunlendings with his sword.", "https://listofdeaths.fandom.com/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim"],

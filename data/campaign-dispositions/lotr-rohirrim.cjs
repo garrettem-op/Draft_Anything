@@ -30,6 +30,35 @@ module.exports = { records: {
       mortal: d("yes", "Helm Hammerhand is a mortal human who fights with bare fists and a war hammer and has no special power.", ["s0"]),
     }
   },
+  "lotr:Helm Hammerhand|Wraith of the Hornburg": {
+    identity: "lotr:Helm Hammerhand|Wraith of the Hornburg",
+    continuity: "The War of the Rohirrim (2024), a prequel to the Peter Jackson films, and The Lord of the Rings, Appendix A, counted the same; form: Wraith of the Hornburg (his night hunts in the Long Winter)",
+    formDelta: { changes: "The same living man, seen as his enemies see him: gaunt, clad in white, alone in the snow at night. He gains stealth, speed of attack and a fear that breaks their nerve, and gives up command, since he hunts without his men.", carriesOver: "The same Helm: his strength, his fists, his stubborn courage and his mortal body." },
+    sources: {
+      s0: S("https://tolkiengateway.net/wiki/Helm", "Clad in white, he stalks like a snow-troll into the enemy camps and kills with his bare hands; found frozen, still standing; the tale of his wraith."),
+      s1: S("https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim", "Wounded and grieving, he slips out at night by a secret passage and kills Wulf's men with only his fists; kills a troll; dies fighting, frozen standing."),
+      s2: S("https://www.slashfilm.com/1734490/lord-of-the-rings-war-of-the-rohirrim-helm-hammerhand-batman/", "The Dunlendings spread rumors of a wraith; he uses secret passages, kills one man at a time, breaks a troll's horn with one blow; he was no wraith."),
+      s3: S("https://scrapsfromtheloft.com/movies/the-lord-of-the-rings-the-war-of-the-rohirrim-transcript/", "Narration and the soldiers' lines: they call him the wraith, no living man, who bore no weapon and whom no weapon could smite."),
+    },
+    tags: {
+      flight: d("no", "He goes on foot through the snow by a hidden way out of the fortress; the wraith never flies, whatever frightened men say.", ["s1"]),
+      magic: d("no", "The wraith is a story his enemies tell. Helm is a living man with bare hands, no spell and no enchanted thing.", ["s2", "s0"]),
+      psychic: d("no", "The dread he spreads is ordinary fear of a killer in the dark; he reads no minds and controls nobody by thought.", ["s0"]),
+      aquatic: d("no", "He hunts across snowfields and through a siege camp; he neither fights under water nor commands it.", ["s0"]),
+      fire: d("no", "He kills with his bare hands in the cold and dark; he neither throws nor commands flame.", ["s0"]),
+      ice: d("no", "The Long Winter is weather he endures and hides in; he does not command cold, and it kills him in the end.", ["s0"]),
+      electric: d("no", "He has only his bare hands on these hunts; no lightning and no shock weapon.", ["s0"]),
+      tech: d("no", "He carries no weapon at all on the hunts, let alone a gadget, powered armor or electronics.", ["s3"]),
+      stealth: d("yes", "He leaves the besieged Hornburg by secret passages, stalks the enemy camp unseen in white and kills men one at a time.", ["s2", "s0"]),
+      teleport: d("no", "He seems to come from nowhere because he uses hidden passages and the dark; he walks every step of the way.", ["s2"]),
+      healing: d("no", "He goes out wounded and starving and gets no better; he closes no wounds, his own or other people's.", ["s1", "s0"]),
+      giants: d("no", "In his last stand he is drawn towering over the Dunlendings at more than seven feet, still short of the roughly eight-foot giants line, and he is a man of ordinary kind.", ["s2"]),
+      women: d("no", "Helm is male and is called king and he in the book and the film, so the women challenge does not apply.", ["s0"]),
+      red: d("no", "He is clad in white; the blood on his hands does not make red the color of his costume or body.", ["s2"]),
+      kids: d("no", "Helm is an old king with grown children, not a child or a student hero.", ["s0"]),
+      mortal: d("yes", "He only seems a ghost to his enemies. He is a living man with no special power, and he freezes to death like one.", ["s2", "s0"]),
+    }
+  },
   "lotr:Héra": {
     identity: "lotr:Héra",
     continuity: "The War of the Rohirrim (2024), a prequel to the Peter Jackson films, and The Lord of the Rings, Appendix A, counted the same",

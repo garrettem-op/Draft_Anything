@@ -988,6 +988,7 @@ lotr:Théoden | blade
 lotr:Éowyn | blade
 lotr:Éomer | blade
 lotr:Helm Hammerhand | fists
+lotr:Helm Hammerhand|Wraith of the Hornburg | fists | Blow out of the snow = smash #e8f4ff fin:hook | Silent stalk past the pickets = shadow #dfefff
 lotr:Héra | blade
 lotr:Wulf | blade
 lotr:Fréaláf Hildeson | blade

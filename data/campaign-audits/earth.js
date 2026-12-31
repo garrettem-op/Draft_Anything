@@ -1811,6 +1811,7 @@
  "actionmovies:Maturin": ["no", "Maturin acts through cosmic power, dreams and advice; Maturin has no power over earth, stone or sand."],
  "anime:Kurama": ["no", "Kurama fights with Tailed Beast Balls, claws and nine sweeping tails; Kurama has no power over earth, stone or sand."],
  "lotr:Helm Hammerhand": ["no", "Helm Hammerhand does not control earth, stone or sand and has no body of rock."],
+ "lotr:Helm Hammerhand|Wraith of the Hornburg": ["no", "He uses the snow and the hidden ways of the fortress; he moves no earth or stone by will."],
  "lotr:Héra": ["no", "Héra does not control earth, stone or sand and has no body of rock."],
  "lotr:Wulf": ["no", "Wulf does not control earth, stone or sand and has no body of rock."],
  "lotr:Fréaláf Hildeson": ["no", "Fréaláf Hildeson does not control earth, stone or sand and has no body of rock."],

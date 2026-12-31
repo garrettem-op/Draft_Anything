@@ -1811,6 +1811,7 @@
  "actionmovies:Maturin": ["yes", "It: Welcome to Derry, A Story of Derry (2026): he appears as a giant turtle of purple light.", "https://www.syfy.com/syfy-wire/it-welcome-to-derry-bonus-episode-shows-pennywise-mortal-enemy-maturin"],
  "anime:Kurama": ["yes", "Naruto (1999): it is the Nine-Tailed Fox, a giant fox with nine tails.", "https://naruto.fandom.com/wiki/Kurama"],
  "lotr:Helm Hammerhand": ["no", "Helm Hammerhand is not an animal and cannot turn into one."],
+ "lotr:Helm Hammerhand|Wraith of the Hornburg": ["no", "Men compare him to a snow-troll, but he is a man and never turns into an animal."],
  "lotr:Héra": ["no", "Héra is not an animal and cannot turn into one."],
  "lotr:Wulf": ["no", "Wulf is not an animal and cannot turn into one."],
  "lotr:Fréaláf Hildeson": ["no", "Fréaláf Hildeson is not an animal and cannot turn into one."],

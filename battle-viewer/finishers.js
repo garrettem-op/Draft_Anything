@@ -972,6 +972,7 @@ lotr:Elendil | Narsil | greatsword color=#ffe9a8 | @ The Silmarillion
 lotr:Anárion | Siege of Barad-dûr | squash obj=meteor color=#ff8a2a pose=point | @ The Silmarillion
 lotr:Éomer | Riders of Rohan | rampage ride=horse color=#c9a05a word="ROHAN!" | @ The Two Towers (2002)
 lotr:Helm Hammerhand | White Avalanche | avalanche color=#dff1ff | @ original move made for the game
+lotr:Helm Hammerhand|Wraith of the Hornburg | The Wraith! | wraith color=#dff1ff | @ Appendix A and The War of the Rohirrim (2024): the night hunts
 lotr:Héra | Full Gallop | rampage ride=horse self color=#7fb06a word="GALLOP!" | @ original move made for the game
 lotr:Wulf | Crossed Steel | crosscut color=#c8d2dc | @ original move made for the game
 lotr:Fréaláf Hildeson | Arrow Rain | airstrike obj=arrow color=#ffe9a8 pose=call | @ original move made for the game
