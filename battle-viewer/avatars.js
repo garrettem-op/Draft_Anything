@@ -195,7 +195,7 @@
       // A hand-written figure starts from a clean slate so derived extras do not pile on top of it.
       const kind = look.species || 'human';
       Object.assign(s, { species: kind, skin: TOY, ears: kind === 'human' ? 'human' : 'none', face: 'plain', back: null, aura: null, prop: null, headgear: null, helm: null, bare: kind === 'human' ? 0 : 1,
-        tail: 0, scarf: null, emblem: null, ghostly: 0, claws: 0, number: '', sleeveless: 0, shell: 0, tentacles: 0, comb: 0, spikes: 0, crest: null, visor: null, stripe: null, cape: null,
+        tail: 0, scarf: null, emblem: null, ghostly: 0, claws: 0, number: '', sleeveless: 0, shell: 0, tentacles: 0, comb: 0, spikes: 0, horn: 0, crest: null, visor: null, stripe: null, cape: null,
         eyes: null, cracks: 0, legs: null, belt: null, gloves: null, boots: null, mask: null, patch: null, chest: null, visorShape: null, arms4: 0, sleeves: null, collar: null, belly: null, earTip: null, lapels: null, top: null, trim: null, robe: null, drape: null, shoulders: null, tails: 0, dorsal: null, crackCol: null, fur: null, knife: 0 });
       if (kind !== 'human') s.hairStyle = 'none';
       Object.assign(s, look);
@@ -401,6 +401,8 @@
       none: () => {} };
     (ear[s.ears] || ear.none)();
     if (s.comb) { for (const d of [-6, 0, 6]) { circ(d, HY - 26, 5); fs('#d63a34'); } }
+    // One big horn on the brow, curving back: horn=1.
+    if (s.horn) { c.beginPath(); c.moveTo(-8, HY - 22); c.quadraticCurveTo(-6, HY - 46, 15, HY - 56); c.quadraticCurveTo(7, HY - 40, 9, HY - 22); c.closePath(); fs(s.hornCol || s.helm || '#e6dcc0'); }
     if (s.spikes) for (const d of [-16, -6, 6, 16]) { poly([[d - 4, HY - 20], [d, HY - 42 + Math.abs(d) * .5], [d + 4, HY - 20]]); fs(s.helm); }
 
     // Extra heads beside or around the main one (heads=2 a second head, 3 one on each side, 6 a cluster).
