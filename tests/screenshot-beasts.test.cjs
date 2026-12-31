@@ -51,3 +51,15 @@ test('the real heights are on record, and the giants tower over everyone in the 
   const r = n => tl.fighters.find(f => f.name === n).r;
   for (const n of ['Godzilla', 'Maturin', 'Kurama']) { assert.ok(r(n) > r('Hulk') * 1.3, n + ' over Hulk'); assert.ok(r(n) > r('Iron Man') * 2, n + ' over a man'); }
 });
+
+test('every dragon is drawn as a dragon, the water ones as serpents, and Horsea and Seadra as seahorses', () => {
+  const env = { characterAbilityTags: app.run('characterAbilityTags'), DA_BRAWL_COMBAT: app.run('DA_BRAWL_COMBAT'), DA_TIER_FILTER: app.run('DA_TIER_FILTER') };
+  const look = id => { const [who, form] = id.split('|'), i = who.indexOf(':');
+    const c = app.run(`(() => { const c = getCands(${JSON.stringify(who.slice(0, i))}).find(c => c.n === ${JSON.stringify(who.slice(i + 1))}); return ${form ? `{ ...c, n: ${JSON.stringify(form)}, variantBase: c.n }` : 'c'}; })()`);
+    return spec(describe(env, c)); };
+  for (const id of ['lotr:Smaug', 'lotr:Ancalagon the Black', 'lotr:Glaurung', 'games:Alduin', 'games:Spyro', 'games:Charizard', 'pokemon:Charizard', 'games:Charizard|Mega Charizard X', 'pokemon:Charizard|Mega Charizard X',
+    'harrypotter:Hungarian Horntail', 'harrypotter:Norbert (Norberta)', 'toons:Light Fury', 'toons:Dragon (Shrek)', 'pokemon:Dragonite']) { const s = look(id); assert.equal(s.face, 'dragon', id); assert.ok(!s.serpent, id); }
+  for (const id of ['anime:Shenron', 'toons:Mushu', 'pokemon:Dratini', 'pokemon:Dragonair', 'games:Zelda|Light Dragon Zelda', 'games:Ganondorf|Demon Dragon Ganondorf']) { const s = look(id); assert.equal(s.face, 'dragon', id); assert.ok(s.serpent, id); }
+  for (const id of ['pokemon:Horsea', 'pokemon:Seadra']) assert.equal(look(id).face, 'seahorse', id);
+  assert.equal(look('games:Zelda').serpent || 0, 0, 'the form does not change regular Zelda');
+});
