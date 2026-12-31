@@ -1793,6 +1793,18 @@
  "toons:Yogi Bear": ["no","Yogi Bear does not fight with a trained martial art or formal hand-to-hand combat."],
  "toons:Yosemite Sam": ["no","Yosemite Sam does not fight with a trained martial art or formal hand-to-hand combat."],
  "toons:Zuko": ["yes","Avatar: The Last Airbender (2005): Zuko fights with firebending, a martial art modelled on Northern Shaolin kung fu, trained by Iroh.","https://en.wikipedia.org/wiki/Zuko"],
- "toons:Zuko|Blue Spirit Zuko": ["no","Blue Spirit Zuko, a form of Zuko: does not fight with a trained martial art in this form."]
+ "toons:Zuko|Blue Spirit Zuko": ["no","Blue Spirit Zuko, a form of Zuko: does not fight with a trained martial art in this form."],
+ "lotr:Helm Hammerhand": ["no", "Helm wins by raw strength and temper in a brawl, not by a trained fighting art."],
+ "lotr:Héra": ["no", "Héra does not fight with a named martial art or a formal hand-to-hand style."],
+ "lotr:Wulf": ["no", "Wulf does not fight with a named martial art or a formal hand-to-hand style."],
+ "lotr:Fréaláf Hildeson": ["no", "Fréaláf Hildeson does not fight with a named martial art or a formal hand-to-hand style."],
+ "lotr:Olwyn": ["no", "Olwyn does not fight with a named martial art or a formal hand-to-hand style."],
+ "lotr:Haleth": ["no", "Haleth does not fight with a named martial art or a formal hand-to-hand style."],
+ "lotr:Háma": ["no", "Háma does not fight with a named martial art or a formal hand-to-hand style."],
+ "lotr:Freca": ["no", "Freca does not fight with a named martial art or a formal hand-to-hand style."],
+ "lotr:General Targg": ["no", "General Targg does not fight with a named martial art or a formal hand-to-hand style."],
+ "lotr:Lord Thorne": ["no", "Lord Thorne does not fight with a named martial art or a formal hand-to-hand style."],
+ "lotr:Shank": ["no", "Shank does not fight with a named martial art or a formal hand-to-hand style."],
+ "lotr:Wrot": ["no", "Wrot does not fight with a named martial art or a formal hand-to-hand style."]
 };
 })(typeof window!=='undefined'?window:globalThis);

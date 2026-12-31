@@ -1793,6 +1793,18 @@
  "toons:Yogi Bear": ["no","Yogi Bear does not fire a handheld firearm or blaster in combat."],
  "toons:Yosemite Sam": ["yes","Hare Trigger (1945) onward: Yosemite Sam fights Bugs Bunny with his twin six-shooters.","https://en.wikipedia.org/wiki/Yosemite_Sam"],
  "toons:Zuko": ["no","Zuko does not fire a handheld firearm or blaster in combat."],
- "toons:Zuko|Blue Spirit Zuko": ["no","Blue Spirit Zuko, a form of Zuko: does not fire a handheld firearm or blaster in this form."]
+ "toons:Zuko|Blue Spirit Zuko": ["no","Blue Spirit Zuko, a form of Zuko: does not fire a handheld firearm or blaster in this form."],
+ "lotr:Helm Hammerhand": ["no", "Helm Hammerhand lives in a world without guns or blasters."],
+ "lotr:Héra": ["no", "Héra lives in a world without guns or blasters."],
+ "lotr:Wulf": ["no", "Wulf lives in a world without guns or blasters."],
+ "lotr:Fréaláf Hildeson": ["no", "Fréaláf Hildeson lives in a world without guns or blasters."],
+ "lotr:Olwyn": ["no", "Olwyn lives in a world without guns or blasters."],
+ "lotr:Haleth": ["no", "Haleth lives in a world without guns or blasters."],
+ "lotr:Háma": ["no", "Háma lives in a world without guns or blasters."],
+ "lotr:Freca": ["no", "Freca lives in a world without guns or blasters."],
+ "lotr:General Targg": ["no", "General Targg lives in a world without guns or blasters."],
+ "lotr:Lord Thorne": ["no", "Lord Thorne lives in a world without guns or blasters."],
+ "lotr:Shank": ["no", "Shank lives in a world without guns or blasters."],
+ "lotr:Wrot": ["no", "Wrot lives in a world without guns or blasters."]
 };
 })(typeof window!=='undefined'?window:globalThis);

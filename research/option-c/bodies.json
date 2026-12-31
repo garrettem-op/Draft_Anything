@@ -717,6 +717,10 @@
   "mcu:Hulk|Maestro Hulk": {
    "grade": "extreme",
    "mechanism": "Impenetrable gamma hide"
+  },
+  "lotr:Helm Hammerhand": {
+   "grade": "hardy",
+   "mechanism": "Endured cold, hunger and wounds through a winter siege"
   }
  },
  "noDurability": {

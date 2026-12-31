@@ -1793,6 +1793,18 @@
  "toons:Yogi Bear": ["yes","Yogi Bear is a bear in The Huckleberry Hound Show (1958).","https://en.wikipedia.org/wiki/Yogi_Bear"],
  "toons:Yosemite Sam": ["no","Yosemite Sam is not an animal or creature and cannot turn into one."],
  "toons:Zuko": ["no","Zuko is not an animal or creature and cannot turn into one."],
- "toons:Zuko|Blue Spirit Zuko": ["no","Blue Spirit Zuko, a form of Zuko: is not an animal or creature in this form."]
+ "toons:Zuko|Blue Spirit Zuko": ["no","Blue Spirit Zuko, a form of Zuko: is not an animal or creature in this form."],
+ "lotr:Helm Hammerhand": ["no", "Helm Hammerhand is not an animal and cannot turn into one."],
+ "lotr:Héra": ["no", "Héra is not an animal and cannot turn into one."],
+ "lotr:Wulf": ["no", "Wulf is not an animal and cannot turn into one."],
+ "lotr:Fréaláf Hildeson": ["no", "Fréaláf Hildeson is not an animal and cannot turn into one."],
+ "lotr:Olwyn": ["no", "Olwyn is not an animal and cannot turn into one."],
+ "lotr:Haleth": ["no", "Haleth is not an animal and cannot turn into one."],
+ "lotr:Háma": ["no", "Háma is not an animal and cannot turn into one."],
+ "lotr:Freca": ["no", "Freca is not an animal and cannot turn into one."],
+ "lotr:General Targg": ["no", "General Targg is not an animal and cannot turn into one."],
+ "lotr:Lord Thorne": ["no", "Lord Thorne is not an animal and cannot turn into one."],
+ "lotr:Shank": ["no", "Shank is an orc, a speaking soldier of Mordor, and not an animal or a creature that turns into one."],
+ "lotr:Wrot": ["no", "Wrot is an orc, a speaking soldier of Mordor, and not an animal or a creature that turns into one."]
 };
 })(typeof window!=='undefined'?window:globalThis);

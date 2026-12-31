@@ -985,6 +985,18 @@ lotr:Anárion | blade
 lotr:Théoden | blade
 lotr:Éowyn | blade
 lotr:Éomer | blade
+lotr:Helm Hammerhand | fists
+lotr:Héra | blade
+lotr:Wulf | blade
+lotr:Fréaláf Hildeson | blade
+lotr:Olwyn | blade
+lotr:Haleth | blade
+lotr:Háma | blade
+lotr:Freca | fists
+lotr:General Targg | fists
+lotr:Lord Thorne | blade
+lotr:Shank | blade
+lotr:Wrot | fists
 lotr:Gríma Wormtongue | fists
 lotr:Treebeard | brute | Arboreal crushing and smashing = smash #a5d36a fin:slam | Hurled masonry = quake pose:lift rain
 lotr:Quickbeam | brute | Rending masonry and metal with giant… => Breaking of Isengard = quake pose:lift rain @ https://irc.tolkiengateway.net/wiki/Battle_of_Isengard

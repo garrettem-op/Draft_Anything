@@ -1793,6 +1793,18 @@
  "toons:Yogi Bear": ["no","Yogi Bear is not undead, a ghost or a spirit of the dead."],
  "toons:Yosemite Sam": ["no","Yosemite Sam is not undead, a ghost or a spirit of the dead."],
  "toons:Zuko": ["no","Zuko is not undead, a ghost or a spirit of the dead."],
- "toons:Zuko|Blue Spirit Zuko": ["no","Blue Spirit Zuko, a form of Zuko: is not undead, a ghost or a spirit of the dead in this form."]
+ "toons:Zuko|Blue Spirit Zuko": ["no","Blue Spirit Zuko, a form of Zuko: is not undead, a ghost or a spirit of the dead in this form."],
+ "lotr:Helm Hammerhand": ["no", "Helm is a living king; the tale that his wraith walked the Deep is a legend his enemies told after his death."],
+ "lotr:Héra": ["no", "Héra is not undead, a ghost or a spirit of the dead."],
+ "lotr:Wulf": ["no", "Wulf is not undead, a ghost or a spirit of the dead."],
+ "lotr:Fréaláf Hildeson": ["no", "Fréaláf Hildeson is not undead, a ghost or a spirit of the dead."],
+ "lotr:Olwyn": ["no", "Olwyn is not undead, a ghost or a spirit of the dead."],
+ "lotr:Haleth": ["no", "Haleth is not undead, a ghost or a spirit of the dead."],
+ "lotr:Háma": ["no", "Háma is not undead, a ghost or a spirit of the dead."],
+ "lotr:Freca": ["no", "Freca is not undead, a ghost or a spirit of the dead."],
+ "lotr:General Targg": ["no", "General Targg is not undead, a ghost or a spirit of the dead."],
+ "lotr:Lord Thorne": ["no", "Lord Thorne is not undead, a ghost or a spirit of the dead."],
+ "lotr:Shank": ["no", "Shank is not undead, a ghost or a spirit of the dead."],
+ "lotr:Wrot": ["no", "Wrot is not undead, a ghost or a spirit of the dead."]
 };
 })(typeof window!=='undefined'?window:globalThis);

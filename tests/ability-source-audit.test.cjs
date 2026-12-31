@@ -61,7 +61,8 @@ const VAGUE_LONG = 'He has the power to fly through the sky at will.';
 // Moved 2026-12-22: owner ruling: Doctor Strange healing (Gorgerell self-healing spell).
 // Moved 2026-12-23: Mind Games rulings: Lucifer Morningstar, Mister Mxyzptlk and Anti-Monitor psychic.
 // Moved 2026-12-24: owner ruling: the Obscurus counts as magic.
-const PINNED_INDEX_DIGEST = '8015d4ba30062f106674d367b31806657f5eeab877aef0f42468f5b77fbc833b';
+// Moved 2026-12-31: The War of the Rohirrim characters added (stealth grants for Helm Hammerhand and Fréaláf Hildeson; CHARACTER_ABILITY_RECORDS_ROHIRRIM).
+const PINNED_INDEX_DIGEST = 'f1a8cd8db44a892fea76dd7e907ef67afda13cdb5c4c9d48c89e40f5e4caabc2';
 
 test('every host cited by an evidence record has a source type', () => {
   const types = new Set(CHARACTER_ABILITY_SOURCE_TYPES);

@@ -1793,6 +1793,18 @@
  "anime:Android 18": ["no", "She fights with ki blasts and martial arts and never swings a sword in any cited fight."],
  "anime:Krillin": ["no", "Krillin fights with ki techniques and martial arts; he never swings a sword in any cited fight."],
  "anime:Master Roshi": ["no", "Roshi fights with the Kamehameha, the Evil Containment Wave and Turtle School martial arts; he never swings a sword in any cited fight."],
- "anime:Master Roshi|MAX Power": ["no", "Roshi fights with the Kamehameha, the Evil Containment Wave and Turtle School martial arts; he never swings a sword in any cited fight."]
+ "anime:Master Roshi|MAX Power": ["no", "Roshi fights with the Kamehameha, the Evil Containment Wave and Turtle School martial arts; he never swings a sword in any cited fight."],
+ "lotr:Helm Hammerhand": ["no", "Helm is known for killing with his bare hands, and in the film with a war hammer, never with a sword."],
+ "lotr:Héra": ["yes", "The War of the Rohirrim (2024): Héra fights Wulf sword to sword in the duel that ends the siege.", "https://themoviespoiler.com/?p=4420"],
+ "lotr:Wulf": ["yes", "The War of the Rohirrim (2024): Wulf fights Héra with a sword in the duel that ends the siege.", "https://themoviespoiler.com/?p=4420"],
+ "lotr:Fréaláf Hildeson": ["yes", "The War of the Rohirrim (2024): Fréaláf cuts down Dunlendings with his sword.", "https://listofdeaths.fandom.com/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim"],
+ "lotr:Olwyn": ["no", "Olwyn fights with a shield and a dagger, and a dagger is not a sword."],
+ "lotr:Haleth": ["no", "Haleth fights with a battle axe, which is not a sword."],
+ "lotr:Háma": ["yes", "The War of the Rohirrim (2024): Háma cuts down Dunlendings with a sword.", "https://listofdeaths.fandom.com/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim"],
+ "lotr:Freca": ["no", "Freca settles his quarrel with Helm with his fists, not with a sword."],
+ "lotr:General Targg": ["no", "Targg is the general who plans the siege and keeps the men at work; his part in the story is command, with no sword duel."],
+ "lotr:Lord Thorne": ["no", "Thorne is a schemer who wins by betrayal; Héra beats him in a stable scuffle, not in a sword fight."],
+ "lotr:Shank": ["no", "Shank is a corpse-robber who relies on cunning and a snow troll, not on a sword."],
+ "lotr:Wrot": ["no", "Wrot brawls with his weight and strength and does not fight with a sword."]
 };
 })(typeof window!=='undefined'?window:globalThis);

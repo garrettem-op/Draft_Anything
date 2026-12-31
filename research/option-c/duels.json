@@ -946,6 +946,22 @@
      "Vegeta"
     ]
    ]
+  },
+  {
+   "favours": "lotr:Héra",
+   "over": "lotr:Wulf",
+   "kind": "win",
+   "target": [
+    0.55,
+    0.8
+   ],
+   "edge": 1.15,
+   "basis": [
+    [
+     "lotr:Héra",
+     "Wulf"
+    ]
+   ]
   }
  ]
 }

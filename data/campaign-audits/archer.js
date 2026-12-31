@@ -1793,6 +1793,18 @@
  "toons:Yogi Bear": ["no","Yogi Bear does not fight with a bow or crossbow."],
  "toons:Yosemite Sam": ["no","Yosemite Sam does not fight with a bow or crossbow."],
  "toons:Zuko": ["no","Zuko does not fight with a bow or crossbow."],
- "toons:Zuko|Blue Spirit Zuko": ["no","Blue Spirit Zuko, a form of Zuko: does not fight with a bow or crossbow in this form."]
+ "toons:Zuko|Blue Spirit Zuko": ["no","Blue Spirit Zuko, a form of Zuko: does not fight with a bow or crossbow in this form."],
+ "lotr:Helm Hammerhand": ["no", "Helm Hammerhand does not fight with a bow or crossbow."],
+ "lotr:Héra": ["yes", "The War of the Rohirrim (2024): with a mûmak at her heels, Héra shoots an arrow to rouse the lake creature that destroys it.", "https://themoviespoiler.com/?p=4420"],
+ "lotr:Wulf": ["yes", "The War of the Rohirrim (2024): Wulf shoots Prince Haleth with a bow in the battle for Edoras.", "https://listofdeaths.fandom.com/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim"],
+ "lotr:Fréaláf Hildeson": ["yes", "The War of the Rohirrim (2024): Fréaláf shoots Dunlendings with his bow.", "https://listofdeaths.fandom.com/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim"],
+ "lotr:Olwyn": ["no", "Olwyn does not fight with a bow or crossbow."],
+ "lotr:Haleth": ["no", "Haleth does not fight with a bow or crossbow."],
+ "lotr:Háma": ["yes", "The War of the Rohirrim (2024): Háma shoots Dunlendings with a bow.", "https://listofdeaths.fandom.com/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim"],
+ "lotr:Freca": ["no", "Freca does not fight with a bow or crossbow."],
+ "lotr:General Targg": ["no", "General Targg does not fight with a bow or crossbow."],
+ "lotr:Lord Thorne": ["no", "Lord Thorne does not fight with a bow or crossbow."],
+ "lotr:Shank": ["no", "Shank does not fight with a bow or crossbow."],
+ "lotr:Wrot": ["no", "Wrot does not fight with a bow or crossbow."]
 };
 })(typeof window!=='undefined'?window:globalThis);

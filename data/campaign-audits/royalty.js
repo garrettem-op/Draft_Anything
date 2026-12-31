@@ -1793,6 +1793,18 @@
  "toons:Yogi Bear": ["no","Yogi Bear holds no royal title by birth, marriage or reign."],
  "toons:Yosemite Sam": ["no","Yosemite Sam holds no royal title by birth, marriage or reign."],
  "toons:Zuko": ["yes","Avatar: The Last Airbender (2005): Zuko is the banished Prince of the Fire Nation and is crowned Fire Lord in the finale.","https://en.wikipedia.org/wiki/Zuko"],
- "toons:Zuko|Blue Spirit Zuko": ["yes","Avatar: The Last Airbender, 'The Blue Spirit' (2005): the masked Blue Spirit is Prince Zuko of the Fire Nation.","https://en.wikipedia.org/wiki/Zuko"]
+ "toons:Zuko|Blue Spirit Zuko": ["yes","Avatar: The Last Airbender, 'The Blue Spirit' (2005): the masked Blue Spirit is Prince Zuko of the Fire Nation.","https://en.wikipedia.org/wiki/Zuko"],
+ "lotr:Helm Hammerhand": ["yes", "The Return of the King, Appendix A: Helm reigns as the ninth King of Rohan.", "https://tolkiengateway.net/wiki/Helm"],
+ "lotr:Héra": ["yes", "The War of the Rohirrim (2024): Héra is the daughter of King Helm, a princess of Rohan by birth who is offered the crown and declines it.", "https://tolkiengateway.net/wiki/Helm%27s_daughter"],
+ "lotr:Wulf": ["no", "Wulf only calls himself King of Rohan after seizing Edoras by force; he has no royal birth and was never crowned."],
+ "lotr:Fréaláf Hildeson": ["yes", "The Return of the King, Appendix A: Fréaláf is crowned the tenth King of Rohan.", "https://tolkiengateway.net/wiki/Fr%C3%A9al%C3%A1f"],
+ "lotr:Olwyn": ["no", "Olwyn serves the royal house as lady-in-waiting and has no royal title of her own."],
+ "lotr:Haleth": ["yes", "The Return of the King, Appendix A: Haleth is the eldest son and heir of King Helm.", "https://tolkiengateway.net/wiki/Haleth_(son_of_Helm)"],
+ "lotr:Háma": ["yes", "The Return of the King, Appendix A: Háma is the second son of King Helm.", "https://tolkiengateway.net/wiki/H%C3%A1ma_(son_of_Helm)"],
+ "lotr:Freca": ["no", "Freca only claims descent from an old king; he is a lord with no royal title."],
+ "lotr:General Targg": ["no", "General Targg holds no royal title by birth, marriage or reign."],
+ "lotr:Lord Thorne": ["no", "Thorne is a lord under the king, with no royal title."],
+ "lotr:Shank": ["no", "Shank holds no royal title by birth, marriage or reign."],
+ "lotr:Wrot": ["no", "Wrot holds no royal title by birth, marriage or reign."]
 };
 })(typeof window!=='undefined'?window:globalThis);

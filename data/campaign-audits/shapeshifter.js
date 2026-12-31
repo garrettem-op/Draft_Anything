@@ -1793,6 +1793,18 @@
  "toons:Yogi Bear": ["no","Yogi Bear cannot change into other people, creatures or objects."],
  "toons:Yosemite Sam": ["no","Yosemite Sam cannot change into other people, creatures or objects."],
  "toons:Zuko": ["no","Zuko cannot change into other people, creatures or objects."],
- "toons:Zuko|Blue Spirit Zuko": ["no","Blue Spirit Zuko, a form of Zuko: cannot change into other people, creatures or objects in this form."]
+ "toons:Zuko|Blue Spirit Zuko": ["no","Blue Spirit Zuko, a form of Zuko: cannot change into other people, creatures or objects in this form."],
+ "lotr:Helm Hammerhand": ["no", "Helm Hammerhand cannot change into other people, creatures or objects."],
+ "lotr:Héra": ["no", "Héra cannot change into other people, creatures or objects."],
+ "lotr:Wulf": ["no", "Wulf cannot change into other people, creatures or objects."],
+ "lotr:Fréaláf Hildeson": ["no", "Fréaláf Hildeson cannot change into other people, creatures or objects."],
+ "lotr:Olwyn": ["no", "Olwyn cannot change into other people, creatures or objects."],
+ "lotr:Haleth": ["no", "Haleth cannot change into other people, creatures or objects."],
+ "lotr:Háma": ["no", "Háma cannot change into other people, creatures or objects."],
+ "lotr:Freca": ["no", "Freca cannot change into other people, creatures or objects."],
+ "lotr:General Targg": ["no", "General Targg cannot change into other people, creatures or objects."],
+ "lotr:Lord Thorne": ["no", "Lord Thorne cannot change into other people, creatures or objects."],
+ "lotr:Shank": ["no", "Shank cannot change into other people, creatures or objects."],
+ "lotr:Wrot": ["no", "Wrot cannot change into other people, creatures or objects."]
 };
 })(typeof window!=='undefined'?window:globalThis);
