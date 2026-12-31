@@ -16,3 +16,10 @@ test('documented results hold, and Helm is a peer of Éomer and Boromir', () => 
   for (const k of ['freca', 'thorne', 'wrot']) assert.ok(r[k] > .85, k + ' ' + r[k]);
   for (const k of ['eomer', 'boromir']) assert.ok(r[k] > .35 && r[k] < .65, k + ' ' + r[k]);
 });
+
+test('all twelve have a height, and the drawn figures stand in the same order', async () => {
+  const { REAL } = await import('../battle-viewer/open/sizes.js'), looks = require('../battle-viewer/looks.js');
+  const ids = 'shank olwyn hera lord-thorne hama general-targg frealaf-hildeson wulf freca wrot haleth helm-hammerhand'.split(' ').map(x => 'lotr:' + x);
+  for (const id of ids) assert.ok(REAL[id] && looks[id].height, id);
+  for (let i = 1; i < ids.length; i++) assert.ok(REAL[ids[i]] >= REAL[ids[i - 1]] && looks[ids[i]].height >= looks[ids[i - 1]].height, ids[i]);
+});
