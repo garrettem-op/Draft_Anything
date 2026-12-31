@@ -18166,9 +18166,462 @@ const CHARACTER_ABILITY_RECORDS_ROHIRRIM = {
     }
   ]
 };
+const CHARACTER_ABILITY_RECORDS_THEBOYS = {
+  "theboys:Homelander": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies faster than sound, at a cited top speed of about 1,200 miles per hour, and brings down a jet in the air (S1E1).",
+      "source": "https://www.cbr.com/the-boys-best-powers-ranked/",
+      "continuity": "Homelander of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Uranium radiation shuts his powers down for a time (S5E4)"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Heals from wounds far faster than a human; superhuman healing is among his listed powers.",
+      "source": "https://the-boys.fandom.com/wiki/Homelander",
+      "continuity": "Homelander of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Uranium radiation shuts his powers down for a time (S5E4)"
+    }
+  ],
+  "theboys:Starlight": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Lifts off on her own light against Soldier Boy (S3E8) and flies with more control in season 5.",
+      "source": "https://en.wikipedia.org/wiki/Starlight_(The_Boys)",
+      "continuity": "Starlight of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Weaker with no electricity nearby"
+    },
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-control"
+      ],
+      "kind": "electric-control",
+      "feat": "Draws electricity out of nearby power lines and lamps and turns it into blasts.",
+      "source": "https://en.wikipedia.org/wiki/Starlight_(The_Boys)",
+      "continuity": "Starlight of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Weaker with no electricity nearby"
+    }
+  ],
+  "theboys:Frenchie": [
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "Builds the Boys' weapons and traps: explosives, an electrified cage for Translucent (S1) and the uranium rig that changes Kimiko (S5E7).",
+      "source": "https://the-boys.fandom.com/wiki/Frenchie",
+      "continuity": "Frenchie of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Drugs and guilt"
+    }
+  ],
+  "theboys:Kimiko": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Regrows from almost anything: a snapped neck (S2E8), bullets, and being lasered in two by Homelander (S5E1).",
+      "source": "https://the-boys.fandom.com/wiki/Kimiko_Miyashiro",
+      "continuity": "Kimiko of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Loses her powers to Soldier Boy's blast (S3E4)"
+    }
+  ],
+  "theboys:A-Train": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Superhuman healing is among his listed powers and closes his injuries far faster than a human's.",
+      "source": "https://the-boys.fandom.com/wiki/A-Train",
+      "continuity": "A-Train of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "A weak heart"
+    }
+  ],
+  "theboys:The Deep": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "Talks with fish, dolphins, whales and octopuses mind to mind and calls them to fight (same ruling as Aquaman and Namor).",
+      "source": "https://en.wikipedia.org/wiki/The_Deep_(The_Boys)",
+      "continuity": "The Deep of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Of little use far from water"
+    },
+    {
+      "tag": "aquatic",
+      "tags": [
+        "water-breathing"
+      ],
+      "kind": "water-breathing",
+      "feat": "Breathes underwater through gills on his body and swims at superhuman speed.",
+      "source": "https://en.wikipedia.org/wiki/The_Deep_(The_Boys)",
+      "continuity": "The Deep of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Of little use far from water"
+    }
+  ],
+  "theboys:Black Noir": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Vought's silent assassin: he slips into guarded places without a sound and kills the bomber Naqib in his own hideout (S2E1).",
+      "source": "https://en.wikipedia.org/wiki/Black_Noir",
+      "continuity": "Black Noir of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Severe tree-nut allergy"
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Superhuman healing is among his listed powers; he walks away from an explosion that burned him.",
+      "source": "https://en.wikipedia.org/wiki/Black_Noir",
+      "continuity": "Black Noir of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Severe tree-nut allergy"
+    }
+  ],
+  "theboys:Black Noir II": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Unlike the first Black Noir he can fly, and does so in his fights in season 4 and Gen V season 2.",
+      "source": "https://the-boys.fandom.com/wiki/Black_Noir_II",
+      "continuity": "Black Noir II of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Narcolepsy: falls asleep without warning"
+    }
+  ],
+  "theboys:Soldier Boy": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Ageless since V-One, he recovers from decades of experiments and shakes off the supe-killing virus (S5E2).",
+      "source": "https://the-boys.fandom.com/wiki/Soldier_Boy",
+      "continuity": "Soldier Boy of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Old Russian music can set off his blast"
+    }
+  ],
+  "theboys:Stormfront": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies under her own power through her fights in season 2, chasing Kenji through an apartment block (S2E3).",
+      "source": "https://en.wikipedia.org/wiki/Stormfront_(The_Boys)",
+      "continuity": "Stormfront of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Overreaches once her past is exposed"
+    },
+    {
+      "tag": "electric",
+      "tags": [
+        "electric-control"
+      ],
+      "kind": "electric-control",
+      "feat": "Throws purple lightning from her hands, strong enough to bring down buildings and level crowds.",
+      "source": "https://en.wikipedia.org/wiki/Stormfront_(The_Boys)",
+      "continuity": "Stormfront of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Overreaches once her past is exposed"
+    }
+  ],
+  "theboys:Ryan Butcher": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Learns to fly and crosses from Russia to the United States in moments in season 5.",
+      "source": "https://www.looper.com/2149335/the-boys-season-5-ryan-butcher-power-explained/",
+      "continuity": "Ryan Butcher of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Poor control when he is upset"
+    }
+  ],
+  "theboys:Firecracker": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Superhuman healing is among her listed powers; she is soon back on air after Starlight beats her.",
+      "source": "https://the-boys.fandom.com/wiki/Firecracker",
+      "continuity": "Firecracker of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Her powers are weak for the Seven"
+    }
+  ],
+  "theboys:Sister Sage": [
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Her brain regrows from any damage, even a bullet through the head (S4E6).",
+      "source": "https://the-boys.fandom.com/wiki/Sister_Sage",
+      "continuity": "Sister Sage of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "No special strength"
+    }
+  ],
+  "theboys:Lamplighter": [
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "Takes any flame, from a lighter to his lamp staff, and throws it as a blaze hot enough to melt a steel door (S2E6).",
+      "source": "https://the-boys.fandom.com/wiki/Lamplighter",
+      "continuity": "Lamplighter of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Cannot make fire: he needs a flame to start from"
+    }
+  ],
+  "theboys:Translucent": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "invisibility"
+      ],
+      "kind": "invisibility",
+      "feat": "Turns completely invisible, which he uses to spy on people and strike unseen (S1E1).",
+      "source": "https://the-boys.fandom.com/wiki/Translucent",
+      "continuity": "Translucent of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Electricity stuns him"
+    }
+  ],
+  "theboys:Crimson Countess": [
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "Throws explosive red fireballs from her hands; one hits the wrong target at the theme park (S3E2).",
+      "source": "https://the-boys.fandom.com/wiki/Crimson_Countess",
+      "continuity": "Crimson Countess of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Needs a hand gesture to throw"
+    }
+  ],
+  "theboys:Mindstorm": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "Reads minds for miles around and locks people in endless nightmares with one look (S3E7).",
+      "source": "https://the-boys.fandom.com/wiki/Mindstorm",
+      "continuity": "Mindstorm of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Needs eye contact"
+    }
+  ],
+  "theboys:Tek Knight": [
+    {
+      "tag": "flight",
+      "tags": [
+        "powered-flight"
+      ],
+      "kind": "powered-flight",
+      "feat": "The jet pack on the comic Tek-Knight's armored suit carries him through the air (judgement call: comic only).",
+      "source": "https://looper.com/1425813/gen-v-how-tek-knight-really-look-according-the-boys-comic",
+      "continuity": "Tek Knight of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "His own tastes"
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "powered-armor"
+      ],
+      "kind": "powered-armor",
+      "feat": "The comic Tek-Knight has no powers and fights in an armored battle suit packed with gadgets; the show mentions the suit without showing it.",
+      "source": "https://looper.com/1425813/gen-v-how-tek-knight-really-look-according-the-boys-comic",
+      "continuity": "Tek Knight of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "His own tastes"
+    }
+  ],
+  "theboys:Bombsight": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies at speed and comes down on his enemies like a falling bomb, the move that gave him his name.",
+      "source": "https://nerdist.com/article/the-boys-vought-rising-supe-character-bombsight-explained/",
+      "continuity": "Bombsight of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Golden Geisha"
+    }
+  ],
+  "theboys:Marie Moreau": [
+    {
+      "tag": "healing",
+      "tags": [
+        "heals-others"
+      ],
+      "kind": "heals-others",
+      "feat": "Closes other people's wounds and restarts bodies by controlling their blood, first shown with her friend at Godolkin.",
+      "source": "https://the-boys.fandom.com/wiki/Marie_Moreau",
+      "continuity": "Marie Moreau of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Often has to cut herself to start"
+    }
+  ],
+  "theboys:Emma Meyer": [
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Shrinks to insect size to slip unseen into the secret prison called the Woods and find Sam (Gen V S1E4).",
+      "source": "https://the-boys.fandom.com/wiki/Emma_Meyer",
+      "continuity": "Emma Meyer of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Her size is tied to eating and to how she feels"
+    }
+  ],
+  "theboys:Cate Dunlap": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "Pushes commands into minds by touch, and later by voice and thought, and can read and erase memories.",
+      "source": "https://the-boys.fandom.com/wiki/Cate_Dunlap",
+      "continuity": "Cate Dunlap of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "Overuse hurts her and drains her"
+    }
+  ],
+  "theboys:Golden Boy": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Takes off on jets of flame from his feet and flies at high speed (Gen V S1E1).",
+      "source": "https://the-boys.fandom.com/wiki/Golden_Boy",
+      "continuity": "Golden Boy of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "His memories have been tampered with"
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "Wraps his whole body in flame, throws it from his hands and is immune to heat (Gen V S1E1).",
+      "source": "https://the-boys.fandom.com/wiki/Golden_Boy",
+      "continuity": "Golden Boy of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "His memories have been tampered with"
+    }
+  ],
+  "theboys:Cipher": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "mind-control"
+      ],
+      "kind": "mind-control",
+      "feat": "Takes over other people's bodies by will alone, running one man for years and Jordan in the middle of a fight (Gen V S2E4).",
+      "source": "https://www.gamesradar.com/entertainment/superhero-shows/gen-v-season-2-episode-4-explained-who-wins-the-fight-what-is-ciphers-power/",
+      "continuity": "Cipher of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+      "verification": "credible",
+      "audit": "2026-12-theboys",
+      "limitation": "His real body is burned and helpless until Marie heals it"
+    }
+  ]
+};
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS, CHARACTER_ABILITY_RECORDS_EDITING_HUB, CHARACTER_ABILITY_RECORDS_VERIFY_DC_1, CHARACTER_ABILITY_RECORDS_VERIFY_DC_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_1, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_4, CHARACTER_ABILITY_RECORDS_VERIFY_FLASH_THOR, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_1, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_2, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_1, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_2, CHARACTER_ABILITY_RECORDS_VERIFY_HARRYPOTTER_1, CHARACTER_ABILITY_RECORDS_VERIFY_LOTR_1, CHARACTER_ABILITY_RECORDS_VERIFY_POKEMON_1, CHARACTER_ABILITY_RECORDS_VERIFY_MUPPETS_1, CHARACTER_ABILITY_RECORDS_VERIFY_OPEN_1, CHARACTER_ABILITY_RECORDS_BEASTS, CHARACTER_ABILITY_RECORDS_ROHIRRIM]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS, CHARACTER_ABILITY_RECORDS_EDITING_HUB, CHARACTER_ABILITY_RECORDS_VERIFY_DC_1, CHARACTER_ABILITY_RECORDS_VERIFY_DC_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_1, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_4, CHARACTER_ABILITY_RECORDS_VERIFY_FLASH_THOR, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_1, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_2, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_1, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_2, CHARACTER_ABILITY_RECORDS_VERIFY_HARRYPOTTER_1, CHARACTER_ABILITY_RECORDS_VERIFY_LOTR_1, CHARACTER_ABILITY_RECORDS_VERIFY_POKEMON_1, CHARACTER_ABILITY_RECORDS_VERIFY_MUPPETS_1, CHARACTER_ABILITY_RECORDS_VERIFY_OPEN_1, CHARACTER_ABILITY_RECORDS_BEASTS, CHARACTER_ABILITY_RECORDS_ROHIRRIM, CHARACTER_ABILITY_RECORDS_THEBOYS]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
