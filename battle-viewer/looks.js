@@ -17,7 +17,7 @@
     dark: '#2a2a32', black: '#1c1c24', bone: '#e8e0d0', rust: '#a8492b', blond: '#d9b25a', ginger: '#c8642a', auburn: '#8a3a2a', toy: '#f6cf57', bronze: '#b08a3c', felt: '#56b947' };
   const KEY = { sp: 'species', hs: 'hairStyle', out: 'outfit', acc: 'accent', hg: 'headgear', h: 'height', vs: 'visorShape' };
   const SPECIES = { h: 'human', c: 'creature', r: 'robot' };
-  const COLOUR = new Set(['skin', 'hair', 'outfit', 'accent', 'helm', 'visor', 'cape', 'saber', 'sleeves', 'legs', 'belt', 'gloves', 'boots', 'mask', 'patch', 'eyes', 'chest', 'stripe', 'earTip', 'belly', 'nose', 'crest', 'collar', 'propCol', 'shellCol', 'trim', 'hornCol', 'robe', 'drape', 'shoulders', 'lapels']);
+  const COLOUR = new Set(['skin', 'hair', 'outfit', 'accent', 'helm', 'visor', 'cape', 'saber', 'sleeves', 'legs', 'belt', 'gloves', 'boots', 'mask', 'patch', 'eyes', 'chest', 'stripe', 'earTip', 'belly', 'nose', 'crest', 'collar', 'propCol', 'shellCol', 'trim', 'hornCol', 'robe', 'drape', 'shoulders', 'lapels', 'fur']);
   function parse(line) {
     const o = {};
     for (const tok of line.trim().split(/\s+/)) {
@@ -479,6 +479,19 @@
       'elendil': 'hg=helmetopen helm=silver crest=white hair=black out=navy chest=silver cape=navy back=cape prop=sword h=1.2',
       'gil-galad': 'hg=helmetopen helm=gold hair=black ears=elf out=blue chest=gold cape=blue back=cape prop=spear',
       'glorfindel': 'hair=gold hs=long ears=elf out=white chest=gold prop=sword aura=cosmic',
+      // The War of the Rohirrim (2024). fur= is a ragged fur mantle over the shoulders; prop=knife is a short blade.
+      'helm-hammerhand': 'hair=white hs=long hg=crown face=beard out=cream sleeveless=1 fur=white legs=brown belt=gold gloves=brown boots=dkbrown bulk=1.4 h=1.15',
+      'hera': 'hair=ginger hs=long hg=tiara helm=gold out=dkgreen sleeves=cream chest=bronze belt=brown gloves=brown boots=brown prop=sword',
+      'wulf': 'hair=black hs=long face=scar out=dark fur=dkbrown belt=brown gloves=dark boots=black prop=sword',
+      'frealaf-hildeson': 'hair=blond hs=ponytail face=beard out=green chest=bronze cape=dkgreen back=cape belt=brown gloves=brown boots=brown prop=sword bulk=1.1',
+      'olwyn': 'hair=grey hs=bun out=brown sleeves=tan belt=dkbrown gloves=dkbrown boots=dkbrown acc=bronze prop=shield knife',
+      'haleth': 'hg=helmetopen helm=bronze crest=dkgreen hair=blond face=beard out=dkgreen chest=bronze belt=brown gloves=brown boots=brown prop=axe bulk=1.3 h=1.08',
+      'hama': 'hair=blond hs=side out=green lapels=cream belt=brown gloves=brown boots=brown prop=bow bulk=0.92 h=0.96',
+      'freca': 'hair=dkbrown hs=short face=beard out=rust fur=brown belt=gold gloves=dkbrown boots=dkbrown bulk=1.5',
+      'general-targg': 'hair=grey hs=short face=beard out=grey chest=steel fur=dkbrown belt=dkbrown gloves=dark boots=dark prop=club propCol=steel bulk=1.2',
+      'lord-thorne': 'hair=brown hs=side face=moustache out=olive cape=dkgreen back=cape belt=gold boots=dkbrown prop=sword bulk=0.95',
+      'shank': 'skin=#9aa08c bald ears=elf face=fangs out=dkbrown stripe=tan belt=brown boots=dark prop=knife bulk=0.95 h=0.9',
+      'wrot': 'skin=#7f8878 bald ears=elf face=tusks bare out=dkbrown belt=brown boots=dark bulk=1.5 h=1.08',
     },
     harrypotter: {
       'nagini': 'sp=c skin=olive ears=none face=snout belly=sand tentacles bulk=1.1',

@@ -196,7 +196,7 @@
       const kind = look.species || 'human';
       Object.assign(s, { species: kind, skin: TOY, ears: kind === 'human' ? 'human' : 'none', face: 'plain', back: null, aura: null, prop: null, headgear: null, helm: null, bare: kind === 'human' ? 0 : 1,
         tail: 0, scarf: null, emblem: null, ghostly: 0, claws: 0, number: '', sleeveless: 0, shell: 0, tentacles: 0, comb: 0, spikes: 0, crest: null, visor: null, stripe: null, cape: null,
-        eyes: null, cracks: 0, legs: null, belt: null, gloves: null, boots: null, mask: null, patch: null, chest: null, visorShape: null, arms4: 0, sleeves: null, collar: null, belly: null, earTip: null, lapels: null, top: null, trim: null, robe: null, drape: null, shoulders: null });
+        eyes: null, cracks: 0, legs: null, belt: null, gloves: null, boots: null, mask: null, patch: null, chest: null, visorShape: null, arms4: 0, sleeves: null, collar: null, belly: null, earTip: null, lapels: null, top: null, trim: null, robe: null, drape: null, shoulders: null, fur: null, knife: 0 });
       if (kind !== 'human') s.hairStyle = 'none';
       Object.assign(s, look);
       if (kind !== 'human') { if (look.outfit) s.bare = look.bare || 0; else s.outfit = s.skin; }
@@ -314,11 +314,13 @@
       if (s.lapels) { poly([[-11, 9], [11, 9], [0, 31]]); fs(s.lapels); }
       // Tall shoulder pieces that sweep out and curl up to a point.
       if (s.shoulders) for (const d of [-1, 1]) { c.beginPath(); c.moveTo(d * (bw - 7), 9); c.quadraticCurveTo(d * (bw + 14), 14, d * (bw + 23), -7); c.quadraticCurveTo(d * (bw + 27), 14, d * (bw + 10), 22); c.quadraticCurveTo(d * (bw - 2), 22, d * (bw - 7), 9); c.closePath(); fs(s.shoulders); }
+      // A ragged fur mantle: a ring of tufts from shoulder to shoulder.
+      if (s.fur) { const n = 7, w = bw + 7; c.beginPath(); c.moveTo(-w + 5, 6); c.lineTo(-w, 12); for (let i = 0; i < n; i++) { const a = -w + i * 2 * w / n, b = a + 2 * w / n, dip = 5 * (1 - Math.abs((a + b) / 2) / w); c.lineTo((a + b) / 2, 20 + dip); c.lineTo(b, i < n - 1 ? 14 + dip : 12); } c.lineTo(w - 5, 6); c.closePath(); fs(s.fur); }
       if (s.collar) { poly([[-12, 8], [-6, 15], [0, 9], [6, 15], [12, 8]]); fs(s.collar); }
       // what the figure carries (always in its left hand, the viewer's right)
       const px = bw + 8, py = 31;
       // In a fighting pose it goes where the hand goes, turning with the forearm.
-      const held = P && s.prop && !/^(shield|ball)$/.test(s.prop);
+      const held = P && s.prop && (s.knife || !/^(shield|ball)$/.test(s.prop));
       if (held) { const j = joints.af; c.save(); c.translate(j[4], j[5]); c.rotate((P.af[1] + 45) * RAD * (/^(staff|spear|trident|cobra|bow|gun)$/.test(s.prop) ? .45 : 1)); c.translate(s.prop === 'cobra' ? -43 : -px, s.prop === 'cobra' ? -23 : -py); }
       const stick = (x1, y1, x2, y2, col, w) => { c.beginPath(); c.moveTo(x1, y1); c.lineTo(x2, y2); c.lineWidth = w + 2.4; c.strokeStyle = INK; c.stroke(); c.lineWidth = w; c.strokeStyle = col; c.stroke(); c.strokeStyle = INK; c.lineWidth = 2.4; };
       if (s.prop === 'staff') { stick(px + 3, 48, px + 3, -22, '#8a5a30', 2.6); circ(px + 3, -25, 4.5); fs(AURA[s.aura] || '#bfe9ff'); }
@@ -337,6 +339,7 @@
       if (s.prop === 'wand') { stick(px, py, px + 11, py - 15, '#6a4a2a', 1.8); c.fillStyle = '#fff6c9'; circ(px + 12, py - 17, 2.6); c.fill(); }
       if (s.prop === 'saber') { stick(px, py + 2, px + 2, py - 4, '#8d8d95', 3); c.beginPath(); c.moveTo(px + 2, py - 5); c.lineTo(px + 9, py - 38); c.lineWidth = 7; c.strokeStyle = (s.saber || '#58b8ff') + '66'; c.stroke(); c.lineWidth = 3; c.strokeStyle = s.saber || '#58b8ff'; c.stroke(); c.lineWidth = 1.2; c.strokeStyle = '#fff'; c.stroke(); c.strokeStyle = INK; c.lineWidth = 2.4; }
       if (s.prop === 'sword') { stick(px + 1, py - 3, px + 8, py - 34, s.propCol ? vis(s.propCol) : '#d8dee8', 3); stick(px - 4, py - 5, px + 7, py - 2, '#8a6a2a', 2.4); }
+      if (s.prop === 'knife' || s.knife) { stick(px + 1, py - 3, px + 5, py - 19, '#d8dee8', 3); stick(px - 3, py - 5, px + 5, py - 3, '#6a4a2a', 2.2); }
       if (s.prop === 'spear') { stick(px + 3, 48, px + 3, -24, '#8a5a30', 2.2); poly([[px + 3, -34], [px + 7, -23], [px - 1, -23]]); fs('#d8dee8'); }
       if (s.prop === 'trident') { stick(px + 3, 48, px + 3, -18, '#c9a22e', 2.4); for (const d of [-5, 0, 5]) stick(px + 3 + d, -18, px + 3 + d, -30, '#c9a22e', 2); stick(px - 2, -18, px + 8, -18, '#c9a22e', 2); }
       if (s.prop === 'hammer') { stick(px + 2, py + 6, px + 2, py - 22, '#8a5a30', 2.6); rr(px - 8, py - 33, 20, 12, 2); fs('#9aa0ab'); }
