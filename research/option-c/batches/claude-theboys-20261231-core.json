@@ -1,0 +1,2306 @@
+{
+ "batchId": "Claude manual-research batch theboys-20261231-core (The Boys pool)",
+ "schemaVersion": 1,
+ "pool": "theboys",
+ "researchedBy": "Claude (claude-opus-5-6), 2026-12-31",
+ "method": "Wikipedia character, season and Gen V pages, The Boys Wiki (the-boys.fandom.com) and named press articles, read on 2026-12-31. The Prime Video series is the source; Gen V and the Ennis and Robertson comics count as depictions. Each feat names its season and episode.",
+ "characters": [
+  {
+   "id": "theboys:Homelander",
+   "continuity": "Homelander of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+   "summary": "Homelander was raised in a Vought laboratory and sold to America as its greatest hero. Leader of the Seven, he hides cruelty and a hunger for love behind a flag cape. He leaves Flight 37 to crash, takes over Vought and then the country, and is stripped of his powers by Kimiko's blast before Billy Butcher finishes him in the Oval Office.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Heat vision",
+     "Super strength",
+     "Supersonic flight (about 1,200 mph)",
+     "X-ray vision, blocked by zinc",
+     "Super hearing"
+    ],
+    "range": "melee / ranged energy"
+   },
+   "defense": {
+    "mechanisms": [
+     "Near-invulnerable body",
+     "Superhuman healing"
+    ]
+   },
+   "weaknesses": [
+    "Uranium radiation shuts his powers down for a time (S5E4)",
+    "High-pitched sound",
+    "Little real combat training behind his strength",
+    "A desperate need to be loved"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Supersonic flight"
+   ],
+   "limitations": [
+    "Cannot see through zinc",
+    "Zero hesitation, but also little discipline: Maeve, Butcher and Soldier Boy have all hurt him"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Homelander",
+     "supports": "Wikipedia: Homelander, his powers (flight, strength, near-invulnerability, heat vision, X-ray vision, hearing), costume, and story across the five seasons."
+    },
+    {
+     "url": "https://www.cbr.com/the-boys-best-powers-ranked/",
+     "supports": "CBR: The Boys powers ranked, with Homelander's flight at about 1,200 mph."
+    },
+    {
+     "url": "https://the-boys.fandom.com/wiki/Homelander",
+     "supports": "The Boys Wiki: Homelander, powers including superhuman healing, and fights by episode."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Boys_season_5",
+     "supports": "Wikipedia: The Boys season 5, episode summaries: radiation trap, V-One and his death."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Brought down the Baltimore mayor's jet in mid-air with his heat vision.",
+     "citation": "S1E1 (Wikipedia: Homelander)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "claim": "Held off Butcher, Soldier Boy and Hughie at Herogasm and broke free when they pinned him.",
+     "citation": "S3E6 (The Boys Wiki: Homelander)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 2
+    },
+    {
+     "claim": "Killed A-Train and lasered Kimiko in two at the detention camp.",
+     "citation": "S5E1 (Wikipedia: The Boys season 5)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 3
+    },
+    {
+     "claim": "Beat his own son Ryan in a full fight.",
+     "citation": "S5E3 (Wikipedia: The Boys season 5)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 3
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Black Noir",
+     "result": "win",
+     "citation": "See source",
+     "note": "S3E8",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "opponent": "A-Train",
+     "result": "win",
+     "citation": "See source",
+     "note": "S5E1",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 3
+    },
+    {
+     "opponent": "Ryan Butcher",
+     "result": "win",
+     "citation": "See source",
+     "note": "S5E3",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 3
+    },
+    {
+     "opponent": "Queen Maeve",
+     "result": "draw",
+     "citation": "See source",
+     "note": "S3E8: she bloodies him before Soldier Boy interrupts",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "opponent": "Soldier Boy",
+     "result": "draw",
+     "citation": "See source",
+     "note": "S3E6, with Butcher and Hughie on Soldier Boy's side",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "opponent": "Firecracker",
+     "result": "win",
+     "citation": "See source",
+     "note": "S5E5",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 3
+    },
+    {
+     "opponent": "Compound V Butcher",
+     "result": "loss",
+     "citation": "See source",
+     "note": "S5E8, after Kimiko's blast took his powers",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 3
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies faster than sound, at a cited top speed of about 1,200 miles per hour, and brings down a jet in the air (S1E1).",
+     "source": 1
+    },
+    {
+     "tag": "healing",
+     "claim": "Heals from wounds far faster than a human; superhuman healing is among his listed powers.",
+     "source": 2
+    }
+   ],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs."
+  },
+  {
+   "id": "theboys:Homelander|V-One Homelander",
+   "continuity": "Homelander of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2); form: V-One Homelander (The Boys S5E6-8 (2026): Homelander takes the original V-One serum)",
+   "summary": "Homelander after he takes V-One, the first Compound V and the serum that keeps Soldier Boy ageless. He no longer ages, is faster and stronger, and his heat vision burns hotter. He chokes out Soldier Boy, the one supe he could not beat before, and crowns himself a living god.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "V-One heat vision",
+     "V-One super strength",
+     "Supersonic flight",
+     "X-ray vision, blocked by zinc"
+    ],
+    "range": "melee / ranged energy"
+   },
+   "defense": {
+    "mechanisms": [
+     "Ageless V-One body",
+     "Superhuman healing"
+    ]
+   },
+   "weaknesses": [
+    "Kimiko's radioactive blast strips the Compound V from his blood (S5E8)"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Supersonic flight"
+   ],
+   "limitations": [
+    "Cannot see through zinc",
+    "Zero hesitation, but also little discipline: Maeve, Butcher and Soldier Boy have all hurt him"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Boys_season_5",
+     "supports": "Wikipedia: The Boys season 5, episodes 6-8: Homelander takes V-One, chokes Soldier Boy unconscious, and is depowered and killed in the finale."
+    },
+    {
+     "url": "https://nerdist.com/article/the-boys-plan-to-defeat-homelander-series-finale-chest-blast-radiation-kimiko/",
+     "supports": "Nerdist: the plan to strip Homelander's powers with Kimiko's radioactive blast."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Choked Soldier Boy unconscious.",
+     "citation": "S5E7 (Wikipedia: The Boys season 5)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "claim": "Took V-One and became ageless, faster and stronger.",
+     "citation": "S5E6 (Wikipedia: The Boys season 5)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Soldier Boy",
+     "result": "win",
+     "citation": "See source",
+     "note": "S5E7",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "opponent": "Irradiated Kimiko",
+     "result": "loss",
+     "citation": "See source",
+     "note": "S5E8: her blast strips his powers",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs.",
+   "formDifferences": "The V-One serum makes him ageless, faster and stronger, with more powerful heat vision; he overpowers Soldier Boy, who had matched him before."
+  },
+  {
+   "id": "theboys:Billy Butcher",
+   "continuity": "Billy Butcher of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+   "summary": "Billy Butcher is a former SAS man who blames Homelander for the loss of his wife Becca and leads the Boys, a crew of vigilantes that hunts supes for a living. Foul-mouthed, clever and merciless, he is brought back to decency mostly by Hughie. He takes Temp V to fight Homelander as an equal, ends up with something worse in his blood, and finally kills Homelander with a crowbar.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Crowbar",
+     "Special-forces close combat",
+     "Expert marksmanship",
+     "Planning and manipulation"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Hard-bitten endurance"
+    ]
+   },
+   "weaknesses": [
+    "An ordinary body in the early seasons",
+    "Hatred of supes clouds his judgement"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "On foot"
+   ],
+   "limitations": [
+    "Crowbar and bullets bounce off Stormfront and Starlight"
+   ],
+   "sources": [
+    {
+     "url": "https://the-boys.fandom.com/wiki/Billy_Butcher",
+     "supports": "The Boys Wiki: Billy Butcher, SAS training, skills, weapons by scene and fights by episode."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Billy_Butcher",
+     "supports": "Wikipedia: Billy Butcher, his history, the Boys, and his fight with Homelander."
+    },
+    {
+     "url": "https://www.slashfilm.com/2177564/the-boys-series-finale-deaths-explained/",
+     "supports": "SlashFilm: the series finale deaths, with Butcher killing Homelander with a crowbar."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Killed Homelander with a crowbar in the Oval Office once his powers were gone.",
+     "citation": "S5E8 (SlashFilm: finale deaths)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 2
+    },
+    {
+     "claim": "Fought Translucent blind, spitting blood to find him.",
+     "citation": "S1E1 (The Boys Wiki: Billy Butcher)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "claim": "Strangled his ex-squadmate Jock in hand-to-hand combat.",
+     "citation": "Butcher: A Short Film (The Boys Wiki: Billy Butcher)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Translucent",
+     "result": "win",
+     "citation": "See source",
+     "note": "S1E1, with Hughie's help",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "opponent": "Stormfront",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Crowbar and gunfire have no effect, S2E8",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "opponent": "Hughie Campbell",
+     "result": "win",
+     "citation": "See source",
+     "note": "Knocks him out with one punch, S3E8",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs."
+  },
+  {
+   "id": "theboys:Billy Butcher|Temp V Butcher",
+   "continuity": "Billy Butcher of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2); form: Temp V Butcher (The Boys season 3 (2022): Butcher takes V24, 24 hours of powers at a time)",
+   "summary": "Butcher on V24, also called Temp V, a drug that gives powers for a day. With heat vision, strength and tough skin of his own he beats Gunpowder, then goes toe to toe with Homelander at Herogasm. Each dose does more damage to his brain.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Gold heat vision",
+     "Temp V super strength",
+     "Super hearing",
+     "Crowbar"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Temp V durability, enough to trade blows with Homelander"
+    ]
+   },
+   "weaknesses": [
+    "Powers fade after 24 hours",
+    "Each dose damages his brain"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "On foot"
+   ],
+   "limitations": [
+    "Crowbar and bullets bounce off Stormfront and Starlight"
+   ],
+   "sources": [
+    {
+     "url": "https://the-boys.fandom.com/wiki/Billy_Butcher",
+     "supports": "The Boys Wiki: Butcher's V-24 powers (strength, durability, reflexes, heat vision), the fight with Gunpowder and blocking Homelander's heat vision."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Boys_season_3",
+     "supports": "Wikipedia: The Boys season 3, episode summaries: Temp V, Gunpowder, Herogasm and the tower."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Beat Gunpowder to death with his first dose of Temp V.",
+     "citation": "S3E2 (The Boys Wiki: Billy Butcher)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "claim": "Blocked Homelander's heat vision with his own and traded blows with him.",
+     "citation": "S3E6 (The Boys Wiki: Billy Butcher)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Gunpowder",
+     "result": "win",
+     "citation": "See source",
+     "note": "S3E2",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "opponent": "Homelander",
+     "result": "draw",
+     "citation": "See source",
+     "note": "S3E6, with Soldier Boy and Hughie on his side",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "opponent": "Soldier Boy",
+     "result": "loss",
+     "citation": "See source",
+     "note": "S3E8",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs.",
+   "formDifferences": "One day of Compound V gives him gold heat vision, super strength, speed and durability; he stops being an ordinary man, and the doses are killing him."
+  },
+  {
+   "id": "theboys:Billy Butcher|Compound V Butcher",
+   "continuity": "Billy Butcher of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2); form: Compound V Butcher (The Boys S4E8 to S5 (2024-2026): permanent Compound V turns his tumor into tentacles)",
+   "summary": "The dying Butcher whose tumor, fed by permanent Compound V, has become a mass of black tentacles under his skin. He tears Victoria Neuman apart with them, shrugs off Homelander's eye beams, knocks Soldier Boy down with a car and takes the final fight to the Oval Office.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Black tentacles from his chest and arms",
+     "Compound V super strength",
+     "Crowbar",
+     "Planning and manipulation"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Survived Homelander's eye beams (S5E1)"
+    ]
+   },
+   "weaknesses": [
+    "The tumor argues with him and is killing him"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "On foot"
+   ],
+   "limitations": [
+    "Crowbar and bullets bounce off Stormfront and Starlight"
+   ],
+   "sources": [
+    {
+     "url": "https://www.looper.com/2143005/the-boys-season-5-how-powerful-billy-butcher",
+     "supports": "Looper: how powerful Billy Butcher is in season 5: tentacles, strength and survival of Homelander's beams."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Boys_season_5",
+     "supports": "Wikipedia: The Boys season 5, episode summaries: the car against Soldier Boy, Bombsight's throw, Synapse, and the finale."
+    },
+    {
+     "url": "https://www.tvline.com/2252343/the-boys-main-characters-deaths-explained/",
+     "supports": "TVLine: the main deaths, with Neuman torn apart by Butcher in S4E8 and Homelander killed in the finale."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Tore Victoria Neuman in two with his tentacles.",
+     "citation": "S4E8 (TVLine: deaths explained)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 2
+    },
+    {
+     "claim": "Hit Soldier Boy with a car held in one tentacle.",
+     "citation": "S5E2 (Wikipedia: The Boys season 5)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 1
+    },
+    {
+     "claim": "Survived a direct hit from Homelander's eye beams.",
+     "citation": "S5E1 (Looper: Butcher's power)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Victoria Neuman",
+     "result": "win",
+     "citation": "See source",
+     "note": "S4E8",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 2
+    },
+    {
+     "opponent": "Bombsight",
+     "result": "loss",
+     "citation": "See source",
+     "note": "S5E6",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 1
+    },
+    {
+     "opponent": "Homelander",
+     "result": "win",
+     "citation": "See source",
+     "note": "S5E8, after Kimiko's blast",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 2
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs.",
+   "formDifferences": "Permanent Compound V turns his tumor into black tentacles that burst from his body, and gives him strength and durability enough to survive Homelander's beams."
+  },
+  {
+   "id": "theboys:Hughie Campbell",
+   "continuity": "Hughie Campbell of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+   "summary": "Hughie Campbell sells electronics until A-Train runs straight through his girlfriend Robin. Billy Butcher recruits him, and he blows up Translucent with explosives on his very first case. Anxious, loyal and stubborn, he falls in love with Starlight, keeps the Boys from turning into what they hunt, and makes the hardest call of all when Butcher goes too far.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Electronics know-how",
+     "Quick thinking under pressure",
+     "Talking people round"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Survives by nerve and luck"
+    ]
+   },
+   "weaknesses": [
+    "No powers and no combat training"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "On foot"
+   ],
+   "limitations": [
+    "Knocked cold by one Butcher punch (S3E8)"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Hughie_Campbell",
+     "supports": "Wikipedia: Hughie Campbell, his job, Robin's death, Translucent, Starlight and Temp V."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Boys_season_5",
+     "supports": "Wikipedia: The Boys season 5, the finale in which Hughie shoots Butcher."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Killed the bulletproof Translucent with explosives.",
+     "citation": "S1E2 (Wikipedia: Hughie Campbell)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "claim": "Stopped Butcher from releasing the supe-killing virus.",
+     "citation": "S5E8 (Wikipedia: The Boys season 5)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Translucent",
+     "result": "win",
+     "citation": "See source",
+     "note": "S1E2, with explosives already in place",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "opponent": "Billy Butcher",
+     "result": "win",
+     "citation": "See source",
+     "note": "S5E8, with a gun",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 1
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs."
+  },
+  {
+   "id": "theboys:Hughie Campbell|Temp V Hughie",
+   "continuity": "Hughie Campbell of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2); form: Temp V Hughie (The Boys season 3 (2022): Hughie takes V24)",
+   "summary": "Hughie on V24. He can blink from place to place, though his clothes stay behind, and is strong enough to punch through a man. He joins Butcher and Soldier Boy in pinning Homelander at Herogasm, and nearly forgets who he is trying to protect.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Teleporting himself, without his clothes",
+     "Temp V super strength",
+     "Quick thinking under pressure"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Temp V durability"
+    ]
+   },
+   "weaknesses": [
+    "Powers fade after 24 hours",
+    "His clothes never come along"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "On foot"
+   ],
+   "limitations": [
+    "Knocked cold by one Butcher punch (S3E8)"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Boys_season_3",
+     "supports": "Wikipedia: The Boys season 3, episode summaries: Hughie takes Temp V, teleports, fights in Russia and at Herogasm."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Hughie_Campbell",
+     "supports": "Wikipedia: Hughie Campbell, his Temp V powers of teleportation and strength."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Punched straight through a guard in the Russian lab.",
+     "citation": "S3E4 (Wikipedia: Hughie Campbell)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 1
+    },
+    {
+     "claim": "Helped Butcher and Soldier Boy pin Homelander.",
+     "citation": "S3E6 (Wikipedia: The Boys season 3)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "teleport",
+     "claim": "On Temp V he blinks from place to place, leaving his clothes behind (S3E4, S3E6).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs.",
+   "formDifferences": "One day of Compound V lets him teleport, leaving his clothes behind, and gives him super strength and tougher skin."
+  },
+  {
+   "id": "theboys:Starlight",
+   "continuity": "Starlight of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+   "summary": "Annie January grew up on the pageant circuit believing in heroes, then joined the Seven and found out what they were. She draws on electricity to throw blinding light, stands up to the Deep and Homelander, quits on camera and becomes the face of the resistance alongside Hughie and the Boys.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical"
+    ],
+    "techniques": [
+     "Light blasts",
+     "Drawing power from electricity",
+     "Blinding glow",
+     "Super strength",
+     "Flight on her own light"
+    ],
+    "range": "melee / ranged energy"
+   },
+   "defense": {
+    "mechanisms": [
+     "Bulletproof skin: took .50-caliber rounds"
+    ]
+   },
+   "weaknesses": [
+    "Weaker with no electricity nearby",
+    "Doubts and grief dim her powers"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Flight on her own light"
+   ],
+   "limitations": [
+    "Lost to Oh Father (S5E6)"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Starlight_(The_Boys)",
+     "supports": "Wikipedia: Starlight, electricity absorption, light blasts, flight, strength, and her break with the Seven."
+    },
+    {
+     "url": "https://the-boys.fandom.com/wiki/Starlight",
+     "supports": "The Boys Wiki: Starlight, height, powers and fights by episode."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Boys_season_5",
+     "supports": "Wikipedia: The Boys season 5, episode summaries: Cindy, Oh Father, Dogknott and the Deep."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Beat Firecracker in a televised fight.",
+     "citation": "S4E4 (The Boys Wiki: Starlight)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 1
+    },
+    {
+     "claim": "Blasted The Deep into the sea.",
+     "citation": "S5E8 (Wikipedia: The Boys season 5)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 2
+    },
+    {
+     "claim": "Beat Stormfront together with Maeve and Kimiko.",
+     "citation": "S2E8 (The Boys Wiki: Starlight)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Firecracker",
+     "result": "win",
+     "citation": "See source",
+     "note": "S4E4",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 1
+    },
+    {
+     "opponent": "The Deep",
+     "result": "win",
+     "citation": "See source",
+     "note": "S5E8",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 2
+    },
+    {
+     "opponent": "Oh Father",
+     "result": "loss",
+     "citation": "See source",
+     "note": "S5E6",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 2
+    },
+    {
+     "opponent": "Stormfront",
+     "result": "win",
+     "citation": "See source",
+     "note": "S2E8, with Maeve and Kimiko",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Lifts off on her own light against Soldier Boy (S3E8) and flies with more control in season 5.",
+     "source": 0
+    },
+    {
+     "tag": "electric",
+     "claim": "Draws electricity out of nearby power lines and lamps and turns it into blasts.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs."
+  },
+  {
+   "id": "theboys:Mother's Milk",
+   "continuity": "Mother's Milk of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+   "summary": "Marvin T. Milk is a former army field medic whose family was destroyed by Soldier Boy. Careful, tidy and principled, he is the conscience and the muscle of the Boys, takes over as leader when Butcher cannot be trusted, and gags the sonic preacher Oh Father in the final battle.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Field medicine",
+     "Trained hand-to-hand combat",
+     "Marksmanship",
+     "Keeping a team together"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Soldier's endurance"
+    ]
+   },
+   "weaknesses": [
+    "Anxiety and compulsions under stress",
+    "No powers"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "On foot"
+   ],
+   "limitations": [
+    "Collapses with a panic attack in season 4"
+   ],
+   "sources": [
+    {
+     "url": "https://the-boys.fandom.com/wiki/Mother%27s_Milk",
+     "supports": "The Boys Wiki: Mother's Milk, ex-medic, hand-to-hand combat, marksmanship and fights by episode."
+    },
+    {
+     "url": "https://www.slashfilm.com/2177564/the-boys-series-finale-deaths-explained/",
+     "supports": "SlashFilm: the series finale deaths, with Mother's Milk gagging Oh Father."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_The_Boys_characters",
+     "supports": "Wikipedia: List of The Boys characters, the Boys' military training and Mother's Milk's family history."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Won a camp fight club and beat Love Sausage.",
+     "citation": "S5E1 (The Boys Wiki: Mother's Milk)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "claim": "Gagged Oh Father so that his own scream destroyed him.",
+     "citation": "S5E8 (SlashFilm: finale deaths)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 1
+    },
+    {
+     "claim": "Shot Sister Sage in the head during the raid on Tek Knight's mansion.",
+     "citation": "S4E6 (The Boys Wiki: Mother's Milk)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Oh Father",
+     "result": "win",
+     "citation": "See source",
+     "note": "S5E8",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 1
+    },
+    {
+     "opponent": "Sister Sage",
+     "result": "win",
+     "citation": "See source",
+     "note": "Headshot, S4E6; she regrows her brain",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs."
+  },
+  {
+   "id": "theboys:Frenchie",
+   "continuity": "Frenchie of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+   "summary": "Serge, known as Frenchie, is the Boys' chemist, gunsmith and safecracker, a former hitman trying to make up for it. He is the first to see a person in Kimiko, works out how to trap Translucent, and gives his life in the uranium chamber so that she can end Homelander.",
+   "offense": {
+    "domains": [
+     "tech",
+     "physical"
+    ],
+    "techniques": [
+     "Homemade explosives",
+     "Chemistry and poisons",
+     "Marksmanship",
+     "Knives",
+     "Traps built for one supe at a time"
+    ],
+    "range": "ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Street-taught survival instinct"
+    ]
+   },
+   "weaknesses": [
+    "Drugs and guilt",
+    "No powers"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "On foot"
+   ],
+   "limitations": [
+    "Killed by Homelander (S5E7)"
+   ],
+   "sources": [
+    {
+     "url": "https://the-boys.fandom.com/wiki/Frenchie",
+     "supports": "The Boys Wiki: Frenchie, weapons, chemistry, explosives and fights by episode."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Frenchie_(The_Boys)",
+     "supports": "Wikipedia: Frenchie, his past, Kimiko and his role as weapons expert."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Boys_season_5",
+     "supports": "Wikipedia: The Boys season 5, the virus, the uranium chamber and his death."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Worked out how to capture and hold Translucent.",
+     "citation": "S1E2 (The Boys Wiki: Frenchie)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "claim": "Rebuilt the radiation treatment that armed Kimiko against Homelander.",
+     "citation": "S5E7 (Wikipedia: The Boys season 5)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 2
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Translucent",
+     "result": "win",
+     "citation": "See source",
+     "note": "Captured with electricity, S1",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "opponent": "Homelander",
+     "result": "loss",
+     "citation": "See source",
+     "note": "S5E7",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 2
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "tech",
+     "claim": "Builds the Boys' weapons and traps: explosives, an electrified cage for Translucent (S1) and the uranium rig that changes Kimiko (S5E7).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs."
+  },
+  {
+   "id": "theboys:Kimiko",
+   "continuity": "Kimiko of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+   "summary": "Kimiko Miyashiro was taken as a child by the Shining Light and turned into a weapon. Freed by the Boys, she stops speaking but not fighting: her body regrows from any wound. Frenchie becomes her closest friend, she finds her voice, and in the end her irradiated blast takes Homelander's powers away.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Super strength",
+     "Bare-handed combat",
+     "Leaping attacks"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Regeneration, even from being cut in two"
+    ]
+   },
+   "weaknesses": [
+    "Loses her powers to Soldier Boy's blast (S3E4)",
+    "Childhood trauma"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Superhuman leaps and sprints"
+   ],
+   "limitations": [
+    "Black Noir and Stormfront each beat her one on one"
+   ],
+   "sources": [
+    {
+     "url": "https://the-boys.fandom.com/wiki/Kimiko_Miyashiro",
+     "supports": "The Boys Wiki: Kimiko Miyashiro, regeneration, strength, combat skill and fights by episode."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Kimiko_Miyashiro",
+     "supports": "Wikipedia: Kimiko Miyashiro, her past, powers and story."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Boys_season_5",
+     "supports": "Wikipedia: The Boys season 5, episode summaries: lasered in two, Sheline and the finale."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Came back after Homelander lasered her in two.",
+     "citation": "S5E1 (Wikipedia: The Boys season 5)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 2
+    },
+    {
+     "claim": "Broke A-Train's leg.",
+     "citation": "S1E7 (The Boys Wiki: Kimiko)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "claim": "Beat Stormfront together with Maeve and Starlight.",
+     "citation": "S2E8 (The Boys Wiki: Kimiko)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "A-Train",
+     "result": "win",
+     "citation": "See source",
+     "note": "Breaks his leg, S1",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "opponent": "Black Noir",
+     "result": "loss",
+     "citation": "See source",
+     "note": "S1E5; she heals afterwards",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "opponent": "Stormfront",
+     "result": "loss",
+     "citation": "See source",
+     "note": "First fight, S2E3",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "opponent": "Homelander",
+     "result": "loss",
+     "citation": "See source",
+     "note": "S5E1",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 2
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "healing",
+     "claim": "Regrows from almost anything: a snapped neck (S2E8), bullets, and being lasered in two by Homelander (S5E1).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs."
+  },
+  {
+   "id": "theboys:Kimiko|Irradiated Kimiko",
+   "continuity": "Kimiko of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2); form: Irradiated Kimiko (The Boys S5E7-8 (2026): Kimiko undergoes Soldier Boy's uranium treatment)",
+   "summary": "Kimiko after Frenchie and Sister Sage put her through the same uranium treatment that changed Soldier Boy. She can now loose a radioactive blast from her chest that burns the Compound V out of anyone it hits. In the finale she uses it on Homelander, Ryan and Butcher at once.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Radioactive chest blast that strips powers",
+     "Super strength",
+     "Bare-handed combat"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Regeneration, even from being cut in two"
+    ]
+   },
+   "weaknesses": [
+    "The blast needs strong feeling to set it off"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Superhuman leaps and sprints"
+   ],
+   "limitations": [
+    "Black Noir and Stormfront each beat her one on one"
+   ],
+   "sources": [
+    {
+     "url": "https://nerdist.com/article/the-boys-plan-to-defeat-homelander-series-finale-chest-blast-radiation-kimiko/",
+     "supports": "Nerdist: the plan to defeat Homelander with Kimiko's radioactive chest blast."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Boys_season_5",
+     "supports": "Wikipedia: The Boys season 5, episodes 7-8: the treatment, Sage's test and the blast in the Oval Office."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Stripped Homelander of his powers with one blast.",
+     "citation": "S5E8 (Wikipedia: The Boys season 5)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 1
+    },
+    {
+     "claim": "Took Sister Sage's powers away in the first test.",
+     "citation": "S5E7 (Wikipedia: The Boys season 5)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "V-One Homelander",
+     "result": "win",
+     "citation": "See source",
+     "note": "S5E8: her blast strips his powers before Butcher finishes him",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 1
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs.",
+   "formDifferences": "Uranium treatment gives her a radioactive chest blast that strips Compound V powers, on top of her strength and regeneration."
+  },
+  {
+   "id": "theboys:A-Train",
+   "continuity": "A-Train of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+   "summary": "Reggie Franklin is A-Train, the man in the blue running suit, the fastest alive and desperate to stay that way. He kills Hughie's girlfriend by running through her, burns out his heart on Compound V, and slowly finds a conscience. He starts passing secrets to the Boys, saves Hughie's life, and dies standing up to Homelander.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Running past 1,000 mph",
+     "High-speed strikes",
+     "Perceiving the world in slow motion"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Superhuman healing",
+     "Body hardened for high speed"
+    ]
+   },
+   "weaknesses": [
+    "A weak heart",
+    "Compound V addiction"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Runs faster than sound"
+   ],
+   "limitations": [
+    "Heart attacks when he pushes too hard (S1E8)"
+   ],
+   "sources": [
+    {
+     "url": "https://the-boys.fandom.com/wiki/A-Train",
+     "supports": "The Boys Wiki: A-Train, speed above 1,000 mph, the race with Shockwave, healing and fights by episode."
+    },
+    {
+     "url": "https://www.denofgeek.com/tv/the-boys-what-is-every-supes-power",
+     "supports": "Den of Geek: what every supe's power is, with A-Train's super speed."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Boys_season_5",
+     "supports": "Wikipedia: The Boys season 5 premiere, his rescue of Hughie and death at Homelander's hands."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Ran past 1,000 mph; beat Shockwave at a clocked 829.9 mph.",
+     "citation": "S1E3 (The Boys Wiki: A-Train)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "claim": "Killed Blue Hawk by dragging him along the road at full speed.",
+     "citation": "S3E6 (The Boys Wiki: A-Train)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "claim": "Carried Hughie and the others out from under Homelander.",
+     "citation": "S5E1 (Wikipedia: The Boys season 5)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 2
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Kimiko",
+     "result": "loss",
+     "citation": "See source",
+     "note": "She breaks his leg, S1",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "opponent": "Homelander",
+     "result": "loss",
+     "citation": "See source",
+     "note": "S5E1",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 2
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "healing",
+     "claim": "Superhuman healing is among his listed powers and closes his injuries far faster than a human's.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs."
+  },
+  {
+   "id": "theboys:The Deep",
+   "continuity": "The Deep of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+   "summary": "Kevin is the Deep, a hero in a green scaled suit who can breathe underwater and talk to sea life, and who is mostly used to sell theme parks. Thrown out of the Seven for assault, he crawls back through a cult, a book tour and whatever Homelander tells him to do. The ocean itself has the last word.",
+   "offense": {
+    "domains": [
+     "physical",
+     "sea life"
+    ],
+    "techniques": [
+     "Calling sea creatures to fight",
+     "Super strength",
+     "Fast swimming"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Superhuman durability, even in deep water"
+    ]
+   },
+   "weaknesses": [
+    "Of little use far from water",
+    "His gills are sensitive",
+    "Easily flattered and led"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Superhuman swimming"
+   ],
+   "limitations": [
+    "Blasted into the sea by Starlight and killed by an octopus (S5E8)"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Deep_(The_Boys)",
+     "supports": "Wikipedia: The Deep, gills, communication with sea life, strength, swimming and his story."
+    },
+    {
+     "url": "https://www.slashfilm.com/2177564/the-boys-series-finale-deaths-explained/",
+     "supports": "SlashFilm: finale deaths, with the Deep dragged down by the sea creatures he betrayed."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Boys_season_5",
+     "supports": "Wikipedia: The Boys season 5, episode summaries: Black Noir II and Starlight."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Killed the second Black Noir in a close fight.",
+     "citation": "S5E6 (Wikipedia: The Boys season 5)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 2
+    },
+    {
+     "claim": "Sent a whale and sharks after the Boys' speedboat.",
+     "citation": "S2E3 (Wikipedia: The Deep)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Black Noir II",
+     "result": "win",
+     "citation": "See source",
+     "note": "S5E6",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 2
+    },
+    {
+     "opponent": "Starlight",
+     "result": "loss",
+     "citation": "See source",
+     "note": "S5E8",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 2
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "psychic",
+     "claim": "Talks with fish, dolphins, whales and octopuses mind to mind and calls them to fight (same ruling as Aquaman and Namor).",
+     "source": 0
+    },
+    {
+     "tag": "aquatic",
+     "claim": "Breathes underwater through gills on his body and swims at superhuman speed.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs."
+  },
+  {
+   "id": "theboys:Queen Maeve",
+   "continuity": "Queen Maeve of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+   "summary": "Maggie Shaw is Queen Maeve, sold as a warrior princess and worn down by years beside Homelander. She stops a truck with her body, leaks secrets to the Boys, trains in private, and when the time comes makes Homelander bleed. She throws herself and Soldier Boy out of the tower to save everyone, and gets to live a quiet life.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Short sword",
+     "Super strength",
+     "Master martial arts",
+     "Superhuman leaps"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Stopped an armored truck with her body",
+     "Bulletproof armor and wristguards"
+    ]
+   },
+   "weaknesses": [
+    "Cynicism and drink",
+    "Lost her powers and an eye (S3E8)"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Superhuman leaps"
+   ],
+   "limitations": [
+    "Falls short of Homelander's raw strength"
+   ],
+   "sources": [
+    {
+     "url": "https://the-boys.fandom.com/wiki/Queen_Maeve",
+     "supports": "The Boys Wiki: Queen Maeve, strength, martial arts, short sword, armor and fights by episode."
+    },
+    {
+     "url": "https://screenrant.com/boys-seven-comics-amazon-prime-show-comparison/",
+     "supports": "Screen Rant: the Seven on TV and in the comics, with Maeve's red hair and star-marked shoulder plates."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Boys_season_3",
+     "supports": "Wikipedia: The Boys season 3 finale, her fight with Homelander and fall with Soldier Boy."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Bloodied Homelander in single combat.",
+     "citation": "S3E8 (Wikipedia: The Boys season 3)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 2
+    },
+    {
+     "claim": "Tackled Soldier Boy out of Vought Tower as he was about to explode.",
+     "citation": "S3E8 (Wikipedia: The Boys season 3)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 2
+    },
+    {
+     "claim": "Beat Stormfront together with Kimiko and Starlight.",
+     "citation": "S2E8 (The Boys Wiki: Queen Maeve)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Homelander",
+     "result": "draw",
+     "citation": "See source",
+     "note": "S3E8: Soldier Boy interrupts",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 2
+    },
+    {
+     "opponent": "Stormfront",
+     "result": "win",
+     "citation": "See source",
+     "note": "S2E8, with Kimiko and Starlight",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "opponent": "Black Noir",
+     "result": "win",
+     "citation": "See source",
+     "note": "Stops him with an almond bar, S2E7",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs."
+  },
+  {
+   "id": "theboys:Black Noir",
+   "continuity": "Black Noir of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+   "summary": "Earving, a Payback veteran, has worn the mask of Black Noir ever since Soldier Boy beat him so badly that he lost his voice. The Seven's silent assassin fears only two things, tree nuts and Soldier Boy. He keeps cartoon friends for company, and dies because he told Homelander a truth too late.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Knives",
+     "Silent infiltration",
+     "Expert martial arts",
+     "Super strength"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Superhuman durability",
+     "Superhuman healing"
+    ]
+   },
+   "weaknesses": [
+    "Severe tree-nut allergy",
+    "Fear of Soldier Boy"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Silent movement"
+   ],
+   "limitations": [
+    "Mute since 1984"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Black_Noir",
+     "supports": "Wikipedia: Black Noir, his history with Payback, injuries, powers and death."
+    },
+    {
+     "url": "https://the-boys.fandom.com/wiki/Black_Noir",
+     "supports": "The Boys Wiki: Black Noir, stealth, martial arts, knives, allergy and fights by episode."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Beat Kimiko one on one.",
+     "citation": "S1E5 (The Boys Wiki: Black Noir)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 1
+    },
+    {
+     "claim": "Tracked down and killed the supe bomber Naqib.",
+     "citation": "S2E1 (The Boys Wiki: Black Noir)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 1
+    },
+    {
+     "claim": "Led Payback in overpowering Soldier Boy.",
+     "citation": "Nicaragua, 1984, shown in S3E7 (Wikipedia: Black Noir)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Kimiko",
+     "result": "win",
+     "citation": "See source",
+     "note": "S1E5",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 1
+    },
+    {
+     "opponent": "Homelander",
+     "result": "loss",
+     "citation": "See source",
+     "note": "S3E8",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "opponent": "Queen Maeve",
+     "result": "loss",
+     "citation": "See source",
+     "note": "An almond bar, S2E7",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 1
+    },
+    {
+     "opponent": "Soldier Boy",
+     "result": "win",
+     "citation": "See source",
+     "note": "Nicaragua, 1984, with all of Payback",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "stealth",
+     "claim": "Vought's silent assassin: he slips into guarded places without a sound and kills the bomber Naqib in his own hideout (S2E1).",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Superhuman healing is among his listed powers; he walks away from an explosion that burned him.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs."
+  },
+  {
+   "id": "theboys:Black Noir II",
+   "continuity": "Black Noir II of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+   "summary": "Justin is an actor and supe hired to put on Black Noir's mask after the original dies. He worries about his motivation, falls asleep without warning, and turns out to be strong, nearly invulnerable and able to fly. He kills in earnest by Gen V, then falls out with the Deep and does not survive it.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Super strength",
+     "Flight",
+     "Playing a part"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Near-invulnerable skin"
+    ]
+   },
+   "weaknesses": [
+    "Narcolepsy: falls asleep without warning"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Flight"
+   ],
+   "limitations": [
+    "No match for the original's skill"
+   ],
+   "sources": [
+    {
+     "url": "https://the-boys.fandom.com/wiki/Black_Noir_II",
+     "supports": "The Boys Wiki: Black Noir II, Justin's powers (strength, flight, invulnerability) and narcolepsy."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Boys_season_5",
+     "supports": "Wikipedia: The Boys season 5, his fight with Starlight, capture of Edgar and death."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_The_Boys_characters",
+     "supports": "Wikipedia: List of The Boys characters, the second Black Noir."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Captured Polarity and killed Doug Brightbill.",
+     "citation": "Gen V S2 (Wikipedia: List of The Boys characters)",
+     "depiction": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "source": 2
+    },
+    {
+     "claim": "Captured Stan Edgar for Homelander.",
+     "citation": "S5E3 (Wikipedia: The Boys season 5)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "The Deep",
+     "result": "loss",
+     "citation": "See source",
+     "note": "S5E6",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 1
+    },
+    {
+     "opponent": "Starlight",
+     "result": "draw",
+     "citation": "See source",
+     "note": "S5E1",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Unlike the first Black Noir he can fly, and does so in his fights in season 4 and Gen V season 2.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs."
+  },
+  {
+   "id": "theboys:Soldier Boy",
+   "continuity": "Soldier Boy of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+   "summary": "Ben, sold to America as Soldier Boy, was Vought's first superhero, a bully with a shield and a dark green suit whose own team handed him to the Russians. Decades of experiments left him with a blast that burns the powers out of other supes. Freed by the Boys, he hunts down Payback, matches Homelander, and learns that Homelander is his son.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Chest blast that burns away powers",
+     "Shield throws and bashes",
+     "Super strength",
+     "Marksmanship"
+    ],
+    "range": "melee / ranged energy"
+   },
+   "defense": {
+    "mechanisms": [
+     "Ageless, near-invulnerable V-One body",
+     "Shield of rare Vought alloy"
+    ]
+   },
+   "weaknesses": [
+    "Old Russian music can set off his blast",
+    "Knocked out by nerve gas"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Superhuman leaps"
+   ],
+   "limitations": [
+    "Choked out by V-One Homelander (S5E7)"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Soldier_Boy",
+     "supports": "Wikipedia: Soldier Boy, V-One, shield, strength, radiation blast and his story."
+    },
+    {
+     "url": "https://the-boys.fandom.com/wiki/Soldier_Boy",
+     "supports": "The Boys Wiki: Soldier Boy, powers, weapons and fights by episode."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Boys_season_5",
+     "supports": "Wikipedia: The Boys season 5, the virus, Fort Harmony, Bombsight and his defeat by Homelander."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Fought Homelander to a standstill at Herogasm, with Butcher and Hughie.",
+     "citation": "S3E6 (Wikipedia: Soldier Boy)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "claim": "Killed Crimson Countess and the TNT Twins with his blast.",
+     "citation": "S3E5-6 (The Boys Wiki: Soldier Boy)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 1
+    },
+    {
+     "claim": "Beat Bombsight and burned his powers away.",
+     "citation": "S5E6 (Wikipedia: The Boys season 5)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 2
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Crimson Countess",
+     "result": "win",
+     "citation": "See source",
+     "note": "S3E5",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 1
+    },
+    {
+     "opponent": "Mindstorm",
+     "result": "win",
+     "citation": "See source",
+     "note": "S3E7",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 1
+    },
+    {
+     "opponent": "Bombsight",
+     "result": "win",
+     "citation": "See source",
+     "note": "S5E6",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 2
+    },
+    {
+     "opponent": "Homelander",
+     "result": "draw",
+     "citation": "See source",
+     "note": "S3E6",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "opponent": "V-One Homelander",
+     "result": "loss",
+     "citation": "See source",
+     "note": "S5E7",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 2
+    },
+    {
+     "opponent": "Temp V Butcher",
+     "result": "win",
+     "citation": "See source",
+     "note": "S3E8",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "healing",
+     "claim": "Ageless since V-One, he recovers from decades of experiments and shakes off the supe-killing virus (S5E2).",
+     "source": 1
+    }
+   ],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs."
+  },
+  {
+   "id": "theboys:Stormfront",
+   "continuity": "Stormfront of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+   "summary": "Stormfront joins the Seven as a funny, blunt new hero with a huge online following. She is really Klara Risinger, a Nazi over a hundred years old and Vought's first successful supe. The show makes her its clearest villain: she courts Homelander, is exposed to the whole world, and is beaten by the women she looked down on and by young Ryan.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical"
+    ],
+    "techniques": [
+     "Purple lightning",
+     "Flight",
+     "Super strength"
+    ],
+    "range": "melee / ranged energy"
+   },
+   "defense": {
+    "mechanisms": [
+     "Near-invulnerable, ageless V-One body"
+    ]
+   },
+   "weaknesses": [
+    "Overreaches once her past is exposed"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Flight"
+   ],
+   "limitations": [
+    "Beaten three against one and maimed by Ryan (S2E8)"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Stormfront_(The_Boys)",
+     "supports": "Wikipedia: Stormfront, lightning, flight, strength, age, Nazi past and defeat."
+    },
+    {
+     "url": "https://www.denofgeek.com/tv/the-boys-what-is-every-supes-power",
+     "supports": "Den of Geek: what every supe's power is, with Stormfront's electricity."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Boys_season_2",
+     "supports": "Wikipedia: The Boys season 2, episode summaries: Kenji and the finale."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Beat Kimiko and killed her brother Kenji.",
+     "citation": "S2E3 (Wikipedia: The Boys season 2)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 2
+    },
+    {
+     "claim": "Fought Starlight, Kimiko and Maeve at once before she fell.",
+     "citation": "S2E8 (Wikipedia: The Boys season 2)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 2
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Kimiko",
+     "result": "win",
+     "citation": "See source",
+     "note": "S2E3",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 2
+    },
+    {
+     "opponent": "Ryan Butcher",
+     "result": "loss",
+     "citation": "See source",
+     "note": "S2E8",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 2
+    },
+    {
+     "opponent": "Billy Butcher",
+     "result": "win",
+     "citation": "See source",
+     "note": "S2E8",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 2
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies under her own power through her fights in season 2, chasing Kenji through an apartment block (S2E3).",
+     "source": 0
+    },
+    {
+     "tag": "electric",
+     "claim": "Throws purple lightning from her hands, strong enough to bring down buildings and level crowds.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs."
+  },
+  {
+   "id": "theboys:Ryan Butcher",
+   "continuity": "Ryan Butcher of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+   "summary": "Ryan is the son of Homelander and Becca Butcher, the first supe born with powers. Raised in secret and fought over by two bad fathers, he maims Stormfront to save his mother and loses her in the same moment. He grows up trying to choose for himself and in the end helps hold Homelander down.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Heat vision",
+     "Super strength",
+     "Flight",
+     "Super hearing"
+    ],
+    "range": "melee / ranged energy"
+   },
+   "defense": {
+    "mechanisms": [
+     "Near-invulnerable body from birth"
+    ]
+   },
+   "weaknesses": [
+    "Poor control when he is upset",
+    "A boy's inexperience"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Flight"
+   ],
+   "limitations": [
+    "Loses to Homelander (S5E3)"
+   ],
+   "sources": [
+    {
+     "url": "https://www.looper.com/2149335/the-boys-season-5-ryan-butcher-power-explained/",
+     "supports": "Looper: how strong Ryan Butcher is in season 5, with flight, heat vision, strength and his fights."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Boys_season_2",
+     "supports": "Wikipedia: The Boys season 2 finale, in which Ryan burns Stormfront."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Boys_season_5",
+     "supports": "Wikipedia: The Boys season 5, his fight with Homelander and the finale."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Maimed Stormfront with one burst of heat vision.",
+     "citation": "S2E8 (Wikipedia: The Boys season 2)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 1
+    },
+    {
+     "claim": "Destroyed a Russian special-operations team alone.",
+     "citation": "S5E3 (Looper: Ryan's power)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    },
+    {
+     "claim": "Helped hold Homelander still for Kimiko's blast.",
+     "citation": "S5E8 (Wikipedia: The Boys season 5)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 2
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Stormfront",
+     "result": "win",
+     "citation": "See source",
+     "note": "S2E8",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 1
+    },
+    {
+     "opponent": "Homelander",
+     "result": "loss",
+     "citation": "See source",
+     "note": "S5E3",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 2
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Learns to fly and crosses from Russia to the United States in moments in season 5.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs."
+  }
+ ]
+}

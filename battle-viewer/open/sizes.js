@@ -60,6 +60,8 @@ anime
  1.58 frieza 2.3 broly
 invincible
  .4 shrinking-ray 1.35 kid-omni-man robot 1.65 atom-eve dupli-kate red-rush 1.75 invincible rex-splode anissa cecil-stedman 1.88 omni-man the-immortal thaedus bulletproof war-woman 1.98 thragg conquest kregg black-samson aquarus 2.1 allen-the-alien 2.4 battle-beast mauler-twins monster-girl 2 martian-man 4 dinosaurus
+theboys
+ 1.5 ryan-butcher 1.58 kimiko 1.6 emma-meyer 1.65 marie-moreau cate-dunlap crimson-countess victoria-neuman sister-sage firecracker grace-mallory 1.68 starlight stormfront jordan-li 1.75 frenchie lamplighter mindstorm translucent 1.78 queen-maeve a-train cipher stan-edgar gunpowder 1.8 homelander the-deep black-noir black-noir-ii tek-knight oh-father sam-riordan andre-anderson 1.85 billy-butcher hughie-campbell soldier-boy golden-boy bombsight mother-s-milk
 rangers
  1.62 yellow-ranger pink-ranger
 pokemon
@@ -67,7 +69,7 @@ pokemon
  1 ivysaur wartortle beedrill sandslash wigglytuff parasect venonat persian primeape poliwhirl weepinbell graveler ponyta magneton drowzee marowak rhyhorn tangela vaporeon omastar 1.1 charmeleon butterfree pidgeotto ninetales seel chansey starmie electabuzz 1.2 fearow vileplume slowpoke muk electrode lickitung weezing seadra 1.3 nidoqueen clefable poliwrath kadabra gastly kingler seaking mr-mime magmar kabutops 1.4 nidoking golem doduo hitmonchan jynx tauros
  1.5 pidgeot venomoth alakazam machoke cloyster gengar hitmonlee scyther pinsir 1.6 blastoise golbat machamp tentacruel slowbro haunter hypno zapdos 1.7 golduck victreebel rapidash dewgong articuno 1.8 dodrio aerodactyl dratini 1.9 arcanine rhydon 2 venusaur ekans exeggutor moltres 2.1 snorlax 2.2 kangaskhan dragonite 2.5 lapras 3.5 arbok 4 dragonair 6.5 gyarados 8.8 onix`;
 export const REAL={'pokemon:nidoran':.45};
-{let p='',m=0;for(const w of T.split(/\s+/)){if(!w)continue;if(/^[\d.]+$/.test(w))m=+w;else if(/^(mcu|toons|muppets|games|starwars|dc|lotr|harrypotter|actionmovies|anime|invincible|rangers|pokemon)$/.test(w))p=w;else if(!w.endsWith('-'))REAL[p+':'+w]=m}}
+{let p='',m=0;for(const w of T.split(/\s+/)){if(!w)continue;if(/^[\d.]+$/.test(w))m=+w;else if(/^(mcu|toons|muppets|games|starwars|dc|lotr|harrypotter|actionmovies|anime|invincible|theboys|rangers|pokemon)$/.test(w))p=w;else if(!w.endsWith('-'))REAL[p+':'+w]=m}}
 // NBA players: the plain description already follows their listed heights (Bogues .87 to Wembanyama 1.16).
 const nba=s=>1.6+((s&&s.height||1.05)-.87)*2.1;
 const HUMAN=1.78,usual=s=>s&&(s.species!=='human'||s.height<.85)?HUMAN*Math.min(1.1,s.height||1):HUMAN;

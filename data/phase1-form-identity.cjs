@@ -37,6 +37,9 @@ add('games','male','Sun Wukong','Screenshot adds research, research/option-c/bat
 add('actionmovies','male','Godzilla','Screenshot adds research, research/option-c/batches/claude-actionmovies-20261231-beasts.json');
 // Mark Grayson is the same man as Emperor Mark (Invincible #141-144).
 add('invincible','male','Invincible','Invincible #141-144: Mark Grayson as Emperor of the Viltrum Empire');
+// The Boys (2026-12-31): the same people as their regular versions.
+add('theboys','male','Homelander|Billy Butcher|Hughie Campbell','The Boys seasons 3-5: the same man with new powers');
+add('theboys','female','Kimiko|Emma Meyer','The Boys season 5 and Gen V: the same woman with new powers');
 // Ghost Rider forms of existing characters (2026-12-12): Frank Castle (Cosmic Ghost Rider), Phil Coulson and Clint Barton are men.
 add('mcu','male','The Punisher|Phil Coulson|Hawkeye','Thanos (vol. 2) #13 (Frank Castle), Agents of S.H.I.E.L.D. 4x22 (Phil Coulson), Doctor Strange: Damnation (2018) (Clint Barton)');
 

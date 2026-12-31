@@ -1485,6 +1485,49 @@ invincible:Martian Man | whip #7ad86a | Gorilla-form smash = smash #7ad86a fin:s
 invincible:Green Ghost | hand | Phasing scramble = reality #7aff9a | Green cloud constructs = toxin #7aff9a
 invincible:Darkwing II | throw | Shadowverse ambush = shadow | Explosive bolarang = throw #ff8a5a
 invincible:Mauler Twins | brute | Twin energy-weapon volley = beam #7dff9a pose:aim rain | Mauler backhand = smash fin:hook
+// The Boys
+theboys:Homelander | fists | Heat vision = eyebeam #ff3b2a | Supersonic flying tackle = blitz #dfe7ff
+theboys:Homelander|V-One Homelander | fists | V-One heat vision = eyebeam #ff5a2a | Living god's chokehold = grip #ffd23f
+theboys:Billy Butcher | blade
+theboys:Billy Butcher|Temp V Butcher | fists | Gold heat vision = eyebeam #ffc83a | Temp V haymaker = smash #ffc83a fin:cross
+theboys:Billy Butcher|Compound V Butcher | fists | Tentacle lash = whip #2a2230 pose:lash | Tentacle-thrown car = throw #8d95a2
+theboys:Hughie Campbell | hand
+theboys:Hughie Campbell|Temp V Hughie | fists | Teleporting punch = portal #ffb347 fin:cross | Blink and grab = grip #ffb347
+theboys:Starlight | fists | Light blast = beam #ffe9a0 pose:palm | Blinding glow = orb #fff6d8 pose:both
+theboys:Mother's Milk | fists
+theboys:Frenchie | gun | Homemade explosives = missile #ff8a2a pose:toss | Trick-trap grenade = missile #7de0ff pose:toss
+theboys:Kimiko | fists | Bare-handed dismantling = combo fin:slam | Leaping takedown = blitz #e8e8f0
+theboys:Kimiko|Irradiated Kimiko | fists | Radioactive chest blast = beam #ff9a4a pose:roar | Bare-handed dismantling = combo fin:slam
+theboys:A-Train | fists | Thousand-mile-an-hour run-through = blitz #58b8ff | Blur of punches = combo #58b8ff fin:cross
+theboys:The Deep | fists | Call of the sea creatures = water #3f9ae0 pose:call | Rip-tide punch = smash #3f9ae0 fin:cross
+theboys:Queen Maeve | blade | Short sword flurry = blade #d8dee8 fin:cutDown | Leaping tackle = blitz #d8543a
+theboys:Black Noir | blade | Silent knife work = blade #d8dee8 fin:cutUp | Neck lock from behind = grip #6a6f7c
+theboys:Black Noir II | fists | Masked flying charge = blitz #6a6f7c | Dramatic pause and punch = smash fin:cross
+theboys:Soldier Boy | brute | Radioactive chest blast = beam #ffb03a pose:roar | Shield bash = smash #8fb06a fin:hook
+theboys:Stormfront | fists | Purple lightning = lightning #a35cff pose:both | Lightning-charged throw = lightning #a35cff pose:toss
+theboys:Ryan Butcher | hand | Untrained heat vision = eyebeam #ff5a3a | Panicked shove = smash #dfe7ff
+theboys:Victoria Neuman | hand | Hemokinetic burst = mind #d63a4a pose:gaze | Blood-pressure drop = drain #d63a4a pose:grip
+theboys:Firecracker | gun | Finger-snap sparks = fire #ff8a3a pose:palm | Pistol volley = gun rain
+theboys:Sister Sage | hand
+theboys:Lamplighter | hand | Lamp-staff blaze = fire #ff9a3c pose:swirl | Wall of flame = fire #ff9a3c pose:lift
+theboys:Translucent | fists | Unseen beating = combo #cfe4ee fin:hook | Invisible chokehold = grip #cfe4ee
+theboys:Crimson Countess | hand | Crimson fireball = fire #ff3b2a pose:palm | Twin fireball toss = fire #ff3b2a pose:both rain
+theboys:Gunpowder | gun | Ricochet trick shot = gun | Quick-draw volley = gun rain
+theboys:Mindstorm | hand | Nightmare trance = mind #9a7ae0 pose:gaze | Thought static = mind #9a7ae0 pose:temple
+theboys:Tek Knight | fists | Battle-suit gadget barrage = missile #8fb8ff rain | Jet-pack charge = blitz #ffb347
+theboys:Oh Father | hand | Sonic sermon = sonic #ffe07a pose:roar | Amen shockwave = sonic #ffe07a pose:call
+theboys:Bombsight | swoop | Dive-bomb landing = quake #58a8ff | Flying haymaker = blitz #58a8ff
+theboys:Marie Moreau | fists | Blood whips = whip #a81a2a pose:lash | Blood grip = grip #d63a4a
+theboys:Jordan Li | fists | Shifting energy blast = beam #8fdcff pose:palm | Unbreakable shoulder charge = blitz #b8c0c8
+theboys:Emma Meyer | hand | Bug-sized ambush = swarm #ff8fc8 | Ear-canal shout = sonic #ff8fc8 pose:call
+theboys:Emma Meyer|Giant Emma | stomp | Giant stomp = quake #ff8fc8 | Giant hand grab = grip #ff8fc8
+theboys:Cate Dunlap | hand | Commanding touch = mind #f0a8e0 pose:palm | Forget everything = mind #f0a8e0 pose:temple
+theboys:Sam Riordan | brute | Puppet-show rampage = combo #e0589a fin:slam | Leaping body slam = quake
+theboys:Golden Boy | fists | Golden inferno = fire #ffb02a pose:both | Burning grip = grip #ffb02a
+theboys:Andre Anderson | hand | Magnetic metal storm = throw #b8c8ff pose:lift rain | Steel shield wall = smash #b8c8ff
+theboys:Cipher | hand | Body puppetry = mind #c0a8e8 pose:grip | Turn friend on friend = mind #c0a8e8 pose:swirl
+theboys:Stan Edgar | hand
+theboys:Grace Mallory | gun
 // Action Movies (every identity, 2026-12-27)
 actionmovies:Achilles | blade
 actionmovies:Hector | blade

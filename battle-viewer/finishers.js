@@ -1345,6 +1345,50 @@ invincible:Aquarus | Water Column | engulf color=#3f9ae0 word="SPLASH!" | @ Invi
 invincible:Martian Man | Any Shape at All | menagerie color=#8dbf5a dark=#4a7a2f word="SHAPES!" | @ Invincible
 invincible:Mauler Twins | No, You're the Clone | copycat color=#58a8ff say="I'm the original!" word="WHICH ONE?" | @ Invincible
 
+// The Boys: finishers made for them (2026-12-31)
+theboys:Homelander | I Can Do Whatever I Want | godcomplex say="I can do whatever I want." | @ https://en.wikipedia.org/wiki/Homelander
+theboys:Homelander|V-One Homelander | Crowned God | godcomplex halo color=#ff5a2a say="Kneel." | @ https://en.wikipedia.org/wiki/The_Boys_season_5
+theboys:Ryan Butcher | His Father's Eyes | godcomplex ground color=#ff5a3a say="Leave them alone!" | @ https://en.wikipedia.org/wiki/The_Boys_season_2
+theboys:Billy Butcher | Diabolical | crowbar say="Diabolical." | @ https://www.slashfilm.com/2177564/the-boys-series-finale-deaths-explained/
+theboys:Billy Butcher|Temp V Butcher | Even Playing Field | godcomplex ground color=#ffc83a say="Oi. Over here." | @ https://en.wikipedia.org/wiki/The_Boys_season_3
+theboys:Billy Butcher|Compound V Butcher | What's Under the Coat | tendrils word="SLAM!" | @ https://www.looper.com/2143005/the-boys-season-5-how-powerful-billy-butcher
+theboys:Hughie Campbell | Beginner's Luck | trapcage color=#ffb347 say="Please work, please work..." word="KABOOM!" | @ https://en.wikipedia.org/wiki/Hughie_Campbell
+theboys:Hughie Campbell|Temp V Hughie | Arrived Without Luggage | clothesoff say="Don't look!" | @ https://en.wikipedia.org/wiki/The_Boys_season_3
+theboys:Starlight | Lights Out | lightsout | @ https://en.wikipedia.org/wiki/Starlight_(The_Boys)
+theboys:Mother's Milk | Quiet, Please | gagged say="That's better." | @ https://www.slashfilm.com/2177564/the-boys-series-finale-deaths-explained/
+theboys:Frenchie | Made to Measure | trapcage say="Mind your step, mon ami." | @ https://the-boys.fandom.com/wiki/Frenchie
+theboys:Kimiko | Bare Hands | flurry fin=kick color=#e8e8f0 word="CRUNCH!" quiet | @ https://the-boys.fandom.com/wiki/Kimiko_Miyashiro
+theboys:Kimiko|Irradiated Kimiko | No More Powers | chestblast rise color=#ff9a4a word="POWERLESS!" | @ https://en.wikipedia.org/wiki/The_Boys_season_5
+theboys:A-Train | Can't Stop | runthrough say="Can't stop!" | @ https://the-boys.fandom.com/wiki/A-Train
+theboys:The Deep | A Friend from the Sea | whalefall say="He came all this way." | @ https://en.wikipedia.org/wiki/The_Deep_(The_Boys)
+theboys:Queen Maeve | Out the Window | towerdive | @ https://en.wikipedia.org/wiki/The_Boys_season_3
+theboys:Black Noir | Not a Word | blackout color=#e8e8f0 word="...,......,..." | @ https://the-boys.fandom.com/wiki/Black_Noir
+theboys:Black Noir II | Dramatic Pause | napdrop say="What's my motivation?" | @ https://the-boys.fandom.com/wiki/Black_Noir_II
+theboys:Soldier Boy | The Original | chestblast color=#ffb03a word="POWERLESS!" | @ https://en.wikipedia.org/wiki/Soldier_Boy
+theboys:Stormfront | Purple Storm | zap sky color=#a35cff | @ https://en.wikipedia.org/wiki/Stormfront_(The_Boys)
+theboys:Victoria Neuman | Under Pressure | pressure say="No further questions." | @ https://the-boys.fandom.com/wiki/Victoria_Neuman
+theboys:Firecracker | Snap, Crackle | firestring | @ https://the-boys.fandom.com/wiki/Firecracker
+theboys:Sister Sage | Four Moves Ahead | foreseen say="Right on schedule." | @ https://the-boys.fandom.com/wiki/Sister_Sage
+theboys:Lamplighter | Carry the Flame | lampfire | @ https://the-boys.fandom.com/wiki/Lamplighter
+theboys:Translucent | Now You See Me | unseen say="Up here." | @ https://the-boys.fandom.com/wiki/Translucent
+theboys:Crimson Countess | Encore | bomb fly color=#ff3b2a size=1.2 say="One more song!" | @ https://the-boys.fandom.com/wiki/Crimson_Countess
+theboys:Gunpowder | The Long Way Round | ricochet say="Never miss." | @ https://the-boys.fandom.com/wiki/Gunpowder
+theboys:Mindstorm | The Same Room Again | nightmare | @ https://the-boys.fandom.com/wiki/Mindstorm
+theboys:Tek Knight | Privately Owned Prison | arrest say="I could smell the lie." word="CASE CLOSED!" | @ https://www.denofgeek.com/tv/gen-v-what-are-tek-knights-powers
+theboys:Oh Father | Can I Get an Amen | sermon say="Can I get an amen?" | @ https://nerdist.com/article/daveed-diggs-character-oh-father-in-the-boys-comic-history-tv/
+theboys:Bombsight | Bombs Away | divebomb color=#58a8ff | @ https://nerdist.com/article/the-boys-vought-rising-supe-character-bombsight-explained/
+theboys:Marie Moreau | In the Blood | tendrils from=hands color=#a81a2a lite=#ff6a6a word="WHIP-CRACK!" | @ https://the-boys.fandom.com/wiki/Marie_Moreau
+theboys:Jordan Li | Best of Both | twobodies | @ https://the-boys.fandom.com/wiki/Jordan_Li
+theboys:Emma Meyer | An Earful | earful shout="HEY! IN HERE!" | @ https://the-boys.fandom.com/wiki/Emma_Meyer
+theboys:Emma Meyer|Giant Emma | Not So Little Cricket | stomp say="Oops." | @ https://the-boys.fandom.com/wiki/Emma_Meyer
+theboys:Cate Dunlap | Gloves Off | ordered | @ https://the-boys.fandom.com/wiki/Cate_Dunlap
+theboys:Sam Riordan | Puppet Show | feltworld | @ https://www.slashfilm.com/1418306/sam-gen-v-puppet-massacre-something-no-viewer-will-ever-forget/
+theboys:Golden Boy | Falling Star | divebomb fire color=#ffb02a word="GOLDEN!" | @ https://the-boys.fandom.com/wiki/Golden_Boy
+theboys:Andre Anderson | Scrap Metal | scrapheap | @ https://the-boys.fandom.com/wiki/Andre_Anderson
+theboys:Cipher | Borrowed Body | borrowed say="Class dismissed." | @ https://en.wikipedia.org/wiki/Gen_V
+theboys:Stan Edgar | Your Services Are Not Required | terminated say="Nothing personal. Only business." | @ https://nerdist.com/article/the-boys-series-finale-character-endings-explained-who-is-dead-alive/
+theboys:Grace Mallory | Called It In | airstrike obj=missile pose=point say="Now." | @ https://the-boys.fandom.com/wiki/Grace_Mallory
+
 // Power Rangers: every ranger and form finishes in the zord
 rangers:Red Ranger | Megazord Power Sword | megazord color=#e0302a | @ Mighty Morphin Power Rangers (1993)
 rangers:Blue Ranger | Megazord Power Sword | megazord color=#2a5ad0 | @ Mighty Morphin Power Rangers (1993)

@@ -722,6 +722,58 @@
             }
           ],
           basis: "Highly trained in hand-to-hand combat."
+        },
+        {
+          pool: "theboys",
+          name: "Billy Butcher",
+          evidence: "credible",
+          sources: [
+            {
+              record: "research/option-c/batches/claude-theboys-20261231-core.json",
+              id: "theboys:Billy Butcher",
+              url: "https://the-boys.fandom.com/wiki/Billy_Butcher"
+            }
+          ],
+          basis: "SAS-trained in hand-to-hand combat."
+        },
+        {
+          pool: "theboys",
+          name: "Queen Maeve",
+          evidence: "credible",
+          sources: [
+            {
+              record: "research/option-c/batches/claude-theboys-20261231-core.json",
+              id: "theboys:Queen Maeve",
+              url: "https://the-boys.fandom.com/wiki/Queen_Maeve"
+            }
+          ],
+          basis: "Master martial artist."
+        },
+        {
+          pool: "theboys",
+          name: "Black Noir",
+          evidence: "credible",
+          sources: [
+            {
+              record: "research/option-c/batches/claude-theboys-20261231-core.json",
+              id: "theboys:Black Noir",
+              url: "https://the-boys.fandom.com/wiki/Black_Noir"
+            }
+          ],
+          basis: "Expert martial artist."
+        },
+        {
+          pool: "theboys",
+          name: "Mother's Milk",
+          evidence: "credible",
+          sources: [
+            {
+              record: "research/option-c/batches/claude-theboys-20261231-core.json",
+              id: "theboys:Mother's Milk",
+              url: "https://the-boys.fandom.com/wiki/Mother%27s_Milk"
+            }
+          ],
+          basis: "Trained hand-to-hand fighter."
         }
       ]
     },
@@ -1215,6 +1267,19 @@
             }
           ],
           basis: "Roof-hopping and wall jumps in Crouching Tiger, Hidden Dragon."
+        },
+        {
+          pool: "theboys",
+          name: "Jordan Li",
+          evidence: "credible",
+          sources: [
+            {
+              record: "research/option-c/batches/claude-theboys-20261231-genv.json",
+              id: "theboys:Jordan Li",
+              url: "https://the-boys.fandom.com/wiki/Jordan_Li"
+            }
+          ],
+          basis: "Superhuman agility in their quicker form."
         }
       ]
     },
@@ -2042,6 +2107,32 @@
             }
           ],
           basis: "Master of any weapon, and of his own claws and fangs."
+        },
+        {
+          pool: "theboys",
+          name: "Queen Maeve",
+          evidence: "credible",
+          sources: [
+            {
+              record: "research/option-c/batches/claude-theboys-20261231-core.json",
+              id: "theboys:Queen Maeve",
+              url: "https://the-boys.fandom.com/wiki/Queen_Maeve"
+            }
+          ],
+          basis: "Fights with a short double-edged sword."
+        },
+        {
+          pool: "theboys",
+          name: "Black Noir",
+          evidence: "credible",
+          sources: [
+            {
+              record: "research/option-c/batches/claude-theboys-20261231-core.json",
+              id: "theboys:Black Noir",
+              url: "https://the-boys.fandom.com/wiki/Black_Noir"
+            }
+          ],
+          basis: "Signature knives."
         }
       ]
     },
@@ -2366,6 +2457,19 @@
             }
           ],
           basis: "Destroyer of worlds who has also saved the Earth."
+        },
+        {
+          pool: "theboys",
+          name: "Billy Butcher",
+          evidence: "credible",
+          sources: [
+            {
+              record: "research/option-c/batches/claude-theboys-20261231-core.json",
+              id: "theboys:Billy Butcher",
+              url: "https://the-boys.fandom.com/wiki/Billy_Butcher"
+            }
+          ],
+          basis: "Leads a crew of vigilantes by any means necessary."
         }
       ]
     },
@@ -4630,6 +4734,32 @@
             }
           ],
           basis: "Green skin, hair and eyes."
+        },
+        {
+          pool: "theboys",
+          name: "The Deep",
+          evidence: "credible",
+          sources: [
+            {
+              record: "research/option-c/batches/claude-theboys-20261231-core.json",
+              id: "theboys:The Deep",
+              url: "https://en.wikipedia.org/wiki/The_Deep_(The_Boys)"
+            }
+          ],
+          basis: "Green scaled suit."
+        },
+        {
+          pool: "theboys",
+          name: "Soldier Boy",
+          evidence: "credible",
+          sources: [
+            {
+              record: "research/option-c/batches/claude-theboys-20261231-core.json",
+              id: "theboys:Soldier Boy",
+              url: "https://en.wikipedia.org/wiki/Soldier_Boy"
+            }
+          ],
+          basis: "Dark green suit."
         }
       ]
     },
@@ -4794,6 +4924,19 @@
             }
           ],
           basis: "Completely blue."
+        },
+        {
+          pool: "theboys",
+          name: "A-Train",
+          evidence: "credible",
+          sources: [
+            {
+              record: "research/option-c/batches/claude-theboys-20261231-core.json",
+              id: "theboys:A-Train",
+              url: "https://the-boys.fandom.com/wiki/A-Train"
+            }
+          ],
+          basis: "Blue running suit."
         }
       ]
     },
@@ -4914,6 +5057,19 @@
             }
           ],
           basis: "Red skin, facial markings and horns."
+        },
+        {
+          pool: "theboys",
+          name: "Crimson Countess",
+          evidence: "credible",
+          sources: [
+            {
+              record: "research/option-c/batches/claude-theboys-20261231-supes.json",
+              id: "theboys:Crimson Countess",
+              url: "https://the-boys.fandom.com/wiki/Crimson_Countess"
+            }
+          ],
+          basis: "Crimson name and red fireballs."
         }
       ]
     },
@@ -5338,6 +5494,19 @@
             }
           ],
           basis: "Purple, hairless cat-like god."
+        },
+        {
+          pool: "theboys",
+          name: "Stormfront",
+          evidence: "credible",
+          sources: [
+            {
+              record: "research/option-c/batches/claude-theboys-20261231-core.json",
+              id: "theboys:Stormfront",
+              url: "https://en.wikipedia.org/wiki/Stormfront_(The_Boys)"
+            }
+          ],
+          basis: "Purple lightning."
         }
       ]
     },

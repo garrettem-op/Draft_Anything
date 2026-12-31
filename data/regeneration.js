@@ -19,6 +19,7 @@
     starwars: ['Darth Bane'],
     anime: ['Majin Buu', 'Cell', 'Piccolo', 'Koro-sensei', 'Satoru Gojo', 'Kurama'],
     invincible: ['Monster Girl'],
+    theboys: ['Kimiko'],
     actionmovies: ['T-1000', 'Connor MacLeod', 'Hellboy', 'Pennywise', 'Godzilla'],
   };
   const has = c => !!c && (WHO[c.pool] || []).includes(c.variantBase || c.n);
