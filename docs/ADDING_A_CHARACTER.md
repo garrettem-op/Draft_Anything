@@ -54,6 +54,7 @@ The rest are process and must be answered in the PR description.
   - The gate fails on 16 placeholder entries, on a form with only one reviewed tag, and on any record missing the fields above. Older identities not in the retro scope stay in the frozen backlog (`docs/campaign-tag-backlog-baseline.json`, which may only shrink); future PRs are not required to clear it.
   - After editing records, regenerate (never hand-edit): `node tools/ability-audit.cjs --write-index`, `node tools/phase1-research-audit.cjs --write`, `node tools/full-campaign-tag-audit.cjs --write`, `node tools/variant-eligibility-coverage.cjs --write`, `node tools/campaign-tag-completeness.cjs --write-open`, `node tools/campaign-disposition-runtime.cjs --write`. The disposition decides what the game does: a ledger yes needs a runtime grant (ability record, trait list or form research) and a no or open tag must have none. `phase1-research-audit` throws on a contradiction, and `campaign-tag-disposition-behavior` checks the production evaluator for both the base and the surged form.
 - **Main color (required, owner request 2026-12-12).** Every base and every form needs a record in `data/character-colors.js`: `[color, basis]` or `[color, basis, https source]`. The color is one of red, orange, yellow, green, blue, purple, pink, brown, black, white, gray; the basis names the depiction and what carries the color (costume, skin, fur, armor, team jersey). Pokémon use their Pokédex color; NBA players and coaches use the primary color of their signature team; a form whose look keeps the base color says so. Check with `node tools/character-colors.cjs` (`--red` lists where main color and the Seeing Red trait disagree; they are separate rulings, except NBA picks, whose Seeing Red ruling follows their jersey main color (owner ruling 2026-12-23)). **[test]** (`character-colors`)
+- **Height (required, owner request 2026-12-31).** Every new character needs its height in metres in `battle-viewer/open/sizes.js` (a form that changes size goes in `FORMS` there), and an `h=` in its `battle-viewer/looks.js` line that agrees with it. Use the published height, or a close estimate and say so in the PR.
 - **Where they are from (required, owner request 2026-12-17).** Every base needs a record in `data/character-sources.js`: `[from, description]` or `[from, description, https source]`. `from` is the specific work with its year, as the character info card shows it (Achilles: "Troy (2004)", not "Action Movies"): the roster's own film, show or game depiction; Marvel's MCU debut, or the comic debut for comics-only and X-Men entries; DC's comic debut; the Tolkien or Harry Potter book of first appearance; for NBA players the career span and signature team. `description` is one or two sentences on who they are and where they come from (at least 30 characters, under 320). Forms show their base's record. Check with `node tools/character-sources.cjs`. **[test]** (`character-sources`)
 - Ability tags in `data/character-abilities.js` with evidence; follow the Campaign power rulings (giants about 8 ft+, stealth needs a feat, Skyborne needs real flight: pilots, gliders and riders are tagged but do not qualify, unless the owner kept them, see `CAMPAIGN_FLYERS` in `data/campaign.js`, and so on).
 - Numeric challenges (Speed, Game IQ, Strength, averages) come from the ratings; no separate tag.
@@ -80,10 +81,17 @@ The rest are process and must be answered in the PR description.
    - 16 Phase 1 decisions for the form **[test]**.
 4. Regenerate `docs/variant-eligibility-coverage.md` (`node tools/variant-eligibility-coverage.cjs --write`).
 
+### Height
+
+Owner rule 2026-12-31: every new character has a height, so they are animated at the right size and judged fairly in size-based
+Campaign challenges. Add their metres to `battle-viewer/open/sizes.js` (and to `FORMS` there for a form that changes size), a
+matching `h=` (metres / 1.78) in `battle-viewer/looks.js`, and check the `giants` ruling against it: about eight feet or more is a yes.
+
 ## 8. Before opening the PR
 - `node tools/character-completeness.cjs` lists nothing under NEW.
 - `node tools/campaign-tag-completeness.cjs` reports `incomplete 0` and no OPEN (new) tags, and the PR description carries the 16-tag Campaign eligibility table for the base and every form (section 4).
 - `node tools/character-colors.cjs` exits 0 (every base and form has a main color).
+- Real height: every new base, and every form that changes size, is in `battle-viewer/open/sizes.js` in metres (owner ruling 2026-12-31). Use the figure its source gives, or a close estimate and say in the PR that it is one. Building-sized giants also need `h=1.45` in `battle-viewer/looks.js`, so that they tower over the others in the 2D viewer.
 - `node tools/character-sources.cjs` exits 0 (every draftable character names where they are from).
 - `node --test tests/*.test.cjs`, `node tests/browser-smoke.cjs`, and regenerate the roster explorer data.
 - Roster additions made later by ChatGPT or Gemini batches follow the same list. The PR states what was and was not tested.
