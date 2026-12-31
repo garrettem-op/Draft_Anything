@@ -64,7 +64,7 @@ invincible
 theboys
  1.5 ryan-butcher 1.55 kimiko stormfront emma-meyer 1.6 victoria-neuman sister-sage 1.63 firecracker 1.65 starlight crimson-countess marie-moreau jordan-li 1.69 bombsight 1.7 cate-dunlap grace-mallory 1.71 stan-edgar 1.73 frenchie queen-maeve 1.74 andre-anderson 1.78 mindstorm 1.79 homelander the-deep 1.8 mother-s-milk lamplighter translucent gunpowder tek-knight sam-riordan 1.83 soldier-boy oh-father 1.84 billy-butcher a-train golden-boy 1.88 hughie-campbell black-noir black-noir-ii 1.9 cipher
 rangers
- 1.2 alpha-5 1.6 rita-repulsa scorpina 1.62 yellow-ranger pink-ranger 1.74 divatox 1.8 ivan-ooze 1.93 lord-zedd 2 goldar king-mondo 2.45 zordon
+ 1.2 alpha-5 1.52 rita-repulsa 1.6 scorpina 1.62 yellow-ranger pink-ranger 1.74 divatox 1.8 ivan-ooze 1.93 lord-zedd 2 goldar king-mondo 2.45 zordon
 pokemon
  .2 diglett .3 caterpie weedle pidgey rattata spearow paras magnemite shellder ditto eevee .4 meowth geodude krabby exeggcute cubone horsea omanyte mew .5 squirtle oddish mankey voltorb kabuto .6 charmander kakuna sandshrew clefairy vulpix poliwag koffing goldeen .7 bulbasaur metapod raticate dugtrio growlithe bellsprout .8 raichu nidorina zubat gloom psyduck machop farfetch-d staryu jolteon porygon .9 nidorino abra tentacool grimer magikarp flareon
  1 ivysaur wartortle beedrill sandslash wigglytuff parasect venonat persian primeape poliwhirl weepinbell graveler ponyta magneton drowzee marowak rhyhorn tangela vaporeon omastar 1.1 charmeleon butterfree pidgeotto ninetales seel chansey starmie electabuzz 1.2 fearow vileplume slowpoke muk electrode lickitung weezing seadra 1.3 nidoqueen clefable poliwrath kadabra gastly kingler seaking mr-mime magmar kabutops 1.4 nidoking golem doduo hitmonchan jynx tauros

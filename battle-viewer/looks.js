@@ -554,8 +554,8 @@
       'the-professor': 'hair=dkbrown hs=short face=glasses out=tan lapels=cream legs=brown prop=gun',
       'hellboy': 'skin=#b8322a hair=black hs=bun ears=horns out=brown gloves=gray prop=gun bulk=1.35 h=1.15',
       'pennywise': 'skin=#f2f2ee hair=orange hs=curly face=grin out=white collar=white prop=balloon h=1.05',
-      'godzilla': 'sp=c skin=#4a5058 ears=none face=maw belly=#5e656e tail dorsal=#7fd0ff claws bulk=1.7 h=1.45 aura=energy',
-      'maturin': 'sp=c skin=#8a78c8 ears=none face=snout shell=2 shellCol=#5a3f9a belly=#c8b8f0 eyes=lemon bulk=1.7 h=1.45 aura=cosmic',
+      'godzilla': 'sp=c skin=#4a5058 ears=none face=lizard belly=#5e656e tail dorsal=#7fd0ff claws bulk=1.7 h=1.45 aura=energy',
+      'maturin': 'sp=c skin=#8a78c8 ears=none face=turtle shell=2 shellCol=#5a3f9a belly=#c8b8f0 eyes=lemon bulk=1.7 h=1.45 aura=cosmic',
       'frankenstein-s-monster': 'skin=#8fa58a hair=black hs=flat out=black bulk=1.35 h=1.15',
       'robocop': 'sp=r skin=#9aa0aa hg=helmet helm=grey out=grey chest=grey prop=gun bulk=1.2',
       'neytiri': 'skin=#4a7fc8 hair=black hs=braid ears=pointed out=dkbrown prop=bow h=1.35',
@@ -1026,7 +1026,7 @@
       'gohan': 'hair=black hs=spiky out=purple belt=red cape=white back=cape boots=brown aura=energy',
       'cell': 'sp=c skin=green ears=none face=plain hg=crown helm=black out=green tail boots=black wings h=1.1',
       'majin-buu': 'sp=c skin=pink ears=none face=plain out=white cape=purple back=cape belt=yellow boots=yellow bulk=1.7 h=1.1',
-      'beerus': 'sp=c skin=purple ears=cat face=plain out=black belt=red legs=white boots=gold tail h=1.0',
+      'beerus': 'sp=c skin=#8a62b0 ears=tallcat face=muzzle belly=#a27cc8 collar=gold out=black belt=red legs=white boots=gold tail h=1.0',
       'broly': 'hair=black hs=long out=dark legs=dark boots=dark cape=brown back=cape bulk=1.5 h=1.15',
       'jiren': 'sp=c skin=grey ears=none face=plain out=red belly=red sleeves=red legs=black gloves=white boots=white bulk=1.35 h=1.15',
       'future-trunks': 'hair=lilac hs=short out=blue lapels=black legs=grey boots=yellow belt=brown prop=sword',
@@ -1108,7 +1108,7 @@
     },
     // Toys of our own, built from what each one is (sorceress, warlord, pirate...), not from the costumes on screen.
     rangers: {
-      'rita-repulsa': 'hair=black hs=long hg=twopoint helm=#a5503c hatCol=dark face=angry out=#a5503c robe=#a5503c gown bell chest=dark belt=amber ruff=#2f7fc0 gloves=toy prop=staff moon=red propCol=steel aura=dark h=0.9',
+      'rita-repulsa': 'hair=black hs=long hg=twopoint helm=#a5503c hatCol=dark face=angry out=#a5503c robe=#a5503c gown bell chest=dark belt=amber ruff=#2f7fc0 gloves=toy prop=staff moon=red propCol=steel aura=dark h=0.86',
       'lord-zedd': 'hg=helmet helm=silver visor=black horn out=crimson sleeves=crimson legs=crimson belt=steel shoulders=silver gloves=steel boots=steel cape=black back=cape prop=spear propCol=silver aura=electric bulk=1.3 h=1.09',
       'goldar': 'sp=c skin=brown face=muzzle ears=round hair=dkbrown hs=mane out=gold chest=amber belt=dkbrown gloves=bronze boots=bronze back=wings prop=sword bulk=1.35 h=1.12',
       'scorpina': 'hair=black hs=ponytail hg=headband helm=rust out=amber chest=bronze sleeves=rust legs=rust belt=dark gloves=bronze boots=dark tail prop=sword h=0.9',
@@ -1122,14 +1122,14 @@
 
   // Forms that change how a character looks, keyed 'pool:Base|Form'.
   const BY_FORM = {
-    'rangers:Rita Repulsa|Mistress Vile': 'hair=silver hs=long hg=hood helm=black face=angry eyes=red out=black robe=black belt=crimson gloves=crimson collar=crimson prop=staff aura=fury h=0.9',
-    'rangers:Rita Repulsa|Mystic Mother': 'hair=white hs=long hg=tiara helm=gold out=white robe=white belt=gold gloves=cream collar=gold cape=lemon back=cape prop=staff aura=light h=0.9',
+    'rangers:Rita Repulsa|Mistress Vile': 'hair=silver hs=long hg=hood helm=black face=angry eyes=red out=black robe=black belt=crimson gloves=crimson collar=crimson prop=staff aura=fury h=0.86',
+    'rangers:Rita Repulsa|Mystic Mother': 'hair=white hs=long hg=tiara helm=gold out=white robe=white belt=gold gloves=cream collar=gold cape=lemon back=cape prop=staff aura=light h=0.86',
     'rangers:Goldar|Goldar Maximus': 'sp=c skin=brown face=fangs ears=round hair=white hs=mane out=gold chest=crimson belt=dark gloves=gold boots=gold back=wings prop=sword aura=electric bulk=1.55 h=1.18',
     'rangers:Scorpina|Scorpion Form': 'sp=c skin=rust face=fangs ears=antenna eyes=lemon belly=amber arms4 claws tail out=rust chest=maroon bulk=1.6 h=1.45',
     'rangers:Ivan Ooze|Ivan-Ecto Morphicon': 'sp=r face=robot skin=purple ears=antenna out=dark chest=violet gloves=purple boots=purple acc=lime emblem=circle arms4 bulk=1.6 h=1.45 aura=dark',
     'games:Sun Wukong|Law of Heaven and Earth': 'sp=c skin=#4a78b8 ears=side face=fangs hair=red hs=spiky hg=tiara helm=gold eyes=gold out=gold chest=gold belt=crimson legs=crimson boots=black tail prop=staff propCol=gold bulk=1.6 h=1.45 aura=cosmic',
-    'actionmovies:Godzilla|Thermonuclear Godzilla': 'sp=c skin=#3c3230 ears=none face=maw belly=#ff7a2a tail dorsal=#ff8a2a eyes=orange cracks crackCol=#ff8a2a claws bulk=1.7 h=1.45 aura=fire',
-    'actionmovies:Godzilla|Evolved Godzilla': 'sp=c skin=#454250 ears=none face=maw belly=#5c5468 tail dorsal=#ff5ad0 eyes=hotpink claws bulk=1.55 h=1.45',
+    'actionmovies:Godzilla|Thermonuclear Godzilla': 'sp=c skin=#3c3230 ears=none face=lizard belly=#ff7a2a tail dorsal=#ff8a2a eyes=orange cracks crackCol=#ff8a2a claws bulk=1.7 h=1.45 aura=fire',
+    'actionmovies:Godzilla|Evolved Godzilla': 'sp=c skin=#454250 ears=none face=lizard belly=#5c5468 tail dorsal=#ff5ad0 eyes=hotpink claws bulk=1.55 h=1.45',
     // Dragon Ball Super ep. 129-131: far bigger, the top of the uniform burned away, wrapped in a red aura.
     // God tier forms (2026-12-29), from general cues of each form: palette, hair, silhouette, glow.
     'mcu:Thor|Rune King Thor': 'hair=blond hs=long face=eyepatch out=dark chest=gold sleeves=silver cape=crimson back=cape belt=gold gloves=gold boots=gold prop=hammer aura=light bulk=1.3',
