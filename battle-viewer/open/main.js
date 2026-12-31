@@ -26,12 +26,16 @@ async function start(){
  const scene=new T.Scene();scene.background=new T.Color('#8e9aa0');scene.fog=new T.Fog('#8e9aa0',62,150);
  const cam=new T.PerspectiveCamera(34,1,1,240);
  scene.add(new T.HemisphereLight('#c4d6f0','#5a4a34',1.25));const sun=new T.DirectionalLight('#ffe3b0',3.1),SD=new T.Vector3(-22,34,15);sun.castShadow=true;sun.shadow.mapSize.set(low?1024:2048,low?1024:2048);Object.assign(sun.shadow.camera,{left:-32,right:32,top:32,bottom:-32,near:1,far:110});sun.shadow.bias=-.0006;sun.shadow.normalBias=.05;scene.add(sun,sun.target);const rim=new T.DirectionalLight('#7fa4ff',.7);rim.position.set(20,14,-26);scene.add(rim);
+ // Ancalagon blots out the sky: an unseen pair of wings high between him and the sun throws its shadow over the field, and the light goes down while he lives.
+ const canopy=(()=>{const s=new T.Shape(),w=[[0,-9],[9,-15],[17,-13],[31,-3],[24,-2],[26,7],[17,4],[15,13],[8,7],[0,15]];s.moveTo(...w[0]);for(const p of w.slice(1))s.lineTo(...p);for(const p of w.slice(1,-1).reverse())s.lineTo(-p[0],p[1]);const g=new T.ShapeGeometry(s);g.rotateX(Math.PI/2);const m=new T.Mesh(g,new T.MeshBasicMaterial({colorWrite:false,depthWrite:false,side:T.DoubleSide}));m.castShadow=true;m.frustumCulled=false;m.visible=false;scene.add(m);return m})();
+ function overcast(dt){const h=S.heroes.find(h=>!h.dead&&h.size>MAN*7);canopy.visible=!!h;if(h){canopy.position.set(h.x+SD.x*.7,SD.y*.7,h.z+SD.z*.7);canopy.rotation.y=Math.sin(S.t*.4)*.12}if(h&&crowds[h.kind]&&crowds[h.kind].see){ // he thins out while somebody is hidden behind him
+   const see=crowds[h.kind].see,q=new T.Vector3(),n=new T.Vector3(),o=cam.position;let hid=false;for(const e of S.heroes){if(e===h||e.dead)continue;n.set(e.x,e.y+.8*e.size,e.z).sub(o);const L=n.length();n.divideScalar(L);q.set(h.x,h.y+h.size*.75,h.z).sub(o);const t=q.dot(n);if(t<L+2&&t>0&&q.addScaledVector(n,-t).length()<h.size*.95){hid=true;break}}see.value+=((hid?.4:1)-see.value)*Math.min(1,.02+dt*5)}sun.intensity+=((h?2.3:3.1)-sun.intensity)*Math.min(1,dt*1.5)}
  // fighters
  const bones=boneTexture(anim),K=.6,store=new Map();let crowds={},cards={},tags={},B=null,no=-1,NM={};
  // how big somebody stands: true proportions, with only the giants and the tiniest eased in (sizes.js)
- const MAN=1.2,sz=id=>{const c=WHO.get(id);return MAN*stature(metres(c.of,c.s,c.who))};opt.size=sz;opt.troop=a=>MAN*.93*troopStature(a);
+ const MAN=1.2,sz=id=>{const c=WHO.get(id);return MAN*stature(metres(c.of,c.s,c.who),c.of)};opt.size=sz;opt.troop=a=>MAN*.93*troopStature(a);
  // each figure carries the game's own 2D drawing of that character on its front
- const dress=(s,o)=>{const f=figure(s,o);f.front=front(s,parent.DA_AVATARS.draw);return f},look=id=>{const c=WHO.get(id);return dress(c.s,{...extras(c.s),...X[c.base]})};
+ const dress=(s,o)=>{const f=figure(s,o);f.front=front(s,parent.DA_AVATARS.draw);f.thin=!!s.vast;return f},look=id=>{const c=WHO.get(id);return dress(c.s,{...extras(c.s),...X[c.base]})};
  const ps=new T.Scene();ps.background=new T.Color('#2a221c');ps.add(new T.HemisphereLight('#dfe8ff','#54412c',2));const pl=new T.DirectionalLight('#ffe8c4',4);pl.position.set(-2,3,4);ps.add(pl);const pc=new T.PerspectiveCamera(26,1/.86,.1,20);
  // portraits have a small renderer of their own
  const PR=new T.WebGLRenderer({antialias:true,alpha:true});PR.setSize(140,120,false);PR.toneMapping=T.ACESFilmicToneMapping;PR.toneMappingExposure=1.12;const PB=boneTexture(anim),BACK=['#1f3458','#4a1f1d','#2c2620'],faces=new Map();
@@ -120,7 +124,7 @@ async function start(){
  const resize=()=>{const w=innerWidth,h=innerHeight;R.setPixelRatio(ratio);R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()};addEventListener('resize',resize);resize();
  // ---- main loop
  let last=0,idle=0,step=0,slowN=0,fn=0,ft=0,stage=0;
- function frame(dt,draw=true){step=paused?0:dt*speed*(S.over&&S.t-S.over<1.4?.35:1);acc+=step;while(acc>=1/30){S.step(1/30);acc-=1/30}pan(dt);camera(dt);world.time.value+=step;for(const[x,y,z,g]of world.fires)if(step&&Math.random()<.7)fx.fire(x,y,z,g);
+ function frame(dt,draw=true){step=paused?0:dt*speed*(S.over&&S.t-S.over<1.4?.35:1);acc+=step;while(acc>=1/30){S.step(1/30);acc-=1/30}pan(dt);camera(dt);overcast(dt);world.time.value+=step;for(const[x,y,z,g]of world.fires)if(step&&Math.random()<.7)fx.fire(x,y,z,g);
   if(draw){const a=acc*30;people(a);pieces.draw(S,a,step,fx,cam);fx.tick(step,S,cam,R.domElement.height/(2*Math.tan(cam.fov*Math.PI/360)));R.render(scene,cam);labels(a);hud()}else fx.tick(step,S,cam,900)}
  // if the device can't keep up, trade sharpness and grass for smoothness
  const tune=dt=>{fn++;ft+=dt;if(ft>2.5){const fps=fn/ft;fn=ft=0;if(fps<38&&stage<3&&!document.hidden){stage++;if(stage===1){ratio=Math.min(ratio,1)}else if(stage===2){if(world.grass)world.grass.visible=false;ratio=.8}else{sun.castShadow=false;ratio=.7}resize()}}};

@@ -44,7 +44,7 @@ dc
 lotr
  1.07 frodo-baggins samwise-gamgee bilbo-baggins 1.12 gollum-smeagol 1.2 meriadoc-brandybuck peregrin-took 1.35 balin gloin gimli thorin-oakenshield dain-ii-ironfoot 1.4 dwalin 1.5 shagrat gorbag 1.68 eowyn grima-wormtongue radagast 1.75 arwen-undomiel denethor-ii 1.8 gandalf theoden 1.85 legolas faramir eomer elrond celebrimbor bard-the-bowman nienor-niniel luthien-tinuviel idril-celebrindal aredhel elwing 1.88 saruman boromir galadriel
  1.93 celeborn thranduil glorfindel cirdan-the-shipwright finrod-felagund earendil feanor fingolfin finwe finarfin maglor celegorm caranthir curufin amrod amras ecthelion-of-the-fountain beleg-cuthalion mablung dior-eluchil ugluk azog melian 1.98 aragorn isildur anarion tuor turin-turambar gil-galad maedhros turgon ar-pharazon tar-aldarion amandil bolg 2.1 thingol witch-king-of-angmar khamul-the-easterling mouth-of-sauron 2.41 elendil beorn
- 2.7 sauron 3 shelob huan-the-hound carcharoth troll-chieftain 4 gwaihir thorondor landroval 4.2 quickbeam 3.6 manwe varda-elbereth ulmo aule yavanna namo-mandos vaire irmo-lorien este nienna orome vana tulkas nessa 2.6 osse uinen arien tilion 7 ungoliant morgoth-melkor 12 glaurung 60 ancalagon-the-black
+ 2.7 sauron 3 shelob huan-the-hound carcharoth troll-chieftain 4 gwaihir thorondor landroval 4.2 quickbeam 3.6 manwe varda-elbereth ulmo aule yavanna namo-mandos vaire irmo-lorien este nienna orome vana tulkas nessa 2.6 osse uinen arien tilion 7 ungoliant morgoth-melkor 12 glaurung 1500 ancalagon-the-black
  1.6 shank 1.73 olwyn 1.75 hera 1.8 lord-thorne 1.83 hama 1.85 general-targg 1.88 frealaf-hildeson 1.9 wulf freca 1.95 wrot 1.98 haleth 2.05 helm-hammerhand
  4.28 treebeard 6 durin-s-bane gothmog-lord-of-balrogs 18.3 smaug
 harrypotter
@@ -85,7 +85,10 @@ export function metres(id,s,form=''){const f=form.split('|')[1];if(f){if(/^Gigan
 // The height on the field, as a multiple of an ordinary adult. True to life from about 0.9 m to 3.9 m. Past that a battle could
 // not be seen, so the smallest are kept big enough to find and the giants are eased in, still in order: the largest beings there
 // are, Galactus and the Celestials, stand about five times a man.
-export function stature(m){const r=m/HUMAN;return r<.5?Math.max(.27,.5*(r/.5)**.45):r<=2.2?r:Math.min(5,2.2*(r/2.2)**.25)}
+// `id` is only for VAST: those who must still dwarf the other giants there. Ancalagon's fall broke the mountain towers of Thangorodrim
+// (The Silmarillion, ch. 24), and no text gives his size, so his 1,500 m is an estimate (owner, 2026-12-31: vastly larger than every other dragon).
+const VAST={'lotr:ancalagon-the-black':8};
+export function stature(m,id){if(VAST[id])return VAST[id];const r=m/HUMAN;return r<.5?Math.max(.27,.5*(r/.5)**.45):r<=2.2?r:Math.min(5,2.2*(r/2.2)**.25)}
 
 // the troops, in metres (goblins, Gungans, Na’vi and marines in powered suits are not man-sized)
 const RANKS={'moria-orcs':1.45,'morgul-host':1.7,'angband-host':1.8,'last-alliance':1.93,'host-of-valinor':1.98,'trade-federation-b1':1.93,'ultron-sentries':1.88,'gungan-grand-army':1.96,'pandoran-riders':2.9,'protoss-zealots':2.3,'raynors-raiders':2.1,'zergling-brood':1.1,'chitauri':1.93};

@@ -78,11 +78,13 @@
   const FIN = root && root.DA_BATTLE_FINISHERS || (typeof module !== 'undefined' && module.exports && typeof require === 'function' ? require('./finishers.js') : null);
   const ACT = root && root.DA_FINISHER_ACTS || (typeof module !== 'undefined' && module.exports && typeof require === 'function' ? require('./finisher-acts.js') : null);
   const FIN_IN = .42;
+  // How far the close-up may pull back: all the way when the vast one is in it.
+  const farthest = (e, usual) => e.T.vast || e.A.vast ? 1 : usual;
   // The finisher as a close-up fight: they square up, the title holds for a moment, and the act runs. The engine's knockout is the act's.
   function finisherDuel(e, row, t0) {
     const plan = ACT.plan(row.act, row.opts), s0 = t0 + FIN_IN + plan.lead, ti = s0 + plan.ko, s1 = s0 + plan.dur, end = s1 + .5, k = (figH(e.A) + figH(e.T)) / 200;
     const track = [{ t: t0, p: MOVES.POSES.rest, way: 'soft' }, { t: t0 + FIN_IN, p: MOVES.POSES.guard, way: 'run' }, { t: s1, p: MOVES.POSES.guard, way: 'soft' }, { t: end, p: MOVES.POSES.rest, way: 'run' }];
-    return { t0, t: t0 + FIN_IN, ti, end, in: FIN_IN, out: .5, A: track, B: track, contacts: [], dust: [], finish: 'finisher', at: 'mid', e, att: e.A, def: e.T, dir: e.side ? -1 : 1, mid: .4, gap: 2 * ACT.G * k, zoom: clamp(330 / Math.max(figH(e.A), figH(e.T)), 1.6, 2.9),
+    return { t0, t: t0 + FIN_IN, ti, end, in: FIN_IN, out: .5, A: track, B: track, contacts: [], dust: [], finish: 'finisher', at: 'mid', e, att: e.A, def: e.T, dir: e.side ? -1 : 1, mid: .4, gap: 2 * ACT.G * k, zoom: clamp(330 / Math.max(figH(e.A), figH(e.T)), farthest(e, 1.6), 2.9),
       fin: { act: row.act, opts: row.opts, title: row.title, k, s0, s1, freeze: t0 + FIN_IN + plan.freeze, hits: plan.hits.map(([at, ...cue]) => [s0 + at, ...cue]), blow: plan.hits.some(h => h[1] === 'hit' && Math.abs(h[0] - plan.ko) < .06) } };
   }
   // Whoever has several takes turns, starting somewhere else in every fight.
@@ -167,21 +169,22 @@
     const fighters = [], byKey = new Map();
     replay.sides.forEach((s, side) => s.fighters.forEach(f => {
       const giant = f.tags.includes('giants') || f.tags.includes('giant-sized'), figure = f.look && AV ? AV.spec(f.look) : null;
-      // Giants stand over everyone; the building-sized ones (h=1.45 or more in looks.js) over the other giants too.
+      // Giants stand over everyone; the building-sized ones (h=1.45 or more in looks.js) over the other giants too, and Ancalagon (vast) over those.
       const tower = giant && !!figure && figure.height >= 1.45;
       const o = {
         ...f, key: side + '|' + f.id, side,
         // The Reinforcement and the Commander stand behind the five from the start.
         early: f.role !== 'troops',
         home: slotPos(f.slot !== 'reserve' ? f.slot : f.role === 'commander' ? 'rearCommander' : f.role === 'reinforcement' ? 'rearReinforcement' : f.role, side),
-        giant, flyer: f.tags.some(t => FLY.includes(t)), blink: f.tags.includes('teleport') || f.tags.includes('self-teleport'),
-        r: f.role === 'troops' ? 24 : Math.round((21 + clamp(f.size, 20, 100) / 100 * 9) * (tower ? 2.2 : giant ? 1.5 : 1)),
+        giant, vast: tower && !!figure.vast, flyer: f.tags.some(t => FLY.includes(t)), blink: f.tags.includes('teleport') || f.tags.includes('self-teleport'),
+        r: f.role === 'troops' ? 24 : Math.round((21 + clamp(f.size, 20, 100) / 100 * 9) * (tower && figure.vast ? 5 : tower ? 2.2 : giant ? 1.5 : 1)),
         who: f.look && f.look.who || '',
         figure,
         jointed: !!(f.look && AV && MOVES),
         figureOut: f.look && AV ? greyed(AV.spec(f.look)) : null,
         enterT: f.role === 'hero' ? 0 : Infinity, showT: 0, koT: Infinity, hp: [[0, f.maxHp]], duels: [], moves: [], attacks: [], hitsTaken: [], scales: [], rage: [], item: null, curse: null,
       };
+      if (o.vast) o.home = { x: o.home.x + (side ? 1 : -1) * 130, y: Math.min(o.home.y, VH - 325) };
       fighters.push(o); byKey.set(o.key, o);
     }));
     const get = (side, id) => byKey.get(side + '|' + id) || null;
@@ -232,15 +235,15 @@
           } else if (how === 'solo') {
             // Staged where it happens; the camera goes to the one who falls.
             e.d = 1.3; e.t = t + .4; e.ti = e.t + e.d * .55;
-            e.shot = { solo: true, e, att: e.A, def: e.T, t0: t, ti: e.ti, end: e.ti + 1.35, mid: 0, dir: e.side ? -1 : 1, zoom: clamp(420 / figH(e.T), 1.8, 3), contacts: [], dust: [], at: 'mid' };
+            e.shot = { solo: true, e, att: e.A, def: e.T, t0: t, ti: e.ti, end: e.ti + 1.35, mid: 0, dir: e.side ? -1 : 1, zoom: clamp(420 / figH(e.T), farthest(e, 1.8), 3), contacts: [], dust: [], at: 'mid' };
             duels.push(e.shot);
           } else if (how === 'shot') {
             const d = e.rain ? FX.RAIN_TIME : 1.7, D = MOVES.shot({ t0: t, d, release: e.rain ? FX.rainShots[0][0] : REL, volley: e.rain ? FX.rainShots : null, grip: e.style === 'grip' || e.style === 'vines', cast: e.pose });
-            Object.assign(D, { e, att: e.A, def: e.T, dir: e.side ? -1 : 1, mid: .4, gap: (figH(e.A) + figH(e.T)) / 200 * 215, zoom: e.rain || e.style === 'backfire' ? clamp(250 / tall, 1.4, 2.3) : clamp(330 / tall, 1.6, 2.9) });
+            Object.assign(D, { e, att: e.A, def: e.T, dir: e.side ? -1 : 1, mid: .4, gap: (figH(e.A) + figH(e.T)) / 200 * 215, zoom: e.rain || e.style === 'backfire' ? clamp(250 / tall, farthest(e, 1.4), 2.3) : clamp(330 / tall, farthest(e, 1.6), 2.9) });
             e.duel = D; e.d = d; e.t = D.t; e.ti = D.ti; duels.push(D); e.A.duels.push(D); e.T.duels.push(D);
           } else if (how) {
             const D = MOVES.exchange({ t0: t, seed: i * 31 + 7, move: e.sig ? e.move : '', ko: !!e.ko, finish: e.finish, a: kitOf(e.A, e), b: kitOf(e.T) });
-            Object.assign(D, { e, att: e.A, def: e.T, dir: e.side ? -1 : 1, mid: .22, gap: (figH(e.A) + figH(e.T)) / 200 * 88, zoom: clamp(500 / tall, 2, 4) });
+            Object.assign(D, { e, att: e.A, def: e.T, dir: e.side ? -1 : 1, mid: .22, gap: (figH(e.A) + figH(e.T)) / 200 * 88, zoom: clamp(500 / tall, farthest(e, 2), 4) });
             e.duel = D; e.d = 1; e.ti = D.ti; e.t = D.ti - .55; duels.push(D); e.A.duels.push(D); e.T.duels.push(D);
           }
           if (e.rain && !how) { e.d = 1.3; e.ti = e.t + e.d * .55; }
@@ -868,6 +871,27 @@
     }
     return null;
   }
+  // Ancalagon blots out the sky: while he is up, his wings reach from one edge of the field to the other behind everybody, and the ground
+  // lies in their shadow. How much of it there is: 0 before he is there, 1 while he stands, 0 once he has fallen.
+  const skyAt = (f, t) => f.vast ? clamp((t - Math.max(f.showT, f.enterT)) / .8 + (f.enterT ? 0 : 1), 0, 1) * (1 - clamp((t - f.koT) / .7, 0, 1)) : 0;
+  function drawSky(c, tl, f, t) {
+    const k = skyAt(f, t); if (!k || t < f.showT) return;
+    const p = fighterPos(tl, f, t), H = figH(f) * sizeAt(f, t), flap = Math.sin(t * 1.3) * 12, top = HUD + 14;
+    c.save(); c.lineJoin = 'round'; c.lineCap = 'round';
+    c.globalAlpha = .42 * k; c.fillStyle = '#05060e'; c.fillRect(-60, -60, VW + 120, VH + 120);
+    c.globalAlpha = k * p.alpha;
+    for (const d of [-1, 1]) {
+      const reach = (d < 0 ? p.x : VW - p.x) + 50, at = (x, y) => [p.x + d * x * reach, y], hip = p.y + H * .24;
+      const wrist = at(.4, top + flap * .5), tips = [at(1, top + 210 + flap), at(.8, top + 430 + flap), at(.5, top + 560 + flap * .6)];
+      c.beginPath(); c.moveTo(p.x, p.y - H * .12); c.quadraticCurveTo(...at(.16, top + 90), ...wrist); c.quadraticCurveTo(...at(.8, top + 10), ...tips[0]);
+      c.quadraticCurveTo(...at(.8, top + 250), ...tips[1]); c.quadraticCurveTo(...at(.58, top + 370), ...tips[2]); c.quadraticCurveTo(...at(.28, top + 430), p.x + d * H * .1, hip); c.closePath();
+      c.fillStyle = '#34364a'; c.fill(); c.strokeStyle = '#0e0f16'; c.lineWidth = 7; c.stroke();
+      c.strokeStyle = '#1d1e2b'; c.lineWidth = 9;
+      for (const q of tips.slice(1)) { c.beginPath(); c.moveTo(...wrist); c.quadraticCurveTo((wrist[0] + q[0]) / 2 + d * 30, (wrist[1] + q[1]) / 2 - 20, ...q); c.stroke(); }
+      c.fillStyle = '#e8e0c8'; c.strokeStyle = '#0e0f16'; c.lineWidth = 4; c.beginPath(); c.moveTo(wrist[0] - 13, wrist[1] + 8); c.lineTo(wrist[0] + d * 8, wrist[1] - 34); c.lineTo(wrist[0] + 13, wrist[1] + 8); c.closePath(); c.fill(); c.stroke();
+    }
+    c.restore();
+  }
   function drawFighter(c, tl, f, t, images, see = 1) {
     if (t < f.showT || f.role === 'troops') return;
     const p = fighterPos(tl, f, t); p.alpha *= see; const team = TEAM[f.side], dead = t >= f.koT, since = t - f.koT;
@@ -904,7 +928,7 @@
       const white = flash > 0 && (f.figureWhite || (f.figureWhite = whited(f.figure)));
       if (dead && since < .1) AV.draw(c, white || f.figure, 0, -foot, H, { pose: limb });
       else {
-        AV.draw(c, dead ? f.figureOut : f.figure, 0, -foot, H, { pose: limb });
+        AV.draw(c, dead ? f.figureOut : f.vast ? f.figureSky || (f.figureSky = { ...f.figure, back: null }) : f.figure, 0, -foot, H, { pose: limb }); // the sky holds his wings (drawSky)
         if (white && flash >= 1) AV.draw(c, white, 0, -foot, H, { pose: limb });
       }
       c.restore();
@@ -934,7 +958,7 @@
       c.globalAlpha = 1; c.strokeStyle = '#ff3b30'; c.lineWidth = 6; c.lineCap = 'round'; const k = r * .55;
       c.beginPath(); c.moveTo(p.x - k, y - k); c.lineTo(p.x + k, y + k); c.moveTo(p.x + k, y - k); c.lineTo(p.x - k, y + k); c.stroke();
     } else if (t >= f.enterT) {
-      const hp = hpAt(f, t), w = Math.max(46, r * 2.1), bx = p.x - w / 2, by = y - top - 13 - (limb && !dead ? figH(f) * .16 * clamp((limb.leg - 6) / 10, 0, 1) : 0), frac = clamp(hp / f.maxHp, 0, 1);
+      const hp = hpAt(f, t), w = Math.max(46, r * 2.1), bx = p.x - w / 2, by = f.vast && !duel ? p.y + figH(f) * grow * .5 : y - top - 13 - (limb && !dead ? figH(f) * .16 * clamp((limb.leg - 6) / 10, 0, 1) : 0), frac = clamp(hp / f.maxHp, 0, 1);
       const rage = rageAt(f, t);
       if (rage) drawRageGlow(c, bx, by, w, 7, rage, t);
       c.fillStyle = 'rgba(0,0,0,.65)'; c.fillRect(bx - 1, by - 1, w + 2, 9);
@@ -1701,9 +1725,10 @@
     // The latest marks are enough: a long fight does not have to redraw all of them.
     let shown = 0;
     for (let i = tl.marks.length - 1; i >= 0 && shown < 36; i--) if (tl.marks[i].t <= t) { part(c, cache, 'a ground mark', () => FX.drawMark(c, tl.marks[i], t)); shown++; }
+    for (const f of tl.fighters) if (f.vast) part(c, cache, 'the wings over the field', () => drawSky(c, tl, f, t));
     part(c, cache, 'the armies', () => drawArmies(c, tl, t));
     part(c, cache, 'the army tactics', () => drawTactics(c, tl, t));
-    const order = [...tl.fighters].sort((a, b) => (t >= a.koT ? 0 : 1) - (t >= b.koT ? 0 : 1) || a.home.y - b.home.y);
+    const order = [...tl.fighters].sort((a, b) => (t >= a.koT ? 0 : 1) - (t >= b.koT ? 0 : 1) || (b.vast ? 1 : 0) - (a.vast ? 1 : 0) || a.home.y - b.home.y); // the vast one stands behind the rest
     // The two in a close-up fight stand in front of everyone else, who fall into shadow.
     const pair = f => cam.k > 0 && tl.duels.some(D => (f === D.att || f === D.def) && t >= D.t0 && t < D.end + .4);
     for (const f of order) if (!pair(f)) part(c, cache, f.name, () => drawFighter(c, tl, f, t, cache.images));
