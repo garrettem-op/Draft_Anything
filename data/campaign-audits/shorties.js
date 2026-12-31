@@ -1854,7 +1854,7 @@
  "toons:Twilight Sparkle": ["yes","My Little Pony: Friendship Is Magic (2010): Twilight Sparkle is a small pony.","https://en.wikipedia.org/wiki/Twilight_Sparkle"],
  "toons:Uncle Iroh": ["no","Uncle Iroh stands over 5'3\"."],
  "toons:Ursula": ["no","Ursula stands over 5'3\"."],
- "toons:Velma": ["yes","Scooby-Doo, Where Are You! (1969): Velma is the shortest of the gang after Scooby, drawn a head below Fred and Shaggy.","https://en.wikipedia.org/wiki/Velma_Dinkley"],
+ "toons:Velma": ["yes","Scooby-Doo, Where Are You! (1969): Velma is the shortest of the four teenagers, drawn a head below Fred and Shaggy.","https://en.wikipedia.org/wiki/Velma_Dinkley"],
  "toons:Violet": ["yes","The Incredibles (2004): Violet is a slight teenager listed at 137.2 cm (4'6\").","https://superherodb.com/10-825"],
  "toons:WALL-E": ["yes","WALL-E (2008): WALL-E is a compact trash-packing robot.","https://en.wikipedia.org/wiki/WALL-E_(character)"],
  "toons:White Diamond": ["no","White Diamond stands over 5'3\"."],
