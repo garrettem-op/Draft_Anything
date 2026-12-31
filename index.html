@@ -1854,8 +1854,8 @@ const BAT_POS = { id: 'bat', w: BAT_W, floorKeys: BAT_FLOOR };
 // lineup weights scaled so the whole order counts as much as all the gloves and the pitcher together
 { const sp = SPORTS.baseball, def = sp.pos.reduce((a, p) => a + (p.coach || p.bench ? 0 : p.imp), 0), ow = BAT_ORDER_W.reduce((a, b) => a + b, 0);
   sp.lineupW = BAT_ORDER_W.map(w => w * def / ow); sp.lwAvg = def / BAT_ORDER_W.length; }
-function batFit(c) { return fitFor(c, BAT_POS) * characterForceMultiplier('baseball',c,BAT_POS); }
-function batFitAI(c) { return fitScore(c.a, BAT_POS) * characterForceMultiplier('baseball',c,BAT_POS); }
+function batFit(c) { return capSportFit('baseball', fitFor(c, BAT_POS) * characterForceMultiplier('baseball',c,BAT_POS)); }
+function batFitAI(c) { return capSportFit('baseball', fitScore(c.a, BAT_POS) * characterForceMultiplier('baseball',c,BAT_POS)); }
 
 // ===== Scoring =====
 // Fit: 75% weighted average of the position's attributes + 25% the weakest of its 3 key traits,
@@ -4535,9 +4535,13 @@ function brawlRoleFit(sportKey,c,pos,useSignature=true){
   // Precision is skill by definition. Speed and Power count as far as the fighter can deliver them.
   return Math.max(...pos.styles.map(style=>style.name==='Precision'?raw(style):window.DA_BRAWL_COMBAT.speedDpsFit(c,raw(style))));
 }
-function fitIn(sportKey, c, pos) { const b = brawlRoleFit(sportKey,c,pos); return (b + expertAdj(sportKey, c, pos, b))*characterForceMultiplier(sportKey,c,pos)+brawlExceptionalPower(c,sportKey,pos); }
+// Owner ruling 2026-12-31: in sports a position fit stops at 99 for everyone, so ToonForce and MuppetForce
+// lift a character toward the ceiling but never past it. Battle Royale fits stay uncapped.
+const SPORT_FIT_CAP = 99;
+function capSportFit(sportKey, fit) { return sportKey === 'brawl' ? fit : Math.min(SPORT_FIT_CAP, fit); }
+function fitIn(sportKey, c, pos) { const b = brawlRoleFit(sportKey,c,pos); return capSportFit(sportKey, (b + expertAdj(sportKey, c, pos, b))*characterForceMultiplier(sportKey,c,pos)+brawlExceptionalPower(c,sportKey,pos)); }
 function fitAI(sportKey, c, pos) {
-  const b = brawlRoleFit(sportKey,c,pos,false), f = (b + expertAdj(sportKey, c, pos, b))*characterForceMultiplier(sportKey,c,pos)+brawlExceptionalPower(c,sportKey,pos)+(pos.bench&&isSidekick(c)?6:0);
+  const b = brawlRoleFit(sportKey,c,pos,false), f = capSportFit(sportKey, (b + expertAdj(sportKey, c, pos, b))*characterForceMultiplier(sportKey,c,pos)+brawlExceptionalPower(c,sportKey,pos))+(pos.bench&&isSidekick(c)?6:0);
   if (!pos.bats || !SPORTS[sportKey].batting) return f;
   // for drafting, a lineup spot is worth its glove plus an average turn in the batting order
   const L = SPORTS[sportKey].lwAvg, bat = batFitAI(c);
@@ -5011,7 +5015,7 @@ function guideCollection(id) {
         powers:mf ? ['MuppetForce: puppet-stage physics', ...MUPPET_FORCE_DIMENSIONS.filter(d=>mf.dimensions[d.key]>=75).map(d=>d.label)] : [],
         feats:mf ? [mf.feat] : [],
         limits:mf ? [mf.limit, MUPPET_FORCE_RULE.limitation] : ['Puppet appearance alone does not prove superhuman environmental interactions.'],
-        effect:mf ? 'MuppetForce multiplies normal position fit by ×'+muppetForceMultiplier(c,'basketball',{})+' in regulated sports or ×'+muppetForceMultiplier(c,'brawl',{})+' in Battle Royale. It does not change attributes or position requirements. Muppets also grant a shared, capped 0–22% team camaraderie bonus.' : 'No established MuppetForce gameplay ability.',
+        effect:mf ? 'MuppetForce multiplies normal position fit by ×'+muppetForceMultiplier(c,'basketball',{})+' in regulated sports (position fit stops at 99) or ×'+muppetForceMultiplier(c,'brawl',{})+' in Battle Royale. It does not change attributes or position requirements. Muppets also grant a shared, capped 0–22% team camaraderie bonus.' : 'No established MuppetForce gameplay ability.',
         tier:mf ? 'MuppetForce · '+mf.tier : 'MuppetForce unassessed',
         muppetForce:mf,muppetHistory:history,sources:[...new Set(history.flatMap(f=>[f.work?.source,...f.sources].filter(Boolean)))], status:'Provisional character-specific MuppetForce assessment, not an official canon statistic; film-role feats are identified separately.',
       }];
@@ -5022,7 +5026,7 @@ function guideCollection(id) {
     return Object.fromEntries(Object.entries(original).map(([name,profile])=>{
       const force=toonForceOf({pool:'toons',n:name});
       return [name,{...profile,toonForce:force,
-        effect:force?(profile.effect||'')+' ToonForce multiplies this character\'s normal role fit by ×'+toonForceMultiplier({pool:'toons',n:name},'basketball',{})+' in regulated sports and ×'+toonForceMultiplier({pool:'toons',n:name},'brawl',{})+' in Battle Royale; no team-wide aura.':profile.effect}];
+        effect:force?(profile.effect||'')+' ToonForce multiplies this character\'s normal role fit by ×'+toonForceMultiplier({pool:'toons',n:name},'basketball',{})+' in regulated sports (position fit stops at 99) and ×'+toonForceMultiplier({pool:'toons',n:name},'brawl',{})+' in Battle Royale; no team-wide aura.':profile.effect}];
     }));
   }
   if (['dc','lotr','harrypotter','anime','pokemon','invincible','theboys'].includes(id)) {
@@ -5071,8 +5075,8 @@ function renderGuideModal() {
         <section><h4>Defeats, limitations &amp; weaknesses</h4>${bullets(profile.limits,'Unverified')}</section>
         <section><h4>Sports translation</h4><p>${esc(profile.effect||'Provisional assessment')}</p></section>
         ${profile.disclaimer?`<p class="note"><b>Continuity:</b> ${esc(profile.disclaimer)}</p>`:''}
-        ${profile.muppetForce?`<section><h4>MuppetForce</h4><p>${esc(MUPPET_FORCE_RULE.description)}</p><p class="note">${S.guideScores?("MuppetForce: "+profile.muppetForce.score+" / 99 · "):""}${esc(profile.muppetForce.tier)} · Multiplier on conventional position fit (not an extra attribute line) · Regulated ×${muppetForceMultiplier({pool:'muppets',n:profile.name},'basketball',{})} · Battle Royale ×${muppetForceMultiplier({pool:'muppets',n:profile.name},'brawl',{})} · Up to +22% ensemble teamwork</p>${S.guideScores?`<div class="guide-scores">${MUPPET_FORCE_DIMENSIONS.map(d=>`<div class="guide-score"><span>${esc(d.label)}</span><b>${profile.muppetForce.dimensions[d.key]}</b></div>`).join("")}</div>`:""}</section>`:""}
-        ${profile.toonForce?`<section><h4>ToonForce</h4><p class="note">${S.guideScores?'ToonForce '+profile.toonForce.score+' / 99 · ':''}${esc(profile.toonForce.tier)} · Normal position fit multiplier · Regulated ×${toonForceMultiplier({pool:'toons',n:profile.name},'basketball',{})} · Battle Royale ×${toonForceMultiplier({pool:'toons',n:profile.name},'brawl',{})}. No team-wide aura.</p><p class="note">ToonForce dimensions (editorial gameplay estimates):</p>${S.guideScores?`<div class="guide-scores">${TOON_FORCE_FACET_KEYS.map(k=>`<div class="guide-score"><span>${esc(({comedy:"Rule of Funny",resilience:"Gag resilience",body:"Body control",environment:"Props / environment",fourthWall:"Fourth wall",sports:"Sports translation"})[k])}</span><b>${profile.toonForce.dimensions[k]}</b></div>`).join("")}</div>`:""}<p>${esc(profile.toonForce.feat)}</p><p class="note">Limit: ${esc(profile.toonForce.limit)}. Conditional gag effects can trigger in a match, but never mean immunity to all attacks.</p></section>`:''}
+        ${profile.muppetForce?`<section><h4>MuppetForce</h4><p>${esc(MUPPET_FORCE_RULE.description)}</p><p class="note">${S.guideScores?("MuppetForce: "+profile.muppetForce.score+" / 99 · "):""}${esc(profile.muppetForce.tier)} · Multiplier on conventional position fit (not an extra attribute line) · Regulated ×${muppetForceMultiplier({pool:'muppets',n:profile.name},'basketball',{})} (fit stops at 99) · Battle Royale ×${muppetForceMultiplier({pool:'muppets',n:profile.name},'brawl',{})} · Up to +22% ensemble teamwork</p>${S.guideScores?`<div class="guide-scores">${MUPPET_FORCE_DIMENSIONS.map(d=>`<div class="guide-score"><span>${esc(d.label)}</span><b>${profile.muppetForce.dimensions[d.key]}</b></div>`).join("")}</div>`:""}</section>`:""}
+        ${profile.toonForce?`<section><h4>ToonForce</h4><p class="note">${S.guideScores?'ToonForce '+profile.toonForce.score+' / 99 · ':''}${esc(profile.toonForce.tier)} · Normal position fit multiplier · Regulated ×${toonForceMultiplier({pool:'toons',n:profile.name},'basketball',{})} (fit stops at 99) · Battle Royale ×${toonForceMultiplier({pool:'toons',n:profile.name},'brawl',{})}. No team-wide aura.</p><p class="note">ToonForce dimensions (editorial gameplay estimates):</p>${S.guideScores?`<div class="guide-scores">${TOON_FORCE_FACET_KEYS.map(k=>`<div class="guide-score"><span>${esc(({comedy:"Rule of Funny",resilience:"Gag resilience",body:"Body control",environment:"Props / environment",fourthWall:"Fourth wall",sports:"Sports translation"})[k])}</span><b>${profile.toonForce.dimensions[k]}</b></div>`).join("")}</div>`:""}<p>${esc(profile.toonForce.feat)}</p><p class="note">Limit: ${esc(profile.toonForce.limit)}. Conditional gag effects can trigger in a match, but never mean immunity to all attacks.</p></section>`:''}
         ${profile.muppetHistory?.length?`<section><h4>MuppetForce film history</h4><p class="note">Source-linked Muppet performances; role-specific actions are not automatically permanent powers or rating increases.</p><ul>${profile.muppetHistory.map(f=>`<li><b>${esc(f.work?.title||'Source')} (${esc(f.work?.year||'')})</b> · ${esc(f.role)}<p>${esc(f.summary)}</p><p class="note">Interpretation: ${esc(f.inference)} · ${f.continuity==='fictional-role'?'Fictional film role':'Recurring-character portrayal'}</p>${f.sources.filter(u=>/^https:\/\//.test(u)).map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">Scene source</a>`).join(' · ')}</li>`).join('')}</ul></section>`:''}
         ${S.guideScores&&profile.scores?`<section><h4>12-attribute research ratings</h4><div class="guide-scores">${ATTRS.map(a=>`<div class="guide-score"><span>${esc(a.n)}</span><b>${profile.scores[a.k]??'—'}</b></div>`).join('')}</div></section>`:''}
         <p class="note">${esc(profile.status||'Research scores are subjective estimates, not official canon statistics.')}</p>
