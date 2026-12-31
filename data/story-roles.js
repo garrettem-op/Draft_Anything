@@ -77,6 +77,7 @@
         "Shelob", "Durin's Bane", "Smaug", "Azog", "Bolg", "Uglúk", "Shagrat", "Gorbag", "Troll Chieftain",
         "Morgoth (Melkor)", "Ungoliant", "Carcharoth", "Glaurung", "Ancalagon the Black", "Gothmog (Lord of Balrogs)",
         "Ar-Pharazôn",
+        "Wulf", "Freca", "General Targg", "Lord Thorne", "Shank", "Wrot",
       ],
       harrypotter: [
         "Lord Voldemort", "Lucius Malfoy", "Bellatrix Lestrange", "Rodolphus Lestrange", "Barty Crouch Jr.",

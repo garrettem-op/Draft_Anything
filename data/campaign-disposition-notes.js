@@ -38949,6 +38949,68 @@ const notes={
    "Finwë is one of the Elves, who do not age or sicken and see and endure beyond human limits, so No Powers does not apply."
   ]
  },
+ "lotr:Freca": {
+  "flight": [
+   "no",
+   "Freca travels on horseback; he has no wings, no power of flight and no flying machine in the film or the book."
+  ],
+  "magic": [
+   "no",
+   "Freca relies on his fists and his weight; he casts no spell and carries no enchanted item in this story of ordinary people at war."
+  ],
+  "psychic": [
+   "no",
+   "Freca deals with enemies through his fists and his weight; he reads no minds, controls nobody and moves nothing by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Freca fights on the plains, in halls and in the snow of Rohan; he neither fights under water nor commands it."
+  ],
+  "fire": [
+   "no",
+   "Freca has his fists and his weight to fight with; he neither throws nor commands flame, and a torch or burning gate is an ordinary tool of war."
+  ],
+  "ice": [
+   "no",
+   "Freca lives through the Long Winter as weather to be endured; he does not command cold or freeze anyone with his fists and his weight."
+  ],
+  "electric": [
+   "no",
+   "Freca has no lightning or shock weapon; his means in a fight are his fists and his weight."
+  ],
+  "tech": [
+   "no",
+   "Freca belongs to a world of horses, mail and siege towers; he has no gadgets, powered armor or electronics."
+  ],
+  "stealth": [
+   "no",
+   "Freca meets enemies in the open with his fists and his weight; he has no signature feat of sneaking, disguise or invisibility."
+  ],
+  "teleport": [
+   "no",
+   "Freca crosses distances on horseback; he never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Freca is hurt and killed like anyone else; he closes no wounds, his own or other people's."
+  ],
+  "giants": [
+   "no",
+   "Freca is no bigger than a large man, well under the roughly eight-foot giants line, and never grows."
+  ],
+  "women": [
+   "no",
+   "Freca is male and is written as he in every version of the story, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Freca is recorded with brown as the main color (Brown furs of a Dunland lord); red does not carry the costume."
+  ],
+  "kids": [
+   "no",
+   "Freca is a grown man who takes a full part in the war, not a child or a student hero."
+  ]
+ },
  "lotr:Frodo Baggins": {
   "flight": [
    "no",
@@ -39005,6 +39067,64 @@ const notes={
   "kids": [
    "no",
    "Frodo Baggins is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Fréaláf Hildeson": {
+  "flight": [
+   "no",
+   "Fréaláf Hildeson travels on horseback; he has no wings, no power of flight and no flying machine in the film or the book."
+  ],
+  "magic": [
+   "no",
+   "Fréaláf Hildeson relies on sword, bow and cavalry charges; he casts no spell and carries no enchanted item in this story of ordinary people at war."
+  ],
+  "psychic": [
+   "no",
+   "Fréaláf Hildeson deals with enemies through sword, bow and cavalry charges; he reads no minds, controls nobody and moves nothing by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Fréaláf Hildeson fights on the plains, in halls and in the snow of Rohan; he neither fights under water nor commands it."
+  ],
+  "fire": [
+   "no",
+   "Fréaláf Hildeson has sword, bow and cavalry charges to fight with; he neither throws nor commands flame, and a torch or burning gate is an ordinary tool of war."
+  ],
+  "ice": [
+   "no",
+   "Fréaláf Hildeson lives through the Long Winter as weather to be endured; he does not command cold or freeze anyone with sword, bow and cavalry charges."
+  ],
+  "electric": [
+   "no",
+   "Fréaláf Hildeson has no lightning or shock weapon; his means in a fight are sword, bow and cavalry charges."
+  ],
+  "tech": [
+   "no",
+   "Fréaláf Hildeson belongs to a world of horses, mail and siege towers; he has no gadgets, powered armor or electronics."
+  ],
+  "teleport": [
+   "no",
+   "Fréaláf Hildeson crosses distances on horseback; he never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Fréaláf Hildeson is hurt and killed like anyone else; he closes no wounds, his own or other people's."
+  ],
+  "giants": [
+   "no",
+   "Fréaláf Hildeson is no bigger than a large man, well under the roughly eight-foot giants line, and never grows."
+  ],
+  "women": [
+   "no",
+   "Fréaláf Hildeson is male and is written as he in every version of the story, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Fréaláf Hildeson is recorded with green as the main color (Green of the Riders of Rohan); red does not carry the costume."
+  ],
+  "kids": [
+   "no",
+   "Fréaláf Hildeson is a grown man who takes a full part in the war, not a child or a student hero."
   ]
  },
  "lotr:Fëanor": {
@@ -39263,6 +39383,68 @@ const notes={
   "mortal": [
    "no",
    "Olórin (Uncloaked Maia) is a Maia, a spirit older than the world, with the might of such a spirit beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:General Targg": {
+  "flight": [
+   "no",
+   "General Targg travels on horseback; he has no wings, no power of flight and no flying machine in the film or the book."
+  ],
+  "magic": [
+   "no",
+   "General Targg relies on close combat and disciplined troops; he casts no spell and carries no enchanted item in this story of ordinary people at war."
+  ],
+  "psychic": [
+   "no",
+   "General Targg deals with enemies through close combat and disciplined troops; he reads no minds, controls nobody and moves nothing by thought."
+  ],
+  "aquatic": [
+   "no",
+   "General Targg fights on the plains, in halls and in the snow of Rohan; he neither fights under water nor commands it."
+  ],
+  "fire": [
+   "no",
+   "General Targg has close combat and disciplined troops to fight with; he neither throws nor commands flame, and a torch or burning gate is an ordinary tool of war."
+  ],
+  "ice": [
+   "no",
+   "General Targg lives through the Long Winter as weather to be endured; he does not command cold or freeze anyone with close combat and disciplined troops."
+  ],
+  "electric": [
+   "no",
+   "General Targg has no lightning or shock weapon; his means in a fight are close combat and disciplined troops."
+  ],
+  "tech": [
+   "no",
+   "General Targg belongs to a world of horses, mail and siege towers; he has no gadgets, powered armor or electronics."
+  ],
+  "stealth": [
+   "no",
+   "General Targg meets enemies in the open with close combat and disciplined troops; he has no signature feat of sneaking, disguise or invisibility."
+  ],
+  "teleport": [
+   "no",
+   "General Targg crosses distances on horseback; he never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "General Targg is hurt and killed like anyone else; he closes no wounds, his own or other people's."
+  ],
+  "giants": [
+   "no",
+   "General Targg is no bigger than a large man, well under the roughly eight-foot giants line, and never grows."
+  ],
+  "women": [
+   "no",
+   "General Targg is male and is written as he in every version of the story, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "General Targg is recorded with gray as the main color (Gray war gear of a Dunlending veteran); red does not carry the costume."
+  ],
+  "kids": [
+   "no",
+   "General Targg is a grown man who takes a full part in the war, not a child or a student hero."
   ]
  },
  "lotr:Gil-galad": {
@@ -39931,6 +40113,126 @@ const notes={
    "Gwaihir is a Great Eagle, with flight and enormous wings beyond an ordinary human, so No Powers does not apply."
   ]
  },
+ "lotr:Haleth": {
+  "flight": [
+   "no",
+   "Haleth travels on horseback; he has no wings, no power of flight and no flying machine in the film or the book."
+  ],
+  "magic": [
+   "no",
+   "Haleth relies on a battle axe; he casts no spell and carries no enchanted item in this story of ordinary people at war."
+  ],
+  "psychic": [
+   "no",
+   "Haleth deals with enemies through a battle axe; he reads no minds, controls nobody and moves nothing by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Haleth fights on the plains, in halls and in the snow of Rohan; he neither fights under water nor commands it."
+  ],
+  "fire": [
+   "no",
+   "Haleth has a battle axe to fight with; he neither throws nor commands flame, and a torch or burning gate is an ordinary tool of war."
+  ],
+  "ice": [
+   "no",
+   "Haleth lives through the Long Winter as weather to be endured; he does not command cold or freeze anyone with a battle axe."
+  ],
+  "electric": [
+   "no",
+   "Haleth has no lightning or shock weapon; his means in a fight are a battle axe."
+  ],
+  "tech": [
+   "no",
+   "Haleth belongs to a world of horses, mail and siege towers; he has no gadgets, powered armor or electronics."
+  ],
+  "stealth": [
+   "no",
+   "Haleth meets enemies in the open with a battle axe; he has no signature feat of sneaking, disguise or invisibility."
+  ],
+  "teleport": [
+   "no",
+   "Haleth crosses distances on horseback; he never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Haleth is hurt and killed like anyone else; he closes no wounds, his own or other people's."
+  ],
+  "giants": [
+   "no",
+   "Haleth is no bigger than a large man, well under the roughly eight-foot giants line, and never grows."
+  ],
+  "women": [
+   "no",
+   "Haleth is male and is written as he in every version of the story, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Haleth is recorded with green as the main color (Green and bronze war gear of the house of Rohan); red does not carry the costume."
+  ],
+  "kids": [
+   "no",
+   "Haleth is a grown man who takes a full part in the war, not a child or a student hero."
+  ]
+ },
+ "lotr:Helm Hammerhand": {
+  "flight": [
+   "no",
+   "Helm Hammerhand travels on foot or on horseback; he has no wings, no power of flight and no flying machine in the film or the book."
+  ],
+  "magic": [
+   "no",
+   "Helm Hammerhand relies on bare fists and a war hammer; he casts no spell and carries no enchanted item in this story of ordinary people at war."
+  ],
+  "psychic": [
+   "no",
+   "Helm Hammerhand deals with enemies through bare fists and a war hammer; he reads no minds, controls nobody and moves nothing by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Helm Hammerhand fights on the plains, in halls and in the snow of Rohan; he neither fights under water nor commands it."
+  ],
+  "fire": [
+   "no",
+   "Helm Hammerhand has bare fists and a war hammer to fight with; he neither throws nor commands flame, and a torch or burning gate is an ordinary tool of war."
+  ],
+  "ice": [
+   "no",
+   "Helm Hammerhand lives through the Long Winter as weather to be endured; he does not command cold or freeze anyone with bare fists and a war hammer."
+  ],
+  "electric": [
+   "no",
+   "Helm Hammerhand has no lightning or shock weapon; his means in a fight are bare fists and a war hammer."
+  ],
+  "tech": [
+   "no",
+   "Helm Hammerhand belongs to a world of horses, mail and siege towers; he has no gadgets, powered armor or electronics."
+  ],
+  "teleport": [
+   "no",
+   "Helm Hammerhand crosses distances on foot or on horseback; he never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Helm Hammerhand is hurt and killed like anyone else; he closes no wounds, his own or other people's."
+  ],
+  "giants": [
+   "no",
+   "Helm Hammerhand is no bigger than a large man, well under the roughly eight-foot giants line, and never grows."
+  ],
+  "women": [
+   "no",
+   "Helm Hammerhand is male and is written as he in every version of the story, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Helm Hammerhand is recorded with white as the main color (Clad in white for his winter sorties (Appendix A)); red does not carry the costume."
+  ],
+  "kids": [
+   "no",
+   "Helm Hammerhand is a grown man who takes a full part in the war, not a child or a student hero."
+  ]
+ },
  "lotr:Huan the Hound": {
   "flight": [
    "no",
@@ -39995,6 +40297,126 @@ const notes={
   "mortal": [
    "no",
    "Huan the Hound is a hound of the Valar, with undying strength and rare speech beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Háma": {
+  "flight": [
+   "no",
+   "Háma travels on horseback; he has no wings, no power of flight and no flying machine in the film or the book."
+  ],
+  "magic": [
+   "no",
+   "Háma relies on sword, bow and dagger; he casts no spell and carries no enchanted item in this story of ordinary people at war."
+  ],
+  "psychic": [
+   "no",
+   "Háma deals with enemies through sword, bow and dagger; he reads no minds, controls nobody and moves nothing by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Háma fights on the plains, in halls and in the snow of Rohan; he neither fights under water nor commands it."
+  ],
+  "fire": [
+   "no",
+   "Háma has sword, bow and dagger to fight with; he neither throws nor commands flame, and a torch or burning gate is an ordinary tool of war."
+  ],
+  "ice": [
+   "no",
+   "Háma lives through the Long Winter as weather to be endured; he does not command cold or freeze anyone with sword, bow and dagger."
+  ],
+  "electric": [
+   "no",
+   "Háma has no lightning or shock weapon; his means in a fight are sword, bow and dagger."
+  ],
+  "tech": [
+   "no",
+   "Háma belongs to a world of horses, mail and siege towers; he has no gadgets, powered armor or electronics."
+  ],
+  "stealth": [
+   "no",
+   "Háma meets enemies in the open with sword, bow and dagger; he has no signature feat of sneaking, disguise or invisibility."
+  ],
+  "teleport": [
+   "no",
+   "Háma crosses distances on horseback; he never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Háma is hurt and killed like anyone else; he closes no wounds, his own or other people's."
+  ],
+  "giants": [
+   "no",
+   "Háma is no bigger than a large man, well under the roughly eight-foot giants line, and never grows."
+  ],
+  "women": [
+   "no",
+   "Háma is male and is written as he in every version of the story, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Háma is recorded with green as the main color (Green riding gear of the house of Rohan); red does not carry the costume."
+  ],
+  "kids": [
+   "no",
+   "Háma is a grown man who takes a full part in the war, not a child or a student hero."
+  ]
+ },
+ "lotr:Héra": {
+  "flight": [
+   "no",
+   "Héra travels on her horse Ashere; she has no wings, no power of flight and no flying machine in the film or the book."
+  ],
+  "magic": [
+   "no",
+   "Héra relies on sword, borrowed shield and a fast horse; she casts no spell and carries no enchanted item in this story of ordinary people at war."
+  ],
+  "psychic": [
+   "no",
+   "Héra deals with enemies through sword, borrowed shield and a fast horse; she reads no minds, controls nobody and moves nothing by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Héra fights on the plains, in halls and in the snow of Rohan; she neither fights under water nor commands it."
+  ],
+  "fire": [
+   "no",
+   "Héra has sword, borrowed shield and a fast horse to fight with; she neither throws nor commands flame, and a torch or burning gate is an ordinary tool of war."
+  ],
+  "ice": [
+   "no",
+   "Héra lives through the Long Winter as weather to be endured; she does not command cold or freeze anyone with sword, borrowed shield and a fast horse."
+  ],
+  "electric": [
+   "no",
+   "Héra has no lightning or shock weapon; her means in a fight are sword, borrowed shield and a fast horse."
+  ],
+  "tech": [
+   "no",
+   "Héra belongs to a world of horses, mail and siege towers; she has no gadgets, powered armor or electronics."
+  ],
+  "stealth": [
+   "no",
+   "Héra meets enemies in the open with sword, borrowed shield and a fast horse; she has no signature feat of sneaking, disguise or invisibility."
+  ],
+  "teleport": [
+   "no",
+   "Héra crosses distances on her horse Ashere; she never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Héra is hurt and killed like anyone else; she closes no wounds, her own or other people's."
+  ],
+  "giants": [
+   "no",
+   "Héra is no bigger than a large woman, well under the roughly eight-foot giants line, and never grows."
+  ],
+  "red": [
+   "no",
+   "Héra is recorded with green as the main color (The green of the royal house of Rohan); red does not carry the costume."
+  ],
+  "kids": [
+   "no",
+   "Héra is a grown woman who takes a full part in the war, not a child or a student hero."
   ]
  },
  "lotr:Húrin Thalion": {
@@ -40417,6 +40839,68 @@ const notes={
   "mortal": [
    "no",
    "Legolas is one of the Elves, who do not age or sicken and see and endure beyond human limits, so No Powers does not apply."
+  ]
+ },
+ "lotr:Lord Thorne": {
+  "flight": [
+   "no",
+   "Lord Thorne travels on horseback; he has no wings, no power of flight and no flying machine in the film or the book."
+  ],
+  "magic": [
+   "no",
+   "Lord Thorne relies on treachery and hired men; he casts no spell and carries no enchanted item in this story of ordinary people at war."
+  ],
+  "psychic": [
+   "no",
+   "Lord Thorne deals with enemies through treachery and hired men; he reads no minds, controls nobody and moves nothing by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Lord Thorne fights on the plains, in halls and in the snow of Rohan; he neither fights under water nor commands it."
+  ],
+  "fire": [
+   "no",
+   "Lord Thorne has treachery and hired men to fight with; he neither throws nor commands flame, and a torch or burning gate is an ordinary tool of war."
+  ],
+  "ice": [
+   "no",
+   "Lord Thorne lives through the Long Winter as weather to be endured; he does not command cold or freeze anyone with treachery and hired men."
+  ],
+  "electric": [
+   "no",
+   "Lord Thorne has no lightning or shock weapon; his means in a fight are treachery and hired men."
+  ],
+  "tech": [
+   "no",
+   "Lord Thorne belongs to a world of horses, mail and siege towers; he has no gadgets, powered armor or electronics."
+  ],
+  "stealth": [
+   "no",
+   "Lord Thorne meets enemies in the open with treachery and hired men; he has no signature feat of sneaking, disguise or invisibility."
+  ],
+  "teleport": [
+   "no",
+   "Lord Thorne crosses distances on horseback; he never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Lord Thorne is hurt and killed like anyone else; he closes no wounds, his own or other people's."
+  ],
+  "giants": [
+   "no",
+   "Lord Thorne is no bigger than a large man, well under the roughly eight-foot giants line, and never grows."
+  ],
+  "women": [
+   "no",
+   "Lord Thorne is male and is written as he in every version of the story, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Lord Thorne is recorded with green as the main color (Green cloak of a lord of Rohan); red does not carry the costume."
+  ],
+  "kids": [
+   "no",
+   "Lord Thorne is a grown man who takes a full part in the war, not a child or a student hero."
   ]
  },
  "lotr:Lúthien Tinúviel": {
@@ -41239,6 +41723,64 @@ const notes={
    "Námo (Mandos) is one of the Valar, the powers who govern the world, with divine might beyond an ordinary human, so No Powers does not apply."
   ]
  },
+ "lotr:Olwyn": {
+  "flight": [
+   "no",
+   "Olwyn travels on horseback; she has no wings, no power of flight and no flying machine in the film or the book."
+  ],
+  "magic": [
+   "no",
+   "Olwyn relies on shield and dagger; she casts no spell and carries no enchanted item in this story of ordinary people at war."
+  ],
+  "psychic": [
+   "no",
+   "Olwyn deals with enemies through shield and dagger; she reads no minds, controls nobody and moves nothing by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Olwyn fights on the plains, in halls and in the snow of Rohan; she neither fights under water nor commands it."
+  ],
+  "fire": [
+   "no",
+   "Olwyn has shield and dagger to fight with; she neither throws nor commands flame, and a torch or burning gate is an ordinary tool of war."
+  ],
+  "ice": [
+   "no",
+   "Olwyn lives through the Long Winter as weather to be endured; she does not command cold or freeze anyone with shield and dagger."
+  ],
+  "electric": [
+   "no",
+   "Olwyn has no lightning or shock weapon; her means in a fight are shield and dagger."
+  ],
+  "tech": [
+   "no",
+   "Olwyn belongs to a world of horses, mail and siege towers; she has no gadgets, powered armor or electronics."
+  ],
+  "stealth": [
+   "no",
+   "Olwyn meets enemies in the open with shield and dagger; she has no signature feat of sneaking, disguise or invisibility."
+  ],
+  "teleport": [
+   "no",
+   "Olwyn crosses distances on horseback; she never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Olwyn is hurt and killed like anyone else; she closes no wounds, her own or other people's."
+  ],
+  "giants": [
+   "no",
+   "Olwyn is no bigger than a large woman, well under the roughly eight-foot giants line, and never grows."
+  ],
+  "red": [
+   "no",
+   "Olwyn is recorded with brown as the main color (Plain brown dress and leathers of a household guard); red does not carry the costume."
+  ],
+  "kids": [
+   "no",
+   "Olwyn is a grown woman who takes a full part in the war, not a child or a student hero."
+  ]
+ },
  "lotr:Oromë": {
   "flight": [
    "no",
@@ -41909,6 +42451,68 @@ const notes={
   "kids": [
    "no",
    "Shagrat is an adult in Tolkien's books and the films, series and games made from them, not a child, teenager or student hero."
+  ]
+ },
+ "lotr:Shank": {
+  "flight": [
+   "no",
+   "Shank travels on foot through the snow; he has no wings, no power of flight and no flying machine in the film or the book."
+  ],
+  "magic": [
+   "no",
+   "Shank relies on a knife and a snow troll at his call; he casts no spell and carries no enchanted item in this story of ordinary people at war."
+  ],
+  "psychic": [
+   "no",
+   "Shank deals with enemies through a knife and a snow troll at his call; he reads no minds, controls nobody and moves nothing by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Shank fights on the plains, in halls and in the snow of Rohan; he neither fights under water nor commands it."
+  ],
+  "fire": [
+   "no",
+   "Shank has a knife and a snow troll at his call to fight with; he neither throws nor commands flame, and a torch or burning gate is an ordinary tool of war."
+  ],
+  "ice": [
+   "no",
+   "Shank lives through the Long Winter as weather to be endured; he does not command cold or freeze anyone with a knife and a snow troll at his call."
+  ],
+  "electric": [
+   "no",
+   "Shank has no lightning or shock weapon; his means in a fight are a knife and a snow troll at his call."
+  ],
+  "tech": [
+   "no",
+   "Shank belongs to a world of horses, mail and siege towers; he has no gadgets, powered armor or electronics."
+  ],
+  "stealth": [
+   "no",
+   "Shank meets enemies in the open with a knife and a snow troll at his call; he has no signature feat of sneaking, disguise or invisibility."
+  ],
+  "teleport": [
+   "no",
+   "Shank crosses distances on foot through the snow; he never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Shank is hurt and killed like anyone else; he closes no wounds, his own or other people's."
+  ],
+  "giants": [
+   "no",
+   "Shank is no bigger than a large orc, well under the roughly eight-foot giants line, and never grows."
+  ],
+  "women": [
+   "no",
+   "Shank is male and is written as he in every version of the story, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Shank is recorded with gray as the main color (Gray orc skin and rags); red does not carry the costume."
+  ],
+  "kids": [
+   "no",
+   "Shank is a grown orc who takes a full part in the war, not a child or a student hero."
   ]
  },
  "lotr:Shelob": {
@@ -43387,6 +43991,130 @@ const notes={
   "mortal": [
    "no",
    "Witch-king of Angmar is a Ringwraith, a man faded into an undead shadow, with invisibility and terror beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "lotr:Wrot": {
+  "flight": [
+   "no",
+   "Wrot travels on foot through the snow; he has no wings, no power of flight and no flying machine in the film or the book."
+  ],
+  "magic": [
+   "no",
+   "Wrot relies on brute strength; he casts no spell and carries no enchanted item in this story of ordinary people at war."
+  ],
+  "psychic": [
+   "no",
+   "Wrot deals with enemies through brute strength; he reads no minds, controls nobody and moves nothing by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Wrot fights on the plains, in halls and in the snow of Rohan; he neither fights under water nor commands it."
+  ],
+  "fire": [
+   "no",
+   "Wrot has brute strength to fight with; he neither throws nor commands flame, and a torch or burning gate is an ordinary tool of war."
+  ],
+  "ice": [
+   "no",
+   "Wrot lives through the Long Winter as weather to be endured; he does not command cold or freeze anyone with brute strength."
+  ],
+  "electric": [
+   "no",
+   "Wrot has no lightning or shock weapon; his means in a fight are brute strength."
+  ],
+  "tech": [
+   "no",
+   "Wrot belongs to a world of horses, mail and siege towers; he has no gadgets, powered armor or electronics."
+  ],
+  "stealth": [
+   "no",
+   "Wrot meets enemies in the open with brute strength; he has no signature feat of sneaking, disguise or invisibility."
+  ],
+  "teleport": [
+   "no",
+   "Wrot crosses distances on foot through the snow; he never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Wrot is hurt and killed like anyone else; he closes no wounds, his own or other people's."
+  ],
+  "giants": [
+   "no",
+   "Wrot is no bigger than a large orc, well under the roughly eight-foot giants line, and never grows."
+  ],
+  "women": [
+   "no",
+   "Wrot is male and is written as he in every version of the story, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Wrot is recorded with gray as the main color (Gray orc skin and rags); red does not carry the costume."
+  ],
+  "kids": [
+   "no",
+   "Wrot is a grown orc who takes a full part in the war, not a child or a student hero."
+  ]
+ },
+ "lotr:Wulf": {
+  "flight": [
+   "no",
+   "Wulf travels on foot or on horseback; he has no wings, no power of flight and no flying machine in the film or the book."
+  ],
+  "magic": [
+   "no",
+   "Wulf relies on sword, bow and dagger; he casts no spell and carries no enchanted item in this story of ordinary people at war."
+  ],
+  "psychic": [
+   "no",
+   "Wulf deals with enemies through sword, bow and dagger; he reads no minds, controls nobody and moves nothing by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Wulf fights on the plains, in halls and in the snow of Rohan; he neither fights under water nor commands it."
+  ],
+  "fire": [
+   "no",
+   "Wulf has sword, bow and dagger to fight with; he neither throws nor commands flame, and a torch or burning gate is an ordinary tool of war."
+  ],
+  "ice": [
+   "no",
+   "Wulf lives through the Long Winter as weather to be endured; he does not command cold or freeze anyone with sword, bow and dagger."
+  ],
+  "electric": [
+   "no",
+   "Wulf has no lightning or shock weapon; his means in a fight are sword, bow and dagger."
+  ],
+  "tech": [
+   "no",
+   "Wulf belongs to a world of horses, mail and siege towers; he has no gadgets, powered armor or electronics."
+  ],
+  "stealth": [
+   "no",
+   "Wulf meets enemies in the open with sword, bow and dagger; he has no signature feat of sneaking, disguise or invisibility."
+  ],
+  "teleport": [
+   "no",
+   "Wulf crosses distances on foot or on horseback; he never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Wulf is hurt and killed like anyone else; he closes no wounds, his own or other people's."
+  ],
+  "giants": [
+   "no",
+   "Wulf is no bigger than a large man, well under the roughly eight-foot giants line, and never grows."
+  ],
+  "women": [
+   "no",
+   "Wulf is male and is written as he in every version of the story, so the women challenge does not apply."
+  ],
+  "red": [
+   "no",
+   "Wulf is recorded with black as the main color (Dark furs and leather of a Dunlending war leader); red does not carry the costume."
+  ],
+  "kids": [
+   "no",
+   "Wulf is a grown man who takes a full part in the war, not a child or a student hero."
   ]
  },
  "lotr:Yavanna": {

@@ -130,6 +130,7 @@ export function figure(s,o={}){LO=!!o.lo;const P=Z(),H=(...a)=>add(P,'head',...a
  if(o.collar)for(const x of[-1,1])H(SPH(10,6),[x*.42,-.02,-.2],[0,x*-.5,x*-.5],[.12,.42,.34],o.collar);
  if(o.chestLight)Ch(SPH(8,6),[0,.12,.32],null,[.075,.075,.05],o.chestLight,2);
  if(s.scarf){for(let k=0;k<3;k++)Ch(TOR(.27,.075,5,14),[0,.24+k*.05,.02],[PI/2,0,0],null,s.scarf[k%2]);for(let k=0;k<4;k++)Ch(BOX(.13,.09,.05),[.12,.16-k*.09,.33],null,null,s.scarf[k%2])}
+ if(s.fur)for(let k=0;k<10;k++){const a=k/10*PI*2;Ch(BLOB(.7),[Math.cos(a)*.36,.27,Math.sin(a)*.25],[0,-a,0],[.16,.15,.14],k%2?s.fur:dark(s.fur,1.15))}
  if(s.back==='jet'){for(const x of[-1,1])Ch(CYL(.09,.12,.42),[x*.14,.1,-.36],null,null,s.jet||'#6a7078',1)}
  if(o.pauldron)for(const x of[-1,1])Ch(SPH(10,7),[x*.36,.22,0],null,[.2,.17,.22],o.pauldron,1);
  // ---- weapons
@@ -139,7 +140,7 @@ export function figure(s,o={}){LO=!!o.lo;const P=Z(),H=(...a)=>add(P,'head',...a
  if(pr==='shield'||o.shield){const c=o.shield||[ST,WD];knight(o.shieldShape||'Round_Shield','handslotl',v=>v.c===11?[c[0],1]:v.c===13?[c[1],1]:[c[2]||WD,0])}
  if(pr==='axe')part(P,'Barbarian',q=>q==='2H_Axe',v=>v.c===11||v.c===16?[ST,1]:v.c===18?[pc||'#6a2a22',0]:[WD,0]);
  if(pr==='axe1')part(P,'Barbarian',q=>q==='1H_Axe',v=>v.c===11?[ST,1]:[WD,0]);
- if(pr==='knife')part(P,'Rogue',q=>q==='Knife',v=>v.c===11?[ST,1]:[GR,0]);
+ if(pr==='knife'||s.knife&&o.prop===undefined)part(P,'Rogue',q=>q==='Knife',v=>v.c===11?[ST,1]:[GR,0]);
  if(pr==='staff'&&s.propCol&&s.species!=='human'){Rh(CYL(.05,.05,2,8),[0,.25,0],null,null,'#3a2026',1);for(const y of[-.62,1.12])Rh(CYL(.066,.066,.28,8),[0,y,0],null,null,s.propCol,1)}else if(pr==='staff'||pr==='cobra'){Rh(CYL(.035,.045,2,7),[0,.25,0],null,null,pr==='cobra'?'#c99a2e':s.staffCol||WD,pr==='cobra'?1:0);if(pr==='cobra'){Rh(SPH(9,7),[0,1.24,.02],null,[.2,.16,.09],'#c99a2e',1);Rh(SPH(8,6),[0,1.4,.07],[.4,0,0],[.09,.1,.13],'#e0b84a',1);for(const x of[-1,1])Rh(SPH(6,4),[x*.05,1.43,.16],null,[.025,.03,.02],'#ff3a3a',2)}else{Rh(SPH(10,8),[0,1.32,0],null,[.11,.13,.11],o.gem||'#eaf4ff',2);Rh(TOR(.16,.03,5,12),[0,1.32,0],null,null,s.staffCol||WD)}}
  if(pr==='wand')Rh(CYL(.012,.03,.62,6),[0,.36,0],null,null,'#7a4a2c');
  if(pr==='hammer'){Rh(CYL(.035,.04,.7),[0,.25,0],null,null,'#5a3e26');Rh(BOX(.46,.28,.28),[0,.68,0],null,null,'#9aa2ac',1);for(const x of[-1,1])Rh(BOX(.05,.32,.32),[x*.2,.68,0],null,null,'#7c848e',1)}

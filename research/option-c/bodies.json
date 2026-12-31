@@ -733,6 +733,10 @@
   "anime:Kurama": {
    "grade": "superhuman",
    "mechanism": "A chakra body the size of the Hokage Rock"
+  },
+  "lotr:Helm Hammerhand": {
+   "grade": "hardy",
+   "mechanism": "Endured cold, hunger and wounds through a winter siege"
   }
  },
  "noDurability": {

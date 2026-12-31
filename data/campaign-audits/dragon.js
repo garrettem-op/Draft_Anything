@@ -1809,6 +1809,18 @@
  "actionmovies:Godzilla|Thermonuclear Godzilla": ["no", "Godzilla is an ancient amphibious Titan, a giant reptile-like animal, not a dragon, and never turns into one."],
  "actionmovies:Godzilla|Evolved Godzilla": ["no", "Godzilla is an ancient amphibious Titan, a giant reptile-like animal, not a dragon, and never turns into one."],
  "actionmovies:Maturin": ["no", "Maturin is a cosmic turtle older than the universe, not a dragon, and never turns into one."],
- "anime:Kurama": ["no", "Kurama is a giant nine-tailed fox made of chakra, not a dragon, and never turns into one."]
+ "anime:Kurama": ["no", "Kurama is a giant nine-tailed fox made of chakra, not a dragon, and never turns into one."],
+ "lotr:Helm Hammerhand": ["no", "Helm Hammerhand (King of Rohan whose bare fist was feared as a weapon) is not a dragon and never becomes one."],
+ "lotr:Héra": ["no", "Héra (Helm's daughter, who leads the defence of the Hornburg) is not a dragon and never becomes one."],
+ "lotr:Wulf": ["no", "Wulf (Dunlending lord who takes Edoras to avenge his father) is not a dragon and never becomes one."],
+ "lotr:Fréaláf Hildeson": ["no", "Fréaláf Hildeson (Helm's banished nephew, who breaks the siege and becomes king) is not a dragon and never becomes one."],
+ "lotr:Olwyn": ["no", "Olwyn (Héra's guardian, one of the last trained shieldmaidens) is not a dragon and never becomes one."],
+ "lotr:Haleth": ["no", "Haleth (Helm's elder son, an axe-wielding heir of great strength) is not a dragon and never becomes one."],
+ "lotr:Háma": ["no", "Háma (Helm's younger son, who rides out in the Long Winter) is not a dragon and never becomes one."],
+ "lotr:Freca": ["no", "Freca (Ambitious lord whose insult to Helm starts the war) is not a dragon and never becomes one."],
+ "lotr:General Targg": ["no", "General Targg (Wulf's calm general, the brains of the siege) is not a dragon and never becomes one."],
+ "lotr:Lord Thorne": ["no", "Lord Thorne (Lord of the Wold who betrays Helm to Wulf) is not a dragon and never becomes one."],
+ "lotr:Shank": ["no", "Shank (Crafty orc scavenger with a snow troll at his call) is not a dragon and never becomes one."],
+ "lotr:Wrot": ["no", "Wrot (Shank's thick-set, slow-witted and very tough partner) is not a dragon and never becomes one."]
 };
 })(typeof window!=='undefined'?window:globalThis);

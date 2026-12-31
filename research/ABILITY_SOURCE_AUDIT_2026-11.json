@@ -1,19 +1,19 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "7f657c00a165de4f72e201da6e63b53124f20a67c0ee3318c9e1745d0346f82a",
- "grants": 2550,
+ "indexDigest": "c3430d5128ba0a887fcc81efb4cd753e8a3e97d48c2cadc7ffc10bdb9ea90592",
+ "grants": 2552,
  "totals": {
   "owner-ruling": 38,
   "corroborated": 11,
-  "credible": 1491,
+  "credible": 1493,
   "needs-review": 755,
   "investigate": 0,
   "unsourced": 255
  },
  "checkedBy": {
   "owner": 38,
-  "review": 464,
+  "review": 466,
   "automated": 1793,
   "none": 255
  },
@@ -85,7 +85,7 @@
   "lotr": {
    "owner-ruling": 5,
    "corroborated": 0,
-   "credible": 83,
+   "credible": 85,
    "needs-review": 30,
    "investigate": 0,
    "unsourced": 0
@@ -191,7 +191,7 @@
   "stealth": {
    "owner-ruling": 8,
    "corroborated": 0,
-   "credible": 148,
+   "credible": 150,
    "needs-review": 94,
    "investigate": 0,
    "unsourced": 4
@@ -224,7 +224,7 @@
  "communityOnly": {
   "owner-ruling": 31,
   "corroborated": 1,
-  "credible": 1191,
+  "credible": 1193,
   "needs-review": 693,
   "investigate": 0,
   "unsourced": 0
@@ -289,7 +289,7 @@
   "community\tranker.com": 3,
   "community\tcomics.org": 1,
   "official\tnetflix.com": 1,
-  "community\ttolkiengateway.net": 25,
+  "community\ttolkiengateway.net": 27,
   "community\tmartijn.coppoolse.com": 1,
   "community\thp-lexicon.org": 4,
   "editorial\tsparknotes.com": 3,
@@ -30300,6 +30300,32 @@
     "community"
    ],
    "source": "https://lotr.fandom.com/wiki/Tilion"
+  },
+  {
+   "id": "lotr:Helm Hammerhand",
+   "pool": "lotr",
+   "character": "Helm Hammerhand",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://tolkiengateway.net/wiki/Helm"
+  },
+  {
+   "id": "lotr:Fréaláf Hildeson",
+   "pool": "lotr",
+   "character": "Fréaláf Hildeson",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://tolkiengateway.net/wiki/Fr%C3%A9al%C3%A1f"
   },
   {
    "id": "harrypotter:Harry Potter",

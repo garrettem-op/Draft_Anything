@@ -1809,6 +1809,18 @@
  "actionmovies:Godzilla|Thermonuclear Godzilla": ["no", "Godzilla fights with atomic breath, claws, jaws and a crushing tail; Godzilla has no power over earth, stone or sand."],
  "actionmovies:Godzilla|Evolved Godzilla": ["no", "Godzilla fights with atomic breath, claws, jaws and a crushing tail; Godzilla has no power over earth, stone or sand."],
  "actionmovies:Maturin": ["no", "Maturin acts through cosmic power, dreams and advice; Maturin has no power over earth, stone or sand."],
- "anime:Kurama": ["no", "Kurama fights with Tailed Beast Balls, claws and nine sweeping tails; Kurama has no power over earth, stone or sand."]
+ "anime:Kurama": ["no", "Kurama fights with Tailed Beast Balls, claws and nine sweeping tails; Kurama has no power over earth, stone or sand."],
+ "lotr:Helm Hammerhand": ["no", "Helm Hammerhand does not control earth, stone or sand and has no body of rock."],
+ "lotr:Héra": ["no", "Héra does not control earth, stone or sand and has no body of rock."],
+ "lotr:Wulf": ["no", "Wulf does not control earth, stone or sand and has no body of rock."],
+ "lotr:Fréaláf Hildeson": ["no", "Fréaláf Hildeson does not control earth, stone or sand and has no body of rock."],
+ "lotr:Olwyn": ["no", "Olwyn does not control earth, stone or sand and has no body of rock."],
+ "lotr:Haleth": ["no", "Haleth does not control earth, stone or sand and has no body of rock."],
+ "lotr:Háma": ["no", "Háma does not control earth, stone or sand and has no body of rock."],
+ "lotr:Freca": ["no", "Freca does not control earth, stone or sand and has no body of rock."],
+ "lotr:General Targg": ["no", "General Targg does not control earth, stone or sand and has no body of rock."],
+ "lotr:Lord Thorne": ["no", "Lord Thorne does not control earth, stone or sand and has no body of rock."],
+ "lotr:Shank": ["no", "Shank does not control earth, stone or sand and has no body of rock."],
+ "lotr:Wrot": ["no", "Wrot does not control earth, stone or sand and has no body of rock."]
 };
 })(typeof window!=='undefined'?window:globalThis);

@@ -1809,6 +1809,18 @@
  "actionmovies:Godzilla|Thermonuclear Godzilla": ["yes", "Godzilla (2014): he is a giant amphibious animal, the apex predator of a prehistoric ecosystem.", "https://wikizilla.org/wiki/Godzilla_(GVK)"],
  "actionmovies:Godzilla|Evolved Godzilla": ["yes", "Godzilla (2014): he is a giant amphibious animal, the apex predator of a prehistoric ecosystem.", "https://wikizilla.org/wiki/Godzilla_(GVK)"],
  "actionmovies:Maturin": ["yes", "It: Welcome to Derry, A Story of Derry (2026): he appears as a giant turtle of purple light.", "https://www.syfy.com/syfy-wire/it-welcome-to-derry-bonus-episode-shows-pennywise-mortal-enemy-maturin"],
- "anime:Kurama": ["yes", "Naruto (1999): it is the Nine-Tailed Fox, a giant fox with nine tails.", "https://naruto.fandom.com/wiki/Kurama"]
+ "anime:Kurama": ["yes", "Naruto (1999): it is the Nine-Tailed Fox, a giant fox with nine tails.", "https://naruto.fandom.com/wiki/Kurama"],
+ "lotr:Helm Hammerhand": ["no", "Helm Hammerhand is not an animal and cannot turn into one."],
+ "lotr:Héra": ["no", "Héra is not an animal and cannot turn into one."],
+ "lotr:Wulf": ["no", "Wulf is not an animal and cannot turn into one."],
+ "lotr:Fréaláf Hildeson": ["no", "Fréaláf Hildeson is not an animal and cannot turn into one."],
+ "lotr:Olwyn": ["no", "Olwyn is not an animal and cannot turn into one."],
+ "lotr:Haleth": ["no", "Haleth is not an animal and cannot turn into one."],
+ "lotr:Háma": ["no", "Háma is not an animal and cannot turn into one."],
+ "lotr:Freca": ["no", "Freca is not an animal and cannot turn into one."],
+ "lotr:General Targg": ["no", "General Targg is not an animal and cannot turn into one."],
+ "lotr:Lord Thorne": ["no", "Lord Thorne is not an animal and cannot turn into one."],
+ "lotr:Shank": ["no", "Shank is an orc, a speaking soldier of Mordor, and not an animal or a creature that turns into one."],
+ "lotr:Wrot": ["no", "Wrot is an orc, a speaking soldier of Mordor, and not an animal or a creature that turns into one."]
 };
 })(typeof window!=='undefined'?window:globalThis);
