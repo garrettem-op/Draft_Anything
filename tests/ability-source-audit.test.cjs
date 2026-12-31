@@ -62,7 +62,8 @@ const VAGUE_LONG = 'He has the power to fly through the sky at will.';
 // Moved 2026-12-23: Mind Games rulings: Lucifer Morningstar, Mister Mxyzptlk and Anti-Monitor psychic.
 // Moved 2026-12-24: owner ruling: the Obscurus counts as magic.
 // Moved 2026-12-31: Sun Wukong, Godzilla, Maturin and Kurama added with their forms (CHARACTER_ABILITY_RECORDS_BEASTS).
-const PINNED_INDEX_DIGEST = '7f657c00a165de4f72e201da6e63b53124f20a67c0ee3318c9e1745d0346f82a';
+// 2026-12-31: The Boys pool, 36 characters and six forms.
+const PINNED_INDEX_DIGEST = '724cac48df85c35d107caef76bee831675c751eb79a1dc884ba3874d11d6b596';
 
 test('every host cited by an evidence record has a source type', () => {
   const types = new Set(CHARACTER_ABILITY_SOURCE_TYPES);

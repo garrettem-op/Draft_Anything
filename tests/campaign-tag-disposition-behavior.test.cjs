@@ -59,6 +59,11 @@ const EXPECTED_BASE=[
   ['invincible:Omni-Man','flight',true],['invincible:Omni-Man','red',true],['invincible:Thragg','healing',false],['invincible:Allen the Alien','psychic',true],
   ['invincible:Atom Eve','healing',true],['invincible:Atom Eve','kids',true],['invincible:Cecil Stedman','teleport',true],['invincible:Cecil Stedman','mortal',true],
   ['invincible:Monster Girl','giants',true],['invincible:Monster Girl','kids',false],['invincible:Robot','mortal',true],['invincible:Aquarus','aquatic',true],
+  // The Boys pool (2026-12-31): Homelander's flight, unpowered Butcher, Kimiko heals, The Deep's telepathy with fish, Marie heals.
+  ['theboys:Homelander','flight',true],['theboys:Homelander','red',true],['theboys:Homelander','fire',false],['theboys:Homelander','mortal',false],
+  ['theboys:Billy Butcher','mortal',true],['theboys:Billy Butcher','flight',false],['theboys:Kimiko','healing',true],['theboys:Kimiko','women',true],
+  ['theboys:The Deep','aquatic',true],['theboys:The Deep','psychic',true],['theboys:Stormfront','electric',true],['theboys:Lamplighter','flight',false],
+  ['theboys:Marie Moreau','healing',true],['theboys:Marie Moreau','red',false],['theboys:Ryan Butcher','kids',true],['theboys:Translucent','stealth',true],
   ['anime:Goku','teleport',true],['anime:Goku','magic',false],['anime:Satoru Gojo','healing',true],['anime:Satoru Gojo','teleport',true],
   ['anime:Ichigo Kurosaki','kids',true],['anime:Ichigo Kurosaki','magic',false],['anime:Tobi (Obito Uchiha)','teleport',true],
   ['anime:Saitama','flight',false],['anime:Saitama','mortal',false],['anime:Jinbe','aquatic',true],['anime:Doraemon','tech',true],
@@ -80,6 +85,7 @@ const EXPECTED_BASE=[
 const EXPECTED_FORM=[
   ['mcu:Venom','King in Black','flight',true],['mcu:Venom','King in Black','psychic',true],['mcu:Venom','King in Black','stealth',true],
   ['invincible:Invincible','Emperor Mark','kids',false],['invincible:Invincible','Emperor Mark','flight',true],['invincible:Invincible','Emperor Mark','red',false],
+  ['theboys:Billy Butcher','Temp V Butcher','mortal',false],['theboys:Hughie Campbell','Temp V Hughie','teleport',true],['theboys:Emma Meyer','Giant Emma','giants',true],
   ['anime:Goku','Super Saiyan 4','red',true],['anime:Goku','Great Ape','giants',true],['anime:Goku','Great Ape','teleport',false],
   ['anime:Goku','Ultra Instinct','teleport',true],['anime:Ichigo Kurosaki','Vasto Lorde Ichigo','healing',true],
   ['anime:Tobi (Obito Uchiha)','Ten-Tails Jinchūriki Obito','flight',true],['anime:Tobi (Obito Uchiha)','Ten-Tails Jinchūriki Obito','teleport',false],
@@ -151,7 +157,7 @@ test('sweep: every ledger decision (196 bases x 16 tags, 47 forms x 16 tags, Inv
     }
   }
   assert.equal([...grounded].filter(k=>!k.includes('|')).length,99);assert.equal([...grounded].filter(k=>k.includes('|')).length,31);
-  assert.equal(bases,1458);assert.equal(forms,327);assert.equal(cells,1785*16);
+  assert.equal(bases,1494);assert.equal(forms,333);assert.equal(cells,1827*16);
 });
 
 test('Ghost Protocol: Black Panther and all three of his forms qualify for stealth (Sambisa ambush, Civil War)',()=>{

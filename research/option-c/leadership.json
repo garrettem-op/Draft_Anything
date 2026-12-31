@@ -359,6 +359,26 @@
   "toons:Woody": {
    "domain": "civic",
    "reason": "Leads a household, school, company or troupe, not fighters."
+  },
+  "theboys:Homelander": {
+   "domain": "armed",
+   "reason": "Rules the Seven and Vought by fear; no force led in battle on record."
+  },
+  "theboys:Stan Edgar": {
+   "domain": "civic",
+   "reason": "Runs a corporation; no battlefield command on record."
+  },
+  "theboys:Victoria Neuman": {
+   "domain": "political",
+   "reason": "Congresswoman and vice president-elect; no battlefield command on record."
+  },
+  "theboys:Oh Father": {
+   "domain": "civic",
+   "reason": "Leads a church; no battlefield command on record."
+  },
+  "theboys:Cipher": {
+   "domain": "civic",
+   "reason": "Runs a university; no battlefield command on record."
   }
  }
 }

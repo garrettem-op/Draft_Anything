@@ -1,0 +1,903 @@
+{
+ "batchId": "Claude manual-research batch theboys-20261231-genv (The Boys pool)",
+ "schemaVersion": 1,
+ "pool": "theboys",
+ "researchedBy": "Claude (claude-opus-5-6), 2026-12-31",
+ "method": "Wikipedia character, season and Gen V pages, The Boys Wiki (the-boys.fandom.com) and named press articles, read on 2026-12-31. The Prime Video series is the source; Gen V and the Ennis and Robertson comics count as depictions. Each feat names its season and episode.",
+ "characters": [
+  {
+   "id": "theboys:Marie Moreau",
+   "continuity": "Marie Moreau of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+   "summary": "Marie Moreau found her power over blood at the worst possible moment and lost her parents to it. She reaches Godolkin University hoping to be a hero and finds a secret prison under it. She stops Cate, survives Homelander, grows strong enough to heal the dying, and kills the university's founder himself.",
+   "offense": {
+    "domains": [
+     "blood control"
+    ],
+    "techniques": [
+     "Blood whips and blades",
+     "Controlling the blood of others",
+     "Healing with blood"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Survived Homelander's heat vision"
+    ]
+   },
+   "weaknesses": [
+    "Often has to cut herself to start",
+    "Old guilt over her family"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "On foot"
+   ],
+   "limitations": [
+    "Still learning her full strength in Gen V season 2"
+   ],
+   "sources": [
+    {
+     "url": "https://the-boys.fandom.com/wiki/Marie_Moreau",
+     "supports": "The Boys Wiki: Marie Moreau, blood control, healing, fights and results by episode."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Gen_V",
+     "supports": "Wikipedia: Gen V, characters and episode summaries for both seasons."
+    },
+    {
+     "url": "https://www.gamesradar.com/entertainment/superhero-shows/gen-v-season-2-episode-4-explained-who-wins-the-fight-what-is-ciphers-power/",
+     "supports": "GamesRadar: Gen V season 2 episode 4, Marie's fight with Jordan under Cipher's control."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Stopped Cate's attack on the campus.",
+     "citation": "Gen V S1E8 (Wikipedia: Gen V)",
+     "depiction": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "source": 1
+    },
+    {
+     "claim": "Survived a blast of Homelander's heat vision to the chest.",
+     "citation": "Gen V S1E8 (Wikipedia: Gen V)",
+     "depiction": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "source": 1
+    },
+    {
+     "claim": "Killed Thomas Godolkin.",
+     "citation": "Gen V S2E8 (Wikipedia: Gen V)",
+     "depiction": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Cate Dunlap",
+     "result": "win",
+     "citation": "See source",
+     "note": "Gen V S1E8",
+     "depiction": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "source": 1
+    },
+    {
+     "opponent": "Jordan Li",
+     "result": "win",
+     "citation": "See source",
+     "note": "Gen V S2E4",
+     "depiction": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "source": 2
+    },
+    {
+     "opponent": "Cipher",
+     "result": "win",
+     "citation": "See source",
+     "note": "Gen V S2E8, with help from the others",
+     "depiction": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "source": 1
+    },
+    {
+     "opponent": "Homelander",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Gen V S1E8",
+     "depiction": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "healing",
+     "claim": "Closes other people's wounds and restarts bodies by controlling their blood, first shown with her friend at Godolkin.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs."
+  },
+  {
+   "id": "theboys:Jordan Li",
+   "continuity": "Jordan Li of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+   "summary": "Jordan Li can switch between two bodies in a heartbeat. As a man they are nearly unbreakable, and as a woman they are quick and throw blasts of energy. Ranked near the top of Godolkin and tired of being asked to pick one, they stand with Marie against the university's worst secrets.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical"
+    ],
+    "techniques": [
+     "Switching bodies in mid-fight",
+     "Energy blasts",
+     "Super strength",
+     "Quick, trained footwork"
+    ],
+    "range": "melee / ranged energy"
+   },
+   "defense": {
+    "mechanisms": [
+     "Nearly unbreakable male form"
+    ]
+   },
+   "weaknesses": [
+    "Each body has only half of the powers"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Superhuman agility"
+   ],
+   "limitations": [
+    "Choked out by Golden Boy (Gen V S1E1)"
+   ],
+   "sources": [
+    {
+     "url": "https://the-boys.fandom.com/wiki/Jordan_Li",
+     "supports": "The Boys Wiki: Jordan Li, both forms, energy blasts, durability and fights."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Gen_V",
+     "supports": "Wikipedia: Gen V, characters and episode summaries for both seasons."
+    },
+    {
+     "url": "https://www.gamesradar.com/entertainment/superhero-shows/gen-v-season-2-episode-4-explained-who-wins-the-fight-what-is-ciphers-power/",
+     "supports": "GamesRadar: Gen V season 2 episode 4, the fight between Jordan and Marie."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Beat two escaped supes from the Woods.",
+     "citation": "Gen V S1E8 (The Boys Wiki: Jordan Li)",
+     "depiction": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "source": 0
+    },
+    {
+     "claim": "Knocked Golden Boy back with an energy blast to protect Professor Brink.",
+     "citation": "Gen V S1E1 (The Boys Wiki: Jordan Li)",
+     "depiction": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Golden Boy",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Gen V S1E1",
+     "depiction": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "source": 0
+    },
+    {
+     "opponent": "Marie Moreau",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Gen V S2E4, under Cipher's control",
+     "depiction": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "source": 2
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs."
+  },
+  {
+   "id": "theboys:Emma Meyer",
+   "continuity": "Emma Meyer of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+   "summary": "Emma Meyer is Little Cricket, famous online for shrinking to the size of a bug. Few people ask what the trick costs her. Marie's roommate and best friend, she sneaks into the Woods to befriend Sam, stands up for herself, and learns that she can also grow.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Shrinking to insect size",
+     "Slipping in unseen",
+     "Attacks from inside an enemy's guard"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Hard to see and harder to hit"
+    ]
+   },
+   "weaknesses": [
+    "Her size is tied to eating and to how she feels",
+    "High-pitched sound"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Running at any size"
+   ],
+   "limitations": [
+    "Clothes do not change size with her"
+   ],
+   "sources": [
+    {
+     "url": "https://the-boys.fandom.com/wiki/Emma_Meyer",
+     "supports": "The Boys Wiki: Emma Meyer, shrinking and growing, strength when large, hearing and weaknesses."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Gen_V",
+     "supports": "Wikipedia: Gen V, characters and episode summaries for both seasons."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Crept into the Woods at insect size and found Sam.",
+     "citation": "Gen V S1E4 (Wikipedia: Gen V)",
+     "depiction": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "source": 1
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "stealth",
+     "claim": "Shrinks to insect size to slip unseen into the secret prison called the Woods and find Sam (Gen V S1E4).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs."
+  },
+  {
+   "id": "theboys:Emma Meyer|Giant Emma",
+   "continuity": "Emma Meyer of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2); form: Giant Emma (Gen V seasons 1-2 (2023-2025): Emma grows to the size of a two-story house)",
+   "summary": "Emma at the other end of her power: as tall as a two-story house, strong enough to hold down Sam and too tough to be bothered by most attacks. It takes a lot of food or a lot of feeling to get there.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Growing to two stories tall",
+     "Giant stomp",
+     "Super strength when large"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Giant-sized durability"
+    ]
+   },
+   "weaknesses": [
+    "High-pitched sound",
+    "Her size is tied to eating and to how she feels"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Running at any size"
+   ],
+   "limitations": [
+    "Clothes do not change size with her"
+   ],
+   "sources": [
+    {
+     "url": "https://the-boys.fandom.com/wiki/Emma_Meyer",
+     "supports": "The Boys Wiki: Emma Meyer grows to the size of a two-story house, with strength and durability that subdue Sam."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Gen_V",
+     "supports": "Wikipedia: Gen V, characters and episode summaries for both seasons."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Held Sam down in her giant size.",
+     "citation": "Gen V S1 (The Boys Wiki: Emma Meyer)",
+     "depiction": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Sam Riordan",
+     "result": "win",
+     "citation": "See source",
+     "note": "Holds him down, Gen V S1",
+     "depiction": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "giants",
+     "claim": "Grows to the size of a two-story house, far above the eight-foot line.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs.",
+   "formDifferences": "Growing instead of shrinking makes her as tall as a two-story house, with the strength and durability to match; she can no longer hide."
+  },
+  {
+   "id": "theboys:Cate Dunlap",
+   "continuity": "Cate Dunlap of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+   "summary": "Cate Dunlap wears gloves because whatever she tells a person while touching them, they do. She was Golden Boy's girlfriend, and she had been wiping his memory for the dean all along. The guilt turns to anger, she frees the prisoners of the Woods and nearly starts a massacre, and she spends season 2 trying to make up for it.",
+   "offense": {
+    "domains": [
+     "psychic"
+    ],
+    "techniques": [
+     "Mind control by touch",
+     "Commanding by voice",
+     "Reading and erasing memories"
+    ],
+    "range": "touch, later ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Turns attackers into defenders"
+    ]
+   },
+   "weaknesses": [
+    "Overuse hurts her and drains her",
+    "She has to get close to most targets"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "On foot"
+   ],
+   "limitations": [
+    "Loses an arm to Marie (Gen V S1E8)"
+   ],
+   "sources": [
+    {
+     "url": "https://the-boys.fandom.com/wiki/Cate_Dunlap",
+     "supports": "The Boys Wiki: Cate Dunlap, mind control, telepathy, memory control and story."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Gen_V",
+     "supports": "Wikipedia: Gen V, characters and episode summaries for both seasons."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Turned the escaped prisoners of the Woods loose on the campus.",
+     "citation": "Gen V S1E8 (Wikipedia: Gen V)",
+     "depiction": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "source": 1
+    },
+    {
+     "claim": "Took Kimiko and Frenchie prisoner with Sam.",
+     "citation": "S4E8 (The Boys Wiki: Cate Dunlap)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Marie Moreau",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Gen V S1E8",
+     "depiction": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "source": 1
+    },
+    {
+     "opponent": "Kimiko",
+     "result": "win",
+     "citation": "See source",
+     "note": "S4E8, with Sam",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "psychic",
+     "claim": "Pushes commands into minds by touch, and later by voice and thought, and can read and erase memories.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs."
+  },
+  {
+   "id": "theboys:Sam Riordan",
+   "continuity": "Sam Riordan of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+   "summary": "Sam Riordan is Golden Boy's younger brother, declared dead and kept in a cell under Godolkin while Vought ran tests on him. He is enormously strong and hears and sees things that are not there, including guards who look like felt puppets. Emma is the first person to treat him kindly.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Super strength",
+     "Huge leaps",
+     "Unstoppable charge"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Bulletproof skin"
+    ]
+   },
+   "weaknesses": [
+    "Hallucinations",
+    "A strong taser stops him"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Leaps over buildings"
+   ],
+   "limitations": [
+    "Easily led when he is hurting"
+   ],
+   "sources": [
+    {
+     "url": "https://the-boys.fandom.com/wiki/Sam_Riordan",
+     "supports": "The Boys Wiki: Sam Riordan, strength, durability, leaps, hallucinations and fights."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Gen_V",
+     "supports": "Wikipedia: Gen V, characters and episode summaries for both seasons."
+    },
+    {
+     "url": "https://www.slashfilm.com/1418306/sam-gen-v-puppet-massacre-something-no-viewer-will-ever-forget/",
+     "supports": "SlashFilm: Sam's fight with the guards, seen as puppets."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Tore through a squad of armed guards he saw as puppets.",
+     "citation": "Gen V S1E5 (SlashFilm: Sam's puppet fight)",
+     "depiction": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "source": 2
+    },
+    {
+     "claim": "Took Kimiko's blows without falling.",
+     "citation": "S4E8 (The Boys Wiki: Sam Riordan)",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Andre Anderson",
+     "result": "win",
+     "citation": "See source",
+     "note": "Gen V S1E8, before the taser",
+     "depiction": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "source": 0
+    },
+    {
+     "opponent": "Giant Emma",
+     "result": "loss",
+     "citation": "See source",
+     "note": "She holds him down, Gen V S1",
+     "depiction": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "source": 0
+    },
+    {
+     "opponent": "Kimiko",
+     "result": "win",
+     "citation": "See source",
+     "note": "S4E8, with Cate",
+     "depiction": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "source": 0
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs."
+  },
+  {
+   "id": "theboys:Golden Boy",
+   "continuity": "Golden Boy of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+   "summary": "Luke Riordan is Golden Boy, first in the rankings and next in line for the Seven. When he learns what his professor did to his brother Sam, he kills him, beats Jordan, and flies up over the campus to end his own life. The questions he leaves behind start everything that follows.",
+   "offense": {
+    "domains": [
+     "fire",
+     "physical"
+    ],
+    "techniques": [
+     "Full-body flame",
+     "Fire blasts from his palms",
+     "Flight on jets of flame",
+     "Super strength"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Immune to fire and heat",
+     "Superhuman durability"
+    ]
+   },
+   "weaknesses": [
+    "His memories have been tampered with",
+    "Grief for his brother"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Flight on jets of flame"
+   ],
+   "limitations": [
+    "Sedated by gas"
+   ],
+   "sources": [
+    {
+     "url": "https://the-boys.fandom.com/wiki/Golden_Boy",
+     "supports": "The Boys Wiki: Golden Boy, fire, flight by foot jets, strength, durability and fights."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_The_Boys_characters",
+     "supports": "Wikipedia: List of The Boys characters, Luke Riordan."
+    },
+    {
+     "url": "https://fandomwire.com/every-the-boys-character-ranked-by-power/",
+     "supports": "FandomWire: The Boys characters ranked by power, Golden Boy."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Threw Jordan Li around and choked them out with one hand.",
+     "citation": "Gen V S1E1 (The Boys Wiki: Golden Boy)",
+     "depiction": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "source": 0
+    },
+    {
+     "claim": "Overpowered The Incredible Steve.",
+     "citation": "Gen V (The Boys Wiki: Golden Boy)",
+     "depiction": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Jordan Li",
+     "result": "win",
+     "citation": "See source",
+     "note": "Gen V S1E1",
+     "depiction": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Takes off on jets of flame from his feet and flies at high speed (Gen V S1E1).",
+     "source": 0
+    },
+    {
+     "tag": "fire",
+     "claim": "Wraps his whole body in flame, throws it from his hands and is immune to heat (Gen V S1E1).",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs."
+  },
+  {
+   "id": "theboys:Andre Anderson",
+   "continuity": "Andre Anderson of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+   "summary": "Andre Anderson is the son of the hero Polarity and shares his power over metal. Easygoing and loyal, he is the first to ask what really happened to his best friend Luke. He holds up a falling helicopter over a crowd, even though using his power costs him more each time.",
+   "offense": {
+    "domains": [
+     "magnetism"
+    ],
+    "techniques": [
+     "Moving metal by magnetism",
+     "Lifting tons of steel",
+     "Metal shields and projectiles"
+    ],
+    "range": "ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Pulls metal into cover"
+    ]
+   },
+   "weaknesses": [
+    "Each use of his power harms his brain",
+    "Nothing to use where there is no metal"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "On foot"
+   ],
+   "limitations": [
+    "The family illness ends his life between seasons"
+   ],
+   "sources": [
+    {
+     "url": "https://the-boys.fandom.com/wiki/Andre_Anderson",
+     "supports": "The Boys Wiki: Andre Anderson, magnetism, durability, the helicopter and Sam."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Gen_V",
+     "supports": "Wikipedia: Gen V, characters and episode summaries for both seasons."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Caught and held a falling helicopter over a crowd.",
+     "citation": "Gen V S1E8 (The Boys Wiki: Andre Anderson)",
+     "depiction": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "source": 0
+    },
+    {
+     "claim": "Moved about twelve tons of metal at once.",
+     "citation": "Gen V S1 (The Boys Wiki: Andre Anderson)",
+     "depiction": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Sam Riordan",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Gen V S1E8, though he drops Sam with a taser at the end",
+     "depiction": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "source": 0
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs."
+  },
+  {
+   "id": "theboys:Cipher",
+   "continuity": "Cipher of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+   "summary": "Dean Cipher pushes the students of Godolkin to breaking point and calls it teaching. He has no power anyone can find, because the man in the suit is only a puppet. Behind him is Thomas Godolkin, the burned founder of the university, who wants a healed body, stronger supes, and the weak ones gone.",
+   "offense": {
+    "domains": [
+     "psychic"
+    ],
+    "techniques": [
+     "Controlling other people's bodies",
+     "Fighting through a puppet",
+     "Ruthless training methods"
+    ],
+    "range": "ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Fights from a distance through borrowed bodies"
+    ]
+   },
+   "weaknesses": [
+    "His real body is burned and helpless until Marie heals it",
+    "Loses his hold when he is struck hard"
+   ],
+   "depictions": [
+    {
+     "title": "The Boys (Prime Video, 2019-2026), seasons 1-5",
+     "kind": "source"
+    },
+    {
+     "title": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "kind": "sequel"
+    },
+    {
+     "title": "The Boys comics (Garth Ennis and Darick Robertson, 2006-2012)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Walks in borrowed bodies"
+   ],
+   "limitations": [
+    "Killed by Marie once Polarity breaks his hold (Gen V S2E8)"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Gen_V",
+     "supports": "Wikipedia: Gen V, characters and season 2 episode summaries, Cipher and Thomas Godolkin."
+    },
+    {
+     "url": "https://www.gamesradar.com/entertainment/superhero-shows/gen-v-season-2-episode-4-explained-who-wins-the-fight-what-is-ciphers-power/",
+     "supports": "GamesRadar: Gen V season 2 episode 4, Cipher's power over other bodies explained."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Fought Marie through Jordan's body in front of the whole school.",
+     "citation": "Gen V S2E4 (GamesRadar: Cipher's power)",
+     "depiction": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "source": 1
+    },
+    {
+     "claim": "Ran Doug Brightbill's body as Dean Cipher for years.",
+     "citation": "Gen V S2 (Wikipedia: Gen V)",
+     "depiction": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Jordan Li",
+     "result": "win",
+     "citation": "See source",
+     "note": "Takes over their body, Gen V S2E4",
+     "depiction": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "source": 1
+    },
+    {
+     "opponent": "Marie Moreau",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Gen V S2E8",
+     "depiction": "Gen V (Prime Video, 2023-2025), seasons 1-2",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "psychic",
+     "claim": "Takes over other people's bodies by will alone, running one man for years and Jordan in the middle of a fight (Gen V S2E4).",
+     "source": 1
+    }
+   ],
+   "unknowns": [
+    "Exact strength and speed figures are not stated on screen."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page (Wikipedia, The Boys Wiki or the named press article) on 2026-12-31. Campaign rulings are in data/campaign-dispositions/theboys.cjs."
+  }
+ ]
+}

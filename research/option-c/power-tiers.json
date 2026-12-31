@@ -1585,6 +1585,46 @@
   "toons:Yogi Bear": "Disguises, pranks and slapstick are cartoon comedy that ToonForce models; the record names no power that harms."
  },
  "proficiency": {
+  "theboys:Billy Butcher": {
+   "level": "expert",
+   "technique": "Special-forces close combat"
+  },
+  "theboys:Mother's Milk": {
+   "level": "expert",
+   "technique": "Trained hand-to-hand combat"
+  },
+  "theboys:Frenchie": {
+   "level": "trained",
+   "technique": "Marksmanship"
+  },
+  "theboys:Kimiko": {
+   "level": "expert",
+   "technique": "Bare-handed combat"
+  },
+  "theboys:Queen Maeve": {
+   "level": "master",
+   "technique": "Master martial arts"
+  },
+  "theboys:Black Noir": {
+   "level": "master",
+   "technique": "Expert martial arts"
+  },
+  "theboys:Soldier Boy": {
+   "level": "expert",
+   "technique": "Marksmanship"
+  },
+  "theboys:Gunpowder": {
+   "level": "expert",
+   "technique": "Superhuman aim"
+  },
+  "theboys:Grace Mallory": {
+   "level": "trained",
+   "technique": "Marksmanship"
+  },
+  "theboys:Jordan Li": {
+   "level": "trained",
+   "technique": "Quick, trained footwork"
+  },
   "actionmovies:Achilles": {
    "level": "master",
    "technique": "Spear thrusts and sweeps"

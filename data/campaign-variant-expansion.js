@@ -3414,6 +3414,58 @@
       "continuity": "Godzilla (2014 film)",
       "source": "https://wikizilla.org/wiki/Godzilla_(GVK)"
     }
+  ],
+  "theboys:Homelander": [
+    {
+      "name": "V-One Homelander",
+      "changes": {"spd": 4, "str": 4, "end": 3, "acc": 5, "ref": 4, "clu": 4},
+      "origin": "The Boys S5E6-8 (2026): Homelander takes the original V-One serum",
+      "continuity": "The Boys and Gen V (Prime Video)",
+      "source": "https://en.wikipedia.org/wiki/The_Boys_season_5"
+    }
+  ],
+  "theboys:Billy Butcher": [
+    {
+      "name": "Temp V Butcher",
+      "changes": {"spd": 12, "agi": 8, "str": 15, "end": 12, "lep": 14, "acc": 5},
+      "origin": "The Boys season 3 (2022): Butcher takes V24, 24 hours of powers at a time",
+      "continuity": "The Boys and Gen V (Prime Video)",
+      "source": "https://the-boys.fandom.com/wiki/Billy_Butcher"
+    },
+    {
+      "name": "Compound V Butcher",
+      "changes": {"spd": 10, "agi": 7, "str": 15, "end": 14, "lep": 8, "tch": 3, "iq": 1},
+      "origin": "The Boys S4E8 to S5 (2024-2026): permanent Compound V turns his tumor into tentacles",
+      "continuity": "The Boys and Gen V (Prime Video)",
+      "source": "https://www.looper.com/2143005/the-boys-season-5-how-powerful-billy-butcher"
+    }
+  ],
+  "theboys:Hughie Campbell": [
+    {
+      "name": "Temp V Hughie",
+      "changes": {"spd": 15, "agi": 12, "str": 15, "end": 12, "lep": 10, "clu": 3},
+      "origin": "The Boys season 3 (2022): Hughie takes V24",
+      "continuity": "The Boys and Gen V (Prime Video)",
+      "source": "https://en.wikipedia.org/wiki/The_Boys_season_3"
+    }
+  ],
+  "theboys:Kimiko": [
+    {
+      "name": "Irradiated Kimiko",
+      "changes": {"str": 3, "lep": 3, "acc": 14, "end": 2, "clu": 5, "tch": 3},
+      "origin": "The Boys S5E7-8 (2026): Kimiko undergoes Soldier Boy's uranium treatment",
+      "continuity": "The Boys and Gen V (Prime Video)",
+      "source": "https://nerdist.com/article/the-boys-plan-to-defeat-homelander-series-finale-chest-blast-radiation-kimiko/"
+    }
+  ],
+  "theboys:Emma Meyer": [
+    {
+      "name": "Giant Emma",
+      "changes": {"str": 15, "siz": 15, "end": 15, "spd": -6, "agi": -12, "lep": 8, "clu": 2, "tch": 3},
+      "origin": "Gen V seasons 1-2 (2023-2025): Emma grows to the size of a two-story house",
+      "continuity": "The Boys and Gen V (Prime Video)",
+      "source": "https://the-boys.fandom.com/wiki/Emma_Meyer"
+    }
   ]
 };
   for (const [key, forms] of Object.entries(root.DA_RANGERS?.forms || {})) DATA[key] = forms;
