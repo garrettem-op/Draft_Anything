@@ -55,15 +55,16 @@ export function figure(s,o={}){LO=!!o.lo;const P=Z(),H=(...a)=>add(P,'head',...a
  const human=!plush,bulk=Math.max(.8,Math.min(1.5,s.bulk||1)),HW=torsoWidth(s),torso=human?(bare?skin:out):(s.bare||out===skin?skin:out),ink='#0c0c12';
  const legs=s.legs||(bare||plush?skin:dark(out,.62)),boots=s.boots||(human?ink:dark(skin,.75)),hands=s.gloves||(s.claws&&beast?dark(skin,.8):skin),sleeve=s.sleeves||(bare||s.sleeveless||plush?skin:out),fat=Math.min(1.25,bulk);
  for(const[x,q]of[[1,'l'],[-1,'r']]){
-  if(!s.tentacles&&!s.ghostly&&!coil){wrap(P,BLOB(.6),[x*.17,.27,0],null,[.13*Math.min(1.15,fat),.2,.14],legs,0,v=>mix('lowerleg'+q,'upperleg'+q,(v.y-.22)/.14));wrap(P,BLOB(.62),[x*.17,.075,.045],null,[.155,.085,.215],boots,0,()=>[['foot'+q,1]])}
+  if(!s.tentacles&&!s.ghostly&&!coil&&!s.gown){wrap(P,BLOB(.6),[x*.17,.27,0],null,[.13*Math.min(1.15,fat),.2,.14],legs,0,v=>mix('lowerleg'+q,'upperleg'+q,(v.y-.22)/.14));wrap(P,BLOB(.62),[x*.17,.075,.045],null,[.155,.085,.215],boots,0,()=>[['foot'+q,1]])}
   if(horse||coil&&s.noArms)continue;
   wrap(P,CAP(.5,1),[x*.47,1.09,0],[0,0,PI/2],[.27*fat,.33,.27*fat],sleeve,0,v=>mix('upperarm'+q,'lowerarm'+q,(v.x*x-.38)/.14));
+  if(s.bell)wrap(P,shape('bell'+LO,()=>new T.CylinderGeometry(1,.55,1,LO?8:14,2)),[x*.6,1.05,0],[0,0,-x*PI/2],[.2,.34,.19],sleeve,0,v=>mix('upperarm'+q,'lowerarm'+q,(v.x*x-.38)/.14));
   wrap(P,SPH(12,9),[x*.83,1.09,0],null,[.135,.135,.135],hands,0,()=>[['hand'+q,1]])}
  wrap(P,SPH(10,7),[0,1.12,0],null,[.24,.15,.19],human&&/^(helmet|fullmask|cowl)$/.test(hg)?helm:skin,0,()=>[['chest',1]]);
  const by=v=>v.y>.72?mix('spine','chest',(v.y-.72)/.2):mix('hips','spine',(v.y-.42)/.24);
  wrap(P,BLOB(.55),[0,.68,0],null,[HW,.4,.25+Math.max(0,bulk-1)*.16],torso,5,by);
  if(bare&&human)wrap(P,BLOB(.55),[0,.4,0],null,[HW*1.03,.13,.265+Math.max(0,bulk-1)*.16],out,5,by);
- if(s.robe||s.ghostly){const c=s.robe||out;wrap(P,shape('skirt'+LO,()=>new T.CylinderGeometry(.8,1.25,1,LO?10:18,3,true)),[0,.27,0],null,[HW,.5,.27],c,5,v=>mix('hips','spine',(v.y-.4)/.2))}
+ if(s.robe&&s.gown)wrap(P,shape('gown'+LO,()=>new T.CylinderGeometry(.62,1.5,1,LO?10:18,4,true)),[0,.32,0],null,[HW,.66,.34],s.robe,0,v=>mix('hips','spine',(v.y-.45)/.2));else if(s.robe||s.ghostly){const c=s.robe||out;wrap(P,shape('skirt'+LO,()=>new T.CylinderGeometry(.8,1.25,1,LO?10:18,3,true)),[0,.27,0],null,[HW,.5,.27],c,5,v=>mix('hips','spine',(v.y-.4)/.2))}
  // ---- head: the same rounded box as in 2D. Its front carries the 2D drawing itself (mat 3), so faces, masks and fringes are identical.
  const hs=s.hairStyle,showHair=!hg||/headband|tiara|halo|crown|dome/.test(hg),shut=hg==='helmet'||hg==='fullmask';
  const Q=(geo,p,r,z,c,m=3)=>H(geo,p,r,z,c,m); // p from the head's own middle
@@ -92,6 +93,7 @@ export function figure(s,o={}){LO=!!o.lo;const P=Z(),H=(...a)=>add(P,'head',...a
  if(hg==='helmet'&&s.top)for(const t of String(s.top).split('+'))(TOPS[t]||[]).forEach(([side,pts,trim],i)=>{for(const d of side?[-1,1]:[1])H(FLAT('top'+t+i+d,(d<0?[...pts].reverse():pts).map(p=>[p[0]*d*U,.476+(-20.5-p[1])*U]),t==='pods'?.42:trim&&i?.5:.34),[0,0,t==='arch'||t==='fan'?-.2:-.03],null,null,trim?s.trim||'#8d95a2':helm)});
  function crest(c){for(let k=0;k<6;k++){const a=-.55+k*.42;Q(BLOB(.6),[0,.476+Math.cos(a)*.74,-Math.sin(a)*.68],[-a,0,0],[.09,.22,.17],c)}}
  if(hg==='wizard'){H(CONE(.42,1.12,LO?8:14),[.03,1.44,-.04],[-.06,0,-.07],null,helm);H(SPH(20,8),[0,.98,0],null,[.82,.09,.78],helm)}
+ if(hg==='twopoint'){const b=s.hatCol||dark(helm,.6);dome(helm,.06);H(SPH(20,8),[0,.86,-.01],null,[.72,.1,.62],b);for(const x of[-1,1]){H(shape('hatpoint'+LO,()=>new T.CylinderGeometry(.1,.36,1,LO?8:14,3)),[x*.72,1.04,0],[0,0,-x*(PI/2-.12)],[1,1,.95],helm);H(CONE(.1,.36,7),[x*1.27,1.24,0],[0,0,-x*.5],null,s.trim||'#c4c9d2',1)}}
  if(hg==='cap'){dome(helm);Q(BLOB(.7),[.05,.74,.52],[.12,0,0],[.44,.07,.3],dark(helm,.8),0)}
  if(hg==='crown'){H(CYL(.45,.45,.2,16),[0,1.02,-.02],null,null,'#e0b82e',1);for(let k=0;k<7;k++){const a=PI/2+k/7*PI*2;H(CONE(.13,.34,4),[Math.cos(a)*.42,1.24,Math.sin(a)*.42-.02],null,null,'#e0b82e',1)}}
  if(hg==='tiara'){H(TOR(.6,.05,5,24),[0,.72,-.03],[PI/2,0,0],[1.06,.9,1.4],helm);H(CONE(.14,.3,4),[0,.94,.46],[-.3,0,0],[1.5,1,.5],helm)}
@@ -157,7 +159,7 @@ export function figure(s,o={}){LO=!!o.lo;const P=Z(),H=(...a)=>add(P,'head',...a
  if(pr==='axe')part(P,'Barbarian',q=>q==='2H_Axe',v=>v.c===11||v.c===16?[ST,1]:v.c===18?[pc||'#6a2a22',0]:[WD,0]);
  if(pr==='axe1')part(P,'Barbarian',q=>q==='1H_Axe',v=>v.c===11?[ST,1]:[WD,0]);
  if(pr==='knife'||s.knife&&o.prop===undefined)part(P,'Rogue',q=>q==='Knife',v=>v.c===11?[ST,1]:[GR,0]);
- if(pr==='staff'&&s.propCol&&s.species!=='human'){Rh(CYL(.05,.05,2,8),[0,.25,0],null,null,'#3a2026',1);for(const y of[-.62,1.12])Rh(CYL(.066,.066,.28,8),[0,y,0],null,null,s.propCol,1)}else if(pr==='staff'||pr==='cobra'){Rh(CYL(.035,.045,2,7),[0,.25,0],null,null,pr==='cobra'?'#c99a2e':s.staffCol||WD,pr==='cobra'?1:0);if(pr==='cobra'){Rh(SPH(9,7),[0,1.24,.02],null,[.2,.16,.09],'#c99a2e',1);Rh(SPH(8,6),[0,1.4,.07],[.4,0,0],[.09,.1,.13],'#e0b84a',1);for(const x of[-1,1])Rh(SPH(6,4),[x*.05,1.43,.16],null,[.025,.03,.02],'#ff3a3a',2)}else{Rh(SPH(10,8),[0,1.32,0],null,[.11,.13,.11],o.gem||'#eaf4ff',2);Rh(TOR(.16,.03,5,12),[0,1.32,0],null,null,s.staffCol||WD)}}
+ if(pr==='staff'&&s.propCol&&s.species!=='human'){Rh(CYL(.05,.05,2,8),[0,.25,0],null,null,'#3a2026',1);for(const y of[-.62,1.12])Rh(CYL(.066,.066,.28,8),[0,y,0],null,null,s.propCol,1)}else if(pr==='staff'&&s.moon){const t=1.38,at=y=>[-y*Math.sin(t),y*Math.cos(t),0];Rh(CYL(.035,.045,2.1,7),at(.3),[0,0,t],null,'#3a3038');Rh(shape('moon'+LO,()=>new T.TorusGeometry(.27,.065,6,LO?14:24,PI*1.5).rotateZ(PI*.75).rotateY(PI/2)),at(1.72),[0,0,t],null,s.propCol||'#8d95a2',1);Rh(SPH(10,8),at(1.36),null,[.11,.11,.11],s.moon,2)}else if(pr==='staff'||pr==='cobra'){Rh(CYL(.035,.045,2,7),[0,.25,0],null,null,pr==='cobra'?'#c99a2e':s.staffCol||WD,pr==='cobra'?1:0);if(pr==='cobra'){Rh(SPH(9,7),[0,1.24,.02],null,[.2,.16,.09],'#c99a2e',1);Rh(SPH(8,6),[0,1.4,.07],[.4,0,0],[.09,.1,.13],'#e0b84a',1);for(const x of[-1,1])Rh(SPH(6,4),[x*.05,1.43,.16],null,[.025,.03,.02],'#ff3a3a',2)}else{Rh(SPH(10,8),[0,1.32,0],null,[.11,.13,.11],o.gem||'#eaf4ff',2);Rh(TOR(.16,.03,5,12),[0,1.32,0],null,null,s.staffCol||WD)}}
  if(pr==='wand')Rh(CYL(.012,.03,.62,6),[0,.36,0],null,null,'#7a4a2c');
  if(pr==='hammer'){Rh(CYL(.035,.04,.7),[0,.25,0],null,null,'#5a3e26');Rh(BOX(.46,.28,.28),[0,.68,0],null,null,'#9aa2ac',1);for(const x of[-1,1])Rh(BOX(.05,.32,.32),[x*.2,.68,0],null,null,'#7c848e',1)}
  if(pr==='saber'||pr==='saber2'){const c=dark(s.saber||'#58b8ff',.62),L=pr==='saber2'?1:1.15;Rh(CYL(.035,.035,pr==='saber2'?.5:.28),[0,0,0],null,null,'#8a929e',1);Rh(CAP(.04,L),[0,(pr==='saber2'?.28:.18)+L/2,0],null,null,c,2);if(pr==='saber2')Rh(CAP(.04,L),[0,-.28-L/2,0],null,null,c,2)}
@@ -208,6 +210,7 @@ export function figure(s,o={}){LO=!!o.lo;const P=Z(),H=(...a)=>add(P,'head',...a
   if(s.arms4)for(const x of[-1,1]){const c=plush||bare?skin:sleeve;Ch(CAP(.08,.26),[x*.42,-.16,.06],[.5,0,x*.75],null,c);Ch(SPH(8,6),[x*.55,-.31,.16],null,[.1,.1,.1],s.gloves||skin)}
   if(s.comb)for(let k=0;k<4;k++)H(SPH(7,5),[0,1.08+Math.sin(k*1.1)*.06,.26-k*.17],null,[.06,.14,.11],'#d63a34');
   if(s.horn)H(CONE(.13,.85,9),[0,1.28,.08],[-.22,0,0],null,s.hornCol||s.helm||'#e6dcc0');
+  if(s.ruff)for(const x of[-1,1])for(const[a,l]of[[-.12,.42],[.28,.5],[.68,.46],[1.05,.36]])Ch(CONE(.13,l+.25,5),[x*(.28+Math.cos(a)*l*.55),.24+Math.sin(a)*l*.5,-.1],[0,0,x*(a-PI/2)],[1,1,.45],s.ruff);
   if(s.shoulders)for(const x of[-1,1]){Ch(SPH(10,7),[x*.36,.2,0],null,[.17,.12,.17],s.shoulders);Ch(CONE(.1,.42,7),[x*.52,.36,0],[0,0,-x*.75],null,s.shoulders)}
   if(s.spikes&&!horse)for(let k=0;k<7;k++){const a=(k/6-.5)*2.5;H(CONE(.07,.42,5),[Math.sin(a)*.46,.9+Math.cos(a)*.22,-.05],[0,0,-a*.7],null,s.helm||'#e6dcc0')}
  }}
@@ -216,12 +219,12 @@ export function figure(s,o={}){LO=!!o.lo;const P=Z(),H=(...a)=>add(P,'head',...a
 const HEADS={2:[[43,2,21]],3:[[-36,9,18],[36,9,18]],6:[[-37,12,15],[37,12,15],[-24,-30,14],[24,-30,14],[0,-40,13]]};
 export const U=.024,torsoWidth=s=>Math.min(.44,15*U*Math.max(.8,Math.min(1.5,s.bulk||1)));
 // The front of the figure as the game draws it in 2D: head on the right half, body on the left. draw = avatars.js draw().
-export function front(s,draw){const c=document.createElement('canvas');c.width=512;c.height=256;const g=c.getContext('2d'),q={skin:TOY,face:'plain',ears:'none',bulk:1,...s,height:1.12,back:null,prop:null,tail:0,shell:0,tentacles:0,heads:0,arms4:0,comb:0,spikes:0,horn:0,ghostly:0,shoulders:null,top:null,crest:null,claws:0};
+export function front(s,draw){const c=document.createElement('canvas');c.width=512;c.height=256;const g=c.getContext('2d'),q={skin:TOY,face:'plain',ears:'none',bulk:1,...s,height:1.12,back:null,prop:null,tail:0,shell:0,tentacles:0,heads:0,arms4:0,comb:0,spikes:0,horn:0,ghostly:0,shoulders:null,ruff:null,gown:0,bell:0,top:null,crest:null,claws:0};
  const half=(x,o,f)=>{g.save();g.beginPath();g.rect(x,0,256,256);g.clip();f();draw(g,o,0,0,100,{bust:x>0});g.restore()};
  // 64 x 64 units each: the body from y -4 to 60, the head from -54 to 10 (a bust is drawn 21 lower)
- half(0,{...q,aura:null,face:'plain',headgear:null,hairStyle:'none',ears:'none',robe:s.robe||null},()=>{g.translate(128,16+22.5*4);g.scale(4.6*torsoWidth(s)/(15*U*q.bulk),4.7);g.translate(0,-24)});
+ half(0,{...q,aura:null,face:'plain',headgear:null,hairStyle:'none',ears:'none',robe:s.gown?null:s.robe||null,...(s.gown?{legs:s.robe,boots:s.robe}:{})},()=>{g.translate(128,16+22.5*4);g.scale(4.6*torsoWidth(s)/(15*U*q.bulk),4.7);g.translate(0,-24)});
  half(256,{...q,ears:'none',eyes:/^(dragon|seahorse)$/.test(s.face)?null:s.eyes,face:/^(dragon|seahorse)$/.test(s.face)?'none':s.face==='lizard'?'angry':s.face==='turtle'?'plain':q.face,aura:s.aura==='psychic'?'psychic':null,headgear:/halo|dome/.test(s.headgear||'')?null:s.headgear},()=>{g.translate(384,216-84);g.scale(4,4)});return c}
 export function auto(s){const o={},hg=s.headgear||'',p=s.prop||'';
  if(s.species==='human'&&!s.bare){o.kind=s.ghostly||/^(staff|wand|cobra)$/.test(p)||hg==='wizard'||hg==='hood'&&/saber|^$/.test(p)||s.face==='longbeard'&&s.height>.85||hg==='turban'?'robe':/helmet/.test(hg)||s.bulk>1.18||/axe|hammer|shield|club|spear/.test(p)?'suit':'slim';
   if(/helmet/.test(hg))o.metal=1;if(p==='gun'&&hg!=='helmet')o.pistol=1}
- if(s.aura&&GLOW[s.aura]&&/staff/.test(p))o.gem=GLOW[s.aura];if(s.wings)o.wings=1;return o}
+ if(s.aura&&GLOW[s.aura]&&/staff/.test(p)&&!s.moon)o.gem=GLOW[s.aura];if(s.wings)o.wings=1;return o}

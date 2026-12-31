@@ -17,7 +17,7 @@
     dark: '#2a2a32', black: '#1c1c24', bone: '#e8e0d0', rust: '#a8492b', blond: '#d9b25a', ginger: '#c8642a', auburn: '#8a3a2a', toy: '#f6cf57', bronze: '#b08a3c', felt: '#56b947' };
   const KEY = { sp: 'species', hs: 'hairStyle', out: 'outfit', acc: 'accent', hg: 'headgear', h: 'height', vs: 'visorShape' };
   const SPECIES = { h: 'human', c: 'creature', r: 'robot' };
-  const COLOUR = new Set(['skin', 'hair', 'outfit', 'accent', 'helm', 'visor', 'cape', 'saber', 'sleeves', 'legs', 'belt', 'gloves', 'boots', 'mask', 'patch', 'eyes', 'chest', 'stripe', 'earTip', 'belly', 'nose', 'crest', 'collar', 'propCol', 'shellCol', 'trim', 'hornCol', 'robe', 'drape', 'shoulders', 'lapels', 'fur', 'dorsal', 'crackCol', 'mane', 'orb', 'tuft', 'whisk', 'brow', 'tailFire', 'wing']);
+  const COLOUR = new Set(['skin', 'hair', 'outfit', 'accent', 'helm', 'visor', 'cape', 'saber', 'sleeves', 'legs', 'belt', 'gloves', 'boots', 'mask', 'patch', 'eyes', 'chest', 'stripe', 'earTip', 'belly', 'nose', 'crest', 'collar', 'propCol', 'shellCol', 'trim', 'hornCol', 'robe', 'drape', 'shoulders', 'lapels', 'fur', 'dorsal', 'crackCol', 'mane', 'orb', 'tuft', 'whisk', 'brow', 'tailFire', 'wing', 'ruff', 'moon', 'hatCol']);
   function parse(line) {
     const o = {};
     for (const tok of line.trim().split(/\s+/)) {
@@ -1113,23 +1113,23 @@
     },
     // Toys of our own, built from what each one is (sorceress, warlord, pirate...), not from the costumes on screen.
     rangers: {
-      'rita-repulsa': 'hair=silver hs=long hg=wizard helm=plum face=angry eyes=violet out=plum robe=plum belt=amber gloves=amber collar=amber prop=staff aura=dark',
-      'lord-zedd': 'hg=helmet helm=silver visor=black horn out=crimson sleeves=crimson legs=crimson belt=steel shoulders=silver gloves=steel boots=steel cape=black back=cape prop=spear propCol=silver aura=electric bulk=1.3 h=1.12',
+      'rita-repulsa': 'hair=black hs=long hg=twopoint helm=#a5503c hatCol=dark face=angry out=#a5503c robe=#a5503c gown bell chest=dark belt=amber ruff=#2f7fc0 gloves=toy prop=staff moon=red propCol=steel aura=dark h=0.86',
+      'lord-zedd': 'hg=helmet helm=silver visor=black horn out=crimson sleeves=crimson legs=crimson belt=steel shoulders=silver gloves=steel boots=steel cape=black back=cape prop=spear propCol=silver aura=electric bulk=1.3 h=1.09',
       'goldar': 'sp=c skin=brown face=muzzle ears=round hair=dkbrown hs=mane out=gold chest=amber belt=dkbrown gloves=bronze boots=bronze back=wings prop=sword bulk=1.35 h=1.12',
-      'scorpina': 'hair=black hs=ponytail hg=headband helm=rust out=amber chest=bronze sleeves=rust legs=rust belt=dark gloves=bronze boots=dark tail prop=sword',
-      'ivan-ooze': 'sp=c skin=violet face=fangs ears=none eyes=lime belly=lilac tentacles hg=crown helm=purple bulk=1.35 h=1.08 aura=dark',
+      'scorpina': 'hair=black hs=ponytail hg=headband helm=rust out=amber chest=bronze sleeves=rust legs=rust belt=dark gloves=bronze boots=dark tail prop=sword h=0.9',
+      'ivan-ooze': 'sp=c skin=violet face=fangs ears=none eyes=lime belly=lilac tentacles hg=crown helm=purple bulk=1.35 aura=dark h=1.01',
       'king-mondo': 'sp=r face=robot skin=bronze hg=crown helm=gold out=bronze chest=gold gloves=dkbrown boots=dkbrown acc=red emblem=circle prop=staff bulk=1.5 h=1.12',
-      'divatox': 'hair=maroon hs=long hg=tricorn helm=dark face=eyepatch out=teal lapels=cream belt=gold gloves=dark boots=dark cape=maroon back=cape prop=gun',
-      'zordon': 'skin=sky hair=white hs=long face=longbeard eyes=white out=sky ghostly aura=light h=1.15',
-      'alpha-5': 'sp=r face=robot skin=silver ears=antenna out=red chest=amber gloves=steel boots=steel acc=cyan emblem=circle h=0.8',
+      'divatox': 'hair=maroon hs=long hg=tricorn helm=dark face=eyepatch out=teal lapels=cream belt=gold gloves=dark boots=dark cape=maroon back=cape prop=gun h=0.97',
+      'zordon': 'skin=sky hair=white hs=long face=longbeard eyes=white out=sky ghostly aura=light h=1.22',
+      'alpha-5': 'sp=r face=robot skin=silver ears=antenna out=red chest=amber gloves=steel boots=steel acc=cyan emblem=circle h=0.7',
     },
   };
 
   // Forms that change how a character looks, keyed 'pool:Base|Form'.
   const BY_FORM = {
-    'rangers:Rita Repulsa|Mistress Vile': 'hair=silver hs=long hg=hood helm=black face=angry eyes=red out=black robe=black belt=crimson gloves=crimson collar=crimson prop=staff aura=fury',
-    'rangers:Rita Repulsa|Mystic Mother': 'hair=white hs=long hg=tiara helm=gold out=white robe=white belt=gold gloves=cream collar=gold cape=lemon back=cape prop=staff aura=light',
-    'rangers:Goldar|Goldar Maximus': 'sp=c skin=brown face=fangs ears=round hair=white hs=mane out=gold chest=crimson belt=dark gloves=gold boots=gold back=wings prop=sword aura=electric bulk=1.55 h=1.25',
+    'rangers:Rita Repulsa|Mistress Vile': 'hair=silver hs=long hg=hood helm=black face=angry eyes=red out=black robe=black belt=crimson gloves=crimson collar=crimson prop=staff aura=fury h=0.86',
+    'rangers:Rita Repulsa|Mystic Mother': 'hair=white hs=long hg=tiara helm=gold out=white robe=white belt=gold gloves=cream collar=gold cape=lemon back=cape prop=staff aura=light h=0.86',
+    'rangers:Goldar|Goldar Maximus': 'sp=c skin=brown face=fangs ears=round hair=white hs=mane out=gold chest=crimson belt=dark gloves=gold boots=gold back=wings prop=sword aura=electric bulk=1.55 h=1.18',
     'rangers:Scorpina|Scorpion Form': 'sp=c skin=rust face=fangs ears=antenna eyes=lemon belly=amber arms4 claws tail out=rust chest=maroon bulk=1.6 h=1.45',
     'rangers:Ivan Ooze|Ivan-Ecto Morphicon': 'sp=r face=robot skin=purple ears=antenna out=dark chest=violet gloves=purple boots=purple acc=lime emblem=circle arms4 bulk=1.6 h=1.45 aura=dark',
     'games:Sun Wukong|Law of Heaven and Earth': 'sp=c skin=#4a78b8 ears=side face=fangs hair=red hs=spiky hg=tiara helm=gold eyes=gold out=gold chest=gold belt=crimson legs=crimson boots=black tail prop=staff propCol=gold bulk=1.6 h=1.45 aura=cosmic',
