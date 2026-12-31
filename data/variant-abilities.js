@@ -62,6 +62,7 @@
     ["anime:Ichigo Kurosaki", "Mugetsu (Final Getsuga Tenshō)", "Mugetsu", "energy", "melee,energy", "", 4, "clutch", "Costs him all his Soul Reaper powers."],
     ["anime:Tobi (Obito Uchiha)", "Ten-Tails Jinchūriki Obito", "Truth-Seeking Balls", "cosmic", "melee,elemental", "", 4, "clutch", "Naruto pulled the tailed beasts out of him."],
     ["games:Sun Wukong", "Law of Heaven and Earth", "Pillar of Heaven", "magic", "melee,magic", "", 4, "clutch", "Far too large to hide, dodge or turn quickly."],
+    ["lotr:Helm Hammerhand", "Wraith of the Hornburg", "Blow out of the snow", "melee", "melee", "", 2, "clutch", "He is a mortal man, starved and wounded; the cold kills him in the end."],
     ["actionmovies:Godzilla", "Thermonuclear Godzilla", "Thermonuclear Pulse", "energy", "melee,energy", "", 4, "clutch", "Minutes from a meltdown; he cannot hold the state for long."],
     ["actionmovies:Godzilla", "Evolved Godzilla", "Evolved Atomic Breath", "energy", "melee,energy", "", 4, "clutch", "Shimo's frost breath could slow him down."],
     ["anime:Vegeta", "Super Saiyan", "Big Bang Attack", "energy", "energy,melee", "", 4, "clutch", "Pride makes him reckless against stronger foes."],

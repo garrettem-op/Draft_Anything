@@ -1811,6 +1811,7 @@
  "actionmovies:Maturin": ["no", "Maturin is a cosmic turtle older than the universe, not a dragon, and never turns into one."],
  "anime:Kurama": ["no", "Kurama is a giant nine-tailed fox made of chakra, not a dragon, and never turns into one."],
  "lotr:Helm Hammerhand": ["no", "Helm Hammerhand (King of Rohan whose bare fist was feared as a weapon) is not a dragon and never becomes one."],
+ "lotr:Helm Hammerhand|Wraith of the Hornburg": ["no", "He is a man, not a dragon, and never turns into one."],
  "lotr:Héra": ["no", "Héra (Helm's daughter, who leads the defence of the Hornburg) is not a dragon and never becomes one."],
  "lotr:Wulf": ["no", "Wulf (Dunlending lord who takes Edoras to avenge his father) is not a dragon and never becomes one."],
  "lotr:Fréaláf Hildeson": ["no", "Fréaláf Hildeson (Helm's banished nephew, who breaks the siege and becomes king) is not a dragon and never becomes one."],

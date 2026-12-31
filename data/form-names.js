@@ -53,6 +53,7 @@
     'actionmovies:Connor MacLeod|Dark Quickening': 'Dark Quickening MacLeod',
     'actionmovies:Connor MacLeod|Winner of the Prize': 'Prize Winner MacLeod',
     'games:Sun Wukong|Law of Heaven and Earth': 'Giant Sun Wukong',
+    'lotr:Helm Hammerhand|Wraith of the Hornburg': 'Helm, Wraith of the Hornburg',
     'anime:Goku|Super Saiyan': 'Super Saiyan Goku',
     'anime:Goku|Super Saiyan Blue': 'Super Saiyan Blue Goku',
     'anime:Goku|Super Saiyan 4': 'Super Saiyan 4 Goku',

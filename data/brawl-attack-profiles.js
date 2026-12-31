@@ -152,6 +152,7 @@
 // Sun Wukong, Godzilla, Maturin and Kurama (2026-12-31): sourced from research/option-c/batches/claude-*-20261231-beasts.json.
  ["games:Sun Wukong", "Pillar Slam", "magic", 4, 0.36, ["melee", "magic"], 3, "https://en.wikipedia.org/wiki/Black_Myth:_Wukong", "His golden circlet tightens and disables him; True Samadhi Fire and deep water also trouble him."],
  ["games:Sun Wukong|Law of Heaven and Earth", "Pillar of Heaven", "magic", 4, 0.4, ["melee", "magic"], 3, "https://journeytothewestresearch.com/tag/vishnu/", "Far too large to hide, dodge or turn quickly."],
+ ["lotr:Helm Hammerhand|Wraith of the Hornburg", "Blow out of the snow", "melee", 2, 0.22, ["melee"], 3, "https://tolkiengateway.net/wiki/Helm", "He is a mortal man, starved and wounded; the cold kills him in the end."],
  ["actionmovies:Godzilla", "Atomic Breath", "energy", 4, 0.36, ["melee", "energy"], 3, "https://wikizilla.org/wiki/Godzilla_(GVK)", "Tires after heavy use; the Oxygen Destroyer nearly killed him."],
  ["actionmovies:Godzilla|Thermonuclear Godzilla", "Thermonuclear Pulse", "energy", 4, 0.4, ["melee", "energy"], 3, "https://wikizilla.org/wiki/Godzilla_(GVK)", "Minutes from a meltdown; he cannot hold the state for long."],
  ["actionmovies:Godzilla|Evolved Godzilla", "Evolved Atomic Breath", "energy", 4, 0.42, ["melee", "energy"], 3, "https://wikizilla.org/wiki/Godzilla_(GVK)", "Shimo's frost breath could slow him down."],

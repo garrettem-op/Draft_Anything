@@ -1811,6 +1811,7 @@
  "actionmovies:Maturin": ["no", "Maturin lives through the story as a cosmic turtle older than the universe, never a ghost, vampire, zombie or spirit of the dead."],
  "anime:Kurama": ["no", "Kurama lives through the story as a giant nine-tailed fox made of chakra, never a ghost, vampire, zombie or spirit of the dead."],
  "lotr:Helm Hammerhand": ["no", "Helm is a living king; the tale that his wraith walked the Deep is a legend his enemies told after his death."],
+ "lotr:Helm Hammerhand|Wraith of the Hornburg": ["no", "He is not a ghost: Wulf's men believe it, but he is a living man until the cold kills him."],
  "lotr:Héra": ["no", "Héra is not undead, a ghost or a spirit of the dead."],
  "lotr:Wulf": ["no", "Wulf is not undead, a ghost or a spirit of the dead."],
  "lotr:Fréaláf Hildeson": ["no", "Fréaláf Hildeson is not undead, a ghost or a spirit of the dead."],

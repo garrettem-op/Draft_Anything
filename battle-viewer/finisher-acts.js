@@ -1733,6 +1733,18 @@
       for (let j = 0; j < 30; j++) { const v = (S.s * (.35 + .3 * S.hash(j)) + S.hash(j * 7)) % 1; S.dot((S.hash(j * 3) - .5) * 460 - v * 40, -230 + v * 230, 1.6 + 1.8 * S.hash(j * 9), '#ffffff', .85 * S.e(.9, 1.5) * (1 - S.e(3.4, 4))); }
       if (p.say) S.say('A', p.say, 2.6, 1);
     } },
+    /* A horn in a blizzard: he fades into the white, pale eyes open here and there in the dark, and one blow comes from behind. */
+    wraith: { dur: 4.8, ko: 3, hits: [[.35, 'cast', 'wind'], [.95, 'cast', 'sonic'], [2.45, 'cast', 'shadow'], [3, 'hit', 'smash', 'star'], [4.55, 'fall']], draw(S, p) {
+      const col = p.color || '#dff1ff', night = S.e(.2, .9) * (1 - S.e(3.7, 4.3)), gone = S.e(.5, 1.1), here = S.e(2.3, 2.7), left = S.e(3.4, 3.8), home = S.e(4, 4.5), behind = S.s > 2 && S.s < 3.85;
+      S.fill('#0a1424', .8 * night);
+      for (const [x, y, a, b] of [[-96, -96, 1.15, 1.6], [150, -70, 1.5, 1.95], [-30, -128, 1.85, 2.3]]) { const k = pulse(S.q(a, b)); for (const d of [-1, 1]) { S.glow(x + d * 8, y, 13 * k, '#bfe6ff', .8 * k); S.dot(x + d * 8, y, 2.8, '#ffffff', k); } }
+      if (behind) S.att({ x: G + 58, face: -1, alpha: here * (1 - left), noShadow: 1, pose: S.pose([[0, 'fist'], [2.8, 'fist'], [3, 'point', 'snap'], [3.4, 'stand']]) }); else S.att({ alpha: S.s < 2 ? 1 - gone : home, noShadow: gone > .3 && home < .7, pose: 'stand' });
+      if (S.s < 3) S.def({ x: G + (S.s > 1 ? 1.8 * Math.sin(S.s * 46) : 0), face: S.on(1.15, 1.6) || S.on(1.95, 2.45) ? -1 : 1, pose: S.pose([[0, 'dazed'], [1, 'guard'], [2.4, 'guard'], [2.7, 'armsUp']]), tint: S.on(2.93, 3) ? 'white' : null }); else S.fall(G, S.q(3.05, 3.75));
+      for (let i = 0; i < 3; i++) S.ring(-G - 70, -70, 330 * S.o(.95 + i * .16, 1.9 + i * .16), 3, col, .5 * (1 - S.q(.95 + i * .16, 1.9 + i * .16)), .5);
+      S.word('HROOOM!', -40, -150, .95, '#8fd0ff', 25, .9); S.say('D', p.say || 'The wraith!', 1.85, .85);
+      for (let j = 0; j < 54; j++) { const v = (S.s * (.55 + .5 * S.hash(j)) + S.hash(j * 7)) % 1; S.dot(290 - v * 580 + 30 * Math.sin(j), -250 + S.hash(j * 3) * 250 + v * 40, 1.4 + 2.2 * S.hash(j * 9), '#ffffff', .85 * S.e(.15, .7) * (1 - S.e(4, 4.6))); }
+      S.burst(G + 8, chest(S), 104, S.q(3, 3.4), '#ffffff', 16); S.flash(3, .18, '#e8f6ff', .7);
+    } },
     /* Two cuts that cross: down through from either side, a still beat, and the X lights up. */
     crosscut: { dur: 3.5, ko: 2.05, hits: [[.55, 'cast', 'blade'], [.95, 'cast', 'blade'], [2.05, 'hit', 'blade', 'star'], [3.3, 'fall']], draw(S, p) {
       const col = p.color || '#c8d2dc', first = S.e(.35, .6), second = S.e(.75, 1), ax = lerp(-G, G + 58, first) - 116 * second - (G - (G - 58) + 14) * S.e(2.6, 3.1), y = chest(S), lit = S.q(1.75, 2.05), gone = 1 - S.q(2.2, 2.7);

@@ -1814,6 +1814,7 @@
     "anime:Master Roshi|MAX Power": ["orange", "Orange shirt torn by MAX Power muscles"],
     "games:Sun Wukong": ["yellow", "Golden fur and armor"],
     "games:Sun Wukong|Law of Heaven and Earth": ["blue", "Blue, fanged face of the giant"],
+    "lotr:Helm Hammerhand|Wraith of the Hornburg": ["white", "Clad in white against the snow on his night hunts (Appendix A)", "https://tolkiengateway.net/wiki/Helm"],
     "actionmovies:Godzilla": ["gray", "Charcoal-gray hide"],
     "actionmovies:Godzilla|Thermonuclear Godzilla": ["orange", "Glowing orange cracks over a dark hide"],
     "actionmovies:Godzilla|Evolved Godzilla": ["pink", "Magenta glow of the evolved plates"],

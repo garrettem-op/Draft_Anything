@@ -1811,6 +1811,7 @@
  "actionmovies:Maturin": ["no", "Maturin fights with cosmic power and his voice, by size and instinct rather than any named martial art or formal training."],
  "anime:Kurama": ["no", "Kurama fights with Tailed Beast Balls, claws, jaws and nine tails, by size and instinct rather than any named martial art or formal training."],
  "lotr:Helm Hammerhand": ["no", "Helm wins by raw strength and temper in a brawl, not by a trained fighting art."],
+ "lotr:Helm Hammerhand|Wraith of the Hornburg": ["no", "He wins by raw strength and surprise, not by a trained fighting art."],
  "lotr:Héra": ["no", "Héra does not fight with a named martial art or a formal hand-to-hand style."],
  "lotr:Wulf": ["no", "Wulf does not fight with a named martial art or a formal hand-to-hand style."],
  "lotr:Fréaláf Hildeson": ["no", "Fréaláf Hildeson does not fight with a named martial art or a formal hand-to-hand style."],

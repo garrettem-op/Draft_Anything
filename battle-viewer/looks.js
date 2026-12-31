@@ -1232,6 +1232,7 @@
     'dc:Darkseid|Infinite Frontier Darkseid': 'skin=#6a6460 hg=cowl helm=navy face=angry eyes=#ff5a30 cracks out=navy sleeves=navy legs=navy gloves=navy boots=navy belt=red bulk=1.7 h=1.4 aura=fury',
     'lotr:Gandalf|Gandalf the White': 'hair=white hs=long out=white robe=white face=longbeard prop=staff propCol=white aura=light',
     'lotr:Gandalf|Olórin (Uncloaked Maia)': 'hair=white hs=long eyes=gold out=gold robe=white belt=gold face=plain aura=light h=1.2',
+    'lotr:Helm Hammerhand|Wraith of the Hornburg': 'skin=#e6dfc8 hair=white hs=long face=beard out=white sleeves=white fur=white legs=silver gloves=crimson boots=silver back=cape cape=white bulk=1.2 h=1.17',
     'lotr:Morgoth (Melkor)|Melkor Unbound': 'hg=crown helm=dark skin=dark eyes=orange out=black chest=maroon cracks cape=black back=cape face=angry bulk=1.6 h=1.5 aura=fire prop=hammer',
     'lotr:Sauron|Sauron with the One Ring': 'hg=helmet helm=dark visor=yellow vs=eyes spikes out=black chest=dark cape=black back=cape gloves=gold boots=black bulk=1.45 h=1.4 aura=fire prop=club propCol=steel',
     'starwars:Luke Skywalker|Grand Master Luke Skywalker': 'hair=silver hs=long face=beard out=cream robe=cream belt=brown boots=brown prop=saber saber=#5dff7a aura=light',

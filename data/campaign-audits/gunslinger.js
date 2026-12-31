@@ -1811,6 +1811,7 @@
  "actionmovies:Maturin": ["no", "Maturin fights with cosmic power and his voice and never fires a handheld gun or blaster in combat."],
  "anime:Kurama": ["no", "Kurama fights with Tailed Beast Balls, claws, jaws and nine tails and never fires a handheld gun or blaster in combat."],
  "lotr:Helm Hammerhand": ["no", "Helm Hammerhand lives in a world without guns or blasters."],
+ "lotr:Helm Hammerhand|Wraith of the Hornburg": ["no", "There are no guns in his world, and he hunts with bare hands."],
  "lotr:Héra": ["no", "Héra lives in a world without guns or blasters."],
  "lotr:Wulf": ["no", "Wulf lives in a world without guns or blasters."],
  "lotr:Fréaláf Hildeson": ["no", "Fréaláf Hildeson lives in a world without guns or blasters."],

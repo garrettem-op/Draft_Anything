@@ -107,6 +107,96 @@
    "reviewNotes": "Each feat and result was checked against the cited page on 2026-12-31."
   },
   {
+   "id": "lotr:Helm Hammerhand|Wraith of the Hornburg",
+   "continuity": "The War of the Rohirrim (2024), a prequel to the Peter Jackson films, and The Lord of the Rings, Appendix A, counted the same; form: Wraith of the Hornburg (his night hunts in the Long Winter)",
+   "summary": "Wounded, starving and mad with grief for his sons, Helm goes out alone at night, clad in white, and kills Wulf's men with his bare hands. They come to believe a wraith hunts them and that no weapon can hurt him. He is no ghost, only a man.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Blow out of the snow: one blow of the fist, struck before the man knows he is there",
+     "Silent stalk past the pickets"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "His enemies' fear: they believe no weapon will bite on him",
+     "Darkness, snow and hidden passages"
+    ]
+   },
+   "weaknesses": [
+    "Wounded and starving",
+    "The cold kills him",
+    "Hunts alone, without an army"
+   ],
+   "depictions": [
+    {
+     "title": "The War of the Rohirrim (2024)",
+     "kind": "source"
+    },
+    {
+     "title": "The Lord of the Rings, Appendix A",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "on foot through the snow and by secret passages"
+   ],
+   "limitations": [
+    "He is a mortal man, starved and wounded; the cold kills him in the end."
+   ],
+   "sources": [
+    {
+     "url": "https://tolkiengateway.net/wiki/Helm",
+     "supports": "Clad in white, he stalks like a snow-troll into the enemy camps and kills with his bare hands; found frozen, still standing; the tale of his wraith."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim",
+     "supports": "Wounded and grieving, he slips out at night by a secret passage and kills Wulf's men with only his fists; kills a troll; dies fighting, frozen standing."
+    },
+    {
+     "url": "https://www.slashfilm.com/1734490/lord-of-the-rings-war-of-the-rohirrim-helm-hammerhand-batman/",
+     "supports": "The Dunlendings spread rumors of a wraith; he uses secret passages, kills one man at a time, breaks a troll's horn with one blow; he was no wraith."
+    },
+    {
+     "url": "https://scrapsfromtheloft.com/movies/the-lord-of-the-rings-the-war-of-the-rohirrim-transcript/",
+     "supports": "Narration and the soldiers' lines: they call him the wraith, no living man, who bore no weapon and whom no weapon could smite."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Stalked into the enemy camps like a snow-troll, clad in white, and killed many men with his hands.",
+     "citation": "The Lord of the Rings, Appendix A",
+     "depiction": "The Lord of the Rings, Appendix A",
+     "source": 0
+    },
+    {
+     "claim": "Broke a troll's horn with one blow.",
+     "citation": "The War of the Rohirrim (2024)",
+     "depiction": "The War of the Rohirrim (2024)",
+     "source": 2
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "stealth",
+     "claim": "He leaves the besieged Hornburg by secret passages, stalks the enemy camp unseen in white and kills men one at a time.",
+     "source": 2
+    }
+   ],
+   "unknowns": [
+    "The film is known here from its transcript and write-ups, not from watching it."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat was checked against the cited page on 2026-12-31. Campaign rulings are in data/campaign-dispositions/lotr-rohirrim.cjs.",
+   "formDifferences": "The same living man, seen as his enemies see him: gaunt, clad in white, alone in the snow at night. He gains stealth, speed of attack and a fear that breaks their nerve, and gives up command, since he hunts without his men."
+  },
+  {
    "id": "lotr:Héra",
    "continuity": "The War of the Rohirrim (2024), a prequel to the Peter Jackson films, and The Lord of the Rings, Appendix A, counted the same",
    "summary": "Héra is the daughter of Helm Hammerhand, a gifted rider who grew up on tales of shieldmaidens. When the war takes her father and brothers she leads Rohan's people through the siege.",
