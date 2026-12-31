@@ -139,6 +139,14 @@
  ["anime:Jinbe", "Fish-Man Karate: Vagabond Drill", "elemental", 3, 0.28, ["melee", "elemental"], 3, "https://onepiece.fandom.com/wiki/Jinbe", "Strongest in or near water."],
  ["anime:Koro-sensei", "Mach 20 tentacle strikes", "melee", 3, 0.24, ["melee"], 3, "https://en.wikipedia.org/wiki/Koro-sensei", "Anti-sensei weapons and water weaken him."],
  ["anime:Doraemon", "Air Cannon", "tech", 2, 0.18, ["tech"], 3, "https://en.wikipedia.org/wiki/Doraemon_(character)", "Every power is a gadget that can break or be stolen."],
+// Sun Wukong, Godzilla, Maturin and Kurama (2026-12-31): sourced from research/option-c/batches/claude-*-20261231-beasts.json.
+ ["games:Sun Wukong", "Pillar Slam", "magic", 4, 0.36, ["melee", "magic"], 3, "https://en.wikipedia.org/wiki/Black_Myth:_Wukong", "His golden circlet tightens and disables him; True Samadhi Fire and deep water also trouble him."],
+ ["games:Sun Wukong|Law of Heaven and Earth", "Pillar of Heaven", "magic", 4, 0.4, ["melee", "magic"], 3, "https://journeytothewestresearch.com/tag/vishnu/", "Far too large to hide, dodge or turn quickly."],
+ ["actionmovies:Godzilla", "Atomic Breath", "energy", 4, 0.36, ["melee", "energy"], 3, "https://wikizilla.org/wiki/Godzilla_(GVK)", "Tires after heavy use; the Oxygen Destroyer nearly killed him."],
+ ["actionmovies:Godzilla|Thermonuclear Godzilla", "Thermonuclear Pulse", "energy", 4, 0.4, ["melee", "energy"], 3, "https://wikizilla.org/wiki/Godzilla_(GVK)", "Minutes from a meltdown; he cannot hold the state for long."],
+ ["actionmovies:Godzilla|Evolved Godzilla", "Evolved Atomic Breath", "energy", 4, 0.42, ["melee", "energy"], 3, "https://wikizilla.org/wiki/Godzilla_(GVK)", "Shimo's frost breath could slow him down."],
+ ["actionmovies:Maturin", "Cage of the Falling Star", "cosmic", 4, 0.34, ["cosmic", "psychic"], 4, "https://www.syfy.com/syfy-wire/it-welcome-to-derry-bonus-episode-shows-pennywise-mortal-enemy-maturin", "Takes no stand: slow to act and reluctant to fight at all."],
+ ["anime:Kurama", "Tailed Beast Ball", "energy", 4, 0.36, ["melee", "energy"], 3, "https://naruto.fandom.com/wiki/Kurama", "The Sharingan can seize control of it, and sealing jutsu can bind it."],
 // Anime batch 2A, Dragon Ball (2026-12-17): sourced from research/option-c/batches/claude-anime-20261217-dragon-ball-2a.json.
  ["anime:Vegeta", "Final Flash", "energy", 4, 0.36, ["energy", "melee"], 3, "https://en.wikipedia.org/wiki/Vegeta", "Pride makes him let foes power up."],
  ["anime:Vegeta|Super Saiyan", "Big Bang Attack", "energy", 4, 0.34, ["energy", "melee"], 3, "https://dragonball.fandom.com/wiki/Super_Saiyan", "Pride makes him reckless against stronger foes."],

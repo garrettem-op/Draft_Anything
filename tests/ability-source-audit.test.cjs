@@ -62,7 +62,8 @@ const VAGUE_LONG = 'He has the power to fly through the sky at will.';
 // Moved 2026-12-23: Mind Games rulings: Lucifer Morningstar, Mister Mxyzptlk and Anti-Monitor psychic.
 // Moved 2026-12-24: owner ruling: the Obscurus counts as magic.
 // Moved 2026-12-31: The War of the Rohirrim characters added (stealth grants for Helm Hammerhand and Fréaláf Hildeson; CHARACTER_ABILITY_RECORDS_ROHIRRIM).
-const PINNED_INDEX_DIGEST = 'f1a8cd8db44a892fea76dd7e907ef67afda13cdb5c4c9d48c89e40f5e4caabc2';
+// Moved 2026-12-31: Sun Wukong, Godzilla, Maturin and Kurama added with their forms (CHARACTER_ABILITY_RECORDS_BEASTS).
+const PINNED_INDEX_DIGEST = 'c3430d5128ba0a887fcc81efb4cd753e8a3e97d48c2cadc7ffc10bdb9ea90592';
 
 test('every host cited by an evidence record has a source type', () => {
   const types = new Set(CHARACTER_ABILITY_SOURCE_TYPES);

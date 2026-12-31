@@ -3389,6 +3389,31 @@
       "continuity": "Akira Toriyama and Toyotarou canon",
       "source": "https://dragonball.fandom.com/wiki/Master_Roshi"
     }
+  ],
+  "games:Sun Wukong": [
+    {
+      "name": "Law of Heaven and Earth",
+      "changes": {"siz": 15, "str": 4, "end": 2, "agi": -8},
+      "origin": "Fatian Xiangdi, the cosmic body he takes against Erlang Shen and the Bull Demon King in Journey to the West (chapters 3, 6 and 61)",
+      "continuity": "Journey to the West (16th-century novel the game continues)",
+      "source": "https://journeytothewestresearch.com/tag/vishnu/"
+    }
+  ],
+  "actionmovies:Godzilla": [
+    {
+      "name": "Thermonuclear Godzilla",
+      "changes": {"acc": 3, "clu": 3, "spd": 2, "agi": -4, "str": 1},
+      "origin": "Burning state in the Battle of Boston, Godzilla: King of the Monsters (2019)",
+      "continuity": "Godzilla (2014 film)",
+      "source": "https://wikizilla.org/wiki/Godzilla_(GVK)"
+    },
+    {
+      "name": "Evolved Godzilla",
+      "changes": {"spd": 8, "agi": 12, "ref": 6, "lep": 8, "str": 1},
+      "origin": "Evolved in Tiamat's Arctic lair, Godzilla x Kong: The New Empire (2024)",
+      "continuity": "Godzilla (2014 film)",
+      "source": "https://wikizilla.org/wiki/Godzilla_(GVK)"
+    }
   ]
 };
   for (const [key, forms] of Object.entries(root.DA_RANGERS?.forms || {})) DATA[key] = forms;

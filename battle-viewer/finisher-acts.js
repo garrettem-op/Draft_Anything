@@ -57,7 +57,7 @@
   const toward = (col, k, flat) => { const t = rgb(col); return v => { const g = v[0] * .3 + v[1] * .59 + v[2] * .11, m = flat ? [g, g, g] : v; return m.map((x, i) => lerp(x, t[i], k)); }; };
   const TINT = {
     ice: toward('#9fe6ff', .68, 1), burnt: toward('#17110d', .86, 1), grey: toward('#8d8d92', .5, 1), stone: toward('#a59f92', .72, 1), white: toward('#ffffff', 1),
-    dark: toward('#0b0b14', .92), gold: toward('#ffd23f', .7, 1), red: toward('#ff3b2a', .6), ghost: toward('#8dffc9', .7, 1), candy: toward('#ff8fc8', .62, 1), purple: toward('#a35cff', .6, 1), dry: toward('#7a6a52', .7, 1),
+    dark: toward('#0b0b14', .92), glow: toward('#fff6d0', .75, 1), gold: toward('#ffd23f', .7, 1), red: toward('#ff3b2a', .6), ghost: toward('#8dffc9', .7, 1), candy: toward('#ff8fc8', .62, 1), purple: toward('#a35cff', .6, 1), dry: toward('#7a6a52', .7, 1),
   };
   const painted = new WeakMap();
   function tinted(spec, name) {
@@ -1549,6 +1549,110 @@
       if (S.on(2.3, 4.2)) { S.fill('#081428', .5 * rise * (1 - gone)); const x0 = -G - 8, y = 200 * (1 - rise) + 200 * gone, X = lerp(x0 + 20, G - 96, snap), Y = lerp(-150, -52, snap) + y; S.line([[x0 - 50, 20 + y], [x0 - 72, -60 + y], [x0 - 20, -110 + y], [X + 4, Y]], 46, '#0c0c12'); S.line([[x0 - 50, 20 + y], [x0 - 72, -60 + y], [x0 - 20, -110 + y], [X + 4, Y]], 39, col); S.line([[x0 - 44, 20 + y], [x0 - 60, -58 + y], [x0 - 14, -100 + y], [X + 6, Y + 8]], 12, '#ffe9b8'); jaws(S, X, Y, .78, S.s < 3.4 ? .9 : .15, 'dragon', col); }
       if (S.s < 3.4) S.def({ pose: S.pose([[0, 'dazed'], [.7, 'stand'], [1.6, 'temple'], [2.4, 'reel', 'snap'], [2.8, 'armsUp']]) }); else S.away(3.4, 4.45); S.text('heh', G + 30, -S.HB - 12, 14, '#ffffff', S.on(.9, 2.1) ? .9 : 0);
       S.burst(G, chest(S), 130, S.q(3.4, 3.8), '#ffffff', 18); S.shards(G, -50, 140, S.q(3.4, 4.1), '#8fc8f0', 18, 8); S.word(p.word || 'CHOMP!', G - 10, -S.HB - 46, 3.42, col, 31, .85);
+    } },
+    /* Sun Wukong: three plucked hairs become three more of him, the body-fixing spell holds the victim still, and from
+       his cloud he brings down a staff grown as tall as the sky. giant: no tricks, he grows and swings Heaven's pillar. */
+    monkeyking: { dur: p => p.giant ? 4.7 : 6, ko: p => p.giant ? 2.75 : 4.05, hits: p => p.giant ? [[.45, 'cast', 'wind'], [1.7, 'cast', 'quake'], [2.75, 'hit', 'quake', 'rocks'], [4.3, 'fall']]
+      : [[.55, 'cast', 'wind'], [1.3, 'cast', 'smash'], [1.6, 'cast', 'smash'], [1.9, 'cast', 'smash'], [2.3, 'cast', 'rune'], [3.45, 'cast', 'quake'], [4.05, 'hit', 'quake', 'rocks'], [5.6, 'fall']], draw(S, p) {
+      const col = p.color || '#ffcf4a', ko = p.giant ? 2.75 : 4.05, big = p.giant ? 1.5 : 1, grow = S.e(ko - 1, ko - .3), drop = S.q(ko - .16, ko) ** 2, back = S.e(ko + .5, ko + .95);
+      const cloud = (x, y, a = 1) => { for (const [dx, dy, r] of [[-26, 3, 12], [-10, -2, 15], [9, -1, 16], [26, 4, 11], [0, 8, 14]]) S.dot(x + dx, y + dy, r + 2, '#0c0c12', a); for (const [dx, dy, r] of [[-26, 3, 12], [-10, -2, 15], [9, -1, 16], [26, 4, 11], [0, 8, 14]]) S.dot(x + dx, y + dy, r, dy > 2 ? '#ffe9b8' : '#fff8e6', a); };
+      S.fill('#1a0f2a', .5 * grow * (1 - back));
+      const hit = S.s >= ko, frozen = !p.giant && S.on(2.3, 4.05), up = p.giant ? 0 : S.e(2.6, 3.2) * 128 * (1 - S.e(ko + .85, ko + 1.4)), ax = p.giant ? -G : lerp(-G, -G + 26, S.e(2.6, 3.2) - S.e(ko + .85, ko + 1.4)), size = p.giant ? 1 + .75 * (S.e(.35, 1.1) - S.e(ko + 1, ko + 1.6)) : 1;
+      if (!p.giant) {
+        for (let j = 0; j < 9; j++) { const k = S.q(.45 + j * .02, .95); if (k > 0 && k < 1) S.line([[lerp(-G + 16, G - 60 + (j % 3) * 55, k), -S.HA * .75 - 40 * pulse(k) + j * 3], [lerp(-G + 16, G - 60 + (j % 3) * 55, k) - 9, -S.HA * .75 - 40 * pulse(k) + j * 3 + 3]], 2, col); }
+        [[G - 56, 1, 0, 1.3], [G + 56, -1, 0, 1.6], [G - 4, 1, 74, 1.9]].forEach(([x, face, h, t], j) => {
+          const from = .9 + j * .07, to = 2.4 + j * .06; S.smoke(x, -46 - h, 34, S.q(from - .05, from + .4), '#fff3d0'); S.smoke(x, -46 - h, 34, S.q(to - .04, to + .45), '#fff3d0');
+          if (S.on(from, to)) S.att({ x: x + face * 10 * pulse(S.q(t - .12, t + .2)), up: h, face, noShadow: h > 0, pose: S.pose([[from, 'crouched'], [t - .15, 'cutHigh'], [t, 'cutDown', 'snap'], [t + .25, 'cutDown'], [to, 'ready']]) });
+          S.burst(G, chest(S) - (j - 1) * 14, 44, S.q(t, t + .22), col, 9);
+        });
+      }
+      // The staff itself: one iron pillar with a gold band at the end, straight down out of the sky.
+      const w = (p.giant ? 50 : 34) * grow * (1 - back), tip = lerp(-S.HB - 128, -6, drop);
+      const pillar = () => { if (w < 1) return; const x = G; S.box(x - w, -1200, w * 2, 1200 + tip, 3, '#4a2630'); S.box(x - w * .72, -1200, w * .4, 1200 + tip, 0, '#7a4650', 1, null); for (const [y, h] of [[tip - 34 * big, 34 * big], [tip - 150 * big, 12 * big]]) { S.box(x - w - 4, y, w * 2 + 8, h, 3, col); S.box(x - w * .7, y + 3, w * .45, h - 6, 0, '#fff3c4', .8, null); } S.glow(x, tip, w * 2.4, col, .5 * grow); };
+      if (!hit) S.def({ pose: p.giant ? S.pose([[0, 'dazed'], [.8, 'stand'], [1.7, 'reel'], [2.6, 'block']]) : frozen ? 'reel' : S.pose([[0, 'dazed'], [1.2, 'block'], [1.3, 'reel', 'snap'], [1.5, 'block'], [1.62, 'reel', 'snap'], [1.8, 'block'], [1.92, 'reel', 'snap'], [2.3, 'reel']]), x: G + (S.on(1.3, 2.1) ? Math.sin(S.s * 40) * 2 : 0), tint: frozen ? 'gold' : null });
+      else if (S.s < ko + 1) S.def({ pose: 'star', sy: .1, sx: 1.5 });
+      else { const k = S.o(ko + 1, ko + 1.18); if (S.s < ko + 1.3) S.def({ pose: 'star', sy: lerp(.1, 1.12, k), sx: lerp(1.5, .95, k), up: 16 * pulse(S.q(ko + 1.05, ko + 1.3)) }); else S.fall(G, S.o(ko + 1.3, ko + 1.62)); }
+      if (frozen) { const k = S.o(2.3, 2.55); S.oval(G, -4, 44 * k, 12 * k, null, .9, col, 3); for (let j = 0; j < 8; j++) { const a = j / 8 * TAU + S.s * 1.4; S.box(G + Math.cos(a) * 44 * k - 4, -8 + Math.sin(a) * 12 * k - 5, 8, 10, 1, col, .95, null); } }
+      pillar();
+      if (!p.giant) cloud(ax, -up + 6, S.e(2.55, 2.75) * (1 - S.e(ko + 1.3, ko + 1.5)));
+      S.att({ x: ax, up: up + (up > 2 ? 4 * Math.sin(S.s * 6) : 0), sx: size, sy: size, noShadow: up > 4, pose: p.giant ? S.pose([[0, 'guard'], [.4, 'crouched'], [1, 'armsUp'], [ko - .3, 'overhead'], [ko, 'pound', 'snap'], [ko + .8, 'pound'], [ko + 1.5, 'guard']]) : S.pose([[0, 'guard'], [.25, 'temple'], [.5, 'point', 'snap'], [1, 'stand'], [2.1, 'gather'], [2.3, 'point', 'snap'], [2.6, 'crouched'], [3, 'stand'], [3.3, 'overhead'], [3.85, 'overhead'], [4.05, 'pound', 'snap'], [4.8, 'pound'], [5.4, 'guard']]) });
+      if (p.giant) S.say('A', 'Grow!', .15, .75); else S.say('A', 'Freeze!', 2.2, .7);
+      S.boom(G, -10, 70 * big, ko, .8, col); S.shards(G, -8, 170 * big, S.q(ko, ko + .9), '#8a7460', 20, 11); S.smoke(G, 0, 120 * big, S.q(ko, ko + 1), '#d8c4a0', 13); S.flash(ko, .14, '#fff3c4', .7);
+      if (hit) for (let j = 0; j < 8; j++) { const a = Math.PI * (j + .5) / 8, L = 96 * big * S.o(ko, ko + .15) * (.7 + .5 * S.hash(j)); S.line([[G, 2], [G + Math.cos(a) * L * .5, 2 + Math.sin(a) * 9], [G + Math.cos(a) * L, 2 + Math.sin(a) * 15]], 3, '#0c0c12', .7 * (1 - S.e(ko + 1.2, ko + 1.8))); }
+      S.word(p.word || 'DOOOM!', G - 8, -S.HB - 62, ko + .06, col, 38, .9); S.land(G, ko + 1.6);
+    } },
+    /* Godzilla. kiss: the plates light one after another, he takes hold and breathes straight down. pulse: heat, then two
+       rings of thermonuclear fire. charge: a tackle, and the evolved beam from below. */
+    atomic: { dur: p => p.kiss ? 5.1 : p.pulse ? 4.8 : 4.9, ko: p => p.kiss ? 3.15 : p.pulse ? 2.7 : 2.55, hits: p => p.kiss ? [[.35, 'cast', 'quake'], [.75, 'cast', 'quake'], [1.3, 'cast', 'beam'], [1.65, 'cast', 'beam'], [2, 'cast', 'beam'], [2.45, 'cast', 'wave'], [3.15, 'hit', 'wave', 'explosion'], [4, 'cast', 'sonic'], [4.4, 'fall']]
+      : p.pulse ? [[.3, 'cast', 'fire'], [1.35, 'cast', 'fire'], [2.7, 'hit', 'fire', 'explosion'], [4.65, 'fall']] : [[.45, 'cast', 'quake'], [.85, 'cast', 'smash'], [1.2, 'cast', 'beam'], [1.8, 'cast', 'wave'], [2.55, 'hit', 'wave', 'explosion'], [4.75, 'fall']], draw(S, p) {
+      const col = p.color || '#7fd0ff', H = S.HA / 100, plates = [[-30, -14], [-38, -36], [-40, -60], [-30, -84], [-12, -102]];
+      const lit = (x, t0, step, off) => plates.forEach(([a, b], j) => { const k = S.o(t0 + j * step, t0 + j * step + .16) * (1 - S.e(off, off + .5)); S.glow(x + a * H, b * H, 30 * H * k, col, .95); S.glow(x - a * H, b * H, 24 * H * k, col, .6); });
+      if (p.kiss) {
+        const near = G - 64, ax = lerp(-G, near, S.e(.1, .95)) - (near + G) * S.e(4.35, 5.05), step = S.on(.1, .95) ? Math.abs(Math.sin(S.s * 9)) * 5 : 0, hold = S.o(.95, 1.25), my = -S.HA * .7, burn = S.on(2.45, 3.15), dead = S.s >= 3.15;
+        S.fill('#04070f', .55 * S.e(1, 2) * (1 - S.e(3.2, 3.6))); lit(ax, 1.2, .2, 3.2);
+        const k = S.q(1.2, 2.4), py = -S.HB * .5 - 18 * hold;
+        S.att({ x: ax, up: step, pose: S.pose([[0, 'roar'], [.3, 'stand'], [.95, 'hug'], [1.2, 'hug'], [2.3, 'hug'], [2.45, 'hug', 'snap'], [3.2, 'hug'], [3.5, 'inhale'], [3.95, 'roar', 'snap'], [4.4, 'roar'], [4.7, 'guard']]) });
+        if (!dead) S.def({ x: G + 4 * hold, up: 18 * hold, rot: -.34 * hold, mid: 1, pose: S.pose([[0, 'dazed'], [.95, 'reel'], [1.2, 'neck'], [1.6, 'kick'], [2, 'neck'], [2.4, 'star']]), tint: burn && Math.sin(S.s * 50) > -.3 ? 'glow' : null });
+        else if (S.s < 4.1) S.def({ x: G, pose: S.pose([[3.15, 'star'], [3.45, 'stand'], [4.1, 'limp']]), tint: 'burnt' }); else S.fall(G, S.o(4.1, 4.4), { tint: 'burnt' });
+        if (k > 0 && k < 1) S.glow(ax + 12, my, 34 * k, col, .9);
+        if (burn) { const w = 24 * S.o(2.45, 2.55); S.beam(ax + 14, my, G - 8, py, w, col); S.glow(G - 6, py, 74 * S.q(2.45, 3.1), '#ffffff', .85); for (let j = 0; j < 9; j++) { const a = j / 9 * TAU + S.s * 3, L = 40 + 70 * S.q(2.5, 3.15) * S.hash(j + Math.floor(S.s * 20)); S.line([[G - 6 + Math.cos(a) * 16, py + Math.sin(a) * 16], [G - 6 + Math.cos(a) * L, py + Math.sin(a) * L]], 5, col, .8); } }
+        S.boom(G - 4, py, 84, 3.15, .8, col); S.flash(3.15, .16, '#eaf8ff', .8); for (const t of [.35, .75]) S.land(ax + 10, t, 40); S.smoke(G, -S.HB, 26, S.q(3.5, 4.3), '#8d95a3'); S.word(p.word || 'SKREEONK!', -4, -S.HA - 34, 3.95, col, 30, .75); S.land(G, 4.38);
+      } else if (p.pulse) {
+        const heat = S.e(.1, 1.2) * (1 - S.e(3.1, 3.8)); S.fill('#2a0a04', .6 * heat); S.oval(-G, 3, 130 * heat, 20 * heat, '#ff6a1a', .75); S.oval(-G, 3, 74 * heat, 11 * heat, '#ffd27a', .9); lit(-G, .15, .1, 3.2); S.glow(-G, -S.HA * .5, 130 * heat, col, .55);
+        for (let j = 0; j < 14; j++) { const q = (S.s * .8 + S.hash(j)) % 1; S.dot(-G + (S.hash(j + 5) - .5) * 250, -q * 170, 3.4 * (1 - q), j % 2 ? '#ffd27a' : col, heat); }
+        const ring = (t, r, a) => { const k = S.q(t, t + .55); if (k > 0 && k < 1) { S.oval(-G, -S.HA * .45, r * out(k), r * .62 * out(k), '#fff0c8', .5 * a * (1 - k)); S.ring(-G, -S.HA * .45, r * out(k), 26 * (1 - k) + 3, col, 1 - k * .7, .62); S.ring(-G, -S.HA * .45, r * .84 * out(k), 10 * (1 - k), '#ffffff', 1 - k, .62); } };
+        const slid = 14 * S.o(1.6, 1.9); if (S.s < 2.7) S.def({ x: G + slid, pose: S.pose([[0, 'dazed'], [1, 'block'], [1.55, 'block'], [1.7, 'reel', 'snap'], [2.3, 'block']]), tint: S.s > 1.6 ? 'red' : null }); else S.away(2.7, 4.75, { tint: 'burnt', x: G + slid });
+        S.att({ pose: S.pose([[0, 'guard'], [.3, 'inhale'], [1.2, 'inhale'], [1.35, 'armsUp', 'snap'], [1.8, 'inhale'], [2.35, 'inhale'], [2.5, 'roar', 'snap'], [3.3, 'roar'], [3.9, 'guard']]), x: -G + (S.on(2, 2.5) ? Math.sin(S.s * 60) * 1.8 : 0) });
+        ring(1.35, 210, .7); ring(2.5, 460, 1); ring(2.62, 420, .8); S.flash(2.55, .4, '#fff0c8', .95); S.boom(G + slid, chest(S), 80, 2.7, .8, col); S.word(p.word || 'FWOOOM!', 6, -S.HB - 58, 2.72, col, 38, .9);
+      } else if (p.charge) {
+        const rush = S.q(.4, .85) ** 2, ax = lerp(-G - 26 * S.e(.05, .35), G - 34, rush) - (2 * G - 34) * S.e(3.6, 4.4), fly = S.o(.85, 1.7), hx = G + 34 * fly, hy = 118 * fly, on = S.on(1.8, 2.95), w = 40 * S.o(1.8, 1.92) * (1 - S.q(2.6, 2.95)), mx = ax + 12, my = -S.HA * .74;
+        S.fill('#10040f', .5 * S.e(.9, 1.5) * (1 - S.e(2.7, 3.2))); lit(ax, 1, .13, 2.8); if (S.on(.45, .9)) S.streaks(ax - 24, -S.HA * .45, 130, 70, col, .9);
+        if (S.s < 2.55) S.def({ x: hx, up: hy, rot: fly * 5.2, mid: 1, noShadow: fly > .4, pose: S.pose([[0, 'dazed'], [.7, 'block'], [.86, 'reel', 'snap'], [1.2, 'star']]), tint: on ? 'glow' : null }); else S.away(2.55, 4.85, { tint: 'burnt', x: hx, up: hy });
+        S.att({ x: ax, pose: S.pose([[0, 'guard'], [.3, 'crouched'], [.8, 'crouched'], [.86, 'shove', 'snap'], [1.1, 'inhale'], [1.7, 'inhale'], [1.8, 'roar', 'snap'], [2.8, 'roar'], [3.4, 'stand'], [4.4, 'guard']]) });
+        if (S.on(1, 1.8)) S.glow(mx, my, 40 * S.q(1, 1.8), col, 1);
+        if (on) { const ty = -hy - S.HB * .5, d = Math.hypot(hx - mx, ty - my), ux = (hx - mx) / d, uy = (ty - my) / d; S.beam(mx, my, mx + ux * 900, my + uy * 900, w, col); S.glow(mx, my, w * 1.3, '#ffffff', .9); S.glow(hx, ty, 60, '#ffffff', .7 * S.q(1.9, 2.5)); }
+        S.burst(G - 6, chest(S), 80, S.q(.85, 1.1), '#ffffff', 14); S.land(G - 20, .86); S.boom(hx, -hy - S.HB * .5, 78, 2.55, .8, col); S.flash(2.55, .14, '#ffe4f8', .7); S.word(p.word || 'SKREEONK!', -10, -S.HA - 54, 2.62, col, 30, .85);
+      }
+    } },
+    /* Maturin: night falls, thirteen stones close round the victim, and the star they make is thrown down to Earth. */
+    fallingstar: { dur: 5.9, ko: 3.95, hits: [[.4, 'cast', 'cosmic'], [1.4, 'cast', 'mind'], [2.45, 'cast', 'cosmic'], [3.2, 'cast', 'wind'], [3.95, 'hit', 'cosmic', 'star'], [5.45, 'fall']], draw(S, p) {
+      const col = p.color || '#c9a8ff', night = S.e(.1, .7) * (1 - S.e(4.3, 4.8)), rise = S.e(.3, 1.1) - S.e(4.3, 4.9), lift = S.e(1.3, 2.1) * 62, shut = S.e(2.1, 2.9), cx = G, cy = -lift - S.HB * .5, fling = S.q(3.2, 3.95), ex = 134, ey = -172;
+      S.fill('#0a0620', .94 * night);
+      for (let j = 0; j < 60; j++) S.dot((S.hash(j) - .5) * 620, -330 * S.hash(j + 70) + 20, .8 + 1.5 * S.hash(j + 140), j % 5 ? '#ffffff' : col, night * (.5 + .5 * Math.sin(S.s * 3 + j)));
+      for (let j = 0; j < 3; j++) S.glow(-150 + j * 140, -120 - 50 * (j % 2), 120, ['#6a3ac8', '#2a4ac8', '#a83ab0'][j], .3 * night);
+      // The Earth, small and far away, in the middle of the sky.
+      S.glow(ex, ey, 46, '#7fb8ff', .6 * night); S.oval(ex, ey, 21, 21, '#2f6bd0', night, '#0c0c12', 2); for (const [a, b, r] of [[-7, -6, 7], [7, 3, 6], [-3, 10, 4]]) S.dot(ex + a, ey + b, r, '#4fae5a', night);
+      S.glow(-G, -S.HA * .5 - 22 * rise, 150 * rise, col, .5); S.att({ x: -G - 6 * rise, up: 20 * rise + 4 * Math.sin(S.s * 1.7) * rise, sx: 1 + .42 * rise, sy: 1 + .42 * rise, noShadow: rise > .2, pose: S.pose([[0, 'stand'], [1.2, 'stand'], [1.5, 'raise'], [2.2, 'call'], [3.05, 'call'], [3.2, 'point', 'snap'], [4.2, 'point'], [4.8, 'stand']]) });
+      const size = 1 - .8 * shut;
+      if (S.s < 3.2) S.def({ x: cx, up: lift + S.HB * .5 * (1 - size), sx: size, sy: size, rot: .5 * Math.sin(S.s * 2) * S.q(1.3, 2) + shut * 5, mid: 0, noShadow: lift > 8, pose: S.pose([[0, 'dazed'], [1.2, 'stand'], [1.6, 'star'], [2.2, 'kick'], [2.6, 'star']]), tint: shut > .7 ? 'glow' : null });
+      if (S.on(1.4, 3.2)) { const r = lerp(74, 17, shut), a0 = S.o(1.4, 1.7), Y = -lift - S.HB * .5; for (let j = 0; j < 13; j++) { const a = j / 13 * TAU + S.s * (1.2 + 3 * shut), x = cx + Math.cos(a) * r, y = Y + Math.sin(a) * r * .8, z = 8 - 3.5 * shut; S.line([[x, y], [cx + Math.cos(a + TAU / 13) * r, Y + Math.sin(a + TAU / 13) * r * .8]], 1.8, col, a0 * .9); S.shape([[x - z * .6, y + z], [x - z * .8, y - z * .4], [x, y - z * 1.3], [x + z * .8, y - z * .3], [x + z * .5, y + z]], '#e9dcff', a0); } S.glow(cx, Y, 70 * shut, '#fff6d0', .9); S.star(cx, Y, 24 * S.q(2.7, 3.1), '#fff3b0', S.q(2.7, 3)); }
+      if (S.on(3.2, 3.95)) { const at = k => [lerp(G, ex, k), lerp(cy, ey, k) - 46 * pulse(k)], now = at(fling), z = lerp(1, .3, fling), tail = []; for (let i = 0; i <= 10; i++) tail.push(at(Math.max(0, fling - i * .045))); S.line(tail, 15 * z, col, .5); S.line(tail.slice(0, 7), 7 * z, '#fff3b0', .9); S.glow(now[0], now[1], 44 * z, '#fff6d0', .95); S.star(now[0], now[1], 24 * z, '#fff3b0', 1); }
+      const k = S.q(3.95, 4.5); if (k > 0 && k < 1) { S.glow(ex, ey, 100 * out(k), '#ffe9a0', 1 - k); S.ring(ex, ey, 74 * out(k), 7 * (1 - k), '#ffffff', 1 - k, .5); S.burst(ex, ey, 74, S.q(3.95, 4.35), '#fff3b0', 14); }
+      S.flash(3.95, .14, '#fff6d0', .5);
+      // Back on the ground, where the star came down.
+      if (S.s >= 4.85) { const q = S.q(4.85, 5.35); if (q < 1) { const y = -230 * (1 - q * q) - 24, x = G - 90 * (1 - q); S.line([[x - 48, y - 110], [x, y]], 20, col, .5); S.line([[x - 30, y - 70], [x, y]], 9, '#fff3b0'); S.glow(x, y, 46, '#fff6d0', .95); S.star(x, y, 23, '#fff3b0', 1); } else S.fall(G, 1, { tint: null }); }
+      S.boom(G, -10, 60, 5.35, .5, '#ffe9a0'); S.land(G, 5.35);
+      S.say('A', p.say || 'I take no stand...', .75, 1.15, (22 + S.HA * .42) * rise); if (S.s > 3) S.say('A', 'Except this once.', 4.05, .95, (22 + S.HA * .42) * rise);
+    } },
+    /* Kurama: the nine tails fan out, red and blue chakra close into one black ball, down it goes, and out it comes.
+       Behind the victim there used to be a mountain. */
+    beastbomb: { dur: 5.4, ko: 2.75, hits: [[.3, 'cast', 'wind'], [1, 'cast', 'orb'], [1.85, 'cast', 'shadow'], [2.4, 'cast', 'wave'], [2.75, 'hit', 'wave', 'explosion'], [3.15, 'cast', 'quake'], [5.25, 'fall']], draw(S, p) {
+      const col = p.color || '#9a4ae0', H = S.HA / 100, bx = -G + 34 * H, by = -S.HA * .98, ball = S.e(.5, 1.6), eat = S.e(1.65, 1.9), full = S.e(1.75, 1.95) * (1 - S.q(2.3, 2.42)), fired = S.s >= 2.4, show = S.e(.1, .5) * (1 - S.e(4.4, 4.9)), gone = S.s >= 3.15, mx = G + 100;
+      S.fill('#160812', .5 * S.e(.3, 1.4) * (1 - S.e(3.3, 3.9)));
+      const hill = (pts, c) => S.shape(pts.map(([x, y]) => [mx + x, y]), c, show); if (!gone) { hill([[-104, 0], [-62, -78], [-30, -64], [8, -168], [40, -112], [62, -124], [118, 0]], '#5a5f78'); hill([[-14, -112], [8, -168], [24, -140], [12, -130], [2, -138]], '#eef2f8'); } else hill([[-104, 0], [-78, -30], [-46, -14], [0, -8], [48, -16], [84, -28], [118, 0]], '#4a4a5c');
+      // Chakra rising off the fanned tails.
+      for (let j = 0; j < 18; j++) { const q = (S.s * .9 + S.hash(j)) % 1, a = -2.95 + 2.75 * (j % 9) / 8; S.dot(-G + Math.cos(a) * (50 + 40 * q) * H, -14 + Math.sin(a) * (54 + 46 * q) * H, 5 * (1 - q), '#ff8a3a', .8 * S.q(.1, .5) * (1 - S.e(2.5, 3))); }
+      if (S.on(.4, 1.7)) for (let j = 0; j < 22; j++) { const q = (S.s * 1.5 + S.hash(j)) % 1, a = S.hash(j + 30) * TAU + q * 1.5, r = 96 * (1 - q); S.dot(bx + Math.cos(a) * r, by + Math.sin(a) * r, 5 * (.4 + q * .6), j % 3 ? '#4a8aff' : '#ff4a4a', q * S.q(.4, .7)); }
+      S.att({ sx: 1 + .22 * full, sy: 1 + .06 * full, x: -G - 10 * (S.o(2.4, 2.5) - S.e(3, 3.6)), pose: S.pose([[0, 'roar'], [.45, 'inhale'], [1.6, 'inhale'], [1.9, 'brace'], [2.3, 'brace'], [2.4, 'roar', 'snap'], [3.2, 'roar'], [3.8, 'stand'], [5, 'guard']]) });
+      if (S.s < 1.95) { const r = 25 * ball * (1 - .75 * eat), y = lerp(by, -S.HA * .68, eat), x = lerp(bx, -G + 8, eat); if (eat < 1) { S.glow(x, y, r * 2.4, col, .8); S.oval(x, y, r, r, '#1a0a26', 1, col, 3); S.dot(x - r * .3, y - r * .35, r * .22, '#e8c8ff', .9); } }
+      if (S.on(1.95, 2.4)) for (const d of [-1, 1]) S.smoke(-G + d * 20, -S.HA * .66, 26, (S.s * 2.4) % 1, '#e8e0ee', 5);
+      const slid = S.q(2.62, 3.15), x = fired ? lerp(-G + 30, mx, S.q(2.4, 3.15)) : 0;
+      if (S.s < 2.75) S.def({ pose: S.pose([[0, 'dazed'], [1, 'stand'], [2.1, 'stand'], [2.4, 'block', 'snap'], [2.75, 'reel']]) }); else S.away(2.75, 5.35, { tint: 'burnt' });
+      if (S.on(2.4, 3.15)) { S.beam(-G + 26, -S.HA * .62, x, -44, 26, col); S.glow(x, -44, 80, col, .9); S.oval(x, -44, 29, 26, '#1a0a26', 1, '#e8c8ff', 3); S.streaks(x - 20, -30, 120, 60, '#ffffff', .8, 7); }
+      if (S.on(2.4, 4.4)) S.line([[-G + 40, 3], [Math.min(mx, fired ? lerp(-G + 40, mx, S.q(2.4, 3.15)) : 0), 3]], 11, '#3a2420', .8 * (1 - S.e(3.8, 4.4)));
+      S.burst(G, chest(S), 80, S.q(2.75, 3), '#ffffff', 14);
+      const k = S.q(3.15, 4.3); if (k > 0 && k < 1) { const r = 175 * out(Math.min(1, k * 1.5)); S.glow(mx, -30, r * 1.5, col, .8 * (1 - k)); S.oval(mx, -10, r, r * .86, '#f4e4ff', .9 * (1 - k)); S.ring(mx, -10, r, 12 * (1 - k), col, 1 - k, .86); }
+      S.flash(3.15, .25, '#f4e4ff', .9); S.shards(mx, -50, 210, S.q(3.15, 4.2), '#6a6f88', 22, 13); S.smoke(mx, 0, 150, S.q(3.4, 4.8), '#b8a8b8', 12); S.word(p.word || 'KA-BOOOM!', G + 6, -S.HB - 74, 3.2, col, 36, 1);
     } },
     /* Only the clothes are left. */
     vanish: { dur: 3.6, ko: 1.7, hits: [[.4, 'cast', 'saber'], [1.7, 'hit', 'saber'], [2.4, 'cast', 'wind']], draw(S, p) {

@@ -677,6 +677,9 @@
     ["actionmovies:Ethan Hunt",[],[],null,["expert","Hand-to-hand combat",1],"https://en.wikipedia.org/wiki/Mission:_Impossible_%E2%80%93_Fallout",null],
     ["actionmovies:Evelyn Carnahan",["magic"],[],["magical","Magical wards"],null,"https://en.wikipedia.org/wiki/The_Mummy_(1999_film)",null],
     ["actionmovies:Frankenstein's Monster",[],[],null,null,"https://en.wikipedia.org/wiki/Frankenstein%27s_monster",null,["superhuman","Survives the burning windmill and the flooded dungeon",1],null],
+    ["actionmovies:Godzilla",[],[],null,null,"https://wikizilla.org/wiki/Godzilla_(GVK)",null,["extreme","Hide that shrugs off missiles, tank shells and a hydrogen bomb",1],null],
+    ["actionmovies:Godzilla|Evolved Godzilla",[],[],null,null,"https://wikizilla.org/wiki/Godzilla_(GVK)",null,["extreme","Hide that shrugs off missiles, tank shells and a hydrogen bomb",1,"inherited"],null],
+    ["actionmovies:Godzilla|Thermonuclear Godzilla",[],[],null,null,"https://wikizilla.org/wiki/Godzilla_(GVK)",null,["extreme","Hide that shrugs off missiles, tank shells and a hydrogen bomb",1,"inherited"],null],
     ["actionmovies:Gogo Yubari",[],[],null,["expert","Hidden blade attacks",1],"https://en.wikipedia.org/wiki/Kill_Bill:_Volume_1",null],
     ["actionmovies:Gorgo",[],[],null,["trained","Dagger thrusts"],"https://en.wikipedia.org/wiki/300_(2006_film)",null],
     ["actionmovies:Guy of Gisborne",[],[],null,null,"https://en.wikipedia.org/wiki/Robin_Hood:_Prince_of_Thieves",["heavy","Plate armor"]],
@@ -703,6 +706,7 @@
     ["actionmovies:Leonidas",[],[],null,["master","spear thrust",1],"https://en.wikipedia.org/wiki/300_(2006_film)",["standard","bronze hoplon shield"]],
     ["actionmovies:Li Mu Bai",[],[],null,["master","Green Destiny sword mastery",1],"https://en.wikipedia.org/wiki/Crouching_Tiger,_Hidden_Dragon",null],
     ["actionmovies:Mad Dog",[],[],null,["master","knife combat",1],"https://en.wikipedia.org/wiki/The_Raid:_Redemption",null,["hardy","pain tolerance"],null],
+    ["actionmovies:Maturin",[],[],null,null,"https://www.syfy.com/syfy-wire/it-welcome-to-derry-bonus-episode-shows-pennywise-mortal-enemy-maturin",null,["extreme","A colossal shell older than the universe",1],null],
     ["actionmovies:Max Rockatansky",[],[],null,["trained","sawed-off shotgun marksmanship"],"https://en.wikipedia.org/wiki/Mad_Max:_Fury_Road",null],
     ["actionmovies:Maximus Decimus Meridius",[],[],null,["master","gladius sword fighting",1],"https://en.wikipedia.org/wiki/Gladiator_(2000_film)",["standard","shield blocks"]],
     ["actionmovies:Morpheus",[],[],null,["expert","Hand-to-hand combat",1],"https://en.wikipedia.org/wiki/The_Matrix",null],
@@ -778,6 +782,7 @@
     ["anime:Jiren|Full Power Jiren",[],[],null,["master","Martial arts from Master Gicchin",0,"inherited"],"https://dragonball.fandom.com/wiki/Jiren",null,["extreme","Near-impenetrable body",1,"inherited"],null],
     ["anime:Koro-sensei",[],[],null,null,"https://en.wikipedia.org/wiki/Koro-sensei",null,["superhuman","Regenerates tentacles instantly"],null],
     ["anime:Krillin",[],[],null,["trained","Turtle School martial arts"],"https://en.wikipedia.org/wiki/Krillin",null],
+    ["anime:Kurama",[],[],null,null,"https://naruto.fandom.com/wiki/Kurama",null,["superhuman","A chakra body the size of the Hokage Rock",1],null],
     ["anime:Majin Buu",[],[],null,null,"https://en.wikipedia.org/wiki/Majin_Buu",null,["superhuman","Regenerates from almost any damage"],null],
     ["anime:Majin Buu|Kid Buu",[],[],null,null,"https://dragonball.fandom.com/wiki/Kid_Buu",null,["superhuman","Regeneration"],null],
     ["anime:Majin Buu|Super Buu",[],[],null,null,"https://dragonball.fandom.com/wiki/Super_Buu",null,["superhuman","Regeneration"],null],
@@ -1067,6 +1072,8 @@
     ["games:Spawn",[],[],null,["trained","Firearms and the axe Agony"],"https://en.wikipedia.org/wiki/Spawn_(character)",null,["superhuman","Demonic healing of severe and internal wounds",1],null],
     ["games:Spawn|Angel Form (Armageddon)",[],[],null,["trained","Firearms and the axe Agony",0,"inherited"],"https://en.wikipedia.org/wiki/Spawn_(character)",null,["superhuman","Demonic healing of severe and internal wounds",1,"inherited"],null],
     ["games:Sully",[],[],null,["trained","Hand-to-hand combat"],"https://en.wikipedia.org/wiki/Victor_Sullivan",null],
+    ["games:Sun Wukong",[],[],null,["master","Ruyi Jingu Bang staff forms: smash, pillar and thrust stances",1],"https://en.wikipedia.org/wiki/Black_Myth:_Wukong",null,["extreme","Diamond Body: nearly invulnerable to blades, mallets, lightning,…",1],null],
+    ["games:Sun Wukong|Law of Heaven and Earth",[],[],null,["master","Ruyi Jingu Bang staff forms: smash, pillar and thrust stances",1,"inherited"],"https://en.wikipedia.org/wiki/Black_Myth:_Wukong",null,["extreme","Diamond Body: nearly invulnerable to blades, mallets, lightning,…",1,"inherited"],null],
     ["games:Tails",["energy"],[],["energy","Energy shields"],null,"https://en.wikipedia.org/wiki/Miles_%22Tails%22_Prower",null],
     ["games:Tails|Super Tails",[],[],null,null,"https://en.wikipedia.org/wiki/Miles_%22Tails%22_Prower",null,["extreme","Complete invulnerability to standard attacks"],null],
     ["games:Thrall",[],[],null,["expert","Doomhammer melee strikes",1],"https://en.wikipedia.org/wiki/Thrall_(Warcraft)",["heavy","Heavy plate armor"]],
@@ -1845,6 +1852,7 @@
     ["Dragonrend",0.6,["games:Alduin"],[["games:Dovahkiin","Dragonrend shout"]],"break","grounded by"],
     ["Book of Amun-Ra",0.5,["actionmovies:Imhotep"],[["actionmovies:Evelyn Carnahan","Translates the Book of Amun-Ra to strip Imhotep of his immortality."]],"break","stripped of immortality by"],
     ["mud camouflage",0.3,["actionmovies:Jungle Hunter Predator"],[["actionmovies:Dutch Schaefer","Mud camouflage"]],"finish","caught by a trap laid under"],
+    ["Sharingan",0.3,["anime:Kurama"],[["anime:Tobi (Obito Uchiha)","Sharingan genjutsu and hypnosis"]],"finish","brought under control by"],
   ];
   const REVIEWED_POOLS = ["mcu","dc","starwars","lotr","harrypotter","actionmovies","muppets","toons","games","pokemon"];
   /* Researched identities with no combat extras (so "nothing documented" differs from "not researched"). */

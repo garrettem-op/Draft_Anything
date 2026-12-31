@@ -924,14 +924,14 @@
     "needsIndividualReview": "no sufficient independent yes/no decision yet"
   },
   "totals": {
-    "characters": 1468,
-    "forms": 327,
-    "abilityGranted": 2537,
-    "abilityMissing": 15079,
+    "characters": 1472,
+    "forms": 330,
+    "abilityGranted": 2552,
+    "abilityMissing": 15112,
     "traitGranted": 1090,
     "traitRejected": 168,
-    "traitUnreviewed": 4614,
-    "formTagsPending": 5232
+    "traitUnreviewed": 4630,
+    "formTagsPending": 5280
   },
   "byPool": {
     "nba": {
@@ -26934,6 +26934,41 @@
             "decision": "needs-individual-review"
           }
         }
+      },
+      "Sun Wukong": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "magic",
+            "aquatic",
+            "fire",
+            "stealth",
+            "healing"
+          ],
+          "notGranted": [
+            "psychic",
+            "ice",
+            "electric",
+            "tech",
+            "teleport",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
       }
     },
     "pokemon": {
@@ -49297,6 +49332,41 @@
             "decision": "needs-individual-review"
           }
         }
+      },
+      "Kurama": {
+        "abilities": {
+          "granted": [
+            "psychic",
+            "fire",
+            "healing",
+            "giants"
+          ],
+          "notGranted": [
+            "flight",
+            "magic",
+            "aquatic",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
       }
     },
     "invincible": {
@@ -54358,6 +54428,76 @@
             "decision": "yes",
             "basis": "built-in-campaign-traits",
             "reason": "Curated mortal classification for this universe."
+          }
+        }
+      },
+      "Godzilla": {
+        "abilities": {
+          "granted": [
+            "aquatic",
+            "healing",
+            "giants"
+          ],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Maturin": {
+        "abilities": {
+          "granted": [
+            "psychic",
+            "giants"
+          ],
+          "notGranted": [
+            "flight",
+            "magic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
           }
         }
       }
@@ -73981,6 +74121,187 @@
         "name": "MAX Power",
         "origin": "MAX Power muscle form, first used to destroy the moon (Dragon Ball ch. 52)",
         "continuity": "Akira Toriyama and Toyotarou canon",
+        "combatAbilityRegistered": true,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
+      }
+    ],
+    "games:Sun Wukong": [
+      {
+        "name": "Law of Heaven and Earth",
+        "origin": "Fatian Xiangdi, the cosmic body he takes against Erlang Shen and the Bull Demon King in Journey to the West (chapters 3, 6 and 61)",
+        "continuity": "Journey to the West (16th-century novel the game continues)",
+        "combatAbilityRegistered": true,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
+      }
+    ],
+    "actionmovies:Godzilla": [
+      {
+        "name": "Thermonuclear Godzilla",
+        "origin": "Burning state in the Battle of Boston, Godzilla: King of the Monsters (2019)",
+        "continuity": "Godzilla (2014 film)",
+        "combatAbilityRegistered": true,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
+      },
+      {
+        "name": "Evolved Godzilla",
+        "origin": "Evolved in Tiamat's Arctic lair, Godzilla x Kong: The New Empire (2024)",
+        "continuity": "Godzilla (2014 film)",
         "combatAbilityRegistered": true,
         "abilityTags": {
           "flight": {

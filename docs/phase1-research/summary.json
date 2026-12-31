@@ -21,25 +21,25 @@
   ],
   "policy": "No-knowledge means needs-review; a no decision requires concrete negative evidence or NBA class review.",
   "summary": {
-    "base": 1468,
-    "forms": 327,
-    "cells": 28720,
-    "yes": 4860,
-    "no": 23794,
+    "base": 1472,
+    "forms": 330,
+    "cells": 28832,
+    "yes": 4888,
+    "no": 23878,
     "needsReview": 66,
-    "existingSourceYes": 2282,
+    "existingSourceYes": 2297,
     "existingCarryoverYes": 255,
     "existingTraitYes": 950,
-    "individualFormYes": 1169,
-    "individualFormNo": 3060,
+    "individualFormYes": 1182,
+    "individualFormNo": 3073,
     "explicitDisputeNo": 29,
     "formIdentityYes": 33,
     "formIdentityNo": 174,
     "classReviewNBA": 2010,
-    "positiveEvidenceDerivedNo": 414,
+    "positiveEvidenceDerivedNo": 417,
     "formHolds": 0,
-    "ledgerYes": 4851,
-    "ledgerNo": 23789,
+    "ledgerYes": 4879,
+    "ledgerNo": 23873,
     "ledgerUnresolved": 0,
     "individualTraitYes": 6,
     "individualTraitNo": 936,
@@ -73,10 +73,10 @@
         "needsReview": 0
       },
       "games": {
-        "characters": 137,
-        "forms": 71,
-        "yes": 739,
-        "no": 2589,
+        "characters": 138,
+        "forms": 72,
+        "yes": 751,
+        "no": 2609,
         "needsReview": 0
       },
       "pokemon": {
@@ -115,10 +115,10 @@
         "needsReview": 0
       },
       "anime": {
-        "characters": 24,
+        "characters": 25,
         "forms": 27,
-        "yes": 110,
-        "no": 706,
+        "yes": 114,
+        "no": 718,
         "needsReview": 0
       },
       "invincible": {
@@ -129,10 +129,10 @@
         "needsReview": 0
       },
       "actionmovies": {
-        "characters": 108,
-        "forms": 3,
-        "yes": 182,
-        "no": 1594,
+        "characters": 110,
+        "forms": 5,
+        "yes": 194,
+        "no": 1646,
         "needsReview": 0
       }
     }

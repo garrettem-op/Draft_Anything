@@ -684,6 +684,8 @@ games:Motaro|Minotaur Motaro | brute | Tail Projectile = orb #ff8a2a pose:toss |
 games:Wario | brute
 games:Spawn | whip #7dff6a | Necroplasm blast and Hell chains = whip #7dff6a | Cape glide strike = smash #ff5a5a
 games:Spawn|Angel Form (Armageddon) | whip #7dff6a | Limitless necroplasm of the Mother = beam #7dff6a pose:both | Earth swallows the damned = quake
+games:Sun Wukong | blade | Pillar Slam = smash #ffcf4a fin:slam | Immobilize = rune #ffcf4a pose:palm
+games:Sun Wukong|Law of Heaven and Earth | stomp | Pillar of Heaven = quake #ffcf4a pose:pound | Mountain-crushing stomp = stomp
 // Star Wars (every identity, 2026-12-27). The Force is not a spell: pushes, chokes and lifts are grip or sonic.
 starwars:Luke Skywalker | saber #5dff7a | Force and lightsaber => Saber Rush = saber #5dff7a @ https://segmentnext.com/star-wars-battlefront-2-heroes-guide
 starwars:Luke Skywalker|Grand Master Luke Skywalker | saber #5dff7a | Grand Master Force Command = grip #9fd0ff
@@ -1437,6 +1439,7 @@ anime:Majin Buu | brute | Candy Beam = beam #ff8fd8 pose:aim | Rubber body slam 
 anime:Majin Buu|Super Buu | brute | Human Extinction Attack = beam #ff8fd8 rain sky | Absorption = grip #ff8fd8
 anime:Majin Buu|Kid Buu | brute | Planet Burst = orb #ff8fd8 pose:lift | Vanishing teleport = blitz #ff8fd8
 anime:Beerus | hand | Hakai = grip #b06cff pose:palm | Sphere of Destruction = orb #ff9a3c pose:lift
+anime:Kurama | beast | Tailed Beast Ball = orb #9a4ae0 pose:roar | Nine-tail sweep = whip #e8702a
 anime:Broly | brute | Gigantic Roar = sonic #7aff8a pose:roar | Vampa brawling = combo fin:slam
 anime:Broly|Legendary Super Saiyan (Full Power) | brute | Eraser Cannon = orb #7aff5a pose:palm | Berserk rush = combo #7aff5a fin:slam
 anime:Jiren | fists | Power Impact = orb #ff5a5a pose:palm | Invisible Eye Pressure = grip #ff8a8a pose:gaze
@@ -1591,6 +1594,10 @@ actionmovies:Connor MacLeod|Winner of the Prize | blade #8ad8ff | Swordsmanship 
 actionmovies:Connor MacLeod|Sorcerer’s Quickening | blade | Nakano’s illusion feint = mind #b08aff
 actionmovies:Hellboy | gun | Right Hand of Doom = smash #ff5a4a fin:cross | Samaritan round = gun
 actionmovies:Pennywise | beast | Deadlights = mind #ffb04a pose:gaze | Fear bite = claw fin:pounce
+actionmovies:Godzilla | stomp | Atomic Breath = beam #7fd0ff pose:roar | Tail swipe = smash #7fd0ff
+actionmovies:Godzilla|Thermonuclear Godzilla | stomp | Thermonuclear Pulse = fire #ff8a2a pose:roar | Meltdown stomp = stomp #ff8a2a
+actionmovies:Godzilla|Evolved Godzilla | beast | Evolved Atomic Breath = beam #ff5ad0 pose:roar | Charging tackle = smash #ff5ad0
+actionmovies:Maturin | brute | Cage of the Falling Star = cosmic #fff3b0 pose:call | Voice of the Turtle = mind #c9a8ff pose:gaze
 actionmovies:Frankenstein's Monster | brute | Crushing grip = smash fin:slam | Hurl = smash fin:uppercut
 actionmovies:RoboCop | gun | Auto-9 burst = gun rain | Data spike = blade
 actionmovies:Neytiri | arrow | Na'vi longbow = arrow | Ikran dive = swoop

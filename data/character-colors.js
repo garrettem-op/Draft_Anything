@@ -1802,6 +1802,13 @@
     "anime:Android 18": ["blue", "Blue denim"],
     "anime:Krillin": ["orange", "Orange Turtle School gi"],
     "anime:Master Roshi": ["orange", "Orange Hawaiian shirt"],
-    "anime:Master Roshi|MAX Power": ["orange", "Orange shirt torn by MAX Power muscles"]
+    "anime:Master Roshi|MAX Power": ["orange", "Orange shirt torn by MAX Power muscles"],
+    "games:Sun Wukong": ["yellow", "Golden fur and armor"],
+    "games:Sun Wukong|Law of Heaven and Earth": ["blue", "Blue, fanged face of the giant"],
+    "actionmovies:Godzilla": ["gray", "Charcoal-gray hide"],
+    "actionmovies:Godzilla|Thermonuclear Godzilla": ["orange", "Glowing orange cracks over a dark hide"],
+    "actionmovies:Godzilla|Evolved Godzilla": ["pink", "Magenta glow of the evolved plates"],
+    "actionmovies:Maturin": ["purple", "Glowing purple light"],
+    "anime:Kurama": ["orange", "Red-orange fur"]
   };
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -1803,6 +1803,164 @@ const notes={
    "A reanimated creature built from corpses with superhuman strength, not an ordinary human."
   ]
  },
+ "actionmovies:Godzilla": {
+  "flight": [
+   "no",
+   "Godzilla fights with atomic breath, claws, jaws and a crushing tail; Godzilla moves on the ground or through the water and never flies under his own power."
+  ],
+  "magic": [
+   "no",
+   "A natural Titan powered by radiation; he casts no spells in any MonsterVerse film or comic."
+  ],
+  "psychic": [
+   "no",
+   "His alpha call is a roar that other Titans obey, and though he can sense the Iwi's psychic distress call, he never reads or controls a mind himself."
+  ],
+  "fire": [
+   "no",
+   "His atomic breath is a beam of radioactive energy, not fire; the burning heat belongs to the Thermonuclear form, which is cataloged apart."
+  ],
+  "ice": [
+   "no",
+   "Godzilla fights with atomic breath, claws, jaws and a crushing tail; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Godzilla fights with atomic breath, claws, jaws and a crushing tail; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Godzilla fights with atomic breath, claws, jaws and a crushing tail; Godzilla brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "A 108-meter Titan tracked by a naval fleet whose every landfall floods or flattens a city; he never needs to hide."
+  ],
+  "teleport": [
+   "no",
+   "Godzilla fights with atomic breath, claws, jaws and a crushing tail; Godzilla crosses distance by moving and never vanishes from one place to appear in another."
+  ],
+  "women": [
+   "no",
+   "The Alpha Titan is called he and King of the Monsters by Monarch throughout the MonsterVerse films."
+  ],
+  "red": [
+   "no",
+   "Charcoal-gray hide with blue-glowing dorsal plates; there is no red on him in his ordinary state."
+  ],
+  "kids": [
+   "no",
+   "An ancient adult Titan from an age millions of years before humans, the last of his kind."
+  ],
+  "mortal": [
+   "no",
+   "A 90,000-ton Titan who survived a hydrogen bomb and fires a radioactive beam is no ordinary being."
+  ]
+ },
+ "actionmovies:Godzilla|Evolved Godzilla": {
+  "flight": [
+   "no",
+   "Godzilla fights with atomic breath, claws, jaws and a crushing tail; Godzilla moves on the ground or through the water and never flies under his own power."
+  ],
+  "magic": [
+   "no",
+   "A natural Titan powered by radiation; he casts no spells in any MonsterVerse film or comic."
+  ],
+  "psychic": [
+   "no",
+   "His alpha call is a roar that other Titans obey, and though he can sense the Iwi's psychic distress call, he never reads or controls a mind himself."
+  ],
+  "fire": [
+   "no",
+   "His atomic breath is a beam of radioactive energy, not fire; the burning heat belongs to the Thermonuclear form, which is cataloged apart."
+  ],
+  "ice": [
+   "no",
+   "Godzilla fights with atomic breath, claws, jaws and a crushing tail; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Godzilla fights with atomic breath, claws, jaws and a crushing tail; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Godzilla fights with atomic breath, claws, jaws and a crushing tail; Godzilla brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "A 108-meter Titan tracked by a naval fleet whose every landfall floods or flattens a city; he never needs to hide."
+  ],
+  "teleport": [
+   "no",
+   "Godzilla fights with atomic breath, claws, jaws and a crushing tail; Godzilla crosses distance by moving and never vanishes from one place to appear in another."
+  ],
+  "women": [
+   "no",
+   "The Alpha Titan is called he and King of the Monsters by Monarch throughout the MonsterVerse films."
+  ],
+  "red": [
+   "no",
+   "His plates and beam glow magenta over a dark hide; pink leads the evolved look and red has no part in it."
+  ],
+  "kids": [
+   "no",
+   "An ancient adult Titan from an age millions of years before humans, the last of his kind."
+  ],
+  "mortal": [
+   "no",
+   "A 90,000-ton Titan who survived a hydrogen bomb and fires a radioactive beam is no ordinary being."
+  ]
+ },
+ "actionmovies:Godzilla|Thermonuclear Godzilla": {
+  "flight": [
+   "no",
+   "Godzilla fights with atomic breath, claws, jaws and a crushing tail; Godzilla moves on the ground or through the water and never flies under his own power."
+  ],
+  "magic": [
+   "no",
+   "A natural Titan powered by radiation; he casts no spells in any MonsterVerse film or comic."
+  ],
+  "psychic": [
+   "no",
+   "His alpha call is a roar that other Titans obey, and though he can sense the Iwi's psychic distress call, he never reads or controls a mind himself."
+  ],
+  "ice": [
+   "no",
+   "Godzilla fights with atomic breath, claws, jaws and a crushing tail; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Godzilla fights with atomic breath, claws, jaws and a crushing tail; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Godzilla fights with atomic breath, claws, jaws and a crushing tail; Godzilla brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "A 108-meter Titan tracked by a naval fleet whose every landfall floods or flattens a city; he never needs to hide."
+  ],
+  "teleport": [
+   "no",
+   "Godzilla fights with atomic breath, claws, jaws and a crushing tail; Godzilla crosses distance by moving and never vanishes from one place to appear in another."
+  ],
+  "women": [
+   "no",
+   "The Alpha Titan is called he and King of the Monsters by Monarch throughout the MonsterVerse films."
+  ],
+  "red": [
+   "no",
+   "The cracks and dorsal plates glow orange over a charcoal hide, so orange leads this look rather than red."
+  ],
+  "kids": [
+   "no",
+   "An ancient adult Titan from an age millions of years before humans, the last of his kind."
+  ],
+  "mortal": [
+   "no",
+   "A 90,000-ton Titan who survived a hydrogen bomb and fires a radioactive beam is no ordinary being."
+  ]
+ },
  "actionmovies:Gogo Yubari": {
   "flight": [
    "no",
@@ -3863,6 +4021,64 @@ const notes={
   "kids": [
    "no",
    "Marko Hoxha is an adult human in Taken (2008), not a child or teenager."
+  ]
+ },
+ "actionmovies:Maturin": {
+  "flight": [
+   "no",
+   "He drifts in the void between worlds and appears in dreams; no scene shows him taking to the air under his own power."
+  ],
+  "magic": [
+   "no",
+   "A cosmic being whose power is his nature; he casts no spell, and the rites that hold It are worked by people."
+  ],
+  "aquatic": [
+   "no",
+   "A turtle in shape only: he lives in the void outside the universe and has no scene in the sea; the films' quarry turtle is a wink to him."
+  ],
+  "fire": [
+   "no",
+   "The falling star he used was a prison for It rather than a flame he wields; he never burns anything."
+  ],
+  "ice": [
+   "no",
+   "Maturin acts through cosmic power, dreams and advice; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Maturin acts through cosmic power, dreams and advice; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Maturin acts through cosmic power, dreams and advice; Maturin brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "He withdraws into his shell out of weariness; he does not sneak up on or hide from an enemy."
+  ],
+  "teleport": [
+   "no",
+   "Maturin acts through cosmic power, dreams and advice; Maturin crosses distance by moving and never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "He offers advice, never a cure, and the novel says he choked to death in his shell without recovering."
+  ],
+  "women": [
+   "no",
+   "The Turtle is called he in the novel, the Dark Tower books and the series coverage."
+  ],
+  "red": [
+   "no",
+   "Glowing purple light in the series, and a shell of many blazing colours in the novel; red never leads."
+  ],
+  "kids": [
+   "no",
+   "Older than the universe itself, and spoken of as ancient and tired by the time of the novel."
+  ],
+  "mortal": [
+   "no",
+   "A Guardian of the Beam who brought the universe into being, as far from an ordinary person as can be."
   ]
  },
  "actionmovies:Max Rockatansky": {
@@ -8567,6 +8783,56 @@ const notes={
   "mortal": [
    "no",
    "A human, but one with ki blasts, flight and strength far beyond an ordinary person."
+  ]
+ },
+ "anime:Kurama": {
+  "flight": [
+   "no",
+   "Kurama fights with Tailed Beast Balls, claws and nine sweeping tails; Kurama moves on the ground or through the water and never flies under its own power."
+  ],
+  "magic": [
+   "no",
+   "Its power is chakra, the series' life energy, used in bombs, roars and healing; it casts no spells."
+  ],
+  "aquatic": [
+   "no",
+   "A fox that fights on land; it runs across battlefields and shows no gift for swimming or breathing under water."
+  ],
+  "ice": [
+   "no",
+   "Kurama fights with Tailed Beast Balls, claws and nine sweeping tails; nothing in its fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Kurama fights with Tailed Beast Balls, claws and nine sweeping tails; none of its attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Kurama fights with Tailed Beast Balls, claws and nine sweeping tails; Kurama brings no gadgets, machines or devices of its own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "As tall as the Hokage Rock and leaking chakra that sensors feel from far away; it attacks villages head on."
+  ],
+  "teleport": [
+   "no",
+   "Kurama fights with Tailed Beast Balls, claws and nine sweeping tails; Kurama crosses distance by moving and never vanishes from one place to appear in another."
+  ],
+  "women": [
+   "no",
+   "The Nine-Tails is a creature of chakra, called it or he in the series and never presented as female."
+  ],
+  "red": [
+   "no",
+   "Red-orange fur with black around the eyes; the fox is drawn and known as orange, not red."
+  ],
+  "kids": [
+   "no",
+   "Created by the Sage of Six Paths long before Konoha existed, and hunted for generations before it is sealed into Naruto."
+  ],
+  "mortal": [
+   "no",
+   "A Tailed Beast made of chakra whose bombs level mountains, nothing like an ordinary being."
   ]
  },
  "anime:Majin Buu": {
@@ -26825,6 +27091,90 @@ const notes={
   "kids": [
    "no",
    "Sully is a man in his fifties or older in the Uncharted series, not a child, teenager or student hero."
+  ]
+ },
+ "games:Sun Wukong": {
+  "psychic": [
+   "no",
+   "His golden eyes see through disguises and his body-fixing spell freezes limbs; he neither reads nor controls a mind and moves nothing by thought."
+  ],
+  "ice": [
+   "no",
+   "Wukong fights with the Ruyi Jingu Bang, shapeshifting, hair clones and spells; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Wukong fights with the Ruyi Jingu Bang, shapeshifting, hair clones and spells; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Wukong fights with the Ruyi Jingu Bang, shapeshifting, hair clones and spells; Wukong brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "teleport": [
+   "no",
+   "Wukong fights with the Ruyi Jingu Bang, shapeshifting, hair clones and spells; Wukong crosses distance by moving and never vanishes from one place to appear in another."
+  ],
+  "giants": [
+   "no",
+   "Stands small beside the gods in his usual body; the mountain-high Heaven and Earth body is cataloged as its own form."
+  ],
+  "women": [
+   "no",
+   "The Handsome Monkey King is male, called he and king throughout the novel and the game."
+  ],
+  "red": [
+   "no",
+   "Golden fur, a gold chain-mail shirt and a purple-gold phoenix cap: gold leads his look from the novel to the game."
+  ],
+  "kids": [
+   "no",
+   "An immortal who ruled his monkeys for centuries before his 500 years under the mountain."
+  ],
+  "mortal": [
+   "no",
+   "Several times immortal through Laozi's pills and the heavenly peaches, with 72 transformations; nothing like an ordinary person."
+  ]
+ },
+ "games:Sun Wukong|Law of Heaven and Earth": {
+  "psychic": [
+   "no",
+   "His golden eyes see through disguises and his body-fixing spell freezes limbs; he neither reads nor controls a mind and moves nothing by thought."
+  ],
+  "ice": [
+   "no",
+   "Wukong fights with the Ruyi Jingu Bang, shapeshifting, hair clones and spells; nothing in his fighting freezes, chills or creates ice."
+  ],
+  "electric": [
+   "no",
+   "Wukong fights with the Ruyi Jingu Bang, shapeshifting, hair clones and spells; none of his attacks throws lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "Wukong fights with the Ruyi Jingu Bang, shapeshifting, hair clones and spells; Wukong brings no gadgets, machines or devices of his own into a fight."
+  ],
+  "stealth": [
+   "no",
+   "A giant as tall as the sky fighting in full view of Heaven's army; in this body he cannot hide from anyone."
+  ],
+  "teleport": [
+   "no",
+   "Wukong fights with the Ruyi Jingu Bang, shapeshifting, hair clones and spells; Wukong crosses distance by moving and never vanishes from one place to appear in another."
+  ],
+  "women": [
+   "no",
+   "The Handsome Monkey King is male, called he and king throughout the novel and the game."
+  ],
+  "red": [
+   "no",
+   "His face turns blue and his armor stays gold; the red hair is one detail of a mostly blue and gold giant."
+  ],
+  "kids": [
+   "no",
+   "An immortal who ruled his monkeys for centuries before his 500 years under the mountain."
+  ],
+  "mortal": [
+   "no",
+   "Several times immortal through Laozi's pills and the heavenly peaches, with 72 transformations; nothing like an ordinary person."
   ]
  },
  "games:Tails": {

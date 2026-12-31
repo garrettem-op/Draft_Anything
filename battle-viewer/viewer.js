@@ -459,13 +459,19 @@
     }
     for (const b of blocks.values()) { b.cx = b.ring ? b.ring.x : b.front - dir * b.cols * b.spx / 2; b.edge = b.ring ? b.ring.x + dir * 60 : b.front; }
     const unitsAt = t => at(alive, t)[1];
+    // The share still standing, sliding to each new count over half a second: the whole line leans on it, and must not hop when troops fall.
+    const ratio = t => {
+      if (!total) return 0;
+      let n = alive[0][1]; for (let i = 1; i < alive.length && alive[i][0] < t; i++) n += (alive[i][1] - alive[i - 1][1]) * clamp((t - alive[i][0]) / .5, 0, 1);
+      return n / total;
+    };
     // Style decides what the soldiers do. Offensive armies are not tied to a hero: waves of them cross the
     // centre line and fight the enemy's heroes and line. Flankers swing round the ENEMY front and hit from
     // behind. Defensive armies hold their ground with shields up or weapons levelled.
     const foe = 1 - side, targets = ['d1', 'd2', 'd3', 'tk1', 'tk2'].map(sl => geo.slotPos(sl, foe));
     const sortie = ({ charge: { frac: .55, period: 7, mode: 'cross' }, swarm: { frac: .7, period: 6, mode: 'cross' }, guerrilla: { frac: .65, period: 8.5, mode: 'flank' }, armour: { frac: .3, period: 9, mode: 'cross' } })[style] || null;
     const stance = { phalanx: 'brace', bodyguard: 'brace', gunline: 'aim' }[style] || null;
-    return { side, dir, total, scale, dots, alive, unitsAt, sortie, stance, targets, foeLine: VW / 2 + dir * 46, midY: geo.slotPos('d2', side).y, ratio: t => total ? unitsAt(t) / total : 0, IND, blocks, style, look, walker: info.walker || null, support: info.support || null, kit: info.kit || null };
+    return { side, dir, total, scale, dots, alive, unitsAt, sortie, stance, targets, foeLine: VW / 2 + dir * 46, midY: geo.slotPos('d2', side).y, ratio, IND, blocks, style, look, walker: info.walker || null, support: info.support || null, kit: info.kit || null };
   }
 
   // ---------------------------------------------------------------- staging (pure functions of time)

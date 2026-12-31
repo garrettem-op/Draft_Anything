@@ -103,6 +103,19 @@
    "targets": [
     "actionmovies:Jungle Hunter Predator"
    ]
+  },
+  {
+   "name": "Sharingan",
+   "term": "Sharingan",
+   "chance": 0.3,
+   "kind": "finish",
+   "verb": "brought under control by",
+   "pools": [
+    "anime"
+   ],
+   "targets": [
+    "anime:Kurama"
+   ]
   }
  ]
 }

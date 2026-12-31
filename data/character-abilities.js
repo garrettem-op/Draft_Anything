@@ -17931,6 +17931,211 @@ const CHARACTER_ABILITY_RECORDS_VERIFY_OPEN_1 = {
     }
   ]
 };
+const CHARACTER_ABILITY_RECORDS_BEASTS = {
+  "games:Sun Wukong": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies on his own summoned cloud with the Cloud Somersault; he surfs the clouds in the Black Myth: Wukong prologue and his Broken Shell flies the final arena on it.",
+      "source": "https://www.pcgamer.com/au/games/action/black-myth-wukong-has-the-most-bombastic-action-game-opening-since-2010s-greats-god-of-war-3-and-asuras-wrath/",
+      "continuity": "Black Myth: Wukong (2024 game) and the novel it continues, Journey to the West",
+      "verification": "credible",
+      "audit": "2026-12-beasts",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    },
+    {
+      "tag": "magic",
+      "tags": [
+        "spellcaster"
+      ],
+      "kind": "spellcaster",
+      "feat": "A trained spellcaster: Immobilize, hair clones, Ring of Fire and the 72 Transformations, learned from the Patriarch Subodhi (Black Myth: Wukong; Journey to the West).",
+      "source": "https://en.wikipedia.org/wiki/Sun_Wukong",
+      "continuity": "Black Myth: Wukong (2024 game) and the novel it continues, Journey to the West",
+      "verification": "credible",
+      "audit": "2026-12-beasts",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    },
+    {
+      "tag": "aquatic",
+      "tags": [
+        "water-breathing"
+      ],
+      "kind": "water-breathing",
+      "feat": "His Water Avoidance Spell lets him travel under the sea to the Dragon King's palace, although he cannot fight at his best down there (Journey to the West).",
+      "source": "https://en.wikipedia.org/wiki/Sun_Wukong",
+      "continuity": "Black Myth: Wukong (2024 game) and the novel it continues, Journey to the West",
+      "verification": "credible",
+      "audit": "2026-12-beasts",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "Casts Ring of Fire in Black Myth: Wukong; his Broken Shell surrounds itself with flames to strengthen its blows in the last fight.",
+      "source": "https://gamerguides.com/black-myth-wukong/guide/walkthrough/chapter-6/the-great-sage-s-broken-shell-boss-guide",
+      "continuity": "Black Myth: Wukong (2024 game) and the novel it continues, Journey to the West",
+      "verification": "credible",
+      "audit": "2026-12-beasts",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "invisibility"
+      ],
+      "kind": "invisibility",
+      "feat": "Turns invisible with the Method of Bodily Concealment to slip into Heaven, and with Cloud Step in the game, where he leaves a decoy behind.",
+      "source": "https://en.wikipedia.org/wiki/Sun_Wukong",
+      "continuity": "Black Myth: Wukong (2024 game) and the novel it continues, Journey to the West",
+      "verification": "credible",
+      "audit": "2026-12-beasts",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "His Immortal Breath heals wounds in the novel, and Ring of Fire restores health inside its circle in Black Myth: Wukong.",
+      "source": "https://en.wikipedia.org/wiki/Sun_Wukong",
+      "continuity": "Black Myth: Wukong (2024 game) and the novel it continues, Journey to the West",
+      "verification": "credible",
+      "audit": "2026-12-beasts",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    }
+  ],
+  "actionmovies:Godzilla": [
+    {
+      "tag": "aquatic",
+      "tags": [
+        "water-breathing"
+      ],
+      "kind": "water-breathing",
+      "feat": "An amphibious Titan with gills who lives in the deep ocean and hunts the MUTOs across the Pacific (Godzilla, 2014).",
+      "source": "https://hero.fandom.com/wiki/Godzilla_(MonsterVerse)",
+      "continuity": "Godzilla (2014 film) and its MonsterVerse sequels King of the Monsters (2019), Godzilla vs. Kong (2021) and Godzilla x Kong: The New Empire (2024), with the Mon",
+      "verification": "credible",
+      "audit": "2026-12-beasts",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Absorbs radiation to heal his wounds, recovering from the Oxygen Destroyer in his radioactive undersea lair (King of the Monsters, 2019).",
+      "source": "https://wikizilla.org/wiki/Godzilla_(GVK)",
+      "continuity": "Godzilla (2014 film) and its MonsterVerse sequels King of the Monsters (2019), Godzilla vs. Kong (2021) and Godzilla x Kong: The New Empire (2024), with the Mon",
+      "verification": "credible",
+      "audit": "2026-12-beasts",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "Stands 108.2 m (355 ft) tall and weighs 90,000 tons in Godzilla (2014), and 119.8 m by 2019.",
+      "source": "https://wikizilla.org/wiki/Godzilla_(GVK)",
+      "continuity": "Godzilla (2014 film) and its MonsterVerse sequels King of the Monsters (2019), Godzilla vs. Kong (2021) and Godzilla x Kong: The New Empire (2024), with the Mon",
+      "verification": "credible",
+      "audit": "2026-12-beasts",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    }
+  ],
+  "actionmovies:Maturin": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "Speaks into minds: he guides Kino through a dream vision in It: Welcome to Derry and Bill through the Ritual of Chüd in the novel.",
+      "source": "https://www.tvline.com/2305038/it-welcome-to-derry-halloween-special-episode-recap-ending-explained/",
+      "continuity": "It: Welcome to Derry (2025 film-universe series",
+      "verification": "credible",
+      "audit": "2026-12-beasts",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "A turtle of cosmic size with a colossal shell, shown towering over Kino in A Story of Derry (2026).",
+      "source": "https://www.syfy.com/syfy-wire/it-welcome-to-derry-bonus-episode-shows-pennywise-mortal-enemy-maturin",
+      "continuity": "It: Welcome to Derry (2025 film-universe series",
+      "verification": "credible",
+      "audit": "2026-12-beasts",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    }
+  ],
+  "anime:Kurama": [
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "Senses hatred and ill will in others and speaks mind to mind with Naruto, Himawari and the other Tailed Beasts in a shared inner world (Naruto Wiki: Kurama).",
+      "source": "https://naruto.fandom.com/wiki/Kurama",
+      "continuity": "Masashi Kishimoto's Naruto and Boruto manga and anime",
+      "verification": "credible",
+      "audit": "2026-12-beasts",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "Breathes fire with Fire Release and stirs up twisters with Wind Release in the anime (Naruto Wiki: Kurama).",
+      "source": "https://naruto.fandom.com/wiki/Kurama",
+      "continuity": "Masashi Kishimoto's Naruto and Boruto manga and anime",
+      "verification": "credible",
+      "audit": "2026-12-beasts",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Mends injuries in itself and others within seconds, and healed Naruto's fatal wound at the Valley of the End (Naruto Wiki: Kurama).",
+      "source": "https://naruto.fandom.com/wiki/Kurama",
+      "continuity": "Masashi Kishimoto's Naruto and Boruto manga and anime",
+      "verification": "credible",
+      "audit": "2026-12-beasts",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "About the size of the Hokage Rock: the giant toad Gamabunta only matches its torso (Naruto Wiki: Kurama).",
+      "source": "https://naruto.fandom.com/wiki/Kurama",
+      "continuity": "Masashi Kishimoto's Naruto and Boruto manga and anime",
+      "verification": "credible",
+      "audit": "2026-12-beasts",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    }
+  ]
+};
 const CHARACTER_ABILITY_RECORDS_ROHIRRIM = {
   "lotr:Helm Hammerhand": [
     {
@@ -17963,7 +18168,7 @@ const CHARACTER_ABILITY_RECORDS_ROHIRRIM = {
 };
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS, CHARACTER_ABILITY_RECORDS_EDITING_HUB, CHARACTER_ABILITY_RECORDS_VERIFY_DC_1, CHARACTER_ABILITY_RECORDS_VERIFY_DC_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_1, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_4, CHARACTER_ABILITY_RECORDS_VERIFY_FLASH_THOR, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_1, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_2, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_1, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_2, CHARACTER_ABILITY_RECORDS_VERIFY_HARRYPOTTER_1, CHARACTER_ABILITY_RECORDS_VERIFY_LOTR_1, CHARACTER_ABILITY_RECORDS_VERIFY_POKEMON_1, CHARACTER_ABILITY_RECORDS_VERIFY_MUPPETS_1, CHARACTER_ABILITY_RECORDS_VERIFY_OPEN_1, CHARACTER_ABILITY_RECORDS_ROHIRRIM]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS, CHARACTER_ABILITY_RECORDS_EDITING_HUB, CHARACTER_ABILITY_RECORDS_VERIFY_DC_1, CHARACTER_ABILITY_RECORDS_VERIFY_DC_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_1, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_4, CHARACTER_ABILITY_RECORDS_VERIFY_FLASH_THOR, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_1, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_2, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_1, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_2, CHARACTER_ABILITY_RECORDS_VERIFY_HARRYPOTTER_1, CHARACTER_ABILITY_RECORDS_VERIFY_LOTR_1, CHARACTER_ABILITY_RECORDS_VERIFY_POKEMON_1, CHARACTER_ABILITY_RECORDS_VERIFY_MUPPETS_1, CHARACTER_ABILITY_RECORDS_VERIFY_OPEN_1, CHARACTER_ABILITY_RECORDS_BEASTS, CHARACTER_ABILITY_RECORDS_ROHIRRIM]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -18805,6 +19010,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Motaro": ["teleport", "self-teleport", "giants", "giant-sized"],
     "Wario": ["flight", "powered-flight", "fire", "fire-weapon"],
     "Spawn": ["flight", "powered-flight", "magic", "innate-magic", "psychic", "mind-control", "fire", "fire-control", "stealth", "invisibility", "teleport", "self-teleport", "healing", "self-regeneration"],
+    "Sun Wukong": ["flight", "natural-flight", "magic", "spellcaster", "aquatic", "water-breathing", "fire", "fire-control", "stealth", "invisibility", "healing", "self-regeneration"],
   }),
   pokemon: Object.freeze({
     "Bulbasaur": ["healing", "self-regeneration"],
@@ -19438,6 +19644,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Android 18": ["flight", "natural-flight", "tech", "cyborg"],
     "Krillin": ["flight", "natural-flight"],
     "Master Roshi": [],
+    "Kurama": ["psychic", "telepathy", "fire", "fire-control", "healing", "self-regeneration", "giants", "giant-sized"],
   }),
   invincible: Object.freeze({
     "Invincible": ["flight", "natural-flight"],
@@ -19581,6 +19788,8 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Neytiri": ["flight", "mount", "stealth", "infiltration", "giants", "giant-sized"],
     "Snake Eyes": ["stealth", "infiltration"],
     "Storm Shadow": ["stealth", "infiltration"],
+    "Godzilla": ["aquatic", "water-breathing", "healing", "self-regeneration", "giants", "giant-sized"],
+    "Maturin": ["psychic", "telepathy", "giants", "giant-sized"],
   }),
 });
 /* END GENERATED ABILITY INDEX */
@@ -19621,6 +19830,7 @@ const CHARACTER_ABILITY_SOURCE_TIERS = Object.freeze({
   'wiki.leagueoflegends.com':'community', 'en.uesp.net':'community', 'warcraft.wiki.gg':'community',
   'wikibound.info':'community', 'looneytuneswiki.com':'community', 'doomwiki.org':'community', 'raymanpc.com':'community',
   'starwars.archivum.wiki':'community', 'thewitcher3.wiki.fextralife.com':'community', 'masseffect2.wiki.fextralife.com':'community', 'masseffect3.wiki.fextralife.com':'community', 'zeldadungeon.net':'community', 'assassinscreedwiki.accesstheanimus.com':'community', 'giantbomb.com':'editorial', 'game8.co':'community',
+  'journeytothewestresearch.com':'community', 'wikizilla.org':'community', 'maxroll.gg':'community', 'litcharts.com':'editorial', 'pcgamer.com':'editorial', 'tvline.com':'editorial', 'slashfilm.com':'editorial', 'fandomwire.com':'editorial',
   'gamerguides.com':'community', 'comicbasics.com':'community', 'fortressofsolitude.co.za':'community',
   'ranker.com':'community', 'autoassembly.org.uk':'community', 'dcuguide.com':'community', 'minecraft.wiki':'community',
   'mightyavengers.net':'community', 'marvelcodex.com':'community', 'uncannyxmen.net':'community', 'comicbookrealm.com':'community',

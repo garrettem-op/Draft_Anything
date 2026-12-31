@@ -7,7 +7,8 @@ app.run(`
   // One blow by side 0's first hero on side 1's first hero, with the defending company cut to \`standing\` first.
   // Returns the health the soldiers take on top of a 1-point power blow. Same dice every time.
   function pressCase(o={}){
-    const pool=getCands('mashup'),teams=randomRosters('brawl',pool,2,rngFrom(4)).map(r=>teamScore('brawl',r));
+    // The characters a case puts in by hand stay out of the draw, so nobody is on the field twice.
+    const cast=['Alfred Pennyworth','Manwë','Han Solo'],pool=getCands('mashup').filter(c=>!cast.includes(c.name||c.n)),teams=randomRosters('brawl',pool,2,rngFrom(4)).map(r=>teamScore('brawl',r));
     const force=id=>structuredClone(armyCatalog.find(f=>f.id===id));
     teams.forEach(t=>{t.rows.find(r=>r.pos.coach).fit=70;t.fightChem={edges:{},bonds:[]};});
     const target=teams[1].rows.find(r=>r.cand&&!r.pos.coach&&!r.pos.bench);
