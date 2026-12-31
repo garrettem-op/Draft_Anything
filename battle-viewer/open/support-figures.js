@@ -3,6 +3,7 @@
 // Walkers and beasts plant each foot on the ground and bend their knees to reach it, so nothing slides.
 import * as T from 'three';
 import {pieceOf} from './support.js';
+import {HOLES} from './units.js';
 const TAU=6.28318,cl=(v,a,b)=>v<a?a:v>b?b:v,ez=q=>q*q*(3-2*q),lerp=(a,b,k)=>a+(b-a)*k,col=c=>new T.Color(c);
 // ---- shapes: each returns a geometry with its colour (and how much it glows) painted in
 const V=new T.Vector3();
@@ -78,7 +79,6 @@ function flyPose(f,u,s){f.J.body.rotation.set(-cl(u.climb*1.1,-.75,.55),0,-u.rol
 
 export function createSupportFigures(scene,height,low){
  // Each figure has its own copy of the two materials, so that it alone can thin out when it stands between the camera and a hero.
- const HOLES='if(uSee<.99){vec2 q=mod(floor(gl_FragCoord.xy),4.);float d=mod(q.x*2.+q.y*3.+mod(q.x+q.y,2.)*8.+floor(q.y*.5)*5.,16.)/16.;if(d>=uSee)discard;}';
  function skins(){const see={value:1};
  const mat=new T.MeshStandardMaterial({vertexColors:true,roughness:.72,metalness:.05});
  mat.onBeforeCompile=s=>{s.uniforms.uSee=see;s.vertexShader=s.vertexShader.replace('#include <common>','#include <common>\nattribute float aE;varying float vE;').replace('#include <begin_vertex>','#include <begin_vertex>\nvE=aE;');
