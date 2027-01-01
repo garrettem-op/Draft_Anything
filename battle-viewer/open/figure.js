@@ -71,6 +71,10 @@ export function figure(s,o={}){LO=!!o.lo;const P=Z(),H=(...a)=>add(P,'head',...a
  const cap=(c,g=1,y=.13,z=-.06)=>Q(BLOB(.74),[0,.476+y,z],null,[.672*g,.5*g,.565*g],c);
  Q(BLOB(.74),[0,.476,0],null,[.648,.588,.54],shut?helm:s.face==='skull'?'#f2f2ee':skin);
  for(const[dx,dy,r]of HEADS[s.heads]||[]){const R=r*U,X=dx*U,Y=.476-dy*U;Q(SPH(14,10),[X,Y,-.04],null,[R,R,R*.9],skin);for(const d of[-1,1])Q(SPH(6,5),[X+d*R*.36,Y,R*.8-.04],null,[R*.16,R*.16,R*.1],ink)}
+ // A head of fire: tongues of flame all round and over the top.
+ if(s.face==='flame')for(const[k,c,z]of[[0,dark(skin,.8),-.2],[1,skin,0],[2,hair,.16]])for(let j=0,n=9-k*2;j<n;j++){const a=(j/(n-1)-.5)*(k===2?1.9:3.1),L=(1.05-Math.abs(a)*.2+(j%2?.28:0))*(1-k*.14);Q(CONE(.24,L,6),[Math.sin(a)*.56,.52+Math.cos(a)*(.62+L*.12),z],[k?-.12:-.3,0,-a*.72],null,c,0)}
+ if(s.face==='mandibles')for(const x of[-1,1])H(CONE(.1,.5,6),[x*.3,.08,.5],[2.6,0,x*.9],null,dark(skin,1.1));
+ if(s.rod){Ch(CYL(.07,.07,.72,10),[0,.02,.36],[0,0,PI/2],null,s.rod,1);for(const x of[-1,1])Ch(CYL(.11,.11,.12,10),[x*.36,.02,.36],[0,0,PI/2],null,dark(s.rod,.78),1)}
  if(showHair){
   if(/^(short|side|bun|long|ponytail|buns|pigtails|flat|braid)$/.test(hs))cap(hair);
   if(hs==='long'||hs==='braid'){for(const x of[-1,1])Q(CAP(.5,1),[x*.61,.2,-.08],[0,0,x*.06],[.2,.5,.42],hair);Q(BLOB(.7),[0,.16,-.36],null,[.6,.62,.24],hair)}
@@ -199,7 +203,7 @@ export function figure(s,o={}){LO=!!o.lo;const P=Z(),H=(...a)=>add(P,'head',...a
  // what grows from the body: wings, tail, shell, tentacles, a second pair of arms, a badge on the chest
  function extras(){
   // A dragon's wings: skin between three long finger bones.
-  if(drake&&s.back==='wings'){const w=s.wing||dark(skin,.78),z=s.soft?.75:1.15;for(const x of[-1,1]){Ch(FLAT('dwing',[[0,.1],[.35,.72],[.72,1.1],[1.25,.95],[1.6,.42],[1.32,.42],[1.42,-.05],[1.06,.1],[.98,-.34],[.62,-.12],[.4,-.5],[0,-.22]],.05),[x*.1,.16,-.34],[0,x*.24,0],[x*z,z,1],w);for(const[bx,by]of[[1.42,-.05],[.98,-.34],[.4,-.5]]){const dx=bx-.72,dy=by-1.1,L=Math.hypot(dx,dy);Ch(CYL(.018,.035,L,5),[x*(.1+z*(.72+dx/2)),.16+z*(1.1+dy/2),-.34-.24*z*(.72+dx/2)+.03],[0,0,x*(Math.atan2(dx,-dy))],[1,z,1],dark(w,.65))}Ch(CONE(.05,.24,5),[x*(.1+.72*z),.2+1.18*z,-.34-.17*z],null,null,'#e8e0c8')}}
+  if(drake&&s.back==='wings'||s.back==='batwings'){const w=s.wing||dark(skin,.78),z=s.soft?.75:1.15;for(const x of[-1,1]){Ch(FLAT('dwing',[[0,.1],[.35,.72],[.72,1.1],[1.25,.95],[1.6,.42],[1.32,.42],[1.42,-.05],[1.06,.1],[.98,-.34],[.62,-.12],[.4,-.5],[0,-.22]],.05),[x*.1,.16,-.34],[0,x*.24,0],[x*z,z,1],w);for(const[bx,by]of[[1.42,-.05],[.98,-.34],[.4,-.5]]){const dx=bx-.72,dy=by-1.1,L=Math.hypot(dx,dy);Ch(CYL(.018,.035,L,5),[x*(.1+z*(.72+dx/2)),.16+z*(1.1+dy/2),-.34-.24*z*(.72+dx/2)+.03],[0,0,x*(Math.atan2(dx,-dy))],[1,z,1],dark(w,.65))}Ch(CONE(.05,.24,5),[x*(.1+.72*z),.2+1.18*z,-.34-.17*z],null,null,'#e8e0c8')}}
   else if(s.back==='wings'||s.wings){const w=s.wing||(skin===TOY?'#ece6d6':dark(skin,.86));for(const x of[-1,1]){Ch(FLAT('wing',[[0,.1],[.3,.62],[.95,.86],[1.2,.6],[1.02,.4],[1.06,.12],[.78,.08],[.74,-.2],[.48,-.16],[.36,-.42],[0,-.2]],.05),[x*.1,.12,-.33],[0,x*.22,0],[x,1,1],w)}}
   // A serpent's body: a thick coil that lies on the ground round the figure, thinner towards the tail. A seahorse's curls in under it.
   if(coil){const n=LO?14:26,at=u=>{if(horse){if(u<.45){const q=u/.45;return[0,-.04-.3*Math.sin(q*PI/2),-.02+.3*q*q]}const q=(u-.45)/.55,a=q*5.2,r=.19*(1-q*.6);return[0,-.15-Math.cos(a)*r,.3+Math.sin(a)*r]}const a=-.5+u*5.4,r=.34+.62*u;return[Math.sin(a)*r*.95,-.22-.02*u+(u>.86?(u-.86)*3.2:0),-.12-Math.cos(a)*r*.8+.1]},wd=u=>horse?.25*(1-u)**1.5+.05:.25*(1-u*u*.8);
@@ -229,7 +233,7 @@ export function figure(s,o={}){LO=!!o.lo;const P=Z(),H=(...a)=>add(P,'head',...a
 const HEADS={2:[[43,2,21]],3:[[-36,9,18],[36,9,18]],6:[[-37,12,15],[37,12,15],[-24,-30,14],[24,-30,14],[0,-40,13]]};
 export const U=.024,torsoWidth=s=>Math.min(.44,15*U*Math.max(.8,Math.min(1.5,s.bulk||1)));
 // The front of the figure as the game draws it in 2D: head on the right half, body on the left. draw = avatars.js draw().
-export function front(s,draw){const c=document.createElement('canvas');c.width=512;c.height=256;const g=c.getContext('2d'),q={skin:TOY,face:'plain',ears:'none',bulk:1,...s,height:1.12,back:null,prop:null,tail:0,shell:0,tentacles:0,heads:0,arms4:0,comb:0,spikes:0,horn:0,ghostly:0,shoulders:null,ruff:null,gown:0,bell:0,top:null,crest:null,claws:0};
+export function front(s,draw){const c=document.createElement('canvas');c.width=512;c.height=256;const g=c.getContext('2d'),q={skin:TOY,face:'plain',ears:'none',bulk:1,...s,height:1.12,back:null,prop:null,tail:0,shell:0,tentacles:0,heads:0,flat:1,arms4:0,comb:0,spikes:0,horn:0,ghostly:0,shoulders:null,ruff:null,gown:0,bell:0,top:null,crest:null,claws:0};
  const half=(x,o,f)=>{g.save();g.beginPath();g.rect(x,0,256,256);g.clip();f();draw(g,o,0,0,100,{bust:x>0});g.restore()};
  // 64 x 64 units each: the body from y -4 to 60, the head from -54 to 10 (a bust is drawn 21 lower)
  half(0,{...q,aura:null,face:'plain',headgear:null,hairStyle:'none',ears:'none',robe:s.gown?null:s.robe||null,...(s.gown?{legs:s.robe,boots:s.robe}:{})},()=>{g.translate(128,16+22.5*4);g.scale(4.6*torsoWidth(s)/(15*U*q.bulk),4.7);g.translate(0,-24)});

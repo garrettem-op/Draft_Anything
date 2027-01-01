@@ -1866,6 +1866,8 @@
  "theboys:Stan Edgar": ["no", "Stan Edgar does not fight with handheld firearms; he relies on power, secrets and perfect calm."],
  "theboys:Grace Mallory": ["yes", "Shoots attackers in the firefight at the Nicaraguan camp in 1984 (shown in S3E3).", "https://the-boys.fandom.com/wiki/Grace_Mallory"],
  "mcu:Dweller-in-Darkness": ["no", "He kills by grabbing people and swallowing their souls, and no firearm ever comes near his claws."],
- "mcu:Great Protector": ["no", "She attacks with streams and ropes of water that she commands by will, and no gun is ever part of it."]
+ "mcu:Great Protector": ["no", "She attacks with streams and ropes of water that she commands by will, and no gun is ever part of it."],
+ "mcu:Dormammu": ["no", "He once sent enchanted bullets through human helpers, but fires no gun himself."],
+ "mcu:Annihilus": ["no", "He fires from the Rod at his throat; the guns and cannons belong to his ships and troops."]
 };
 })(typeof window!=='undefined'?window:globalThis);

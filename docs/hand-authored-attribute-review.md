@@ -306,3 +306,41 @@ Order: spd agi str siz lep end tch acc ref iq clu ldr = `86,88,93,99,90,93,80,86
 | Game IQ | 86 | An ancient guardian who chooses whom to trust with her power. | https://marvelcinematicuniverse.fandom.com/wiki/Great_Protector |
 | Clutch | 90 | Returns to the fight after being nearly drained and helps to finish it. | https://marvelcinematicuniverse.fandom.com/wiki/Great_Protector |
 | Leadership | 84 | Ta Lo has followed and honored her for thousands of years. | https://marvelcinematicuniverse.fandom.com/wiki/Great_Protector |
+
+## New character: Dormammu (MCU pool, added 2027-01-01)
+
+Order: spd agi str siz lep end tch acc ref iq clu ldr = `90,78,96,99,94,99,92,90,86,92,78,92`. Research record: `research/option-c/batches/claude-mcu-20270101-dormammu-annihilus.json`.
+
+| Attribute | Rating | Why | Source |
+| --- | --- | --- | --- |
+| Speed | 90 | Flies at supersonic speed and jumps between dimensions (Marvel Database). | https://marvel.fandom.com/wiki/Dormammu_(Earth-616) |
+| Agility | 78 | Strange outfought him hand to hand, so he is no acrobat (Den of Geek). | https://www.denofgeek.com/comics/doctor-strange-who-is-dormammu/ |
+| Strength | 96 | Lifts well over 100 tons when he adds magic to his strength (Marvel Database). | https://marvel.fandom.com/wiki/Dormammu_(Earth-616) |
+| Size | 99 | Fills the sky of the Dark Dimension in the film and grows at will in the comics. | https://marvel.fandom.com/wiki/Dormammu_(Earth-616) |
+| Leap | 94 | Flies, and crosses dimensions without needing a doorway. | https://marvelcinematicuniverse.fandom.com/wiki/Dormammu |
+| Endurance | 99 | Immortal and nearly invulnerable; his body re-forms after it is destroyed. | https://marvelcinematicuniverse.fandom.com/wiki/Dormammu |
+| Touch | 92 | Commands the magic of a whole dimension and hands shares of it to others. | https://marvelcinematicuniverse.fandom.com/wiki/Dormammu |
+| Accuracy | 90 | Killed Doctor Strange time after time in the loop, with a different attack each time. | https://marvelcinematicuniverse.fandom.com/wiki/Dormammu |
+| Reflexes | 86 | Caught Strange in every loop, but was surprised by the loop itself. | https://marvelcinematicuniverse.fandom.com/wiki/Dormammu |
+| Game IQ | 92 | Ruled and schemed for ages, and played Odin to a draw at cosmic chess (Den of Geek). | https://www.denofgeek.com/comics/doctor-strange-who-is-dormammu/ |
+| Clutch | 78 | Gives in to the time loop, and his pride has cost him fights he was winning. | https://marvelcinematicuniverse.fandom.com/wiki/Dormammu |
+| Leadership | 92 | Absolute ruler of the Dark Dimension, its Mindless Ones and his zealots. | https://marvelcinematicuniverse.fandom.com/wiki/Dormammu |
+
+## New character: Annihilus (MCU pool, added 2027-01-01)
+
+Order: spd agi str siz lep end tch acc ref iq clu ldr = `84,84,92,66,92,93,84,88,86,88,84,94`. Research record: `research/option-c/batches/claude-mcu-20270101-dormammu-annihilus.json`.
+
+| Attribute | Rating | Why | Source |
+| --- | --- | --- | --- |
+| Speed | 84 | Flies at about 150 mph on his own wings (Marvel Directory). | https://marveldirectory.com/individuals/a/annihilus.htm |
+| Agility | 84 | Superhuman agility and reflexes (Wikipedia). | https://en.wikipedia.org/wiki/Annihilus |
+| Strength | 92 | Presses about 50 tons at his best (Marvel Directory), more with the Rod. | https://marveldirectory.com/individuals/a/annihilus.htm |
+| Size | 66 | 5 ft 11 in and 200 lb (Marvel Directory; WRITEUPS). | https://marveldirectory.com/individuals/a/annihilus.htm |
+| Leap | 92 | Wings that carry him through air and space. | https://en.wikipedia.org/wiki/Annihilus |
+| Endurance | 93 | An armored exoskeleton that withstands vacuum and heavy blows, and a life that restarts after death. | https://en.wikipedia.org/wiki/Annihilus |
+| Touch | 84 | Shapes energy and matter with the Cosmic Control Rod. | https://en.wikipedia.org/wiki/Annihilus |
+| Accuracy | 88 | Long-range bolts from the Rod that disintegrate what they hit. | https://en.wikipedia.org/wiki/Annihilus |
+| Reflexes | 86 | Superhuman reflexes, yet Nova reached him at the end of Annihilation. | https://en.wikipedia.org/wiki/Annihilus |
+| Game IQ | 88 | Mastered the technology of the Tyannans and built an empire with it. | https://en.wikipedia.org/wiki/Annihilus |
+| Clutch | 84 | Held Galactus and the Silver Surfer captive, but lost everything to Nova at the last moment. | https://en.wikipedia.org/wiki/Annihilus |
+| Leadership | 94 | Leads the Annihilation Wave, a hive-minded fleet that overran whole star systems. | https://en.wikipedia.org/wiki/Annihilus |

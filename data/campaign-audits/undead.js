@@ -1866,6 +1866,8 @@
  "theboys:Stan Edgar": ["no", "Stan Edgar is a living human without powers, never a revived corpse, ghost or spirit."],
  "theboys:Grace Mallory": ["no", "Grace Mallory is a living human without powers, never a revived corpse, ghost or spirit."],
  "mcu:Dweller-in-Darkness": ["no", "He devours the souls of others but is a living creature with flesh and blood of his own, neither a ghost nor a risen corpse."],
- "mcu:Great Protector": ["no", "She is alive for the whole film, even after the Dweller has drained most of her soul."]
+ "mcu:Great Protector": ["no", "She is alive for the whole film, even after the Dweller has drained most of her soul."],
+ "mcu:Dormammu": ["no", "He is an immortal spirit of living flame who was never a dead mortal; being destroyed only sends him away for a while."],
+ "mcu:Annihilus": ["no", "Every rebirth gives him a new living body grown from the old one, so he is alive each time."]
 };
 })(typeof window!=='undefined'?window:globalThis);

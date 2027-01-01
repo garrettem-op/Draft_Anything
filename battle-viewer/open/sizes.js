@@ -6,12 +6,12 @@ mcu
 .95 rocket miek .7 sprite 1.35 franklin-richards 1.4 mole-man .8 cosmo-the-spacedog .9 h-e-r-b-i-e
  1.6 wolverine kitty-pryde mj katy ned-leeds yelena-belova darcy-lewis monica-rambeau ironheart ms-marvel shuri america-chavez cassandra-nova aunt-may wong
  1.65 the-wasp janet-van-dyne kate-bishop scarlet-witch nakia jimmy-woo echo makkari sersi agatha-harkness invisible-woman jean-grey miles-morales peggy-carter sharon-carter pepper-potts maria-hill valentina-allegra-de-fontaine mantis ghost 1.7 the-ancient-one jessica-jones ajak
- 1.73 bruce-banner elektra okoye rogue professor-x 1.75 hawkeye ant-man human-torch storm mystique gamora daredevil iron-fist xu-wenwu nightcrawler 1.8 captain-marvel star-lord vision electro valkyrie thena hank-pym
+ 1.73 bruce-banner elektra okoye rogue professor-x 1.75 hawkeye ant-man human-torch storm mystique gamora daredevil iron-fist xu-wenwu nightcrawler 1.8 annihilus captain-marvel star-lord vision electro valkyrie thena hank-pym
  1.83 ayo beast sandman whiplash the-punisher erik-selvig mordo carnage captain-carter sif 1.88 captain-america black-panther falcon winter-soldier doctor-strange deadpool john-walker taskmaster red-skull magneto wonder-man namor adam-warlock sentry blade moon-knight
  1.93 iron-man war-machine loki silver-surfer mister-sinister gilgamesh drax yondu corvus-glaive 1.98 thor luke-cage doctor-doom sabretooth hercules red-guardian m-baku attuma kang-the-conqueror zeus vulcan 2 odin hela heimdall ultron she-hulk gladiator-marvel obadiah-stane taserface venom kingpin mephisto knull proxima-midnight
  2.1 the-thing smart-hulk korg gorr-the-god-butcher ghost-rider-johnny-blaze apocalypse 2.26 colossus ronan-the-accuser 2.35 abomination red-hulk 2.45 thanos juggernaut 2.7 cull-obsidian
  6.5 bill-foster 1.85 ego 12 the-watcher 35 surtur
- 40 great-protector 80 dweller-in-darkness
+ 30 dormammu 40 great-protector 80 dweller-in-darkness
  200
  1.7 black-widow 1.78 spider-man 2.39 groot 2.44 hulk 610 eson-the-searcher nezarr-the-calculator ziran-the-tester jemiah-the-analyzer gammenon-the-gatherer hargen-the-measurer oneg-the-prober tefral-the-surveyor 1609 galactus 6096 exitar-the-exterminator 482803 tiamut-the-dreaming-celestial 25750000 arishem-the-judge
 toons

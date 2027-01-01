@@ -1866,6 +1866,8 @@
  "theboys:Stan Edgar": ["no", "Stan Edgar keeps one body and one face; his form never changes into other people, creatures or objects."],
  "theboys:Grace Mallory": ["no", "Grace Mallory keeps one body and one face; her form never changes into other people, creatures or objects."],
  "mcu:Dweller-in-Darkness": ["no", "He copies voices, not bodies: Wenwu only hears Ying Li, while the Dweller keeps his own winged shape and merely grows with each soul."],
- "mcu:Great Protector": ["no", "She is a dragon in every scene and never takes the shape of a human or of anything else."]
+ "mcu:Great Protector": ["no", "She is a dragon in every scene and never takes the shape of a human or of anything else."],
+ "mcu:Dormammu": ["yes", "Marvel Comics: he changes his appearance at will and once passed as another Faltine, Flyx.", "https://marvel.fandom.com/wiki/Dormammu_(Earth-616)"],
+ "mcu:Annihilus": ["no", "His giant body came from a mutation stolen from the Hulk, and he cannot take the shape of others."]
 };
 })(typeof window!=='undefined'?window:globalThis);

@@ -215,6 +215,9 @@
 // The Dweller-in-Darkness and the Great Protector (2027-01-01): sourced from research/option-c/batches/claude-mcu-20270101-shang-chi.json.
  ["mcu:Dweller-in-Darkness", "Soul consumption", "psychic", 3, 0.34, ["psychic", "melee"], 3, "https://marvelcinematicuniverse.fandom.com/wiki/Dweller-in-Darkness", "His throat is open while he feeds: an arrow there made him let go, and the Ten Rings destroyed him through it."],
  ["mcu:Great Protector", "Water constructs", "elemental", 3, 0.3, ["elemental", "melee"], 3, "https://marvelcinematicuniverse.fandom.com/wiki/Great_Protector", "Needs water at hand, and the Dweller-in-Darkness drained her once he had hold of her."],
+// Dormammu and Annihilus (2027-01-01): sourced from research/option-c/batches/claude-mcu-20270101-dormammu-annihilus.json.
+ ["mcu:Dormammu", "Dark Dimension magic", "magic", 5, 0.36, ["magic", "cosmic"], 4, "https://marvelcinematicuniverse.fandom.com/wiki/Dormammu", "Weaker outside the Dark Dimension; a time loop he could not break made him give in, and his pride lets weaker enemies trick him."],
+ ["mcu:Annihilus", "Cosmic Control Rod", "cosmic", 3, 0.34, ["cosmic", "melee"], 3, "https://en.wikipedia.org/wiki/Annihilus", "Without the Rod he ages and weakens, and he has to stand still while his force field is up."],
 // Toons top-45 batch (2026-12-14): sourced from research/option-c/batches/claude-toons-20261214-top45-*.json.
  ["toons:Twilight Sparkle", "Magic beam and teleport", "magic", 3, 0.26, ["magic"], 3, "https://en.wikipedia.org/wiki/Twilight_Sparkle", "Her strongest spells need preparation or her friends."],
  ["toons:Rainbow Dash", "Sonic Rainboom dive", "melee", 2, 0.22, ["melee"], 3, "https://en.wikipedia.org/wiki/Rainbow_Dash", "Overconfident; grounded without her wings."],

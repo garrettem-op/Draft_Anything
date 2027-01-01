@@ -2762,6 +2762,19 @@
       members: [
         {
           pool: "mcu",
+          name: "Dormammu",
+          evidence: "credible",
+          sources: [
+            {
+              record: "research/option-c/batches/claude-mcu-20270101-dormammu-annihilus.json",
+              id: "mcu:Dormammu",
+              url: "https://en.wikipedia.org/wiki/Dormammu"
+            }
+          ],
+          basis: "Commands the magic of the Dark Dimension."
+        },
+        {
+          pool: "mcu",
           name: "Doctor Strange",
           evidence: "credible",
           sources: [

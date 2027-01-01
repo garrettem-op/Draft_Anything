@@ -1866,6 +1866,8 @@
  "theboys:Stan Edgar": ["no", "Stan Edgar wins with power, secrets and perfect calm rather than a named martial art or formal combat training."],
  "theboys:Grace Mallory": ["no", "Grace Mallory wins with field command and a steady pistol rather than a named martial art or formal combat training."],
  "mcu:Dweller-in-Darkness": ["no", "He relies on size, tentacles and hunger; the martial artists of Ta Lo are the people fighting against him."],
- "mcu:Great Protector": ["no", "Ta Lo's martial art flows from her power, but she herself fights as a beast, with body and water."]
+ "mcu:Great Protector": ["no", "Ta Lo's martial art flows from her power, but she herself fights as a beast, with body and water."],
+ "mcu:Dormammu": ["no", "Strange beat him when he agreed to a hand-to-hand duel; brute power and magic are how he fights, not a trained art."],
+ "mcu:Annihilus": ["no", "He overwhelms people with strength, claws and cosmic energy, and trained in no fighting art."]
 };
 })(typeof window!=='undefined'?window:globalThis);

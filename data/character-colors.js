@@ -1863,6 +1863,8 @@
     "theboys:Stan Edgar": ["black", "Dark, flawless business suit (The Boys and Gen V, Prime Video)"],
     "theboys:Grace Mallory": ["green", "Olive field jacket (judgement call) (The Boys and Gen V, Prime Video)"],
     "mcu:Dweller-in-Darkness": ["gray", "Dark gray rhino-like hide"],
-    "mcu:Great Protector": ["white", "Pearl white scales with red accents"]
+    "mcu:Great Protector": ["white", "Pearl white scales with red accents"],
+    "mcu:Dormammu": ["orange", "Head of red-orange mystic flame"],
+    "mcu:Annihilus": ["purple", "Purple armor over green insect skin"]
   };
 })(typeof window !== 'undefined' ? window : globalThis);

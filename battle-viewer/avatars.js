@@ -256,7 +256,7 @@
     const circ = (px, py, r) => { c.beginPath(); c.arc(px, py, r, 0, 7); };
     const poly = pts => { c.beginPath(); pts.forEach((p, i) => i ? c.lineTo(p[0], p[1]) : c.moveTo(p[0], p[1])); c.closePath(); };
     const bw = 15 * s.bulk, HY = -20, skin = s.skin, ghost = s.ghostly ? .78 : 1;
-    const lizard = s.face === 'lizard', dragon = s.face === 'dragon', seahorse = s.face === 'seahorse', serpent = seahorse || dragon && !!s.serpent, wings = dragon && s.back === 'wings'; // the great reptiles, drawn side on
+    const lizard = s.face === 'lizard', dragon = s.face === 'dragon', seahorse = s.face === 'seahorse', serpent = seahorse || dragon && !!s.serpent, wings = dragon && s.back === 'wings' || s.back === 'batwings'; // the great reptiles, drawn side on
     // A fighting pose (moves.js) replaces the still arms and legs with jointed ones. The lowest foot stays on
     // the ground, so bending the knees lowers the body and a long stance raises it.
     const P = !bust && o.pose, RAD = Math.PI / 180, joints = {};
@@ -592,11 +592,20 @@
       c.restore(); c.strokeStyle = INK; c.lineWidth = 2.4;
     };
 
+    // A short golden rod worn across the throat (the Cosmic Control Rod): rod=colour.
+    const throatRod = () => { if (!s.rod || bust) return; c.lineWidth = 2; rr(-15, 9, 30, 6, 2.5); fs(s.rod); for (const d of [-1, 1]) { rr(d * 15 - 3.5, 7, 7, 10, 2.5); fs(shade(s.rod, .78)); } c.lineWidth = 2.4; };
     // head
-    const mask = s.headgear === 'fullmask' || s.headgear === 'helmet';
+    const mask = s.headgear === 'fullmask' || s.headgear === 'helmet', hair0 = () => s.hair && s.hair[0] === '#' ? s.hair : '#ffc23c';
     if (lizard) lizardHead();
     else if (dragon) s.horns === 'prow' ? prowHead() : dragonHead();
     else if (seahorse) seahorseHead();
+    else if (s.face === 'flame') {
+      // A head that is nothing but fire, with burning eyes in it (Dormammu). flat: only the face, for the 3D figure.
+      const lick = (k, col, edge) => { const at = (x, y) => [x * k, HY + 6 + (y + 2) * k], T = [[-27, 15], [-35, 2], [-29, -4], [-38, -22], [-25, -19], [-28, -42], [-14, -30], [-9, -56], [2, -34], [14, -50], [17, -28], [31, -39], [27, -17], [39, -19], [30, -3], [36, 4], [27, 15]];
+        c.beginPath(); c.moveTo(...at(0, 25)); c.quadraticCurveTo(...at(-20, 25), ...at(...T[0])); for (let i = 1; i < T.length; i++) { const a = T[i - 1], b = T[i]; c.quadraticCurveTo(...at((a[0] + b[0]) / 2 + (i % 2 ? 3 : -2), (a[1] + b[1]) / 2 + 3), ...at(...b)); } c.quadraticCurveTo(...at(20, 25), ...at(0, 25)); c.closePath(); if (edge) fs(col); else { c.fillStyle = col; c.fill(); } };
+      if (s.flat) { rr(-27, HY - 25, 54, 49, 21); fs(skin); } else { lick(1, shade(skin, .78), 1); lick(.86, skin); }
+      lick(.62, hair0());
+    }
     else { rr(-27, HY - 25, 54, 49, 21); fs(mask ? s.helm : s.face === 'skull' ? '#f2f2ee' : skin); }
 
     // hair
@@ -673,6 +682,17 @@
       rr(-8, HY + 10, 16, 7.5, 1.5); c.lineWidth = 1.4; c.stroke(); for (const d of [-4, 0, 4]) { c.beginPath(); c.moveTo(d, HY + 10); c.lineTo(d, HY + 17.5); c.stroke(); } c.lineWidth = bust ? 2 : 2.4;
     }
     else if (lizard || dragon || seahorse) { /* its whole head is drawn above */ }
+    else if (f === 'flame') {
+      for (const d of [-1, 1]) { poly([[d * 4, ey + 3], [d * 21, ey - 9], [d * 20, ey + 4], [d * 9, ey + 7]]); c.fillStyle = '#4a0f14'; c.fill(); poly([[d * 7, ey + 2.5], [d * 18, ey - 5], [d * 17, ey + 2], [d * 10, ey + 4.5]]); c.fillStyle = s.eyes || '#fff3b0'; c.fill(); }
+      c.beginPath(); c.moveTo(-14, HY + 15); c.quadraticCurveTo(-5, HY + 12, 0, HY + 14); c.quadraticCurveTo(5, HY + 12, 14, HY + 15); c.quadraticCurveTo(7, HY + 23, 0, HY + 22); c.quadraticCurveTo(-7, HY + 23, -14, HY + 15); c.closePath(); c.fillStyle = '#4a0f14'; c.fill();
+    }
+    else if (f === 'mandibles') {
+      // An insect's face: big slanted eyes with a shine, a ridge down the middle, and a pair of jaws that close sideways (Annihilus).
+      for (const d of [-1, 1]) { c.beginPath(); c.ellipse(d * 12.5, ey - 1, 8.6, 11, d * .55, 0, 7); fs(s.eyes || '#ffe14a'); c.beginPath(); c.ellipse(d * 11, ey, 2.4, 6, d * .5, 0, 7); c.fillStyle = INK; c.fill(); }
+      c.lineWidth = 1.5; c.beginPath(); c.moveTo(-2, ey - 4); c.lineTo(-3, HY + 10); c.moveTo(2, ey - 4); c.lineTo(3, HY + 10); c.stroke(); c.lineWidth = bust ? 2 : 2.4;
+      rr(-9, HY + 12, 18, 9, 3); c.fillStyle = '#3a1420'; c.fill(); for (const d of [-5, 0, 5]) { poly([[d - 2.4, HY + 12], [d + 2.4, HY + 12], [d, HY + 17]]); c.fillStyle = '#f2f2ee'; c.fill(); }
+      for (const d of [-1, 1]) { c.beginPath(); c.moveTo(d * 21, HY + 7); c.quadraticCurveTo(d * 27, HY + 21, d * 4, HY + 26); c.quadraticCurveTo(d * 15, HY + 19, d * 11, HY + 11); c.closePath(); fs(shade(skin, 1.15)); }
+    }
     else if (f === 'robot') { rr(-19, HY - 5, 38, 13, 5); fs('#1c2430'); c.fillStyle = '#6fe8ff'; circ(-9, HY + 1.5, 3.6); c.fill(); circ(9, HY + 1.5, 3.6); c.fill(); c.beginPath(); c.moveTo(-8, HY + 15); c.lineTo(8, HY + 15); c.stroke(); }
     else if (f === 'skull') { eye(-10, ey, 7, '#15151c'); eye(10, ey, 7, '#15151c'); poly([[0, HY + 9], [-3, HY + 14], [3, HY + 14]]); c.fillStyle = INK; c.fill(); for (let i = -2; i <= 2; i++) { c.beginPath(); c.moveTo(i * 4, HY + 17); c.lineTo(i * 4, HY + 22); c.stroke(); } }
     else if (f === 'ghost') { eye(-10, ey, 6.5, '#15151c'); eye(10, ey, 6.5, '#15151c'); c.beginPath(); c.ellipse(0, HY + 15, 4, 5, 0, 0, 7); c.fillStyle = INK; c.fill(); }
@@ -719,6 +739,7 @@
       if (f === 'horn') { poly([[-5, HY + 12], [0, HY - 6], [5, HY + 12]]); fs('#e8e0c8'); }
       if (f === 'alien') { c.fillStyle = INK; for (const d of [-1, 1]) { c.beginPath(); c.ellipse(d * 11, ey, 7, 10, d * .4, 0, 7); c.fill(); } }
     }
+    throatRod();
     if (hg === 'dome') { circ(0, HY - 2, 35); c.fillStyle = (s.helm && s.helm[0] === '#' ? s.helm : '#bfe9ff') + '55'; c.fill(); c.stroke(); c.beginPath(); c.arc(0, HY - 2, 28, 3.6, 4.6); c.strokeStyle = 'rgba(255,255,255,.7)'; c.stroke(); c.strokeStyle = INK; }
     if (s.aura === 'psychic' && hg !== 'dome') { c.fillStyle = '#ff8fd8'; circ(0, HY - 13, 3); c.fill(); }
     if (P) c.restore();

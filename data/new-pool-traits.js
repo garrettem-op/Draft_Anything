@@ -70,7 +70,7 @@
    starwars:"Han Solo|Lando Calrissian|Wedge Antilles|Nien Nunb|Admiral Ackbar|Mon Mothma|Bail Organa|Padmé Amidala|Jyn Erso|Cassian Andor|Saw Gerrera|Baze Malbus|Hera Syndulla|Sabine Wren|Poe Dameron|Finn|Rose Tico|Admiral Holdo|Grand Moff Tarkin|Grand Admiral Thrawn|Director Krennic|Moff Gideon|Stormtrooper|Death Trooper|Captain Phasma|General Hux|Boba Fett|Jango Fett|The Mandalorian|Bo-Katan Kryze|Cad Bane|Fennec Shand|Aurra Sing|Greedo|Cara Dune|Cobb Vanth|Greef Karga|Kuiil|Migs Mayfeld|Captain Rex|Commander Cody|Qi'ra|Tobias Beckett|Enfys Nest|Dryden Vos|Omega|Wicket|Jar Jar Binks"
  },
  red:{
-   mcu:"Iron Man|Spider-Man|Scarlet Witch|Vision|Red Guardian|Red Skull|Daredevil|Deadpool|Human Torch|Star-Lord|Arishem the Judge|Ghost Rider (Johnny Blaze)|Vulcan|Surtur|Gladiator (Marvel)|Wonder Man|Carnage|Red Hulk|Mephisto|Miles Morales|Magneto|Captain Marvel|Hank Pym|Taserface|Okoye|Ayo|Ironheart|Shang-Chi|Elektra|Juggernaut|Adam Warlock|Nightcrawler|Yondu",
+   mcu:"Iron Man|Spider-Man|Scarlet Witch|Vision|Red Guardian|Red Skull|Daredevil|Deadpool|Human Torch|Star-Lord|Arishem the Judge|Ghost Rider (Johnny Blaze)|Vulcan|Surtur|Gladiator (Marvel)|Wonder Man|Carnage|Red Hulk|Mephisto|Miles Morales|Magneto|Captain Marvel|Hank Pym|Taserface|Okoye|Ayo|Ironheart|Shang-Chi|Elektra|Juggernaut|Adam Warlock|Nightcrawler|Yondu|Dormammu",
    toons:"Lightning McQueen|Mr. Incredible|Elastigirl|Blossom|Optimus Prime|Raphael|Mickey Mouse|Minnie Mouse|Yosemite Sam|Mr. Krabs|Mushu|Sebastian|Ariel|Lisa Simpson|Moana|Gaston|Lilo|Dash|Violet|Bart Simpson|Uncle Iroh",
    muppets:"Animal|Elmo|Red Fraggle",
    games:"Mario|Knuckles|Diddy Kong|Amy Rose|Blinky|Dante|M. Bison|Shao Kahn|Wreck-It Ralph|Ken Masters|Shang Tsung|Zangief|Spawn|Dr. Eggman|Liu Kang|Sora|Pyramid Head",
@@ -246,6 +246,7 @@
    "mortal:mcu:War Machine":{reason:"James Rhodes has no superpowers; he is a trained officer in a suit.",url:"https://tvtropes.org/pmwiki/pmwiki.php/Characters/MCUWarMachine"},
    "mortal:mcu:Whiplash":{reason:"Ivan Vanko is an ordinary human, a strong man and a brilliant physicist.",url:"https://en.wikipedia.org/wiki/Whiplash_(Marvel_Comics)"},
    "red:mcu:Yondu":{reason:"He wears a long burgundy red leather Ravager coat in the films.",url:"https://www.sideshow.com/collectibles/marvel-yondu-hot-toys-903168"},
+   "red:mcu:Dormammu":{reason:"His head and hands are living red-orange mystic flame over a dark red costume; the owner ruled that a burning head counts as red for Johnny Blaze.",url:"https://www.denofgeek.com/comics/doctor-strange-who-is-dormammu/"},
    "mortal:mcu:Mole Man":{reason:"He has no true superhuman abilities; monsters and machines do the heavy work.",url:"https://en.wikipedia.org/wiki/Mole_Man"},
    "mortal:mcu:Mysterio":{reason:"Quentin Beck has no superhuman abilities; everything he does is a trick or a machine.",url:"https://en.wikipedia.org/wiki/Mysterio"},
    "women:mcu:Mystique":{reason:"Mystique is a woman in the comics and in all of the X-Men films.",url:"https://en.wikipedia.org/wiki/Mystique_(character)"},

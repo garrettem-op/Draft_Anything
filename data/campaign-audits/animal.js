@@ -1866,6 +1866,8 @@
  "theboys:Stan Edgar": ["no", "Stan Edgar is a human without powers, not an animal, an animal hybrid or a creature that turns into one."],
  "theboys:Grace Mallory": ["no", "Grace Mallory is a human without powers, not an animal, an animal hybrid or a creature that turns into one."],
  "mcu:Dweller-in-Darkness": ["yes", "Shang-Chi and the Legend of the Ten Rings (2021): a monstrous winged beast with four arms and nine tentacles, whose hide the artists modeled on rhinos, elephants and crocodiles.", "https://www.cgw.com/Press-Center/In-Focus/2021/Shang-Chi-Dragon-Beast-and-Demons.aspx"],
- "mcu:Great Protector": ["yes", "Shang-Chi and the Legend of the Ten Rings (2021): a dragon with scales, claws and a mane, which the artists modeled on living reptiles.", "https://screenrant.com/shang-chi-movie-vfx-team-artists-interview/"]
+ "mcu:Great Protector": ["yes", "Shang-Chi and the Legend of the Ten Rings (2021): a dragon with scales, claws and a mane, which the artists modeled on living reptiles.", "https://screenrant.com/shang-chi-movie-vfx-team-artists-interview/"],
+ "mcu:Dormammu": ["no", "A being of energy who takes the shape of a man, with nothing of a beast about him."],
+ "mcu:Annihilus": ["yes", "Marvel Comics: a winged insect creature with an exoskeleton, grown from a spore on the planet Arthros.", "https://marveldirectory.com/individuals/a/annihilus.htm"]
 };
 })(typeof window!=='undefined'?window:globalThis);
