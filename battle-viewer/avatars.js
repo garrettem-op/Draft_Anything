@@ -501,6 +501,35 @@
       c.restore(); c.strokeStyle = INK; c.lineWidth = bust ? 2 : 2.4;
     };
 
+    // horns=prow: an eyeless, domed head with one great horn that curves up and back from the brow, thin horns swept back from the cheeks,
+    // hooked teeth round a blunt snout, and a jaw that hangs wide open with a curling tongue (the Dweller-in-Darkness).
+    const prowHead = () => {
+      const edge = bust ? 2 : 2.4, horn = s.hornCol || '#1c1a22', low = shade(skin, .82), hook = (x, y, a, l, w) => { c.save(); c.translate(x, y); c.rotate(a); c.beginPath(); c.moveTo(0, -w); c.quadraticCurveTo(l * .7, -w, l, w * .9); c.quadraticCurveTo(l * .45, w * .5, 0, w); c.closePath(); c.fillStyle = '#e9dfca'; c.fill(); c.lineWidth = 1.1; c.stroke(); c.restore(); };
+      const spike = (x0, y0, x1, y1, cx, cy, w, col) => { c.beginPath(); c.moveTo(x0, y0 - w); c.quadraticCurveTo(cx, cy - w * .6, x1, y1); c.quadraticCurveTo(cx, cy + w * .9, x0, y0 + w); c.closePath(); fs(col); };
+      c.save(); c.translate(0, HY); c.lineWidth = edge;
+      spike(-4, -8, -36, -25, -22, -9, 3.2, shade(horn, 1.25)); // the far cheek's horn
+      // a thick neck, humped behind the skull
+      c.beginPath(); c.moveTo(-15, 34); c.quadraticCurveTo(-33, 8, -19, -11); c.lineTo(2, 0); c.quadraticCurveTo(-3, 14, 12, 34); c.fillStyle = vis(skin); c.fill();
+      c.beginPath(); c.moveTo(-15, 34); c.quadraticCurveTo(-33, 8, -19, -11); c.moveTo(0, 8); c.quadraticCurveTo(-1, 18, 12, 34); c.stroke();
+      c.beginPath(); c.moveTo(-2, 11); c.quadraticCurveTo(-3, 21, 9, 32.8); c.lineTo(0, 32.8); c.quadraticCurveTo(-12, 20, -7, 9); c.closePath(); c.fillStyle = s.belly || shade(skin, 1.22); c.fill();
+      // gullet, then the lower jaw hanging down with its own hooks
+      c.beginPath(); c.moveTo(0, -2); c.lineTo(36, -1); c.quadraticCurveTo(27, 8, 30, 25); c.lineTo(20, 25); c.quadraticCurveTo(4, 18, 0, 6); c.closePath(); c.fillStyle = '#7a1630'; c.fill();
+      c.beginPath(); c.moveTo(5, 2); c.quadraticCurveTo(13, 4, 14, 14); c.lineTo(8, 14); c.closePath(); c.fillStyle = '#3c0a18'; c.fill();
+      for (const [w, cc] of [[9, INK], [5.6, '#d8507e']]) { c.lineWidth = w; c.strokeStyle = cc; c.beginPath(); c.moveTo(13, 13); c.bezierCurveTo(19, 3, 29, 7, 30, 15); c.bezierCurveTo(31, 22, 37, 24, 42, 18); c.stroke(); } c.strokeStyle = INK;
+      for (const [x, y, a, l] of [[17, 19.5, -1.25, 7], [22.5, 23, -1.1, 7.5], [28.5, 26, -.9, 8]]) hook(x, y, a, l, 1.9);
+      c.lineWidth = edge; c.beginPath(); c.moveTo(-9, 2); c.quadraticCurveTo(-7, 18, 12, 26); c.quadraticCurveTo(22, 32, 32, 29); c.quadraticCurveTo(34, 25, 29, 24); c.quadraticCurveTo(13, 20, 6, 3); c.closePath(); fs(low);
+      for (const [x, y, a] of [[1, 22, 2.3], [11, 27, 2]]) { c.save(); c.translate(x, y); c.rotate(a); poly([[0, -2.6], [8, 0], [0, 2.6]]); fs(horn); c.restore(); }
+      // hooks along the upper lip, the skull over them: a dome that slopes to a blunt snout, and no eyes
+      for (const [x, y, a, l] of [[17, 1, 1.5, 6.5], [23, .5, 1.4, 7.5], [29, 0, 1.25, 8.5], [35, -1, 1, 9], [39, -4, .55, 9], [40, -8, .1, 8]]) hook(x, y, a, l, 2);
+      c.lineWidth = edge; c.beginPath(); c.moveTo(-20, -4); c.quadraticCurveTo(-20, -21, -3, -24); c.quadraticCurveTo(12, -27, 21, -20); c.quadraticCurveTo(29, -16, 34, -13); c.quadraticCurveTo(44, -11, 41, -4); c.quadraticCurveTo(38, 2, 29, 1); c.quadraticCurveTo(16, -1, 8, 5); c.quadraticCurveTo(0, 11, -10, 8); c.quadraticCurveTo(-18, 5, -20, -4); c.closePath(); fs(skin);
+      c.lineWidth = 1.5; c.strokeStyle = shade(skin, .6); for (const [x0, y0, x1, y1, x2, y2] of [[-14, -12, -4, -17, 6, -15], [-15, -6, -3, -11, 9, -8], [-12, 0, -2, -4, 7, -2], [19, -14, 27, -12, 32, -7]]) { c.beginPath(); c.moveTo(x0, y0); c.quadraticCurveTo(x1, y1, x2, y2); c.stroke(); } c.strokeStyle = INK;
+      c.lineWidth = edge; spike(-4, 1, -37, -7, -20, 7, 3.6, horn); spike(-7, 8, -27, 13, -17, 13, 2.6, horn);
+      for (const [x, y, a] of [[-10, -21, -2.1], [-1, -24, -1.9], [29, -16, -1.2]]) { c.save(); c.translate(x, y); c.rotate(a); poly([[0, -3], [8, 0], [0, 3]]); fs(horn); c.restore(); }
+      // the great horn, with a spur at its front edge
+      c.beginPath(); c.moveTo(9, -22); c.quadraticCurveTo(15, -35, -2, -44); c.quadraticCurveTo(-12, -49, -24, -47); c.quadraticCurveTo(-5, -59, 12, -50); c.quadraticCurveTo(22, -44, 30, -35); c.quadraticCurveTo(23, -32, 22, -19); c.quadraticCurveTo(15, -17, 9, -22); c.closePath(); fs(horn);
+      c.lineWidth = 1.5; c.strokeStyle = shade(vis(horn), 1.9); c.beginPath(); c.moveTo(-10, -50); c.quadraticCurveTo(13, -49, 18, -30); c.stroke();
+      c.restore(); c.strokeStyle = INK; c.lineWidth = edge;
+    };
     // A dragon's head from the side, on a long arched neck: a wedge of a skull, horns swept back, nostril ridge, spines behind the jaw.
     // soft = friendly (closed mouth, round eye, no teeth). horns= swept, antlers, small or none; whisk = long whiskers; mane = hair.
     const dragonHead = () => {
@@ -566,7 +595,7 @@
     // head
     const mask = s.headgear === 'fullmask' || s.headgear === 'helmet';
     if (lizard) lizardHead();
-    else if (dragon) dragonHead();
+    else if (dragon) s.horns === 'prow' ? prowHead() : dragonHead();
     else if (seahorse) seahorseHead();
     else { rr(-27, HY - 25, 54, 49, 21); fs(mask ? s.helm : s.face === 'skull' ? '#f2f2ee' : skin); }
 

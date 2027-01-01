@@ -28,6 +28,7 @@ test('each has a figure, a height and a finisher of its own', async () => {
   const look = n => spec(describe(env, app.run(`getCands('mcu').find(c => c.n === '${n}')`)));
   const d = look(D), p = look(P);
   assert.equal(d.face, 'dragon'); assert.equal(d.back, 'wings'); assert.equal(d.tentacles, 9); assert.ok(d.arms4); assert.ok(!d.serpent);
+  assert.equal(d.horns, 'prow', 'the film\'s head: one great horn and no eyes (owner, 2027-01-01)'); assert.ok(!d.eyes);
   assert.equal(p.face, 'dragon'); assert.ok(p.serpent); assert.notEqual(p.back, 'wings');
   const { metres } = await import('../battle-viewer/open/sizes.js');
   assert.equal(metres('mcu:dweller-in-darkness'), 80); assert.equal(metres('mcu:great-protector'), 40);

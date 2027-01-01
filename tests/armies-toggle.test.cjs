@@ -52,6 +52,8 @@ test('Campaign: off skips the army screen, the item still rolls, and the fight h
   const r = json(`${ROSTER}
     const start = on => { const v = S.campaign = { ...campaignDefault(), sport: 'brawl', teamName: 'Toggle', seed: 'armies-toggle', armies: on };
       v.stageOrder = campaignNewOrder('brawl'); v.status = 'draft'; armySelection = null; itemSelection = null;
+      // The order is drawn at random, and some challenges (Short-Handed, two bosses) do not fit the full teams below. Always open with The Fast Lane.
+      v.stageOrder = [0, ...v.stageOrder.filter(id => id !== 0)].slice(0, 9).concat(v.stageOrder.at(-1));
       const two = randomRosters('brawl', getCands('mcu'), 2, rngFrom('armies-camp')); v.roster = two[0];
       campaignReady = () => true; campaignQualified = () => true; campaignCheckExhaustion = () => false;
       campaignSnakeOpponent = () => ({ roster: two[1], tactic: CAMPAIGN_TACTICS?.[0] }); return v; };
