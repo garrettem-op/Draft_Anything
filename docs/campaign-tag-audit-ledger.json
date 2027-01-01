@@ -937,13 +937,13 @@
     "needsIndividualReview": "no sufficient independent yes/no decision yet"
   },
   "totals": {
-    "characters": 1508,
+    "characters": 1510,
     "forms": 337,
-    "abilityGranted": 2583,
-    "abilityMissing": 15513,
-    "traitGranted": 1114,
+    "abilityGranted": 2592,
+    "abilityMissing": 15528,
+    "traitGranted": 1115,
     "traitRejected": 168,
-    "traitUnreviewed": 4750,
+    "traitUnreviewed": 4757,
     "formTagsPending": 5392
   },
   "byPool": {
@@ -12756,6 +12756,78 @@
         "traits": {
           "women": {
             "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Dweller-in-Darkness": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "psychic",
+            "healing",
+            "giants"
+          ],
+          "notGranted": [
+            "magic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Great Protector": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "magic",
+            "aquatic",
+            "healing",
+            "giants"
+          ],
+          "notGranted": [
+            "psychic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "yes",
+            "basis": "https://www.cgw.com/Press-Center/In-Focus/2021/Shang-Chi-Dragon-Beast-and-Demons.aspx",
+            "reason": "The film and its makers call the dragon she; her eyes were modeled on Fala Chen, who plays Ying Li."
           },
           "red": {
             "decision": "needs-individual-review"

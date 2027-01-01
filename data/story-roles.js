@@ -34,7 +34,7 @@
         "Ziran the Tester", "Jemiah the Analyzer", "Gammenon the Gatherer", "Hargen the Measurer", "Oneg the Prober",
         "Tefral the Surveyor", "Magneto", "Mystique", "Sabretooth", "Apocalypse", "Juggernaut", "Mister Sinister",
         "Bullseye", "Vulcan", "Surtur", "Knull", "Carnage", "Mephisto", "Ebony Maw", "Proxima Midnight",
-        "Corvus Glaive", "Cull Obsidian",
+        "Corvus Glaive", "Cull Obsidian", "Dweller-in-Darkness",
       ],
       dc: [
         "Joker", "Lex Luthor", "Darkseid", "Doomsday", "Brainiac", "General Zod", "Bizarro", "Deathstroke",

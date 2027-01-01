@@ -42,7 +42,7 @@
  const expanded={
  women:{
    dc:"Talia al Ghul",
-   mcu:"Cosmo the Spacedog|Proxima Midnight|Cassandra Nova|Katy|Kitty Pryde|Miek|Mystique|Rogue|Storm|The Ancient One|Valentina Allegra de Fontaine",
+   mcu:"Cosmo the Spacedog|Proxima Midnight|Cassandra Nova|Katy|Kitty Pryde|Miek|Mystique|Rogue|Storm|The Ancient One|Valentina Allegra de Fontaine|Great Protector",
    harrypotter:"Hedwig|Norbert (Norberta)|Hungarian Horntail",
    lotr:"Shelob|Héra|Olwyn",
    muppets:"Miss Piggy|Camilla the Chicken|Janice|Hilda|Annie Sue|Gladys the Cow|Abby Cadabby|Zoe|Rosita|Prairie Dawn|Curly Bear|Bernice|Ji-Young|Grundgetta|Mokey Fraggle|Red Fraggle|Ma Gorg|Cotterpin Doozer|Ma Otter|Marjory the Trash Heap",
@@ -238,6 +238,7 @@
    "mortal:games:Professor Oak":{reason:"He is a human professor who studies Pokémon and has no powers of his own.",url:"https://bulbapedia.bulbagarden.net/wiki/Professor_Oak"},
    "women:mcu:Storm":{reason:"Ororo Munroe is a woman and one of the leaders of the X-Men.",url:"https://en.wikipedia.org/wiki/Storm_(Marvel_Comics)"},
    "women:mcu:The Ancient One":{reason:"The Ancient One of the films is a woman, played by Tilda Swinton.",url:"https://marvelcinematicuniverse.fandom.com/wiki/Ancient_One"},
+   "women:mcu:Great Protector":{reason:"The film and its makers call the dragon she; her eyes were modeled on Fala Chen, who plays Ying Li.",url:"https://www.cgw.com/Press-Center/In-Focus/2021/Shang-Chi-Dragon-Beast-and-Demons.aspx"},
    "mortal:mcu:The Wasp":{reason:"Hope van Dyne is an ordinary human; her powers come from the suit.",url:"https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp"},
    "women:mcu:Valentina Allegra de Fontaine":{reason:"Valentina Allegra de Fontaine is a woman, played by Julia Louis-Dreyfus.",url:"https://en.wikipedia.org/wiki/Valentina_Allegra_de_Fontaine"},
    "mortal:mcu:Valentina Allegra de Fontaine":{reason:"She is an ordinary human whose strength is influence, planning and training.",url:"https://en.wikipedia.org/wiki/Valentina_Allegra_de_Fontaine"},

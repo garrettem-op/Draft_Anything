@@ -11,7 +11,7 @@
   'use strict';
   const WHO = {
     mcu: ['Wolverine', 'Deadpool', 'Sabretooth', 'Venom', 'Carnage', 'Knull', 'Abomination', 'Red Hulk', 'Groot', 'Sandman', 'Apocalypse',
-      'Juggernaut', 'Mister Sinister', 'Ghost Rider (Johnny Blaze)', 'Sentry', 'Pepper Potts', 'Hela', 'Moon Knight'],
+      'Juggernaut', 'Mister Sinister', 'Ghost Rider (Johnny Blaze)', 'Sentry', 'Pepper Potts', 'Hela', 'Moon Knight', 'Dweller-in-Darkness', 'Great Protector'],
     dc: ['Martian Manhunter', 'Swamp Thing', 'Plastic Man', 'Doomsday', 'Lobo', 'Clayface', 'Killer Croc', 'King Shark', 'Beast Boy', 'Etrigan'],
     toons: ['SpongeBob SquarePants', 'Patrick Star', 'The Mask', 'Princess Bubblegum', 'The Iron Giant'],
     games: ['Dante', 'Albert Wesker', 'Sarah Kerrigan', 'Spawn'],

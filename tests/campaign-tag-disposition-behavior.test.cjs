@@ -70,6 +70,9 @@ const EXPECTED_BASE=[
   // Spawn (2026-12-17)
   ['games:Spawn','flight',true],['games:Spawn','teleport',true],['games:Spawn','healing',true],['games:Spawn','red',true],['games:Spawn','mortal',false],['games:Spawn','ice',false],['games:Spawn','giants',false],
   // Thanos's Black Order (2026-12-16)
+  // The Dweller-in-Darkness and the Great Protector (2027-01-01).
+  ["mcu:Dweller-in-Darkness","psychic",true],["mcu:Dweller-in-Darkness","magic",false],["mcu:Dweller-in-Darkness","healing",true],["mcu:Dweller-in-Darkness","giants",true],
+  ["mcu:Great Protector","aquatic",true],["mcu:Great Protector","women",true],["mcu:Great Protector","fire",false],["mcu:Great Protector","red",false],
   ['mcu:Ebony Maw','psychic',true],['mcu:Ebony Maw','teleport',true],['mcu:Ebony Maw','magic',false],['mcu:Proxima Midnight','women',true],['mcu:Proxima Midnight','flight',false],['mcu:Corvus Glaive','stealth',true],['mcu:Corvus Glaive','healing',true],['mcu:Cull Obsidian','giants',false],['mcu:Cull Obsidian','mortal',false],
   // Marvel top-45 batch (2026-12-14)
   ['mcu:Venom','stealth',true],['mcu:Venom','flight',false],['mcu:Carnage','red',true],['mcu:Carnage','magic',true],['mcu:Red Hulk','fire',true],['mcu:Red Hulk','giants',false],
@@ -157,7 +160,7 @@ test('sweep: every ledger decision (196 bases x 16 tags, 47 forms x 16 tags, Inv
     }
   }
   assert.equal([...grounded].filter(k=>!k.includes('|')).length,99);assert.equal([...grounded].filter(k=>k.includes('|')).length,31);
-  assert.equal(bases,1506);assert.equal(forms,334);assert.equal(cells,1840*16);
+  assert.equal(bases,1508);assert.equal(forms,334);assert.equal(cells,1842*16);
 });
 
 test('Ghost Protocol: Black Panther and all three of his forms qualify for stealth (Sambisa ambush, Civil War)',()=>{

@@ -1864,6 +1864,8 @@
  "theboys:Andre Anderson": ["no", "Andre Anderson holds no royal title by birth, marriage or reign; his role is a popular student at Godolkin University."],
  "theboys:Cipher": ["no", "Cipher holds no royal title by birth, marriage or reign; his role is founder and secret dean of Godolkin University."],
  "theboys:Stan Edgar": ["no", "Stan Edgar holds no royal title by birth, marriage or reign; his role is chief executive of Vought."],
- "theboys:Grace Mallory": ["no", "Grace Mallory holds no royal title by birth, marriage or reign; her role is CIA officer and founder of the Boys."]
+ "theboys:Grace Mallory": ["no", "Grace Mallory holds no royal title by birth, marriage or reign; her role is CIA officer and founder of the Boys."],
+ "mcu:Dweller-in-Darkness": ["no", "He leads the Soul Eaters by strength, and the Fear Lord name of the comics marks a kind of demon; he holds no throne or royal title."],
+ "mcu:Great Protector": ["no", "She is the guardian whom Ta Lo honors, and she serves the village without a crown, throne or royal blood."]
 };
 })(typeof window!=='undefined'?window:globalThis);

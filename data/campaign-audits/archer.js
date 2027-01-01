@@ -1864,6 +1864,8 @@
  "theboys:Andre Anderson": ["no", "Andre Anderson never uses a bow or crossbow; his attacks are metal moved by magnetism."],
  "theboys:Cipher": ["no", "Cipher never uses a bow or crossbow; his attacks are moving other people's bodies like puppets."],
  "theboys:Stan Edgar": ["no", "Stan Edgar never uses a bow or crossbow; his attacks are power, secrets and perfect calm."],
- "theboys:Grace Mallory": ["no", "Grace Mallory never uses a bow or crossbow; her attacks are field command and a steady pistol."]
+ "theboys:Grace Mallory": ["no", "Grace Mallory never uses a bow or crossbow; her attacks are field command and a steady pistol."],
+ "mcu:Dweller-in-Darkness": ["no", "He is the one who gets shot: Katy puts an arrow in his throat, and he carries no bow himself."],
+ "mcu:Great Protector": ["no", "Katy is the archer in that battle; the dragon she helps has claws and water and never handles a bow."]
 };
 })(typeof window!=='undefined'?window:globalThis);

@@ -11,6 +11,7 @@ mcu
  1.93 iron-man war-machine loki silver-surfer mister-sinister gilgamesh drax yondu corvus-glaive 1.98 thor luke-cage doctor-doom sabretooth hercules red-guardian m-baku attuma kang-the-conqueror zeus vulcan 2 odin hela heimdall ultron she-hulk gladiator-marvel obadiah-stane taserface venom kingpin mephisto knull proxima-midnight
  2.1 the-thing smart-hulk korg gorr-the-god-butcher ghost-rider-johnny-blaze apocalypse 2.26 colossus ronan-the-accuser 2.35 abomination red-hulk 2.45 thanos juggernaut 2.7 cull-obsidian
  6.5 bill-foster 1.85 ego 12 the-watcher 35 surtur
+ 40 great-protector 80 dweller-in-darkness
  200
  1.7 black-widow 1.78 spider-man 2.39 groot 2.44 hulk 610 eson-the-searcher nezarr-the-calculator ziran-the-tester jemiah-the-analyzer gammenon-the-gatherer hargen-the-measurer oneg-the-prober tefral-the-surveyor 1609 galactus 6096 exitar-the-exterminator 482803 tiamut-the-dreaming-celestial 25750000 arishem-the-judge
 toons

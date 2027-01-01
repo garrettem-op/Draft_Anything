@@ -1864,6 +1864,8 @@
  "theboys:Andre Anderson": ["no", "Andre Anderson wins with metal moved by magnetism rather than a named martial art or formal combat training."],
  "theboys:Cipher": ["no", "Cipher wins with moving other people's bodies like puppets rather than a named martial art or formal combat training."],
  "theboys:Stan Edgar": ["no", "Stan Edgar wins with power, secrets and perfect calm rather than a named martial art or formal combat training."],
- "theboys:Grace Mallory": ["no", "Grace Mallory wins with field command and a steady pistol rather than a named martial art or formal combat training."]
+ "theboys:Grace Mallory": ["no", "Grace Mallory wins with field command and a steady pistol rather than a named martial art or formal combat training."],
+ "mcu:Dweller-in-Darkness": ["no", "He relies on size, tentacles and hunger; the martial artists of Ta Lo are the people fighting against him."],
+ "mcu:Great Protector": ["no", "Ta Lo's martial art flows from her power, but she herself fights as a beast, with body and water."]
 };
 })(typeof window!=='undefined'?window:globalThis);
