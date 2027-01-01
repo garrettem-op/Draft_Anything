@@ -64,11 +64,11 @@ test('every dragon is drawn as a dragon, the water ones as serpents, and Horsea 
   assert.equal(look('games:Zelda').serpent || 0, 0, 'the form does not change regular Zelda');
 });
 
-test('Ancalagon is far bigger than every other dragon, in both battle views', async () => {
+test('Ancalagon is the biggest dragon in both battle views, but not so big that he hides the fight', async () => {
   const { metres, stature } = await import('../battle-viewer/open/sizes.js'), him = 'lotr:ancalagon-the-black';
   const env = { characterAbilityTags: app.run('characterAbilityTags'), DA_BRAWL_COMBAT: app.run('DA_BRAWL_COMBAT'), DA_TIER_FILTER: app.run('DA_TIER_FILTER') };
   const look = (pool, n) => spec(describe(env, app.run(`getCands('${pool}').find(c => c.n === '${n}')`)));
-  assert.ok(look('lotr', 'Ancalagon the Black').vast); assert.ok(!look('lotr', 'Smaug').vast);
+  assert.ok(look('lotr', 'Ancalagon the Black').vast); assert.ok(!look('lotr', 'Smaug').vast); assert.ok(stature(metres(him), him) < 5);
   for (const id of ['lotr:smaug', 'lotr:glaurung', 'games:alduin', 'anime:shenron', 'harrypotter:hungarian-horntail', 'toons:dragon-shrek']) {
-    assert.ok(metres(him) >= 10 * metres(id), id); assert.ok(stature(metres(him), him) > 1.8 * stature(metres(id), id), id); }
+    assert.ok(metres(him) >= 10 * metres(id), id); assert.ok(stature(metres(him), him) > stature(metres(id), id), id); }
 });
