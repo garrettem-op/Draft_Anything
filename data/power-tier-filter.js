@@ -11,7 +11,11 @@
  *              of a high-powered setting). Rubric: docs/option-c/POWER_TIERS.md.
  *   Super tier power tier 3: a major power, decisive against ordinary superhumans (Thor, Superman class).
  *   Powered    power tier 1 or 2: a real power, a powered weapon or a device with a real effect.
- *   No powers  no signature power at all: athletes, soldiers, sword masters, everyday heroes.
+ *   No signature power at all ('normal' to the engine) is shown to players as two groups (owner ruling 2027-01-01):
+ *     Heroes without powers  the hero of the story on skill, nerve and gear alone (Batman, Hawkeye, Aragorn).
+ *     No powers              everyone else: athletes, bystanders, comic characters, unpowered villains.
+ *   tierOf() still answers 'normal' for both, so fights, items and surge odds do not see the split; the
+ *   filter and its panel use groupOf(). Who is a hero is the named list UNPOWERED_HEROES.
  *
  * Player-facing text uses these plain labels only; no tier numbers or ratings are shown (owner rule).
  * Characters from "Any topic" pools made in the browser have no engine data and are never filtered out.
@@ -22,7 +26,8 @@
     Object.freeze({ id: 'god', label: 'God tier', hint: 'Gods, cosmic beings, reality-benders' }),
     Object.freeze({ id: 'super', label: 'Super tier', hint: 'Major powers, city- and army-scale' }),
     Object.freeze({ id: 'powered', label: 'Powered', hint: 'Real powers, powered weapons, gadgets' }),
-    Object.freeze({ id: 'normal', label: 'No powers', hint: 'Athletes, warriors, everyday heroes' })
+    Object.freeze({ id: 'hero', label: 'Heroes without powers', hint: 'Batman, Hawkeye, Aragorn and the like' }),
+    Object.freeze({ id: 'plain', label: 'No powers', hint: 'Athletes, bystanders, ordinary villains' })
   ]);
   const ALL = Object.freeze(TIERS.map(t => t.id));
   const STORE_KEY = 'da.tierFilter.v1';
@@ -33,6 +38,8 @@
   function normalize(tiers) {
     if (tiers === 'all' || !Array.isArray(tiers)) return ALL.slice();
     const picked = new Set(tiers);
+    // 'normal' was one group before the split: saved settings, Campaigns and rooms that hold it mean both halves.
+    if (picked.has('normal')) { picked.add('hero'); picked.add('plain'); }
     const out = ALL.filter(id => picked.has(id));
     return out.length ? out : ALL.slice();
   }
@@ -58,7 +65,7 @@
   const POWER_POOLS = new Set(['pokemon', 'rangers']);
   // Tags that are on the record but are not a power for this character (Animal's growth gag, Sly's sneaking).
   // Ordinary humans whose only qualifying tag is carried gear (a stun weapon, a borrowed suit, a machine they built)
-  // stay under "No powers" with Batman; the Campaign check of 2026-12-23/24 added those tags.
+  // have no powers, like Batman; the Campaign check of 2026-12-23/24 added those tags.
   const NOT_POWERS = new Set(['muppets:animal', 'games:sly-cooper', 'games:lara-croft', 'games:marth', 'games:sam-fisher', 'games:tifa-lockhart',
     'mcu:black-widow', 'mcu:ayo', 'mcu:darcy-lewis', 'mcu:erik-selvig',
     'mcu:hawkeye', 'mcu:hank-pym', 'mcu:happy-hogan', 'mcu:mole-man', 'mcu:mysterio', 'mcu:okoye', 'mcu:rocket', 'mcu:the-punisher', 'mcu:yelena-belova', 'mcu:zemo',
@@ -120,9 +127,68 @@
     if (bc && typeof root.characterAbilityTags === 'function') tierCache.set(key, tier);
     return tier;
   }
+  // Heroes without powers (owner ruling 2027-01-01): "Batman is clearly the hero of the story, although he's not
+  // endowed with any true superpowers." In: characters who act as heroes (they fight or risk themselves for
+  // others, antiheroes included) and have no signature power. Out, and so left under "No powers": athletes,
+  // helpers who stay off the field (Alfred, Aunt May), comic characters and villains. Only read for characters the
+  // engine calls 'normal'. A form follows its base unless FALLEN_FORMS lists it; a form whose base has powers
+  // is named in full as 'Base|Form'.
+  const UNPOWERED_HEROES = Object.freeze({
+    mcu: ['Black Widow', 'Hawkeye', 'Kate Bishop', 'Okoye', 'Ayo', 'Yelena Belova', 'Sharon Carter', 'Nick Fury',
+      'Maria Hill', 'Phil Coulson', 'Peggy Carter', 'The Punisher'],
+    dc: ['Batman', 'Green Arrow', 'Nightwing', 'Robin (Damian Wayne)', 'Red Robin (Tim Drake)', 'Red Hood',
+      'Batgirl (Barbara Gordon)', 'Batwoman', 'Cassandra Cain', 'Catwoman', 'Harley Quinn', 'Huntress'],
+    toons: ['Mulan', 'Simba', 'Mufasa', 'Tarzan', 'Moana', 'Aladdin', 'Beast', 'Quasimodo', 'Esmeralda', 'Phoebus',
+      'Anna', 'Buzz Lightyear', 'Woody', 'Shrek', 'Puss in Boots', 'Tigress', 'Raphael', 'Donatello',
+      'Master Splinter', 'Sokka'],
+    games: ['Donkey Kong', 'Ash Ketchum', 'Fox McCloud', 'Falco Lombardi', 'Marth', 'Amy Rose', 'Marcus Fenix',
+      'Nathan Drake', 'Joel Miller', 'Ellie', 'Sly Cooper', 'Crash Bandicoot', 'Lara Croft', 'Solid Snake',
+      'Big Boss', 'Sam Fisher', 'Ezio Auditore', 'Altaïr', 'Garrus Vakarian', 'Alyx Vance', 'Leon S. Kennedy',
+      'Jill Valentine', 'Cammy'],
+    starwars: ['Padmé Amidala', 'Han Solo', 'Chewbacca', 'Lando Calrissian', 'Wedge Antilles', 'Nien Nunb',
+      'Admiral Ackbar', 'Jyn Erso', 'Cassian Andor', 'K-2SO', 'Chirrut Îmwe', 'Baze Malbus', 'Saw Gerrera',
+      'Hera Syndulla', 'Zeb Orrelios', 'Poe Dameron', 'Finn', 'Rose Tico', 'Admiral Holdo', 'BB-8', 'IG-11',
+      'Cara Dune', 'Captain Rex', 'Commander Cody', 'Hunter', 'Wrecker', 'Tech', 'Crosshair', 'Omega', 'Wicket'],
+    lotr: ['Samwise Gamgee', 'Peregrin Took', 'Aragorn', 'Boromir', 'Faramir', 'Legolas', 'Gimli', 'Isildur',
+      'Anárion', 'Théoden', 'Éowyn', 'Éomer', 'Gwaihir', 'Landroval', 'Thorin Oakenshield', 'Balin', 'Dwalin',
+      'Dáin II Ironfoot', 'Glóin', 'Bard the Bowman', 'Turgon', 'Idril Celebrindal', 'Beren Erchamion',
+      'Beleg Cúthalion', 'Mablung', 'Helm Hammerhand', 'Héra', 'Fréaláf Hildeson', 'Olwyn', 'Haleth', 'Háma'],
+    actionmovies: ['Achilles', 'Hector', 'Leonidas', 'Stelios', 'Conan', 'Valeria', 'Subotai', 'Peter Pevensie',
+      'John Wick', 'John Rambo', 'Dutch Schaefer', 'Dwayne Hicks', 'Bishop', 'Robin of Locksley', 'Azeem',
+      'Maximus Decimus Meridius', 'William Wallace', 'Robert the Bruce', 'Nathan Algren', 'Katsumoto', 'Ujio',
+      'Max Rockatansky', 'Imperator Furiosa', 'Nux', 'Sarah Connor', 'John Connor (1991)', 'John McClane',
+      'Trinity', 'Morpheus', 'Yu Shu Lien', 'Jen Yu', 'Lee', 'Roper', 'Williams', 'Bryan Mills', 'Jason Bourne',
+      'The Professor', 'Ethan Hunt', 'Ilsa Faust', "Rick O'Connell", 'Ardeth Bay', 'Will Turner',
+      'Elizabeth Swann', 'Rama', 'Snake Eyes'],
+    invincible: ['Darkwing'],
+    theboys: ['Billy Butcher', 'Hughie Campbell', "Mother's Milk"]
+  });
+  const UNPOWERED_HERO_FORMS = Object.freeze({
+    mcu: ['Falcon|Captain America (Sam Wilson)', 'Winter Soldier|White Wolf (Bucky Barnes)',
+      'Winter Soldier|Captain America (Bucky Barnes)', 'Moon Knight|Mr. Knight',
+      'Moon Knight|Jake Lockley (Moon Knight)', 'Deadpool|Zenpool'],
+    toons: ['Zuko|Blue Spirit Zuko'],
+    games: ['Mario|Cat Mario', 'Mario|Metal Mario', 'Mario|Mega Mario', 'Mario|Tanooki Mario',
+      'Luigi|Super Star Luigi', 'Winston|Primal Rage Winston'],
+    starwars: ['Obi-Wan Kenobi|Force Spirit Obi-Wan'],
+    dc: ['Wonder Woman|Flashpoint Wonder Woman'],
+    harrypotter: ['Minerva McGonagall|McGonagall (Animagus Cat)', 'Sirius Black|Sirius (Animagus Dog)']
+  });
+  const FALLEN_FORMS = new Set(['dc:Batman|The Batman Who Laughs', 'games:Cammy|Killer Bee']);
+  const heroKeys = new Set([UNPOWERED_HEROES, UNPOWERED_HERO_FORMS].flatMap(src => Object.entries(src).flatMap(([pool, names]) => names.map(n => pool + ':' + n))));
+  function isUnpoweredHero(c) {
+    if (!c.variantBase) return heroKeys.has(c.pool + ':' + c.n);
+    const base = c.pool + ':' + c.variantBase, key = base + '|' + c.n;
+    return !FALLEN_FORMS.has(key) && (heroKeys.has(key) || heroKeys.has(base));
+  }
+  // The group a player filters by: the tier, with 'normal' split in two.
+  function groupOf(c) {
+    const tier = tierOf(c);
+    return tier !== 'normal' ? tier : c && isUnpoweredHero(c) ? 'hero' : 'plain';
+  }
   function allows(c, tiers) {
     if (!c || !CLASSIFIED.has(c.pool)) return true;
-    return normalize(tiers).includes(tierOf(c));
+    return normalize(tiers).includes(groupOf(c));
   }
 
   // filter(list, tiers): the list itself when every tier is on, else a cached filtered copy.
@@ -146,7 +212,7 @@
   function filterForms(base, forms, tiers = active) {
     if (!base || !Array.isArray(forms) || !forms.length || isAll(tiers) || !CLASSIFIED.has(base.pool)) return forms;
     const allowed = normalize(tiers);
-    return forms.filter(f => f && allowed.includes(tierOf(formCandidate(base.variantBase ? { ...base, n: base.variantBase, variantBase: undefined, variantAbilities: undefined } : base, f))));
+    return forms.filter(f => f && allowed.includes(groupOf(formCandidate(base.variantBase ? { ...base, n: base.variantBase, variantBase: undefined, variantAbilities: undefined } : base, f))));
   }
 
   // The tiers in force for the screen being played (the page sets this on every render): the player's own
@@ -269,7 +335,7 @@
       + '<div class="mashup-options">' + buttons + '</div>' + count + capHTML(o, cur, esc, dis) + '</div>';
   }
 
-  const api = Object.freeze({ TIERS, ALL, STORE_KEY, normalize, isAll, signature, tierOf, allows, filter, filterForms,
+  const api = Object.freeze({ TIERS, ALL, STORE_KEY, normalize, isAll, signature, tierOf, groupOf, UNPOWERED_HEROES, UNPOWERED_HERO_FORMS, allows, filter, filterForms,
     setActive, getActive, load, save, toggle, summary, panelHTML,
     GOD_CAP, CAP_KEY, setCap, capOn, loadCap, saveCap, isGod, godCount, capBlocks, capFilter, capForms, capRepair });
   if (root) root.DA_TIER_FILTER = api;
