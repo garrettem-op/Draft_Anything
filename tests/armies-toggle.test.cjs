@@ -52,6 +52,8 @@ test('Campaign: off skips the army screen, the item still rolls, and the fight h
   const r = json(`${ROSTER}
     const start = on => { const v = S.campaign = { ...campaignDefault(), sport: 'brawl', teamName: 'Toggle', seed: 'armies-toggle', armies: on };
       v.stageOrder = campaignNewOrder('brawl'); v.status = 'draft'; armySelection = null; itemSelection = null;
+      // The order is drawn at random. Short-Handed has no bench or commander, and both teams here are full ones, so it must not come first.
+      if (CAMPAIGN_STAGES[v.stageOrder[0]].name === 'Short-Handed') v.stageOrder.reverse();
       const two = randomRosters('brawl', getCands('mcu'), 2, rngFrom('armies-camp')); v.roster = two[0];
       campaignReady = () => true; campaignQualified = () => true; campaignCheckExhaustion = () => false;
       campaignSnakeOpponent = () => ({ roster: two[1], tactic: CAMPAIGN_TACTICS?.[0] }); return v; };

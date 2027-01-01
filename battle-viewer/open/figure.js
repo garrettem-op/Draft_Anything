@@ -117,8 +117,14 @@ export function figure(s,o={}){LO=!!o.lo;const P=Z(),H=(...a)=>add(P,'head',...a
   if(f==='nose')H(SPH(12,9),[0,.22,.56],null,[.17,.135,.15],s.nose||'#e0589a');
   if(/^(muzzle|panda|longmuzzle)$/.test(f)){const L=f==='longmuzzle';Q(SPH(16,12),[0,L?.1:.15,.42],null,[L?.27:.29,L?.29:.205,L?.36:.26],s.belly||dark(skin,1.28));H(SPH(10,7),[0,.24,L?.72:.64],null,[.1,.072,.06],ink)}
   if(f==='pig')Q(CYL(.24,.24,.24,16),[0,.18,.52],[PI/2,0,0],[1,1,.7],dark(skin,.86));
-  if(f==='lizard'||drake&&!s.soft){const M=drake?H:Q;M(BLOB(.6),[0,.25,.66],[.1,0,0],[.42,.21,.6],skin);M(BLOB(.6),[0,-.04,.56],[.2,0,0],[.35,.11,.5],dark(skin,.85));H(BLOB(.7),[0,.08,.6],[.12,0,0],[.33,.07,.5],'#7a2230');for(const x of[-1,1]){for(let k=0;k<4;k++)H(CONE(.045,.13,4),[x*(.36-.045*k),.08,.5+k*.2],[PI,0,0],null,'#f6f2e4');H(SPH(6,5),[x*.14,.4,1.16],null,[.035,.03,.03],ink)}}
-  if(horse||drake){const big=horse||s.soft;for(const x of[-1,1]){H(SPH(12,9),[x*.27,.52,.56],[0,x*.3,0],[.13,big?.15:.1,.07],big?'#ffffff':s.eyes||'#f2d24a');if(big){H(SPH(9,7),[x*.265,.515,.62],null,[.07,.1,.03],s.eyes||(horse?'#b03a3a':ink));H(SPH(7,6),[x*.262,.515,.645],null,[.035,.055,.02],ink)}else{H(SPH(9,7),[x*.265,.515,.62],null,[.032,.085,.03],ink);H(BOX(.32,.075,.14),[x*.27,.64,.58],[.1,x*.25,x*.38],null,dark(skin,.7))}}}
+  // horns=prow: eyeless, one great horn curving up and back from the brow, jaw wide open, tongue out (see prowHead in ../avatars.js).
+  const prow=drake&&s.horns==='prow';
+  if(prow){const hc=s.hornCol||'#1c1a22',t='#e9dfca',tube=(k,pts,r,n,end=.12)=>shape(k+LO,()=>{const m=LO?5:n,q=LO?5:7,g=new T.TubeGeometry(new T.CatmullRomCurve3(pts.map(p=>new T.Vector3(...p))),m,r,q),p=g.attributes.position,w=g.parameters.path;for(let i=0;i<=m;i++){const c=w.getPointAt(i/m),z=1-(1-end)*i/m;for(let j=0;j<=q;j++){const e=i*(q+1)+j;p.setXYZ(e,c.x+(p.getX(e)-c.x)*z,c.y+(p.getY(e)-c.y)*z,c.z+(p.getZ(e)-c.z)*z)}}g.computeVertexNormals();return g});
+   H(BLOB(.6),[0,.44,.66],[-.1,0,0],[.44,.25,.58],skin);H(BLOB(.6),[0,-.2,.5],[.85,0,0],[.34,.11,.52],dark(skin,.82));H(BLOB(.7),[0,.08,.48],[.35,0,0],[.33,.24,.4],'#7a1630');H(tube('ptong',[[0,-.02,.6],[0,.1,.85],[0,-.06,1.02],[0,-.3,1.06],[0,-.36,1.22],[0,-.24,1.32]],.085,10,.3),[0,0,0],null,[1.3,1,1],'#d8507e');
+   H(tube('phorn',[[0,.9,.5],[0,1.22,.56],[0,1.52,.4],[0,1.68,.06],[0,1.68,-.34]],.19,10,.06),[0,0,0],null,null,hc);H(CONE(.1,.3,5),[0,1.3,.72],[1.1,0,0],null,hc);
+   for(const x of[-1,1]){H(CONE(.085,1,6),[x*.72,.52,-.34],[-1.3,0,-x*.5],null,hc);H(CONE(.06,.55,5),[x*.62,.2,-.2],[-1.75,0,-x*.5],null,hc);H(CONE(.05,.24,5),[x*.22,1.02,.3],[-.4,0,-x*.2],null,hc);for(let k=0;k<5;k++)H(CONE(.045,.2,4),[x*(.37-.06*k),.24+.015*k,.62+k*.14],[PI-.25,0,0],null,t);for(let k=0;k<3;k++)H(CONE(.04,.17,4),[x*(.29-.07*k),-.16-.14*k,.64+k*.12],[.5,0,0],null,t)}}
+  if((f==='lizard'||drake&&!s.soft)&&!prow){const M=drake?H:Q;M(BLOB(.6),[0,.25,.66],[.1,0,0],[.42,.21,.6],skin);M(BLOB(.6),[0,-.04,.56],[.2,0,0],[.35,.11,.5],dark(skin,.85));H(BLOB(.7),[0,.08,.6],[.12,0,0],[.33,.07,.5],'#7a2230');for(const x of[-1,1]){for(let k=0;k<4;k++)H(CONE(.045,.13,4),[x*(.36-.045*k),.08,.5+k*.2],[PI,0,0],null,'#f6f2e4');H(SPH(6,5),[x*.14,.4,1.16],null,[.035,.03,.03],ink)}}
+  if((horse||drake)&&!prow){const big=horse||s.soft;for(const x of[-1,1]){H(SPH(12,9),[x*.27,.52,.56],[0,x*.3,0],[.13,big?.15:.1,.07],big?'#ffffff':s.eyes||'#f2d24a');if(big){H(SPH(9,7),[x*.265,.515,.62],null,[.07,.1,.03],s.eyes||(horse?'#b03a3a':ink));H(SPH(7,6),[x*.262,.515,.645],null,[.035,.055,.02],ink)}else{H(SPH(9,7),[x*.265,.515,.62],null,[.032,.085,.03],ink);H(BOX(.32,.075,.14),[x*.27,.64,.58],[.1,x*.25,x*.38],null,dark(skin,.7))}}}
   if(drake){const hc=s.hornCol||'#e8e0c8',kind=s.horns||(s.soft?'small':'swept');
    if(s.soft){Q(BLOB(.75),[0,.2,.62],[.08,0,0],[.33,.2,.46],skin);for(const x of[-1,1])H(SPH(6,5),[x*.12,.29,1.04],null,[.03,.028,.03],ink)}
    for(const x of[-1,1]){
@@ -126,7 +132,7 @@ export function figure(s,o={}){LO=!!o.lo;const P=Z(),H=(...a)=>add(P,'head',...a
     if(kind==='antlers'){H(CYL(.045,.07,.85,6),[x*.32,1.3,-.22],[-.45,0,-x*.3],null,hc);H(CYL(.03,.045,.4,5),[x*.52,1.45,-.22],[-.2,0,-x*1.0],null,hc);H(CYL(.03,.045,.36,5),[x*.4,1.62,-.18],[.5,0,-x*.1],null,hc)}
     if(kind==='feelers')H(CYL(.025,.045,.75,5),[x*.2,1.25,-.18],[-.55,0,-x*.2],null,skin);
     if(kind==='fins')H(FLAT('fin',[[0,.2],[.34,.3],[.2,.08],[.36,-.02],[.18,-.1],[.24,-.28],[0,-.16]],.05),[x*.5,.65,-.05],[0,x*.5,0],[x*1.5,1.5,1],hc);
-    if(!s.soft)for(const y of[.1,.4])H(CONE(.09,.42,5),[x*.7,y,-.28],[-1.1,0,-x*.9],null,s.dorsal||hc);
+    if(!s.soft&&!prow)for(const y of[.1,.4])H(CONE(.09,.42,5),[x*.7,y,-.28],[-1.1,0,-x*.9],null,s.dorsal||hc);
     if(s.whisk)H(CYL(.012,.028,.9,5),[x*.55,.42,.95],[.3,0,-x*1.15],null,s.whisk)}
    if(kind==='fins'&&s.orb)H(CONE(.07,.4,6),[0,1.1,.42],[.35,0,0],null,'#f2f2ee');
    if(s.mane)for(let k=0;k<9;k++){const a=(k/8-.5)*3.6;H(CONE(.2,.75,5),[Math.sin(a)*.6,.45+Math.cos(a)*.55,-.42],[-.9*Math.cos(a)-.2,0,-a*.75],[1,1,.6],s.mane)}}
@@ -227,7 +233,7 @@ export function front(s,draw){const c=document.createElement('canvas');c.width=5
  const half=(x,o,f)=>{g.save();g.beginPath();g.rect(x,0,256,256);g.clip();f();draw(g,o,0,0,100,{bust:x>0});g.restore()};
  // 64 x 64 units each: the body from y -4 to 60, the head from -54 to 10 (a bust is drawn 21 lower)
  half(0,{...q,aura:null,face:'plain',headgear:null,hairStyle:'none',ears:'none',robe:s.gown?null:s.robe||null,...(s.gown?{legs:s.robe,boots:s.robe}:{})},()=>{g.translate(128,16+22.5*4);g.scale(4.6*torsoWidth(s)/(15*U*q.bulk),4.7);g.translate(0,-24)});
- half(256,{...q,ears:'none',eyes:/^(dragon|seahorse)$/.test(s.face)?null:s.eyes,face:/^(dragon|seahorse)$/.test(s.face)?'none':s.face==='lizard'?'angry':s.face==='turtle'?'plain':q.face,aura:s.aura==='psychic'?'psychic':null,headgear:/halo|dome/.test(s.headgear||'')?null:s.headgear},()=>{g.translate(384,216-84);g.scale(4,4)});return c}
+ half(256,{...q,cracks:s.horns==='prow'?0:q.cracks,ears:'none',eyes:/^(dragon|seahorse)$/.test(s.face)?null:s.eyes,face:/^(dragon|seahorse)$/.test(s.face)?'none':s.face==='lizard'?'angry':s.face==='turtle'?'plain':q.face,aura:s.aura==='psychic'?'psychic':null,headgear:/halo|dome/.test(s.headgear||'')?null:s.headgear},()=>{g.translate(384,216-84);g.scale(4,4)});return c}
 export function auto(s){const o={},hg=s.headgear||'',p=s.prop||'';
  if(s.species==='human'&&!s.bare){o.kind=s.ghostly||/^(staff|wand|cobra)$/.test(p)||hg==='wizard'||hg==='hood'&&/saber|^$/.test(p)||s.face==='longbeard'&&s.height>.85||hg==='turban'?'robe':/helmet/.test(hg)||s.bulk>1.18||/axe|hammer|shield|club|spear/.test(p)?'suit':'slim';
   if(/helmet/.test(hg))o.metal=1;if(p==='gun'&&hg!=='helmet')o.pistol=1}
