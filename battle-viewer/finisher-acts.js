@@ -43,6 +43,17 @@
     shove: pose({ lean: .3, x: 14, af: [-4, -4], ab: [-2, -2], reach: [1.4, 1.8, 1, 1], lf: [36, 98], lb: [142, 128] }),
     hug: pose({ lean: .1, af: [-10, 20], ab: [0, 14], reach: [1.2, 1.5, 1, 1], lf: [66, 96], lb: [118, 92] }),
     star: pose({ af: [-40, -40], ab: [-140, -140], lf: [55, 55], lb: [125, 125] }),
+    bow: pose({ af: [60, 20], ab: [130, 150], lf: [84, 90], lb: [100, 92], lean: .5 }),
+    flex: pose({ af: [-10, -110], ab: [-170, -70], lf: [66, 92], lb: [114, 88] }),
+    crossed: pose({ af: [60, 190], ab: [110, -10], lf: [80, 92], lb: [102, 88], lean: -.06 }),
+    salute: pose({ af: [10, -125], ab: [98, 90], lf: [86, 90], lb: [94, 90] }),
+    hips: pose({ af: [30, 150], ab: [150, 30], lf: [72, 94], lb: [110, 86], lean: -.04 }),
+    shrug: pose({ af: [40, -35], ab: [140, -145], lf: [82, 92], lb: [98, 88] }),
+    laugh: pose({ af: [70, 160], ab: [110, 20], lf: [78, 94], lb: [104, 88], lean: -.24 }),
+    lotus: pose({ af: [50, 20], ab: [130, 160], lf: [20, 160], lb: [160, 20], y: 16 }),
+    sword: pose({ af: [-80, -90], ab: [104, 88], reach: [1.3, 1, 1, 1], lf: [74, 92], lb: [108, 90] }),
+    dance: pose({ af: [-60, -120], ab: [150, 60], lf: [40, 120], lb: [100, 90], lean: -.1 }),
+    brood: pose({ af: [84, 96], ab: [96, 84], lf: [84, 90], lb: [96, 90], lean: .16 }),
   };
 
   // ------------------------------------------------------------ repainting a figure
@@ -141,6 +152,7 @@
     S.text = (str, x, y, size, col, a = 1, edge = '#0c0c12') => { if (a <= 0) return; c.save(); c.translate(x, y); if (S.flip) c.scale(-1, 1); c.globalAlpha = Math.min(1, a); c.font = '900 ' + size.toFixed(1) + 'px system-ui,-apple-system,Segoe UI,sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.lineJoin = 'round'; if (edge) { c.lineWidth = size * .22; c.strokeStyle = edge; c.strokeText(str, 0, 0); } c.fillStyle = col; c.fillText(str, 0, 0); c.restore(); };
     // A speech bubble over the attacker ('A') or the victim ('B').
     S.say = (who, str, at, len, up = 0) => {
+      if (!str) return; str = String(str).split('$foe').join(o.foe || 'them'); if (who === 'A') len = Math.max(len, Math.min(o.talk || 0, readFor(str)));
       const k = Math.min(raw(at, at + .12), 1 - raw(at + len - .12, at + len)); if (k <= 0) return;
       const H = who === 'A' ? S.HA : S.HB, size = 11.5, words = String(str).split(' '), lines = ['']; for (const w of words) { const l = lines[lines.length - 1]; if (l && (l + ' ' + w).length > 21) lines.push(w); else lines[lines.length - 1] = l ? l + ' ' + w : w; }
       const wide = Math.max(...lines.map(l => l.length)) * size * .56 + 18, tall = lines.length * (size + 3) + 11, x = (who === 'A' ? -G - 14 : G + 14), y = -H - 13 - tall / 2 - up;
@@ -267,7 +279,7 @@
     /* Over the opponent's head, one cut on landing, and the opponent notices a moment later. */
     highground: { dur: 3.7, ko: 2.3, hits: [[.35, 'cast', 'wind'], [1.12, 'cast', 'saber'], [1.3, 'hit', 'saber'], [2.9, 'fall']], draw(S, p) {
       const k = S.q(.4, 1.12), x = lerp(-G, G + 58, k), up = Math.sin(k * Math.PI) * 118, landed = S.s >= 1.12, back = S.e(3.25, 3.65), col = p.color || '#58b8ff', part = S.e(2.3, 2.85);
-      if (S.s < 1.12) S.say('A', p.say || 'I have the high ground!', .02, 1.05, 6);
+      if (S.s < 1.12) S.say('A', p.say, .02, 1.05, 6);
       const A = () => S.att({ x: x - (2 * G + 58) * back, up, rot: k * TAU, mid: 1, face: landed && back < .5 ? S.s < 1.34 ? -1 : 1 : 1, pose: S.pose([[0, 'guard'], [.32, 'crouched'], [.46, 'leap'], [.8, 'tuck'], [1.08, 'cutHigh'], [1.26, 'cutDown', 'snap'], [1.55, 'cutDown'], [1.95, 'stand'], [3.2, 'stand'], [3.6, 'guard']]) });
       if (landed) A();
       if (S.s < 2.3) S.def({ pose: S.pose([[0, 'dazed'], [.7, 'sway'], [1.3, 'stand'], [2.3, 'stand']]) });
@@ -299,7 +311,7 @@
       S.att({ x: ax, pose: S.pose([[0, 'guard'], [.29, 'guard'], [.33, 'reel', 'snap'], [.55, 'guard'], [.61, 'guard'], [.65, 'reel', 'snap'], [.9, 'dazed'], [.98, 'dazed'], [1.2, 'kneel'], [1.5, 'kneel'], [2, 'guard'], [2.7, 'guard'], [3, 'windup'], [3.15, 'toss', 'snap'], [3.6, 'toss'], [3.88, 'lift'], [4.05, 'clutch'], [4.5, 'guard']]), rot: -.12 * down, tint: flying ? '+empty' : null });
       if (S.s < 3.55) S.def({ x: bx, pose: S.pose([[0, 'dazed'], [.2, 'ready'], [.3, 'jab', 'snap'], [.45, 'ready'], [.62, 'cross', 'snap'], [.8, 'crouched'], [.98, 'uppercut', 'snap'], [1.2, 'uppercut'], [1.7, 'guard'], [2.5, 'guard'], [3.2, 'block']]) }); else S.fall(G + 26 * S.o(3.55, 4), S.q(3.55, 4.15), { up: Math.sin(S.q(3.55, 4.15) * Math.PI) * 42 + 9 * S.q(3.9, 4.15) });
       hits.forEach((t, i) => { S.burst(ax + 8, -S.HA * .7, 34, S.q(t, t + .24), '#ffe45c', 10); S.word(['BAM', 'BIFF', 'OOF'][i], ax - 24 + i * 10, -S.HA - 22, t, '#ff8a2a', 17, .34); });
-      S.dizzy(ax, -S.HA * .92, S.on(1.1, 1.9) ? 1 : 0); S.say('A', 'I can do this all day.', 2.02, 1.02);
+      S.dizzy(ax, -S.HA * .92, S.on(1.1, 1.9) ? 1 : 0); S.say('A', p.say, 2.02, 1.02);
       if (flying) { S.line([[sx - (S.s < 3.55 ? 44 : -40), sy + (S.s < 3.55 ? 0 : 14)], [sx, sy]], 15, '#ffffff', .35); const w = 17, q = Math.abs(Math.cos(S.s * 24)) * .5 + .5; [['#c0392b', 1], ['#f4f4f4', .76], ['#c0392b', .54], ['#2a5ad0', .34]].forEach(([col, r], i) => S.oval(sx, sy, w * r, w * r * q, col, 1, i ? null : '#0c0c12')); }
       S.burst(G - 10, -56, 80, S.q(3.55, 3.95), '#ffe45c', 16); S.word('POW!', G + 4, -S.HB - 34, 3.55, '#ffd23f', 40, .95); S.burst(-G + 6, -56, 26, S.q(3.97, 4.15), '#bfe6ff', 8); S.land(G + 30, 4.12);
     } },
@@ -376,7 +388,7 @@
       S.att({ pose: S.pose([[0, 'guard'], [.25, 'windup'], [.4, 'toss', 'snap'], [.8, 'toss'], [1, 'windup'], [1.3, 'crouched'], [1.55, 'crouched'], [1.65, 'uppercut', 'snap'], [2.1, 'uppercut'], [2.6, 'guard']]) });
       if (!launch) S.def({ x: bx, pose: S.pose([[0, 'dazed'], [.5, 'dazed'], [.58, 'reel', 'snap'], [.95, 'reel'], [1.2, 'hug'], [1.6, 'dazed']]) }); else { const k = S.q(1.65, 2.75); S.def({ x: lerp(-G + 50, G + 8, k), up: Math.sin(k * Math.PI) * 150 + 9 * k, rot: k * (TAU + 1.45), mid: k < .9, pose: k < .8 ? 'star' : 'fallen' }); }
       if (S.on(.35, 1.3)) { const n = 12; for (let j = 0; j <= n; j++) S.oval(lerp(-G + 28, tip, j / n), -54 + Math.sin(j * 1.2 + S.s * 22) * 4 * (1 - pull), 6, 3.6, null, 1, p.color || '#d8b84a', 2.6); S.shape([[tip + 14, -54], [tip - 6, -62], [tip - 6, -46]], '#d8dee8'); }
-      S.say('A', p.say || 'GET OVER HERE!', .45, .8); S.burst(-G + 48, -80, 80, S.q(1.65, 2), '#ffb02e', 15); S.fire(-G + 44, -50, 30, 90, pulse(S.q(1.6, 2.1))); S.land(G + 8, 2.75);
+      S.say('A', p.say, .45, .8); S.burst(-G + 48, -80, 80, S.q(1.65, 2), '#ffb02e', 15); S.fire(-G + 44, -50, 30, 90, pulse(S.q(1.6, 2.1))); S.land(G + 8, 2.75);
     } },
     /* A mouth far too big for them. */
     chomp: { dur: 3.4, ko: 1.75, hits: [[.2, 'cast', 'shadow'], [.9, 'cast', 'sonic'], [1.75, 'hit', 'claw'], [3, 'fall']], draw(S, p) {
@@ -520,7 +532,7 @@
       S.att({ x: ax, pose: S.pose(staff ? [[0, 'guard'], [.4, 'lift'], [1.4, 'lift'], [1.55, 'pound', 'snap'], [2.3, 'pound'], [2.9, 'stand']] : [[0, 'guard'], [.8, 'guard'], [1.4, 'chamber'], [1.55, 'sidekick', 'snap'], [2.2, 'sidekick'], [2.8, 'stand']]) });
       c.save(); c.beginPath(); c.rect(-1500, -1100, 3000, 1104); if (f > 0) c.clip(); if (S.s < 2.5) S.def({ x: staff ? G : lerp(G, x, k), up: (staff ? 0 : 26 * pulse(k)) - (staff ? S.HB * 1.3 * S.q(1.7, 2.3) ** 2 : S.HB * 1.3 * f * f), rot: staff ? 0 : .55 * k, noShadow: k > .4, pose: S.s < 1.55 ? S.pose([[0, 'dazed'], [1.2, 'dazed'], [1.5, 'sway']]) : 'star' }); c.restore();
       if (S.on(2.05, 2.8)) S.text('aaaah...', px + 8, 24 - 6 * S.q(2.05, 2.8), 15 * (1 - .5 * S.q(2.05, 2.8)), '#ffffff', 1 - S.q(2.3, 2.8)); if (staff) { S.flash(1.55, .25); S.ring(-G + 20, 0, 190 * S.o(1.55, 2.1), 8 * (1 - S.q(1.55, 2.1)), '#ffffff', 1 - S.q(1.55, 2.1), .3); S.glow(-G + 20, -60, 120, '#ffffff', .6 * S.e(.5, 1.5) * (1 - S.e(1.7, 2.3))); for (let j = 0; j < 8; j++) { const q = S.q(1.6 + j * .03, 2.4); if (q > 0 && q < 1) S.box(G - 60 + j * 16, 6 + 90 * q * q, 13, 9, 1, '#8d8678', 1 - q); } } else S.burst(G - 6, chest(S), 74, S.q(1.55, 1.9), '#ffe45c', 13);
-      S.say('A', p.say || 'Watch your step.', .15, 1.25);
+      S.say('A', p.say, .15, 1.25);
     } },
     /* Picked up by a leg and slapped from side to side like a wet towel. */
     flail: { dur: 3.8, ko: 2.35, hits: [...[.85, 1.25, 1.65, 2, 2.35].map(t => [t, 'hit', 'stomp', 'rocks'])], draw(S, p) {
@@ -528,7 +540,7 @@
       S.att({ x: ax, face: S.on(.45, 2.5) && Math.sin(ang) < 0 ? -1 : 1, pose: S.on(.45, 2.35) ? k > .3 && k < .75 ? 'lift' : 'slam' : S.s < .45 ? 'hug' : S.pose([[2.35, 'slam'], [2.7, 'stand'], [3.6, 'guard']]) });
       if (S.s < .45) S.def({ x: lerp(G, 40, S.e(.3, .45)), pose: 'dazed' }); else if (!last) S.def({ x: ax + Math.sin(ang) * 32, up: 26 + Math.cos(ang) * 40, rot: ang, pose: 'star', noShadow: 1 }); else S.def({ x: lerp(ax + 50, G, S.o(2.35, 2.6)), up: 6, rot: 1.45, pose: 'fallen', sy: .9 });
       at.forEach((t, j) => { const x = ax + (j % 2 ? 1 : -1) * 78 * (j === 4 ? -1 : 1); const xx = j === 4 ? 74 : x; S.burst(xx, -8, 62, S.q(t, t + .26), '#ffe45c', 11); S.land(xx, t, 60); S.word(['SLAM', 'SLAM', 'SLAM', 'SLAM', 'SMASH!'][j], xx, -66, t, '#8fe06a', j === 4 ? 28 : 17, .42); if (S.s > t) for (let q = 0; q < 4; q++) S.line([[xx, 2], [xx + Math.cos(q * 1.6 + j) * 34, 2 + Math.sin(q * 1.6 + j) * 9]], 2.4, '#2a1c10', .7); });
-      S.say('A', p.say || 'Puny god.', 2.75, .9);
+      S.say('A', p.say, 2.75, .9);
     } },
     /* Turned into a sweet, and eaten. */
     candy: { dur: 3.6, ko: 1.35, hits: [[.4, 'cast', 'spell'], [1.35, 'hit', 'spell', 'star'], [2.3, 'block'], [3.2, 'fall']], draw(S, p) {
@@ -536,7 +548,7 @@
       S.att({ pose: S.pose([[0, 'guard'], [.35, 'temple'], [1.35, 'temple'], [1.7, 'lift'], [2.2, 'roar'], [2.4, 'stand'], [3.4, 'guard']]), sx: 1 + .1 * pulse(S.q(2.3, 2.7)) });
       if (S.s < 1.35) S.def({ pose: S.pose([[0, 'dazed'], [.6, 'armsUp']]), x: G + (zap ? Math.sin(S.s * 55) * 3 : 0), tint: zap && Math.floor(S.s * 12) % 2 ? 'candy' : null, sx: 1 - .3 * S.q(1.1, 1.35), sy: 1 - .5 * S.q(1.1, 1.35) }); else if (S.s < 2.27) { S.c.save(); S.c.translate(x, y); S.c.rotate(k * 7); S.shape([[-15, 0], [-31, -12], [-31, 12]], col); S.shape([[15, 0], [31, -12], [31, 12]], col); S.oval(0, 0, 18, 15, '#ffffff', 1, '#0c0c12'); S.oval(0, 0, 11, 9, col, 1); S.c.restore(); } else if (S.s > 2.75) { const q = S.q(2.75, 3.15); S.def({ x: lerp(-G + 30, G, q), up: 50 * (1 - q) + 70 * pulse(q) + 9 * q, rot: q * (TAU + 1.45), mid: q < .9, pose: 'fallen', tint: 'candy' }); }
       if (zap) { const w = []; for (let i = 0; i <= 14; i++) w.push([lerp(-G + 12, G, i / 14), lerp(-S.HA * .85, chest(S), i / 14) + Math.sin(i * 1.7 - S.s * 30) * 9]); S.line(w, 7, col, .8); S.line(w, 2.4, '#ffffff'); }
-      S.burst(G, -20, 70, S.q(1.35, 1.7), col, 14); S.word('GULP!', -G + 6, -S.HA - 34, 2.27, col, 22, .55); S.say('A', p.say || 'I\'ll eat you up!', .05, .85); S.land(G, 3.15);
+      S.burst(G, -20, 70, S.q(1.35, 1.7), col, 14); S.word('GULP!', -G + 6, -S.HA - 34, 2.27, col, 22, .55); S.say('A', p.say, .05, .85); S.land(G, 3.15);
     } },
     /* Sucked in, whole. */
     inhale: { dur: 3.6, ko: 1.75, hits: [[.3, 'cast', 'wind'], [.9, 'cast', 'wind'], [1.75, 'block'], [2.7, 'cast', 'star'], [3.2, 'fall']], draw(S, p) {
@@ -608,7 +620,7 @@
       const flag = S.o(.9, 1.02) * (S.s < 2.75 ? 1 : 0), x = -G + 38, y = -56, away = S.o(2.75, 3); S.att({ pose: S.pose([[0, 'stand'], [.4, 'aim'], [2.7, 'aim'], [2.78, 'raise', 'snap'], [3.2, 'armsUp'], [3.8, 'stand']]), tint: '+empty' });
       if (S.s < 2.75) S.def({ pose: S.pose([[0, 'dazed'], [.45, 'armsUp'], [1.3, 'armsUp'], [1.7, 'stand'], [2.6, 'stand']]) }); else S.fall(G, S.o(2.75, 3.3));
       S.box(x - 6, y - 5, 34, 9, 2, '#5a3a8a'); S.box(x - 6, y, 9, 16, 2, '#5a3a8a'); if (flag > 0) { S.line([[x + 28, y - 1], [x + 28 + 34 * flag, y - 1]], 2, '#8a5a30'); S.box(x + 32, y, 44 * flag, 27, 1, '#ffffff'); if (flag > .8) S.text('BANG!', x + 54, y + 14, 12, '#d63a34', 1, null); }
-      S.say('B', 'Phew...', 1.7, .8); S.say('A', p.say || 'Ha ha ha!', 3, .9); if (away > 0 && away < 1) { S.line([[x + 28, y], [G - 10, chest(S)]], 5 * (1 - away), '#ffe08a'); S.line([[x + 62 + 50 * away, y - 30 * away], [x + 84 + 60 * away, y - 34 * away]], 3, '#8a5a30'); } S.burst(x + 32, y, 34, S.q(2.75, 2.95), '#ffe45c', 10); S.burst(G - 6, chest(S), 70, S.q(2.77, 3.1), '#ffe45c', 12); S.word('BANG!', G - 10, -S.HB - 34, 2.76, '#9a5ae0', 34, .7); S.land(G + 12, 3.3);
+      S.say('B', 'Phew...', 1.7, .8); S.say('A', p.say, 3, .9); if (away > 0 && away < 1) { S.line([[x + 28, y], [G - 10, chest(S)]], 5 * (1 - away), '#ffe08a'); S.line([[x + 62 + 50 * away, y - 30 * away], [x + 84 + 60 * away, y - 34 * away]], 3, '#8a5a30'); } S.burst(x + 32, y, 34, S.q(2.75, 2.95), '#ffe45c', 10); S.burst(G - 6, chest(S), 70, S.q(2.77, 3.1), '#ffe45c', 12); S.word('BANG!', G - 10, -S.HB - 34, 2.76, '#9a5ae0', 34, .7); S.land(G + 12, 3.3);
     } },
     /* Look into my eyes. */
     stare: { dur: 3.9, ko: 2.7, hits: [[.4, 'block'], [.9, 'cast', 'fire'], [1.6, 'cast', 'fire'], [3.3, 'fall']], draw(S, p) {
@@ -639,7 +651,7 @@
     curse: { dur: 2.9, ko: 1.15, hits: [[.3, 'cast', 'spell'], [.95, 'cast', 'spell'], [1.15, 'hit', 'spell', 'dark'], [2, 'fall']], draw(S, p) {
       const col = p.color || '#58ff6a', k = S.q(.95, 1.12); S.fill('#02060a', .6 * S.e(.2, .8) * (1 - S.e(1.6, 2.2))); S.att({ pose: S.pose([[0, 'stand'], [.4, 'windup'], [.9, 'windup'], [.98, 'toss', 'snap'], [1.7, 'toss'], [2.4, 'stand']]) });
       const f = S.q(1.35, 1.9) ** 2; S.def({ pose: S.s < 1.15 ? 'dazed' : 'stand', rot: f * 1.45, up: 9 * f, tint: S.on(1.12, 1.3) ? 'white' : S.on(1.3, 1.9) ? 'ghost' : null, bones: S.on(1.2, 1.28) ? { col: '#d8ffe0' } : 0 });
-      if (S.on(.4, .95)) S.glow(-G - 10, -S.HA * .9, 44 * S.e(.4, .9), col, 1); if (S.on(.95, 1.3)) for (let j = 0; j < 3; j++) S.bolt(-G + 38, -52, lerp(-G + 38, G, k), lerp(-52, chest(S), k), col, 5, j + Math.floor(S.s * 24) * 3); S.burst(G, chest(S), 110, S.q(1.12, 1.6), col, 18); S.flash(1.12, .3, col, .7); S.say('A', p.say || 'Avada Kedavra!', .1, 1.1); S.land(G + 24, 1.9);
+      if (S.on(.4, .95)) S.glow(-G - 10, -S.HA * .9, 44 * S.e(.4, .9), col, 1); if (S.on(.95, 1.3)) for (let j = 0; j < 3; j++) S.bolt(-G + 38, -52, lerp(-G + 38, G, k), lerp(-52, chest(S), k), col, 5, j + Math.floor(S.s * 24) * 3); S.burst(G, chest(S), 110, S.q(1.12, 1.6), col, 18); S.flash(1.12, .3, col, .7); S.say('A', p.say, .1, 1.1); S.land(G + 24, 1.9);
     } },
     /* Two beams meet in the middle; one of them has to give. */
     clash: { dur: 4, ko: 2.7, hits: [[.4, 'cast', 'spell'], [1.1, 'cast', 'lightning'], [1.8, 'cast', 'lightning'], [2.7, 'hit', 'spell', 'star']], draw(S, p) {
@@ -675,12 +687,12 @@
       if (S.on(.6, 2.35)) for (let j = 3; j > 0; j--) body(clamp(lean - j * .13 * (.6 + .4 * Math.sin(S.s * 5)), 0, 1), .16); body(lean, 1);
       // The bullets crawl past just above him, each with rings of air behind it.
       for (let j = 0; j < 6; j++) { const t0 = .4 + j * .2, x = G - 46 - 118 * (S.s - t0), slow = S.s - t0, y = -H * .52 - (j % 3) * 13; if (slow < 0 || x < -330 || S.s > 2.7) continue; S.shape([[x - 8, y], [x - 3, y - 3.4], [x + 5, y - 3.4], [x + 5, y + 3.4], [x - 3, y + 3.4]], '#e8b53a', 1, '#0c0c12', 1.3); for (let i = 1; i < 7; i++) if (x + i * 13 < G - 40) S.oval(x + i * 13, y, 2.4 + i * .5, 5 + i * 1.5, null, .5 * (1 - i / 8), '#dfffe8', 1.3); }
-      S.say('A', p.say || 'My turn.', 2.12, .8); S.burst(G, chest(S), 115, S.q(3.1, 3.45), '#8dffb0', 18); S.flash(3.1, .18); S.word('WHOA!', G - 24, -S.HB - 40, 3.11, '#2fd06a', 28, .75);
+      S.say('A', p.say, 2.12, .8); S.burst(G, chest(S), 115, S.q(3.1, 3.45), '#8dffb0', 18); S.flash(3.1, .18); S.word('WHOA!', G - 24, -S.HB - 40, 3.11, '#2fd06a', 28, .75);
     } },
     /* Turns to whoever is watching, and asks. */
     fourthwall: { dur: 4.4, ko: 3.1, hits: [[2.2, 'cast', 'blade'], [2.6, 'block', 'blade'], [2.8, 'block', 'blade'], [3.1, 'hit', 'blade'], [3.6, 'fall']], draw(S, p) {
       const near = S.e(2.1, 2.45), ax = lerp(-G, G - 48, near) - (2 * G - 48) * S.e(3.6, 4.1), z = 1 + .55 * S.e(.25, .6) * (1 - S.e(1.75, 2.1)); if (S.s < 3.1) S.def({ pose: S.pose([[0, 'dazed'], [.8, 'stand'], [2.4, 'stand'], [2.6, 'reel', 'snap'], [2.8, 'sway', 'snap']]) }); else S.fall(G, S.o(3.1, 3.55));
-      S.att({ x: ax, sx: z, sy: z, pose: S.pose([[0, 'guard'], [.4, 'temple'], [1, 'fist'], [1.8, 'temple'], [2.4, 'cutHigh'], [2.6, 'cutDown', 'snap'], [2.8, 'cutUp', 'snap'], [3, 'cutHigh'], [3.1, 'cutDown', 'snap'], [3.5, 'cutDown'], [3.9, 'armsUp'], [4.3, 'guard']]) }); S.say('A', p.say || 'You are still watching, right?', .3, 1.5, (z - 1) * S.HA); S.say('B', 'Who are you talking to?', 1.1, .95);
+      S.att({ x: ax, sx: z, sy: z, pose: S.pose([[0, 'guard'], [.4, 'temple'], [1, 'fist'], [1.8, 'temple'], [2.4, 'cutHigh'], [2.6, 'cutDown', 'snap'], [2.8, 'cutUp', 'snap'], [3, 'cutHigh'], [3.1, 'cutDown', 'snap'], [3.5, 'cutDown'], [3.9, 'armsUp'], [4.3, 'guard']]) }); S.say('A', p.say, .3, 1.5, (z - 1) * S.HA); S.say('B', 'Who are you talking to?', 1.1, .95);
       [2.6, 2.8, 3.1].forEach((t, i) => { S.slash(G, chest(S), 56, i % 2 ? 1.4 : -1.8, i % 2 ? -1.6 : 1.4, S.q(t - .06, t + .2), i % 2 ? '#ffffff' : '#ff4b4b', 16); S.burst(G, chest(S), 40 + i * 24, S.q(t, t + .25), '#ffe45c', 11); }); S.word('KO, baby!', G - 14, -S.HB - 34, 3.1, '#e0302a', 25, .85); S.land(G + 10, 3.55);
     } },
     /* A smoke bomb, both of them gone, and when it clears one of them is tied up. He does not kill. */
@@ -693,7 +705,7 @@
       if (smoke > 0) for (let j = 0; j < 46; j++) { const a = S.hash(j) * TAU, r = 165 * Math.sqrt(S.hash(j + 50)) * S.o(.6, 1.1), dr = S.e(2.2, 3) * 46; S.dot(Math.cos(a) * r * 1.05 + Math.sin(S.s * 1.6 + j) * 8, -58 + Math.sin(a) * r * .62 - dr, (26 + 20 * S.hash(j + 9)) * (.6 + .4 * S.o(.6, 1.1)), ['#4a4e5c', '#6b7080', '#393c48', '#838999'][j % 4], .93 * smoke); }
       for (const [t, w, x2] of [[1.2, 'THWACK', -40], [1.45, 'BIFF', 46], [1.7, 'ZIP', 4]]) S.word(w, x2, -70 - (t * 40 % 30), t, '#ffd23f', 18, .36);
       if (S.on(1.05, 2.1)) for (const d of [-1, 1]) S.shape([[-30 + d * 5 - 4, -96], [-30 + d * 5 + 4, -98], [-30 + d * 5 + 2, -92]], '#ffffff', pulse(S.q(1.05, 2.1)), null);
-      S.say('A', p.say || 'I am the night.', 2.75, 1.25); S.flash(.6, .14);
+      S.say('A', p.say, 2.75, 1.25); S.flash(.6, .14);
     } },
     /* Up, and up, and out. Nobody gets hurt; they are just very far away. */
     orbit: { dur: 5.6, ko: 3.9, hits: [[.35, 'block'], [.75, 'cast', 'wind'], [1.4, 'cast', 'missile'], [2.5, 'cast', 'wind'], [3.9, 'hit', 'spell', 'star']], draw(S, p) {
@@ -708,7 +720,7 @@
       const bob = Math.sin(S.s * 2.2) * 5; if (climb) { for (let j = 0; j < 12; j++) { const q = (S.s * 3 + S.hash(j + 7)) % 1, x = (S.hash(j + 30) - .5) * 300; S.line([[x, -300 + q * 440], [x, -240 + q * 440]], 2.4, '#ffffff', .6 * a * (1 - S.e(2.4, 3.1))); } }
       const fx = lerp(0, 46, S.e(3.1, 3.9)), spin = Math.max(0, S.s - 3.1) * .55; S.def({ x: 14 + fx, up: 34 + (S.s > 3.1 ? bob : 0), rot: S.s > 3.1 ? spin : 0, mid: 1, pose: S.s > 3.1 ? 'star' : 'hang', noShadow: 1, alpha: 1 - S.q(4.95, 5.15) });
       if (S.s < 3.95) S.att({ x: -18 - 20 * S.e(3.05, 3.3) - 290 * leave, up: 34 + 14 * cruise + 170 * leave * -1, rot: leave ? -1.1 * S.q(3.35, 3.5) : 0, mid: 1, face: leave ? -1 : 1, pose: S.s < 3.05 ? 'hug' : S.s < 3.35 ? 'point' : 'fist', noShadow: 1 });
-      if (S.on(3.12, 3.7)) S.say('A', p.say || 'Stay out of trouble.', 3.05, .8, 34);
+      if (S.on(3.12, 3.7)) S.say('A', p.say, 3.05, .8, 34);
       if (S.s > 3.9) { const z = 1 + .8 * (1 - S.o(3.9, 4.1)); S.text('KO', -86, -150, 66 * z, '#ff4a3d', (1 - S.q(4.9, 5)) * S.q(3.9, 4), '#ffffff'); }
     } },
     /* Fired up into the air first, and a bomb waiting for them there. */
@@ -738,7 +750,7 @@
       const body = (x, y, rot, more) => { S.def({ x, up: -y - H * .5, rot, mid: 1, pose: wrap > .5 ? 'stand' : 'dazed', noShadow: 1, ...more }); if (wrap > .05) { S.c.save(); S.c.translate(x, y); S.c.rotate(rot); S.box(-20, 0, 40, H * .46 * wrap, 12, '#eef2fa', .95); for (let j = 0; j < 5 * wrap; j++) S.line([[-19, 5 + j * 8], [19, 5 + j * 8 + (j % 2 ? 7 : -4)]], 1.6, '#aab4c8'); S.c.restore(); } };
       if (S.s < 1.05) body(G, -H * .5, 0); else if (swing) { S.line([[-G + 34, -58], [cx, cy]], 3.4, '#f4f6ff'); body(cx, cy, -an * 1.05); S.streaks(cx, cy, 60, 40, '#ffffff', .8, 6); } else if (stuck) { const x = wx - 20, y = -84; for (let j = 0; j < 9; j++) { const a = j / 9 * TAU; S.line([[x, y], [x + Math.cos(a) * 62, y + Math.sin(a) * 62]], 2.4, '#f4f6ff'); } for (const q of [24, 42, 58]) S.oval(x, y, q, q, null, 1, '#f4f6ff', 2); body(x, y, .12, { sx: 1 - .25 * (1 - S.q(2.05, 2.25)) }); } else { const f = S.q(3.3, 3.55); S.def({ x: lerp(wx - 20, G + 10, f), up: lerp(40, 9, f * f), rot: 1.45 * f, pose: 'fallen' }); }
       for (const t of [.34, .6]) { const q = S.q(t, t + .14); if (q > 0 && q < 1) S.line([[-G + 36, -54], [lerp(-G + 36, G, q), chest(S)]], 4, '#f4f6ff'); }
-      S.burst(wx - 20, -84, 105, S.q(2.05, 2.4), '#ffffff', 16); S.shards(wx - 10, -84, 100, S.q(2.05, 2.8), '#a5523c', 14, 9); S.word('THWIP!', -G + 34, -112, .36, '#e0302a', 21, .55); S.word('SPLAT!', wx - 40, -176, 2.05, '#ffd23f', 29, .8); S.say('A', p.say || 'Just hang out here.', 2.35, .95);
+      S.burst(wx - 20, -84, 105, S.q(2.05, 2.4), '#ffffff', 16); S.shards(wx - 10, -84, 100, S.q(2.05, 2.8), '#a5523c', 14, 9); S.word('THWIP!', -G + 34, -112, .36, '#e0302a', 21, .55); S.word('SPLAT!', wx - 40, -176, 2.05, '#ffd23f', 29, .8); S.say('A', p.say, 2.35, .95);
     } },
     /* The double blade spins into a wheel, and the wheel goes through them. */
     sabermill: { dur: 3.7, ko: 2.35, hits: [[.25, 'cast', 'saber'], [.8, 'cast', 'saber'], [1.35, 'block', 'blade'], [1.55, 'block', 'blade'], [1.75, 'block', 'blade'], [2.35, 'hit', 'saber'], [3.05, 'fall']], draw(S, p) {
@@ -794,7 +806,7 @@
       if (S.on(2.35, 4.4)) { if (S.s < 2.95) finger(lerp(G - 34, 2 * G + 14, S.q(2.4, 2.95)), lerp(-H * .5, -92, S.q(2.4, 2.95)) - 60 * pulse(S.q(2.4, 2.95)), S.s * 12); else { finger(gx - (S.s < 3.7 ? 14 : -22), -S.HA * .95 - 6, -.9); if (S.s < 3.75) S.glow(gx - 14, -S.HA * .95 - 6, 46, '#ffe45c', .6); } }
       for (const [t, w, x, c2] of [[.95, 'GET OFF!', 34, '#8d95a3'], [2.35, 'CHOMP!', -50, '#ff8a2a']]) S.word(w, G + x, -H - 52, t, c2, t > 2 ? 30 : 16, .75);
       S.burst(G - 32, -H * .5, 58, S.q(2.35, 2.65), '#ffe45c', 13);
-      if (S.on(3, 4.3)) { S.c.save(); S.c.translate(3 * G + 44, 0); S.say('A', p.say || 'My precious!', 3, 1.2); S.c.restore(); }
+      if (S.on(3, 4.3)) { S.c.save(); S.c.translate(3 * G + 44, 0); S.say('A', p.say, 3, 1.2); S.c.restore(); }
       S.land(G - 16, 3.2); S.land(-G, .36, 26);
       if (S.s > 4.5) S.att({ x: lerp(-G - 200, -G, S.o(4.5, 4.9)), pose: 'crouched', alpha: S.q(4.5, 4.65) });
     } },
@@ -853,7 +865,7 @@
       A(); S.streaks(x - 18, -48, 95, 62, '#ffffff', S.on(.25, .72) ? .85 : 0, 11); for (let j = 0; j < 5; j++) S.land(-G + 24 + j * 24, .2 + j * .11, 20);
       S.slash(G - 4, -H * .92, 46, -2.5, 1.2, S.q(.98, 1.34), col, 15); S.burst(G - 4, -H * .7, 62, S.q(1.12, 1.45), '#ffffff', 14); S.flash(1.12, .12, '#ffffff', .6); S.land(G + 58, 1.48, 34);
       if (S.on(1.25, 2.55)) { const q = S.q(1.25, 1.4); S.line([[G - 13, -H * .66], [G - 13 + 9 * q, -H * .66 + 13 * q]], 3.2, col, 1 - S.q(2.2, 2.55)); }
-      if (S.on(2.5, 3.8)) { S.c.save(); S.c.translate(x + G, 0); S.say('A', p.say || 'Is there no one else?', 2.55, 1.15); S.c.restore(); } S.land(G - 34, 3.13, 62);
+      if (S.on(2.5, 3.8)) { S.c.save(); S.c.translate(x + G, 0); S.say('A', p.say, 2.55, 1.15); S.c.restore(); } S.land(G - 34, 3.13, 62);
     } },
     /* Hands and feet, faster than they can cover up. No powers, just training. */
     flurry: { dur: 4.3, ko: 3.15, hits: [...[.42, .58, .74, .9, 1.08, 1.24, 1.4, 1.58, 1.74, 1.9, 2.05, 2.2, 2.34, 2.48].map((t, i) => [t, i % 3 === 2 ? 'block' : 'hit', i % 4 === 3 ? 'smash' : 'jab']), [3.15, 'hit', 'smash'], [3.95, 'fall']], draw(S, p) {
@@ -883,7 +895,7 @@
       const walk = Math.sin(S.s * 8), off = S.e(2.5, 3.9), home = S.s >= 4.05;
       S.att(home ? { alpha: S.q(4.05, 4.35), pose: 'stand' } : { x: -G - 120 * off, face: S.s > 2.45 ? -1 : 1, alpha: 1 - S.q(3.6, 3.95), pose: S.s > 2.45 ? { ...P.stand, lf: [88 - 16 * walk, 92], lb: [92 + 16 * walk, 96] } : S.pose([[0, 'guard'], [.25, 'chamber'], [.48, 'chamber'], [.62, 'pound', 'snap'], [1, 'pound'], [1.3, 'lift'], [1.9, 'lift'], [1.98, 'fist', 'snap'], [2.4, 'stand']]) });
       S.land(-G + 14, .62, 55); S.burst(-G + 14, -4, 60, S.q(.62, .95), col, 12); S.burst(G, chest(S), 115, S.q(1.95, 2.35), col, 18); S.flash(1.95, .13, '#dff6ff', .6); S.shards(G, chest(S), 100, S.q(1.95, 2.7), ['#c9f1ff', '#ffffff'], 12, 7); S.word(p.word || 'SHING!', G - 4, -tall - 34, 1.97, '#4ab8e8', 29, .85); S.dizzy(G, -H * .95, S.on(3, 3.95) ? 1 : 0);
-      if (S.on(2.4, 3.9)) { S.c.save(); S.c.translate(-120 * off + 30, 0); S.say('A', p.say || 'The cold never bothered me anyway.', 2.5, 1.35); S.c.restore(); }
+      if (S.on(2.4, 3.9)) { S.c.save(); S.c.translate(-120 * off + 30, 0); S.say('A', p.say, 2.5, 1.35); S.c.restore(); }
     } },
     // ---- For those who bend reality itself: the picture, the page or the world changes, not just the opponent.
     /* A few words, and they were never there. */
@@ -896,7 +908,7 @@
       // Their name goes with them, a letter at a time.
       const name = String(S.foe || '').toUpperCase(), left = Math.ceil(name.length * (1 - S.q(1.5, 2.65))); if (left > 0 && S.s > .9) S.text(name.slice(0, left), G, 26, 15, '#ffffff', S.q(.9, 1.2), '#7a1030');
       S.att({ up: 26 * S.e(.3, 1) * (1 - S.e(3.4, 4)), pose: S.pose([[0, 'guard'], [.35, 'armsUp'], [1.2, 'temple'], [1.5, 'palm', 'snap'], [2.8, 'palm'], [3.4, 'stand']]) });
-      S.say('A', p.say || 'No more ' + S.foe + '.', 1.15, 1.5, 26); S.ring(G, chest(S), 230 * S.o(2.7, 3.2), 10 * (1 - S.q(2.7, 3.2)), col, 1 - S.q(2.7, 3.2)); S.glow(G, chest(S), H, col, .4 * k * (1 - white));
+      S.say('A', p.say, 1.15, 1.5, 26); S.ring(G, chest(S), 230 * S.o(2.7, 3.2), 10 * (1 - S.q(2.7, 3.2)), col, 1 - S.q(2.7, 3.2)); S.glow(G, chest(S), H, col, .4 * k * (1 - white));
     } },
     /* It was a story all along, and somebody else has the pen. */
     rewrite: { dur: 5, ko: 3.1, hits: [[.3, 'cast', 'rune'], [.9, 'cast', 'throw'], [1.7, 'cast', 'throw'], [2.6, 'cast', 'throw'], [3.1, 'hit', 'smash'], [3.6, 'fall']], draw(S, p) {
@@ -944,7 +956,7 @@
         if (i === 4) { const b = S.s < 3.9 ? 0 : S.q(3.9, 4.1); if (b < 1) { S.shape([[-34, -24], [-50, -42], [-28, -38]], '#ffd23f'); S.oval(0, -20, 34, 21, '#ffd23f', 1, '#0c0c12'); S.oval(18, -50, 18, 17, '#ffd23f', 1, '#0c0c12'); S.shape([[32, -52], [50, -47], [32, -42]], '#ff8a2a'); S.dot(22, -54, 3.4, '#15151c'); S.oval(-4, -22, 14, 9, '#f2b81e', 1, '#0c0c12', 1.6); } }
         c.restore(); }
       for (const t of [...T, 3.95]) { S.smoke(G, -40, 90, S.q(t - .02, t + .5), '#ffffff', 12); S.burst(G, -44, 70, S.q(t, t + .28), col, 12); }
-      if (S.s > 4) S.fall(G, 1); S.word('SQUEAK!', G - 10, -96, 3.05, '#ffb02e', 25, .75); S.say('A', p.say || 'Much better.', 3.1, 1.1, 14);
+      if (S.s > 4) S.fall(G, 1); S.word('SQUEAK!', G - 10, -96, 3.05, '#ffb02e', 25, .75); S.say('A', p.say, 3.1, 1.1, 14);
     } },
     /* A whole world in the palm of the hand, with one more person in it. */
     snowglobe: { dur: 4.8, ko: 2.6, hits: [[.3, 'cast', 'cosmic'], [1.1, 'cast', 'portal'], [1.9, 'cast', 'wind'], [2.6, 'hit', 'reality', 'star']], draw(S, p) {
@@ -955,7 +967,7 @@
       if (S.s < 4.6) { S.glow(x, y, R * 1.7, col, .5 * cage * (1 - out1)); c.save(); c.translate(x, y); c.scale(z, z); c.translate(-G, H * .5); S.def({ pose, noShadow: k > .05, alpha: 1 - out1, rot: k > 0 && k < 1 ? k * TAU : 0, mid: 1 }); c.restore();
         if (cage > 0) { const a = 1 - out1; S.oval(x, y, R * cage, R * cage, col, .22 * a, '#ffffff', 3); S.oval(x - R * .34, y - R * .4, R * .2, R * .12, '#ffffff', .7 * a, null, 1, -.6); if (k >= 1) { S.box(x - 18, y + R - 5, 36, 11, 3, '#5a3a7a', a); for (let j = 0; j < 12; j++) { const q = (S.s * .6 + S.hash(j)) % 1; S.dot(x + (S.hash(j + 8) - .5) * R * 1.4, y - R * .7 + q * R * 1.4, 1.5, '#ffffff', a); } } } }
       else S.def({ pose: 'fallen', rot: 1.45, up: 9, alpha: S.q(4.6, 4.75) });
-      S.burst(hx, hy - 22, 80, S.q(2.6, 3), col, 14); S.say('A', p.say || 'I will keep you somewhere safe.', 2.85, 1.25);
+      S.burst(hx, hy - 22, 80, S.q(2.6, 3), col, 14); S.say('A', p.say, 2.85, 1.25);
     } },
     /* A handful of sand, and the ground is not there any more. */
     dreamfall: { dur: 5, ko: 3.4, hits: [[.4, 'cast', 'wind'], [1.1, 'block'], [1.5, 'cast', 'reality'], [2.4, 'cast', 'wind'], [3.4, 'hit', 'spell', 'star'], [4.75, 'fall']], draw(S, p) {
@@ -968,7 +980,7 @@
       if (S.s < 1.1) S.def({ pose: S.pose([[0, 'guard'], [.8, 'dazed'], [1.1, 'limp']]) }); else if (S.s < 4.3) S.def({ x: G + Math.sin(S.s * 1.7) * 26, up: 40 + Math.sin(S.s * 2.3) * 18, rot: k * 9, mid: 1, pose: S.s > 3.4 ? 'limp' : 'star', noShadow: 1 }); else { const q = S.q(4.3, 4.75); S.def({ up: 130 * (1 - q * q) + 9 * q, rot: 1.45, pose: 'fallen' }); }
       S.att({ up: 8 * dream + 4 * Math.sin(S.s * 2) * dream, noShadow: dream > .5, pose: S.pose([[0, 'stand'], [.3, 'drawPalm'], [.5, 'palm', 'snap'], [1.2, 'palm'], [1.7, 'stand'], [4.8, 'stand']]) });
       for (let j = 0; j < 3; j++) { const q = (S.s * .8 + j / 3) % 1; if (S.on(3.5, 4.9)) S.text('Z', G + 24 + q * 26, -S.HB * .7 - q * 50, 12 + q * 10, '#ffffff', pulse(q)); }
-      S.say('A', p.say || 'You are already dreaming.', 1.75, 1.5, 8); S.land(G, 4.75);
+      S.say('A', p.say, 1.75, 1.5, 8); S.land(G, 4.75);
     } },
     /* No fight in it at all. A hand held out, and the sound of wings. */
     wings: { dur: 5.2, ko: 3.5, hits: [[1.2, 'cast', 'wind'], [2.2, 'cast', 'wind'], [3.5, 'hit', 'spell', 'star']], draw(S, p) {
@@ -979,7 +991,7 @@
       if (S.s < 3.5) S.def({ pose: S.pose([[0, 'guard'], [.9, 'dazed'], [1.8, 'stand'], [2.6, 'stand'], [3.4, 'limp']]) }); else S.def({ rot: 1.45 * S.e(3.5, 4.3), up: 9 * S.e(3.5, 4.3), pose: MOVES.mix(P.limp, P.fallen, S.e(3.5, 4.3)) });
       S.att({ x: ax, pose: walk ? { ...P.stand, lf: [88 - 16 * walk, 92], lb: [92 + 16 * walk, 96] } : S.pose([[0, 'stand'], [1.5, 'stand'], [1.9, 'point'], [4, 'point'], [4.4, 'stand']]) }); if (shut >= .3) wing(1, 1);
       for (let j = 0; j < 14; j++) { const q = (S.s * .28 + S.hash(j)) % 1, x = G - 40 + (S.hash(j + 7) - .5) * 260 + Math.sin(S.s * 2 + j) * 18; S.c.save(); S.c.translate(x, -210 + q * 215); S.c.rotate(Math.sin(S.s * 2 + j)); S.oval(0, 0, 9, 3, '#3a3a4c', pulse(q) * S.e(1.6, 2.2) * (1 - S.e(4.4, 5)), '#0c0c12', 1); S.c.restore(); }
-      S.c.save(); S.c.translate(ax + G, 0); S.say('A', p.say || 'It\'s time to go.', 1.75, 1.35); S.c.restore();
+      S.c.save(); S.c.translate(ax + G, 0); S.say('A', p.say, 1.75, 1.35); S.c.restore();
     } },
     /* Taken apart, down to the last atom. They look at their hands first. */
     atoms: { dur: 4.4, ko: 2.7, hits: [[.4, 'cast', 'cosmic'], [1.2, 'cast', 'cosmic'], [2.7, 'hit', 'cosmic', 'star']], draw(S, p) {
@@ -1016,7 +1028,7 @@
       if (flat < 1) S.def({ pose: 'dazed', sx: 1 - .9 * flat });
       else if (f < 3) { const w = 34, h = H * [1.1, .56, .34][f], wob = 1 + .06 * Math.sin(S.s * 16); c.save(); c.translate(G, -h / 2); c.scale(wob, 1); S.box(-w, -h / 2, w * 2, h, 1, '#ffffff'); if (f === 0) { c.save(); c.translate(-G, h / 2); S.def({ pose: 'star', noShadow: 1 }); c.restore(); } else for (let j = 0; j < 4 - f; j++) S.line([[-w + 6, -h / 2 + 10 + j * 13], [w - 8, -h / 2 + 10 + j * 13]], 3, ['#2a5ad0', '#c0392b', '#ffd9b0'][j], .5); for (let j = 0; j < 7; j++) S.line([[-w + 3 + j * 10, 0], [-w + 8 + j * 10, 0]], 1.6, '#8d95a3'); c.restore(); }
       else if (S.s < 4.05) { const x = S.s < 3.1 ? lerp(G, ax + (S.s > 2.8 ? 0 : 26), S.e(2.3, 2.6)) : lerp(ax + 30, 480, k), y = S.s < 3.1 ? lerp(-20, -74, S.e(2.3, 2.6)) : -74 - 150 * k + 46 * Math.sin(k * 9), z = S.s < 3.1 ? 1 : 1 - .35 * k; c.save(); c.translate(x, y); c.rotate(-.25 + (S.s > 3.1 ? .3 * Math.cos(k * 9) : 0)); c.scale(z, z); S.shape([[34, 0], [-26, -18], [-15, 0]], '#ffffff'); S.shape([[34, 0], [-15, 0], [-22, 14]], '#dfe5f0'); S.shape([[34, 0], [-26, -4], [-15, 3]], '#bfc8d8', 1, '#0c0c12', 1.4); c.restore(); }
-      S.streaks(lerp(ax + 30, 480, k) - 30, -74 - 150 * k, 90, 20, '#ffffff', S.on(3.12, 4) ? .7 : 0, 5); for (const [t, w] of [[.82, 'FLAT!'], [1.4, 'FOLD'], [1.75, 'FOLD'], [2.1, 'FOLD']]) S.word(w, G + 10, -H - 14, t, col === '#ffffff' ? '#6fa8ff' : col, t < 1 ? 26 : 16, .34); S.say('A', p.say || 'Bon voyage!', 3.15, .85); S.twinkle(270, -190, 3.75);
+      S.streaks(lerp(ax + 30, 480, k) - 30, -74 - 150 * k, 90, 20, '#ffffff', S.on(3.12, 4) ? .7 : 0, 5); for (const [t, w] of [[.82, 'FLAT!'], [1.4, 'FOLD'], [1.75, 'FOLD'], [2.1, 'FOLD']]) S.word(w, G + 10, -H - 14, t, col === '#ffffff' ? '#6fa8ff' : col, t < 1 ? 26 : 16, .34); S.say('A', p.say, 3.15, .85); S.twinkle(270, -190, 3.75);
       if (S.s > 4.05) S.def({ up: 200 * (1 - S.q(4.05, 4.5)), pose: 'fallen', rot: 1.45, sx: 1 });
     } },
     /* Every other version of them turns up at once, and none of them are pleased. */
@@ -1026,7 +1038,7 @@
       at.forEach(([x, y], i) => { const t = .45 + i * .09, o = S.o(t, t + .25) * (1 - S.q(1.4 + i * .04, 1.6 + i * .04)) + S.o(3.4, 3.6) * (1 - S.q(3.9, 4.1)); if (o > 0) S.portal(G + x * 1.35, -46 + y * .9, 17, 34, o, col); });
       if (S.s < 3.05) S.def({ pose: S.pose([[0, 'dazed'], [.8, 'sway'], [1.3, 'armsUp'], [1.7, 'block'], [2.7, 'crouched']]) }); else S.fall(G, 1);
       at.forEach(([x, y], i) => { const t = .75 + i * .08, k = S.e(1.5 + i * .05, 1.72 + i * .05), jab = Math.abs(Math.sin(S.s * 13 + i * 2)), a = S.o(t, t + .2) * go; if (a <= 0) return; const px = lerp(x * 1.35, x * .5, k), py = lerp(-y * .9, Math.max(0, -y * .42), k) * go; S.def({ x: G + px + (heap && k >= 1 ? -Math.sign(x || 1) * 6 * jab : 0), up: Math.max(0, py), face: x > 0 ? 1 : -1, sx: .78, sy: .78, tint: T[i], alpha: a, noShadow: py > 6, pose: k > 0 && S.s < 2.7 ? jab > .5 ? 'cross' : 'overhead' : S.s < 2.9 ? 'guard' : 'fist' }); });
-      for (let j = 0; j < 6; j++) { const t = 1.7 + j * .15; S.burst(G + (S.hash(j) - .5) * 60, -30 - 50 * S.hash(j + 4), 34, S.q(t, t + .2), '#ffffff', 9); } S.burst(G, -46, 115, S.q(2.7, 3.05), col, 18); S.word('DOGPILE!', G - 6, -S.HB - 66, 2.72, col, 27, .8); S.say('A', p.say || 'Meet yourself.', .75, .95); S.land(G, 2.95, 70);
+      for (let j = 0; j < 6; j++) { const t = 1.7 + j * .15; S.burst(G + (S.hash(j) - .5) * 60, -30 - 50 * S.hash(j + 4), 34, S.q(t, t + .2), '#ffffff', 9); } S.burst(G, -46, 115, S.q(2.7, 3.05), col, 18); S.word('DOGPILE!', G - 6, -S.HB - 66, 2.72, col, 27, .8); S.say('A', p.say, .75, .95); S.land(G, 2.95, 70);
     } },
     /* Their whole life runs past, in the wrong direction. */
     ages: { dur: 4.6, ko: 2.9, hits: [[.4, 'cast', 'reality'], [.9, 'block'], [1.3, 'block'], [1.7, 'block'], [2.1, 'block'], [2.9, 'hit', 'spell', 'star']], draw(S, p) {
@@ -1035,7 +1047,7 @@
       S.att({ pose: S.pose([[0, 'guard'], [.35, 'raise'], ...[.8, 1.2, 1.6, 2, 2.4].flatMap((t, i) => [[t, 'circle', 'soft', { af: [i % 2 ? 40 : -90, i % 2 ? 60 : -100] }]]), [2.9, 'fist', 'snap'], [4, 'stand']]) });
       if (back > 0) S.def({ sx: lerp(.45, 1, back), sy: lerp(.45, 1, back), pose: 'fallen', rot: 1.45, up: 9 });
       else { const size = 1 - .55 * k; S.def({ sx: size, sy: size, up: S.s > 2.9 ? 0 : 5 * Math.abs(Math.sin(S.s * 12)) * k, tint: S.s < 2.9 && Math.sin(S.s * 24) > .7 ? 'white' : null, pose: S.s < 2.9 ? S.pose([[0, 'dazed'], [.9, 'reel'], [1.4, 'clutch'], [2, 'armsUp'], [2.9, 'crouched']]) : S.s * 5 % 1 < .5 ? 'kneel' : 'beg' }); if (S.s >= 2.9) { const y = -H * .45 * .66; S.oval(G - 13, y + 7, 6, 6, '#ffb8dc', 1, '#0c0c12', 2); S.oval(G - 18, y + 7, 4, 5, null, 1, '#6fb8ff', 2.4); for (let j = 0; j < 6; j++) { const q = (S.s * 1.8 + j / 6) % 1; S.dot(G + (j % 2 ? 1 : -1) * (8 + 30 * q), y - 6 - 16 * pulse(q) + 22 * q, 2.8, '#8fd8ff', 1 - q); } } }
-      S.burst(G, -34, 85, S.q(2.9, 3.25), col, 15); S.word('WAAAH!', G + 12, -78, 3, '#6fb8ff', 26, .95); S.say('A', p.say || 'Start again.', 2.95, 1);
+      S.burst(G, -34, 85, S.q(2.9, 3.25), col, 15); S.word('WAAAH!', G + 12, -78, 3, '#6fb8ff', 26, .95); S.say('A', p.say, 2.95, 1);
     } },
     /* The picture is lost. Please do not adjust your set. */
     switchoff: { dur: 4.5, ko: 2.55, hits: [[.5, 'cast', 'zap'], [1, 'block'], [1.5, 'block'], [2, 'cast', 'zap'], [2.55, 'hit', 'zap', 'dark']], draw(S, p) {
@@ -1068,7 +1080,7 @@
       if (S.on(.7, 2.65)) { const x = G + sway * 34; c.save(); c.translate(x, y); c.rotate(.5 + sway * .1); S.box(-17, -30, 34, 34, 4, '#ff9ab0'); S.box(-17, -52, 34, 24, 1, '#b8c0c8'); S.box(-17, -250, 34, 200, 1, '#ffcf3a'); S.line([[-6, -250], [-6, -54]], 3, '#e0a81c'); S.line([[6, -250], [6, -54]], 3, '#e0a81c'); c.restore(); for (let j = 0; j < 9; j++) { const q = (S.s * 2.4 + S.hash(j)) % 1; S.oval(x + (S.hash(j + 2) - .5) * 60, y + q * 70, 4, 2, '#ff9ab0', 1 - q, null, 1, j); } }
       // The replacement: a stick figure with a very long face.
       if (d > 0 && S.s < 4.45) { const part = (i, fn) => { if (d > i / 6) fn(); }, L = (pts, w = 4) => S.line(pts, w, ink); part(0, () => S.oval(G, -78, 19, 19, null, 1, ink, 4)); part(1, () => L([[G, -58], [G, -26]])); part(2, () => { L([[G, -26], [G - 14, 0]]); L([[G, -26], [G + 14, 0]]); }); part(3, () => { L([[G, -48], [G - 20, -34]]); L([[G, -48], [G + 20, -34]]); }); part(4, () => { S.dot(G - 7, -81, 2.8, ink); S.dot(G + 7, -81, 2.8, ink); L([[G - 7, -68], [G, -72], [G + 7, -68]], 3); }); part(5, () => { S.shape([[G - 14, -95], [G + 14, -95], [G, -122]], '#ff5a4b', 1, ink, 3); S.dot(G, -122, 5, '#ffd23f'); S.text('LOSER', G, 18, 13, '#e0402f', 1, null); }); const q = 1 - d; if (q > 0) { c.save(); c.translate(G + 16 + Math.sin(S.s * 21) * 14, -60 + Math.cos(S.s * 17) * 36); c.rotate(.5); S.shape([[0, 0], [-5, -14], [5, -14]], ink); S.box(-5, -92, 10, 78, 1, '#ffcf3a'); c.restore(); } } else if (S.s >= 4.45) S.fall(G, 1);
-      S.say('A', p.say || 'Let me fix that.', .5, 1.1);
+      S.say('A', p.say, .5, 1.1);
     } },
     /* They were only ever a puppet, and somebody has the scissors. */
     puppet: { dur: 4.8, ko: 3.1, hits: [[.4, 'cast', 'grip'], [.9, 'block'], [1.4, 'hit', 'jab'], [1.9, 'hit', 'jab'], [2.4, 'hit', 'jab'], [3.1, 'cast', 'blade'], [3.5, 'fall']], draw(S, p) {
@@ -1078,7 +1090,7 @@
       const beat = Math.floor(clamp((S.s - .9) / .5, 0, 4)), dance = ['armsUp', 'cross', 'highkick', 'hook', 'star'][beat]; // made to hit themselves, then to dance
       if (!cut) S.def({ x: hx, up: 8 + Math.max(0, bob), rot: Math.sin(S.s * 4.5) * .12, pose: S.s < .8 ? 'dazed' : dance }); else S.fall(hx, S.q(3.1, 3.5));
       if (drop > 0 && S.s < 4.4) { const a = stage1, y = hy; S.line([[hx - 46, y], [hx + 46, y - 6]], 9, '#8a5a30', a); S.line([[hx - 10, y - 16], [hx + 12, y + 12]], 9, '#8a5a30', a); for (const [x0, x1, y1] of [[-44, -26, .5], [44, 26, .5], [-8, 0, 1], [10, 12, .12]]) { const len = cut ? .35 + .1 * Math.sin(S.s * 11 + x0) : 1; S.line([[hx + x0, y], [hx + lerp(x0, x1, len), lerp(y, -H * y1 - 8, len)]], 1.8, '#f4f1e4', a); } S.box(hx - 26, y - 62, 52, 44, 16, '#ffd9b0', a); for (let j = 0; j < 4; j++) S.box(hx - 25 + j * 13, y - 26, 12, 24, 6, '#ffd9b0', a); S.box(hx - 20, y - 200, 40, 142, 6, col, a); }
-      S.slash(hx, -190, 60, -2.6, .4, S.q(3.02, 3.32), '#ffffff', 12); S.word('SNIP!', hx - 50, -150, 3.12, col, 28, .7); S.say('A', p.say || 'Dance.', .85, .9); S.land(G + 10, 3.5);
+      S.slash(hx, -190, 60, -2.6, .4, S.q(3.02, 3.32), '#ffffff', 12); S.word('SNIP!', hx - 50, -150, 3.12, col, 28, .7); S.say('A', p.say, .85, .9); S.land(G + 10, 3.5);
     } },
     /* The city folds up round them like a box, and they are in every side of it. */
     kaleidoscope: { dur: 4.5, ko: 2.9, hits: [[.4, 'cast', 'reality'], [1, 'hit', 'ice'], [1.6, 'cast', 'reality'], [2.2, 'cast', 'reality'], [2.9, 'hit', 'ice', 'star']], draw(S, p) {
@@ -1442,7 +1454,7 @@
       if (S.s < 2.15) S.def({ up: 26 * pulse(S.q(1.3, 1.95)), pose: S.pose([[0, 'dazed'], [.35, 'stand'], [.7, 'crouched'], [1.35, 'armsUp', 'snap'], [1.8, 'armsUp']]) }); else S.fall(G, S.o(2.2, 2.9));
       let X = G - 24, Y = -12 - 40 * Math.abs(Math.cos(S.s * 9)); if (S.s > .75) { X = G - 8; Y = lerp(-50, hy, S.e(.75, 1.4)); } if (S.s >= 1.72) { const q = S.q(1.72, 1.94), r = S.q(1.94, 2.15); X = r > 0 ? lerp(G + 130, G + 6, r) : lerp(G - 8, G + 130, q); Y = r > 0 ? lerp(-34, -S.HB * .8, r) : lerp(hy, -34, q); } if (S.s >= 2.15) { const q = S.q(2.15, 3.2); X = G - 190 * q; Y = -S.HB * .8 * (1 - q) - 70 * Math.abs(Math.cos(q * 8)) * (1 - q) - 13; }
       ball0(S, X, Y, 13, S.s * 11); S.text('for three...', G + 34, -S.HB - 66, 13, '#ffffff', S.on(.8, 1.6) ? .9 : 0); S.burst(G - 8, hy, 80, S.q(1.72, 2), '#ffffff', 13); S.word('SWAT!', -10, hy - 24, 1.74, '#ffffff', 21, .42); S.burst(G + 4, -S.HB * .8, 95, S.q(2.15, 2.5), col, 14); S.word(p.word || 'REJECTED!', G - 26, -S.HB - 46, 2.17, col, 27, .85);
-      if (p.finger || p.say) S.say('A', p.say || 'No, no, no.', 2.4, 1.1); S.land(G, 2.95);
+      if (p.finger || p.say) S.say('A', p.say, 2.4, 1.1); S.land(G, 2.95);
     } },
     /* Left, right, left, and there go the ankles. */
     crossover: { dur: 4.2, ko: 2.15, hits: [[.4, 'block'], [.75, 'block'], [1.1, 'block'], [1.45, 'block'], [1.8, 'cast', 'wind'], [2.15, 'fall'], [2.6, 'cast', 'throw'], [3.45, 'hit', 'spell', 'star']], draw(S, p) {
@@ -1480,7 +1492,7 @@
       if (S.s < 3.15) S.def({ pose: S.s < 2.7 ? S.pose([[0, 'dazed'], [.4, 'aim'], [2.7, 'aim']]) : 'limp', tint: shot ? 'burnt' : null }); else S.fall(G, S.o(3.3, 3.8), { tint: 'burnt' });
       if (up > 0 && shut && S.s < 3.2) { const pts = [[gx + 24, gy + 3], [gx - 14, gy], [lerp(gx - 52, gx - 40, bend), lerp(gy, gy - 26, bend)], [lerp(gx - 66, gx - 18, bend), lerp(gy, gy - 42, bend)], [lerp(gx - 70, gx + 6, bend), lerp(gy, gy - S.HB * .3 + 2, bend)]]; S.line(pts, 13 * up, '#0c0c12'); S.line(pts, 9 * up, '#8d95a3'); S.line([pts[0], [gx + 2, gy + 1]], 13 * up, '#8a5a30'); if (shot) for (let j = 0; j < 6; j++) S.line([pts[4], [pts[4][0] + Math.cos(j * 1.05) * 17, pts[4][1] + Math.sin(j * 1.05) * 17]], 5, '#8d95a3'); }
       if (p.sign) { const q = S.o(.75, 1) * (1 - S.q(2.7, 2.9)); S.box(-52, -178, 120, 34, 3, '#f8f6ee', q, '#8a5a30'); S.text(p.sign, 8, -160, 13, '#d63a34', q, null); }
-      S.say('B', p.foesay || 'Hold still!', .45, .8); S.say('A', p.say || 'Go ahead. Shoot.', 1.95, .7); S.boom(G - 6, -S.HB * .8, 95, 2.7, .8); S.flash(2.7, .16); S.smoke(G, -S.HB, 60, S.q(2.9, 3.8), '#4a4a52', 9); if (S.on(2.9, 3.4)) for (const d of [-8, 8]) S.dot(G - 6 + d, -S.HB * .72, 4, '#ffffff'); S.word(p.word || 'KABLAM!', G - 30, -S.HB - 50, 2.73, '#ff8a2a', 30, .85); S.land(G, 3.8);
+      S.say('B', p.foesay || 'Hold still!', .45, .8); S.say('A', p.say, 1.95, .7); S.boom(G - 6, -S.HB * .8, 95, 2.7, .8); S.flash(2.7, .16); S.smoke(G, -S.HB, 60, S.q(2.9, 3.8), '#4a4a52', 9); if (S.on(2.9, 3.4)) for (const d of [-8, 8]) S.dot(G - 6 + d, -S.HB * .72, 4, '#ffffff'); S.word(p.word || 'KABLAM!', G - 30, -S.HB - 50, 2.73, '#ff8a2a', 30, .85); S.land(G, 3.8);
     } },
     /* One pie. Then a rather larger pie. tomato: vegetables, from the balcony. */
     pie: { dur: 4, ko: 2.5, hits: [[.5, 'cast', 'throw'], [.9, 'hit', 'water'], [1.2, 'hit', 'water'], [1.5, 'hit', 'water'], [2.5, 'hit', 'water', 'star'], [3.4, 'fall']], draw(S, p) {
@@ -1519,7 +1531,7 @@
         const sx = X + 44, sy = Y(-122), ex = sx + Math.cos(sw + .5) * 34, ey = sy + Math.sin(sw + .5) * 34; S.line([[sx, sy], [ex, ey]], 21, '#0c0c12', on); S.line([[sx, sy], [ex, ey]], 16, '#15151c', on); c.save(); c.translate(ex, ey); c.rotate(sw); S.box(-6, -14, 9, 28, 2, trim, on); S.shape([[4, -8], [104, -6], [122, 0], [104, 6], [4, 8]], '#e8f0fa', on); S.line([[8, 0], [108, 0]], 3, S.on(2.8, 3.6) ? col : '#b8c4d4', on); c.restore(); if (S.on(2.7, 3.55)) S.glow(ex + Math.cos(sw) * 80, ey + Math.sin(sw) * 80, 70, col, S.e(2.7, 3.2) * on);
       }
       S.slash(X + 40, -110, 130, -1.9, .7, S.q(3.36, 3.72), col, 26); if (S.s < 3.55) S.def({ x: G + 14 * S.e(1.4, 2), up: 7 * step, pose: S.pose([[0, 'dazed'], [.95, 'block'], [1.4, 'stand'], [1.8, 'reel'], [2.4, 'armsUp']]) }); else S.away(3.55, 4.85, { tint: 'burnt' }); S.text('...', G + 14, -S.HB - 20, 26, '#ffffff', S.on(2, 2.6) ? 1 : 0);
-      for (const t of [1.6, 2.1]) S.land(X, t, 90); S.boom(G, -40, 130, 3.55, .95, col); S.flash(3.55, .2); S.word(p.word || 'FINAL STRIKE!', G - 40, -S.HB - 52, 3.58, col, 25, .95); S.say('A', p.say || "It's Morphin Time!", .05, .85);
+      for (const t of [1.6, 2.1]) S.land(X, t, 90); S.boom(G, -40, 130, 3.55, .95, col); S.flash(3.55, .2); S.word(p.word || 'FINAL STRIKE!', G - 40, -S.HB - 52, 3.58, col, 25, .95); S.say('A', p.say, .05, .85);
     } },
     /* Does not look back. Nobody cool ever looks back. */
     coolwalk: { dur: 4.3, ko: 2.35, hits: [[.45, 'cast', 'throw'], [1.1, 'block'], [1.6, 'block'], [2.35, 'hit', 'missile', 'explosion'], [2.7, 'hit', 'missile', 'explosion'], [4, 'fall']], draw(S, p) {
@@ -1693,7 +1705,7 @@
       // Back on the ground, where the star came down.
       if (S.s >= 4.85) { const q = S.q(4.85, 5.35); if (q < 1) { const y = -230 * (1 - q * q) - 24, x = G - 90 * (1 - q); S.line([[x - 48, y - 110], [x, y]], 20, col, .5); S.line([[x - 30, y - 70], [x, y]], 9, '#fff3b0'); S.glow(x, y, 46, '#fff6d0', .95); S.star(x, y, 23, '#fff3b0', 1); } else S.fall(G, 1, { tint: null }); }
       S.boom(G, -10, 60, 5.35, .5, '#ffe9a0'); S.land(G, 5.35);
-      S.say('A', p.say || 'I take no stand...', .75, 1.15, (22 + S.HA * .42) * rise); if (S.s > 3) S.say('A', 'Except this once.', 4.05, .95, (22 + S.HA * .42) * rise);
+      S.say('A', p.say, .75, 1.15, (22 + S.HA * .42) * rise); if (S.s > 3) S.say('A', 'Except this once.', 4.05, .95, (22 + S.HA * .42) * rise);
     } },
     /* Kurama: the nine tails fan out, red and blue chakra close into one black ball, down it goes, and out it comes.
        Behind the victim there used to be a mountain. */
@@ -1741,7 +1753,7 @@
       if (behind) S.att({ x: G + 58, face: -1, alpha: here * (1 - left), noShadow: 1, pose: S.pose([[0, 'fist'], [2.8, 'fist'], [3, 'point', 'snap'], [3.4, 'stand']]) }); else S.att({ alpha: S.s < 2 ? 1 - gone : home, noShadow: gone > .3 && home < .7, pose: 'stand' });
       if (S.s < 3) S.def({ x: G + (S.s > 1 ? 1.8 * Math.sin(S.s * 46) : 0), face: S.on(1.15, 1.6) || S.on(1.95, 2.45) ? -1 : 1, pose: S.pose([[0, 'dazed'], [1, 'guard'], [2.4, 'guard'], [2.7, 'armsUp']]), tint: S.on(2.93, 3) ? 'white' : null }); else S.fall(G, S.q(3.05, 3.75));
       for (let i = 0; i < 3; i++) S.ring(-G - 70, -70, 330 * S.o(.95 + i * .16, 1.9 + i * .16), 3, col, .5 * (1 - S.q(.95 + i * .16, 1.9 + i * .16)), .5);
-      S.word('HROOOM!', -40, -150, .95, '#8fd0ff', 25, .9); S.say('D', p.say || 'The wraith!', 1.85, .85);
+      S.word('HROOOM!', -40, -150, .95, '#8fd0ff', 25, .9); S.say('D', p.say, 1.85, .85);
       for (let j = 0; j < 54; j++) { const v = (S.s * (.55 + .5 * S.hash(j)) + S.hash(j * 7)) % 1; S.dot(290 - v * 580 + 30 * Math.sin(j), -250 + S.hash(j * 3) * 250 + v * 40, 1.4 + 2.2 * S.hash(j * 9), '#ffffff', .85 * S.e(.15, .7) * (1 - S.e(4, 4.6))); }
       S.burst(G + 8, chest(S), 104, S.q(3, 3.4), '#ffffff', 16); S.flash(3, .18, '#e8f6ff', .7);
     } },
@@ -1915,7 +1927,7 @@
     ordered: { dur: 4.5, ko: 3.1, hits: [[.5, 'cast', 'wind'], [1.2, 'cast', 'mind'], [1.9, 'cast', 'mind'], [3.1, 'hit', 'mind', 'star'], [3.8, 'fall']], draw(S, p) {
       const col = p.color || '#f0a8e0', near = S.e(.6, 1.15), ax = lerp(-G, G - 46, near) - 90 * S.e(3.4, 4), under = S.on(1.2, 3.6), H = S.HB; S.fill('#1a0c1c', .45 * S.e(.9, 1.3) * (1 - S.e(3.4, 3.9))); const g = S.q(.25, .9); if (g > 0 && g < 1) { S.shape([[-G + 24 + 30 * g, -46 - 70 * pulse(g)], [-G + 34 + 30 * g, -58 - 70 * pulse(g)], [-G + 42 + 30 * g, -44 - 70 * pulse(g)], [-G + 30 + 30 * g, -34 - 70 * pulse(g)]], '#ffffff', 1 - g * .4); }
       S.att({ x: ax, pose: S.pose([[0, 'stand'], [.6, 'stand'], [1.15, 'point'], [2.9, 'point'], [3.4, 'stand']]) }); S.def({ x: G, rot: 1.45 * S.o(3.1, 3.8), up: 9 * S.q(3.1, 3.8), pose: S.s < 3.1 ? S.pose([[0, 'guard'], [1.2, 'stand', 'snap'], [1.6, 'stand'], [1.75, 'raise', 'snap'], [2.2, 'raise'], [2.35, 'armsUp', 'snap'], [2.8, 'stand']]) : 'stand' });
-      for (let j = 0; j < 5; j++) { const v = (S.s * 1.1 + j / 5) % 1; S.ring(G, -H * .78, 12 + 46 * v, 2.6, col, under ? .9 * (1 - v) : 0); } for (const d of [-7, 7]) if (under && S.s < 3.1) S.ring(G - 3 + d, -H * .78, 5, 2, col, 1); const words = [[1.25, p.a || 'Stand up straight.'], [2.05, p.b || 'Hands up.'], [2.75, p.say || 'Now go to sleep.']]; words.forEach(([t, w], i) => { const k = Math.min(S.q(t, t + .1), 1 - S.q(t + (i < 2 ? .6 : .9), t + (i < 2 ? .7 : 1))); S.text(w, (ax + G) / 2, -H - 34, 15, col, k); });
+      for (let j = 0; j < 5; j++) { const v = (S.s * 1.1 + j / 5) % 1; S.ring(G, -H * .78, 12 + 46 * v, 2.6, col, under ? .9 * (1 - v) : 0); } for (const d of [-7, 7]) if (under && S.s < 3.1) S.ring(G - 3 + d, -H * .78, 5, 2, col, 1); const words = [[1.25, p.a || 'Stand up straight.'], [2.05, p.b || 'Hands up.'], [2.75, p.say]]; words.forEach(([t, w], i) => { const k = Math.min(S.q(t, t + .1), 1 - S.q(t + (i < 2 ? .6 : .9), t + (i < 2 ? .7 : 1))); S.text(w, (ax + G) / 2, -H - 34, 15, col, k); });
       for (let j = 0; j < 3; j++) { const v = S.q(3.5 + j * .2, 4.3 + j * .1); if (v > 0 && v < 1) S.text('Z', G + 60 + j * 12, -20 - 60 * v, 13 + j * 4, '#ffffff', pulse(v)); }
     } },
     /* The bullet that takes the long way round. */
@@ -1997,18 +2009,94 @@
 
   const of = (v, p) => typeof v === 'function' ? v(p) : v;
   const LEAD = .6, FREEZE = .16; // the pause before it starts: they square up, everything holds, the name comes up
+  // ------------------------------------------------------------ what any finisher can have on top of its act
+  /* Options every line of the table may use, so that two who share an act still do not look or sound alike:
+   *   say="..."     their own words; $foe becomes the opponent's name. Said by the act where it has a place for it, otherwise over the knockout
+   *   after="..."   said once the other one is down
+   *   shared        several people may say this (Death Eaters, Rangers)
+   *   pace=1.2      faster (or slower) than usual
+   *   drift=leaves  what fills the air and bursts out on the knockout (DRIFT below)
+   *   aura=#rrggbb  a light round the one who does it
+   *   sky=#rrggbb   the colour the whole scene is bathed in
+   *   end=bow       how they stand there afterwards (any pose) */
+  const COMMON = ['say', 'after', 'shared', 'pace', 'drift', 'aura', 'sky', 'end'];
+  const readFor = str => clamp(.55 + str.length * .034, 1, 2.1); // seconds it takes to read
+  const speaks = new Map(), hasOwnPlace = name => { if (!speaks.has(name)) speaks.set(name, /\bp\.say\b/.test(String(ACTS[name].draw))); return speaks.get(name); };
+  const curve = (S, x, y, pts, col, a, w = 1.4) => S.shape(pts.map(q => [x + q[0], y + q[1]]), col, a, '#0c0c12', w);
+  const spin = (r, pts) => pts.map(([x, y]) => [x * Math.cos(r) - y * Math.sin(r), x * Math.sin(r) + y * Math.cos(r)]);
+  const round = (n, f) => Array.from({ length: n }, (_, i) => f(i / n * TAU, i));
+  // draw(S, x, y, r = size, t = turn, col, a = alpha); way: how it moves (1 falls, -1 rises, 0 hangs about); col: its own colours when the act gives none
+  const DRIFT = {
+    leaves: { way: 1, col: ['#7fc45a', '#d8a83a', '#c9563a'], draw: (S, x, y, r, t, col, a) => curve(S, x, y, spin(t, [[-r, 0], [-r * .3, -r * .55], [r, 0], [-r * .3, r * .55]]), col, a) },
+    petals: { way: 1, col: ['#ffb8d8', '#ffffff', '#ff8fc8'], draw: (S, x, y, r, t, col, a) => S.oval(x, y, r * .8, r * .42, col, a, '#0c0c12', 1.2, t) },
+    feathers: { way: 1, col: ['#ffffff', '#d8dee8'], draw: (S, x, y, r, t, col, a) => { curve(S, x, y, spin(t, [[-r * 1.3, 0], [-r * .4, -r * .4], [r, -r * .1], [-r * .4, r * .35]]), col, a); S.line(spin(t, [[-r * 1.5, 0], [r * .7, 0]]).map(q => [x + q[0], y + q[1]]), 1.1, '#0c0c12', a * .7); } },
+    embers: { way: -1, col: ['#ffe27a', '#ff9a3c', '#ff5a2a'], draw: (S, x, y, r, t, col, a) => { S.glow(x, y, r * 1.5, col, a * .8); S.dot(x, y, r * .32, '#fff6d8', a); } },
+    snow: { way: 1, col: ['#ffffff', '#bfe9ff'], draw: (S, x, y, r, t, col, a) => { for (let i = 0; i < 3; i++) { const q = t + i * Math.PI / 3; S.line([[x - Math.cos(q) * r * .7, y - Math.sin(q) * r * .7], [x + Math.cos(q) * r * .7, y + Math.sin(q) * r * .7]], 1.7, col, a); } } },
+    stars: { way: 0, col: ['#ffe45c', '#ffffff'], draw: (S, x, y, r, t, col, a) => S.star(x, y, r * .8, col, a) },
+    hearts: { way: -1, col: ['#ff5a8a', '#ff8fc8'], draw: (S, x, y, r, t, col, a) => heart(S, x, y, r * .7, col, a) },
+    bones: { way: 1, col: ['#f0ead8'], draw: (S, x, y, r, t, col, a) => { const e = spin(t, [[-r, 0], [r, 0]]); S.line(e.map(q => [x + q[0], y + q[1]]), 4, col, a); for (const q of e) for (const d of [-1, 1]) S.dot(x + q[0] + d * Math.sin(t) * 3, y + q[1] - d * Math.cos(t) * 3, 2.9, col, a); } },
+    coins: { way: 1, col: ['#ffd23f'], draw: (S, x, y, r, t, col, a) => S.oval(x, y, Math.max(1, r * .7 * Math.abs(Math.cos(t * 2))), r * .7, col, a, '#8a5a10', 1.8) },
+    notes: { way: -1, col: ['#ffffff', '#8fd0ff', '#ffd23f'], draw: (S, x, y, r, t, col, a) => { S.oval(x, y, r * .42, r * .32, col, a, '#0c0c12', 1.2, -.3); S.line([[x + r * .38, y], [x + r * .38, y - r * 1.2], [x + r * .85, y - r * .8]], 2, col, a); } },
+    bats: { way: -1, col: ['#2a2434', '#4a3a5a'], draw: (S, x, y, r, t, col, a) => { const f = Math.sin(t * 9) * r * .5; curve(S, x, y, [[-r * 1.3, -f], [-r * .5, -r * .2], [-r * .2, -r * .45], [0, -r * .2], [r * .2, -r * .45], [r * .5, -r * .2], [r * 1.3, -f], [r * .5, r * .3], [0, r * .5], [-r * .5, r * .3]], col, a, 1); } },
+    cards: { way: 1, col: ['#ffffff'], draw: (S, x, y, r, t, col, a) => { curve(S, x, y, spin(t, [[-r * .5, -r * .75], [r * .5, -r * .75], [r * .5, r * .75], [-r * .5, r * .75]]), col, a); S.dot(x, y, r * .2, '#e03a34', a); } },
+    runes: { way: -1, col: ['#ffb347', '#8fd0ff'], draw: (S, x, y, r, t, col, a) => { S.ring(x, y, r * .8, 1.6, col, a); const q = [[0, -r * .5], [r * .4, r * .1], [-r * .3, r * .1], [0, r * .5]]; S.line(q.map(v => [x + v[0], y + v[1]]), 1.7, col, a); } },
+    bubbles: { way: -1, col: ['#bfe9ff'], draw: (S, x, y, r, t, col, a) => { S.ring(x, y, r * .7, 1.8, col, a); S.dot(x - r * .25, y - r * .25, r * .15, '#ffffff', a); } },
+    skulls: { way: -1, col: ['#e8e4d8'], draw: (S, x, y, r, t, col, a) => { S.oval(x, y, r * .7, r * .65, col, a, '#0c0c12', 1.5); S.box(x - r * .35, y + r * .3, r * .7, r * .45, 2, col, a); for (const d of [-1, 1]) S.dot(x + d * r * .28, y, r * .18, '#0c0c12', a); } },
+    gears: { way: 1, col: ['#b8c0c8', '#8d95a2'], draw: (S, x, y, r, t, col, a) => { curve(S, x, y, round(16, (an, i) => { const q = i % 2 ? r * .6 : r * .9; return [Math.cos(an + t) * q, Math.sin(an + t) * q]; }), col, a); S.dot(x, y, r * .25, '#0c0c12', a); } },
+    sparks: { way: 0, col: ['#8fd0ff', '#ffe45c'], draw: (S, x, y, r, t, col, a) => S.line([[-r, -r * .5], [-r * .1, r * .05], [r * .05, -r * .35], [r, r * .5]].map(v => [x + v[0], y + v[1]]), 2.2, col, a * (Math.sin(t * 13) > -.3 ? 1 : .15)) },
+    crystals: { way: 0, col: ['#9fe6ff', '#c98bff'], draw: (S, x, y, r, t, col, a) => curve(S, x, y, spin(t * .3, [[0, -r], [r * .45, -r * .1], [0, r], [-r * .45, -r * .1]]), col, a) },
+    webs: { way: 0, col: ['#ffffff'], draw: (S, x, y, r, t, col, a) => { for (let i = 0; i < 4; i++) { const q = t * .2 + i * Math.PI / 4; S.line([[x - Math.cos(q) * r, y - Math.sin(q) * r], [x + Math.cos(q) * r, y + Math.sin(q) * r]], 1, col, a); } S.ring(x, y, r * .5, 1, col, a); S.ring(x, y, r * .85, 1, col, a); } },
+    eyes: { way: 0, col: ['#ffffff', '#ffe45c'], draw: (S, x, y, r, t, col, a) => { const open = Math.abs(Math.sin(t * .8)) < .12 ? .08 : .5; S.oval(x, y, r, r * open, col, a, '#0c0c12', 1.6); S.dot(x, y, r * open * .6, '#0c0c12', a); } },
+    drops: { way: 1, col: ['#58b8ff', '#8fd8ff'], draw: (S, x, y, r, t, col, a) => curve(S, x, y, [[0, -r], [r * .5, r * .2], [r * .3, r * .65], [-r * .3, r * .65], [-r * .5, r * .2]], col, a) },
+    candy: { way: 1, col: ['#ff8fc8', '#8dffb0', '#ffd23f'], draw: (S, x, y, r, t, col, a) => { for (const d of [-1, 1]) curve(S, x, y, spin(t, [[d * r * .4, 0], [d * r, -r * .4], [d * r, r * .4]]), col, a); S.dot(x, y, r * .5, '#0c0c12', a); S.dot(x, y, r * .4, col, a); } },
+    stones: { way: 1, col: ['#8a7a6a', '#6a5a4a'], draw: (S, x, y, r, t, col, a) => curve(S, x, y, round(6, (an, i) => { const q = r * (.55 + .25 * (i % 3) / 2); return [Math.cos(an + t) * q, Math.sin(an + t) * q]; }), col, a) },
+    gems: { way: 0, col: ['#a65cff', '#58a8ff', '#ff5a4b', '#ff9a3c', '#5dbf5a', '#ffd23f'], draw: (S, x, y, r, t, col, a) => { S.glow(x, y, r * 1.5, col, a * .6); S.oval(x, y, r * .45, r * .6, col, a, '#ffffff', 1.3); } },
+    rings: { way: -1, col: ['#ffd23f', '#ffb347'], draw: (S, x, y, r, t, col, a) => S.oval(x, y, r * .8, r * .8 * (.35 + .6 * Math.abs(Math.cos(t))), null, a, col, 3) },
+    moons: { way: 0, col: ['#f4f0d0', '#c9d8ff'], draw: (S, x, y, r, t, col, a) => curve(S, x, y, round(18, (an, i) => i < 10 ? [Math.cos(an + 1.2) * r * .8, Math.sin(an + 1.2) * r * .8] : [Math.cos(an + 1.2) * r * .3 - r * .1, Math.sin(an + 1.2) * r * .3]), col, a) },
+    planets: { way: 0, col: ['#ff9a5a', '#8fd0ff', '#c98bff', '#8dd08a'], draw: (S, x, y, r, t, col, a) => { S.dot(x, y, r * .6, '#0c0c12', a); S.dot(x, y, r * .5, col, a); S.oval(x, y, r, r * .28, null, a, '#f0e0b0', 1.5, -.35); } },
+    pages: { way: 1, col: ['#f4efe0'], draw: (S, x, y, r, t, col, a) => { curve(S, x, y, spin(Math.sin(t) * .8, [[-r * .6, -r * .8], [r * .6, -r * .8], [r * .6, r * .8], [-r * .6, r * .8]]), col, a); for (const d of [-.35, 0, .35]) S.line([[x - r * .35, y + d * r], [x + r * .35, y + d * r]], 1, '#8a8478', a); } },
+    atoms: { way: 0, col: ['#8fd0ff', '#8dffb0'], draw: (S, x, y, r, t, col, a) => { for (const q of [0, 1.05, 2.1]) S.oval(x, y, r, r * .35, null, a, col, 1.3, q + t * .2); S.dot(x, y, r * .2, '#ffffff', a); } },
+    code: { way: 1, col: ['#5dff7a', '#8fe8ff'], draw: (S, x, y, r, t, col, a) => { for (let i = 0; i < 3; i++) S.text(Math.floor(t * 3 + i) % 2 ? '1' : '0', x, y + i * r * .9, r, col, a * (1 - i * .3), null); } },
+    flies: { way: 0, col: ['#3a3a30', '#8dff6a'], draw: (S, x, y, r, t, col, a) => { const j = Math.sin(t * 17) * 3, k = Math.cos(t * 13) * 3; S.dot(x + j, y + k, r * .28, col, a); for (const d of [-1, 1]) S.oval(x + j + d * r * .3, y + k - r * .2, r * .32, r * .14, '#ffffff', a * .6, null, 0, d * .5); } },
+    balls: { way: 1, col: ['#ff8a2a'], draw: (S, x, y, r, t, col, a) => { S.dot(x, y, r * .75, '#0c0c12', a); S.dot(x, y, r * .65, col, a); S.line([[x - r * .6, y], [x + r * .6, y]], 1.2, '#0c0c12', a); S.line([[x, y - r * .6], [x, y + r * .6]], 1.2, '#0c0c12', a); } },
+    fluff: { way: 1, col: ['#ff8fc8', '#8dd05a', '#58b8ff', '#ffb347'], draw: (S, x, y, r, t, col, a) => { for (let i = 0; i < 6; i++) { const q = t + i; S.line([[x, y], [x + Math.cos(q) * r * .7, y + Math.sin(q) * r * .7]], 3, col, a); } } },
+  };
+  const driftCol = (S, f, j) => { const own = DRIFT[f.opts.drift].col; return own[j % own.length]; };
+  // Hanging in the air behind everything, and thrown out from the victim when the blow lands.
+  function drift(S, f, dur) {
+    const d = DRIFT[f.opts.drift], a0 = S.e(0, .5) * (1 - S.q(dur - .35, dur)); if (!d || a0 <= 0) return;
+    for (let j = 0; j < 22; j++) {
+      const h = S.hash(j * 3 + 401), g = S.hash(j * 7 + 402), v = (h + S.s * (.1 + .12 * g)) % 1, x = -330 + 660 * ((g + j * .137) % 1) + Math.sin(S.s * 1.4 + j) * 16, y = d.way > 0 ? -330 + 330 * v : d.way < 0 ? -330 * v : -20 - 300 * h + Math.sin(S.s * 1.7 + j * 2) * 12;
+      d.draw(S, x, y, 7 + 5 * S.hash(j + 403), j * 1.7 + S.s * (1 + g), driftCol(S, f, j), .8 * a0 * (d.way ? pulse(v) : .55 + .45 * Math.sin(S.s * 2 + j * 1.9)));
+    }
+  }
+  function driftBurst(S, f, ko) {
+    const d = DRIFT[f.opts.drift], k = S.q(ko, ko + 1.15); if (!d || k <= 0 || k >= 1) return;
+    for (let j = 0; j < 16; j++) { const an = (j + S.hash(j + 411)) / 16 * TAU, r = 150 * out(k) * (.45 + .75 * S.hash(j * 5 + 412)); d.draw(S, G + Math.cos(an) * r, Math.min(-3, chest(S) + Math.sin(an) * r * .8 + (d.way > 0 ? 60 : -24) * k * k), 9 + 5 * S.hash(j + 413), j + S.s * 4, driftCol(S, f, j), 1 - k * k); }
+  }
+
   // How long an act takes and when it lands, for the timeline.
-  function plan(name, p = {}) { const A = ACTS[name]; return { lead: LEAD, freeze: FREEZE, dur: of(A.dur, p), ko: of(A.ko, p), hits: of(A.hits, p).map(h => h.slice()) }; }
+  function plan(name, p = {}) {
+    const A = ACTS[name], v = p.pace || 1, ko = of(A.ko, p); let dur = of(A.dur, p); if (p.say && !hasOwnPlace(name)) dur = Math.max(dur, ko + .45 + readFor(p.say));
+    if (p.after) dur = Math.max(dur, ko + .75 + readFor(p.after));
+    return { lead: LEAD, freeze: FREEZE, dur: dur / v, ko: ko / v, hits: of(A.hits, p).map(h => [h[0] / v, ...h.slice(1)]) };
+  }
   /* Draws the finisher `f` ({ act, opts }) at `s` seconds after the act began (negative during the pause before it). */
   function play(o, f) {
-    const S = stage(o); o.c.save(); o.c.lineCap = 'round';
+    const p = f.opts || {}, A = ACTS[f.act], v = p.pace || 1, ko = of(A.ko, p), dur = plan(f.act, p).dur * v, S = stage(o.s > 0 ? { ...o, s: o.s * v, talk: 2.1 } : o); o.c.save(); o.c.lineCap = 'round';
     try {
-      if (o.s < 0) { S.fill('#000000', .35 * clamp((o.s + LEAD) / .15, 0, 1)); S.def({ pose: 'dazed' }); S.dizzy(G, -S.HB * .94); S.att({ pose: 'guard' }); S.flash(FREEZE - LEAD, .2, '#ffffff', .5); }
-      else { S.fill('#000000', .35 * (1 - clamp(o.s / .4, 0, 1))); ACTS[f.act].draw(S, f.opts || {}); }
+      if (o.s < 0) { S.fill('#000000', .35 * clamp((o.s + LEAD) / .15, 0, 1)); S.def({ pose: 'dazed' }); S.dizzy(G, -S.HB * .94); S.att({ pose: 'guard' }); S.flash(FREEZE - LEAD, .2, '#ffffff', .5); return; }
+      S.fill('#000000', .35 * (1 - clamp(o.s / .4, 0, 1))); if (p.sky) S.fill(p.sky, .42 * S.e(.1, .7) * (1 - S.q(dur - .4, dur))); if (p.drift) drift(S, { opts: p }, dur);
+      const att = S.att, from = Math.max(ko + .55, dur - 1.15), e = p.end ? S.e(from, from + .3) : 0;
+      S.att = q => {
+        if (p.aura && q.alpha !== 0) S.glow((q.x === undefined ? -G : q.x), -(q.up || 0) - S.HA * .5, S.HA * (.85 + .07 * Math.sin(S.s * 9)), p.aura, .6 * S.e(.1, .5) * (q.alpha === undefined ? 1 : q.alpha));
+        if (e > 0) { const was = typeof q.pose === 'string' ? P[q.pose] : q.pose || P.guard; q = { ...q, pose: MOVES.mix(was, P[p.end], e) }; } att(q);
+      };
+      A.draw(S, p); if (p.drift) driftBurst(S, { opts: p }, ko); if (p.say && !hasOwnPlace(f.act)) S.say('A', p.say, ko + .35, readFor(p.say)); if (p.after) S.say('A', p.after, ko + .65, readFor(p.after));
     } finally { o.c.restore(); }
   }
 
-  const api = { ACTS, OBJ, RIDE, DROP, POSES: P, TINT, LEAD, FREEZE, G, plan, play };
+  const api = { ACTS, COMMON, DRIFT, OBJ, RIDE, DROP, POSES: P, TINT, LEAD, FREEZE, G, plan, play };
   if (root) root.DA_FINISHER_ACTS = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : typeof globalThis !== 'undefined' ? globalThis : null);

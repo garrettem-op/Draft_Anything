@@ -19,44 +19,44 @@
   const LINES = `
 // The owner's own designs
 starwars:Darth Vader | Force Choke | choke color=#ff4b4b say="I find your lack of faith disturbing." | @ (GMAN) Star Wars (1977)
-starwars:Obi-Wan Kenobi | The High Ground | highground color=#58b8ff | @ (GMAN) Revenge of the Sith (2005)
+starwars:Obi-Wan Kenobi | The High Ground | highground color=#58b8ff say="I have the high ground!" | @ (GMAN) Revenge of the Sith (2005)
 starwars:Luke Skywalker | Mercy | mercy color=#5dff7a | @ (GMAN) Return of the Jedi (1983)
-mcu:Doctor Strange | Portal Shove | portal color=#ffb347 | @ (GMAN) https://comicbook.com/marvel/news/avengers-infinity-war-doctor-strange-spells-used
+mcu:Doctor Strange | Portal Shove | portal color=#ffb347 drift=runes say="Mind the gap, $foe." | @ (GMAN) https://comicbook.com/marvel/news/avengers-infinity-war-doctor-strange-spells-used
 mcu:Doctor Strange > god | I've Come to Bargain | timeloop | @ (GMAN) Doctor Strange (2016)
-mcu:Captain America | I Can Do This All Day | allday | @ (GMAN) Captain America: The First Avenger (2011)
-mcu:Falcon|Captain America (Sam Wilson) | I Can Do This All Day | allday | @ (GMAN) same finisher, new shield
+mcu:Captain America | I Can Do This All Day | allday say="I can do this all day." | @ (GMAN) Captain America: The First Avenger (2011)
+mcu:Falcon|Captain America (Sam Wilson) | I Can Do This All Day | allday say="The only power I have is that I believe we can do better." | @ (GMAN) same finisher, new shield
 mcu:Thanos|Infinity Gauntlet Thanos | The Snap | dust say="I am inevitable." | @ (GMAN) Avengers: Endgame (2019)
-dc:Batman | I Am the Night | smokebomb | @ (GMAN) Batman: The Animated Series; he does not kill
-dc:Superman | Lost in Orbit | orbit | @ (GMAN) he does not kill either
+dc:Batman | I Am the Night | smokebomb say="I am the night." | @ (GMAN) Batman: The Animated Series; he does not kill
+dc:Superman | Lost in Orbit | orbit say="Stay out of trouble." | @ (GMAN) he does not kill either
 games:Pikachu | Thunder | zap sky say="Pikaaa... CHUUU!" color=#ffe45c | @ (GMAN) https://www.ssbwiki.com/Thunder
 pokemon:Pikachu | Thunder | zap sky say="Pikaaa... CHUUU!" color=#ffe45c | @ (GMAN) https://www.ssbwiki.com/Thunder
 games:Link | Bomb Juggle | linkbomb | @ (GMAN) The Legend of Zelda
 games:Master Chief | BXR | bxr | @ (GMAN) https://www.halopedia.org/BXR
 games:Ryu | Hadouken | beam pose=palm color=#58b8ff size=1.25 say="Hadouken!" | @ (GMAN) Street Fighter
-mcu:Iron Man | Rocket Rain | airstrike obj=missile fly | @ (GMAN) Iron Man (2008)
-actionmovies:Neo | Bullet Time | leanback | @ (GMAN) The Matrix (1999)
+mcu:Iron Man | Rocket Rain | airstrike obj=missile fly say="And I... am... Iron Man." | @ (GMAN) Iron Man (2008)
+actionmovies:Neo | Bullet Time | leanback say="My turn." | @ (GMAN) The Matrix (1999)
 anime:Goku | Kamehameha | beam pose=palm color=#58c8ff size=1.4 long say="Kaaa... meee... haaa... meee... HAAA!" | @ (GMAN) https://tvtropes.org/pmwiki/pmwiki.php/Main/Fatality
-mcu:Spider-Man | Web Swing | webswing | @ (GMAN) Spider-Man
-mcu:Wolverine | Berserker Barrage | claws color=#eef4ff word="SNIKT!" | @ (GMAN) Marvel vs. Capcom
+mcu:Spider-Man | Web Swing | webswing say="Just your friendly neighborhood Spider-Man." | @ (GMAN) Spider-Man
+mcu:Wolverine | Berserker Barrage | claws color=#eef4ff word=SNIKT! say="I'm the best there is at what I do." | @ (GMAN) Marvel vs. Capcom
 mcu:Black Panther | Vibranium Somersaults | claws flips color=#eef4ff glow=#a678ff say="Wakanda forever!" | @ (GMAN) Black Panther (2018)
-mcu:Thor | God of Thunder | mjolnir | @ (GMAN) Thor (2011)
+mcu:Thor | God of Thunder | mjolnir say="I am the God of Thunder!" | @ (GMAN) Thor (2011)
 lotr:Gandalf | You Shall Not Pass | pit staff say="You shall not pass!" | @ (GMAN) The Fellowship of the Ring (2001)
-lotr:Gollum (Sméagol) | My Precious | leaper | @ (GMAN) The Return of the King (2003)
+lotr:Gollum (Sméagol) | My Precious | leaper say="My precious!" | @ (GMAN) The Return of the King (2003)
 starwars:Darth Maul | Double-Bladed Spin | sabermill color=#ff4b4b | @ (GMAN) The Phantom Menace (1999)
-mcu:Deadpool | Fourth Wall Break | fourthwall | @ (GMAN) Deadpool (2016)
+mcu:Deadpool | Fourth Wall Break | fourthwall say="You are still watching, right?" | @ (GMAN) Deadpool (2016)
 games:Sonic the Hedgehog | Spin Dash | spindash | @ (GMAN) Sonic the Hedgehog 2
 games:Sonic the Hedgehog | Spring Ricochet | spindash spring word="BOUNCE!" | @ (GMAN) https://www.ssbwiki.com/Spring_Jump
 
 // Those who bend reality (GMAN: special animations for all of them, not only the ones he named)
-mcu:Scarlet Witch|House of M Scarlet Witch | No More | nomore color=#ff3b5a | @ (GMAN) House of M (2005) #7
+mcu:Scarlet Witch|House of M Scarlet Witch | No More | nomore color=#ff3b5a drift=petals say="No more $foe." | @ (GMAN) House of M (2005) #7
 mcu:Scarlet Witch|Darkhold Scarlet Witch | Page of the Darkhold | glassworld color=#ff3b5a say="This is not your world. It is mine." | @ (GMAN) Doctor Strange in the Multiverse of Madness (2022)
-mcu:Scarlet Witch|Scarlet Witch of Wundagore | Chaos Puppet | puppet color=#ff3b5a | @ (GMAN) Scarlet Witch
-mcu:Loki|God of Stories Loki | The End | rewrite color=#46c47a | @ (GMAN) Loki: Agent of Asgard
-mcu:Loki|God of Stories Loki (TVA) | Turn the Page | rewrite time color=#46c47a | @ (GMAN) Loki (2021), season 2
+mcu:Scarlet Witch|Scarlet Witch of Wundagore | Chaos Puppet | puppet color=#ff3b5a drift=runes say="You took everything from me." | @ (GMAN) Scarlet Witch
+mcu:Loki|God of Stories Loki | The End | rewrite color=#46c47a drift=pages say="Every tale has an end. This is yours." | @ (GMAN) Loki: Agent of Asgard
+mcu:Loki|God of Stories Loki (TVA) | Turn the Page | rewrite time color=#46c47a drift=runes say="For you. For all of us." | @ (GMAN) Loki (2021), season 2
 dc:Anti-Monitor | Antimatter Wave | antimatter color=#ff4a5a say="Worlds will die." | @ (GMAN) Crisis on Infinite Earths (1985)
 dc:Perpetua | Unmade | blackhole color=#c98bff say="I made this. I can unmake it." | @ (GMAN) Justice League (2018)
-dc:Dream of the Endless | A Handful of Sand | dreamfall | @ (GMAN) The Sandman
-dc:Death of the Endless | The Sound of Her Wings | wings | @ (GMAN) The Sandman (1989) #8
+dc:Dream of the Endless | A Handful of Sand | dreamfall say="You are already dreaming." | @ (GMAN) The Sandman
+dc:Death of the Endless | The Sound of Her Wings | wings say="It's time to go." | @ (GMAN) The Sandman (1989) #8
 dc:Mister Mxyzptlk | Fifth-Dimensional Prank | whim color=#ff8a2a say="Kltpzyxm!" | @ DC Comics
 dc:Joker|Emperor Joker | Emperor's New Joke | eraser say="Now THAT needs a rewrite!" | @ Superman: Emperor Joker (2000)
 dc:Doctor Manhattan | Taken Apart | atoms color=#58b8ff say="I can see every atom of you." | @ Watchmen
@@ -67,23 +67,23 @@ dc:Batman|The Darkest Knight | Dark Multiverse | otherselves color=#ff3b2a say="
 dc:Raven|The Unkindness | The Unkindness | upsidedown color=#8d6bff | @ DC Comics
 dc:The Flash (Barry Allen)|Black Racer Barry Allen | The Black Racer | wings say="Your race is run." | @ Justice League (2011), Darkseid War
 mcu:Thanos|Heart of the Universe Thanos | Heart of the Universe | snowglobe color=#ffd23f say="Everything is mine to hold." | @ Marvel Universe: The End (2003)
-mcu:Black Panther|Black Panther with Infinity Gauntlet | Infinity Gambit | dust stones color=#a678ff | @ New Avengers (2013)
+mcu:Black Panther|Black Panther with Infinity Gauntlet | Infinity Gambit | dust stones color=#a678ff drift=gems say="Six stones. One king." | @ New Avengers (2013)
 mcu:Jean Grey|White Phoenix of the Crown | White Hot Room | atoms color=#ffffff say="This universe needs pruning." | @ New X-Men (2001)
 mcu:Doctor Doom|God Emperor Doom | A Pawn of Doom | chess color=#5dff7a say="Doom moves. You fall." | @ Secret Wars (2015)
-mcu:Doctor Doom|Beyonder-Powered Doom | Beyond | switchoff say="Doom has seen enough." | @ Secret Wars (1984)
+mcu:Doctor Doom|Beyonder-Powered Doom | Beyond | switchoff say="Doom has seen enough." drift=planets | @ Secret Wars (1984)
 mcu:Franklin Richards | Let's Pretend | bubbles color=#58b8ff say="Bubbles!" | @ Fantastic Four
 mcu:Thor|Rune King Thor | The Cycle Ends | ages color=#9fe8ff say="The cycle ends." | @ Thor (1998), Ragnarok
-mcu:Arishem the Judge | Judgement | antimatter color=#ff5a4b | @ Eternals (2021)
-mcu:Sersi | Transmutation | transmute | @ Eternals (2021)
+mcu:Arishem the Judge | Judgement | antimatter color=#ff5a4b drift=stones say="You have been judged." | @ Eternals (2021)
+mcu:Sersi | Transmutation | transmute drift=petals say="There. Much softer now." | @ Eternals (2021)
 games:Bowser|Dreamy Bowser | Bad Dream | dreamfall color=#ff8fe0 say="Sweet dreams! GWAHAHA!" | @ Mario & Luigi: Dream Team
 invincible:Angstrom Levy | Every Other You | otherselves color=#5dff9a say="Meet yourself." | @ Invincible
 invincible:Green Ghost | Phased Out | vanish color=#5dff7a | @ Invincible
 invincible:Darkwing II | The Shadowverse | portal color=#6a4aa8 | @ Invincible
 
-mcu:Doctor Strange|Strange Supreme | Mirror Dimension | kaleidoscope color=#c58bff | @ What If...? (2021)
-mcu:Doctor Strange|God of Magic Strange | Mirror Dimension | kaleidoscope color=#ffe08a | @ Doctor Strange (2018)
-mcu:Kaecilius | Mirror Dimension | kaleidoscope color=#c98bff | @ Doctor Strange (2016)
-mcu:The Ancient One | Folded City | paper color=#ffb347 say="Open your eye." | @ Doctor Strange (2016)
+mcu:Doctor Strange|Strange Supreme | Mirror Dimension | kaleidoscope color=#c58bff drift=eyes say="I can fix this. I can fix all of it." | @ What If...? (2021)
+mcu:Doctor Strange|God of Magic Strange | Mirror Dimension | kaleidoscope color=#ffe08a drift=leaves say="The World Tree answers to me." | @ Doctor Strange (2018)
+mcu:Kaecilius | Mirror Dimension | kaleidoscope color=#c98bff say="Time is the real enemy." | @ Doctor Strange (2016)
+mcu:The Ancient One | Folded City | paper color=#ffb347 drift=runes sky=#2a1a3a say="Open your eye." | @ Doctor Strange (2016)
 dc:Circe | Beast Spell | whim color=#5dff9a say="Much more honest." | @ Wonder Woman
 invincible:Atom Eve | Matter Reshaped | transmute into=candy color=#ff5ca8 word="POOF!" | @ Invincible
 toons:Bugs Bunny > Daffy Duck, Elmer Fudd | Duck Amuck | eraser say="Ain't I a stinker?" | @ Duck Amuck (1953)
@@ -137,7 +137,7 @@ actionmovies:Jungle Hunter Predator | Plasma Caster | shoot one plasma shoulder 
 actionmovies:Xenomorph Queen | Inner Jaw | chomp kind=alien dark self color=#23262e | @ https://alienanthology.fandom.com/wiki/Xenomorph_(Mortal_Kombat)
 actionmovies:Conan | What Is Best in Life | greatsword color=#dfe7f2 say="Crush your enemies!" | @ Conan the Barbarian (1982); guest in Mortal Kombat 1
 invincible:Omni-Man | The Train | rampage ride=train say="Think!" | @ https://gizmodo.com/omni-man-mortal-kombat-1-invincible-train-fatality-1850985306
-dc:Joker | Bang! | bangflag | @ https://www.denofgeek.com/games/mortal-kombat-fatalities/
+dc:Joker | Bang! | bangflag say="Why so serious? Ha ha ha!" | @ https://www.denofgeek.com/games/mortal-kombat-fatalities/
 dc:Peacemaker | Peace at Any Cost | shoot one say="Peace out." | @ Peacemaker; guest in Mortal Kombat 1
 dc:Wonder Woman | Lasso of Truth | flail say="Tell the truth: you lost." | @ https://www.gamesradar.com/mortal-kombat-vs-dc-universe-fatalities-and-heroic-brutalities
 dc:The Flash (Barry Allen) | Whirlwind Slam | whirl color=#ffd23f | @ https://www.gamesradar.com/mortal-kombat-vs-dc-universe-fatalities-and-heroic-brutalities
@@ -248,76 +248,76 @@ games:Sarah Kerrigan | Queen of Blades | claws color=#d8c08a glow=#a65cff | @ St
 games:Winston|Primal Rage Winston | Primal Rage | flail | @ Overwatch
 
 // Marvel
-mcu:Hulk | Hulk Smash | flail say="Hulk smash!" | @ The Avengers (2012)
-mcu:Smart Hulk | Thunderclap | onepunch color=#8dff6a word="SMASH!" | @ Avengers: Endgame (2019)
-mcu:Red Hulk | Hulk Smash | flail | @ Captain America: Brave New World (2025)
-mcu:Thanos | Titan's Grip | choke hand | @ Avengers: Infinity War (2018)
-mcu:Black Widow | Widow's Bite | zap color=#58c8ff | @ Black Widow (2021)
-mcu:Hawkeye | I See Better From a Distance | shoot one color=#a65cff | @ The Avengers (2012)
-mcu:Captain Marvel | Photon Blast | beam pose=palm color=#ffd25a size=1.4 | @ Captain Marvel (2019)
+mcu:Hulk | Hulk Smash | flail say="Hulk smash!" drift=stones | @ The Avengers (2012)
+mcu:Smart Hulk | Thunderclap | onepunch color=#8dff6a word=SMASH! say="That's my secret. I see this as an absolute win." | @ Avengers: Endgame (2019)
+mcu:Red Hulk | Red Smash | squash obj=fist self color=#c0392b size=1.8 word="RED SMASH!" drift=embers say="You have no idea how long I've waited." | @ Captain America: Brave New World (2025)
+mcu:Thanos | Titan's Grip | choke hand drift=stones sky=#1a0a2a pace=.85 say="Dread it. Run from it. Destiny arrives all the same." | @ Avengers: Infinity War (2018)
+mcu:Black Widow | Widow's Bite | zap color=#58c8ff say="I've got red in my ledger. You're not worth adding." | @ Black Widow (2021)
+mcu:Hawkeye | I See Better From a Distance | shoot one color=#a65cff say="I see better from a distance." | @ The Avengers (2012)
+mcu:Captain Marvel | Photon Blast | beam pose=palm color=#ffd25a size=1.4 drift=stars aura=#ffd25a say="I have nothing to prove to you." | @ Captain Marvel (2019)
 mcu:Scarlet Witch | No More | dust palm color=#ff5a6a say="You took everything from me." | @ House of M; Avengers: Endgame (2019)
-mcu:Vision | Solar Beam | beam from=eyes color=#ffe45c | @ Avengers: Age of Ultron (2015)
-mcu:Ant-Man | Giant-Man Stomp | squash obj=boot size=1.7 color=#8a2a2a self | @ Captain America: Civil War (2016)
-mcu:War Machine | Boom. You Looking for This? | airstrike obj=bullet flat | @ Avengers: Age of Ultron (2015)
-mcu:Winter Soldier | Metal Arm | choke hand | @ Captain America: The Winter Soldier (2014)
+mcu:Vision | Solar Beam | beam from=eyes color=#ffe45c drift=atoms say="A thing isn't beautiful because it lasts." | @ Avengers: Age of Ultron (2015)
+mcu:Ant-Man | Giant-Man Stomp | squash obj=boot size=1.7 color=#8a2a2a self say="Anybody have any orange slices?" | @ Captain America: Civil War (2016)
+mcu:War Machine | Boom. You Looking for This? | airstrike obj=bullet flat say="Boom! You looking for this?" | @ Avengers: Age of Ultron (2015)
+mcu:Winter Soldier | Metal Arm | choke hand say="I knew him." | @ Captain America: The Winter Soldier (2014)
 mcu:Star-Lord | Dance-Off | lullaby color=#ffb347 say="Dance-off, bro!" | @ Guardians of the Galaxy (2014)
-mcu:Drax | Heart Out | heart | @ Guardians of the Galaxy
+mcu:Drax | Heart Out | heart say="Nothing goes over my head. My reflexes are too fast." | @ Guardians of the Galaxy
 mcu:Groot | We Are Groot | launch color=#8dbf5a say="I am Groot." | @ Guardians of the Galaxy (2014)
 mcu:Rocket | Big Gun | bomb fly size=1.4 color=#ff9a3c say="Oh... yeah." | @ Guardians of the Galaxy (2014)
 mcu:Yondu | Whistle | rush color=#ff5a4b through say="*whistles*" | @ Guardians of the Galaxy (2014)
-mcu:Loki | Glorious Purpose | iai color=#5dff9a say="Kneel." | @ The Avengers (2012)
-mcu:Odin | Banished | portal color=#ffd23f say="I cast you out!" | @ Thor (2011)
-mcu:Zeus | Thunderbolt | zap sky color=#ffe45c say="Flick!" | @ Thor: Love and Thunder (2022)
+mcu:Loki | Glorious Purpose | iai color=#5dff9a say="I am burdened with glorious purpose." | @ The Avengers (2012)
+mcu:Odin | Banished | portal color=#ffd23f say="I cast you out!" drift=feathers aura=#ffd23f end=sword | @ Thor (2011)
+mcu:Zeus | Thunderbolt | zap sky color=#ffe45c say="And now... flick!" drift=petals end=bow | @ Thor: Love and Thunder (2022)
 mcu:Ultron | No Strings on Me | launch color=#ff5a4b say="There are no strings on me." | @ Avengers: Age of Ultron (2015)
-mcu:Kang the Conqueror | Erased | dust palm color=#58c8ff | @ Ant-Man and the Wasp: Quantumania (2023)
+mcu:Kang the Conqueror | Erased | dust palm color=#58c8ff drift=runes sky=#1a0a34 say="I am the man who lost a lot of time. You have none." | @ Ant-Man and the Wasp: Quantumania (2023)
 mcu:Green Goblin | Pumpkin Bomb | bomb color=#ff8a2a say="Out, am I?" | @ Spider-Man (2002)
-mcu:Doc Ock | Four Arms | pieces word="HELLO, PETER!" | @ Spider-Man: No Way Home (2021)
-mcu:Electro | Overload | zap sky color=#ffe45c | @ Spider-Man
+mcu:Doc Ock | Four Arms | pieces word="HELLO, PETER!" say="Hello, Peter." | @ Spider-Man: No Way Home (2021)
+mcu:Electro | Overload | zap sky color=#ffe45c say="I'm the electricity in everything!" | @ Spider-Man
 mcu:Mysterio | Illusion | curse color=#8dffb0 say="People will believe anything." | @ Spider-Man: Far From Home (2019)
 mcu:Venom | We Are Venom | chomp kind=venom color=#1c1c26 self say="We are Venom." | @ Venom (2018)
-mcu:Carnage | Maximum Carnage | chomp kind=venom color=#c0282a self | @ Venom: Let There Be Carnage (2021)
-mcu:Miles Morales | Venom Blast | zap color=#ffe45c say="Hey." | @ Spider-Man: Into the Spider-Verse (2018)
-mcu:Ghost Rider (Johnny Blaze) | Penance Stare | stare fire color=#ff8a2a say="Look into my eyes." | @ Ghost Rider (2007)
-mcu:The Punisher|Cosmic Ghost Rider | Penance Stare | stare fire color=#58c8ff say="Look into my eyes." | @ Thanos (2016)
-mcu:Phil Coulson|Ghost Rider (Phil Coulson) | Penance Stare | stare fire color=#ff8a2a say="Look into my eyes." | @ Ghost Rider
-mcu:Hawkeye|Damnation Ghost Rider | Penance Stare | stare fire color=#ff8a2a | @ Doctor Strange: Damnation
-mcu:Black Panther|Damnation Ghost Rider | Penance Stare | stare fire color=#ff8a2a | @ Doctor Strange: Damnation
-mcu:Captain Marvel|Damnation Ghost Rider | Penance Stare | stare fire color=#ff8a2a | @ Doctor Strange: Damnation
-mcu:Ultron|Infinity Ultron | The Snap | dust stones color=#ff5a4b | @ What If...? (2021)
-mcu:The Punisher | Punished | shoot walk | @ The Punisher
-mcu:Daredevil | Billy Club Combo | rush fists color=#ff5a4b | @ Daredevil (2015)
-mcu:Iron Fist | The Iron Fist | onepunch glow=#ffd23f color=#ffd23f word="IRON FIST!" | @ Iron Fist (2017)
-mcu:Shang-Chi | Ten Rings | beam pose=palm color=#ffb347 coil | @ Shang-Chi and the Legend of the Ten Rings (2021)
-mcu:Moon Knight | Fist of Khonshu | iai color=#ffffff | @ Moon Knight (2022)
+mcu:Carnage | Maximum Carnage | chomp kind=venom color=#c0282a self drift=drops sky=#2a0408 end=laugh say="Carnage rules!" | @ Venom: Let There Be Carnage (2021)
+mcu:Miles Morales | Venom Blast | zap color=#ff5ad0 say="Nah. I'mma do my own thing." drift=sparks | @ Spider-Man: Into the Spider-Verse (2018)
+mcu:Ghost Rider (Johnny Blaze) | Penance Stare | stare fire color=#ff8a2a say="Look into my eyes." drift=embers sky=#2a0a06 | @ Ghost Rider (2007)
+mcu:The Punisher|Cosmic Ghost Rider | Penance Stare | stare fire color=#58c8ff say="I rode with Thanos. You don't scare me." drift=planets | @ Thanos (2016)
+mcu:Phil Coulson|Ghost Rider (Phil Coulson) | Lola on Fire | rampage ride=car color=#c0392b word=LOLA! drift=embers aura=#ff8a2a say="Don't touch Lola." | @ Ghost Rider
+mcu:Hawkeye|Damnation Ghost Rider | Hellfire Arrow | shoot one color=#ff8a2a drift=embers sky=#2a0a06 aura=#ff8a2a say="Never miss. Not even in Hell." | @ Doctor Strange: Damnation
+mcu:Black Panther|Damnation Ghost Rider | Panther of Hellfire | claws flips color=#ff8a2a glow=#ff5a2a word=HELLCAT! drift=embers aura=#ff8a2a say="Wakanda burns forever." | @ Doctor Strange: Damnation
+mcu:Captain Marvel|Damnation Ghost Rider | Hellfire Comet | launch color=#ff8a2a drift=embers aura=#ff5a2a say="Higher, further, hotter." | @ Doctor Strange: Damnation
+mcu:Ultron|Infinity Ultron | The Snap | dust stones color=#ff5a4b drift=gems sky=#2a0a0a say="There are no strings on me." | @ What If...? (2021)
+mcu:The Punisher | Punished | shoot walk say="I do the one thing that you can't. They stay down." | @ The Punisher
+mcu:Daredevil | Billy Club Combo | rush fists color=#ff5a4b say="I'm just getting started." | @ Daredevil (2015)
+mcu:Iron Fist | The Iron Fist | onepunch glow=#ffd23f color=#ffd23f word="IRON FIST!" say="I am the Immortal Iron Fist." | @ Iron Fist (2017)
+mcu:Shang-Chi | Ten Rings | beam pose=palm color=#ffb347 coil drift=rings aura=#ffb347 say="I know who I am now." | @ Shang-Chi and the Legend of the Ten Rings (2021)
+mcu:Moon Knight | Fist of Khonshu | iai color=#ffffff say="Khonshu sends his regards." | @ Moon Knight (2022)
 mcu:Killmonger | Is This Your King? | pit say="Is this your king?" | @ Black Panther (2018)
-mcu:Okoye | Spear of the Dora Milaje | rush through color=#ffd23f | @ Black Panther (2018)
-mcu:Professor X | Mind Off | curse color=#8fd0ff say="Sleep." | @ X-Men
-mcu:Cassandra Nova | Head Games | curse color=#ff8fc8 | @ Deadpool & Wolverine (2024)
-mcu:Jean Grey | Phoenix Rising | dust palm color=#ff8a2a | @ X-Men: The Last Stand (2006)
-mcu:Cyclops | Optic Blast | beam from=eyes color=#ff3b2a size=1.5 | @ X-Men
+mcu:Okoye | Spear of the Dora Milaje | rush through color=#ffd23f say="Guns. So primitive." | @ Black Panther (2018)
+mcu:Professor X | Mind Off | curse color=#8fd0ff say="Just because someone stumbles... rest now." drift=bubbles aura=#8fd0ff end=temple | @ X-Men
+mcu:Cassandra Nova | Head Games | borrowed think="Mine now." word=NOVA! color=#ff8fc8 say="Aren't you a pretty little mind?" drift=eyes sky=#2a0a1e | @ Deadpool & Wolverine (2024)
+mcu:Jean Grey | Phoenix Rising | dust palm color=#ff8a2a drift=feathers say="I am fire and life incarnate!" | @ X-Men: The Last Stand (2006)
+mcu:Cyclops | Optic Blast | beam from=eyes color=#ff3b2a size=1.5 drift=gems say="To me, my X-Men!" | @ X-Men
 mcu:Rogue | Power Drain | souls close color=#8dff9a say="Sorry, sugah." | @ X-Men
-mcu:Nightcrawler | Bamf! | rush black color=#a65cff through | @ X2 (2003)
-mcu:Gambit | 52 Pick-Up | airstrike obj=card flat color=#ff5ca8 | @ X-Men
-mcu:Magneto | Metal Storm | airstrike obj=bullet flat say="You homo sapiens and your guns." | @ X-Men (2000)
-mcu:Colossus | Fastball | piledriver | @ X-Men
-mcu:Juggernaut | I'm the Juggernaut | rampage ride=spark self color=#d63a34 word="CRASH!" | @ X-Men: The Last Stand (2006)
-mcu:Sabretooth | Feral Fury | claws color=#f4e8c8 | @ X-Men
-mcu:Human Torch | Flame On | toasty color=#ff8a2a word="FLAME ON!" | @ Fantastic Four (2005)
-mcu:The Thing | It's Clobberin' Time | onepunch color=#ffb347 say="It's clobberin' time!" | @ Fantastic Four (2005)
-mcu:Mister Fantastic | Long Arm | squash obj=fist color=#3f7ae0 size=1.1 | @ Fantastic Four
-mcu:Silver Surfer | Power Cosmic | beam pose=palm color=#dfe7f2 size=1.5 | @ Fantastic Four: Rise of the Silver Surfer (2007)
-mcu:Galactus | Dinner Time | inhale color=#c98bff word="BURP!" | @ Fantastic Four
+mcu:Nightcrawler | Bamf! | rush black color=#a65cff through say="In the name of the Father... BAMF!" | @ X2 (2003)
+mcu:Gambit | 52 Pick-Up | airstrike obj=card flat color=#ff5ca8 drift=cards say="Name's Gambit, mon ami. Remember it." | @ X-Men
+mcu:Magneto | Metal Storm | airstrike obj=bullet flat say="You homo sapiens and your guns." drift=gears aura=#c98bff | @ X-Men (2000)
+mcu:Colossus | Fastball | piledriver drift=gears pace=.9 say="Is metal. Very hard." | @ X-Men
+mcu:Juggernaut | I'm the Juggernaut | rampage ride=spark self color=#d63a34 word=CRASH! drift=stones pace=1.1 say="Don't you know who I am?" | @ X-Men: The Last Stand (2006)
+mcu:Sabretooth | Feral Fury | claws color=#f4e8c8 drift=feathers say="Runts first." | @ X-Men
+mcu:Human Torch | Flame On | toasty color=#ff8a2a word="FLAME ON!" drift=embers aura=#ff8a2a pace=1.2 end=flex say="Flame on!" | @ Fantastic Four (2005)
+mcu:The Thing | It's Clobberin' Time | onepunch color=#ffb347 say="It's clobberin' time!" drift=stones end=flex | @ Fantastic Four (2005)
+mcu:Mister Fantastic | Long Arm | squash obj=fist color=#3f7ae0 size=1.1 say="I did the maths. This was always going to happen." | @ Fantastic Four
+mcu:Silver Surfer | Power Cosmic | beam pose=palm color=#dfe7f2 size=1.5 drift=stars end=crossed say="To me, my board." | @ Fantastic Four: Rise of the Silver Surfer (2007)
+mcu:Galactus | Dinner Time | inhale color=#c98bff word=BURP! drift=planets sky=#1e0a34 say="I hunger." | @ Fantastic Four
 mcu:Doctor Doom | Doom Is Supreme | choke color=#5dff7a say="Kneel before Doom." | @ Fantastic Four
-mcu:Knull | God of the Abyss | chomp kind=venom color=#15151c size=1.5 | @ King in Black
+mcu:Knull | God of the Abyss | chomp kind=venom color=#15151c size=1.5 drift=eyes sky=#050508 say="Before the light, there was only me." | @ King in Black
 mcu:Gorr the God Butcher | God Butcher | greatsword color=#2a2a34 say="All gods must die." | @ Thor: Love and Thunder (2022)
-mcu:Blade | Daywalker | iai color=#dfe7f2 | @ Blade (1998)
-mcu:Agatha Harkness | Power Drain | souls close color=#a65cff | @ WandaVision (2021)
-mcu:Sentry | The Bob Special | pieces word="RIP!" | @ Siege
+mcu:Blade | Daywalker | iai color=#dfe7f2 say="Some always try to ice skate uphill." | @ Blade (1998)
+mcu:Agatha Harkness | Power Drain | souls close color=#a65cff drift=runes sky=#1e0a34 end=laugh say="It was Agatha all along!" | @ WandaVision (2021)
+mcu:Sentry | The Bob Special | pieces word=RIP! drift=sparks aura=#ffd23f say="I have the power of a million exploding suns." | @ Siege
 mcu:Kingpin | Car Door | squash obj=piano size=1.1 say="Rabbit in a snowstorm." | @ Daredevil (2015)
 mcu:Bullseye | Never Miss | shoot one color=#ffffff say="I never miss." | @ Daredevil
 mcu:Mantis | Sleep | lullaby color=#8dffb0 say="Sleep." | @ Guardians of the Galaxy Vol. 2 (2017)
 mcu:Ebony Maw | Rejoice | choke color=#c9d2dc say="Rejoice!" | @ Avengers: Infinity War (2018)
-mcu:Cull Obsidian | Hammer Time | plant color=#6a6a74 | @ Avengers: Infinity War (2018)
+mcu:Cull Obsidian | Hammer Time | plant color=#6a6a74 say="Rrrgh. Sorry, lunch first." | @ Avengers: Infinity War (2018)
 
 // DC
 dc:Batman|The Batman Who Laughs | Ha Ha Ha | bangflag say="Ha ha ha!" | @ Dark Nights: Metal
@@ -393,21 +393,21 @@ lotr:Morgoth (Melkor) | Grond | squash obj=hammer color=#2a2a34 size=1.7 word="G
 lotr:Ungoliant | Unlight | inhale color=#5a3a7a word="GULP!" | @ The Silmarillion
 
 // Harry Potter
-harrypotter:Lord Voldemort | Avada Kedavra | beam pose=point color=#46ff6a say="Avada Kedavra!" | @ Goblet of Fire (2005)
+harrypotter:Lord Voldemort | Avada Kedavra | beam pose=point color=#46ff6a say="Avada Kedavra!" sky=#0a3a1a drift=snow end=laugh | @ Goblet of Fire (2005)
 harrypotter:Hermione Granger | Petrificus Totalus | shatter shot say="Petrificus Totalus!" | @ Philosopher's Stone (2001)
 harrypotter:Severus Snape | Sectumsempra | rush color=#ffffff say="Sectumsempra!" through | @ Half-Blood Prince (2009)
-harrypotter:Albus Dumbledore | Firestorm | toasty color=#ff9a3c word="PARTIS TEMPORUS!" | @ Half-Blood Prince (2009)
-harrypotter:Bellatrix Lestrange | Avada Kedavra | beam pose=point color=#46ff6a say="Avada Kedavra!" | @ Deathly Hallows - Part 1 (2010)
+harrypotter:Albus Dumbledore | Firestorm | toasty color=#ff9a3c word="PARTIS TEMPORUS!" drift=embers aura=#ffb347 pace=.9 end=stand say="You are in need of help, $foe." | @ Half-Blood Prince (2009)
+harrypotter:Bellatrix Lestrange | I Killed You! | curse color=#46ff6a after="I killed $foe! I killed $foe!" sky=#1a0a24 drift=feathers end=dance say="Avada Kedavra!" | @ (GMAN) Order of the Phoenix (2007): her song after Sirius falls
 harrypotter:Molly Weasley > Bellatrix Lestrange | Not My Daughter | dust palm color=#ff8a2a say="Not my daughter!" | @ Deathly Hallows - Part 2 (2011)
 harrypotter:Neville Longbottom > Nagini | Sword of Gryffindor | iai neck color=#dfe7f2 | @ Deathly Hallows - Part 2 (2011)
-harrypotter:Neville Longbottom | Sword of Gryffindor | iai color=#dfe7f2 | @ Deathly Hallows - Part 2 (2011)
+harrypotter:Neville Longbottom | Sword of Gryffindor | iai color=#dfe7f2 say="It's not over!" | @ Deathly Hallows - Part 2 (2011)
 harrypotter:Draco Malfoy | My Father Will Hear | curse color=#8dff6a say="My father will hear about this!" | @ Harry Potter
-harrypotter:Dementor | Dementor's Kiss | souls close color=#9fb4d0 | @ Prisoner of Azkaban (2004)
-harrypotter:Basilisk | Deadly Gaze | stare color=#ffe45c | @ Chamber of Secrets (2002)
+harrypotter:Dementor | Dementor's Kiss | souls close color=#9fb4d0 say="Hhhhhhhh..." | @ Prisoner of Azkaban (2004)
+harrypotter:Basilisk | Deadly Gaze | stare color=#ffe45c drift=eyes sky=#0a2414 say="Let me rip you..." | @ Chamber of Secrets (2002)
 harrypotter:Dobby | Free Elf | launch color=#c9b6ff say="Dobby is a free elf!" | @ Deathly Hallows - Part 1 (2010)
 harrypotter:Rubeus Hagrid | Yer a Goner | plant color=#ff8fc8 say="Yer a goner, 'Arry!" | @ Harry Potter
-harrypotter:Hungarian Horntail | Horntail Fire | beam from=mouth color=#ff8a2a size=1.6 | @ Goblet of Fire (2005)
-harrypotter:Peeves | Piano Drop | squash obj=piano | @ Harry Potter
+harrypotter:Hungarian Horntail | Horntail Fire | beam from=mouth color=#ff8a2a size=1.6 say="RRRAAAGH!" | @ Goblet of Fire (2005)
+harrypotter:Peeves | Piano Drop | squash obj=piano say="Ickle firsties! What fun!" | @ Harry Potter
 
 // Action movies
 actionmovies:The Bride (Beatrix Kiddo) | Five Point Palm | fivepoint | @ Kill Bill: Vol. 2 (2004)
@@ -418,9 +418,9 @@ actionmovies:Pennywise | You'll Float Too | chomp kind=plain color=#f4f1e8 self 
 actionmovies:Godzilla | Kiss of Death | atomic kiss color=#7fd0ff | @ Godzilla (2014), the end of the female MUTO
 actionmovies:Godzilla|Thermonuclear Godzilla | Thermonuclear Pulse | atomic pulse color=#ff8a2a | @ Godzilla: King of the Monsters (2019), Boston
 actionmovies:Godzilla|Evolved Godzilla | Evolved Atomic Breath | atomic charge color=#ff5ad0 | @ Godzilla x Kong: The New Empire (2024)
-actionmovies:Maturin | Cage of the Falling Star | fallingstar color=#c9a8ff | @ It: Welcome to Derry, A Story of Derry (2026); his line is from It (1986)
+actionmovies:Maturin | Cage of the Falling Star | fallingstar color=#c9a8ff say="I take no stand..." | @ It: Welcome to Derry, A Story of Derry (2026); his line is from It (1986)
 actionmovies:Maximus Decimus Meridius | Are You Not Entertained? | iai cuts=1 neck color=#dfe7f2 say="Are you not entertained?" | @ Gladiator (2000)
-actionmovies:Achilles | Is There No One Else? | champion | @ (GMAN) Troy (2004), against Boagrius in the opening
+actionmovies:Achilles | Is There No One Else? | champion say="Is there no one else?" | @ (GMAN) Troy (2004), against Boagrius in the opening
 actionmovies:Jason Bourne | Treadstone | flurry | @ (GMAN) The Bourne Identity (2002)
 actionmovies:William Wallace | Freedom | greatsword color=#dfe7f2 say="FREEDOM!" | @ Braveheart (1995)
 actionmovies:Connor MacLeod | There Can Be Only One | iai neck color=#8fd0ff say="There can be only one!" | @ Highlander (1986)
@@ -438,7 +438,7 @@ actionmovies:Bryan Mills | Particular Set of Skills | rush fists say="I will fin
 actionmovies:Max Rockatansky | Fury Road | rampage ride=truck color=#5a4a3a | @ Mad Max: Fury Road (2015)
 actionmovies:Immortan Joe | Witness Me | rampage ride=truck color=#8d95a3 say="Witness!" | @ Mad Max: Fury Road (2015)
 actionmovies:White Witch (Jadis) | Ice Statue | icestatue | @ (GMAN) ice statues; The Lion, the Witch and the Wardrobe (2005) has stone ones
-toons:Elsa | Ice Cage | icecage | @ (GMAN) a stomp, a cage of ice spikes, and she walks away; Frozen (2013)
+toons:Elsa | Ice Cage | icecage say="The cold never bothered me anyway." | @ (GMAN) a stomp, a cage of ice spikes, and she walks away; Frozen (2013)
 actionmovies:Frankenstein's Monster | It's Alive | piledriver | @ Frankenstein (1931)
 
 // Anime
@@ -542,195 +542,195 @@ nba:Michael Jordan | Air Jordan | dunk word="AIR JORDAN!" color=#ff3b2a | @ NBA
 nba:LeBron James | Chalk Toss Slam | dunk word="KING JAMES!" color=#ffd23f | @ NBA
 nba:Shaquille O'Neal | Backboard Breaker | squash obj=ball size=1.5 self word="SHAQ ATTACK!" | @ NBA
 // Marvel, second batch
-mcu:Iron Man|Bleeding Edge Iron Man | Energy Hammer | plant color=#ffd23f word="CLANG!" | @ Invincible Iron Man
-mcu:Iron Man|Model Prime Iron Man | Morphing Blades | iai color=#ffb347 | @ Invincible Iron Man
-mcu:Iron Man|Superior Iron Man | Endo-Sym | drag color=#dfe7f2 eyes=#58c8ff | @ Superior Iron Man
-mcu:Iron Man|Godbuster Iron Man | Godbuster | beam pose=palm color=#ffd23f size=1.6 | @ Tony Stark: Iron Man
-mcu:Iron Man|Nanotech Mark L | Get Lost, Squidward | rampage ride=spark self color=#58c8ff word="NANOTECH!" | @ Avengers: Infinity War (2018)
-mcu:Captain America|Worthy Captain America | I Knew It | mjolnir | @ Avengers: Endgame (2019)
-mcu:Captain America|Hydra Supreme (Steve Rogers) | Hail Hydra | arrest word="SILENCED!" | @ Secret Empire (2017)
-mcu:Thor|King Thor | All-Father Thunder | tempest color=#ffd23f | @ Thor: God of Thunder
-mcu:Thor|Herald of Thunder Thor | Power Cosmic Storm | tempest color=#c9d8ff | @ Thor (2020)
-mcu:Thor|Necrosword Thor | All-Black | airstrike obj=blade color=#5a4a7a | @ King Thor (2019)
-mcu:Hulk|World Breaker Hulk | World Breaker | quake glow=#8dff6a word="WORLD BREAKER!" | @ https://gamerblurb.com/articles/marvel-rivals-all-ultimates-ults-list-and-what-they-do
-mcu:Hulk|Immortal Hulk | The Green Door | drag color=#2a5a2a eyes=#8dff6a | @ Immortal Hulk (2018)
-mcu:Hulk|Maestro Hulk | Bow to the Maestro | plant color=#6a7a52 say="Kneel." | @ Hulk: Future Imperfect (1992)
-mcu:Hulk|Green Scar Hulk | Warbound | greatsword color=#b8c0c8 whole | @ Planet Hulk
-mcu:Hulk|Titan Hulk | Gamma Tsunami | quake glow=#5dff7a word="TITAN SMASH!" | @ https://strategywiki.org/wiki/Marvel_vs._Capcom_3:_Fate_of_Two_Worlds/Marvel
+mcu:Iron Man|Bleeding Edge Iron Man | Energy Hammer | plant color=#ffd23f word=CLANG! say="It lives in my bones now." | @ Invincible Iron Man
+mcu:Iron Man|Model Prime Iron Man | Morphing Blades | iai color=#ffb347 say="Any suit I need. Right now." | @ Invincible Iron Man
+mcu:Iron Man|Superior Iron Man | Endo-Sym | drag color=#dfe7f2 eyes=#58c8ff say="Perfection costs 99.99 a day." | @ Superior Iron Man
+mcu:Iron Man|Godbuster Iron Man | Godbuster | beam pose=palm color=#ffd23f size=1.6 drift=gears sky=#2a2408 say="This one's built for gods." | @ Tony Stark: Iron Man
+mcu:Iron Man|Nanotech Mark L | Get Lost, Squidward | rampage ride=spark self color=#58c8ff word=NANOTECH! say="Get lost, Squidward." | @ Avengers: Infinity War (2018)
+mcu:Captain America|Worthy Captain America | I Knew It | tempest color=#8fd0ff drift=stars aura=#8fd0ff end=sword say="Avengers... assemble." | @ Avengers: Endgame (2019)
+mcu:Captain America|Hydra Supreme (Steve Rogers) | Hail Hydra | arrest word=SILENCED! say="Order has been restored." | @ Secret Empire (2017)
+mcu:Thor|King Thor | All-Father Thunder | tempest color=#ffd23f drift=feathers say="Ten thousand years, and still worthy." | @ Thor: God of Thunder
+mcu:Thor|Herald of Thunder Thor | Power Cosmic Storm | tempest color=#c9d8ff drift=snow say="The Black Winter comes for us all." | @ Thor (2020)
+mcu:Thor|Necrosword Thor | All-Black | airstrike obj=blade color=#5a4a7a drift=skulls say="I swore no god would fall to this." | @ King Thor (2019)
+mcu:Hulk|World Breaker Hulk | World Breaker | quake glow=#8dff6a word="WORLD BREAKER!" drift=stones aura=#8dff6a say="Get away. I'm going to break the world." | @ https://gamerblurb.com/articles/marvel-rivals-all-ultimates-ults-list-and-what-they-do
+mcu:Hulk|Immortal Hulk | The Green Door | drag color=#2a5a2a eyes=#8dff6a drift=eyes say="Night is my time." | @ Immortal Hulk (2018)
+mcu:Hulk|Maestro Hulk | Bow to the Maestro | plant color=#6a7a52 say="I was the strongest. I still am." drift=skulls | @ Hulk: Future Imperfect (1992)
+mcu:Hulk|Green Scar Hulk | Warbound | greatsword color=#b8c0c8 whole drift=embers say="I came here to smash." | @ Planet Hulk
+mcu:Hulk|Titan Hulk | Gamma Tsunami | quake glow=#5dff7a word="TITAN SMASH!" drift=crystals sky=#06240c say="No more Banner. No more brakes." | @ https://strategywiki.org/wiki/Marvel_vs._Capcom_3:_Fate_of_Two_Worlds/Marvel
 mcu:Bruce Banner | That's My Secret | rampage ride=boar self color=#4a9a3c say="I'm always angry." word="HULK!" | @ The Avengers (2012)
-mcu:Hawkeye|Goliath (Clint Barton) | Goliath | squash obj=fist self color=#8a5ac0 size=1.3 | @ Avengers (1963)
+mcu:Hawkeye|Goliath (Clint Barton) | Goliath | squash obj=fist self color=#8a5ac0 size=1.3 say="Who needs a bow?" | @ Avengers (1963)
 mcu:Kate Bishop | Watch This! | shrinkray color=#a65cff say="Watch this!" | @ https://marvel-contestofchampions.fandom.com/wiki/Kate_Bishop
-mcu:Spider-Man|Symbiote Spider-Man | Black Suit | drag color=#1c1c26 eyes=#ffffff | @ Spider-Man 3 (2007)
-mcu:Spider-Man|Cosmic Spider-Man (Captain Universe) | Enigma Force | onepunch color=#8fd0ff glow=#8fd0ff word="COSMIC!" | @ Spectacular Spider-Man (1989)
-mcu:Spider-Man|Iron Spider | Instant Kill... Declined | webbed card="neighborhood Spider-Man" | @ Avengers: Infinity War (2018)
-mcu:Doctor Strange|Black Priest Doctor Strange | One Word | curse color=#c9b6ff say="..." | @ New Avengers (2013)
-mcu:Doctor Strange|Defender Strange | Conjured Blades | airstrike obj=blade flat color=#ff9a3c | @ Doctor Strange in the Multiverse of Madness (2022)
-mcu:Doctor Strange|Damnation Ghost Rider | Penance Stare | stare fire color=#ff8a2a say="Look into my eyes." | @ Doctor Strange: Damnation
-mcu:Black Panther|King of the Dead Black Panther | Army of the Dead | swarm kind=ghost color=#a678ff word="WAKANDA!" | @ New Avengers (2013)
-mcu:Black Panther|Intergalactic Emperor T'Challa | Bast's Descent | chomp kind=plain color=#2a2440 | @ https://gamerblurb.com/articles/marvel-rivals-all-ultimates-ults-list-and-what-they-do
-mcu:Captain Marvel|Binary (Carol Danvers) | White Hole | bomb fly color=#ff9a3c size=1.3 | @ Uncanny X-Men (1963)
-mcu:The Wasp | In and Out | bugsize color=#ffd23f | @ Ant-Man and the Wasp (2018)
-mcu:Janet van Dyne | Wasp's Sting | bugsize color=#ffe98a word="STUNG!" | @ Avengers (1963)
-mcu:Hank Pym | Ant Army | swarm kind=ant color=#5a2a1a word="ANTS!" | @ Ant-Man (2015)
+mcu:Spider-Man|Symbiote Spider-Man | Black Suit | drag color=#1c1c26 eyes=#ffffff drift=webs sky=#0a0a12 say="This feels good." | @ Spider-Man 3 (2007)
+mcu:Spider-Man|Cosmic Spider-Man (Captain Universe) | Enigma Force | onepunch color=#8fd0ff glow=#8fd0ff word=COSMIC! drift=stars say="With WAY greater power..." | @ Spectacular Spider-Man (1989)
+mcu:Spider-Man|Iron Spider | Instant Kill... Declined | webbed card="neighborhood Spider-Man" say="Karen, no instant kill!" | @ Avengers: Infinity War (2018)
+mcu:Doctor Strange|Black Priest Doctor Strange | One Word | curse color=#c9b6ff say="...DIE." drift=runes sky=#0a0a12 | @ New Avengers (2013)
+mcu:Doctor Strange|Defender Strange | Conjured Blades | airstrike obj=blade flat color=#ff9a3c drift=runes say="In the grand calculus of the multiverse..." | @ Doctor Strange in the Multiverse of Madness (2022)
+mcu:Doctor Strange|Damnation Ghost Rider | Doorway to Damnation | portal color=#ff5a2a drift=cards sky=#2a0a06 say="Las Vegas. I had such hopes." | @ Doctor Strange: Damnation
+mcu:Black Panther|King of the Dead Black Panther | Army of the Dead | swarm kind=ghost color=#a678ff word=WAKANDA! drift=flies say="The ancestors march with me." | @ New Avengers (2013)
+mcu:Black Panther|Intergalactic Emperor T'Challa | Bast's Descent | chomp kind=plain color=#2a2440 say="Five galaxies bow." | @ https://gamerblurb.com/articles/marvel-rivals-all-ultimates-ults-list-and-what-they-do
+mcu:Captain Marvel|Binary (Carol Danvers) | White Hole | bomb fly color=#ff9a3c size=1.3 drift=planets say="Meet my other half: a star." | @ Uncanny X-Men (1963)
+mcu:The Wasp | In and Out | bugsize color=#ffd23f say="I do know how to throw a punch." | @ Ant-Man and the Wasp (2018)
+mcu:Janet van Dyne | Wasp's Sting | bugsize color=#ffe98a word=STUNG! say="Thirty years down there. I learned things." | @ Avengers (1963)
+mcu:Hank Pym | Ant Army | swarm kind=ant color=#5a2a1a word=ANTS! say="Ants have got this handled." | @ Ant-Man (2015)
 mcu:Falcon | On Your Left | rampage ride=spark self color=#c0392b say="On your left." word="WHOOSH!" | @ Captain America: The Winter Soldier (2014)
-mcu:Falcon|Damnation Ghost Rider | Penance Stare | stare fire color=#ff8a2a | @ Doctor Strange: Damnation
-mcu:Winter Soldier|White Wolf (Bucky Barnes) | Kraken Impact | onepunch color=#c9d2dc glow=#58c8ff word="KRAKEN!" | @ https://gamerblurb.com/articles/marvel-rivals-all-ultimates-ults-list-and-what-they-do
-mcu:Winter Soldier|Captain America (Bucky Barnes) | Shield and Pistol | shoot walk | @ Captain America (2005)
-mcu:War Machine|Iron Patriot (Rhodey) | Red, White and Boom | airstrike obj=missile flat color=#ff5a4b | @ Iron Man 3 (2013)
-mcu:Pepper Potts | Rescue | beam pose=palm color=#8fd0ff | @ Iron Man 3 (2013)
-mcu:Howard Stark | Stark Expo | rampage ride=car color=#c0392b word="VROOM!" | @ Captain America: The First Avenger (2011)
+mcu:Falcon|Damnation Ghost Rider | Wings of Hellfire | talons self color=#ff8a2a dark=#c0392b head=#f0ead8 cry=HSSSS! word=DAMNED! drift=embers say="On your left. Then down below." | @ Doctor Strange: Damnation
+mcu:Winter Soldier|White Wolf (Bucky Barnes) | Kraken Impact | onepunch color=#c9d2dc glow=#58c8ff word=KRAKEN! say="How much for the arm? Not for sale." | @ https://gamerblurb.com/articles/marvel-rivals-all-ultimates-ults-list-and-what-they-do
+mcu:Winter Soldier|Captain America (Bucky Barnes) | Shield and Pistol | shoot walk say="Steve didn't carry a gun. I do." | @ Captain America (2005)
+mcu:War Machine|Iron Patriot (Rhodey) | Red, White and Boom | airstrike obj=missile flat color=#ff5a4b say="It tested well with focus groups." | @ Iron Man 3 (2013)
+mcu:Pepper Potts | Rescue | beam pose=palm color=#8fd0ff say="Oh my God. That was really violent." | @ Iron Man 3 (2013)
+mcu:Howard Stark | Stark Expo | rampage ride=car color=#c0392b word=VROOM! say="I finally got the car to fly!" | @ Captain America: The First Avenger (2011)
 mcu:Happy Hogan | Badge Required | arrest say="Where's your badge?" word="ESCORTED OUT!" | @ Iron Man 3 (2013)
-mcu:Gamora | Deadliest Woman in the Galaxy | iai color=#8dffb0 | @ Guardians of the Galaxy (2014)
-mcu:Nebula | Shock Batons | zap color=#58c8ff | @ Guardians of the Galaxy (2014)
-mcu:Cosmo the Spacedog | Good Dog | forcefield color=#ffb8dc | @ Guardians of the Galaxy Vol. 3 (2023)
-mcu:Adam Warlock | Golden Comet | launch color=#ffd23f | @ Guardians of the Galaxy Vol. 3 (2023)
-mcu:Adam Warlock|Magus (Corrupted Warlock) | The Magus Feeds | souls color=#c98bff | @ Strange Tales (1951)
+mcu:Gamora | Deadliest Woman in the Galaxy | iai color=#8dffb0 say="I was the favorite daughter." | @ Guardians of the Galaxy (2014)
+mcu:Nebula | Shock Batons | zap color=#58c8ff say="I will never stop until this is done." | @ Guardians of the Galaxy (2014)
+mcu:Cosmo the Spacedog | Good Dog | forcefield color=#ffb8dc say="Is good dog!" | @ Guardians of the Galaxy Vol. 3 (2023)
+mcu:Adam Warlock | Golden Comet | launch color=#ffd23f drift=gems aura=#ffd23f say="Him? Oh. I'm him." | @ Guardians of the Galaxy Vol. 3 (2023)
+mcu:Adam Warlock|Magus (Corrupted Warlock) | The Magus Feeds | souls color=#c98bff drift=gems say="Worship me. You have no choice." | @ Strange Tales (1951)
 mcu:Taserface | Metaphorical | zap color=#ffe45c say="I am Taserface!" | @ Guardians of the Galaxy Vol. 2 (2017)
-mcu:Taserface|Overkill | Overkill | bomb color=#ff5a4b | @ Guardians of the Galaxy
+mcu:Taserface|Overkill | Overkill | bomb color=#ff5a4b drift=gears pace=1.15 say="It's metaphorical!" | @ Guardians of the Galaxy
 mcu:Ayo | Spear of the Dora Milaje | launch color=#ffd23f say="The Dora Milaje have jurisdiction." | @ The Falcon and the Winter Soldier (2021)
-mcu:Shuri | Panther Gauntlets | beam pose=palm color=#a678ff | @ Black Panther (2018)
+mcu:Shuri | Panther Gauntlets | beam pose=palm color=#a678ff say="Did you freeze? Like an antelope in headlights!" | @ Black Panther (2018)
 mcu:M'Baku | Glory to Hanuman | flail say="Glory to Hanuman!" | @ Black Panther (2018)
-mcu:Nakia | Ring Blades | whirl color=#8dffb0 word="RING BLADES!" | @ Black Panther (2018)
-mcu:Namor | Horn of Proteus | chomp kind=dragon color=#3a7a8a | @ https://gamerblurb.com/articles/marvel-rivals-all-ultimates-ults-list-and-what-they-do
-mcu:Namor|Phoenix Five Namor | Phoenix Tide | rampage ride=wave color=#ff8a3c word="TIDE!" | @ Avengers vs. X-Men (2012)
-mcu:Attuma | Tide of Talokan | rampage ride=wave color=#2a6a9a word="SPLASH!" | @ Black Panther: Wakanda Forever (2022)
-mcu:Ironheart | Heart Beam | beam pose=palm color=#ff8fc8 | @ Ironheart (2025)
-mcu:Valkyrie | Dragonfang | rampage ride=horse color=#ffffff word="VALKYRIE!" | @ Thor: Love and Thunder (2022)
-mcu:Odin|Young Odin (Prehistoric Avengers) | First Host | plant color=#ffd23f | @ Marvel Legacy (2017)
-mcu:Odin|Odin in Destroyer Armor | The Destroyer | beam from=eyes color=#ff8a2a size=1.5 | @ Thor (2011)
-mcu:Hela | Goddess of Death | airstrike obj=blade color=#3f8a62 | @ Thor: Ragnarok (2017)
+mcu:Nakia | Ring Blades | whirl color=#8dffb0 word="RING BLADES!" say="I would make a great queen, because I am stubborn." | @ Black Panther (2018)
+mcu:Namor | Horn of Proteus | chomp kind=dragon color=#3a7a8a drift=drops sky=#062a3a say="Imperius Rex!" | @ https://gamerblurb.com/articles/marvel-rivals-all-ultimates-ults-list-and-what-they-do
+mcu:Namor|Phoenix Five Namor | Phoenix Tide | rampage ride=wave color=#ff8a3c word=TIDE! drift=embers say="I flood nations, and the sea burns." | @ Avengers vs. X-Men (2012)
+mcu:Attuma | Tide of Talokan | rampage ride=wave color=#2a6a9a word=SPLASH! say="I am the strongest in Talokan." | @ Black Panther: Wakanda Forever (2022)
+mcu:Ironheart | Heart Beam | beam pose=palm color=#ff8fc8 say="I built this in a garage. Your turn." | @ Ironheart (2025)
+mcu:Valkyrie | Dragonfang | rampage ride=horse color=#ffffff word=VALKYRIE! say="This is the last drink you'll get." | @ Thor: Love and Thunder (2022)
+mcu:Odin|Young Odin (Prehistoric Avengers) | First Host | plant color=#ffd23f drift=embers sky=#2a1606 say="I drank with the Phoenix. You are nothing." | @ Marvel Legacy (2017)
+mcu:Odin|Odin in Destroyer Armor | The Destroyer | beam from=eyes color=#ff8a2a size=1.5 drift=gears say="Now you face the Destroyer." | @ Thor (2011)
+mcu:Hela | Goddess of Death | airstrike obj=blade color=#3f8a62 drift=crystals say="What, were you expecting someone else? Kneel." | @ Thor: Ragnarok (2017)
 mcu:Hela | Night Wings | swarm kind=crow color=#454558 word="CAW!" | @ https://gamerblurb.com/articles/marvel-rivals-all-ultimates-ults-list-and-what-they-do
-mcu:Heimdall | Open the Bifrost | orbit | @ Thor (2011)
-mcu:Sif | Shield-Maiden | iai color=#ff5a4b | @ Thor (2011)
+mcu:Heimdall | Open the Bifrost | orbit say="I see you. I see you leave." | @ Thor (2011)
+mcu:Sif | Shield-Maiden | iai color=#ff5a4b say="Have at thee!" | @ Thor (2011)
 mcu:Korg | Pamphlets | squash obj=meteor color=#8a7a62 say="Piss off, ghost!" | @ Thor: Ragnarok (2017)
-mcu:Hercules | The Gift of Battle | whirl color=#ffd23f word="OLYMPUS!" | @ Incredible Hercules
-mcu:Thanos|King Thanos | End of All Things | greatsword color=#8d6bff | @ Thanos (2016)
-mcu:Ultron|Phalanx Ultron | Assimilation | candy color=#ffd23f | @ Annihilation: Conquest (2007)
-mcu:Ultron|Ultron Pym | Father and Son | bugsize color=#ff5a4b word="FATHER!" | @ Avengers: Rage of Ultron (2015)
-mcu:Red Skull | Tesseract Pistol | shoot plasma color=#58c8ff | @ Captain America: The First Avenger (2011)
-mcu:Red Skull|Red Onslaught | Wave of Hatred | copycat color=#ff3b2a word="HATE!" | @ Avengers & X-Men: AXIS (2014)
-mcu:Vulture | Dropped From a Great Height | piledriver word="SPLAT!" | @ Spider-Man: Homecoming (2017)
-mcu:Sandman | Sandstorm | tempest sand | @ Spider-Man 3 (2007)
-mcu:Ego | The Expansion | drag color=#58a8ff eyes=#ffffff | @ Guardians of the Galaxy Vol. 2 (2017)
+mcu:Hercules | The Gift of Battle | whirl color=#ffd23f word=OLYMPUS! say="I offered thee the Gift!" | @ Incredible Hercules
+mcu:Thanos|King Thanos | End of All Things | greatsword color=#8d6bff drift=bones say="I have won. What else is there?" | @ Thanos (2016)
+mcu:Ultron|Phalanx Ultron | Assimilation | candy color=#ffd23f drift=code say="We are all Phalanx now." | @ Annihilation: Conquest (2007)
+mcu:Ultron|Ultron Pym | Father and Son | bugsize color=#ff5a4b word=FATHER! say="Hello, Father." | @ Avengers: Rage of Ultron (2015)
+mcu:Red Skull | Tesseract Pistol | shoot plasma color=#58c8ff say="There are no limits to my power!" | @ Captain America: The First Avenger (2011)
+mcu:Red Skull|Red Onslaught | Wave of Hatred | copycat color=#ff3b2a word=HATE! drift=skulls say="I AM Onslaught!" | @ Avengers & X-Men: AXIS (2014)
+mcu:Vulture | Dropped From a Great Height | piledriver word=SPLAT! say="The world's changing. Time we change, too." | @ Spider-Man: Homecoming (2017)
+mcu:Sandman | Sandstorm | tempest sand say="I just want to see my daughter." | @ Spider-Man 3 (2007)
+mcu:Ego | The Expansion | drag color=#58a8ff eyes=#ffffff drift=planets say="I had to become more. More me." | @ Guardians of the Galaxy Vol. 2 (2017)
 mcu:Ronan the Accuser | You Are Accused | plant color=#6a5aa0 say="I accuse you." | @ Guardians of the Galaxy (2014)
-mcu:Abomination | Give Me a Real Fight | flail | @ The Incredible Hulk (2008)
-mcu:Whiplash | Grand Prix | lash color=#ffb347 | @ Iron Man 2 (2010)
-mcu:Obadiah Stane | Iron Monger | squash obj=fist self color=#6a7078 size=1.3 | @ Iron Man (2008)
-mcu:The Collector | One for the Collection | chained color=#c9b6ff card="EXHIBIT 7" word="SOLD!" | @ Guardians of the Galaxy (2014)
-mcu:Grandmaster | The Melt Stick | toasty hands color=#ffd23f word="MELTED!" | @ Thor: Ragnarok (2017)
-mcu:Wong | Sling Ring | portal color=#ffb347 | @ Doctor Strange (2016)
+mcu:Abomination | Give Me a Real Fight | plant color=#6a7a3a word=HARLEM! drift=stones say="Is that it? Is that all you've got?" pace=.9 | @ The Incredible Hulk (2008)
+mcu:Whiplash | Grand Prix | lash color=#ffb347 say="If you could make God bleed..." | @ Iron Man 2 (2010)
+mcu:Obadiah Stane | Iron Monger | squash obj=fist self color=#6a7078 size=1.3 say="In a cave! With a box of scraps!" | @ Iron Man (2008)
+mcu:The Collector | One for the Collection | chained color=#c9b6ff card="EXHIBIT 7" word=SOLD! say="I present to you... you." | @ Guardians of the Galaxy (2014)
+mcu:Grandmaster | The Melt Stick | toasty hands color=#ffd23f word=MELTED! say="I pardon you... from life." | @ Thor: Ragnarok (2017)
+mcu:Wong | Sling Ring | portal color=#ff8a4b pace=1.15 drift=pages say="Wong. Just Wong." | @ Doctor Strange (2016)
 mcu:Mordo | The Bill Comes Due | souls close color=#5dff9a say="The bill comes due." | @ Doctor Strange (2016)
-mcu:Xu Wenwu | Ten Rings | airstrike obj=laser flat color=#58a8ff | @ Shang-Chi and the Legend of the Ten Rings (2021)
-mcu:Katy | Into the Neck | shoot one color=#ffb347 | @ Shang-Chi and the Legend of the Ten Rings (2021)
+mcu:Xu Wenwu | Ten Rings | airstrike obj=laser flat color=#58a8ff drift=rings aura=#58a8ff say="A blood debt has to be paid by blood." | @ Shang-Chi and the Legend of the Ten Rings (2021)
+mcu:Katy | Into the Neck | shoot one color=#ffb347 say="Aim at nothing, hit nothing. I aimed." | @ Shang-Chi and the Legend of the Ten Rings (2021)
 mcu:Ms. Marvel | Embiggen | squash obj=fist color=#c98bff size=1.2 say="Embiggen!" | @ Ms. Marvel (2014)
-mcu:She-Hulk | Road Rage | rampage ride=car color=#3f9a4a word="ROAD RAGE!" | @ https://tvtropes.org/pmwiki/pmwiki.php/Characters/MarvelVsCapcom3MarvelCharacters
-mcu:Moon Knight|Mr. Knight | Dapper Batons | clonk kind=cane color=#ffffff | @ Moon Knight (2022)
-mcu:Moon Knight|Jake Lockley (Moon Knight) | Blackout | blackout color=#ffffff | @ Moon Knight (2022)
+mcu:She-Hulk | Road Rage | rampage ride=car color=#3f9a4a word="ROAD RAGE!" say="Objection! Overruled!" | @ https://tvtropes.org/pmwiki/pmwiki.php/Characters/MarvelVsCapcom3MarvelCharacters
+mcu:Moon Knight|Mr. Knight | Dapper Batons | clonk kind=cane color=#ffffff say="Terribly sorry about your teeth." | @ Moon Knight (2022)
+mcu:Moon Knight|Jake Lockley (Moon Knight) | Blackout | blackout color=#ffffff say="Hoy te toca perder." | @ Moon Knight (2022)
 mcu:Yelena Belova | Such a Poser | flurry fin=kick say="Such a poser." color=#ffe98a | @ Black Widow (2021)
-mcu:Red Guardian | KGB Beatdown | flurry color=#ff5a4b word="DA!" | @ https://marvel-contestofchampions.fandom.com/wiki/Red_Guardian
-mcu:Taskmaster | Seen It, Learned It | copycat color=#ff9a3c word="MEMORIZED!" | @ Black Widow (2021)
-mcu:John Walker | Shield, Hard Way | plant color=#3f5aa0 | @ The Falcon and the Winter Soldier (2021)
-mcu:Zemo | Divide and Conquer | bangflag | @ Captain America: Civil War (2016)
-mcu:Sharon Carter | Agent 13 | shoot one | @ Captain America: The Winter Soldier (2014)
-mcu:Nick Fury | Helicarrier Strike | airstrike obj=missile ships | @ The Avengers (2012)
-mcu:Maria Hill | S.H.I.E.L.D. Response | arrest | @ The Avengers (2012)
+mcu:Red Guardian | KGB Beatdown | flurry color=#ff5a4b word=DA! say="I am Red Guardian! Captain of Russia!" | @ https://marvel-contestofchampions.fandom.com/wiki/Red_Guardian
+mcu:Taskmaster | Seen It, Learned It | copycat color=#ff9a3c word=MEMORIZED! say="I only had to see that once." | @ Black Widow (2021)
+mcu:John Walker | Shield, Hard Way | plant color=#3f5aa0 say="I AM Captain America!" | @ The Falcon and the Winter Soldier (2021)
+mcu:Zemo | Divide and Conquer | bangflag say="An empire toppled by its enemies can rise again." | @ Captain America: Civil War (2016)
+mcu:Sharon Carter | Agent 13 | shoot one say="The world tells you to move. You say no." | @ Captain America: The Winter Soldier (2014)
+mcu:Nick Fury | Helicarrier Strike | airstrike obj=missile ships say="I've got my eye on you." | @ The Avengers (2012)
+mcu:Maria Hill | S.H.I.E.L.D. Response | arrest say="You've been debriefed." | @ The Avengers (2012)
 mcu:Phil Coulson | So That's What It Does | beam pose=palm color=#ff9a3c say="So that's what it does." | @ The Avengers (2012)
-mcu:Peggy Carter | Right Hook | onepunch color=#c0392b word="WALLOP!" | @ Captain America: The First Avenger (2011)
+mcu:Peggy Carter | Right Hook | onepunch color=#c0392b word=WALLOP! say="You haven't a bloody clue, have you?" | @ Captain America: The First Avenger (2011)
 mcu:Jimmy Woo | FBI Close-Up Magic | arrest say="Jimmy Woo, FBI." | @ WandaVision (2021)
-mcu:Darcy Lewis | Tased | zap color=#8fd0ff | @ Thor (2011)
-mcu:Ghost | Phased | phase color=#dfe7f2 | @ Ant-Man and the Wasp (2018)
+mcu:Darcy Lewis | Tased | zap color=#8fd0ff say="He was freaking me out!" | @ Thor (2011)
+mcu:Ghost | Phased | phase color=#dfe7f2 say="It hurts. It always hurts." | @ Ant-Man and the Wasp (2018)
 mcu:Ned Leeds | Guy in the Chair | clonk kind=laptop say="Guy in the chair!" | @ Spider-Man: Homecoming (2017)
-mcu:Ned Leeds|Hobgoblin (Ned Leeds) | Jack-o'-Lanterns | airstrike obj=fireball color=#ff8a2a | @ Amazing Spider-Man (1963)
-mcu:MJ | Mace | clonk kind=hammer color=#8d95a3 | @ Spider-Man: Far From Home (2019)
-mcu:Aunt May | Handbag | clonk kind=bag color=#8a4a6a | @ Spider-Man
-mcu:Ikaris | Eye Beams | beam from=eyes color=#ffd23f | @ Eternals (2021)
-mcu:Thena | Golden Arms | greatsword color=#ffe9a8 | @ Eternals (2021)
-mcu:Makkari | Sonic Boom | rush through color=#ffb347 | @ Eternals (2021)
-mcu:Gilgamesh | The Strongest Eternal | quake glow=#ffd23f | @ Eternals (2021)
-mcu:Ajak | Prime Eternal | lullaby color=#ffd23f | @ Eternals (2021)
-mcu:Kingo | Finger Guns | shoot dots color=#ffd23f plasma | @ Eternals (2021)
+mcu:Ned Leeds|Hobgoblin (Ned Leeds) | Jack-o'-Lanterns | airstrike obj=fireball color=#ff8a2a say="Guy in the chair. Goblin on the glider." | @ Amazing Spider-Man (1963)
+mcu:MJ | Mace | clonk kind=hammer color=#8d95a3 say="If you expect disappointment, you can't be disappointed." | @ Spider-Man: Far From Home (2019)
+mcu:Aunt May | Handbag | clonk kind=bag color=#8a4a6a say="With great power must also come a good handbag." | @ Spider-Man
+mcu:Ikaris | Eye Beams | beam from=eyes color=#ffd23f drift=stars end=armsUp say="I was made for this." | @ Eternals (2021)
+mcu:Thena | Golden Arms | greatsword color=#ffe9a8 say="We have loved these people since we got here. You, less." | @ Eternals (2021)
+mcu:Makkari | Sonic Boom | rush through color=#ffb347 say="(signs) Too slow." | @ Eternals (2021)
+mcu:Gilgamesh | The Strongest Eternal | quake glow=#ffd23f say="And I baked a pie, too." | @ Eternals (2021)
+mcu:Ajak | Prime Eternal | lullaby color=#ffd23f say="Now, have faith." | @ Eternals (2021)
+mcu:Kingo | Finger Guns | shoot dots color=#ffd23f plasma say="And... cut! Print it!" | @ Eternals (2021)
 mcu:Druig | Everybody Stop | puppet color=#ffd23f say="Enough." | @ Eternals (2021)
-mcu:Phastos | Uni-Mind Bands | forcefield color=#ffd23f | @ Eternals (2021)
-mcu:Sprite | Only an Illusion | otherselves color=#ffd23f | @ Eternals (2021)
-mcu:Monica Rambeau | All the Light | beam pose=palm color=#fff3c8 | @ The Marvels (2023)
-mcu:America Chavez | Star Portal | portal color=#58a8ff | @ Doctor Strange in the Multiverse of Madness (2022)
-mcu:Echo | Read Your Moves | copycat color=#d8a05a word="ECHO!" | @ Daredevil (1998)
-mcu:Echo|Phoenix (Maya Lopez) | Phoenix Echo | toasty color=#ff9a3c word="PHOENIX!" | @ Avengers (2018)
-mcu:Jessica Jones | Not in the Mood | flail | @ Jessica Jones (2015)
+mcu:Phastos | Uni-Mind Bands | forcefield color=#ffd23f say="I did tell you I'd figure it out." | @ Eternals (2021)
+mcu:Sprite | Only an Illusion | otherselves color=#ffd23f say="I've been a child for 7,000 years. I cheat." | @ Eternals (2021)
+mcu:Monica Rambeau | All the Light | beam pose=palm color=#fff3c8 drift=sparks aura=#fff3c8 say="I can be any light there is." | @ The Marvels (2023)
+mcu:America Chavez | Star Portal | portal color=#58a8ff say="Holy moly. Watch your step!" | @ Doctor Strange in the Multiverse of Madness (2022)
+mcu:Echo | Read Your Moves | copycat color=#d8a05a word=ECHO! say="(signs) I saw that punch coming." | @ Daredevil (1998)
+mcu:Echo|Phoenix (Maya Lopez) | Phoenix Echo | toasty color=#ff9a3c word=PHOENIX! drift=notes aura=#ff9a3c say="I can feel the whole universe drum." | @ Avengers (2018)
+mcu:Jessica Jones | Not in the Mood | flail say="I don't do hugs. Get up. Or don't." | @ Jessica Jones (2015)
 mcu:Luke Cage | Sweet Christmas | onepunch color=#ffd23f say="Sweet Christmas." | @ Luke Cage (2016)
-mcu:The Punisher|Fist of the Beast | Flames of the Beast | toasty color=#c0392b word="THE BEAST!" | @ The Punisher (2022)
-mcu:The Punisher|War Machine Armor (Frank Castle) | Final Judgement | airstrike obj=missile flat | @ https://gamerblurb.com/articles/marvel-rivals-all-ultimates-ults-list-and-what-they-do
-mcu:Deadpool|Zenpool | Inner Peace | lullaby color=#8fd0ff word="NAMASTE" | @ Uncanny Avengers (2015)
-mcu:Wolverine|Old Man Logan | One Last Time | iai color=#eef4ff | @ Logan (2017)
-mcu:Wolverine|Hellverine (Logan) | Hellfire Claws | claws flips color=#ff8a2a glow=#ff5a2a word="SNIKT!" | @ Hellverine (2024)
-mcu:Wolverine|Phoenix Wolverine | Phoenix Claws | claws flips color=#ffd23f glow=#ff8a2a word="SNIKT!" | @ Wolverine
-mcu:Wolverine|Weapon X Wolverine | Weapon X | blackout color=#ff3b2a word="SNIKT,SNIKT,ARGH,SNIKT,CRASH" | @ Marvel Comics Presents: Weapon X (1991)
-mcu:Elektra | You Never See Her | blackout color=#ff3b2a word="SHNK,HUH?,SHNK,WHO?,SHNK" | @ Daredevil (2016)
-mcu:Miek | Knives for Hands | claws color=#c9d2dc word="SLICE!" | @ Thor: Ragnarok (2017)
-mcu:Sentry|The Void (Sentry) | The Void | drag color=#2a2440 eyes=#ffffff | @ Thunderbolts* (2025)
-mcu:Sentry|Death Seed Sentry | Death Seed | souls color=#8d95a3 | @ Uncanny Avengers (2012)
+mcu:The Punisher|Fist of the Beast | Flames of the Beast | toasty color=#c0392b word="THE BEAST!" drift=skulls sky=#2a0606 say="Not enough. Never enough." | @ The Punisher (2022)
+mcu:The Punisher|War Machine Armor (Frank Castle) | Final Judgement | airstrike obj=missile flat say="Borrowed the suit. Kept the job." | @ https://gamerblurb.com/articles/marvel-rivals-all-ultimates-ults-list-and-what-they-do
+mcu:Deadpool|Zenpool | Inner Peace | lullaby color=#8fd0ff word=NAMASTE say="Breathe out the violence, friend." | @ Uncanny Avengers (2015)
+mcu:Wolverine|Old Man Logan | One Last Time | iai color=#eef4ff drift=leaves pace=.85 say="So this is what it feels like." | @ Logan (2017)
+mcu:Wolverine|Hellverine (Logan) | Hellfire Claws | claws flips color=#ff8a2a glow=#ff5a2a word=SNIKT! drift=embers say="Hell wanted me back, bub." | @ Hellverine (2024)
+mcu:Wolverine|Phoenix Wolverine | Phoenix Claws | claws flips color=#ffd23f glow=#ff8a2a word=SNIKT! drift=feathers say="End of the world, bub. Brought claws." | @ Wolverine
+mcu:Wolverine|Weapon X Wolverine | Weapon X | blackout color=#ff3b2a word=SNIKT,SNIKT,ARGH,SNIKT,CRASH drift=bones say="RRRAAARGH!" | @ Marvel Comics Presents: Weapon X (1991)
+mcu:Elektra | You Never See Her | blackout color=#ff3b2a word=SHNK,HUH?,SHNK,WHO?,SHNK say="I like to play with my food." | @ Daredevil (2016)
+mcu:Miek | Knives for Hands | claws color=#c9d2dc word=SLICE! say="Skrrrk! Pew pew!" | @ Thor: Ragnarok (2017)
+mcu:Sentry|The Void (Sentry) | The Void | drag color=#2a2440 eyes=#ffffff drift=eyes say="Everyone ends up in the dark." | @ Thunderbolts* (2025)
+mcu:Sentry|Death Seed Sentry | Death Seed | souls color=#8d95a3 drift=bones say="I already died, $foe. It's easy." | @ Uncanny Avengers (2012)
 mcu:Valentina Allegra de Fontaine | Plausible Deniability | arrest say="I was never here." word="DISAPPEARED!" | @ Thunderbolts* (2025)
-mcu:Bill Foster | Project Goliath | squash obj=boot self color=#6a5a3a size=1.8 | @ Ant-Man and the Wasp (2018)
-mcu:Jean Grey|Dark Phoenix | Star Eater | blackhole color=#ff5a2a | @ X-Men (1963), the Dark Phoenix Saga
-mcu:Jean Grey|Phoenix Force Jean Grey | Phoenix Rage | toasty color=#ffb347 word="RISE!" | @ https://strategywiki.org/wiki/Marvel_vs._Capcom_3:_Fate_of_Two_Worlds/Marvel
+mcu:Bill Foster | Project Goliath | squash obj=boot self color=#6a5a3a size=1.8 say="Twenty-one feet. That was my record." | @ Ant-Man and the Wasp (2018)
+mcu:Jean Grey|Dark Phoenix | Star Eater | blackhole color=#ff5a2a drift=embers say="I hunger! For joy! For a star!" | @ X-Men (1963), the Dark Phoenix Saga
+mcu:Jean Grey|Phoenix Force Jean Grey | Phoenix Rage | toasty color=#ffb347 word=RISE! drift=stars say="Now and forever, I am Phoenix!" | @ https://strategywiki.org/wiki/Marvel_vs._Capcom_3:_Fate_of_Two_Worlds/Marvel
 mcu:Doctor Doom|Sorcerer Supreme Doctor Doom | Supreme Sorcery | portal color=#5dff7a say="Doom dismisses you." | @ One World Under Doom (2025)
-mcu:Doctor Doom|Infamous Iron Man (Victor von Doom) | Photon Array | airstrike obj=laser flat fly color=#5dff7a | @ https://strategywiki.org/wiki/Marvel_vs._Capcom_3:_Fate_of_Two_Worlds/Marvel
-mcu:Doctor Doom|Doom 2099 | Doom 2099 | shoot plasma color=#5dff7a | @ Doom 2099 (1993)
-mcu:Invisible Woman | Force Bubble | forcefield color=#8fd0ff | @ Fantastic Four (2005)
-mcu:The Thing|Angrir, Breaker of Souls | Breaker of Souls | plant color=#5a4a6a word="ANGRIR!" | @ Fear Itself (2011)
-mcu:H.E.R.B.I.E. | Baby-Proofing | clonk kind=wrench color=#c9d2dc | @ The Fantastic Four: First Steps (2025)
-mcu:Silver Surfer|Silver Surfer Black | Black Alchemy | transmute into=dark color=#8d95a3 word="CRUMBLE!" | @ Silver Surfer: Black (2019)
-mcu:Mole Man | Moloids | swarm kind=ghost color=#d8c8a0 word="FROM BELOW!" | @ Fantastic Four (1961)
-mcu:Stick | Blind Master | clonk kind=cane color=#8a5a30 | @ Daredevil (2015)
+mcu:Doctor Doom|Infamous Iron Man (Victor von Doom) | Photon Array | airstrike obj=laser flat fly color=#5dff7a drift=gears say="Doom can be a hero, too." | @ https://strategywiki.org/wiki/Marvel_vs._Capcom_3:_Fate_of_Two_Worlds/Marvel
+mcu:Doctor Doom|Doom 2099 | Doom 2099 | shoot plasma color=#5dff7a say="One century or another, Doom rules." | @ Doom 2099 (1993)
+mcu:Invisible Woman | Force Bubble | forcefield color=#8fd0ff drift=bubbles sky=#0a1e3a pace=.9 say="You never saw this coming." | @ Fantastic Four (2005)
+mcu:The Thing|Angrir, Breaker of Souls | Breaker of Souls | plant color=#5a4a6a word=ANGRIR! drift=runes sky=#1a0a24 say="Ben Grimm is not at home." | @ Fear Itself (2011)
+mcu:H.E.R.B.I.E. | Baby-Proofing | clonk kind=wrench color=#c9d2dc say="Bee-boop. Baby is safe." | @ The Fantastic Four: First Steps (2025)
+mcu:Silver Surfer|Silver Surfer Black | Black Alchemy | transmute into=dark color=#8d95a3 word=CRUMBLE! drift=gems say="Even in the dark, I glow." | @ Silver Surfer: Black (2019)
+mcu:Mole Man | Moloids | swarm kind=ghost color=#d8c8a0 word="FROM BELOW!" say="The surface world will rue this day!" | @ Fantastic Four (1961)
+mcu:Stick | Blind Master | clonk kind=cane color=#8a5a30 say="Surround yourself with soft stuff, you go soft." | @ Daredevil (2015)
 mcu:The Watcher | I Do Not Interfere | flick color=#d8c8a8 trim=#58a8ff say="I cannot interfere... much." | @ What If...? (2021)
-mcu:Tiamut the Dreaming Celestial | The Emergence | quake glow=#ffb347 word="EMERGENCE!" | @ Eternals (2021)
-mcu:Eson the Searcher | Judged and Burned | antimatter color=#a65cff | @ Guardians of the Galaxy (2014)
-mcu:Exitar the Exterminator | Exterminated | squash obj=boot self color=#b8903a size=2 | @ Thor (1966)
-mcu:Nezarr the Calculator | Zero | flick color=#3f6a9a | @ Eternals (1976)
-mcu:Ziran the Tester | Test Failed | curse color=#ff5a4b | @ Eternals (1976)
-mcu:Jemiah the Analyzer | Analyzed | beam from=eyes color=#8dff9a size=1.4 | @ Thor (1966)
-mcu:Gammenon the Gatherer | Gathered | blackhole color=#ffd23f | @ Eternals (1976)
-mcu:Hargen the Measurer | Measured, Found Wanting | flick color=#8a4a3a | @ Eternals (1976)
-mcu:Oneg the Prober | Probed | beam pose=palm color=#58c8ff size=1.5 | @ Eternals (1976)
-mcu:Tefral the Surveyor | Surveyed and Cleared | squash obj=fist self color=#c9843a size=1.7 | @ Eternals (1976)
-mcu:Cyclops|Phoenix Five Cyclops | Phoenix Blast | beam from=eyes color=#ff8a2a size=1.9 | @ Avengers vs. X-Men (2012)
-mcu:Storm | Omega Hurricane | tempest color=#9fd8ff | @ https://gamerblurb.com/articles/marvel-rivals-all-ultimates-ults-list-and-what-they-do
+mcu:Tiamut the Dreaming Celestial | The Emergence | quake glow=#ffb347 word=EMERGENCE! drift=moons say="At last... I wake." | @ Eternals (2021)
+mcu:Eson the Searcher | Judged and Burned | antimatter color=#a65cff drift=gems say="This world failed the search." | @ Guardians of the Galaxy (2014)
+mcu:Exitar the Exterminator | Exterminated | squash obj=boot self color=#b8903a size=2 drift=bones say="The verdict is thumbs down." | @ Thor (1966)
+mcu:Nezarr the Calculator | Zero | flick color=#3f6a9a drift=code say="You amount to zero." | @ Eternals (1976)
+mcu:Ziran the Tester | Test Failed | pieces word=FAILED! drift=atoms sky=#2a1206 say="You have failed the test." aura=#ff5a4b | @ in character: he tests what the Host has made
+mcu:Jemiah the Analyzer | Analyzed | beam from=eyes color=#8dff9a size=1.4 drift=atoms say="Analysis complete. Nothing worth keeping." | @ Thor (1966)
+mcu:Gammenon the Gatherer | Gathered | blackhole color=#ffd23f drift=flies say="One more for the collection." | @ Eternals (1976)
+mcu:Hargen the Measurer | Measured, Found Wanting | flick color=#8a4a3a drift=stones say="Too short." | @ Eternals (1976)
+mcu:Oneg the Prober | Probed | beam pose=palm color=#58c8ff size=1.5 drift=eyes say="This will only hurt once." | @ Eternals (1976)
+mcu:Tefral the Surveyor | Surveyed and Cleared | squash obj=fist self color=#c9843a size=1.7 drift=pages say="This plot is cleared for building." | @ Eternals (1976)
+mcu:Cyclops|Phoenix Five Cyclops | Phoenix Blast | beam from=eyes color=#ff8a2a size=1.9 drift=feathers say="No more half measures." | @ Avengers vs. X-Men (2012)
+mcu:Storm | Omega Hurricane | tempest color=#9fd8ff drift=drops aura=#9fd8ff say="I summon the full power of the storm!" | @ https://gamerblurb.com/articles/marvel-rivals-all-ultimates-ults-list-and-what-they-do
 mcu:Storm | Hail Storm | tempest ice color=#d8f4ff | @ https://strategywiki.org/wiki/Marvel_vs._Capcom_3:_Fate_of_Two_Worlds/Marvel
 mcu:Beast | Oh My Stars and Garters | launch color=#3f7ae0 say="Oh my stars and garters!" | @ X-Men
-mcu:Beast|Cat-Beast | Feline Fury | claws color=#8fb8ff | @ New X-Men (2001)
-mcu:Gambit|Horseman Death | Death Charge | fuse color=#c98bff word="CHARGED!" | @ X-Men (1991)
-mcu:Kitty Pryde | Phased | phase color=#ffb8dc | @ Astonishing X-Men (2004)
-mcu:Kitty Pryde|Black Vortex Kitty | Cosmic Phase | phase color=#c98bff | @ The Black Vortex (2015)
-mcu:Mystique | Another You | copycat color=#3f7ae0 word="MYSTIQUE!" | @ X-Men (2000)
-mcu:Mystique|Radiation Mystique | Talons | claws color=#8dff6a | @ X-Men
-mcu:Sabretooth|Weapon X Sabretooth | Adamantium Fury | claws flips color=#eef4ff | @ Wolverine
+mcu:Beast|Cat-Beast | Feline Fury | claws color=#8fb8ff say="Oh my stars and garters. And whiskers." | @ New X-Men (2001)
+mcu:Gambit|Horseman Death | Death Charge | fuse color=#c98bff word=CHARGED! drift=bones sky=#14081e say="Death deals the last card." | @ X-Men (1991)
+mcu:Kitty Pryde | Phased | phase color=#ffb8dc say="Professor Xavier is a jerk. So are you." | @ Astonishing X-Men (2004)
+mcu:Kitty Pryde|Black Vortex Kitty | Cosmic Phase | phase color=#c98bff drift=stars say="I can walk through stars now." | @ The Black Vortex (2015)
+mcu:Mystique | Another You | copycat color=#3f7ae0 word=MYSTIQUE! say="Even your own face betrays you." | @ X-Men (2000)
+mcu:Mystique|Radiation Mystique | Talons | claws color=#8dff6a say="Mutant and glowing proud." | @ X-Men
+mcu:Sabretooth|Weapon X Sabretooth | Adamantium Fury | claws flips color=#eef4ff drift=gears say="Now I got the metal, too." | @ Wolverine
 mcu:Apocalypse | Survival of the Fittest | squash obj=hammer self color=#4a5a8a size=1.3 say="Only the strong survive." | @ X-Men
-mcu:Juggernaut|Kuurth, Breaker of Stone | Breaker of Stone | rampage ride=spark self color=#58c8ff word="KUURTH!" | @ Fear Itself (2011)
-mcu:Juggernaut|Captain Universe | Uni-Power | rampage ride=spark self color=#ffffff word="UNSTOPPABLE!" | @ Captain Universe
-mcu:Juggernaut|Trion Juggernaut | Crimson Gem | rampage ride=spark self color=#ff3b2a word="TRION!" | @ X-Men (1963)
-mcu:Mister Sinister | Army of Sinisters | swarm kind=kin color=#c0392b word="SINISTERS!" | @ Uncanny X-Men (2011)
-mcu:Mister Sinister|Dreaming Celestial Sinister | Celestial Copies | swarm kind=kin color=#ffd23f word="COPIES!" | @ Uncanny X-Men (2011)
-mcu:Captain Carter | Hydra Stomper Style | allday | @ What If...? (2021)
-mcu:Erik Selvig | Doctorate in Clonking | clonk kind=book color=#2a5a8a | @ Thor (2011)
-mcu:Blade|Switchblade | Darkhold Harvest | souls close color=#ff3b2a | @ Blade
-mcu:Blade|Varnae-Possessed Blade | First Bite | swarm kind=crow color=#3a0c14 word="FEED!" | @ Blood Hunt (2024)
-mcu:Blade|Blade Knight | Crescent Blade | greatsword color=#eef4ff | @ Marvel Comics
-mcu:Vulcan | Emperor Vulcan | souls color=#ffb347 | @ War of Kings (2009)
-mcu:Vulcan|Kid Vulcan | Trainee Blast | beam pose=palm color=#ffb347 size=.8 | @ X-Men
+mcu:Juggernaut|Kuurth, Breaker of Stone | Breaker of Stone | rampage ride=spark self color=#58c8ff word=KUURTH! drift=runes sky=#06182e say="Kuurth breaks. Kuurth does not stop." | @ Fear Itself (2011)
+mcu:Juggernaut|Captain Universe | Uni-Power | rampage ride=spark self color=#ffffff word=UNSTOPPABLE! drift=stars aura=#ffffff say="Nothing stops the Uni-Power!" | @ Captain Universe
+mcu:Juggernaut|Trion Juggernaut | Crimson Gem | rampage ride=spark self color=#ff3b2a word=TRION! drift=gems say="Cyttorak gave me ALL of it." | @ X-Men (1963)
+mcu:Mister Sinister | Army of Sinisters | swarm kind=kin color=#c0392b word=SINISTERS! drift=gems say="Divine. I do so love my work." | @ Uncanny X-Men (2011)
+mcu:Mister Sinister|Dreaming Celestial Sinister | Celestial Copies | swarm kind=kin color=#ffd23f word=COPIES! drift=stars say="A whole species, and all of them me." | @ Uncanny X-Men (2011)
+mcu:Captain Carter | Hydra Stomper Style | allday say="Brilliant. Who's next?" | @ What If...? (2021)
+mcu:Erik Selvig | Doctorate in Clonking | clonk kind=book color=#2a5a8a say="I've had a god in my brain. I don't recommend it." | @ Thor (2011)
+mcu:Blade|Switchblade | Darkhold Harvest | souls close color=#ff3b2a drift=bats say="Every vampire there is. All in me." | @ Blade
+mcu:Blade|Varnae-Possessed Blade | First Bite | swarm kind=crow color=#3a0c14 word=FEED! drift=bats say="The first vampire drinks first." | @ Blood Hunt (2024)
+mcu:Blade|Blade Knight | Crescent Blade | greatsword color=#eef4ff say="By moonlight, I cut the night." | @ Marvel Comics
+mcu:Vulcan | Emperor Vulcan | souls color=#ffb347 drift=sparks say="I am Emperor. Kneel or burn." | @ War of Kings (2009)
+mcu:Vulcan|Kid Vulcan | Trainee Blast | beam pose=palm color=#ffb347 size=.8 say="Was that good, Professor?" | @ X-Men
 mcu:Surtur | Ragnarok | greatsword color=#ff8a2a say="Tremble before me!" | @ Thor: Ragnarok (2017)
-mcu:Surtur|Eternal Flame Surtur | Asgard's Doom | squash obj=meteor color=#ff5a2a size=1.6 | @ Thor: Ragnarok (2017)
-mcu:Gladiator (Marvel) | Strontian Stare | beam from=eyes color=#ff5a4b | @ X-Men (1963)
-mcu:Gladiator (Marvel)|Captain Universe Gladiator | Uni-Power Flight | launch color=#ffffff | @ Captain Universe
-mcu:Wonder Man | Movie Star Punch | onepunch color=#ff5a4b say="Ready for my close-up." | @ West Coast Avengers
-mcu:Wonder Man|Pure Ionic Wonder Man | Ionic Burst | bomb color=#c98bff | @ Avengers
-mcu:Wonder Man|Zombie Wonder Man | Undead Rush | chomp kind=plain color=#7a9a6a self | @ Marvel Zombies
-mcu:Knull|King in All | Light and Darkness | antimatter color=#ffffff | @ King in Black
-mcu:Ghost Rider (Johnny Blaze)|King of Hell | Damnation Stare | drag color=#c0392b eyes=#ffd23f | @ Damnation
-mcu:Ghost Rider (Johnny Blaze)|Zombie Ghost Rider | Hungry Hellfire | chomp kind=plain color=#ff8a2a | @ Marvel Zombies
-mcu:Venom|King in Black | Hive King | drag color=#15151c eyes=#ff3b2a | @ King in Black
-mcu:Mephisto | Deal's a Deal | pit fire say="A deal is a deal." | @ Ghost Rider (2007)
-mcu:Proxima Midnight | Star-Forged Spear | airstrike obj=laser color=#58a8ff | @ Avengers: Infinity War (2018)
-mcu:Corvus Glaive | From Behind | iai color=#ffb347 | @ Avengers: Infinity War (2018)
+mcu:Surtur|Eternal Flame Surtur | Asgard's Doom | squash obj=meteor color=#ff5a2a size=1.6 drift=embers say="My crown! Asgard's doom is here!" | @ Thor: Ragnarok (2017)
+mcu:Gladiator (Marvel) | Strontian Stare | beam from=eyes color=#ff5a4b drift=feathers say="I do not doubt. So I do not lose." | @ X-Men (1963)
+mcu:Gladiator (Marvel)|Captain Universe Gladiator | Uni-Power Flight | launch color=#ffffff drift=planets aura=#ffffff say="Confidence? I am certainty." | @ Captain Universe
+mcu:Wonder Man | Movie Star Punch | onepunch color=#ff5a4b say="Ready for my close-up." drift=stars end=bow | @ West Coast Avengers
+mcu:Wonder Man|Pure Ionic Wonder Man | Ionic Burst | bomb color=#c98bff drift=atoms aura=#c98bff say="No body. No limits." | @ Avengers
+mcu:Wonder Man|Zombie Wonder Man | Undead Rush | chomp kind=plain color=#7a9a6a self drift=flies say="Sorry. So... hungry." | @ Marvel Zombies
+mcu:Knull|King in All | Light and Darkness | antimatter color=#ffffff drift=moons say="Light and dark. Both mine." | @ King in Black
+mcu:Ghost Rider (Johnny Blaze)|King of Hell | Damnation Stare | drag color=#c0392b eyes=#ffd23f drift=skulls say="Hell has one throne. I'm on it." | @ Damnation
+mcu:Ghost Rider (Johnny Blaze)|Zombie Ghost Rider | Hungry Hellfire | chomp kind=plain color=#ff8a2a drift=skulls say="Your soul... smells delicious." | @ Marvel Zombies
+mcu:Venom|King in Black | Hive King | drag color=#15151c eyes=#ff3b2a drift=drops say="We are Venom. All of us." | @ King in Black
+mcu:Mephisto | Deal's a Deal | pit fire say="A deal is a deal." drift=pages sky=#2a0606 end=bow | @ Ghost Rider (2007)
+mcu:Proxima Midnight | Star-Forged Spear | airstrike obj=laser color=#58a8ff say="He's not alone. Neither am I." | @ Avengers: Infinity War (2018)
+mcu:Corvus Glaive | From Behind | iai color=#ffb347 say="You'll have died for nothing." | @ Avengers: Infinity War (2018)
 // DC, second batch
 dc:Superman|Superman Prime One Million | A Million Years of Sun | bomb fly color=#ffd23f size=1.5 | @ DC One Million (1998)
 dc:Superman|Kingdom Come Superman | Lost in Orbit | orbit | @ Kingdom Come (1996); same finisher, he does not kill either
@@ -972,7 +972,7 @@ lotr:Elendil | Narsil | greatsword color=#ffe9a8 | @ The Silmarillion
 lotr:Anárion | Siege of Barad-dûr | squash obj=meteor color=#ff8a2a pose=point | @ The Silmarillion
 lotr:Éomer | Riders of Rohan | rampage ride=horse color=#c9a05a word="ROHAN!" | @ The Two Towers (2002)
 lotr:Helm Hammerhand | White Avalanche | avalanche color=#dff1ff | @ original move made for the game
-lotr:Helm Hammerhand|Wraith of the Hornburg | The Wraith! | wraith color=#dff1ff | @ Appendix A and The War of the Rohirrim (2024): the night hunts
+lotr:Helm Hammerhand|Wraith of the Hornburg | The Wraith! | wraith color=#dff1ff say="The wraith!" | @ Appendix A and The War of the Rohirrim (2024): the night hunts
 lotr:Héra | Full Gallop | rampage ride=horse self color=#7fb06a word="GALLOP!" | @ original move made for the game
 lotr:Wulf | Crossed Steel | crosscut color=#c8d2dc | @ original move made for the game
 lotr:Fréaláf Hildeson | Arrow Rain | airstrike obj=arrow color=#ffe9a8 pose=call | @ original move made for the game
@@ -1063,108 +1063,108 @@ lotr:Arien | The Sun | bomb fly color=#ffb347 size=1.6 | @ The Silmarillion
 lotr:Tilion | The Moon | squash obj=moon size=1.5 pose=lift word="MOON!" | @ The Silmarillion
 
 // Harry Potter, second batch
-harrypotter:Harry Potter | Expecto Patronum | patronus kind=stag say="Expecto Patronum!" | @ https://harrypotter.fandom.com/wiki/Patronus_Charm
+harrypotter:Harry Potter | Expecto Patronum | patronus kind=stag say="Expecto Patronum!" drift=sparks color=#dfeeff end=stand | @ https://harrypotter.fandom.com/wiki/Patronus_Charm
 harrypotter:Ron Weasley | Wizard Chess | squash obj=rook size=1.3 say="Checkmate." word="CHECKMATE!" | @ Philosopher's Stone (2001)
 harrypotter:Ron Weasley > Troll Chieftain | Wingardium Leviosa | squash obj=hammer color=#8a5a30 say="Wingardium Leviosa!" | @ Philosopher's Stone (2001)
 harrypotter:Minerva McGonagall | Piertotum Locomotor | copycat color=#b8b0a0 say="Piertotum Locomotor!" | @ Deathly Hallows - Part 2 (2011)
-harrypotter:Minerva McGonagall|McGonagall (Animagus Cat) | Claws Out | claws color=#ffffff word="HISS!" | @ Philosopher's Stone (2001)
-harrypotter:Sirius Black | Nice One, James | launch color=#ff5a4b | @ Order of the Phoenix (2007)
-harrypotter:Sirius Black|Sirius (Animagus Dog) | Padfoot | fetch color=#8d95a3 word="PADFOOT!" | @ Prisoner of Azkaban (2004)
-harrypotter:Remus Lupin | Riddikulus | critter kind=toad say="Riddikulus!" word="RIDDIKULUS!" | @ Prisoner of Azkaban (2004)
-harrypotter:Remus Lupin|Werewolf Remus Lupin | Full Moon | claws color=#d8dee8 word="AWOOO!" | @ Prisoner of Azkaban (2004)
+harrypotter:Minerva McGonagall|McGonagall (Animagus Cat) | Claws Out | claws color=#ffffff word=HISS! say="I've always wanted to use that spell!" | @ Philosopher's Stone (2001)
+harrypotter:Sirius Black | Nice One, James | launch color=#ff5a4b say="Nice one, James!" | @ Order of the Phoenix (2007)
+harrypotter:Sirius Black|Sirius (Animagus Dog) | Padfoot | fetch color=#8d95a3 word=PADFOOT! say="Woof. Mischief managed." | @ Prisoner of Azkaban (2004)
+harrypotter:Remus Lupin | Riddikulus | critter kind=toad say="Eat this chocolate. It'll help." word=RIDDIKULUS! | @ Prisoner of Azkaban (2004)
+harrypotter:Remus Lupin|Werewolf Remus Lupin | Full Moon | claws color=#d8dee8 word=AWOOO! drift=moons say="Awooooo!" | @ Prisoner of Azkaban (2004)
 harrypotter:James Potter | Levicorpus | flail say="Levicorpus!" | @ Order of the Phoenix (2007)
-harrypotter:Lily Potter | A Mother's Protection | forcefield color=#ffb8c8 | @ Philosopher's Stone (2001)
-harrypotter:Luna Lovegood | Hare Patronus | patronus kind=hare say="Expecto Patronum!" | @ https://harrypotter.fandom.com/wiki/Patronus_Charm
+harrypotter:Lily Potter | A Mother's Protection | forcefield color=#ffb8c8 say="Not Harry! Please, not Harry!" | @ Philosopher's Stone (2001)
+harrypotter:Luna Lovegood | Hare Patronus | patronus kind=hare say="You're just as sane as I am." | @ https://harrypotter.fandom.com/wiki/Patronus_Charm
 harrypotter:Ginny Weasley | Reducto | shatter shot say="Reducto!" | @ Order of the Phoenix (2007)
-harrypotter:Fred Weasley | Wildfire Whiz-Bangs | fireworks | @ Order of the Phoenix (2007)
-harrypotter:George Weasley | Puking Pastille | puff size=1.4 word="BLEURGH!" | @ Weasleys' Wizard Wheezes
-harrypotter:Molly Weasley | Howler | horn kind=letter color=#ff8a4b word="HOW DARE YOU!" | @ Chamber of Secrets (2002)
-harrypotter:Arthur Weasley | Flying Ford Anglia | rampage ride=car color=#8fd8e8 word="HONK!" | @ Chamber of Secrets (2002)
-harrypotter:Percy Weasley | Ministry Paperwork | arrest word="FORM 27-B!" | @ Harry Potter
-harrypotter:Bill Weasley | Curse-Breaker | bomb color=#c98bff | @ Harry Potter
-harrypotter:Charlie Weasley | A Friend from Romania | chomp kind=dragon color=#7a5a3a | @ Goblet of Fire (2005)
-harrypotter:Lucius Malfoy | The Cane | clonk kind=cane color=#2a2a34 | @ Chamber of Secrets (2002)
-harrypotter:Narcissa Malfoy | A Quiet Word | stare color=#d8dee8 | @ Deathly Hallows - Part 2 (2011)
-harrypotter:Rodolphus Lestrange | Bombarda | bomb color=#8dff6a | @ Harry Potter
-harrypotter:Barty Crouch Jr. | The Goblet Is a Portkey | portal color=#58b8ff | @ Goblet of Fire (2005)
-harrypotter:Peter Pettigrew | Silver Hand | choke hand | @ Goblet of Fire (2005)
-harrypotter:Peter Pettigrew|Scabbers (Animagus Rat) | One Nasty Bite | leaper | @ Prisoner of Azkaban (2004)
-harrypotter:Regulus Black | The Lake of Inferi | drag color=#3a4a4a eyes=#d8ffd8 | @ Half-Blood Prince (2009)
-harrypotter:Dolores Umbridge | I Must Not Tell Lies | quiz color=#ff8fc8 ask="WRITE IT OUT" sub="I must not tell lies." | @ Order of the Phoenix (2007)
-harrypotter:Kingsley Shacklebolt | Lynx Patronus | patronus kind=cat | @ https://harrypotter.fandom.com/wiki/Patronus_Charm
+harrypotter:Fred Weasley | Wildfire Whiz-Bangs | fireworks say="He's not George. I am!" | @ Order of the Phoenix (2007)
+harrypotter:George Weasley | Puking Pastille | puff size=1.4 word=BLEURGH! say="I'm holy. Holey, geddit?" | @ Weasleys' Wizard Wheezes
+harrypotter:Molly Weasley | Howler | horn kind=letter color=#ff8a4b word="HOW DARE YOU!" say="Not my daughter, you... witch!" | @ Chamber of Secrets (2002)
+harrypotter:Arthur Weasley | Flying Ford Anglia | rampage ride=car color=#8fd8e8 word=HONK! say="What exactly is the function of a rubber duck?" | @ Chamber of Secrets (2002)
+harrypotter:Percy Weasley | Ministry Paperwork | arrest word="FORM 27-B!" say="I'm a prefect!" | @ Harry Potter
+harrypotter:Bill Weasley | Curse-Breaker | bomb color=#c98bff say="I've broken worse curses than you." | @ Harry Potter
+harrypotter:Charlie Weasley | A Friend from Romania | chomp kind=dragon color=#7a5a3a say="Just a baby, that one." | @ Goblet of Fire (2005)
+harrypotter:Lucius Malfoy | The Cane | clonk kind=cane color=#2a2a34 say="Let us hope Mr. Potter will always be around to save the day." | @ Chamber of Secrets (2002)
+harrypotter:Narcissa Malfoy | A Quiet Word | stare color=#d8dee8 say="Is Draco alive?" | @ Deathly Hallows - Part 2 (2011)
+harrypotter:Rodolphus Lestrange | The Killing Curse | curse color=#46ff6a shared say="Avada Kedavra!" | @ Death Eaters may share this one (GMAN)
+harrypotter:Barty Crouch Jr. | The Goblet Is a Portkey | portal color=#58b8ff say="I'll show you mine if you show me yours." | @ Goblet of Fire (2005)
+harrypotter:Peter Pettigrew | Silver Hand | choke hand say="My Lord gave me this hand!" | @ Goblet of Fire (2005)
+harrypotter:Peter Pettigrew|Scabbers (Animagus Rat) | One Nasty Bite | leaper say="Squeak!" | @ Prisoner of Azkaban (2004)
+harrypotter:Regulus Black | The Lake of Inferi | drag color=#3a4a4a eyes=#d8ffd8 say="I face death in the hope that you will meet your match." | @ Half-Blood Prince (2009)
+harrypotter:Dolores Umbridge | I Must Not Tell Lies | quiz color=#ff8fc8 ask="WRITE IT OUT" sub="I must not tell lies." say="I will have order!" | @ Order of the Phoenix (2007)
+harrypotter:Kingsley Shacklebolt | Lynx Patronus | patronus kind=cat say="You may not like him, but Dumbledore's got style." | @ https://harrypotter.fandom.com/wiki/Patronus_Charm
 harrypotter:Alastor Moody | The Amazing Bouncing Ferret | critter say="Constant vigilance!" | @ Goblet of Fire (2005)
-harrypotter:Nymphadora Tonks | Wolf Patronus | patronus kind=dog | @ https://harrypotter.fandom.com/wiki/Patronus_Charm
-harrypotter:Aberforth Dumbledore | Goat Patronus | patronus kind=goat word="BAAAA!" | @ https://harrypotter.fandom.com/wiki/Patronus_Charm
-harrypotter:Gellert Grindelwald | Protego Diabolica | toasty color=#58b8ff word="DIABOLICA!" say="Protego Diabolica!" | @ The Crimes of Grindelwald (2018)
-harrypotter:Gellert Grindelwald|Grindelwald with Elder Wand | For the Greater Good | lash color=#58b8ff | @ The Crimes of Grindelwald (2018)
-harrypotter:Newt Scamander | Out of the Case | menagerie color=#c9a05a dark=#8a6a3a word="OOPS!" | @ Fantastic Beasts and Where to Find Them (2016)
-harrypotter:Tina Goldstein | You're Under Arrest | arrest | @ Fantastic Beasts and Where to Find Them (2016)
-harrypotter:Queenie Goldstein | I Heard That | kiss color=#ff8fc8 | @ Fantastic Beasts and Where to Find Them (2016)
-harrypotter:Jacob Kowalski | Right Hook | onepunch color=#c9a05a word="POW!" | @ Fantastic Beasts and Where to Find Them (2016)
-harrypotter:Credence Barebone | Let It Out | launch color=#4a4a5a | @ Fantastic Beasts and Where to Find Them (2016)
-harrypotter:Credence Barebone|Obscurial Credence | Obscurial | inhale color=#2a2a34 word="FWOOOM!" | @ Fantastic Beasts and Where to Find Them (2016)
-harrypotter:Leta Lestrange | No More Words | curse color=#c98bff | @ The Crimes of Grindelwald (2018): she silences a classmate
+harrypotter:Nymphadora Tonks | Wolf Patronus | patronus kind=dog say="Don't call me Nymphadora!" | @ https://harrypotter.fandom.com/wiki/Patronus_Charm
+harrypotter:Aberforth Dumbledore | Goat Patronus | patronus kind=goat word=BAAAA! say="That's what you get for waking the goats." | @ https://harrypotter.fandom.com/wiki/Patronus_Charm
+harrypotter:Gellert Grindelwald | Protego Diabolica | toasty color=#58b8ff word=DIABOLICA! say="Protego Diabolica!" drift=embers sky=#06142e pace=.9 | @ The Crimes of Grindelwald (2018)
+harrypotter:Gellert Grindelwald|Grindelwald with Elder Wand | For the Greater Good | lash color=#58b8ff drift=skulls say="For the greater good." | @ The Crimes of Grindelwald (2018)
+harrypotter:Newt Scamander | Out of the Case | menagerie color=#c9a05a dark=#8a6a3a word=OOPS! say="There are no strange creatures, only blinkered people." | @ Fantastic Beasts and Where to Find Them (2016)
+harrypotter:Tina Goldstein | You're Under Arrest | arrest say="I was an Auror. I am again." | @ Fantastic Beasts and Where to Find Them (2016)
+harrypotter:Queenie Goldstein | I Heard That | kiss color=#ff8fc8 say="Oh honey, I heard you think that." | @ Fantastic Beasts and Where to Find Them (2016)
+harrypotter:Jacob Kowalski | Right Hook | onepunch color=#c9a05a word=POW! say="I want to be a wizard!" | @ Fantastic Beasts and Where to Find Them (2016)
+harrypotter:Credence Barebone | Let It Out | launch color=#4a4a5a drift=feathers say="You want to know what I am?" | @ Fantastic Beasts and Where to Find Them (2016)
+harrypotter:Credence Barebone|Obscurial Credence | Obscurial | inhale color=#2a2a34 word=FWOOOM! drift=stones sky=#0a0a14 say="I won't hold it in any more!" | @ Fantastic Beasts and Where to Find Them (2016)
+harrypotter:Leta Lestrange | No More Words | curse color=#c98bff say="You never met a monster you couldn't love." | @ The Crimes of Grindelwald (2018): she silences a classmate
 harrypotter:Theseus Scamander | War Hero | disarm kind=wand color=#58b8ff say="Expelliarmus!" | @ The Crimes of Grindelwald (2018)
-harrypotter:Yusuf Kama | Unbreakable | lash color=#ffb347 | @ The Crimes of Grindelwald (2018)
-harrypotter:Seraphina Picquery | Madam President | zap color=#ffe9a8 | @ Fantastic Beasts and Where to Find Them (2016)
-harrypotter:Nagini | Sudden Strike | chomp color=#4a5a3a dark=#2a3a22 self | @ Deathly Hallows - Part 1 (2010)
-harrypotter:Nagini|Nagini (Human Maledictus) | The Blood Curse | drag color=#4a5a3a eyes=#ffe45c | @ The Crimes of Grindelwald (2018)
+harrypotter:Yusuf Kama | Unbreakable | lash color=#ffb347 say="I made an Unbreakable Vow." | @ The Crimes of Grindelwald (2018)
+harrypotter:Seraphina Picquery | Madam President | zap color=#ffe9a8 say="Not in my city." | @ Fantastic Beasts and Where to Find Them (2016)
+harrypotter:Nagini | Sudden Strike | chomp color=#4a5a3a dark=#2a3a22 self say="Hssss... dinner, Nagini." | @ Deathly Hallows - Part 1 (2010)
+harrypotter:Nagini|Nagini (Human Maledictus) | The Blood Curse | drag color=#4a5a3a eyes=#ffe45c say="They are only afraid of you." | @ The Crimes of Grindelwald (2018)
 harrypotter:Kreacher | The Locket | clonk kind=pan say="Kreacher lives to serve." | @ Deathly Hallows, the book: he fights with a ladle
-harrypotter:Winky | Snap | launch color=#ffb8c8 | @ Goblet of Fire
-harrypotter:Griphook | Gringotts Vault | chained card="VAULT 713" word="LOCKED IN!" | @ Deathly Hallows - Part 2 (2011)
+harrypotter:Winky | Snap | launch color=#ffb8c8 say="Winky is a good elf!" | @ Goblet of Fire
+harrypotter:Griphook | Gringotts Vault | chained card="VAULT 713" word="LOCKED IN!" say="I said I'd get you in. Nothing about out." | @ Deathly Hallows - Part 2 (2011)
 harrypotter:Filius Flitwick | Swish and Flick | hurl kind=book color=#8fd0ff say="Swish and flick!" | @ Philosopher's Stone (2001)
-harrypotter:Pomona Sprout | Mandrake | horn kind=pot color=#d8b88a word="WAAAAAH!" | @ Chamber of Secrets (2002)
-harrypotter:Horace Slughorn | Draught of Living Death | lullaby color=#c98bff | @ Half-Blood Prince (2009)
+harrypotter:Pomona Sprout | Mandrake | horn kind=pot color=#d8b88a word=WAAAAAH! say="Earmuffs on, everybody!" | @ Chamber of Secrets (2002)
+harrypotter:Horace Slughorn | Draught of Living Death | lullaby color=#c98bff say="Merlin's beard!" | @ Half-Blood Prince (2009)
 harrypotter:Sybill Trelawney | Crystal Ball | squash obj=ball color=#c8d8f8 say="I see... trouble." word="FORESEEN!" | @ Deathly Hallows, the book: she throws crystal balls
 harrypotter:Gilderoy Lockhart | Obliviate | nomore color=#ffb8e8 say="Obliviate!" | @ Chamber of Secrets (2002)
 harrypotter:Quirinus Quirrell | Troll in the Dungeon | squash obj=boot color=#7a8a72 say="Troll! In the dungeon!" | @ Philosopher's Stone (2001)
-harrypotter:Argus Filch | Detention | chained card="DETENTION" word="DETENTION!" | @ Harry Potter
+harrypotter:Argus Filch | Detention | chained card=DETENTION word=DETENTION! say="Students out of bed!" | @ Harry Potter
 harrypotter:Madam Poppy Pomfrey | Straight to the Hospital Wing | lullaby color=#ffffff say="Bed. Now." | @ Harry Potter
 harrypotter:Madam Hooch | Flying Lesson | quidditch color=#c8d2dc word="UP!" say="Up!" | @ Philosopher's Stone (2001)
 harrypotter:Ollivander | Apparently Not | hurl kind=crate color=#ffb347 say="No, not that one." word="WRONG WAND!" | @ Philosopher's Stone (2001)
-harrypotter:Rita Skeeter | Front Page | paper color=#8dff6a | @ Goblet of Fire (2005)
-harrypotter:Rita Skeeter|Rita Skeeter (Beetle Animagus) | Bugged | bugsize color=#8dff6a word="SCOOP!" | @ Goblet of Fire
+harrypotter:Rita Skeeter | Front Page | paper color=#8dff6a say="So this is the headline: $foe falls!" | @ Goblet of Fire (2005)
+harrypotter:Rita Skeeter|Rita Skeeter (Beetle Animagus) | Bugged | bugsize color=#8dff6a word=SCOOP! say="Bzzz. And I have it in writing." | @ Goblet of Fire
 harrypotter:Cornelius Fudge | He's Not Back | bangflag say="All perfectly normal!" | @ Order of the Phoenix (2007)
-harrypotter:Rufus Scrimgeour | Head of the Aurors | disarm kind=wand color=#ffb347 | @ Deathly Hallows - Part 1 (2010)
+harrypotter:Rufus Scrimgeour | Head of the Aurors | disarm kind=wand color=#ffb347 say="These are dark times, there is no denying." | @ Deathly Hallows - Part 1 (2010)
 harrypotter:Pius Thicknesse | Imperius | copycat color=#8dff6a say="Imperio!" | @ Deathly Hallows - Part 1 (2010)
-harrypotter:Amelia Bones | Cleared of All Charges. Not You. | arrest word="GUILTY!" | @ Order of the Phoenix (2007)
-harrypotter:Cho Chang | Swan Patronus | patronus kind=swan | @ https://harrypotter.fandom.com/wiki/Patronus_Charm
-harrypotter:Cedric Diggory | A Dog for a Dragon | patronus kind=dog color=#e8d8a8 word="LABRADOR!" | @ Goblet of Fire, the book: he turns a rock into a Labrador
-harrypotter:Fleur Delacour | Veela Charm | kiss color=#8fd0ff | @ Goblet of Fire (2005)
-harrypotter:Viktor Krum | Wronski Feint | quidditch color=#d63a34 word="KRUM!" | @ Goblet of Fire, the book
-harrypotter:Karkaroff | I Have Names! | souls color=#8dff6a | @ Goblet of Fire (2005)
-harrypotter:Madame Maxime | Beauxbatons Carriage | rampage ride=horse color=#d8b88a word="NEIGH!" | @ Goblet of Fire (2005)
-harrypotter:Oliver Wood | Bludger Practice | quidditch color=#d63a34 | @ Philosopher's Stone (2001)
-harrypotter:Seamus Finnigan | Proclivity for Pyrotechnics | fuse color=#ff9a3c word="BOOM!" | @ Harry Potter: his spells blow up in his face
-harrypotter:Dean Thomas | Red Card | flurry color=#d63a34 | @ Philosopher's Stone, the book: he is a football fan
-harrypotter:Lavender Brown | Won-Won | kiss color=#c98bff | @ Half-Blood Prince (2009)
+harrypotter:Amelia Bones | Cleared of All Charges. Not You. | arrest word=GUILTY! say="Those in favour of conviction?" | @ Order of the Phoenix (2007)
+harrypotter:Cho Chang | Swan Patronus | patronus kind=swan say="I was Seeker for Ravenclaw, you know." | @ https://harrypotter.fandom.com/wiki/Patronus_Charm
+harrypotter:Cedric Diggory | A Dog for a Dragon | patronus kind=dog color=#e8d8a8 word=LABRADOR! say="Go on, take it. You won fairly. Almost." | @ Goblet of Fire, the book: he turns a rock into a Labrador
+harrypotter:Fleur Delacour | Veela Charm | kiss color=#8fd0ff say="I am good-looking enough for both of us!" | @ Goblet of Fire (2005)
+harrypotter:Viktor Krum | Wronski Feint | quidditch color=#d63a34 word=KRUM! say="Vot is the point of being a star?" | @ Goblet of Fire, the book
+harrypotter:Karkaroff | I Have Names! | souls color=#8dff6a say="Wait! I have more names!" | @ Goblet of Fire (2005)
+harrypotter:Madame Maxime | Beauxbatons Carriage | rampage ride=horse color=#d8b88a word=NEIGH! say="My 'orses drink only single-malt whisky." | @ Goblet of Fire (2005)
+harrypotter:Oliver Wood | Bludger Practice | quidditch color=#d63a34 say="Win or die trying! Off you go!" | @ Philosopher's Stone (2001)
+harrypotter:Seamus Finnigan | Proclivity for Pyrotechnics | fuse color=#ff9a3c word=BOOM! say="It always does that with me." | @ Harry Potter: his spells blow up in his face
+harrypotter:Dean Thomas | Red Card | flurry color=#d63a34 say="Send him off, ref!" | @ Philosopher's Stone, the book: he is a football fan
+harrypotter:Lavender Brown | Won-Won | kiss color=#c98bff say="My Won-Won will hear of this!" | @ Half-Blood Prince (2009)
 harrypotter:Parvati Patil | Jack-in-the-Box | whim say="Riddikulus!" color=#ff8fc8 | @ Prisoner of Azkaban (2004)
-harrypotter:Padma Patil | Ravenclaw Wit | quiz color=#58b8ff ask="RAVENCLAW DOOR" sub="Where do vanished objects go?" | @ Deathly Hallows, the book
-harrypotter:Lee Jordan | And It's Another Ten Points! | horn mouth color=#ffd23f word="JORDAN!" | @ Philosopher's Stone (2001)
-harrypotter:Pansy Parkinson | Densaugeo | curse color=#8dff6a | @ Harry Potter
-harrypotter:Vincent Crabbe | Fiendfyre | chomp kind=dragon color=#ff7a2a size=1.3 | @ Deathly Hallows, the book: he conjures it
-harrypotter:Gregory Goyle | Big Fists | onepunch color=#8dff6a word="GOYLE!" | @ Harry Potter
-harrypotter:Salazar Slytherin | The Chamber Opens | drag color=#2a4a2a eyes=#ffe45c | @ Chamber of Secrets
-harrypotter:Godric Gryffindor | The Sword of Gryffindor | greatsword color=#ff5a4b | @ Harry Potter
-harrypotter:Rowena Ravenclaw | Moving Staircases | kaleidoscope color=#58b8ff | @ Harry Potter: she designed the ever-changing castle
-harrypotter:Helga Hufflepuff | Badger | patronus kind=dog color=#ffe45c word="BADGER!" | @ Harry Potter: the badger of her house
-harrypotter:The Grey Lady (Helena Ravenclaw) | Straight Through You | phase color=#c8d8e8 | @ Deathly Hallows - Part 2 (2011)
+harrypotter:Padma Patil | Ravenclaw Wit | quiz color=#58b8ff ask="RAVENCLAW DOOR" sub="Where do vanished objects go?" say="Into non-being. Which is to say, everything." | @ Deathly Hallows, the book
+harrypotter:Lee Jordan | And It's Another Ten Points! | horn mouth color=#ffd23f word=JORDAN! say="And that is what I call a knockout, Professor!" | @ Philosopher's Stone (2001)
+harrypotter:Pansy Parkinson | Densaugeo | curse color=#8dff6a say="Somebody grab him!" | @ Harry Potter
+harrypotter:Vincent Crabbe | Fiendfyre | chomp kind=dragon color=#ff7a2a size=1.3 say="Like it hot, scum?" | @ Deathly Hallows, the book: he conjures it
+harrypotter:Gregory Goyle | Big Fists | onepunch color=#8dff6a word=GOYLE! say="I don't read. I hit." | @ Harry Potter
+harrypotter:Salazar Slytherin | The Chamber Opens | drag color=#2a4a2a eyes=#ffe45c say="Only my true heir may pass." | @ Chamber of Secrets
+harrypotter:Godric Gryffindor | The Sword of Gryffindor | greatsword color=#ff5a4b say="Daring, nerve and chivalry!" | @ Harry Potter
+harrypotter:Rowena Ravenclaw | Moving Staircases | kaleidoscope color=#58b8ff say="Wit beyond measure is man's greatest treasure." | @ Harry Potter: she designed the ever-changing castle
+harrypotter:Helga Hufflepuff | Badger | patronus kind=dog color=#ffe45c word=BADGER! say="I'll teach the lot, and treat them just the same." | @ Harry Potter: the badger of her house
+harrypotter:The Grey Lady (Helena Ravenclaw) | Straight Through You | phase color=#c8d8e8 say="If you have to ask, you will never know." | @ Deathly Hallows - Part 2 (2011)
 harrypotter:Nearly Headless Nick | Nearly Headless? | bangflag say="Like this!" | @ Philosopher's Stone (2001)
-harrypotter:Bloody Baron | Chains in the Dark | chained card="THE BARON" word="CLANK!" | @ Harry Potter
-harrypotter:Moaning Myrtle | Down the Toilet | rampage ride=wave self color=#8fc8d8 word="FLUSH!" | @ Goblet of Fire (2005)
-harrypotter:Aragog | Children, Dinner | swarm kind=ant color=#2a2420 word="SPIDERS!" | @ Chamber of Secrets (2002)
-harrypotter:Buckbeak | Bow First | talons self color=#a8b0b8 dark=#6a727c | @ Prisoner of Azkaban (2004)
-harrypotter:Fawkes | Go for the Eyes | talons self color=#e0522c dark=#a82f1c head=#ffb347 | @ Chamber of Secrets (2002)
-harrypotter:Norbert (Norberta) | Hiccup | toasty color=#ff9a3c word="HIC!" | @ Philosopher's Stone (2001)
-harrypotter:Thestral | Now You See It | blackout color=#c9b6ff word=FLAP,SNORT,CLOP,CHOMP,FLAP | @ Order of the Phoenix (2007)
-harrypotter:Hedwig | Special Delivery | talons self color=#f8f8f4 dark=#d0d0c8 head=#ffffff cry="HOOT!" word="DELIVERED!" | @ Philosopher's Stone (2001)
-harrypotter:Crookshanks | Cleverer Than He Looks | claws color=#ffb347 word="MRROW!" | @ Prisoner of Azkaban (2004)
-harrypotter:Niffler | Shiny! | vanish color=#ffd23f | @ Fantastic Beasts and Where to Find Them (2016): takes everything you have on you
-harrypotter:Bowtruckle (Pickett) | Bigger Branches | tree color=#8dd05a wood=#7a9a4a | @ Fantastic Beasts and Where to Find Them (2016)
-harrypotter:Thunderbird (Frank) | Storm Bringer | tempest color=#ffe9a8 | @ Fantastic Beasts and Where to Find Them (2016)
-harrypotter:Zouwu | A Thousand Miles a Day | menagerie color=#d86a4a dark=#8a3a2a word="ZOUWU!" | @ The Crimes of Grindelwald (2018)
-harrypotter:Obscurus | Black Storm | inhale color=#1a1a24 word="FWOOSH!" | @ Fantastic Beasts and Where to Find Them (2016)
-harrypotter:Fluffy | Three Heads, One Snack | chomp color=#5a4030 dark=#3a2a20 self size=1.3 word="CHOMP! x3" | @ Philosopher's Stone (2001)
+harrypotter:Bloody Baron | Chains in the Dark | chained card="THE BARON" word=CLANK! say="Clank... clank... clank." | @ Harry Potter
+harrypotter:Moaning Myrtle | Down the Toilet | rampage ride=wave self color=#8fc8d8 word=FLUSH! say="You can share my toilet!" | @ Goblet of Fire (2005)
+harrypotter:Aragog | Children, Dinner | swarm kind=ant color=#2a2420 word=SPIDERS! say="I cannot deny them fresh meat." | @ Chamber of Secrets (2002)
+harrypotter:Buckbeak | Bow First | talons self color=#a8b0b8 dark=#6a727c say="Skreee! Rude." | @ Prisoner of Azkaban (2004)
+harrypotter:Fawkes | Go for the Eyes | talons self color=#e0522c dark=#a82f1c head=#ffb347 drift=embers say="Trill!" | @ Chamber of Secrets (2002)
+harrypotter:Norbert (Norberta) | Hiccup | toasty color=#ff9a3c word=HIC! say="Hic! Mummy?" | @ Philosopher's Stone (2001)
+harrypotter:Thestral | Now You See It | blackout color=#c9b6ff word=FLAP,SNORT,CLOP,CHOMP,FLAP say="Snort." | @ Order of the Phoenix (2007)
+harrypotter:Hedwig | Special Delivery | talons self color=#f8f8f4 dark=#d0d0c8 head=#ffffff cry=HOOT! word=DELIVERED! say="Hoot!" | @ Philosopher's Stone (2001)
+harrypotter:Crookshanks | Cleverer Than He Looks | claws color=#ffb347 word=MRROW! say="Mrrrow." | @ Prisoner of Azkaban (2004)
+harrypotter:Niffler | Shiny! | vanish color=#ffd23f say="Chk-chk. Shiny!" | @ Fantastic Beasts and Where to Find Them (2016): takes everything you have on you
+harrypotter:Bowtruckle (Pickett) | Bigger Branches | tree color=#8dd05a wood=#7a9a4a say="Pbbbt!" | @ Fantastic Beasts and Where to Find Them (2016)
+harrypotter:Thunderbird (Frank) | Storm Bringer | tempest color=#ffe9a8 drift=drops say="Skraaa-KOOM!" | @ Fantastic Beasts and Where to Find Them (2016)
+harrypotter:Zouwu | A Thousand Miles a Day | menagerie color=#d86a4a dark=#8a3a2a word=ZOUWU! say="Mrrrp! Jingle?" | @ The Crimes of Grindelwald (2018)
+harrypotter:Obscurus | Black Storm | inhale color=#1a1a24 word=FWOOSH! drift=embers sky=#14060a say="Kkkkhhhhrrr..." | @ Fantastic Beasts and Where to Find Them (2016)
+harrypotter:Fluffy | Three Heads, One Snack | chomp color=#5a4030 dark=#3a2a20 self size=1.3 word="CHOMP! x3" say="Grrr! Grrr! Grrr!" | @ Philosopher's Stone (2001)
 
 // Pokémon, second batch: the last stage of a move they are known for
 pokemon:Bulbasaur | Vine Whip | lash color=#5dbf5a | @ Pokémon
@@ -1382,7 +1382,7 @@ theboys:Marie Moreau | In the Blood | tendrils from=hands color=#a81a2a lite=#ff
 theboys:Jordan Li | Best of Both | twobodies | @ https://the-boys.fandom.com/wiki/Jordan_Li
 theboys:Emma Meyer | An Earful | earful shout="HEY! IN HERE!" | @ https://the-boys.fandom.com/wiki/Emma_Meyer
 theboys:Emma Meyer|Giant Emma | Not So Little Cricket | stomp say="Oops." | @ https://the-boys.fandom.com/wiki/Emma_Meyer
-theboys:Cate Dunlap | Gloves Off | ordered | @ https://the-boys.fandom.com/wiki/Cate_Dunlap
+theboys:Cate Dunlap | Gloves Off | ordered say="Now go to sleep." | @ https://the-boys.fandom.com/wiki/Cate_Dunlap
 theboys:Sam Riordan | Puppet Show | feltworld | @ https://www.slashfilm.com/1418306/sam-gen-v-puppet-massacre-something-no-viewer-will-ever-forget/
 theboys:Golden Boy | Falling Star | divebomb fire color=#ffb02a word="GOLDEN!" | @ https://the-boys.fandom.com/wiki/Golden_Boy
 theboys:Andre Anderson | Scrap Metal | scrapheap | @ https://the-boys.fandom.com/wiki/Andre_Anderson
@@ -1391,12 +1391,12 @@ theboys:Stan Edgar | Your Services Are Not Required | terminated say="Nothing pe
 theboys:Grace Mallory | Called It In | airstrike obj=missile pose=point say="Now." | @ https://the-boys.fandom.com/wiki/Grace_Mallory
 
 // Power Rangers: every ranger and form finishes in the zord
-rangers:Red Ranger | Megazord Power Sword | megazord color=#e0302a | @ Mighty Morphin Power Rangers (1993)
-rangers:Blue Ranger | Megazord Power Sword | megazord color=#2a5ad0 | @ Mighty Morphin Power Rangers (1993)
-rangers:Black Ranger | Megazord Power Sword | megazord color=#3a3a46 | @ Mighty Morphin Power Rangers (1993)
-rangers:Yellow Ranger | Megazord Power Sword | megazord color=#f2c81e trim=#f4f8ff | @ Mighty Morphin Power Rangers (1993)
-rangers:Pink Ranger | Megazord Power Sword | megazord color=#ff7ab8 | @ Mighty Morphin Power Rangers (1993)
-rangers:White Ranger | White Tigerzord | megazord color=#f4f4f8 | @ Mighty Morphin Power Rangers (1994)
+rangers:Red Ranger | Megazord Power Sword | megazord color=#e0302a say="It's Morphin Time!" shared | @ Mighty Morphin Power Rangers (1993)
+rangers:Blue Ranger | Megazord Power Sword | megazord color=#2a5ad0 say="It's Morphin Time!" shared | @ Mighty Morphin Power Rangers (1993)
+rangers:Black Ranger | Megazord Power Sword | megazord color=#3a3a46 say="It's Morphin Time!" shared | @ Mighty Morphin Power Rangers (1993)
+rangers:Yellow Ranger | Megazord Power Sword | megazord color=#f2c81e trim=#f4f8ff say="It's Morphin Time!" shared | @ Mighty Morphin Power Rangers (1993)
+rangers:Pink Ranger | Megazord Power Sword | megazord color=#ff7ab8 say="It's Morphin Time!" shared | @ Mighty Morphin Power Rangers (1993)
+rangers:White Ranger | White Tigerzord | megazord color=#f4f4f8 say="It's Morphin Time!" shared | @ Mighty Morphin Power Rangers (1994)
 // Titles and animations below are our own inventions, not scenes from the shows.
 rangers:Rita Repulsa | Out of Time | hourglass color=#c9a2ff | @ original design
 rangers:Lord Zedd | Storm Warning | tempest color=#ff5a5a | @ original design
@@ -1831,6 +1831,8 @@ nba:Don Nelson | Nellie Ball | playbook card="NELLIE BALL" word="HACK-A-WHO?" co
 nba:Tom Thibodeau | Ice! Ice! Ice! | playbook card="48 MINUTES" word="ICE!" say="Ice! Ice! Ice!" color=#ff5a4b | @ NBA
 nba:Rick Carlisle | Flow | playbook card="FLOW" word="FLOW!" color=#58a8ff | @ NBA
 nba:Mike D'Antoni | Seven Seconds or Less | playbook card="SHOOT IT" word="7 SECONDS!" color=#ff8a2a | @ NBA
+harrypotter:Albus Dumbledore|Dumbledore with Elder Wand | Duel at the Ministry | whirl color=#ffe9a8 word="THE ELDER WAND!" drift=feathers aura=#ffe9a8 end=bow say="It is over, $foe." | @ Order of the Phoenix (2007): the whirling water
+harrypotter:Lord Voldemort|Voldemort with Elder Wand | Master of Death | beam pose=point color=#9dff8a size=1.6 drift=skulls sky=#06230f end=brood say="I am extraordinary. But the wand... resists me." | @ Deathly Hallows - Part 2 (2011)
 `;
   // ------------------------------------------------------------ reading the table
   const CELESTIALS = ['Arishem the Judge', 'Tiamut the Dreaming Celestial', 'Eson the Searcher', 'Exitar the Exterminator', 'Nezarr the Calculator', 'Ziran the Tester', 'Jemiah the Analyzer', 'Gammenon the Gatherer', 'Hargen the Measurer', 'Oneg the Prober', 'Tefral the Surveyor'];
