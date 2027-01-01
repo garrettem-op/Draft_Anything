@@ -20,18 +20,18 @@
 // The owner's own designs
 starwars:Darth Vader | Force Choke | choke color=#ff4b4b say="I find your lack of faith disturbing." | @ (GMAN) Star Wars (1977)
 starwars:Obi-Wan Kenobi | The High Ground | highground color=#58b8ff say="I have the high ground!" | @ (GMAN) Revenge of the Sith (2005)
-starwars:Luke Skywalker | Mercy | mercy color=#5dff7a | @ (GMAN) Return of the Jedi (1983)
+starwars:Luke Skywalker | Mercy | mercy color=#5dff7a drift=sparks say="I am a Jedi, like my father before me." | @ (GMAN) Return of the Jedi (1983)
 mcu:Doctor Strange | Portal Shove | portal color=#ffb347 drift=runes say="Mind the gap, $foe." | @ (GMAN) https://comicbook.com/marvel/news/avengers-infinity-war-doctor-strange-spells-used
 mcu:Doctor Strange > god | I've Come to Bargain | timeloop | @ (GMAN) Doctor Strange (2016)
 mcu:Captain America | I Can Do This All Day | allday say="I can do this all day." | @ (GMAN) Captain America: The First Avenger (2011)
 mcu:Falcon|Captain America (Sam Wilson) | I Can Do This All Day | allday say="The only power I have is that I believe we can do better." | @ (GMAN) same finisher, new shield
 mcu:Thanos|Infinity Gauntlet Thanos | The Snap | dust say="I am inevitable." | @ (GMAN) Avengers: Endgame (2019)
 dc:Batman | I Am the Night | smokebomb say="I am the night." | @ (GMAN) Batman: The Animated Series; he does not kill
-dc:Superman | Lost in Orbit | orbit say="Stay out of trouble." | @ (GMAN) he does not kill either
-games:Pikachu | Thunder | zap sky say="Pikaaa... CHUUU!" color=#ffe45c | @ (GMAN) https://www.ssbwiki.com/Thunder
+dc:Superman | Lost in Orbit | orbit say="Stay out of trouble." drift=stars | @ (GMAN) he does not kill either
+games:Pikachu | Thunder | zap sky say="Pika, pika... CHUUU!" color=#ffe45c | @ (GMAN) https://www.ssbwiki.com/Thunder
 pokemon:Pikachu | Thunder | zap sky say="Pikaaa... CHUUU!" color=#ffe45c | @ (GMAN) https://www.ssbwiki.com/Thunder
-games:Link | Bomb Juggle | linkbomb | @ (GMAN) The Legend of Zelda
-games:Master Chief | BXR | bxr | @ (GMAN) https://www.halopedia.org/BXR
+games:Link | Bomb Juggle | linkbomb drift=leaves say="Hyaaah!" | @ (GMAN) The Legend of Zelda
+games:Master Chief | BXR | bxr say="I need a weapon. Never mind." | @ (GMAN) https://www.halopedia.org/BXR
 games:Ryu | Hadouken | beam pose=palm color=#58b8ff size=1.25 say="Hadouken!" | @ (GMAN) Street Fighter
 mcu:Iron Man | Rocket Rain | airstrike obj=missile fly say="And I... am... Iron Man." | @ (GMAN) Iron Man (2008)
 actionmovies:Neo | Bullet Time | leanback say="My turn." | @ (GMAN) The Matrix (1999)
@@ -42,10 +42,10 @@ mcu:Black Panther | Vibranium Somersaults | claws flips color=#eef4ff glow=#a678
 mcu:Thor | God of Thunder | mjolnir say="I am the God of Thunder!" | @ (GMAN) Thor (2011)
 lotr:Gandalf | You Shall Not Pass | pit staff say="You shall not pass!" | @ (GMAN) The Fellowship of the Ring (2001)
 lotr:Gollum (Sméagol) | My Precious | leaper say="My precious!" | @ (GMAN) The Return of the King (2003)
-starwars:Darth Maul | Double-Bladed Spin | sabermill color=#ff4b4b | @ (GMAN) The Phantom Menace (1999)
+starwars:Darth Maul | Double-Bladed Spin | sabermill color=#ff4b4b drift=embers say="At last we will have revenge." | @ (GMAN) The Phantom Menace (1999)
 mcu:Deadpool | Fourth Wall Break | fourthwall say="You are still watching, right?" | @ (GMAN) Deadpool (2016)
-games:Sonic the Hedgehog | Spin Dash | spindash | @ (GMAN) Sonic the Hedgehog 2
-games:Sonic the Hedgehog | Spring Ricochet | spindash spring word="BOUNCE!" | @ (GMAN) https://www.ssbwiki.com/Spring_Jump
+games:Sonic the Hedgehog | Spin Dash | spindash drift=rings say="You're too slow!" | @ (GMAN) Sonic the Hedgehog 2
+games:Sonic the Hedgehog | Spring Ricochet | spindash spring word="BOUNCE!" drift=rings say="Gotta go fast!" | @ (GMAN) https://www.ssbwiki.com/Spring_Jump
 
 // Those who bend reality (GMAN: special animations for all of them, not only the ones he named)
 mcu:Scarlet Witch|House of M Scarlet Witch | No More | nomore color=#ff3b5a drift=petals say="No more $foe." | @ (GMAN) House of M (2005) #7
@@ -56,16 +56,16 @@ mcu:Loki|God of Stories Loki (TVA) | Turn the Page | rewrite time color=#46c47a 
 dc:Anti-Monitor | Antimatter Wave | antimatter color=#ff4a5a say="Worlds will die." | @ (GMAN) Crisis on Infinite Earths (1985)
 dc:Perpetua | Unmade | blackhole color=#c98bff say="I made this. I can unmake it." | @ (GMAN) Justice League (2018)
 dc:Dream of the Endless | A Handful of Sand | dreamfall say="You are already dreaming." | @ (GMAN) The Sandman
-dc:Death of the Endless | The Sound of Her Wings | wings say="It's time to go." | @ (GMAN) The Sandman (1989) #8
+dc:Death of the Endless | The Sound of Her Wings | wings say="It's time to go." drift=feathers | @ (GMAN) The Sandman (1989) #8
 dc:Mister Mxyzptlk | Fifth-Dimensional Prank | whim color=#ff8a2a say="Kltpzyxm!" | @ DC Comics
 dc:Joker|Emperor Joker | Emperor's New Joke | eraser say="Now THAT needs a rewrite!" | @ Superman: Emperor Joker (2000)
 dc:Doctor Manhattan | Taken Apart | atoms color=#58b8ff say="I can see every atom of you." | @ Watchmen
-dc:The Flash (Wally West)|Doctor Manhattan-Powered Wally | Rewound | ages color=#58b8ff | @ Flash Forward (2019)
+dc:The Flash (Wally West)|Doctor Manhattan-Powered Wally | Rewound | ages color=#58b8ff drift=atoms say="I can see every second you have left." | @ Flash Forward (2019)
 dc:The Flash (Wally West)|Mobius Chair Wally West | Seen It Already | chess color=#ffd23f say="I have seen this move." | @ Flash Forward (2019)
 dc:Lucifer Morningstar | A Creation of His Own | snowglobe color=#ffe08a say="Welcome to my creation." | @ Lucifer
 dc:Batman|The Darkest Knight | Dark Multiverse | otherselves color=#ff3b2a say="Every you, all at once." | @ Dark Nights: Death Metal (2020)
-dc:Raven|The Unkindness | The Unkindness | upsidedown color=#8d6bff | @ DC Comics
-dc:The Flash (Barry Allen)|Black Racer Barry Allen | The Black Racer | wings say="Your race is run." | @ Justice League (2011), Darkseid War
+dc:Raven|The Unkindness | The Unkindness | upsidedown color=#8d6bff drift=feathers say="Azarath... Metrion... Zinthos!" | @ DC Comics
+dc:The Flash (Barry Allen)|Black Racer Barry Allen | The Black Racer | wings say="Your race is run." drift=skulls | @ Justice League (2011), Darkseid War
 mcu:Thanos|Heart of the Universe Thanos | Heart of the Universe | snowglobe color=#ffd23f say="Everything is mine to hold." | @ Marvel Universe: The End (2003)
 mcu:Black Panther|Black Panther with Infinity Gauntlet | Infinity Gambit | dust stones color=#a678ff drift=gems say="Six stones. One king." | @ New Avengers (2013)
 mcu:Jean Grey|White Phoenix of the Crown | White Hot Room | atoms color=#ffffff say="This universe needs pruning." | @ New X-Men (2001)
@@ -108,26 +108,26 @@ toons:Simba > Scar | Off Pride Rock | pit fire | @ The Lion King (1994)
 // Mortal Kombat
 games:Scorpion | Get Over Here | spear say="GET OVER HERE!" | @ https://kotaku.com/the-12-best-mortal-kombat-fatalities-ever-list-ranked-mk1-mk2-2000694392
 games:Scorpion | Toasty | toasty skull color=#ff9a3c word="TOASTY!" | @ https://www.denofgeek.com/games/mortal-kombat-fatalities/
-games:Sub-Zero | Deep Freeze | shatter kick | @ https://www.gamespot.com/gallery/30-years-of-mortal-kombats-best-and-worst-fatalities/2900-4371/
-games:Raiden (MK) | Electrocution | zap color=#a8dcff | @ https://mortalkombat.fandom.com/wiki/Raiden
-games:Liu Kang | Dragon Bite | chomp kind=dragon color=#d6452a size=1.15 self | @ https://mortalkombat.fandom.com/wiki/Liu_Kang
-games:Liu Kang|Fire God Liu Kang | Double Dragon | chomp kind=dragon color=#ff8a2a size=1.35 | @ https://mortalkombat.fandom.com/wiki/Liu_Kang
+games:Sub-Zero | Deep Freeze | shatter kick say="This is where you freeze." | @ https://www.gamespot.com/gallery/30-years-of-mortal-kombats-best-and-worst-fatalities/2900-4371/
+games:Raiden (MK) | Electrocution | zap color=#a8dcff drift=sparks sky=#0a142e say="You have been warned. Thunder takes you." | @ https://mortalkombat.fandom.com/wiki/Raiden
+games:Liu Kang | Dragon Bite | chomp kind=dragon color=#d6452a size=1.15 self drift=embers say="Waaaaa-CHAAA!" | @ https://mortalkombat.fandom.com/wiki/Liu_Kang
+games:Liu Kang|Fire God Liu Kang | Double Dragon | chomp kind=dragon color=#ff8a2a size=1.35 drift=runes aura=#ff8a2a say="I am the keeper of time. Yours is up." | @ https://mortalkombat.fandom.com/wiki/Liu_Kang
 games:Johnny Cage | And the Winner Is | rush fists sign color=#8dff6a say="And the winner is..." | @ https://mortalkombat.fandom.com/wiki/Johnny_Cage
-games:Kitana | Kiss of Death | puff | @ https://mortalkombat.fandom.com/wiki/Kitana
+games:Kitana | Kiss of Death | puff say="You will learn respect, in Edenia." | @ https://mortalkombat.fandom.com/wiki/Kitana
 games:Kitana | Fan Slice | iai neck color=#58b8ff | @ https://mortalkombat.fandom.com/wiki/Kitana
-games:Kano | Heart Rip | heart | @ https://mortalkombat.fandom.com/wiki/Kano
+games:Kano | Heart Rip | heart say="That's a beauty! Mine now." | @ https://mortalkombat.fandom.com/wiki/Kano
 games:Kano | Eye Laser | beam from=eyes color=#ff3b2a | @ https://mortalkombat.fandom.com/wiki/Kano
-games:Sonya Blade | Kiss of Fire | kiss fire color=#ff5ca8 | @ https://mortalkombat.fandom.com/wiki/Sonya_Blade
-games:Jax | Giant Stomp | squash obj=boot size=1.3 self word="STOMP!" | @ https://mortalkombat.fandom.com/wiki/Jax_Briggs
+games:Sonya Blade | Kiss of Fire | kiss fire color=#ff5ca8 say="Mwah. Special Forces sends love." | @ https://mortalkombat.fandom.com/wiki/Sonya_Blade
+games:Jax | Giant Stomp | squash obj=boot size=1.3 self word=STOMP! say="Gotcha! That's gonna leave a print." | @ https://mortalkombat.fandom.com/wiki/Jax_Briggs
 games:Shang Tsung | Soul Steal | souls color=#5dff7a say="Your soul is mine!" | @ https://mortalkombat.fandom.com/wiki/Shang_Tsung
-games:Goro | Four-Arm Pull | pieces word="POP!" | @ https://mortalkombat.fandom.com/wiki/Goro
-games:Shao Kahn | Hammered Home | plant color=#8d95a3 say="It's official: you suck!" | @ https://mortalkombat.fandom.com/wiki/Shao_Kahn
-games:Shao Kahn|General Shao | Spin Cycle | whirl color=#d63a34 word="SPIN CYCLE!" | @ https://mortalkombat.fandom.com/wiki/Shao_Kahn
-games:Motaro | Brain Blast | beam color=#5dff7a size=1.1 | @ https://www.shacknews.com/article/137049/fatalities-mortal-kombat-1
-games:Kratos | Blades of Chaos | rush color=#ff8a2a through | @ God of War; guest in Mortal Kombat (2011)
-games:Spawn | Hellspawn | toasty color=#46ff6a word="HELLFIRE!" | @ Spawn; guest in Mortal Kombat 11
-games:Sun Wukong | As You Will, Gold-Banded Staff | monkeyking | @ Black Myth: Wukong (2024): hair clones, Immobilize and the pillar slam; Journey to the West
-games:Sun Wukong|Law of Heaven and Earth | Pillar of Heaven | monkeyking giant | @ Journey to the West, ch. 3 and 6
+games:Goro | Four-Arm Pull | pieces word=POP! say="Nobody beats a Shokan prince!" | @ https://mortalkombat.fandom.com/wiki/Goro
+games:Shao Kahn | Hammered Home | plant color=#8d95a3 say="It's official: you suck!" drift=skulls end=laugh | @ https://mortalkombat.fandom.com/wiki/Shao_Kahn
+games:Shao Kahn|General Shao | Spin Cycle | whirl color=#d63a34 word="SPIN CYCLE!" drift=stones say="Feel the wrath of Outworld!" | @ https://mortalkombat.fandom.com/wiki/Shao_Kahn
+games:Motaro | Brain Blast | beam color=#5dff7a size=1.1 say="Hah! Two legs are not enough." | @ https://www.shacknews.com/article/137049/fatalities-mortal-kombat-1
+games:Kratos | Blades of Chaos | rush color=#ff8a2a through drift=embers sky=#1e0a06 end=crossed say="Do not be sorry. Be better." | @ God of War; guest in Mortal Kombat (2011)
+games:Spawn | Hellspawn | toasty color=#46ff6a word=HELLFIRE! drift=skulls say="You sent me to Hell. I came back with interest." | @ Spawn; guest in Mortal Kombat 11
+games:Sun Wukong | As You Will, Gold-Banded Staff | monkeyking drift=petals say="I am the Great Sage, Equal to Heaven!" | @ Black Myth: Wukong (2024): hair clones, Immobilize and the pillar slam; Journey to the West
+games:Sun Wukong|Law of Heaven and Earth | Pillar of Heaven | monkeyking giant drift=planets say="Now I am as tall as Heaven!" | @ Journey to the West, ch. 3 and 6
 // Guest fighters
 actionmovies:T-800 (Terminator 2) | I'll Be Back | shoot say="I'll be back." walk | @ https://www.denofgeek.com/games/mortal-kombat-fatalities/
 actionmovies:T-1000 | Liquid Blades | rush color=#c8d2dc through | @ Terminator 2: Judgment Day (1991); guest in Mortal Kombat 1
@@ -139,113 +139,113 @@ actionmovies:Conan | What Is Best in Life | greatsword color=#dfe7f2 say="Crush 
 invincible:Omni-Man | The Train | rampage ride=train say="Think!" | @ https://gizmodo.com/omni-man-mortal-kombat-1-invincible-train-fatality-1850985306
 dc:Joker | Bang! | bangflag say="Why so serious? Ha ha ha!" | @ https://www.denofgeek.com/games/mortal-kombat-fatalities/
 dc:Peacemaker | Peace at Any Cost | shoot one say="Peace out." | @ Peacemaker; guest in Mortal Kombat 1
-dc:Wonder Woman | Lasso of Truth | flail say="Tell the truth: you lost." | @ https://www.gamesradar.com/mortal-kombat-vs-dc-universe-fatalities-and-heroic-brutalities
-dc:The Flash (Barry Allen) | Whirlwind Slam | whirl color=#ffd23f | @ https://www.gamesradar.com/mortal-kombat-vs-dc-universe-fatalities-and-heroic-brutalities
-dc:The Flash (Wally West) | Infinite Mass Punch | onepunch color=#ffd23f glow=#ff5a4b word="FASTER!" | @ JLA
-dc:Green Lantern (Hal Jordan) | Hammer Smash | squash obj=hammer color=#4aff7a size=1.3 pose=fist | @ https://www.gamesradar.com/mortal-kombat-vs-dc-universe-fatalities-and-heroic-brutalities
-dc:Green Lantern (John Stewart) | Giant Fist | squash obj=fist color=#4aff7a size=1.2 pose=fist | @ Justice League
-dc:Shazam | Ground Slam | piledriver word="SHAZAM!" | @ https://www.gamesradar.com/mortal-kombat-vs-dc-universe-fatalities-and-heroic-brutalities
-dc:Catwoman | Nine Lives | claws color=#ffffff glow=#c9b6ff word="MEOW!" | @ https://www.gamesradar.com/mortal-kombat-vs-dc-universe-fatalities-and-heroic-brutalities
-dc:Deathstroke | Contract Closed | shoot one | @ https://www.gamesradar.com/mortal-kombat-vs-dc-universe-fatalities-and-heroic-brutalities
-dc:Lex Luthor | Missile Lock | airstrike obj=missile pose=point | @ https://www.gamesradar.com/mortal-kombat-vs-dc-universe-fatalities-and-heroic-brutalities
-dc:Darkseid | Omega Beams | beam from=eyes color=#ff3b2a size=1.1 coil | @ https://tvtropes.org/pmwiki/pmwiki.php/VIdeoGame/Injustice2
+dc:Wonder Woman | Lasso of Truth | flail say="Tell the truth: you lost." drift=stars aura=#ffd23f | @ https://www.gamesradar.com/mortal-kombat-vs-dc-universe-fatalities-and-heroic-brutalities
+dc:The Flash (Barry Allen) | Whirlwind Slam | whirl color=#ffd23f drift=sparks pace=1.25 say="I'm the fastest man alive." | @ https://www.gamesradar.com/mortal-kombat-vs-dc-universe-fatalities-and-heroic-brutalities
+dc:The Flash (Wally West) | Infinite Mass Punch | onepunch color=#ffd23f glow=#ff5a4b word=FASTER! drift=sparks say="My name is Wally West, and I'm the fastest man alive." | @ JLA
+dc:Green Lantern (Hal Jordan) | Hammer Smash | squash obj=hammer color=#4aff7a size=1.3 pose=fist drift=rings say="Beware my power: Green Lantern's light!" | @ https://www.gamesradar.com/mortal-kombat-vs-dc-universe-fatalities-and-heroic-brutalities
+dc:Green Lantern (John Stewart) | Giant Fist | squash obj=fist color=#4aff7a size=1.2 pose=fist drift=rings pace=.9 say="An architect always finishes the job." | @ Justice League
+dc:Shazam | Ground Slam | piledriver word=SHAZAM! drift=sparks end=flex say="Shazam! Oh man, that was awesome!" | @ https://www.gamesradar.com/mortal-kombat-vs-dc-universe-fatalities-and-heroic-brutalities
+dc:Catwoman | Nine Lives | claws color=#ffffff glow=#c9b6ff word=MEOW! say="Meow." | @ https://www.gamesradar.com/mortal-kombat-vs-dc-universe-fatalities-and-heroic-brutalities
+dc:Deathstroke | Contract Closed | shoot one say="Nothing personal. Invoice to follow." | @ https://www.gamesradar.com/mortal-kombat-vs-dc-universe-fatalities-and-heroic-brutalities
+dc:Lex Luthor | Missile Lock | airstrike obj=missile pose=point say="Brain beats brawn, every time." | @ https://www.gamesradar.com/mortal-kombat-vs-dc-universe-fatalities-and-heroic-brutalities
+dc:Darkseid | Omega Beams | beam from=eyes color=#ff3b2a size=1.1 coil drift=embers sky=#2a0808 say="Darkseid is." | @ https://tvtropes.org/pmwiki/pmwiki.php/VIdeoGame/Injustice2
 
 // Super Smash Bros.: Final Smashes
-games:Mario | Mario Finale | beam pose=palm color=#ff7a2a size=1.6 coil | @ https://www.mariowiki.com/List_of_Final_Smashes
-games:Mario|Cat Mario | Cat Claws | claws color=#ffe45c glow=#ff9a3c word="MEOW!" | @ Super Mario 3D World
-games:Mario|Starman Mario | Invincible | rampage ride=spark self color=#ffe45c | @ Super Mario Bros.
-games:Mario|Mega Mario | Mega Stomp | squash obj=boot color=#8a5a30 size=1.6 self word="STOMP!" | @ New Super Mario Bros.
-games:Luigi | Poltergust G-00 | inhale gear color=#8dffc9 | @ https://www.mariowiki.com/List_of_Final_Smashes
-games:Princess Peach | Peach Blossom | lullaby color=#ff8fc8 | @ https://www.mariowiki.com/List_of_Final_Smashes
-games:Bowser | Giga Bowser Punch | onepunch size=1.7 color=#ffd23f word="GIGA!" | @ https://www.mariowiki.com/List_of_Final_Smashes
-games:Yoshi | Stampede! | rampage ride=yoshis | @ https://www.mariowiki.com/List_of_Final_Smashes
-games:Donkey Kong | Jungle Rush | rush fists color=#ffb347 | @ https://www.mariowiki.com/List_of_Final_Smashes
-games:Diddy Kong | Hyper Rocketbarrel | rampage ride=barrel self | @ https://www.mariowiki.com/List_of_Final_Smashes
-games:Zelda | Triforce of Wisdom | launch color=#ffe45c | @ https://www.ssbwiki.com/Triforce_of_Wisdom
-games:Zelda|Sheik (Princess Zelda) | Sheikah Dance | rush black color=#ffffff through | @ https://www.ssbwiki.com/Sheikah_Dance
-games:Ganondorf | Ganon, the Demon King | rampage ride=boar | @ https://www.ssbwiki.com/Ganon,_The_Demon_King
-games:Samus Aran | Zero Laser | beam pose=palm color=#58c8ff size=1.7 long | @ https://www.ssbwiki.com/Zero_Laser
-games:Kirby | Ultra Sword | greatsword color=#ffe45c whole | @ https://www.ssbwiki.com/Ultra_Sword
-games:King Dedede | Dede-Rush | plant color=#d8a45a word="DEDEDE!" | @ https://www.ssbwiki.com/Dede-Rush
+games:Mario | Mario Finale | beam pose=palm color=#ff7a2a size=1.6 coil say="Let's-a go!" | @ https://www.mariowiki.com/List_of_Final_Smashes
+games:Mario|Cat Mario | Cat Claws | claws color=#ffe45c glow=#ff9a3c word=MEOW! say="Mario! Me-wow!" | @ Super Mario 3D World
+games:Mario|Starman Mario | Invincible | rampage ride=spark self color=#ffe45c say="Wahoo! Can't touch-a me!" | @ Super Mario Bros.
+games:Mario|Mega Mario | Mega Stomp | squash obj=boot color=#8a5a30 size=1.6 self word=STOMP! say="Mega Mario time!" | @ New Super Mario Bros.
+games:Luigi | Poltergust G-00 | inhale gear color=#8dffc9 say="Luigi number one!" | @ https://www.mariowiki.com/List_of_Final_Smashes
+games:Princess Peach | Peach Blossom | lullaby color=#ff8fc8 say="Sweet! Nighty-night!" | @ https://www.mariowiki.com/List_of_Final_Smashes
+games:Bowser | Giga Bowser Punch | onepunch size=1.7 color=#ffd23f word=GIGA! drift=embers end=laugh say="GWAHAHAHA!" | @ https://www.mariowiki.com/List_of_Final_Smashes
+games:Yoshi | Stampede! | rampage ride=yoshis say="Yoshi!" | @ https://www.mariowiki.com/List_of_Final_Smashes
+games:Donkey Kong | Jungle Rush | rush fists color=#ffb347 say="Oh, banana!" | @ https://www.mariowiki.com/List_of_Final_Smashes
+games:Diddy Kong | Hyper Rocketbarrel | rampage ride=barrel self say="Hoo hoo, ha ha!" | @ https://www.mariowiki.com/List_of_Final_Smashes
+games:Zelda | Triforce of Wisdom | launch color=#ffe45c drift=gems aura=#ffe45c say="Sleep now, in the light." | @ https://www.ssbwiki.com/Triforce_of_Wisdom
+games:Zelda|Sheik (Princess Zelda) | Sheikah Dance | rush black color=#ffffff through say="The flow of time is always cruel." | @ https://www.ssbwiki.com/Sheikah_Dance
+games:Ganondorf | Gerudo Grip | choke hand color=#a65cff drift=gems aura=#7a1f4a say="Do not think this ends here." | @ https://www.ssbwiki.com/Ganon,_The_Demon_King
+games:Samus Aran | Zero Laser | beam pose=palm color=#58c8ff size=1.7 long drift=sparks say="Time to go. Five seconds to self-destruct." | @ https://www.ssbwiki.com/Zero_Laser
+games:Kirby | Ultra Sword | greatsword color=#ffe45c whole drift=stars say="Poyo!" | @ https://www.ssbwiki.com/Ultra_Sword
+games:King Dedede | Dede-Rush | plant color=#d8a45a word=DEDEDE! say="I'm the king here!" | @ https://www.ssbwiki.com/Dede-Rush
 games:Meta Knight | Galaxia Darkness | iai color=#ffd23f say="Fight me!" | @ https://www.ssbwiki.com/Galaxia_Darkness
-games:Charizard | Triple Finish | beam from=mouth color=#ff7a2a size=1.4 | @ https://www.ssbwiki.com/Triple_Finish
+games:Charizard | Triple Finish | beam from=mouth color=#ff7a2a size=1.4 say="Charrr!" | @ https://www.ssbwiki.com/Triple_Finish
 pokemon:Charizard | Triple Finish | beam from=mouth color=#ff7a2a size=1.4 | @ https://www.ssbwiki.com/Triple_Finish
 pokemon:Squirtle | Triple Finish | beam from=mouth color=#58b8ff size=1.2 say="Squirtle!" | @ https://www.ssbwiki.com/Triple_Finish
 pokemon:Ivysaur | Triple Finish | beam from=mouth color=#8dff6a size=1.2 | @ https://www.ssbwiki.com/Triple_Finish
-games:Mewtwo | Psystrike | launch color=#c98bff | @ https://www.ssbwiki.com/Psystrike
+games:Mewtwo | Psystrike | launch color=#c98bff drift=bubbles aura=#c98bff pace=.9 say="I see now that the circumstances of one's birth are irrelevant." | @ https://www.ssbwiki.com/Psystrike
 pokemon:Mewtwo | Psystrike | launch color=#c98bff | @ https://www.ssbwiki.com/Psystrike
-games:Jigglypuff | Puff Up | puff size=2 word="PUFF!" | @ https://www.ssbwiki.com/Puff_Up
+games:Jigglypuff | Puff Up | puff size=2 word=PUFF! say="Jiggly... PUFF!" | @ https://www.ssbwiki.com/Puff_Up
 pokemon:Jigglypuff | Puff Up | puff size=2 word="PUFF!" | @ https://www.ssbwiki.com/Puff_Up
-games:Fox McCloud | Team Star Fox | airstrike obj=laser ships color=#5dff7a | @ https://www.ssbwiki.com/Team_Star_Fox
-games:Falco Lombardi | Team Star Fox | airstrike obj=laser ships color=#58b8ff | @ https://www.ssbwiki.com/Team_Star_Fox
+games:Fox McCloud | Team Star Fox | airstrike obj=laser ships color=#5dff7a say="Do a barrel roll! Peppy taught me." | @ https://www.ssbwiki.com/Team_Star_Fox
+games:Falco Lombardi | Team Star Fox | airstrike obj=laser ships color=#58b8ff say="Personally, I prefer the air." | @ https://www.ssbwiki.com/Team_Star_Fox
 games:Captain Falcon | Blue Falcon | rampage ride=car color=#2a5ad0 say="Come on! Blue Falcon!" | @ https://www.ssbwiki.com/Blue_Falcon
-games:Ness | PK Starstorm | airstrike obj=star say="PK Starstorm!" | @ https://www.ssbwiki.com/PK_Starstorm
-games:Marth | Critical Hit | iai color=#bfe9ff cuts=1 | @ https://www.ssbwiki.com/Critical_Hit
-games:Sonic the Hedgehog|Super Sonic | Super Sonic | rampage ride=spark self color=#ffe45c | @ https://www.ssbwiki.com/Super_Sonic
-games:Solid Snake | Covering Fire | airstrike obj=missile pose=point | @ https://www.ssbwiki.com/Covering_Fire
-games:Pac-Man | Super Pac-Man | chomp kind=pac size=1.4 self word="WAKA!" | @ https://www.ssbwiki.com/Super_Pac-Man
-games:Mega Man | Mega Legends | beam pose=palm color=#58c8ff size=1.6 long | @ https://www.ssbwiki.com/Mega_Legends
-games:Ken Masters | Shinryuken | toasty color=#ff8a2a word="SHINRYUKEN!" | @ https://www.ssbwiki.com/Shinryuken
-games:Cloud Strife | Omnislash | rush color=#8dffb0 air | @ https://www.ssbwiki.com/Omnislash
-games:Sephiroth | Supernova | squash obj=meteor size=1.7 color=#ff8a2a pose=lift | @ https://www.ssbwiki.com/Supernova
-games:Bayonetta | Infernal Climax | chomp kind=venom size=1.4 color=#4a1f5a | @ https://www.ssbwiki.com/Infernal_Climax
+games:Ness | PK Starstorm | airstrike obj=star say="PK Starstorm!" drift=planets | @ https://www.ssbwiki.com/PK_Starstorm
+games:Marth | Critical Hit | iai color=#bfe9ff cuts=1 say="Everyone, look at me!" | @ https://www.ssbwiki.com/Critical_Hit
+games:Sonic the Hedgehog|Super Sonic | Super Sonic | rampage ride=spark self color=#ffe45c drift=rings aura=#ffe45c pace=1.3 say="Now I'll show you!" | @ https://www.ssbwiki.com/Super_Sonic
+games:Solid Snake | Covering Fire | airstrike obj=missile pose=point say="Kept you waiting, huh?" | @ https://www.ssbwiki.com/Covering_Fire
+games:Pac-Man | Super Pac-Man | chomp kind=pac size=1.4 self word=WAKA! say="Waka waka waka!" | @ https://www.ssbwiki.com/Super_Pac-Man
+games:Mega Man | Mega Legends | beam pose=palm color=#58c8ff size=1.6 long say="Mega Buster... full charge!" | @ https://www.ssbwiki.com/Mega_Legends
+games:Ken Masters | Shinryuken | toasty color=#ff8a2a word=SHINRYUKEN! say="Shinryuken! Now that's hot!" | @ https://www.ssbwiki.com/Shinryuken
+games:Cloud Strife | Omnislash | rush color=#8dffb0 air drift=crystals say="There's not a thing I don't cherish." | @ https://www.ssbwiki.com/Omnislash
+games:Sephiroth | Supernova | squash obj=meteor size=1.7 color=#ff8a2a pose=lift drift=feathers say="I will never be a memory." | @ https://www.ssbwiki.com/Supernova
+games:Bayonetta | Infernal Climax | chomp kind=venom size=1.4 color=#4a1f5a drift=petals say="Flock off, feather-face!" | @ https://www.ssbwiki.com/Infernal_Climax
 games:Sora | Sealing the Keyhole | beam pose=point color=#bfe9ff coil say="Light!" | @ https://www.ssbwiki.com/Sealing_the_Keyhole
-games:Steve | House of Boom | house kind=tnt | @ https://www.ssbwiki.com/House_of_Boom
-games:Isabelle | Dream Town Hall | house color=#ffcf6a | @ https://www.ssbwiki.com/Dream_Town_Hall
-games:Wario | Wario-Man | rush fists color=#ffe45c | @ https://www.ssbwiki.com/Wario-Man
+games:Steve | House of Boom | house kind=tnt say="Hrrmph." | @ https://www.ssbwiki.com/House_of_Boom
+games:Isabelle | Dream Town Hall | house color=#ffcf6a say="Oh my! I'll put it on the bulletin board!" | @ https://www.ssbwiki.com/Dream_Town_Hall
+games:Wario | Wario-Man | rush fists color=#ffe45c say="I'm-a gonna win! Wah ha ha!" | @ https://www.ssbwiki.com/Wario-Man
 
 // More games
-games:Akuma | Raging Demon | rush black fists sign | @ https://giantbomb.com/shun-goku-satsu/3015-9040/
-games:Ryu|Evil Ryu | Raging Demon | rush black fists sign | @ https://giantbomb.com/shun-goku-satsu/3015-9040/
-games:Chun-Li | Lightning Legs | rush fists kick color=#58b8ff | @ Street Fighter II
-games:M. Bison | Psycho Crusher | rampage ride=spark self color=#a65cff | @ Street Fighter II
-games:Guile | Flash Kick | onepunch kick color=#ffe45c word="FLASH KICK!" | @ Street Fighter II
-games:Cammy | Cannon Drill | rush fists kick through color=#8dffb0 | @ Super Street Fighter II
-games:Zangief | Final Atomic Buster | piledriver | @ https://streetfighter.fandom.com/wiki/Final_Atomic_Buster
-games:Dhalsim | Yoga Inferno | toasty color=#ff9a3c word="YOGA!" | @ Street Fighter
-games:Sagat | Tiger Uppercut | onepunch color=#ffb347 word="TIGER!" | @ Street Fighter
-games:Blanka | Electric Thunder | zap color=#8dff6a | @ Street Fighter II
-games:Sakura Kasugano | Shinku Hadouken | beam pose=palm color=#8fd0ff say="Hadouken!" | @ Street Fighter Alpha 2
-games:Heihachi Mishima | Off the Cliff | pit | @ Tekken 2
-games:Jin Kazama | Electric Uppercut | onepunch color=#8fd0ff glow=#58b8ff word="ELECTRIC!" | @ Tekken 3
-games:Tifa Lockhart | Final Heaven | onepunch glow=#58c8ff color=#8fd0ff word="FINAL HEAVEN!" | @ Final Fantasy VII
-games:Aerith Gainsborough | Great Gospel | lullaby color=#8dffb0 | @ Final Fantasy VII
-games:Doomguy | Glory Kill | pieces word="RIP & TEAR!" | @ Doom (2016)
+games:Akuma | Raging Demon | rush black fists sign drift=skulls sky=#1a0606 pace=1.15 say="Messatsu!" | @ https://giantbomb.com/shun-goku-satsu/3015-9040/
+games:Ryu|Evil Ryu | Raging Demon | rush black fists sign drift=skulls sky=#24061a say="The answer... lies in the fist!" | @ https://giantbomb.com/shun-goku-satsu/3015-9040/
+games:Chun-Li | Lightning Legs | rush fists kick color=#58b8ff say="I'm the strongest woman in the world!" | @ Street Fighter II
+games:M. Bison | Psycho Crusher | rampage ride=spark self color=#a65cff drift=skulls aura=#a65cff say="For me, it was Tuesday." | @ Street Fighter II
+games:Guile | Flash Kick | onepunch kick color=#ffe45c word="FLASH KICK!" say="Go home and be a family man!" | @ Street Fighter II
+games:Cammy | Cannon Drill | rush fists kick through color=#8dffb0 say="Target neutralised. Any breakfast?" | @ Super Street Fighter II
+games:Zangief | Final Atomic Buster | piledriver say="My muscles are the glory of Russia!" | @ https://streetfighter.fandom.com/wiki/Final_Atomic_Buster
+games:Dhalsim | Yoga Inferno | toasty color=#ff9a3c word=YOGA! say="I will meditate, and then destroy you." | @ Street Fighter
+games:Sagat | Tiger Uppercut | onepunch color=#ffb347 word=TIGER! say="You are not a warrior. You're a beginner." | @ Street Fighter
+games:Blanka | Electric Thunder | zap color=#8dff6a say="Now you will see my jungle power!" | @ Street Fighter II
+games:Sakura Kasugano | Shinku Hadouken | beam pose=palm color=#8fd0ff say="Did I do it like Ryu? Did I?" | @ Street Fighter Alpha 2
+games:Heihachi Mishima | Off the Cliff | pit say="I told you to climb back up. Later." | @ Tekken 2
+games:Jin Kazama | Electric Uppercut | onepunch color=#8fd0ff glow=#58b8ff word=ELECTRIC! say="I'll end this cursed blood." | @ Tekken 3
+games:Tifa Lockhart | Final Heaven | onepunch glow=#58c8ff color=#8fd0ff word="FINAL HEAVEN!" say="I've got my dolphin right here!" | @ Final Fantasy VII
+games:Aerith Gainsborough | Great Gospel | lullaby color=#8dffb0 drift=petals aura=#8dffb0 say="Don't be sad. I'll be back when it's all over." | @ Final Fantasy VII
+games:Doomguy | Glory Kill | pieces word="RIP & TEAR!" drift=skulls sky=#2a0606 pace=1.2 say="(reloads)" | @ Doom (2016)
 games:Duke Nukem | Hail to the King | squash obj=boot size=1.2 say="Hail to the king, baby." | @ Duke Nukem 3D
 games:Creeper | Sssss... | fuse color=#5dff7a say="Sssssss..." | @ Minecraft
 games:Tracer | Pulse Bomb | bomb color=#58c8ff say="Bombs away!" | @ Overwatch
 games:Reinhardt | Hammer Down | plant color=#c8d2dc say="Hammer down!" | @ Overwatch
-games:Winston | Primal Rage | flail | @ Overwatch
+games:Winston | Primal Rage | flail say="Did somebody say... peanut butter?" | @ Overwatch
 games:Widowmaker | One Shot | shoot one dots color=#ff3b2a say="One shot, one kill." | @ Overwatch
-games:Jinx | Super Mega Death Rocket | bomb fly color=#ff5ca8 size=1.4 | @ League of Legends
-games:Ezreal | Trueshot Barrage | beam pose=palm color=#ffe45c size=1.6 | @ League of Legends
+games:Jinx | Super Mega Death Rocket | bomb fly color=#ff5ca8 size=1.4 say="Say hello to my friends of varying sizes!" | @ League of Legends
+games:Ezreal | Trueshot Barrage | beam pose=palm color=#ffe45c size=1.6 say="Who needs a map?" | @ League of Legends
 games:Arthas Menethil | Frostmourne Hungers | souls color=#8fd0ff close say="Frostmourne hungers." | @ Warcraft III
 games:Illidan Stormrage | You Are Not Prepared | rush through color=#8dff6a say="You are not prepared!" | @ World of Warcraft: The Burning Crusade
-games:Thrall | For the Horde | mjolnir | @ Warcraft
+games:Thrall | Elements, Hear Me | tempest color=#58c8ff drift=stones aura=#58a8ff end=roar say="For the Horde!" | @ Warcraft
 games:Ezio Auditore | Hidden Blade | stare color=#dfe7f2 say="Requiescat in pace." | @ Assassin's Creed II
 games:Altaïr | Leap of Faith | highground color=#dfe7f2 say="Nothing is true..." | @ Assassin's Creed
 games:GLaDOS | Neurotoxin | curse color=#8dff6a say="The cake is a lie." | @ Portal
-games:Chell | Portal Drop | portal color=#ff9a2e | @ Portal
-games:Gordon Freeman | Crowbar | plant color=#d63a34 word="CLANG!" | @ Half-Life
+games:Chell | Portal Drop | portal color=#ff9a2e say="(drops the cube, walks on)" | @ Portal
+games:Gordon Freeman | Crowbar | plant color=#d63a34 word=CLANG! say="(pushes up glasses)" | @ Half-Life
 games:Tom Nook | Final Notice | house color=#8dbf5a say="About that loan..." | @ Animal Crossing
-games:Crash Bandicoot | Death Tornado Spin | whirl color=#ff8a2a | @ Crash Bandicoot: Warped
-games:Tails | Magic Hand | squash obj=fist size=1 | @ Sonic Battle
-games:Knuckles | Knuckle Sandwich | onepunch color=#ff5a4b word="KNUCKLES!" | @ Sonic the Hedgehog 3
-games:Shadow the Hedgehog | Chaos Control | iai color=#ff5a4b say="Chaos control!" | @ Sonic Adventure 2
-games:Amy Rose | Piko Piko Hammer | plant color=#ff5a4b word="PIKO!" | @ Sonic CD
-games:Dr. Eggman | Rocket Barrage | airstrike obj=missile pose=point | @ Sonic the Hedgehog
+games:Crash Bandicoot | Death Tornado Spin | whirl color=#ff8a2a say="Woah!" | @ Crash Bandicoot: Warped
+games:Tails | Magic Hand | squash obj=fist size=1 say="I did it, Sonic!" | @ Sonic Battle
+games:Knuckles | Knuckle Sandwich | onepunch color=#ff5a4b word=KNUCKLES! say="I don't chuckle. I'd rather flex my muscles!" | @ Sonic the Hedgehog 3
+games:Shadow the Hedgehog | Chaos Control | iai color=#ff5a4b say="Chaos control!" drift=gems sky=#1e0608 | @ Sonic Adventure 2
+games:Amy Rose | Piko Piko Hammer | plant color=#ff5a4b word=PIKO! say="Sonic! Did you see me?" | @ Sonic CD
+games:Dr. Eggman | Rocket Barrage | airstrike obj=missile pose=point say="Ho ho ho! Get a load of this!" | @ Sonic the Hedgehog
 games:Wreck-It Ralph | I'm Gonna Wreck It | plant color=#ffd9b0 say="I'm gonna wreck it!" | @ Wreck-It Ralph (2012)
-games:Dante | Jackpot | shoot one color=#ff5a4b say="Jackpot!" | @ Devil May Cry 3
-games:Dovahkiin | Fus Ro Dah | launch color=#8fd0ff say="FUS RO DAH!" | @ The Elder Scrolls V: Skyrim
-games:Alduin | World-Eater | chomp kind=dragon color=#3a3a46 size=1.4 self | @ The Elder Scrolls V: Skyrim
-games:Spyro | Flame Breath | beam from=mouth color=#ff9a3c | @ Spyro the Dragon
-games:Marcus Fenix | Chainsaw Bayonet | greatsword color=#ffb347 | @ Gears of War
-games:Raiden | Blade Mode | iai cuts=1 color=#ff5a4b | @ Metal Gear Rising: Revengeance
-games:Pyramid Head | Great Knife | greatsword color=#a0a0a8 | @ Silent Hill 2
+games:Dante | Jackpot | shoot one color=#ff5a4b say="Jackpot!" drift=feathers pace=1.2 | @ Devil May Cry 3
+games:Dovahkiin | Fus Ro Dah | launch color=#8fd0ff say="FUS RO DAH!" drift=snow | @ The Elder Scrolls V: Skyrim
+games:Alduin | World-Eater | chomp kind=dragon color=#3a3a46 size=1.4 self drift=skulls say="Zu'u Alduin! I am the World-Eater!" | @ The Elder Scrolls V: Skyrim
+games:Spyro | Flame Breath | beam from=mouth color=#ff9a3c say="Anything else need torching?" | @ Spyro the Dragon
+games:Marcus Fenix | Chainsaw Bayonet | greatsword color=#ffb347 say="Nice! Eat it, grub!" | @ Gears of War
+games:Raiden | Blade Mode | iai cuts=1 color=#ff5a4b drift=sparks say="Jack is back!" | @ Metal Gear Rising: Revengeance
+games:Pyramid Head | Great Knife | greatsword color=#a0a0a8 say="(scrape... scrape...)" | @ Silent Hill 2
 games:Agent 47 | Silent Assassin | stare color=#d63a34 say="Names are for friends." | @ Hitman
 games:Commander Shepard | I Should Go | shoot say="I should go." walk | @ Mass Effect
-games:Sarah Kerrigan | Queen of Blades | claws color=#d8c08a glow=#a65cff | @ StarCraft
-games:Winston|Primal Rage Winston | Primal Rage | flail | @ Overwatch
+games:Sarah Kerrigan | Queen of Blades | claws color=#d8c08a glow=#a65cff drift=flies say="I am the swarm." | @ StarCraft
+games:Winston|Primal Rage Winston | Primal Rage | flail say="RAAAAARGH!" | @ Overwatch
 
 // Marvel
 mcu:Hulk | Hulk Smash | flail say="Hulk smash!" drift=stones | @ The Avengers (2012)
@@ -323,53 +323,53 @@ mcu:Great Protector | Heart of the Lake | guardian say="Ta Lo is under my watch.
 
 // DC
 dc:Batman|The Batman Who Laughs | Ha Ha Ha | bangflag say="Ha ha ha!" | @ Dark Nights: Metal
-dc:Supergirl (Kara Zor-El) | Heat Vision | beam from=eyes color=#ff5a4b size=1.2 | @ https://tvtropes.org/pmwiki/pmwiki.php/VIdeoGame/Injustice2
-dc:Aquaman | Call of the Deep | rampage ride=wave | @ https://tvtropes.org/pmwiki/pmwiki.php/VIdeoGame/Injustice2
-dc:Black Adam | Lightning | zap sky color=#ffe45c say="Shazam." | @ Black Adam (2022)
-dc:Harley Quinn | Batter Up | squash obj=hammer color=#ff5ca8 size=1.1 word="POW!" | @ Batman: The Animated Series
-dc:Bane | I Will Break You | piledriver word="CRACK!" | @ Knightfall
+dc:Supergirl (Kara Zor-El) | Heat Vision | beam from=eyes color=#ff5a4b size=1.2 drift=crystals say="I'm not my cousin. I'm older." | @ https://tvtropes.org/pmwiki/pmwiki.php/VIdeoGame/Injustice2
+dc:Aquaman | Call of the Deep | rampage ride=wave say="Permission to come aboard?" | @ https://tvtropes.org/pmwiki/pmwiki.php/VIdeoGame/Injustice2
+dc:Black Adam | Lightning | zap sky=#1a1406 color=#ffe45c say="Shazam. I kneel before no one." drift=stones end=crossed | @ Black Adam (2022)
+dc:Harley Quinn | Batter Up | squash obj=hammer color=#ff5ca8 size=1.1 word=POW! say="Mistah $foe is out cold, puddin'!" | @ Batman: The Animated Series
+dc:Bane | I Will Break You | piledriver word=CRACK! say="I was wondering what would break first." | @ Knightfall
 dc:Mr. Freeze | Ice to See You | shatter kick say="Ice to see you!" | @ Batman & Robin (1997)
-dc:Captain Cold | Cold Gun | shatter shot | @ The Flash
-dc:Killer Frost | Frozen Kiss | shatter kick | @ Justice League
-dc:Poison Ivy | Poison Kiss | kiss color=#5dbf5a | @ Batman: The Animated Series
+dc:Captain Cold | Cold Gun | shatter shot say="There are two kinds of plans. This was the cold one." | @ The Flash
+dc:Killer Frost | Frozen Kiss | shatter kick say="Cold shoulder? Cold everything." | @ Justice League
+dc:Poison Ivy | Poison Kiss | kiss color=#5dbf5a say="Every rose has its thorn." | @ Batman: The Animated Series
 dc:Scarecrow | Fear Toxin | curse color=#8dbf5a say="What are you afraid of?" | @ Batman Begins (2005)
-dc:Black Canary | Canary Cry | beam from=mouth color=#ffffff | @ Justice League Unlimited
+dc:Black Canary | Canary Cry | beam from=mouth color=#ffffff say="Cover your ears, Ollie." | @ Justice League Unlimited
 dc:Cyborg | Booyah | beam pose=palm color=#8fd0ff size=1.4 say="Booyah!" | @ Teen Titans (2003)
 dc:Raven | Azarath Metrion Zinthos | souls color=#8d6bff say="Azarath Metrion Zinthos!" | @ Teen Titans (2003)
-dc:Starfire | Starbolts | airstrike obj=star color=#8dff6a fly | @ Teen Titans (2003)
-dc:Doomsday | Death of Superman | onepunch color=#c9d2dc word="DOOM!" | @ Superman (1992) #75
+dc:Starfire | Starbolts | airstrike obj=star color=#8dff6a fly drift=hearts say="This was most enjoyable, yes?" | @ Teen Titans (2003)
+dc:Doomsday | Death of Superman | onepunch color=#c9d2dc word=DOOM! drift=bones pace=1.1 say="Grrraaaah!" | @ Superman (1992) #75
 dc:General Zod | Kneel Before Zod | beam from=eyes color=#ff3b2a say="Kneel before Zod!" | @ Superman II (1980)
-dc:Reverse-Flash (Eobard Thawne) | It Was Me, Barry | heart | @ The Flash (2014)
-dc:Zatanna | Raeppasid | vanish color=#c98bff say="Raeppasid!" | @ DC Comics
-dc:Lobo | The Main Man | rampage ride=car color=#3a3a46 self | @ DC Comics
+dc:Reverse-Flash (Eobard Thawne) | It Was Me, Barry | heart drift=sparks aura=#ffe45c pace=1.3 end=laugh say="It was me, $foe!" | @ The Flash (2014)
+dc:Zatanna | Raeppasid | vanish color=#c98bff say="Raeppasid!" drift=cards end=bow | @ DC Comics
+dc:Lobo | The Main Man | rampage ride=car color=#3a3a46 self say="Bite me, fanboy!" | @ DC Comics
 dc:King Shark | Nom Nom | chomp kind=plain color=#7a94a8 self say="Nom nom!" | @ The Suicide Squad (2021)
-dc:Killer Croc | Feeding Time | chomp kind=plain color=#5a7a4a self | @ Batman
-dc:Nightwing | Flying Grayson | rush fists color=#58b8ff air | @ DC Comics
-dc:Swamp Thing | The Green | launch color=#6dbf4a | @ Swamp Thing
+dc:Killer Croc | Feeding Time | chomp kind=plain color=#5a7a4a self say="Tastes like chicken." | @ Batman
+dc:Nightwing | Flying Grayson | rush fists color=#58b8ff air say="Somersaults? Style points." | @ DC Comics
+dc:Swamp Thing | The Green | tree drift=leaves aura=#6dbf4a pace=.85 say="I am... a plant... that thought... it was a man." | @ Swamp Thing
 
 // Star Wars
 starwars:Emperor Palpatine | Unlimited Power | zap color=#c9b6ff say="Unlimited power!" | @ Revenge of the Sith (2005)
 starwars:Mace Windu | This Party's Over | iai neck color=#a65cff say="This party's over." | @ Attack of the Clones (2002)
-starwars:Anakin Skywalker | Crossed Blades | iai color=#58b8ff neck | @ Revenge of the Sith (2005)
-starwars:Kylo Ren | Ceiling Saber | rush color=#ff4b4b | @ The Last Jedi (2017)
-starwars:Rey | Scavenger's Strike | rush color=#58b8ff through | @ The Force Awakens (2015)
-starwars:Yoda | Size Matters Not | launch color=#8dff6a say="Size matters not." | @ The Empire Strikes Back (1980)
-starwars:Count Dooku | Sith Lightning | zap color=#9fb8ff | @ Attack of the Clones (2002)
-starwars:General Grievous | Four Sabers | whirl color=#58c8ff word="COUGH!" | @ Revenge of the Sith (2005)
+starwars:Anakin Skywalker | Crossed Blades | iai color=#58b8ff neck drift=sparks say="This is where the fun begins." | @ Revenge of the Sith (2005)
+starwars:Kylo Ren | Ceiling Saber | rush color=#ff4b4b drift=embers sky=#1e0608 say="I will finish what you started." | @ The Last Jedi (2017)
+starwars:Rey | All the Jedi | clash color=#ffe45c foe=#58b8ff drift=stars say="I am all the Jedi." | @ The Rise of Skywalker (2019)
+starwars:Yoda | Size Matters Not | launch color=#8dff6a say="Size matters not." drift=leaves | @ The Empire Strikes Back (1980)
+starwars:Count Dooku | Sith Lightning | zap color=#9fb8ff drift=sparks end=bow say="Twice the pride, double the fall." | @ Attack of the Clones (2002)
+starwars:General Grievous | Four Sabers | whirl color=#58c8ff word=COUGH! say="Your lightsabers will make a fine addition to my collection!" | @ Revenge of the Sith (2005)
 starwars:Ahsoka Tano | I Am No Jedi | iai cuts=1 color=#f4f6ff say="I am no Jedi." | @ Star Wars Rebels
 starwars:Han Solo | Shot First | shoot one color=#ff5a4b say="Sorry about the mess." | @ Star Wars (1977)
-starwars:Chewbacca | Let the Wookiee Win | pieces word="RRAAARGH!" | @ Star Wars (1977)
+starwars:Chewbacca | Let the Wookiee Win | pieces word=RRAAARGH! say="Rrrwaaaargh!" | @ Star Wars (1977)
 starwars:Boba Fett | As You Wish | airstrike obj=missile fly say="As you wish." | @ The Empire Strikes Back (1980)
-starwars:Jango Fett | Rocket Launch | bomb fly color=#ff9a3c | @ Attack of the Clones (2002)
+starwars:Jango Fett | Rocket Launch | bomb fly color=#ff9a3c say="I'm just a simple man, making my way." | @ Attack of the Clones (2002)
 starwars:The Mandalorian | Whistling Birds | airstrike obj=missile flat say="This is the Way." | @ The Mandalorian (2019)
-starwars:Moff Gideon | Darksaber | iai color=#f4f6ff | @ The Mandalorian (2020)
+starwars:Moff Gideon | Darksaber | iai color=#f4f6ff say="You may think you have some idea what you are in possession of." | @ The Mandalorian (2020)
 starwars:Jabba the Hutt | The Trap Door | pit say="Bo shuda!" | @ Return of the Jedi (1983)
-starwars:Rancor | Snack Time | chomp kind=plain color=#7a6248 self size=1.2 | @ Return of the Jedi (1983)
+starwars:Rancor | Snack Time | chomp kind=plain color=#7a6248 self size=1.2 say="Grrrawwr. *munch*" | @ Return of the Jedi (1983)
 starwars:Wicket | Log Trap | squash obj=hammer color=#8a5a30 size=1.2 say="Yub nub!" | @ Return of the Jedi (1983)
 starwars:Grand Moff Tarkin | Fire When Ready | beam pose=point color=#5dff7a size=1.8 say="You may fire when ready." | @ Star Wars (1977)
-starwars:Darth Nihilus | Force Drain | souls color=#c0282a | @ Knights of the Old Republic II
-starwars:Starkiller | Force Repulse | launch color=#8fd0ff | @ The Force Unleashed
-starwars:Grogu | Little Hand | choke color=#8dffb0 | @ The Mandalorian (2019)
+starwars:Darth Nihilus | Force Drain | souls color=#c0282a drift=skulls sky=#140406 say="(a whisper no one understands)" | @ Knights of the Old Republic II
+starwars:Starkiller | Force Repulse | launch color=#8fd0ff drift=stones aura=#8fd0ff say="I pulled a Star Destroyer from the sky." | @ The Force Unleashed
+starwars:Grogu | Little Hand | choke color=#8dffb0 say="Patu?" | @ The Mandalorian (2019)
 starwars:Stormtrooper | Finally Hit Something | airstrike obj=laser flat color=#ff5a4b say="I hit something!" | @ Star Wars
 starwars:C-3PO | We're Doomed | squash obj=anvil say="Oh, my!" | @ Star Wars
 starwars:R2-D2 | Zap | zap color=#8fd0ff say="Beep boop!" | @ Star Wars
@@ -734,224 +734,224 @@ mcu:Mephisto | Deal's a Deal | pit fire say="A deal is a deal." drift=pages sky=
 mcu:Proxima Midnight | Star-Forged Spear | airstrike obj=laser color=#58a8ff say="He's not alone. Neither am I." | @ Avengers: Infinity War (2018)
 mcu:Corvus Glaive | From Behind | iai color=#ffb347 say="You'll have died for nothing." | @ Avengers: Infinity War (2018)
 // DC, second batch
-dc:Superman|Superman Prime One Million | A Million Years of Sun | bomb fly color=#ffd23f size=1.5 | @ DC One Million (1998)
-dc:Superman|Kingdom Come Superman | Lost in Orbit | orbit | @ Kingdom Come (1996); same finisher, he does not kill either
-dc:Superman|Superman Blue | Electric Blue | zap color=#58a8ff | @ Superman (1987), the Electric Superman story
-dc:Superman|Superman Red | Electric Red | zap color=#ff5a4b | @ Superman Red/Superman Blue (1998)
-dc:Superman|Superman Doomed | Doomed | flail | @ Superman: Doomed (2014)
-dc:Batman|Red Death Batman | Red Death | rush black color=#ff3b2a through | @ Batman: The Red Death (2017)
-dc:Batman|Dawnbreaker Batman | Blackout | blackout color=#8dff6a | @ Batman: The Dawnbreaker (2017)
-dc:Batman|Murder Machine Batman | Protocol: Alfred | swarm kind=drone color=#ff3b2a word="PROTOCOL!" | @ Batman: The Murder Machine (2017)
-dc:Batman|Devastator Batman | Devastator | onepunch color=#8d95a3 word="DEVASTATED!" | @ Batman: The Devastator (2017)
-dc:Batman|Hellbat Armor Batman | Hellbat | airstrike obj=missile flat color=#ff5a4b | @ Batman and Robin (2011)
-dc:Batman|Kingdom Come Batman | Bat-Knights | swarm kind=drone color=#58c8ff word="BAT-KNIGHTS!" | @ Kingdom Come (1996)
-dc:Wonder Woman|Witching Hour Wonder Woman | Witching Hour | curse color=#c98bff | @ Wonder Woman and Justice League Dark: The Witching Hour (2018)
-dc:Wonder Woman|Flashpoint Wonder Woman | Queen of War | greatsword color=#ffd23f | @ Flashpoint (2011)
-dc:Wonder Woman|Golden Eagle Armor Wonder Woman | Golden Eagle | launch color=#ffd23f | @ Wonder Woman 1984 (2020)
+dc:Superman|Superman Prime One Million | A Million Years of Sun | bomb fly color=#ffd23f size=1.5 drift=planets aura=#ffd23f say="I spent a million years in the sun." | @ DC One Million (1998)
+dc:Superman|Kingdom Come Superman | Lost in Orbit | orbit drift=leaves aura=#ff5a4b pace=.9 say="I've made my decision." | @ Kingdom Come (1996); same finisher, he does not kill either
+dc:Superman|Superman Blue | Electric Blue | zap color=#58a8ff drift=sparks say="Been a bit of a static day." | @ Superman (1987), the Electric Superman story
+dc:Superman|Superman Red | Electric Red | zap color=#ff5a4b drift=sparks pace=1.25 say="Act first, think later!" | @ Superman Red/Superman Blue (1998)
+dc:Superman|Superman Doomed | Doomed | flail drift=bones sky=#1a1f0a pace=1.15 say="I can't... hold him back!" | @ Superman: Doomed (2014)
+dc:Batman|Red Death Batman | Red Death | rush black color=#ff3b2a through drift=bats say="I'm the Batman. And the Flash. Run." | @ Batman: The Red Death (2017)
+dc:Batman|Dawnbreaker Batman | Blackout | blackout color=#8dff6a drift=bats sky=#041a08 say="With darkness black, I choke the light!" | @ Batman: The Dawnbreaker (2017)
+dc:Batman|Murder Machine Batman | Protocol: Alfred | swarm kind=drone color=#ff3b2a word=PROTOCOL! say="Alfred Protocol: complete." | @ Batman: The Murder Machine (2017)
+dc:Batman|Devastator Batman | Devastator | onepunch color=#8d95a3 word=DEVASTATED! drift=bones aura=#8d95a3 say="I know how to beat gods. I became the answer." | @ Batman: The Devastator (2017)
+dc:Batman|Hellbat Armor Batman | Hellbat | airstrike obj=missile flat color=#ff5a4b drift=embers sky=#2a0a06 say="Forged by the whole League." | @ Batman and Robin (2011)
+dc:Batman|Kingdom Come Batman | Bat-Knights | swarm kind=drone color=#58c8ff word=BAT-KNIGHTS! say="Gotham is under control. Mine." | @ Kingdom Come (1996)
+dc:Wonder Woman|Witching Hour Wonder Woman | Witching Hour | souls color=#c98bff drift=moons sky=#1a0a2e say="Hecate's mark burns bright." | @ Wonder Woman and Justice League Dark: The Witching Hour (2018)
+dc:Wonder Woman|Flashpoint Wonder Woman | Queen of War | greatsword color=#ffd23f say="Themyscira takes no prisoners." | @ Flashpoint (2011)
+dc:Wonder Woman|Golden Eagle Armor Wonder Woman | Golden Eagle | launch color=#ffd23f drift=feathers aura=#ffd23f say="Nothing good is born from lies." | @ Wonder Woman 1984 (2020)
 dc:The Flash (Barry Allen) | Speed Zone | orbit say="Once round the world." | @ https://www.gamerfuzion.com/injustice-gods-among-us-character-super-moves-guide/
-dc:The Flash (Barry Allen)|Future Flash (Barry Allen) | Out of Time | ages color=#58a8ff | @ The Flash (2011)
-dc:Green Lantern (Hal Jordan)|Parallax Hal Jordan | Parallax | drag color=#c9b81e eyes=#ffd23f | @ Emerald Twilight (1994)
-dc:Green Lantern (Hal Jordan)|The Spectre (Hal Jordan) | Judgement | pit fire say="Be judged." | @ The Spectre (2001)
-dc:Green Lantern (Hal Jordan)|White Lantern Hal Jordan | White Light | beam pose=palm color=#ffffff | @ Blackest Night (2009)
-dc:Green Lantern (John Stewart)|Ascended John Stewart | Godstorm | tempest color=#8dffb0 | @ Green Lantern (2021)
-dc:Aquaman|Water-Hand Aquaman | Water Hand | choke color=#58b8ff | @ Aquaman (2003)
-dc:Mera | Hard Water | forcefield color=#58b8ff word="SPLASH!" | @ Aquaman (2018)
-dc:Martian Manhunter | Phased | phase color=#5dbf5a | @ Justice League Unlimited
-dc:Martian Manhunter|Fernus the Burning | The Burning | toasty color=#ff8a2a word="FERNUS!" | @ JLA: Trial by Fire (2003)
-dc:Shazam|King Shazam | Dark Lightning | zap sky color=#c98bff | @ Dark Nights: Metal
-dc:Green Arrow | Arsenal Assault | airstrike obj=arrow flat color=#5dbf5a | @ https://www.gamerfuzion.com/injustice-gods-among-us-character-super-moves-guide/
+dc:The Flash (Barry Allen)|Future Flash (Barry Allen) | Out of Time | ages color=#58a8ff say="I came back to fix this. You first." | @ The Flash (2011)
+dc:Green Lantern (Hal Jordan)|Parallax Hal Jordan | Parallax | drag color=#c9b81e eyes=#ffd23f drift=eyes say="I can put everything right. Without you." | @ Emerald Twilight (1994)
+dc:Green Lantern (Hal Jordan)|The Spectre (Hal Jordan) | Judgement | pit fire say="Be judged." drift=skulls sky=#062a14 | @ The Spectre (2001)
+dc:Green Lantern (Hal Jordan)|White Lantern Hal Jordan | White Light | beam pose=palm color=#ffffff drift=petals aura=#ffffff say="Live. But sit down." | @ Blackest Night (2009)
+dc:Green Lantern (John Stewart)|Ascended John Stewart | Godstorm | tempest color=#8dffb0 drift=planets say="I rebuilt the stars. I can lift you." | @ Green Lantern (2021)
+dc:Aquaman|Water-Hand Aquaman | Water Hand | choke color=#58b8ff say="The Lady of the Lake lent me a hand." | @ Aquaman (2003)
+dc:Mera | Hard Water | forcefield color=#2ad0c0 word=SPLASH! drift=drops sky=#06283a say="Redheads. You gotta love 'em." | @ Aquaman (2018)
+dc:Martian Manhunter | Phased | phase color=#5dbf5a drift=planets say="I am J'onn J'onzz. Last of the Green Martians." | @ Justice League Unlimited
+dc:Martian Manhunter|Fernus the Burning | The Burning | toasty color=#ff8a2a word=FERNUS! drift=embers sky=#2a0a06 say="Mars burned. Now you." aura=#ff8a2a pace=.85 | @ JLA: Trial by Fire (2003)
+dc:Shazam|King Shazam | Dark Lightning | zap sky color=#c98bff say="The Rock of Eternity has one king." | @ Dark Nights: Metal
+dc:Green Arrow | Arsenal Assault | airstrike obj=arrow flat color=#5dbf5a say="You have failed this city." | @ https://www.gamerfuzion.com/injustice-gods-among-us-character-super-moves-guide/
 dc:Green Arrow | Boxing Glove Arrow | onepunch color=#5dbf5a word="BOXING GLOVE!" | @ Justice League Unlimited
-dc:Hawkgirl | The Power of Nth | plant color=#ffd23f | @ https://www.gamerfuzion.com/injustice-gods-among-us-character-super-moves-guide/
-dc:Hawkman | Nth Metal | piledriver word="NTH METAL!" | @ Black Adam (2022)
-dc:Doctor Fate | Order Over Chaos | glassworld color=#ffd23f | @ Black Adam (2022)
+dc:Hawkgirl | The Power of Nth | plant color=#ffd23f say="Less talking, more hitting." | @ https://www.gamerfuzion.com/injustice-gods-among-us-character-super-moves-guide/
+dc:Hawkman | Nth Metal | piledriver word="NTH METAL!" say="I've lived a hundred lives. You get one." | @ Black Adam (2022)
+dc:Doctor Fate | Order Over Chaos | glassworld color=#ffd23f drift=runes say="Chaos has no place here." | @ Black Adam (2022)
 dc:John Constantine | Go to Hell | pit fire say="Go to hell. Tell them I sent you." | @ Constantine (2005)
-dc:Swamp Thing|Parliament of Trees Swamp Thing | Parliament of Trees | drag color=#3f7a34 eyes=#ff5a3c | @ Swamp Thing
-dc:The Atom (Ray Palmer) | Dwarf Star Uppercut | bugsize color=#58a8ff word="ATOMIC!" | @ Justice League Unlimited
-dc:Firestorm | Transmuted | transmute into=candy color=#ff8a2a word="POOF!" | @ Firestorm
+dc:Swamp Thing|Parliament of Trees Swamp Thing | Parliament of Trees | drag color=#3f7a34 eyes=#ff5a3c drift=leaves say="The Green... has voted." | @ Swamp Thing
+dc:The Atom (Ray Palmer) | Dwarf Star Uppercut | bugsize color=#58a8ff word=ATOMIC! say="Small mistake, $foe." | @ Justice League Unlimited
+dc:Firestorm | Transmuted | transmute into=candy color=#ff8a2a word=POOF! drift=atoms say="Ronnie, think of something! ...Candy?" | @ Firestorm
 dc:Plastic Man | Falling Anvil. No, Me. | squash obj=anvil color=#d63a34 say="Heads up!" self | @ Batman: The Brave and the Bold
-dc:Mister Miracle | Great Escape, for Beginners | chained | @ Mister Miracle (1971)
-dc:Big Barda | Mega-Rod | plant color=#ffd23f word="BARDA!" | @ Mister Miracle (1971)
+dc:Mister Miracle | Great Escape, for Beginners | chained say="I can always escape. Can you?" | @ Mister Miracle (1971)
+dc:Big Barda | Mega-Rod | plant color=#ffd23f word=BARDA! say="Nobody hurts my Scott." | @ Mister Miracle (1971)
 dc:Booster Gold | Sponsored Knockout | forcefield color=#ffd23f say="Did somebody film that?" | @ Booster Gold (1986)
-dc:Blue Beetle (Jaime Reyes) | Scarab Blade | greatsword color=#58a8ff | @ Blue Beetle (2023)
-dc:Blue Beetle (Jaime Reyes)|Khaji Da Full-Control Beetle | Full Control | airstrike obj=laser flat color=#58a8ff | @ Blue Beetle (2023)
-dc:Red Tornado | Red Tornado | tempest color=#ff5a4b | @ Justice League Unlimited
-dc:Captain Atom | Quantum Leak | fuse color=#ffb347 | @ Justice League Unlimited
-dc:Vixen | Tantu Totem | menagerie color=#e0a03c dark=#a86a1e word="TANTU!" | @ Justice League Unlimited
-dc:Supergirl (Kara Zor-El)|Red Lantern Supergirl | Rage Plasma | beam from=mouth color=#ff2a3a | @ Red Daughter of Krypton (2014)
-dc:Power Girl | Power Punch | onepunch color=#ff5a4b word="POWER!" | @ Power Girl (2009)
-dc:Raven|White Raven | White Light | bubbles color=#ffffff | @ The New Teen Titans
-dc:Beast Boy | Zoo's Open | menagerie | @ Teen Titans (2003)
-dc:Beast Boy|Starro Beast Boy | Starro's Will | curse color=#c98bff | @ Dark Crisis
-dc:Robin (Damian Wayne) | Grandson of the Demon | iai color=#ff5a4b | @ Batman and Robin (2009)
-dc:Red Robin (Tim Drake) | Bo Staff | whirl color=#ff5a4b word="RED ROBIN!" | @ Red Robin (2009)
-dc:Red Hood | Two Guns | shoot walk color=#ff5a4b | @ Batman: Under the Red Hood (2010)
-dc:Batgirl (Barbara Gordon) | Batarang Storm | airstrike obj=bat flat color=#8a6ad0 | @ Batman: The Animated Series
-dc:Batwoman | Red Knight | launch color=#ff3b2a | @ Batwoman (2011)
-dc:Cassandra Cain | Read Every Move | flurry quiet | @ Batgirl (2000)
-dc:Huntress | Crossbow | shoot one color=#a65cff | @ Birds of Prey (2020)
+dc:Blue Beetle (Jaime Reyes) | Scarab Blade | greatsword color=#58a8ff say="Khaji, no killing! Okay, good sword." | @ Blue Beetle (2023)
+dc:Blue Beetle (Jaime Reyes)|Khaji Da Full-Control Beetle | Full Control | airstrike obj=laser flat color=#58a8ff say="Host objection noted. Ignored." | @ Blue Beetle (2023)
+dc:Red Tornado | Red Tornado | tempest color=#ff5a4b say="I am not human. I have simply won." | @ Justice League Unlimited
+dc:Captain Atom | Quantum Leak | fuse color=#ffb347 drift=atoms aura=#c9d2dc say="Everybody stand back. I'm leaking." | @ Justice League Unlimited
+dc:Vixen | Tantu Totem | menagerie color=#e0a03c dark=#a86a1e word=TANTU! say="The whole kingdom answers." | @ Justice League Unlimited
+dc:Supergirl (Kara Zor-El)|Red Lantern Supergirl | Rage Plasma | beam from=mouth color=#ff2a3a drift=drops sky=#2a0408 say="RAAAGE! Oh, that felt good." | @ Red Daughter of Krypton (2014)
+dc:Power Girl | Power Punch | onepunch color=#ff5a4b word=POWER! drift=stars say="My face is up here. So's my fist." | @ Power Girl (2009)
+dc:Raven|White Raven | White Light | bubbles color=#ffffff say="For once, I feel... light." | @ The New Teen Titans
+dc:Beast Boy | Zoo's Open | menagerie say="Dude! Did you SEE that?" | @ Teen Titans (2003)
+dc:Beast Boy|Starro Beast Boy | Starro's Will | engulf color=#c98bff drift=stars sky=#1e0a34 say="I am we. We are one. Dude." | @ Dark Crisis
+dc:Robin (Damian Wayne) | Grandson of the Demon | iai color=#ff5a4b say="-Tt-. Pathetic." | @ Batman and Robin (2009)
+dc:Red Robin (Tim Drake) | Bo Staff | whirl color=#ff5a4b word="RED ROBIN!" say="I worked you out before you got here." | @ Red Robin (2009)
+dc:Red Hood | Two Guns | shoot walk color=#ff5a4b say="Batman would let you walk. I'm not him." | @ Batman: Under the Red Hood (2010)
+dc:Batgirl (Barbara Gordon) | Batarang Storm | airstrike obj=bat flat color=#8a6ad0 say="Library's closed." | @ Batman: The Animated Series
+dc:Batwoman | Red Knight | launch color=#ff3b2a say="I served. I'm still serving." | @ Batwoman (2011)
+dc:Cassandra Cain | Read Every Move | flurry quiet say="(nods)" | @ Batgirl (2000)
+dc:Huntress | Crossbow | shoot one color=#a65cff say="I don't have rage issues!" | @ Birds of Prey (2020)
 dc:Alfred Pennyworth | Will There Be Anything Else? | clonk kind=pan say="Will that be all?" | @ Batman
-dc:Alfred Pennyworth|The Outsider | The Outsider | choke color=#d8d0e8 | @ Detective Comics (1937) #334
+dc:Alfred Pennyworth|The Outsider | The Outsider | choke color=#d8d0e8 drift=bats say="Will that be all, sir? It will." | @ Detective Comics (1937) #334
 dc:Lucius Fox | It Comes in Black | rampage ride=truck color=#2a2a34 say="Oh, the Tumbler?" word="VROOM!" | @ Batman Begins (2005)
-dc:Commissioner James Gordon | Gotham P.D. | arrest | @ Batman: The Animated Series
-dc:Commissioner James Gordon|Batman (Superheavy) | Rookie Rockets | airstrike obj=missile flat | @ Batman: Superheavy (2015)
+dc:Commissioner James Gordon | Gotham P.D. | arrest say="By the book!" | @ Batman: The Animated Series
+dc:Commissioner James Gordon|Batman (Superheavy) | Rookie Rockets | airstrike obj=missile flat say="I'm too old for this robot." | @ Batman: Superheavy (2015)
 dc:Lex Luthor | Coordinates Received | zap sky color=#5dff7a | @ https://www.gamerfuzion.com/injustice-gods-among-us-character-super-moves-guide/
-dc:Lex Luthor|Apex Lex | Apex Predator | claws color=#5dff7a glow=#5dff7a word="APEX!" | @ Justice League (2018)
-dc:Lex Luthor|Superman-Lex in Apokolips Armor | Apokolips Fire | toasty hands color=#ff5a2a word="APOKOLIPS!" | @ Action Comics (2016)
-dc:Darkseid|Infinite Frontier Darkseid | Omega Sanction | blackhole color=#ff3b2a | @ Infinite Frontier (2021)
-dc:Brainiac | Bottled City | snowglobe color=#8dff6a | @ Superman
-dc:Bizarro | Me Am Helping | flail say="Me am not hurting you!" | @ Superman
-dc:Deathstroke|Godkiller Deathstroke | Godkiller | greatsword color=#8fd0ff | @ Deathstroke (2014)
-dc:Zoom (Hunter Zolomon) | Sonic Snap | onepunch color=#58a8ff word="SNAP!" | @ The Flash: Blitz (2003)
-dc:Sinestro | Meteors of Fear | squash obj=meteor color=#ffd23f size=1.4 | @ https://www.gamerfuzion.com/injustice-gods-among-us-character-super-moves-guide/
-dc:Sinestro|White Lantern Sinestro | White Light | beam pose=palm color=#ffffff | @ Brightest Day (2010)
-dc:Sinestro|Parallax Sinestro | Fear Itself | drag color=#d8b81e eyes=#ff5a2a | @ Sinestro (2014)
-dc:Atrocitus | Rage Plasma | beam from=mouth color=#ff2a3a size=1.2 | @ Green Lantern (2005)
+dc:Lex Luthor|Apex Lex | Apex Predator | claws color=#5dff7a glow=#5dff7a word=APEX! drift=crystals say="Be your worst self. I am." | @ Justice League (2018)
+dc:Lex Luthor|Superman-Lex in Apokolips Armor | Apokolips Fire | toasty hands color=#ff5a2a word=APOKOLIPS! say="Metropolis has its Superman. Me." | @ Action Comics (2016)
+dc:Darkseid|Infinite Frontier Darkseid | Omega Sanction | blackhole color=#ff3b2a drift=planets say="Every Earth already kneels." | @ Infinite Frontier (2021)
+dc:Brainiac | Bottled City | snowglobe color=#8dff6a drift=code say="I have all of your knowledge. I no longer need you." | @ Superman
+dc:Bizarro | Me Am Helping | flail say="Me am not hurting you!" drift=crystals pace=.85 | @ Superman
+dc:Deathstroke|Godkiller Deathstroke | Godkiller | greatsword color=#8fd0ff drift=runes say="Name says it all." | @ Deathstroke (2014)
+dc:Zoom (Hunter Zolomon) | Sonic Snap | onepunch color=#58a8ff word=SNAP! drift=sparks sky=#06142e pace=.8 say="I will make you a better hero." | @ The Flash: Blitz (2003)
+dc:Sinestro | Meteors of Fear | squash obj=meteor color=#ffd23f size=1.4 drift=rings say="In blackest day, in brightest night: fear." | @ https://www.gamerfuzion.com/injustice-gods-among-us-character-super-moves-guide/
+dc:Sinestro|White Lantern Sinestro | Life Itself | bomb fly color=#ffffff size=1.4 drift=rings aura=#ffffff say="I AM the greatest Lantern." | @ Brightest Day (2010)
+dc:Sinestro|Parallax Sinestro | Fear Itself | drag color=#d8b81e eyes=#ff5a2a drift=eyes sky=#2a2406 say="I keep fear on a leash." | @ Sinestro (2014)
+dc:Atrocitus | Rage Plasma | beam from=mouth color=#ff2a3a size=1.2 drift=drops say="With blood and rage of crimson red!" | @ Green Lantern (2005)
 dc:Larfleeze | Mine! All Mine! | swarm kind=ghost color=#ff9a2a word="MINE!" say="Mine!" | @ Green Lantern (2005)
 dc:Saint Walker | All Will Be Well | lullaby color=#58a8ff say="All will be well." | @ Green Lantern (2005)
-dc:Black Manta | Helmet Lasers | beam from=eyes color=#ff3b2a size=1.4 | @ Aquaman (2018)
-dc:Ocean Master | King of the Seas | tempest color=#58c8ff | @ Aquaman (2018)
-dc:Cheetah | Feral | claws color=#ffb347 word="REOWR!" | @ Wonder Woman
-dc:Ares (DC) | God of War | squash obj=boot self color=#4a3a3a size=1.8 | @ https://www.gamerfuzion.com/injustice-gods-among-us-character-super-moves-guide/
-dc:Giganta | Attack of the Fifty-Foot Woman | squash obj=fist self color=#ffcfa0 size=1.5 | @ Justice League (2001)
+dc:Black Manta | Helmet Lasers | beam from=eyes color=#ff3b2a size=1.4 say="I'll never stop hunting. You, I caught." | @ Aquaman (2018)
+dc:Ocean Master | King of the Seas | tempest color=#58c8ff say="Call me... Ocean Master!" | @ Aquaman (2018)
+dc:Cheetah | Feral | claws color=#ffb347 word=REOWR! drift=leaves pace=1.2 say="I've never lost a hunt." | @ Wonder Woman
+dc:Ares (DC) | God of War | squash obj=boot self color=#4a3a3a size=1.8 drift=embers sky=#1e0a0a say="Mankind stole this world from us." | @ https://www.gamerfuzion.com/injustice-gods-among-us-character-super-moves-guide/
+dc:Giganta | Attack of the Fifty-Foot Woman | squash obj=fist self color=#ffcfa0 size=1.5 drift=stones say="Down here, tiny." | @ Justice League (2001)
 dc:Solomon Grundy | Grave Digger | squash obj=tomb size=1.6 say="Born on a Monday..." | @ https://www.gamerfuzion.com/injustice-gods-among-us-character-super-moves-guide/
-dc:Riddler | Riddle Me This | quiz | @ Batman: The Animated Series
+dc:Riddler | Riddle Me This | quiz say="Too easy! Was the answer 'gravity'?" | @ Batman: The Animated Series
 dc:Penguin | Umbrella | clonk kind=umbrella color=#2a2a34 say="Waugh, waugh!" | @ Batman (1966)
-dc:Ra's al Ghul | The Demon's Head | iai color=#5dff7a | @ Batman: The Animated Series
-dc:Talia al Ghul | League of Assassins | blackout color=#5dff7a | @ Batman: The Animated Series
-dc:Clayface | Feat of Clay | engulf color=#8a6a4a | @ Batman: The Animated Series
-dc:Two-Face | Heads or Tails | coinflip | @ The Dark Knight (2008)
-dc:Deadshot | Never Misses | shoot one color=#ff5a4b | @ Suicide Squad (2016)
-dc:Amanda Waller | Task Force X | arrest word="BELLE REVE!" | @ Suicide Squad (2016)
-dc:Superboy (Conner Kent) | Tactile Telekinesis | quake glow=#ff5a4b word="T.T.K.!" | @ Superboy (1994)
-dc:Jon Kent | Solar Flare | bomb color=#ffe98a | @ Super Sons (2017)
-dc:Krypto | Fetch! | fetch color=#ff5a4b | @ DC League of Super-Pets (2022)
-dc:Etrigan | Gone, Gone, O Form of Man | toasty color=#ff8a2a word="BURN!" | @ The Demon (1972)
-dc:Trigon | Demon's Glare | beam from=eyes color=#ff3b2a size=1.7 | @ https://www.gamerfuzion.com/injustice-gods-among-us-character-super-moves-guide/
-dc:The Spectre | Wrath of God | flick color=#d8e8d8 trim=#3f7a4a | @ The Spectre (1992)
-dc:Static | Put a Shock to the System | zap color=#c98bff | @ Static Shock (2000)
-dc:Black Lightning | Black Lightning | tempest color=#58b8ff | @ Black Lightning (2018)
-dc:Gorilla Grodd | Grodd Commands It | puppet color=#8d6a4a | @ The Flash (2014)
+dc:Ra's al Ghul | The Demon's Head | iai color=#5dff7a say="The Lazarus Pit is not for you." | @ Batman: The Animated Series
+dc:Talia al Ghul | League of Assassins | blackout color=#5dff7a say="My father would have been slower." | @ Batman: The Animated Series
+dc:Clayface | Feat of Clay | engulf color=#8a6a4a say="I could be anyone. I'm you, covered in me." | @ Batman: The Animated Series
+dc:Two-Face | Heads or Tails | coinflip say="The coin decides. I just throw it." | @ The Dark Knight (2008)
+dc:Deadshot | Never Misses | shoot one color=#ff5a4b say="I never miss. Ask around." | @ Suicide Squad (2016)
+dc:Amanda Waller | Task Force X | arrest word="BELLE REVE!" say="You work for me now." | @ Suicide Squad (2016)
+dc:Superboy (Conner Kent) | Tactile Telekinesis | quake glow=#ff5a4b word=T.T.K.! say="Don't ever call me Superboy." | @ Superboy (1994)
+dc:Jon Kent | Solar Flare | bomb color=#ffe98a drift=stars say="Sorry! Dad says to aim up." | @ Super Sons (2017)
+dc:Krypto | Fetch! | fetch color=#ff5a4b drift=bones say="Arf!" | @ DC League of Super-Pets (2022)
+dc:Etrigan | Gone, Gone, O Form of Man | toasty color=#ff8a2a word=BURN! drift=skulls sky=#2a0a06 say="I rhyme, you lose, the flames are hot! Down you go, like it or not!" | @ The Demon (1972)
+dc:Trigon | Demon's Glare | beam from=eyes color=#ff3b2a size=1.7 drift=skulls say="I have conquered worlds. You are lunch." | @ https://www.gamerfuzion.com/injustice-gods-among-us-character-super-moves-guide/
+dc:The Spectre | Wrath of God | flick color=#d8e8d8 trim=#3f7a4a drift=runes say="I am the wrath of God." | @ The Spectre (1992)
+dc:Static | Put a Shock to the System | zap color=#c98bff say="I put a shock to your system!" | @ Static Shock (2000)
+dc:Black Lightning | Black Lightning | tempest color=#58b8ff say="School's out." | @ Black Lightning (2018)
+dc:Gorilla Grodd | Grodd Commands It | puppet color=#8d6a4a drift=bubbles sky=#1a0a24 say="Grodd hates banana jokes." | @ The Flash (2014)
 dc:Kilowog | Poozer! | squash obj=anvil color=#4aff7a say="Poozer!" pose=fist | @ Green Lantern: The Animated Series
-dc:Kilowog|Dark Lantern | Dark Lantern | drag color=#2a3a2a eyes=#4aff7a | @ Green Lantern
+dc:Kilowog|Dark Lantern | Dark Lantern | drag color=#2a3a2a eyes=#4aff7a drift=rings say="Poozer. The dark is stronger." | @ Green Lantern
 
 // Star Wars, second batch
-starwars:Qui-Gon Jinn | Patience | disarm kind=saber color=#5dff7a | @ The Phantom Menace (1999)
-starwars:Plo Koon | Electric Judgment | zap color=#ffb347 | @ Star Wars: Jedi Power Battles and later Legends stories
-starwars:Kit Fisto | That Smile | launch color=#8dffb0 | @ Attack of the Clones (2002)
-starwars:Aayla Secura | Two Sabers | whirl color=#58b8ff word="AAYLA!" | @ Star Wars: The Clone Wars
-starwars:Kanan Jarrus | Seeing Without Eyes | disarm kind=saber color=#58b8ff | @ Star Wars Rebels
-starwars:Ezra Bridger | Friends in the Wild | menagerie color=#8a7ac0 dark=#5a4a8a word="LOTH-CATS!" | @ Star Wars Rebels
-starwars:Cal Kestis | Force Slam | hurl kind=crate color=#ffb347 word="SLAM!" | @ Star Wars Jedi: Survivor (2023)
-starwars:Leia Organa | Thermal Detonator | bomb color=#ff8a4b | @ Return of the Jedi (1983)
-starwars:Padmé Amidala | Aggressive Negotiations | shoot walk color=#c8d2dc | @ Attack of the Clones (2002)
-starwars:Asajj Ventress | Twin Blades | rush color=#ff4b4b through | @ Star Wars: The Clone Wars
-starwars:Savage Opress | Nightbrother | flail | @ Star Wars: The Clone Wars
-starwars:Grand Inquisitor | Spinning Saber | sabermill color=#ff4b4b | @ Star Wars Rebels
-starwars:Reva | Third Sister | iai color=#ff4b4b | @ Obi-Wan Kenobi (2022)
-starwars:Supreme Leader Snoke | On Your Knees | flail | @ The Last Jedi (2017)
+starwars:Qui-Gon Jinn | Patience | disarm kind=saber color=#5dff7a say="There's always a bigger fish." | @ The Phantom Menace (1999)
+starwars:Plo Koon | Electric Judgment | zap color=#ffb347 say="Koh-to-ya, $foe. Little 'Soka says hello." | @ Star Wars: Jedi Power Battles and later Legends stories
+starwars:Kit Fisto | That Smile | launch color=#8dffb0 say="(grins)" | @ Attack of the Clones (2002)
+starwars:Aayla Secura | Two Sabers | whirl color=#58b8ff word=AAYLA! say="Twice the blades, half the time." | @ Star Wars: The Clone Wars
+starwars:Kanan Jarrus | Seeing Without Eyes | disarm kind=saber color=#58b8ff say="I don't need eyes to see you." | @ Star Wars Rebels
+starwars:Ezra Bridger | Friends in the Wild | menagerie color=#8a7ac0 dark=#5a4a8a word=LOTH-CATS! say="My friends have big teeth." | @ Star Wars Rebels
+starwars:Cal Kestis | Force Slam | hurl kind=crate color=#ffb347 word=SLAM! say="BD, did you get that?" | @ Star Wars Jedi: Survivor (2023)
+starwars:Leia Organa | Thermal Detonator | bomb color=#ff8a4b say="Somebody has to save our skins." | @ Return of the Jedi (1983)
+starwars:Padmé Amidala | Aggressive Negotiations | shoot walk color=#c8d2dc say="I call it aggressive negotiations." | @ Attack of the Clones (2002)
+starwars:Asajj Ventress | Twin Blades | rush color=#ff4b4b through say="Master will be so pleased." | @ Star Wars: The Clone Wars
+starwars:Savage Opress | Nightbrother | flail say="RRRAH! Brother!" | @ Star Wars: The Clone Wars
+starwars:Grand Inquisitor | Spinning Saber | sabermill color=#ff4b4b say="There are some things far more frightening than death." | @ Star Wars Rebels
+starwars:Reva | Third Sister | iai color=#ff4b4b say="I did what had to be done." | @ Obi-Wan Kenobi (2022)
+starwars:Supreme Leader Snoke | On Your Knees | flail drift=gems sky=#2a0606 pace=.85 say="Foolish child." | @ The Last Jedi (2017)
 starwars:Lando Calrissian | You'll Look Good on My Wall | carbonite say="Hello, what have we here?" | @ The Empire Strikes Back (1980)
-starwars:Wedge Antilles | Red Two, Standing By | airstrike obj=laser ships color=#ff5a4b | @ Star Wars (1977)
-starwars:Nien Nunb | Lightspeed | rampage ride=spark color=#8fd0ff word="ZOOM!" | @ Return of the Jedi (1983)
+starwars:Wedge Antilles | Red Two, Standing By | airstrike obj=laser ships color=#ff5a4b say="Good shot, Red Two. Thanks, me." | @ Star Wars (1977)
+starwars:Nien Nunb | Lightspeed | rampage ride=spark color=#8fd0ff word=ZOOM! say="Heh heh heh!" | @ Return of the Jedi (1983)
 starwars:Admiral Ackbar | It's a Trap! | pit say="It's a trap!" | @ Return of the Jedi (1983)
-starwars:Mon Mothma | The Whole Fleet | airstrike obj=laser ships color=#ffb347 | @ Return of the Jedi (1983)
-starwars:Bail Organa | A Matter for the Senate | arrest word="ORDER!" | @ Revenge of the Sith (2005)
-starwars:Jyn Erso | Truncheons | flurry color=#c8d2dc | @ Rogue One (2016)
-starwars:Cassian Andor | No Loose Ends | shoot one color=#ff5a4b | @ Rogue One (2016)
-starwars:K-2SO | Quiet, You | onepunch color=#8d95a3 word="SLAP!" | @ Rogue One (2016)
+starwars:Mon Mothma | The Whole Fleet | airstrike obj=laser ships color=#ffb347 say="Many died to bring us this. Worth it." | @ Return of the Jedi (1983)
+starwars:Bail Organa | A Matter for the Senate | arrest word=ORDER! say="The Senate finds against you." | @ Revenge of the Sith (2005)
+starwars:Jyn Erso | Truncheons | flurry color=#c8d2dc say="Rebellions are built on hope. And a good stick." | @ Rogue One (2016)
+starwars:Cassian Andor | No Loose Ends | shoot one color=#ff5a4b say="I'd rather win than be right." | @ Rogue One (2016)
+starwars:K-2SO | Quiet, You | onepunch color=#8d95a3 word=SLAP! say="Congratulations. You are being knocked out. Do not resist." | @ Rogue One (2016)
 starwars:Chirrut Îmwe | One with the Force | whirl color=#8fd0ff say="I am one with the Force." | @ Rogue One (2016)
-starwars:Baze Malbus | Repeating Cannon | airstrike obj=laser flat color=#ff5a4b | @ Rogue One (2016)
-starwars:Saw Gerrera | Bor Gullet | drag color=#7a5a6a eyes=#ffe45c | @ Rogue One (2016)
-starwars:Hera Syndulla | The Ghost | airstrike obj=laser ships color=#5dff7a | @ Star Wars Rebels
-starwars:Sabine Wren | Work of Art | fireworks card="SABINE" word="COLORFUL!" | @ Star Wars Rebels
-starwars:Zeb Orrelios | Lasat Honor Guard | piledriver word="KARABAST!" | @ Star Wars Rebels
+starwars:Baze Malbus | Repeating Cannon | airstrike obj=laser flat color=#ff5a4b say="Little sister, get behind me." | @ Rogue One (2016)
+starwars:Saw Gerrera | Bor Gullet | drag color=#7a5a6a eyes=#ffe45c say="Lies! Deception!" | @ Rogue One (2016)
+starwars:Hera Syndulla | The Ghost | airstrike obj=laser ships color=#5dff7a say="Spectres, good work." | @ Star Wars Rebels
+starwars:Sabine Wren | Work of Art | fireworks card=SABINE word=COLORFUL! say="Needs more purple." | @ Star Wars Rebels
+starwars:Zeb Orrelios | Lasat Honor Guard | piledriver word=KARABAST! say="Karabast, that felt good." | @ Star Wars Rebels
 starwars:Chopper | Chopper's Mood | zap color=#ffb347 say="Wah wah wah!" | @ Star Wars Rebels
-starwars:Poe Dameron | Best Pilot in the Resistance | airstrike obj=missile ships | @ The Force Awakens (2015)
+starwars:Poe Dameron | Best Pilot in the Resistance | airstrike obj=missile ships say="One heck of a pilot, right here!" | @ The Force Awakens (2015)
 starwars:Finn | Big Deal | iai color=#58b8ff say="Big deal!" | @ https://segmentnext.com/star-wars-battlefront-2-heroes-guide
-starwars:Rose Tico | Stun Prod | zap color=#8fd0ff | @ The Last Jedi (2017)
-starwars:Admiral Holdo | The Holdo Maneuver | rampage ride=spark self color=#ffffff word="..." | @ The Last Jedi (2017)
-starwars:Maz Kanata | A Good Question | clonk kind=book color=#c9a05a | @ The Force Awakens (2015)
-starwars:BB-8 | Cable Spin | whirl color=#ffb347 word="BEEP BEEP!" | @ https://segmentnext.com/star-wars-battlefront-2-heroes-guide
+starwars:Rose Tico | Stun Prod | zap color=#8fd0ff say="That's how we win." | @ The Last Jedi (2017)
+starwars:Admiral Holdo | The Holdo Maneuver | rampage ride=spark self color=#ffffff word=... say="Godspeed." | @ The Last Jedi (2017)
+starwars:Maz Kanata | A Good Question | clonk kind=book color=#c9a05a say="I've lived long enough to see those same eyes. Shut." | @ The Force Awakens (2015)
+starwars:BB-8 | Cable Spin | whirl color=#ffb347 word="BEEP BEEP!" say="Bweep-boop!" | @ https://segmentnext.com/star-wars-battlefront-2-heroes-guide
 starwars:IG-11 | Self-Destruct | fuse color=#ff5a4b say="I must self-destruct." | @ The Mandalorian (2019)
 starwars:Gonk Droid | Gonk. | fuse color=#ffb347 say="Gonk." word="GONK!" | @ Star Wars (1977)
 starwars:Battle Droid | Roger, Roger | copycat color=#d8b88a say="Roger, roger." | @ The Phantom Menace (1999)
-starwars:Droideka | Shield and Roll | forcefield color=#58b8ff | @ The Phantom Menace (1999)
-starwars:Grand Admiral Thrawn | Eleven Moves Ahead | chess color=#58b8ff | @ Star Wars Rebels
-starwars:Director Krennic | Single Reactor Ignition | beam pose=point color=#5dff7a size=1.8 | @ Rogue One (2016)
-starwars:Death Trooper | Black Ops | blackout color=#5dff7a word=TSEW,TSEW,THUD,TSEW,THUD | @ Rogue One (2016)
-starwars:Captain Phasma | Staff Strike | plant color=#d8dee8 | @ https://segmentnext.com/star-wars-battlefront-2-heroes-guide
-starwars:General Hux | Starkiller Base | bomb color=#ff3b2a size=1.6 | @ The Force Awakens (2015)
+starwars:Droideka | Shield and Roll | forcefield color=#58b8ff say="Roger. Rolling." | @ The Phantom Menace (1999)
+starwars:Grand Admiral Thrawn | Eleven Moves Ahead | chess color=#58b8ff say="So artistically done." | @ Star Wars Rebels
+starwars:Director Krennic | Single Reactor Ignition | beam pose=point color=#5dff7a size=1.8 say="Oh, it's beautiful." | @ Rogue One (2016)
+starwars:Death Trooper | Black Ops | blackout color=#5dff7a word=TSEW,TSEW,THUD,TSEW,THUD say="Kzzt-krrk. Clear." | @ Rogue One (2016)
+starwars:Captain Phasma | Staff Strike | plant color=#d8dee8 say="You were always scum." | @ https://segmentnext.com/star-wars-battlefront-2-heroes-guide
+starwars:General Hux | Starkiller Base | bomb color=#ff3b2a size=1.6 say="The last day of the Republic! And of you!" | @ The Force Awakens (2015)
 starwars:Bo-Katan Kryze | For Mandalore | airstrike obj=missile fly say="For Mandalore!" | @ Star Wars: The Clone Wars
-starwars:Cad Bane | Bounty Collected | carbonite color=#8d95a3 | @ Star Wars: The Clone Wars
-starwars:Fennec Shand | From Two Ridges Away | shoot one color=#ffb347 | @ The Mandalorian (2020)
+starwars:Cad Bane | Bounty Collected | carbonite color=#8d95a3 say="I'd say you're worth more alive. Slightly." | @ Star Wars: The Clone Wars
+starwars:Fennec Shand | From Two Ridges Away | shoot one color=#ffb347 say="I don't miss twice. Or once." | @ The Mandalorian (2020)
 starwars:Aurra Sing | Long Rifle | shoot one color=#ff5a4b say="Got you." | @ Star Wars: The Clone Wars
-starwars:Bossk | Sticky Bombs | house kind=tnt | @ https://segmentnext.com/star-wars-battlefront-2-heroes-guide
-starwars:IG-88 | Target Terminated | shoot walk color=#ff5a4b | @ The Empire Strikes Back (1980)
+starwars:Bossk | Sticky Bombs | house kind=tnt say="Hssss. No disintegrations, he said." | @ https://segmentnext.com/star-wars-battlefront-2-heroes-guide
+starwars:IG-88 | Target Terminated | shoot walk color=#ff5a4b say="Mission parameters fulfilled." | @ The Empire Strikes Back (1980)
 starwars:Greedo | Shot Second | bangflag say="Oota goota?" | @ Star Wars (1977)
-starwars:Cara Dune | Drop Trooper | piledriver word="DROPPED!" | @ The Mandalorian (2019)
-starwars:Cobb Vanth | Marshal of Mos Pelgo | airstrike obj=missile pose=duck | @ The Mandalorian (2020)
-starwars:Greef Karga | Guild Business | arrest word="BUSTED!" | @ The Mandalorian (2019)
+starwars:Cara Dune | Drop Trooper | piledriver word=DROPPED! say="Drop like a shock trooper." | @ The Mandalorian (2019)
+starwars:Cobb Vanth | Marshal of Mos Pelgo | airstrike obj=missile pose=duck say="Might wanna take this outside. Oh. Done." | @ The Mandalorian (2020)
+starwars:Greef Karga | Guild Business | arrest word=BUSTED! say="The Guild code is clear." | @ The Mandalorian (2019)
 starwars:Kuiil | I Have Spoken | onepunch color=#c9a05a say="I have spoken." word="SPOKEN!" | @ The Mandalorian (2019)
-starwars:Migs Mayfeld | Third Arm | shoot walk color=#ffb347 | @ The Mandalorian (2019)
+starwars:Migs Mayfeld | Third Arm | shoot walk color=#ffb347 say="We all sleep better not knowing who I am." | @ The Mandalorian (2019)
 starwars:Captain Rex | Twin Pistols | shoot walk color=#58b8ff say="For the Republic!" | @ Star Wars: The Clone Wars
 starwars:Commander Cody | Blast Him! | airstrike obj=laser pose=point color=#58b8ff say="Blast him!" | @ Revenge of the Sith (2005)
-starwars:Hunter | Vibroknife | iai color=#ff8a4b | @ Star Wars: The Bad Batch
+starwars:Hunter | Vibroknife | iai color=#ff8a4b say="I could track you blindfolded." | @ Star Wars: The Bad Batch
 starwars:Wrecker | Boom! | bomb color=#ff8a2a say="Boom!" | @ Star Wars: The Bad Batch
-starwars:Tech | A Simple Calculation | quiz color=#ffb347 ask="TECHNICALLY..." sub="What are your odds of standing up?" | @ Star Wars: The Bad Batch
-starwars:Crosshair | Ricochet | shoot one color=#5dff7a | @ Star Wars: The Bad Batch
-starwars:Omega | Energy Bow | shoot one color=#ff8fc8 | @ Star Wars: The Bad Batch
-starwars:Qi'ra | Teräs Käsi | flurry color=#ff5a4b | @ Solo (2018)
+starwars:Tech | A Simple Calculation | quiz color=#ffb347 ask=TECHNICALLY... sub="What are your odds of standing up?" say="Statistically, this was inevitable." | @ Star Wars: The Bad Batch
+starwars:Crosshair | Ricochet | shoot one color=#5dff7a say="Good soldiers follow orders." | @ Star Wars: The Bad Batch
+starwars:Omega | Energy Bow | shoot one color=#ff8fc8 say="Hunter! I got one!" | @ Star Wars: The Bad Batch
+starwars:Qi'ra | Teräs Käsi | flurry color=#ff5a4b say="I know who you really are. Beaten." | @ Solo (2018)
 starwars:Tobias Beckett | Trust No One | bangflag say="Trust no one." | @ Solo (2018)
-starwars:Dryden Vos | Twin Petars | claws color=#ff5a4b glow=#ffb347 word="VWOOSH!" | @ Solo (2018)
-starwars:Enfys Nest | Electroripper | whirl color=#58c8ff word="ENFYS!" | @ Solo (2018)
-starwars:Wampa | Leftovers | flail | @ The Empire Strikes Back (1980)
+starwars:Dryden Vos | Twin Petars | claws color=#ff5a4b glow=#ffb347 word=VWOOSH! say="I do hate disappointing guests." | @ Solo (2018)
+starwars:Enfys Nest | Electroripper | whirl color=#58c8ff word=ENFYS! say="We're not marauders. We're allies. Not yours." | @ Solo (2018)
+starwars:Wampa | Leftovers | flail say="RAAAWGH!" | @ The Empire Strikes Back (1980)
 starwars:Jar Jar Binks | Exsqueeze Me | curse color=#58c8ff say="Mesa sorry!" | @ The Phantom Menace (1999)
 starwars:Watto | Only Money | clonk kind=wrench say="Mind tricks don't work on me!" | @ The Phantom Menace (1999)
-starwars:Abeloth | Beloved Queen of the Stars | drag color=#5a3a6a eyes=#ffffff | @ Star Wars: Fate of the Jedi
-starwars:The Father | Balance | chess color=#ffffff | @ Star Wars: The Clone Wars, the Mortis episodes
-starwars:The Son | Dark Side of Mortis | souls color=#ff3b2a | @ Star Wars: The Clone Wars, the Mortis episodes
-starwars:The Daughter | Light Side of Mortis | wings | @ Star Wars: The Clone Wars, the Mortis episodes
-starwars:Darth Revan | Force Storm | tempest color=#c98bff | @ Star Wars: Knights of the Old Republic
-starwars:Darth Bane | The Rule of Two | rush color=#ff4b4b black | @ Darth Bane: Path of Destruction (2006)
+starwars:Abeloth | Beloved Queen of the Stars | drag color=#5a3a6a eyes=#ffffff drift=eyes sky=#1a0a24 say="Come to me, and be loved." | @ Star Wars: Fate of the Jedi
+starwars:The Father | Balance | chess color=#ffffff drift=moons say="There must be balance." | @ Star Wars: The Clone Wars, the Mortis episodes
+starwars:The Son | Dark Side of Mortis | souls color=#ff3b2a drift=bats say="I will show you the future. It's short." | @ Star Wars: The Clone Wars, the Mortis episodes
+starwars:The Daughter | Light Side of Mortis | wings drift=petals aura=#ffffff pace=.9 say="I cannot be harmed by your hate." | @ Star Wars: The Clone Wars, the Mortis episodes
+starwars:Darth Revan | Force Storm | tempest color=#c98bff drift=embers say="I have been Jedi and Sith. You are neither." | @ Star Wars: Knights of the Old Republic
+starwars:Darth Bane | The Rule of Two | rush color=#ff4b4b black drift=crystals say="Two there should be. You make three." | @ Darth Bane: Path of Destruction (2006)
 starwars:Darth Plagueis | The Tragedy of Darth Plagueis | lullaby color=#ff5a4b say="Did you ever hear the tragedy...?" | @ Revenge of the Sith (2005)
-starwars:Exar Kun | The Spirits of Yavin | swarm kind=ghost color=#ff5a4b word="YAVIN!" | @ Tales of the Jedi (1993)
+starwars:Exar Kun | The Spirits of Yavin | swarm kind=ghost color=#ff5a4b word=YAVIN! drift=runes say="The temple is full. Join them." | @ Tales of the Jedi (1993)
 
 // Video games, second batch
 games:Toad | Turnip Toss | squash obj=turnip say="Wahoo!" word="PLOP!" | @ Super Mario Bros. 2
 games:Ash Ketchum | Pikachu, I Choose You | zap sky color=#ffe45c say="Pikachu, Thunderbolt!" | @ Pokémon
-games:Professor Oak | Not the Time to Use That | quiz color=#ff5a4b ask="PROFESSOR OAK" sub="Are you a boy, or a girl?" | @ Pokémon Red and Blue
-games:Cortana | Down She Goes | switchoff | @ Halo
+games:Professor Oak | Not the Time to Use That | quiz color=#ff5a4b ask="PROFESSOR OAK" sub="Are you a boy, or a girl?" say="There's a time and place for everything!" | @ Pokémon Red and Blue
+games:Cortana | Down She Goes | switchoff say="Don't make a girl a promise you can't keep." | @ Halo
 games:Arbiter | Were It So Easy | plant color=#58b8ff say="Were it so easy." | @ Halo 3
-games:Atreus | Light Arrows | airstrike obj=arrow flat color=#58c8ff | @ God of War (2018)
+games:Atreus | Light Arrows | airstrike obj=arrow flat color=#58c8ff say="Father, did you see?" | @ God of War (2018)
 games:Nathan Drake | Grenade! | bomb color=#ff9a3c say="Oh, crap." | @ Uncharted
 games:Sully | Parting Shot | shoot one color=#ffb347 say="Goddamn, kid." | @ Uncharted
-games:Joel Miller | Brick | clonk kind=bag color=#a8583a word="BRICK!" | @ The Last of Us
-games:Ellie | Stealth Takedown | blackout color=#8dffb0 word=TWIG,SHUFFLE,GASP,THUD,SHH | @ The Last of Us
-games:Aloy | Critical Hit | launch color=#ff8a4b | @ Horizon Zero Dawn
+games:Joel Miller | Brick | clonk kind=bag color=#a8583a word=BRICK! say="You keep finding something to fight for." | @ The Last of Us
+games:Ellie | Stealth Takedown | blackout color=#8dffb0 word=TWIG,SHUFFLE,GASP,THUD,SHH say="Endure and survive." | @ The Last of Us
+games:Aloy | Critical Hit | launch color=#ff8a4b say="Weak spot. Right where it glows." | @ Horizon Zero Dawn
 games:Ratchet | Groovitron | lullaby color=#ff8fc8 say="Dance!" word="BOOGIE!" | @ Ratchet & Clank Future
-games:Clank | Mr. Time Fixer | ages color=#8dffb0 | @ Ratchet & Clank Future: A Crack in Time
+games:Clank | Mr. Time Fixer | ages color=#8dffb0 say="Heh heh heh. A timely intervention." | @ Ratchet & Clank Future: A Crack in Time
 games:Sly Cooper | Gone With the Wallet | vanish color=#58b8ff say="Calling card." | @ Sly Cooper
 games:Dr. Neo Cortex | Cortex Vortex | critter kind=toad color=#c98bff say="Into the Vortex!" | @ Crash Bandicoot
-games:Lara Croft | Twin Pistols | shoot walk color=#8dffb0 | @ Tomb Raider
-games:Big Boss | CQC | piledriver word="CQC!" | @ Metal Gear Solid 3
-games:Sam Fisher | Lights Out | blackout color=#5dff7a | @ Splinter Cell
-games:Geralt of Rivia | Igni, Then Silver | rush color=#ff9a3c through | @ The Witcher 3
-games:Yennefer | Lilac and Gooseberries | portal color=#c98bff | @ The Witcher 3
-games:Ciri | Blink | rush color=#8dffb0 air | @ The Witcher 3
+games:Lara Croft | Twin Pistols | shoot walk color=#8dffb0 say="I make my own luck." | @ Tomb Raider
+games:Big Boss | CQC | piledriver word=CQC! say="This is the boss. You're good." | @ Metal Gear Solid 3
+games:Sam Fisher | Lights Out | blackout color=#5dff7a say="You never heard me. Nobody does." | @ Splinter Cell
+games:Geralt of Rivia | Igni, Then Silver | rush color=#ff9a3c through say="Hm. Wind's howling." | @ The Witcher 3
+games:Yennefer | Lilac and Gooseberries | portal color=#c98bff drift=petals sky=#1e0a2e say="You smell dreadful. Off you go." | @ The Witcher 3
+games:Ciri | Blink | rush color=#8dffb0 air drift=runes pace=1.25 say="I do what I want." | @ The Witcher 3
 games:Garrus Vakarian | Scoped and Dropped | shoot one color=#58b8ff say="Scoped and dropped." | @ Mass Effect 2
 games:Mordin Solus | Had to Be Me | toasty hands color=#ffb347 say="Had to be me." word="INCINERATE!" | @ Mass Effect 3
-games:Alyx Vance | Gravity Gloves | hurl kind=barrel color=#ffb347 | @ Half-Life: Alyx (2020)
-games:Blinky | Game Over | chomp kind=ghost color=#ff3b2a self word="WAKA?" | @ Pac-Man
-games:Ms. Pac-Man | Power Pellet | chomp kind=pac size=1.3 self word="WAKA WAKA!" | @ Ms. Pac-Man
-games:Q*bert | Off the Pyramid | squash obj=ball color=#c98bff say="@!#?@!" word="@!#?@!" | @ Q*bert
-games:Dr. Wily | Robot Masters | swarm kind=drone color=#ff5a4b word="ROBOTS!" | @ Mega Man
-games:Dr. Light | Off Switch | arrest word="RECALLED!" | @ Mega Man
-games:Chrono | Luminaire | bomb color=#8fd0ff size=1.5 | @ Chrono Trigger
-games:Leon S. Kennedy | Suplex | piledriver word="SUPLEX!" | @ Resident Evil 4
-games:Jill Valentine | Master of Unlocking | house | @ Resident Evil: "You were almost a Jill sandwich"
-games:Albert Wesker | Phantom Dance | rush fists black color=#ff5a4b | @ Marvel vs. Capcom 3
-games:Calamity Ganon | The Calamity | drag color=#7a1f4a eyes=#ff8a2a | @ Breath of the Wild
-games:Rayman | Telescopic Fist | onepunch color=#ffb347 size=1.4 word="RAYMAN!" | @ Rayman
-games:Jim Raynor | Hyperion Strike | airstrike obj=laser ships color=#58c8ff | @ Heroes of the Storm
+games:Alyx Vance | Gravity Gloves | hurl kind=barrel color=#ffb347 say="Nice catch, me." | @ Half-Life: Alyx (2020)
+games:Blinky | Game Over | chomp kind=ghost color=#ff3b2a self word=WAKA? say="Boo! Got you this time." | @ Pac-Man
+games:Ms. Pac-Man | Power Pellet | chomp kind=pac size=1.3 self word="WAKA WAKA!" say="Don't you know? I'm more than Pac-Man with a bow." | @ Ms. Pac-Man
+games:Q*bert | Off the Pyramid | squash obj=ball color=#c98bff say="@!#?@! Grawlix!" word=@!#?@! | @ Q*bert
+games:Dr. Wily | Robot Masters | swarm kind=drone color=#ff5a4b word=ROBOTS! say="And nobody can stop me now! Begging doesn't count!" | @ Mega Man
+games:Dr. Light | Off Switch | arrest word=RECALLED! say="I built you to help people." | @ Mega Man
+games:Chrono | Luminaire | bomb color=#8fd0ff size=1.5 drift=runes say="(hands on sword, nods)" | @ Chrono Trigger
+games:Leon S. Kennedy | Suplex | piledriver word=SUPLEX! say="Where's everyone going? Bingo?" | @ Resident Evil 4
+games:Jill Valentine | Master of Unlocking | house say="And you were almost a Jill sandwich." | @ Resident Evil: "You were almost a Jill sandwich"
+games:Albert Wesker | Phantom Dance | rush fists black color=#ff5a4b say="Seven minutes. That's all I can spare to play with you." | @ Marvel vs. Capcom 3
+games:Calamity Ganon | The Calamity | drag color=#7a1f4a eyes=#ff8a2a drift=eyes sky=#24061a say="HRAAAAGH!" | @ Breath of the Wild
+games:Rayman | Telescopic Fist | onepunch color=#ffb347 size=1.4 word=RAYMAN! drift=notes say="Yeah! Look, no arms!" | @ Rayman
+games:Jim Raynor | Hyperion Strike | airstrike obj=laser ships color=#58c8ff say="Hell, it's about time." | @ Heroes of the Storm
 
 // Middle-earth, second batch
 lotr:Frodo Baggins | Light of Eärendil | stare color=#e8f4ff say="Aiya Eärendil!" | @ The Two Towers, the book: the phial of Galadriel
@@ -1835,6 +1835,51 @@ nba:Rick Carlisle | Flow | playbook card="FLOW" word="FLOW!" color=#58a8ff | @ N
 nba:Mike D'Antoni | Seven Seconds or Less | playbook card="SHOOT IT" word="7 SECONDS!" color=#ff8a2a | @ NBA
 harrypotter:Albus Dumbledore|Dumbledore with Elder Wand | Duel at the Ministry | whirl color=#ffe9a8 word="THE ELDER WAND!" drift=feathers aura=#ffe9a8 end=bow say="It is over, $foe." | @ Order of the Phoenix (2007): the whirling water
 harrypotter:Lord Voldemort|Voldemort with Elder Wand | Master of Death | beam pose=point color=#9dff8a size=1.6 drift=skulls sky=#06230f end=brood say="I am extraordinary. But the wand... resists me." | @ Deathly Hallows - Part 2 (2011)
+games:Bowser|Fury Bowser | Fury Unleashed | quake glow=#ff5a2a word=FURY! drift=embers sky=#1a0a06 say="RRROOOOAAARRR!" | @ Bowser's Fury (2021)
+games:Bowser|Giga Bowser | Giga Chomp | chomp kind=dragon color=#5a7a2a size=1.5 self drift=bones sky=#1a1406 say="Now THAT'S a Koopa King!" | @ Super Smash Bros. Melee
+games:Link|Fierce Deity Link | Fierce Deity's Sword | greatsword color=#8fe0ff whole drift=moons aura=#ffffff end=sword say="Hah! Hyah! HAAAAH!" | @ Majora's Mask (2000)
+games:Link|Ancient Hero's Aspect Link | The Hero of Old | claws flips color=#8dffb0 glow=#ffb347 word=ZONAI! drift=runes aura=#8dffb0 say="Haaaah!" | @ Tears of the Kingdom (2023)
+games:Zelda|Light Dragon Zelda | Ten Thousand Years of Light | beam from=mouth color=#ffe9a8 size=1.4 drift=petals sky=#1a2a3a say="(a far-off, mournful cry)" | @ Tears of the Kingdom (2023)
+games:Ganondorf|Demon King Ganondorf | Demon King's Dance | rush black color=#ff3b5a through drift=eyes sky=#24060e say="Rise, and face your king." | @ Tears of the Kingdom (2023)
+games:Ganondorf|Demon Dragon Ganondorf | Draconification | chomp kind=dragon color=#5a1020 size=1.7 self drift=embers sky=#2a0610 say="GRRROOOAAAR!" | @ Tears of the Kingdom (2023)
+games:Samus Aran|Metroid Suit Samus | The Last Metroid | inhale color=#5dff9a word=SKREEE! drift=flies sky=#06240e say="(drains the lot)" | @ Metroid Dread (2021)
+games:Samus Aran|Phazon Suit Samus | Hypermode | bomb fly color=#3a7aff size=1.5 drift=crystals sky=#06102e say="Phazon levels: off the scale." | @ Metroid Prime
+games:Kirby|Hypernova Kirby | Hypernova | inhale color=#ff8fc8 word=NOM! drift=candy sky=#2a1a3e say="POYOOOO!" | @ Kirby: Triple Deluxe (2014)
+games:Kirby|Ultra Sword Kirby | Ultra Sword | greatsword color=#8fd0ff whole drift=sparks sky=#0a1a3e pace=.85 say="Haii-YAH!" | @ Kirby's Return to Dream Land (2011)
+games:Kirby|Star Rod Kirby | Star Rod | airstrike obj=star color=#ffe45c drift=hearts say="Poyo poyo!" | @ Kirby's Adventure (1993)
+games:Charizard|Mega Charizard X | Blue Flame Claws | toasty color=#58a8ff word="DRAGON CLAW!" drift=embers sky=#06102a say="CHARRRAAA!" | @ Pokémon X
+games:Charizard|Mega Charizard Y | Drought Fire Blast | beam from=mouth color=#ffb347 size=2 drift=sparks sky=#3a2a0a say="ZAAARD!" | @ Pokémon Y
+games:Charizard|Gigantamax Charizard | G-Max Wildfire | chomp kind=dragon color=#ff7a2a size=1.6 drift=embers word=G-MAX! say="CHAAAR-IIII-ZAAARD!" | @ Pokémon Sword and Shield
+games:Mewtwo|Mega Mewtwo X | Body and Mind | onepunch color=#c98bff glow=#8d6bff word="LOW SWEEP!" drift=atoms say="Power of body. Power of mind." | @ Pokémon X
+games:Mewtwo|Mega Mewtwo Y | Mind Without Limit | borrowed color=#ff8fe0 think="This mind is mine." word=PSYSTRIKE! drift=bubbles sky=#2a0a2e say="Smaller. And far stronger." | @ Pokémon Y
+games:Mewtwo|Armored Mewtwo | Armour Off | bomb fly color=#c98bff size=1.3 drift=gears say="This armour does not hold me any more." | @ Pokémon: The First Movie (1998)
+games:Sonic the Hedgehog|Hyper Sonic | Hyper Flash | rush through color=#ffffff drift=gems aura=#ffffff pace=1.4 say="Seven Super Emeralds. Blink and it's over." | @ Sonic 3 & Knuckles (1994)
+games:Sonic the Hedgehog|Darkspine Sonic | Time Break | launch color=#8d6bff drift=pages sky=#140a2e say="This story is mine now." | @ Sonic and the Secret Rings (2007)
+games:Sonic the Hedgehog|Excalibur Sonic | Excalibur | iai color=#ffe45c cuts drift=rings end=sword say="A knight? Me? Well, if you insist." | @ Sonic and the Black Knight (2009)
+games:Sonic the Hedgehog|Sonic the Werehog | Night of the Werehog | claws flips color=#58a8ff glow=#3a5aff word=AWOO! drift=moons sky=#0a0a2a say="Growl! Long arms, big party!" | @ Sonic Unleashed (2008)
+games:Tails|Super Tails | Super Flickies | swarm kind=crow color=#ffe45c word=FLICKIES! drift=gems aura=#ffe45c say="Go get 'em, Flickies!" | @ Sonic 3 & Knuckles (1994)
+games:Knuckles|Hyper Knuckles | Wall Quake | quake glow=#ff8fc8 word="HYPER QUAKE!" drift=gems say="The Master Emerald is safe. You're not." | @ Sonic 3 & Knuckles (1994)
+games:Shadow the Hedgehog|Super Shadow | Chaos Blast | beam pose=palm color=#ffe45c size=1.7 drift=gems aura=#ffe45c say="This is who I am!" | @ Shadow the Hedgehog (2005)
+games:Shadow the Hedgehog|Doom Wings Shadow | Doom Wing | talons self color=#c0282a dark=#5a1020 head=#15151c cry=SHHH! word=DOOM! drift=feathers say="I am the ultimate lifeform." | @ Shadow Generations (2024)
+games:Ryu|Power of Nothingness Ryu | Power of Nothingness | beam pose=palm color=#eaf6ff size=1.9 drift=leaves aura=#ffffff say="Nothing in my hand. Nothing in my way." | @ Street Fighter V
+games:Jin Kazama|Devil Jin | Devil Beam | beam from=eyes color=#c03aff size=1.5 drift=feathers sky=#1a0624 say="I am power itself." | @ Tekken 5
+games:Sephiroth|Safer Sephiroth | Super Nova | squash obj=meteor size=2 color=#ffe08a pose=lift drift=planets sky=#0a0a2e say="Kneel before your god." | @ Final Fantasy VII (1997)
+games:Sephiroth|Bizarro Sephiroth | Shadow Flare | launch color=#a65cff drift=eyes sky=#1e0a2a pace=.85 say="Mother... watch me." | @ Final Fantasy VII (1997)
+games:Dante|Devil Trigger Dante | Devil Trigger | rush color=#ff3b2a air drift=embers aura=#ff3b2a say="This party's getting crazy!" | @ Devil May Cry 3
+games:Dante|Sin Devil Trigger Dante | The Luce | bomb fly color=#ff2a3a size=1.6 drift=feathers sky=#2a0408 say="Let's rock, baby!" | @ Devil May Cry 5 (2019)
+games:Illidan Stormrage|Metamorphosis Illidan | Metamorphosis | claws flips color=#5dff7a glow=#8d6bff word=DEMON! drift=embers sky=#0a240e say="You are not prepared!" | @ World of Warcraft: The Burning Crusade
+games:Arthas Menethil|Death Knight Arthas | Frostmourne | souls color=#8fd0ff drift=snow sky=#06142a say="Frostmourne hungers." | @ Warcraft III
+games:Arthas Menethil|The Lich King | Fury of Frostmourne | icestatue drift=snow sky=#0a1e3a aura=#8fe0ff say="There must always be a Lich King." | @ Wrath of the Lich King
+games:Bayonetta|Demon Masquerade Bayonetta | Demon Masquerade | whirl color=#c98bff word=MADAMA! drift=moons sky=#1e0a2a end=dance say="Shall we dance, $foe?" | @ Bayonetta 3 (2022)
+games:Akuma|Shin Akuma | Tenma Gozanku | airstrike obj=fireball color=#a65cff fly drift=skulls sky=#1e0624 say="Die one thousand deaths!" | @ Street Fighter Alpha
+games:Akuma|Oni Akuma | Misogi | quake glow=#ff5a2a word=ONI! drift=embers sky=#2a0606 say="I have cast off being human." | @ Super Street Fighter IV
+games:Shang Tsung|Crowned Shang Tsung | Your Soul Is Mine | souls close color=#5dff7a drift=skulls sky=#06240e aura=#ffd23f say="Your soul is mine!" | @ Mortal Kombat 11
+games:Spawn|Angel Form (Armageddon) | Armageddon | bomb fly color=#ffffff size=1.6 drift=feathers aura=#ffffff say="Heaven and Hell both lost." | @ Spawn: Armageddon
+starwars:Luke Skywalker|Grand Master Luke Skywalker | See You Around, Kid | otherselves color=#8dffb0 drift=stars aura=#8dffb0 end=stand say="No one's ever really gone. Except you." | @ The Last Jedi (2017): he was never there
+starwars:Luke Skywalker|Dark Empire Luke | Dark Empire | choke color=#5dff7a drift=embers sky=#1a0606 say="I must learn the dark side to defeat it." | @ Dark Empire (1991)
+starwars:Rey|Rey with Dyad Empowerment | Dyad | iai color=#58b8ff cuts drift=crystals aura=#8fd0ff say="We're one in the Force." | @ The Rise of Skywalker (2019)
+starwars:Emperor Palpatine|Sith Eternal Palpatine | All the Sith | tempest color=#8fb8ff drift=skulls sky=#0a0a24 say="I am all the Sith!" | @ The Rise of Skywalker (2019)
+starwars:Emperor Palpatine|Clone Emperor Palpatine | Dark Empire Reborn | souls color=#9fb8ff drift=eyes sky=#140a24 say="Did you think one death would do it?" | @ Dark Empire (1991)
 `;
   // ------------------------------------------------------------ reading the table
   const CELESTIALS = ['Arishem the Judge', 'Tiamut the Dreaming Celestial', 'Eson the Searcher', 'Exitar the Exterminator', 'Nezarr the Calculator', 'Ziran the Tester', 'Jemiah the Analyzer', 'Gammenon the Gatherer', 'Hargen the Measurer', 'Oneg the Prober', 'Tefral the Surveyor'];
