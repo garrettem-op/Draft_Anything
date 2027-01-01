@@ -34,7 +34,8 @@ test('every finisher belongs to a real character, and uses an animation, options
     assert.ok(!seen.has(key), key + ' is there twice'); seen.add(key);
     for (const foe of r.foes || []) assert.ok(foe === 'god' || names.has(foe), r.who + ': nobody is called ' + foe);
     const text = [act.draw, act.dur, act.ko, act.hits].map(String).join();
-    for (const o of Object.keys(r.opts)) assert.ok(new RegExp('\\bp\\.' + o + '\\b').test(text), `${r.who}: ${r.act} does not know "${o}"`);
+    for (const o of Object.keys(r.opts)) assert.ok(acts.COMMON.includes(o) || new RegExp('\\bp\\.' + o + '\\b').test(text), `${r.who}: ${r.act} does not know "${o}"`);
+    assert.ok(!r.opts.drift || acts.DRIFT[r.opts.drift], r.who + ': nothing drifts like ' + r.opts.drift); assert.ok(!r.opts.end || acts.POSES[r.opts.end], r.who + ': no pose ' + r.opts.end); assert.ok(!r.opts.pace || r.opts.pace >= .7 && r.opts.pace <= 1.5, r.who + ': pace');
     for (const o of ['pose', 'wind']) assert.ok(!r.opts[o] || acts.POSES[r.opts[o]], r.who + ': no pose ' + r.opts[o]);
     if (['swarm', 'clonk', 'disarm', 'hurl', 'critter', 'patronus', 'horn'].includes(r.act) && r.opts.kind) assert.ok(text.includes("'" + r.opts.kind + "'"), `${r.who}: ${r.act} cannot draw ${r.opts.kind}`);
     assert.ok(!r.opts.obj || acts.OBJ[r.opts.obj] || acts.DROP[r.opts.obj], r.who + ': ' + r.opts.obj); assert.ok(!r.opts.ride || acts.RIDE[r.opts.ride], r.who + ': ' + r.opts.ride);
@@ -85,4 +86,22 @@ test('reality warpers have at least twenty different ways to end it', () => {
   const named = ['dc:Anti-Monitor', 'dc:Perpetua', 'dc:Death of the Endless', 'dc:Dream of the Endless', 'mcu:Scarlet Witch|Darkhold Scarlet Witch', 'mcu:Scarlet Witch|House of M Scarlet Witch', 'mcu:Loki|God of Stories Loki', 'dc:Mister Mxyzptlk', 'dc:Lucifer Morningstar', 'dc:Doctor Manhattan', 'dc:Joker|Emperor Joker', 'mcu:Franklin Richards'];
   const got = named.map(who => pick(who).act); assert.ok(got.every(a => kinds.includes(a)), got.join()); assert.equal(new Set(got).size, named.length, 'no two of these share one: ' + got.join());
   for (const k of kinds) if (k !== 'dust') assert.ok(uses[k] <= 4, k + ' is getting repetitive');
+});
+
+test('nobody borrows somebody else\'s words', () => {
+  for (const [name, a] of Object.entries(acts.ACTS)) assert.ok(!/p\.say \|\| ['"]/.test(String(a.draw)), name + ' has a quote of its own that would leak to everybody who uses it');
+  const own = (who, foe) => pick(who, foe).opts;
+  for (const r of finishers.ROWS) if (/avada/i.test(r.opts.say || '')) assert.ok(r.who.startsWith('harrypotter:'), r.who + ' is no Death Eater');
+  assert.match(own('harrypotter:Bellatrix Lestrange').after, /^I killed \$foe! I killed \$foe!$/); assert.equal(pick('mcu:Ziran the Tester').opts.say, 'You have failed the test.');
+  // Pools that have been gone through: everybody speaks, and no two say the same unless the line says it is shared.
+  const said = new Map();
+  for (const r of finishers.ROWS) if (!r.foes && r.opts.say && !r.opts.shared) { const q = [r.opts.say, r.opts.after].join(' ').toLowerCase(), b = r.who.split('|')[0]; if (!said.has(q)) said.set(q, new Set()); said.get(q).add(b); }
+  const DONE = ['mcu', 'harrypotter'];
+  for (const who of Object.keys(everyone)) if (DONE.includes(who.split(':')[0])) assert.ok(pick(who).opts.say, who + ' has nothing to say');
+  for (const [q, s] of said) { const l = [...s].filter(w => DONE.includes(w.split(':')[0])); if (l.length) assert.equal(s.size, 1, q + ': ' + [...s].join(', ')); }
+});
+
+test('the extras any finisher can have change the look and nothing else', () => {
+  const plain = acts.plan('beam', {}), fast = acts.plan('beam', { pace: 1.25 }); assert.ok(Math.abs(fast.ko * 1.25 - plain.ko) < 1e-9 && Math.abs(fast.dur * 1.25 - plain.dur) < 1e-9);
+  for (const [name, d] of Object.entries(acts.DRIFT)) assert.ok(d.col.length && typeof d.draw === 'function' && [1, 0, -1].includes(d.way), name);
 });
