@@ -155,7 +155,9 @@
       if (!str) return; str = String(str).split('$foe').join(o.foe || 'them'); if (who === 'A') len = Math.max(len, Math.min(o.talk || 0, readFor(str)));
       const k = Math.min(raw(at, at + .12), 1 - raw(at + len - .12, at + len)); if (k <= 0) return;
       const H = who === 'A' ? S.HA : S.HB, size = 11.5, words = String(str).split(' '), lines = ['']; for (const w of words) { const l = lines[lines.length - 1]; if (l && (l + ' ' + w).length > 21) lines.push(w); else lines[lines.length - 1] = l ? l + ' ' + w : w; }
-      const wide = Math.max(...lines.map(l => l.length)) * size * .56 + 18, tall = lines.length * (size + 3) + 11, x = (who === 'A' ? -G - 14 : G + 14), y = -H - 13 - tall / 2 - up;
+      const wide = Math.max(...lines.map(l => l.length)) * size * .56 + 18, tall = lines.length * (size + 3) + 11, x = (who === 'A' ? -G - 14 : G + 14); let y = -H - 13 - tall / 2 - up;
+      // Somebody high up or grown huge still speaks inside the picture, below the score bar.
+      const m = c.getTransform && c.getTransform(), top = m && m.d > 0 && c.canvas ? (c.canvas.height * .125 - m.f) / m.d : NaN; if (y - tall / 2 < top) y = top + tall / 2;
       c.save(); c.translate(x, y + tall / 2); c.scale(k, k); c.translate(0, -tall / 2);
       S.shape([[-6, tall / 2 - 2], [who === 'A' ? 9 : -9, tall / 2 + 12], [6, tall / 2 - 2]], '#ffffff'); S.box(-wide / 2, -tall / 2, wide, tall, 9, '#ffffff'); S.shape([[-5, tall / 2 - 4], [who === 'A' ? 7 : -7, tall / 2 + 6], [5, tall / 2 - 4]], '#ffffff', 1, null);
       lines.forEach((l, i) => S.text(l, 0, -tall / 2 + 12 + i * (size + 3), size, '#15151c', 1, null)); c.restore();
@@ -1875,7 +1877,7 @@
       const col = p.color || '#ff8fc8', z = 1 + .55 * S.e(.45, .7) + .65 * S.e(.9, 1.15) + 1.2 * S.e(1.35, 1.75) - 2.4 * S.e(3.7, 4.3), ko = S.s >= 2.95, lift = S.e(1.9, 2.5), dn = S.q(2.7, 2.95) ** 2, back = S.e(3.4, 3.8), fy = lerp(-430, lerp(-150, 0, dn), lift) - 430 * back;
       S.att({ x: -G - 30 * (z - 1), sx: z, sy: z, pose: S.pose([[0, 'guard'], [.4, 'inhale'], [1.75, 'armsUp'], [1.95, 'knee'], [2.7, 'knee'], [2.95, 'stand', 'snap'], [4, 'stand']]) }); const sh = S.e(1.9, 2.8) * (1 - back); S.oval(G, 2, 80 * sh, 12 * sh, '#000000', .45 * sh);
       S.def({ x: G, sy: ko ? .14 : 1, sx: ko ? 1.6 : 1, pose: S.pose([[0, 'guard'], [.6, 'stand'], [1.5, 'sway'], [2.1, 'armsUp'], [2.7, 'duck']]) });
-      if (lift > 0 && back < 1) { S.shape([[G - 18, fy - 500], [G + 34, fy - 500], [G + 32, fy - 60], [G - 16, fy - 60]], '#7fb8ee'); S.shape([[G - 24, fy - 66], [G + 38, fy - 66], [G + 42, fy - 14], [G - 78, fy - 14], [G - 74, fy - 34], [G - 34, fy - 44]], '#f2f2ee'); S.box(G - 82, fy - 16, 128, 14, 5, col); for (let i = 0; i < 3; i++) S.line([[G - 40 + i * 15, fy - 46 - i * 5], [G - 28 + i * 15, fy - 34 - i * 6]], 3, col); }
+      if (lift > 0 && back < 1) { S.shape([[G - 18, fy - 500], [G + 34, fy - 500], [G + 32, fy - 60], [G - 16, fy - 60]], p.leg || '#7fb8ee'); S.shape([[G - 24, fy - 66], [G + 38, fy - 66], [G + 42, fy - 14], [G - 78, fy - 14], [G - 74, fy - 34], [G - 34, fy - 44]], p.leg || '#f2f2ee'); S.box(G - 82, fy - 16, 128, 14, 5, col); for (let i = 0; i < 3; i++) S.line([[G - 40 + i * 15, fy - 46 - i * 5], [G - 28 + i * 15, fy - 34 - i * 6]], 3, col); }
       if (ko && S.s < 3.3) { const k = Math.sin(S.s * 90) * 3; S.c.translate(k, 0); } S.land(G, 2.95, 130); S.shards(G, -6, 160, S.q(2.95, 3.7), '#8a7a6a', 20, 10); S.word(p.word || 'STOMP!', G - 40, -130, 2.97, col, 36, .85); if (p.say) S.say('A', p.say, 3.3, 1, 60);
     } },
     /* Too small to see, and right in the ear. */
