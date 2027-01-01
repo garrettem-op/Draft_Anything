@@ -77,17 +77,17 @@ mcu:Arishem the Judge | Judgement | antimatter color=#ff5a4b drift=stones say="Y
 mcu:Sersi | Transmutation | transmute drift=petals say="There. Much softer now." | @ Eternals (2021)
 games:Bowser|Dreamy Bowser | Bad Dream | dreamfall color=#ff8fe0 say="Sweet dreams! GWAHAHA!" | @ Mario & Luigi: Dream Team
 invincible:Angstrom Levy | Every Other You | otherselves color=#5dff9a say="Meet yourself." | @ Invincible
-invincible:Green Ghost | Phased Out | vanish color=#5dff7a | @ Invincible
-invincible:Darkwing II | The Shadowverse | portal color=#6a4aa8 | @ Invincible
+invincible:Green Ghost | Phased Out | vanish color=#5dff7a say="Now you see me. Now you don't see you." | @ Invincible
+invincible:Darkwing II | The Shadowverse | portal color=#6a4aa8 say="I know a shortcut through the dark." | @ Invincible
 
 mcu:Doctor Strange|Strange Supreme | Mirror Dimension | kaleidoscope color=#c58bff drift=eyes say="I can fix this. I can fix all of it." | @ What If...? (2021)
 mcu:Doctor Strange|God of Magic Strange | Mirror Dimension | kaleidoscope color=#ffe08a drift=leaves say="The World Tree answers to me." | @ Doctor Strange (2018)
 mcu:Kaecilius | Mirror Dimension | kaleidoscope color=#c98bff say="Time is the real enemy." | @ Doctor Strange (2016)
 mcu:The Ancient One | Folded City | paper color=#ffb347 drift=runes sky=#2a1a3a say="Open your eye." | @ Doctor Strange (2016)
 dc:Circe | Beast Spell | whim color=#5dff9a say="Much more honest." | @ Wonder Woman
-invincible:Atom Eve | Matter Reshaped | transmute into=candy color=#ff5ca8 word="POOF!" | @ Invincible
+invincible:Atom Eve | Matter Reshaped | transmute into=candy color=#ff5ca8 word=POOF! drift=atoms say="Pink atoms, please rearrange." | @ Invincible
 toons:Bugs Bunny > Daffy Duck, Elmer Fudd | Duck Amuck | eraser say="Ain't I a stinker?" | @ Duck Amuck (1953)
-toons:Mickey Mouse|Sorcerer's Apprentice Mickey | Sorcerer's Apprentice | bubbles color=#8fd0ff | @ Fantasia (1940)
+toons:Mickey Mouse|Sorcerer's Apprentice Mickey | Sorcerer's Apprentice | engulf color=#3a7ae0 word=SLOSH! drift=stars sky=#0a0a2e aura=#8fd0ff say="Brooms! Buckets! Everybody, march!" | @ Fantasia (1940)
 toons:White Diamond | Under Her Control | puppet color=#ffffff say="Much better, Starlight." | @ Steven Universe: Change Your Mind (2019)
 toons:Jafar|Genie Jafar | Absolute Power | snowglobe color=#ff4a3a say="Itty bitty living space!" | @ Aladdin (1992)
 
@@ -130,13 +130,13 @@ games:Sun Wukong | As You Will, Gold-Banded Staff | monkeyking drift=petals say=
 games:Sun Wukong|Law of Heaven and Earth | Pillar of Heaven | monkeyking giant drift=planets say="Now I am as tall as Heaven!" | @ Journey to the West, ch. 3 and 6
 // Guest fighters
 actionmovies:T-800 (Terminator 2) | I'll Be Back | shoot say="I'll be back." walk | @ https://www.denofgeek.com/games/mortal-kombat-fatalities/
-actionmovies:T-1000 | Liquid Blades | rush color=#c8d2dc through | @ Terminator 2: Judgment Day (1991); guest in Mortal Kombat 1
+actionmovies:T-1000 | Liquid Blades | rush color=#c8d2dc through drift=drops say="Have you seen this boy?" | @ Terminator 2: Judgment Day (1991); guest in Mortal Kombat 1
 actionmovies:RoboCop | Thank You for Your Cooperation | shoot say="Thank you for your cooperation." | @ https://attackofthefanboy.com/guides/mortal-kombat-11-aftermath-how-to-do-robocops-fatalities/
-actionmovies:John Rambo | Jungle Ambush | airstrike obj=arrow flat | @ First Blood Part II (1985); guest in Mortal Kombat 11
-actionmovies:Jungle Hunter Predator | Plasma Caster | shoot one plasma shoulder dots color=#58c8ff | @ https://primagames.com/featured/most-wanted-predator-fatalities-mortal-kombat-x
-actionmovies:Xenomorph Queen | Inner Jaw | chomp kind=alien dark self color=#23262e | @ https://alienanthology.fandom.com/wiki/Xenomorph_(Mortal_Kombat)
+actionmovies:John Rambo | Jungle Ambush | airstrike obj=arrow flat drift=leaves say="They drew first blood, not me." | @ First Blood Part II (1985); guest in Mortal Kombat 11
+actionmovies:Jungle Hunter Predator | Plasma Caster | shoot one plasma shoulder dots color=#58c8ff drift=leaves say="(borrowed laughter)" | @ https://primagames.com/featured/most-wanted-predator-fatalities-mortal-kombat-x
+actionmovies:Xenomorph Queen | Inner Jaw | chomp kind=alien dark self color=#23262e say="(hisssss)" | @ https://alienanthology.fandom.com/wiki/Xenomorph_(Mortal_Kombat)
 actionmovies:Conan | What Is Best in Life | greatsword color=#dfe7f2 say="Crush your enemies!" | @ Conan the Barbarian (1982); guest in Mortal Kombat 1
-invincible:Omni-Man | The Train | rampage ride=train say="Think!" | @ https://gizmodo.com/omni-man-mortal-kombat-1-invincible-train-fatality-1850985306
+invincible:Omni-Man | The Train | rampage ride=train say="Think, $foe! THINK!" drift=stones | @ https://gizmodo.com/omni-man-mortal-kombat-1-invincible-train-fatality-1850985306
 dc:Joker | Bang! | bangflag say="Why so serious? Ha ha ha!" | @ https://www.denofgeek.com/games/mortal-kombat-fatalities/
 dc:Peacemaker | Peace at Any Cost | shoot one say="Peace out." | @ Peacemaker; guest in Mortal Kombat 1
 dc:Wonder Woman | Lasso of Truth | flail say="Tell the truth: you lost." drift=stars aura=#ffd23f | @ https://www.gamesradar.com/mortal-kombat-vs-dc-universe-fatalities-and-heroic-brutalities
@@ -169,13 +169,13 @@ games:Kirby | Ultra Sword | greatsword color=#ffe45c whole drift=stars say="Poyo
 games:King Dedede | Dede-Rush | plant color=#d8a45a word=DEDEDE! say="I'm the king here!" | @ https://www.ssbwiki.com/Dede-Rush
 games:Meta Knight | Galaxia Darkness | iai color=#ffd23f say="Fight me!" | @ https://www.ssbwiki.com/Galaxia_Darkness
 games:Charizard | Triple Finish | beam from=mouth color=#ff7a2a size=1.4 say="Charrr!" | @ https://www.ssbwiki.com/Triple_Finish
-pokemon:Charizard | Triple Finish | beam from=mouth color=#ff7a2a size=1.4 | @ https://www.ssbwiki.com/Triple_Finish
+pokemon:Charizard | Triple Finish | beam from=mouth color=#ff7a2a size=1.4 drift=embers say="Chaaar! Zard!" | @ https://www.ssbwiki.com/Triple_Finish
 pokemon:Squirtle | Triple Finish | beam from=mouth color=#58b8ff size=1.2 say="Squirtle!" | @ https://www.ssbwiki.com/Triple_Finish
-pokemon:Ivysaur | Triple Finish | beam from=mouth color=#8dff6a size=1.2 | @ https://www.ssbwiki.com/Triple_Finish
+pokemon:Ivysaur | Triple Finish | beam from=mouth color=#8dff6a size=1.2 drift=petals say="Ivy! Ivysaur!" | @ https://www.ssbwiki.com/Triple_Finish
 games:Mewtwo | Psystrike | launch color=#c98bff drift=bubbles aura=#c98bff pace=.9 say="I see now that the circumstances of one's birth are irrelevant." | @ https://www.ssbwiki.com/Psystrike
-pokemon:Mewtwo | Psystrike | launch color=#c98bff | @ https://www.ssbwiki.com/Psystrike
+pokemon:Mewtwo | Psystrike | launch color=#a65cff drift=atoms pace=1.2 sky=#1a0630 say="I was not born to be controlled." | @ https://www.ssbwiki.com/Psystrike
 games:Jigglypuff | Puff Up | puff size=2 word=PUFF! say="Jiggly... PUFF!" | @ https://www.ssbwiki.com/Puff_Up
-pokemon:Jigglypuff | Puff Up | puff size=2 word="PUFF!" | @ https://www.ssbwiki.com/Puff_Up
+pokemon:Jigglypuff | Puff Up | puff size=2 word=PUFF! drift=notes say="Jigglyyy... PUFF!" | @ https://www.ssbwiki.com/Puff_Up
 games:Fox McCloud | Team Star Fox | airstrike obj=laser ships color=#5dff7a say="Do a barrel roll! Peppy taught me." | @ https://www.ssbwiki.com/Team_Star_Fox
 games:Falco Lombardi | Team Star Fox | airstrike obj=laser ships color=#58b8ff say="Personally, I prefer the air." | @ https://www.ssbwiki.com/Team_Star_Fox
 games:Captain Falcon | Blue Falcon | rampage ride=car color=#2a5ad0 say="Come on! Blue Falcon!" | @ https://www.ssbwiki.com/Blue_Falcon
@@ -248,7 +248,7 @@ games:Sarah Kerrigan | Queen of Blades | claws color=#d8c08a glow=#a65cff drift=
 games:Winston|Primal Rage Winston | Primal Rage | flail say="RAAAAARGH!" | @ Overwatch
 
 // Marvel
-mcu:Hulk | Hulk Smash | flail say="Hulk smash!" drift=stones | @ The Avengers (2012)
+mcu:Hulk | Hulk Smash | flail say="Hulk smash!" drift=stones aura=#5dbf5a | @ The Avengers (2012)
 mcu:Smart Hulk | Thunderclap | onepunch color=#8dff6a word=SMASH! say="That's my secret. I see this as an absolute win." | @ Avengers: Endgame (2019)
 mcu:Red Hulk | Red Smash | squash obj=fist self color=#c0392b size=1.8 word="RED SMASH!" drift=embers say="You have no idea how long I've waited." | @ Captain America: Brave New World (2025)
 mcu:Thanos | Titan's Grip | choke hand drift=stones sky=#1a0a2a pace=.85 say="Dread it. Run from it. Destiny arrives all the same." | @ Avengers: Infinity War (2018)
@@ -376,23 +376,23 @@ starwars:R2-D2 | Zap | zap color=#8fd0ff say="Beep boop!" | @ Star Wars
 
 // The Lord of the Rings
 lotr:Aragorn | For Frodo | iai neck color=#dfe7f2 say="For Frodo." | @ The Return of the King (2003)
-lotr:Legolas | Down the Trunk | airstrike obj=arrow flat | @ The Return of the King (2003)
+lotr:Legolas | Down the Trunk | airstrike obj=arrow flat pace=1.2 say="That still only counts as one! No. Two." | @ The Return of the King (2003)
 lotr:Gimli | That Still Counts as One | plant color=#c8d2dc say="Never toss a dwarf!" | @ The Return of the King (2003)
-lotr:Éowyn | Shieldmaiden | iai color=#dfe7f2 | @ The Return of the King (2003)
-lotr:Bard the Bowman | The Bowman | shoot one color=#2a2a34 | @ The Hobbit
-lotr:Samwise Gamgee | Frying Pan | onepunch word="CLANG!" color=#c9d2dc | @ The Fellowship of the Ring (2001)
-lotr:Bilbo Baggins | Vanishing Act | rush black color=#ffd23f | @ The Hobbit
-lotr:Saruman | Staff Duel | launch color=#ffffff | @ The Fellowship of the Ring (2001)
-lotr:Galadriel | Beautiful and Terrible | beam pose=palm color=#8dffe0 size=1.5 | @ The Fellowship of the Ring (2001)
-lotr:Sauron | Sweep of the Mace | launch color=#ff8a2a | @ The Fellowship of the Ring (2001)
-lotr:Witch-king of Angmar | Hour of the Witch-king | choke hand | @ The Return of the King (2003)
-lotr:Durin's Bane | Whip of Fire | toasty color=#ff8a2a word="SHADOW & FLAME!" | @ The Fellowship of the Ring (2001)
+lotr:Éowyn | Shieldmaiden | iai color=#dfe7f2 drift=leaves end=sword say="I am no man!" | @ The Return of the King (2003)
+lotr:Bard the Bowman | The Bowman | shoot one color=#2a2a34 drift=embers say="Black arrow! Go now and speed well!" | @ The Hobbit
+lotr:Samwise Gamgee | Frying Pan | onepunch word=CLANG! color=#c9d2dc drift=leaves end=hips say="I think I'm getting the hang of this!" | @ The Fellowship of the Ring (2001)
+lotr:Bilbo Baggins | Vanishing Act | rush black color=#ffd23f drift=rings after="Goodbye." say="I regret to announce this is the end." | @ The Hobbit
+lotr:Saruman | Staff Duel | launch color=#ffffff pace=.9 drift=crystals say="Against the power of Mordor there can be no victory." | @ The Fellowship of the Ring (2001)
+lotr:Galadriel | Beautiful and Terrible | beam pose=palm color=#8dffe0 size=1.5 sky=#062a2a drift=drops aura=#8dffe0 say="All shall love me and despair!" | @ The Fellowship of the Ring (2001)
+lotr:Sauron | Sweep of the Mace | launch color=#ff8a2a drift=embers sky=#2a0a00 pace=.85 aura=#ff8a2a say="There is no life in the void. Only death." | @ The Fellowship of the Ring (2001)
+lotr:Witch-king of Angmar | Hour of the Witch-king | curse color=#8dffc9 drift=bats sky=#06201a say="Do you not know death when you see it?" | @ The Return of the King (2003)
+lotr:Durin's Bane | Whip of Fire | lash color=#ff5a1a word="SHADOW & FLAME!" drift=embers sky=#2a0c00 pace=.9 say="(a growl from the deep)" | @ The Fellowship of the Ring (2001)
 lotr:Smaug | I Am Fire | beam from=mouth color=#ff8a2a size=1.8 say="I am fire! I am death!" | @ The Hobbit: The Desolation of Smaug (2013)
-lotr:Shelob | Web Wrap | webbed | @ The Return of the King (2003)
-lotr:Treebeard | Last March of the Ents | squash obj=boot color=#6a4a2a size=1.6 self | @ The Two Towers (2002)
+lotr:Shelob | Web Wrap | webbed drift=webs say="(hungry clicking)" | @ The Return of the King (2003)
+lotr:Treebeard | Last March of the Ents | stomp color=#4a3018 word=HOOOM! pace=.8 drift=leaves say="You must not be hasty." leg=#6a4a2a | @ The Two Towers (2002)
 lotr:Théoden | Ride of the Rohirrim | rampage ride=horse self say="Death!" | @ The Return of the King (2003)
-lotr:Morgoth (Melkor) | Grond | squash obj=hammer color=#2a2a34 size=1.7 word="GROND!" | @ The Silmarillion
-lotr:Ungoliant | Unlight | inhale color=#5a3a7a word="GULP!" | @ The Silmarillion
+lotr:Morgoth (Melkor) | Grond | squash obj=hammer color=#2a2a34 size=1.9 word=GROND! drift=embers sky=#1a0000 pace=.8 say="I am the Elder King!" | @ The Silmarillion
+lotr:Ungoliant | Unlight | inhale color=#5a3a7a word=GULP! drift=webs sky=#0a0014 aura=#5a3a7a say="More! I hunger still!" | @ The Silmarillion
 
 // Harry Potter
 harrypotter:Lord Voldemort | Avada Kedavra | beam pose=point color=#46ff6a say="Avada Kedavra!" sky=#0a3a1a drift=snow end=laugh | @ Goblet of Fire (2005)
@@ -412,18 +412,18 @@ harrypotter:Hungarian Horntail | Horntail Fire | beam from=mouth color=#ff8a2a s
 harrypotter:Peeves | Piano Drop | squash obj=piano say="Ickle firsties! What fun!" | @ Harry Potter
 
 // Action movies
-actionmovies:The Bride (Beatrix Kiddo) | Five Point Palm | fivepoint | @ Kill Bill: Vol. 2 (2004)
+actionmovies:The Bride (Beatrix Kiddo) | Five Point Palm | fivepoint say="You and I have unfinished business." | @ Kill Bill: Vol. 2 (2004)
 actionmovies:Leonidas | This Is Sparta | pit say="This is Sparta!" | @ 300 (2006)
 actionmovies:John Wick | Yeah, I'm Back | shoot walk say="Yeah. I'm thinking I'm back." | @ John Wick (2014)
-actionmovies:Imhotep | Life Drain | souls close color=#d8a45a | @ The Mummy (1999)
+actionmovies:Imhotep | Life Drain | souls close color=#d8a45a drift=flies sky=#2a1c06 say="Death is only the beginning." | @ The Mummy (1999)
 actionmovies:Pennywise | You'll Float Too | chomp kind=plain color=#f4f1e8 self say="You'll float too!" | @ It (2017)
-actionmovies:Godzilla | Kiss of Death | atomic kiss color=#7fd0ff | @ Godzilla (2014), the end of the female MUTO
-actionmovies:Godzilla|Thermonuclear Godzilla | Thermonuclear Pulse | atomic pulse color=#ff8a2a | @ Godzilla: King of the Monsters (2019), Boston
-actionmovies:Godzilla|Evolved Godzilla | Evolved Atomic Breath | atomic charge color=#ff5ad0 | @ Godzilla x Kong: The New Empire (2024)
+actionmovies:Godzilla | Kiss of Death | atomic kiss color=#7fd0ff sky=#061a2e drift=drops say="SKREEEOOONK!" | @ Godzilla (2014), the end of the female MUTO
+actionmovies:Godzilla|Thermonuclear Godzilla | Thermonuclear Pulse | atomic pulse color=#ff8a2a drift=embers sky=#3a1000 say="(the air itself is melting)" | @ Godzilla: King of the Monsters (2019), Boston
+actionmovies:Godzilla|Evolved Godzilla | Evolved Atomic Breath | atomic charge color=#ff5ad0 drift=crystals sky=#2a0620 aura=#ff5ad0 say="SKREEEOOONK! (in pink)" | @ Godzilla x Kong: The New Empire (2024)
 actionmovies:Maturin | Cage of the Falling Star | fallingstar color=#c9a8ff say="I take no stand..." | @ It: Welcome to Derry, A Story of Derry (2026); his line is from It (1986)
 actionmovies:Maximus Decimus Meridius | Are You Not Entertained? | iai cuts=1 neck color=#dfe7f2 say="Are you not entertained?" | @ Gladiator (2000)
 actionmovies:Achilles | Is There No One Else? | champion say="Is there no one else?" | @ (GMAN) Troy (2004), against Boagrius in the opening
-actionmovies:Jason Bourne | Treadstone | flurry | @ (GMAN) The Bourne Identity (2002)
+actionmovies:Jason Bourne | Treadstone | flurry say="Pa! Pa! Pa!" | @ (GMAN) The Bourne Identity (2002)
 actionmovies:William Wallace | Freedom | greatsword color=#dfe7f2 say="FREEDOM!" | @ Braveheart (1995)
 actionmovies:Connor MacLeod | There Can Be Only One | iai neck color=#8fd0ff say="There can be only one!" | @ Highlander (1986)
 actionmovies:John McClane | Yippee-Ki-Yay | shoot say="Yippee-ki-yay!" | @ Die Hard (1988)
@@ -432,117 +432,117 @@ actionmovies:Ellen Ripley | Power Loader | squash obj=fist color=#e8b53a size=1.
 actionmovies:Agent Smith | Mister Anderson | rush fists color=#5dff7a say="Goodbye, Mr. Anderson." | @ The Matrix (1999)
 actionmovies:Trinity | Dodge This | shoot one say="Dodge this." | @ The Matrix (1999)
 actionmovies:Morpheus | Free Your Mind | rush fists kick color=#8dffb0 say="Stop trying to hit me and hit me!" | @ The Matrix (1999)
-actionmovies:Lee | One-Inch Punch | onepunch color=#ffe45c word="WATAAA!" | @ Enter the Dragon (1973)
+actionmovies:Lee | One-Inch Punch | onepunch color=#ffe45c word=WATAAA! say="Boards don't hit back." | @ Enter the Dragon (1973)
 actionmovies:Jack Sparrow | Captain Jack Sparrow | shoot one say="You will always remember this day..." | @ Pirates of the Caribbean (2003)
-actionmovies:Hellboy | Right Hand of Doom | onepunch size=1.3 color=#ff5a4b word="DOOM!" | @ Hellboy (2004)
-actionmovies:O-Ren Ishii | House of Blue Leaves | iai neck color=#dfe7f2 | @ Kill Bill: Vol. 1 (2003)
+actionmovies:Hellboy | Right Hand of Doom | onepunch size=1.3 color=#ff5a4b word=DOOM! drift=embers say="Aw, crap. I liked you." | @ Hellboy (2004)
+actionmovies:O-Ren Ishii | House of Blue Leaves | iai neck color=#dfe7f2 drift=snow say="Silly rabbit." | @ Kill Bill: Vol. 1 (2003)
 actionmovies:Bryan Mills | Particular Set of Skills | rush fists say="I will find you." | @ Taken (2008)
-actionmovies:Max Rockatansky | Fury Road | rampage ride=truck color=#5a4a3a | @ Mad Max: Fury Road (2015)
+actionmovies:Max Rockatansky | Fury Road | rampage ride=truck color=#5a4a3a say="My name is Max. That was your name?" | @ Mad Max: Fury Road (2015)
 actionmovies:Immortan Joe | Witness Me | rampage ride=truck color=#8d95a3 say="Witness!" | @ Mad Max: Fury Road (2015)
-actionmovies:White Witch (Jadis) | Ice Statue | icestatue | @ (GMAN) ice statues; The Lion, the Witch and the Wardrobe (2005) has stone ones
+actionmovies:White Witch (Jadis) | Ice Statue | icestatue drift=snow sky=#14283a say="Did you honestly think I would be merciful?" | @ (GMAN) ice statues; The Lion, the Witch and the Wardrobe (2005) has stone ones
 toons:Elsa | Ice Cage | icecage say="The cold never bothered me anyway." | @ (GMAN) a stomp, a cage of ice spikes, and she walks away; Frozen (2013)
-actionmovies:Frankenstein's Monster | It's Alive | piledriver | @ Frankenstein (1931)
+actionmovies:Frankenstein's Monster | It's Alive | piledriver drift=sparks say="Fire bad. Friend good. You bad." | @ Frankenstein (1931)
 
 // Anime
 anime:Saitama | Serious Punch | onepunch size=1.2 color=#ffffff word="SERIOUS PUNCH!" say="OK." | @ https://www.ranker.com/list/instant-finish-anime-techniques/anna-lindwasser
 anime:Beerus | Hakai | dust palm color=#c98bff say="Hakai." | @ https://www.ranker.com/list/instant-finish-anime-techniques/anna-lindwasser
-anime:Kurama | Tailed Beast Ball | beastbomb color=#9a4ae0 | @ Naruto; https://naruto.fandom.com/wiki/Kurama
+anime:Kurama | Tailed Beast Ball | beastbomb color=#9a4ae0 drift=embers sky=#1e0a1e say="I am no one's pet fox!" | @ Naruto; https://naruto.fandom.com/wiki/Kurama
 anime:Satoru Gojo | Hollow Purple | beam pose=point color=#a65cff size=1.7 say="Hollow Purple." | @ Jujutsu Kaisen
-anime:Frieza | Death Ball | squash obj=ball color=#ff5a2a size=1.8 pose=point | @ Dragon Ball Z
-anime:Vegeta | Final Flash | beam pose=palm color=#ffe45c size=1.6 say="Final Flash!" | @ https://tvtropes.org/pmwiki/pmwiki.php/Main/Fatality
-anime:Cell | Absorption | inhale color=#8dbf5a word="PERFECT!" | @ Dragon Ball Z
-anime:Majin Buu | Turn to Candy | candy color=#ff8fc8 say="Turn into candy!" | @ Dragon Ball Z
+anime:Frieza | Death Ball | squash obj=ball color=#ff5a2a size=1.8 pose=point drift=planets sky=#1e0618 say="Prepare to become space dust!" | @ Dragon Ball Z
+anime:Vegeta | Final Flash | beam pose=palm color=#ffe45c size=1.6 say="Final... FLAAASH!" pace=.9 drift=sparks aura=#ffe45c | @ https://tvtropes.org/pmwiki/pmwiki.php/Main/Fatality
+anime:Cell | Absorption | drag color=#6a9a3a eyes=#ff8ad0 drift=drops sky=#0a1a06 say="I will absorb you and be perfect!" | @ Dragon Ball Z
+anime:Majin Buu | Turn to Candy | candy color=#ff8fc8 say="You make Buu mad! Buu turn you into candy!" drift=candy aura=#ff8fc8 sky=#2a0a1e | @ Dragon Ball Z
 anime:Piccolo | Special Beam Cannon | beam pose=point color=#ffe45c coil size=.7 long say="Special Beam Cannon!" | @ Dragon Ball Z
 anime:Krillin | Destructo Disc | iai neck color=#ffe45c say="Destructo Disc!" | @ Dragon Ball Z
-anime:Future Trunks | Sword Shower | rush color=#dfe7f2 through | @ https://tvtropes.org/pmwiki/pmwiki.php/Main/Fatality
+anime:Future Trunks | Sword Shower | rush color=#dfe7f2 through drift=sparks end=sword say="I am the one who came from the future to stop you." | @ https://tvtropes.org/pmwiki/pmwiki.php/Main/Fatality
 anime:Gohan | Father-Son Kamehameha | beam pose=palm color=#58c8ff size=1.7 say="Kamehamehaaa!" | @ Dragon Ball Z
 anime:Broly | Eraser Cannon | bomb fly color=#8dff6a size=1.4 say="Kakarot!" | @ Broly: The Legendary Super Saiyan (1993)
 anime:Master Roshi | Original Kamehameha | beam pose=palm color=#8fd0ff size=1.3 say="Kamehameha!" | @ Dragon Ball
-anime:Goku Black | Holy Light Grenade | rush color=#ff8fc8 through | @ Dragon Ball Super
-anime:Jiren | Power Impact | bomb color=#ff5a4b | @ https://en.wikipedia.org/wiki/Jiren_(Dragon_Ball) an energy ball that explodes at range
-anime:Jiren|Full Power Jiren | Power Impact | bomb fly color=#ff2f2a size=1.4 | @ Dragon Ball Super ep. 129-131, bigger
-anime:Hit | Time-Skip | rush black fists color=#a65cff | @ Dragon Ball Super
-anime:Android 18 | Arm Breaker | rush fists kick color=#ffb8dc | @ Dragon Ball Z
+anime:Goku Black | Holy Light Grenade | rush color=#ff8fc8 through drift=petals sky=#1a0610 say="This beauty! Behold, mortal!" | @ Dragon Ball Super
+anime:Jiren | Power Impact | bomb color=#ff5a4b drift=sparks sky=#1e0808 say="Strength is absolute." | @ https://en.wikipedia.org/wiki/Jiren_(Dragon_Ball) an energy ball that explodes at range
+anime:Jiren|Full Power Jiren | Power Impact | bomb fly color=#ff2f2a size=1.4 drift=embers aura=#ff3b2a sky=#2e0404 say="With strength, all is forgiven!" | @ Dragon Ball Super ep. 129-131, bigger
+anime:Hit | Time-Skip | rush black fists color=#a65cff drift=gears sky=#120a20 say="I have already finished." | @ Dragon Ball Super
+anime:Android 18 | Arm Breaker | rush fists kick color=#ffb8dc drift=coins say="You hit like my husband. And I like my husband." | @ Dragon Ball Z
 anime:Ichigo Kurosaki | Getsuga Tenshō | beam pose=palm color=#58b8ff size=1.4 say="Getsuga Tenshō!" | @ Bleach
 anime:Tobi (Obito Uchiha) | Kamui | portal color=#ff5a4b say="Kamui." | @ Naruto Shippuden
 
 // Invincible
-invincible:Invincible | Think, Mark | rush fists color=#ffe45c air | @ Invincible
-invincible:Conquest | Conquest | pieces word="CRUNCH!" | @ Invincible
-invincible:Battle Beast | Worthy Foe | plant color=#c9d2dc | @ Invincible
+invincible:Invincible | Think, Mark | rush fists color=#ffe45c air drift=stars aura=#ffe45c say="I'm never going to be like you!" | @ Invincible
+invincible:Conquest | Conquest | onepunch size=1.3 color=#c8ccd4 glow=#ff5a4b word=CRUNCH! drift=gears end=laugh say="I'm going to enjoy every second of this!" | @ Invincible
+invincible:Battle Beast | Worthy Foe | plant color=#c9d2dc drift=bones say="At last! No... still not a worthy opponent." | @ Invincible
 invincible:Rex Splode | Boom | bomb color=#ff8a2a say="Boom, baby!" | @ Invincible
 
 // Cartoons
 toons:Popeye | Spinach Punch | onepunch size=1.5 say="I'm strong to the finich!" word="TOOT TOOT!" | @ Popeye the Sailor
-toons:Wile E. Coyote | ACME Special | squash obj=anvil size=1.4 | @ Looney Tunes
+toons:Wile E. Coyote | ACME Special | squash obj=anvil size=1.4 say="(holds up a sign: OUCH FOR YOU)" | @ Looney Tunes
 toons:Road Runner | Painted Tunnel | tunnel say="Beep beep!" | @ Looney Tunes
 toons:Yosemite Sam | Varmint | house kind=tnt say="Say your prayers, varmint!" | @ Looney Tunes
 toons:Marvin the Martian | Earth-Shattering Kaboom | dust palm color=#8dff6a say="Where's the kaboom?" | @ Looney Tunes
-toons:Tasmanian Devil | Taz Tornado | whirl color=#8a5a30 | @ Looney Tunes
+toons:Tasmanian Devil | Taz Tornado | whirl color=#8a5a30 drift=stones say="Blah blah raspberry grrr!" | @ Looney Tunes
 toons:Daffy Duck | Piano Drop | squash obj=piano say="You're despicable!" | @ Looney Tunes
-toons:Tom | Frying Pan | onepunch word="CLONK!" color=#c9d2dc | @ Tom and Jerry
-toons:Jerry | Dynamite | bomb color=#ff8a2a | @ Tom and Jerry
+toons:Tom | Frying Pan | onepunch word=CLONK! color=#c9d2dc say="Don't you believe it!" | @ Tom and Jerry
+toons:Jerry | Dynamite | bomb color=#ff8a2a say="(squeaks, waves, covers ears)" | @ Tom and Jerry
 toons:Scar | Long Live the King | pit say="Long live the king." | @ The Lion King (1994)
-toons:Maleficent | Dragon Form | beam from=mouth color=#8dff6a size=1.6 | @ Sleeping Beauty (1959)
+toons:Maleficent | Dragon Form | beam from=mouth color=#8dff6a size=1.6 drift=crystals sky=#0a200a say="Now you shall deal with ME!" | @ Sleeping Beauty (1959)
 toons:Ursula | Poor Unfortunate Soul | souls color=#ffe45c say="Poor unfortunate soul!" | @ The Little Mermaid (1989)
-toons:Genie | Phenomenal Cosmic Power | squash obj=fist color=#58b8ff size=1.6 | @ Aladdin (1992)
+toons:Genie | Phenomenal Cosmic Power | squash obj=fist color=#58b8ff size=1.6 drift=coins sky=#0a1440 say="Phenomenal cosmic power! Itty bitty living space!" | @ Aladdin (1992)
 toons:Hercules | Zero to Hero | orbit say="Say hi to the stars!" | @ Hercules (1997)
-toons:Hades | Name Is Hades | toasty color=#58b8ff word="WHOOSH!" | @ Hercules (1997)
+toons:Hades | Name Is Hades | toasty color=#58b8ff word=WHOOSH! drift=skulls sky=#06102a say="Hey, name is Hades, Lord of the Dead, how ya doin'?" | @ Hercules (1997)
 toons:Po | Wuxi Finger Hold | stare color=#ffd23f say="Skadoosh." | @ Kung Fu Panda (2008)
-toons:Frozone | Where's My Super Suit | shatter kick | @ The Incredibles (2004)
-toons:The Mask | Ssssmokin' | bangflag say="Smokin'!" | @ The Mask (1994)
-toons:Shrek | Get Out of My Swamp | piledriver word="MY SWAMP!" | @ Shrek (2001)
+toons:Frozone | Where's My Super Suit | shatter kick drift=snow say="Honey! Where is my super suit?" | @ The Incredibles (2004)
+toons:The Mask | Ssssmokin' | bangflag say="Ssssmokin'! Somebody stop me!" drift=sparks aura=#8dff6a | @ The Mask (1994)
+toons:Shrek | Get Out of My Swamp | piledriver word="MY SWAMP!" drift=flies say="What are you doing in my swamp?" | @ Shrek (2001)
 toons:Buzz Lightyear | To Infinity | orbit say="To infinity and beyond!" | @ Toy Story (1995)
 toons:Lightning McQueen | Ka-Chow | rampage ride=car self color=#d63a34 say="Ka-chow!" | @ Cars (2006)
 toons:Optimus Prime | Roll Out | rampage ride=truck self color=#d63a34 say="Autobots, roll out!" | @ Transformers
-toons:Megatron | Fusion Cannon | beam pose=palm color=#c98bff size=1.6 | @ Transformers
-toons:The Iron Giant | Superman | orbit say="Su-per-man." | @ The Iron Giant (1999)
+toons:Megatron | Fusion Cannon | beam pose=palm color=#c98bff size=1.6 drift=gears sky=#1a0a2a say="Decepticons, take note!" | @ Transformers
+toons:The Iron Giant | Superman | orbit say="You stay. I go. No following." drift=gears | @ The Iron Giant (1999)
 toons:Aang | Energybending | curse color=#8fd0ff say="No more fighting." | @ Avatar: The Last Airbender
-toons:Aang|Avatar State Aang | Avatar State | whirl color=#8fd0ff | @ Avatar: The Last Airbender
-toons:Toph Beifong | I Am the Greatest Earthbender | plant color=#a5783c | @ Avatar: The Last Airbender
-toons:Zuko | Lightning Redirect | zap color=#8fd0ff | @ Avatar: The Last Airbender
-toons:Katara | Tidal Wave | rampage ride=wave | @ Avatar: The Last Airbender
-toons:Moana | The Ocean Chose Me | rampage ride=wave | @ Moana (2016)
+toons:Aang|Avatar State Aang | Avatar State | godcomplex color=#8fe0ff drift=leaves aura=#8fe0ff sky=#0a2440 say="(a thousand lives speak at once)" | @ Avatar: The Last Airbender
+toons:Toph Beifong | I Am the Greatest Earthbender | plant color=#a5783c drift=stones end=hips say="I am the greatest earthbender in the world!" | @ Avatar: The Last Airbender
+toons:Zuko | Lightning Redirect | rush through color=#ff8a2a drift=embers aura=#58b8ff say="I must restore my honor!" | @ Avatar: The Last Airbender
+toons:Katara | Tidal Wave | icestatue color=#8fe0ff word=FROZEN! drift=drops say="I will never, ever turn my back on people who need me!" | @ Avatar: The Last Airbender
+toons:Moana | The Ocean Chose Me | rampage ride=wave drift=drops say="I am Moana of Motunui!" | @ Moana (2016)
 toons:SpongeBob SquarePants | Karate Chop | rush fists color=#ffe45c say="I'm ready!" | @ SpongeBob SquarePants
 toons:Homer Simpson | Why You Little | choke hand say="Why you little...!" | @ The Simpsons
 toons:Garfield | Nap Time | squash obj=ball color=#ff9a3c say="I hate Mondays." | @ Garfield
 toons:Scooby-Doo | Scooby Snack | chomp kind=plain color=#8a5a30 self say="Ruh-roh!" | @ Scooby-Doo
-toons:Jafar | Snake Form | chomp kind=dragon color=#a8322a self | @ Aladdin (1992)
-toons:Megamind | Dehydration Gun | puff size=1.5 | @ Megamind (2010)
+toons:Jafar | Snake Form | chomp kind=dragon color=#a8322a self drift=gems sky=#240606 say="A snake, am I?" | @ Aladdin (1992)
+toons:Megamind | Dehydration Gun | puff size=1.5 say="Ollo! And goodbye!" | @ Megamind (2010)
 
 // Muppets and Sesame Street
 muppets:Miss Piggy | Hi-Yah | onepunch kick color=#ff8fc8 say="Hi-yah!" word="HI-YAH!" | @ The Muppet Show
 muppets:Animal | Drum Solo | rush fists color=#ff5a4b say="Beat drums!" | @ The Muppet Show
 muppets:Cookie Monster | Om Nom Nom | chomp kind=plain color=#3f7ae0 self say="Om nom nom!" | @ Sesame Street
-muppets:Crazy Harry | Did Somebody Say Boom? | house kind=tnt | @ The Muppet Show
+muppets:Crazy Harry | Did Somebody Say Boom? | house kind=tnt drift=sparks say="Ah ha ha ha! Did somebody say BOOM?" | @ The Muppet Show
 muppets:Swedish Chef | Bork Bork | rush color=#dfe7f2 say="Bork, bork, bork!" | @ The Muppet Show
 muppets:The Count | Count the Hits | airstrike obj=bat say="One! Two! Three!" | @ Sesame Street
 muppets:Gonzo | Cannonball | bomb fly say="Fire in the hole!" | @ The Muppet Show
-muppets:Big Mean Carl | Swallowed Whole | chomp kind=plain color=#8a6a3a self | @ Muppets Tonight
+muppets:Big Mean Carl | Swallowed Whole | chomp kind=plain color=#8a6a3a self say="I'm here for the buffet!" | @ Muppets Tonight
 muppets:Fozzie Bear | Wocka Wocka | squash obj=piano say="Wocka wocka!" | @ The Muppet Show
 
 // More Pokémon
-pokemon:Snorlax | Body Slam | squash obj=ball color=#3a6a7a size=1.6 self word="SNORE!" | @ Pokémon
-pokemon:Gyarados | Hyper Beam | beam from=mouth color=#ffb347 size=1.7 | @ Pokémon
-pokemon:Blastoise | Hydro Pump | beam from=mouth color=#58b8ff size=1.6 | @ Pokémon
-pokemon:Venusaur | Solar Beam | beam from=mouth color=#d8ff6a size=1.5 | @ Pokémon
-pokemon:Alakazam | Psychic | launch color=#ff8fc8 | @ Pokémon
-pokemon:Gengar | Dream Eater | souls color=#a65cff | @ Pokémon
-pokemon:Machamp | Dynamic Punch | rush fists color=#ffb347 | @ Pokémon
-pokemon:Hitmonlee | High Jump Kick | onepunch kick color=#ffb347 word="HI-YA!" | @ Pokémon
-pokemon:Electrode | Explosion | fuse color=#ffe45c | @ Pokémon
-pokemon:Voltorb | Self-Destruct | fuse color=#ffe45c | @ Pokémon
-pokemon:Zapdos | Thunder | zap sky color=#ffe45c | @ Pokémon
-pokemon:Raichu | Thunder | zap sky color=#ffe45c | @ Pokémon
-pokemon:Dragonite | Hyper Beam | beam from=mouth color=#ffb347 size=1.6 | @ Pokémon
-pokemon:Scyther | X-Scissor | iai color=#8dff6a cuts=1 | @ Pokémon
-pokemon:Meowth | Fury Swipes | claws color=#ffffff | @ Pokémon
-pokemon:Clefairy | Metronome | airstrike obj=star | @ Pokémon
+pokemon:Snorlax | Body Slam | squash obj=ball color=#3a6a7a size=1.6 self word=SNORE! say="Snor... lax. Zzz." | @ Pokémon
+pokemon:Gyarados | Hyper Beam | beam from=mouth color=#ffb347 size=1.7 drift=drops sky=#0a1a2e say="GYAAARRR!" | @ Pokémon
+pokemon:Blastoise | Hydro Pump | beam from=mouth color=#58b8ff size=1.6 drift=drops say="Blaaas-TOISE!" | @ Pokémon
+pokemon:Venusaur | Solar Beam | beam from=mouth color=#d8ff6a size=1.5 drift=petals say="Veeenuuu... SAUR!" | @ Pokémon
+pokemon:Alakazam | Psychic | launch color=#ff8fc8 drift=sparks say="Ala... ka... ZAM!" | @ Pokémon
+pokemon:Gengar | Dream Eater | souls color=#a65cff drift=eyes end=laugh say="Geeen-gar-gar-gar!" | @ Pokémon
+pokemon:Machamp | Dynamic Punch | rush fists color=#ffb347 pace=1.2 say="Champ! Champ! Champ! CHAMP!" | @ Pokémon
+pokemon:Hitmonlee | High Jump Kick | onepunch kick color=#ffb347 word=HI-YA! end=bow say="Hitmon! LEE!" | @ Pokémon
+pokemon:Electrode | Explosion | fuse color=#ffe45c drift=sparks say="Electrode! Hee hee!" | @ Pokémon
+pokemon:Voltorb | Self-Destruct | fuse color=#ffe45c pace=1.2 say="Voltorb... (ticking)" | @ Pokémon
+pokemon:Zapdos | Thunder | divebomb color=#ffe45c word=ZAPDOS! drift=sparks sky=#1e1a06 say="Gyaooo! ZAP!" | @ Pokémon
+pokemon:Raichu | Thunder | zap sky color=#ffe45c drift=sparks say="Raaai-CHUUU!" | @ Pokémon
+pokemon:Dragonite | Hyper Beam | beam from=mouth color=#ffb347 size=1.6 drift=feathers say="Dragooo-NITE!" | @ Pokémon
+pokemon:Scyther | X-Scissor | iai color=#8dff6a cuts=1 drift=leaves say="Scy! THER!" | @ Pokémon
+pokemon:Meowth | Fury Swipes | claws color=#ffffff drift=coins say="Meowth! That's right!" | @ Pokémon
+pokemon:Clefairy | Metronome | airstrike obj=star drift=stars say="Clefairy! Clef, clef!" | @ Pokémon
 
 // Basketball
-nba:Michael Jordan | Air Jordan | dunk word="AIR JORDAN!" color=#ff3b2a | @ NBA
-nba:LeBron James | Chalk Toss Slam | dunk word="KING JAMES!" color=#ffd23f | @ NBA
-nba:Shaquille O'Neal | Backboard Breaker | squash obj=ball size=1.5 self word="SHAQ ATTACK!" | @ NBA
+nba:Michael Jordan | Air Jordan | dunk word="AIR JORDAN!" color=#ff3b2a aura=#ff3b2a say="And I took that personally." | @ NBA
+nba:LeBron James | Chalk Toss Slam | dunk word="KING JAMES!" color=#ffd23f drift=fluff say="Not one. Not two. Not three." | @ NBA
+nba:Shaquille O'Neal | Backboard Breaker | squash obj=ball size=1.5 self word="SHAQ ATTACK!" drift=sparks say="Barbecue chicken!" | @ NBA
 // Marvel, second batch
 mcu:Iron Man|Bleeding Edge Iron Man | Energy Hammer | plant color=#ffd23f word=CLANG! say="It lives in my bones now." | @ Invincible Iron Man
 mcu:Iron Man|Model Prime Iron Man | Morphing Blades | iai color=#ffb347 say="Any suit I need. Right now." | @ Invincible Iron Man
@@ -955,114 +955,114 @@ games:Jim Raynor | Hyperion Strike | airstrike obj=laser ships color=#58c8ff say
 
 // Middle-earth, second batch
 lotr:Frodo Baggins | Light of Eärendil | stare color=#e8f4ff say="Aiya Eärendil!" | @ The Two Towers, the book: the phial of Galadriel
-lotr:Meriadoc Brandybuck | Dragon Firework | fireworks card="GANDALF" word="DRAGON!" | @ The Fellowship of the Ring (2001)
-lotr:Peregrin Took | The Big One | fireworks card="GANDALF" word="THE BIG ONE!" | @ The Fellowship of the Ring (2001)
-lotr:Radagast | Friends with Wings | talons | @ The Hobbit; The Fellowship of the Ring
-lotr:Boromir | Horn of Gondor | horn word="GONDOR!" | @ The Fellowship of the Ring (2001)
-lotr:Faramir | Rangers of Ithilien | airstrike obj=arrow pose=point color=#4a7a4a | @ The Two Towers (2002)
-lotr:Denethor II | The Pyre | toasty color=#ff8a2a word="PYRE!" | @ The Return of the King (2003)
+lotr:Meriadoc Brandybuck | Dragon Firework | fireworks card=GANDALF word=DRAGON! drift=sparks say="It was your idea!" | @ The Fellowship of the Ring (2001)
+lotr:Peregrin Took | The Big One | fireworks card=GANDALF word="THE BIG ONE!" drift=stars end=laugh say="Fool of a Took? Watch this!" | @ The Fellowship of the Ring (2001)
+lotr:Radagast | Friends with Wings | talons drift=feathers say="The birds tell me you are leaving." | @ The Hobbit; The Fellowship of the Ring
+lotr:Boromir | Horn of Gondor | horn word=GONDOR! drift=leaves say="One does not simply walk past me!" | @ The Fellowship of the Ring (2001)
+lotr:Faramir | Rangers of Ithilien | airstrike obj=arrow pose=point color=#4a7a4a drift=leaves say="A chance to show my quality." | @ The Two Towers (2002)
+lotr:Denethor II | The Pyre | toasty color=#ff8a2a word=PYRE! drift=embers say="Go now, and die in what way seems best to you." | @ The Return of the King (2003)
 lotr:Arwen Undómiel | The Ford of Bruinen | rampage ride=wave color=#8fc8f0 say="If you want him, come and claim him!" | @ The Fellowship of the Ring (2001)
-lotr:Elrond | Flood of the Bruinen | tempest color=#8fd0ff | @ The Fellowship of the Ring
-lotr:Celeborn | Bows of Lórien | airstrike obj=arrow pose=point color=#c8d2dc | @ The Fellowship of the Ring
-lotr:Thranduil | Two Swords, No Expression | whirl color=#dfe7f2 word="SWISH!" | @ The Hobbit: The Battle of the Five Armies (2014)
-lotr:Glorfindel | Rider of Light | rampage ride=horse self color=#ffffff | @ The Fellowship of the Ring
-lotr:Círdan the Shipwright | The Last Ship | rampage ride=wave self color=#5aa8c8 | @ The Lord of the Rings
-lotr:Gil-galad | Aeglos | launch color=#8fd0ff | @ The Silmarillion
-lotr:Celebrimbor | Forged Anew | squash obj=anvil color=#c8d2dc pose=overhead word="CLANG!" | @ The Silmarillion
-lotr:Isildur | The Broken Blade | iai color=#dfe7f2 cuts=1 | @ The Fellowship of the Ring (2001)
-lotr:Elendil | Narsil | greatsword color=#ffe9a8 | @ The Silmarillion
-lotr:Anárion | Siege of Barad-dûr | squash obj=meteor color=#ff8a2a pose=point | @ The Silmarillion
-lotr:Éomer | Riders of Rohan | rampage ride=horse color=#c9a05a word="ROHAN!" | @ The Two Towers (2002)
-lotr:Helm Hammerhand | White Avalanche | avalanche color=#dff1ff | @ original move made for the game
+lotr:Elrond | Flood of the Bruinen | tempest color=#8fd0ff drift=drops aura=#8fd0ff say="Nine Riders could not cross it. Nor will you." | @ The Fellowship of the Ring
+lotr:Celeborn | Bows of Lórien | airstrike obj=arrow pose=point color=#c8d2dc drift=petals say="Tell me, where is $foe?" | @ The Fellowship of the Ring
+lotr:Thranduil | Two Swords, No Expression | whirl color=#dfe7f2 word=SWISH! drift=leaves say="A hundred years is a mere blink in the life of an Elf." | @ The Hobbit: The Battle of the Five Armies (2014)
+lotr:Glorfindel | Rider of Light | rampage ride=horse self color=#ffe9a8 drift=petals aura=#ffffff pace=1.15 word=ASFALOTH! say="The Lord of the House of the Golden Flower rides!" | @ The Fellowship of the Ring
+lotr:Círdan the Shipwright | The Last Ship | rampage ride=wave self color=#5aa8c8 drift=drops say="The ships are ready. Yours has no return." | @ The Lord of the Rings
+lotr:Gil-galad | Aeglos | launch color=#8fd0ff drift=snow aura=#8fd0ff say="None can withstand Aeglos." | @ The Silmarillion
+lotr:Celebrimbor | Forged Anew | squash obj=anvil color=#c8d2dc pose=overhead word=CLANG! drift=rings say="I made this one without Annatar's help." | @ The Silmarillion
+lotr:Isildur | The Broken Blade | iai color=#dfe7f2 cuts=1 drift=rings say="This I will have as weregild." | @ The Fellowship of the Ring (2001)
+lotr:Elendil | Narsil | greatsword color=#ffe9a8 whole drift=drops sky=#0a1e30 end=sword say="Out of the Great Sea to Middle-earth I am come." | @ The Silmarillion
+lotr:Anárion | Siege of Barad-dûr | squash obj=meteor color=#ff8a2a pose=point drift=stones say="Seven years at these walls. What is one more rock?" | @ The Silmarillion
+lotr:Éomer | Riders of Rohan | rampage ride=horse color=#c9a05a word=ROHAN! pace=1.1 say="Look for your friends. But do not trust to hope." | @ The Two Towers (2002)
+lotr:Helm Hammerhand | White Avalanche | avalanche color=#dff1ff drift=snow say="I need no weapon. I have hands." | @ original move made for the game
 lotr:Helm Hammerhand|Wraith of the Hornburg | The Wraith! | wraith color=#dff1ff say="The wraith!" | @ Appendix A and The War of the Rohirrim (2024): the night hunts
-lotr:Héra | Full Gallop | rampage ride=horse self color=#7fb06a word="GALLOP!" | @ original move made for the game
-lotr:Wulf | Crossed Steel | crosscut color=#c8d2dc | @ original move made for the game
-lotr:Fréaláf Hildeson | Arrow Rain | airstrike obj=arrow color=#ffe9a8 pose=call | @ original move made for the game
-lotr:Olwyn | Shield Drill | bulwark color=#b98a4a | @ original move made for the game
-lotr:Haleth | Doorwarden | plant color=#b98a4a word="HOLD!" | @ original move made for the game
-lotr:Háma | Covering Fire | airstrike obj=arrow color=#cfe6b0 pose=point | @ original move made for the game
-lotr:Freca | Heavyweight | squash obj=boot color=#6a4a2a size=1.4 self | @ original move made for the game
-lotr:General Targg | Siege Engine | squash obj=meteor color=#8d8d92 pose=point | @ original move made for the game
+lotr:Héra | Full Gallop | rampage ride=horse self color=#7fb06a word=GALLOP! end=sword say="I am bride to no man!" | @ original move made for the game
+lotr:Wulf | Crossed Steel | crosscut color=#c8d2dc say="You should have said yes!" | @ original move made for the game
+lotr:Fréaláf Hildeson | Arrow Rain | airstrike obj=arrow color=#ffe9a8 pose=call drift=snow say="The long winter is over!" | @ original move made for the game
+lotr:Olwyn | Shield Drill | bulwark color=#b98a4a say="Shieldmaidens still stand!" | @ original move made for the game
+lotr:Haleth | Doorwarden | plant color=#b98a4a word=HOLD! say="While I hold this door, nobody passes!" | @ original move made for the game
+lotr:Háma | Covering Fire | airstrike obj=arrow color=#cfe6b0 pose=point say="Ride on, I will cover you!" | @ original move made for the game
+lotr:Freca | Heavyweight | squash obj=boot color=#6a4a2a size=1.4 self pace=.85 say="Who are you calling fat?" | @ original move made for the game
+lotr:General Targg | Siege Engine | squash obj=meteor color=#8d8d92 pose=point say="I told them the siege engine was a bad idea." | @ original move made for the game
 lotr:Lord Thorne | Turncoat | vanish color=#8aa06a say="Nothing personal." | @ original move made for the game
 lotr:Shank | Finders Keepers | vanish color=#c9a05a say="I'll keep that." | @ original move made for the game
-lotr:Wrot | Belly Flop | flail | @ original move made for the game
+lotr:Wrot | Belly Flop | flail say="Mûmakil first. Questions later." | @ original move made for the game
 lotr:Gríma Wormtongue | Poisoned Words | lullaby color=#8dff6a say="You look tired..." | @ The Two Towers (2002)
 lotr:Quickbeam | Hasty for an Ent | tree wood=#8a6a42 color=#5a9a3a say="Hoom!" | @ The Two Towers
-lotr:Khamûl the Easterling | Morgul Blade | souls color=#8dffc9 | @ Unfinished Tales
-lotr:Mouth of Sauron | Bad News | horn mouth color=#ff8a4b word="BLAH BLAH!" | @ The Return of the King (2003)
-lotr:Gwaihir | The Eagles Are Coming | talons self | @ The Hobbit; The Return of the King
-lotr:Thorondor | King of Eagles | talons self color=#6a5a48 dark=#3f3428 head=#d8c8a8 | @ The Silmarillion
-lotr:Landroval | Brother of Gwaihir | talons self color=#a87a44 dark=#6a4a26 | @ The Return of the King
+lotr:Khamûl the Easterling | Morgul Blade | souls color=#8dffc9 drift=bats say="(sniffs) ... Baggins? No. You will do." | @ Unfinished Tales
+lotr:Mouth of Sauron | Bad News | horn mouth color=#ff8a4b word="BLAH BLAH!" drift=skulls say="My master bids thee welcome." | @ The Return of the King (2003)
+lotr:Gwaihir | The Eagles Are Coming | talons self drift=feathers say="The Windlord never misses a pickup." | @ The Hobbit; The Return of the King
+lotr:Thorondor | King of Eagles | talons self color=#6a5a48 dark=#3f3428 head=#d8c8a8 drift=feathers sky=#1a2430 pace=.85 say="I scarred Morgoth's face. Yours is easier." | @ The Silmarillion
+lotr:Landroval | Brother of Gwaihir | talons self color=#a87a44 dark=#6a4a26 drift=feathers pace=1.2 say="My brother gets the songs. I get you." | @ The Return of the King
 lotr:Thorin Oakenshield | Orcrist | iai color=#8fd0ff say="Du bekâr!" | @ The Hobbit: The Battle of the Five Armies (2014)
-lotr:Balin | An Old Trick | clonk kind=cane color=#c8d2dc | @ The Hobbit
-lotr:Dwalin | Hammer Time | plant color=#8d95a3 word="THUNK!" | @ The Hobbit
+lotr:Balin | An Old Trick | clonk kind=cane color=#c8d2dc say="There never was much hope. For you." | @ The Hobbit
+lotr:Dwalin | Hammer Time | plant color=#8d95a3 word=THUNK! say="I don't do fences. I do hammers." | @ The Hobbit
 lotr:Dáin II Ironfoot | Head-Butt | onepunch color=#ffb347 say="Sod off!" word="HEAD-BUTT!" | @ The Hobbit: The Battle of the Five Armies (2014)
-lotr:Glóin | Tossed Axe | disarm color=#c8d2dc | @ The Hobbit
-lotr:Beorn | Bear Hug | pieces word="CRUNCH!" | @ The Hobbit
-lotr:Beorn|Beorn (Bear Form) | Bear With Me | flail | @ The Hobbit
-lotr:Azog | Pale Orc | whirl color=#d8dee8 word="AZOG!" | @ The Hobbit: The Battle of the Five Armies (2014)
-lotr:Bolg | Mace | plant color=#5a616e word="WHAM!" | @ The Hobbit: The Battle of the Five Armies (2014)
+lotr:Glóin | Tossed Axe | disarm color=#c8d2dc say="That was my wife's favourite axe!" | @ The Hobbit
+lotr:Beorn | Bear Hug | pieces word=CRUNCH! drift=flies say="You are trespassing on my honey-cakes." | @ The Hobbit
+lotr:Beorn|Beorn (Bear Form) | Bear With Me | flail drift=leaves say="GRRRRAAAUUGH!" | @ The Hobbit
+lotr:Azog | Pale Orc | whirl color=#d8dee8 word=AZOG! drift=snow say="I will wipe out the line of $foe!" | @ The Hobbit: The Battle of the Five Armies (2014)
+lotr:Bolg | Mace | plant color=#5a616e word=WHAM! drift=bones say="Father sends his regards." | @ The Hobbit: The Battle of the Five Armies (2014)
 lotr:Uglúk | Back on the Menu | chomp kind=plain color=#4a4a3a say="Meat's back on the menu, boys!" | @ The Two Towers (2002)
-lotr:Shagrat | Tower Guard | flurry color=#ff8a4b | @ The Return of the King
+lotr:Shagrat | Tower Guard | flurry color=#ff8a4b say="Nobody gets past the tower guard. Nobody!" | @ The Return of the King
 lotr:Gorbag | Bag Snatched | vanish color=#8dff6a say="Mine now." | @ The Return of the King
-lotr:Troll Chieftain | Troll Foot | squash obj=boot color=#6a6a5a size=1.5 self | @ The Return of the King (2003)
-lotr:Fëanor | Fire of the Silmarils | bomb color=#fff2c0 size=1.3 | @ The Silmarillion
-lotr:Fingolfin | Seven Wounds | rush color=#bfe9ff | @ The Silmarillion: the duel with Morgoth
-lotr:Finwë | First King of the Noldor | disarm color=#ffd23f | @ The Silmarillion
-lotr:Finarfin | Host of the Valar | airstrike obj=arrow color=#ffd23f pose=call | @ The Silmarillion
-lotr:Maedhros | Left-Handed | iai neck color=#ff8a4b | @ The Silmarillion
-lotr:Maglor | The Noldolantë | lullaby color=#8fd0ff | @ The Silmarillion
-lotr:Celegorm | The Fair Hunter | patronus kind=dog color=#f0e8d0 word="HOUND!" | @ The Silmarillion
-lotr:Caranthir | Quickest to Anger | flail | @ The Silmarillion
+lotr:Troll Chieftain | Troll Foot | squash obj=boot color=#6a6a5a size=1.5 self drift=bones say="Mutton yesterday. $foe today." | @ The Return of the King (2003)
+lotr:Fëanor | Fire of the Silmarils | bomb color=#fff2c0 size=1.3 drift=gems aura=#fff2c0 say="Such deeds shall be the matter of song!" | @ The Silmarillion
+lotr:Fingolfin | Seven Wounds | rush color=#bfe9ff drift=snow aura=#bfe9ff say="Come forth, thou coward king!" | @ The Silmarillion: the duel with Morgoth
+lotr:Finwë | First King of the Noldor | disarm color=#ffd23f say="I followed Oromë west. You may go east." | @ The Silmarillion
+lotr:Finarfin | Host of the Valar | airstrike obj=arrow color=#ffd23f pose=call say="I turned back once. Not today." | @ The Silmarillion
+lotr:Maedhros | Left-Handed | iai neck color=#ff8a4b drift=gems say="I still have the better hand." | @ The Silmarillion
+lotr:Maglor | The Noldolantë | lullaby color=#8fd0ff drift=notes say="(sings of everything he ever lost)" | @ The Silmarillion
+lotr:Celegorm | The Fair Hunter | patronus kind=dog color=#f0e8d0 word=HOUND! say="My hound has your scent." | @ The Silmarillion
+lotr:Caranthir | Quickest to Anger | flail pace=1.3 say="Do NOT make me angrier!" | @ The Silmarillion
 lotr:Curufin | Angrist | disarm color=#c9b6ff say="I'll take that." | @ The Silmarillion
-lotr:Amrod | Twin Hunters | copycat color=#ff8a4b | @ The Silmarillion
-lotr:Amras | Twin Hunters | copycat color=#ffb347 | @ The Silmarillion
-lotr:Finrod Felagund | Song Against Song | horn mouth color=#ffe9a8 word="LA LAAA!" | @ The Silmarillion: the song duel with Sauron
-lotr:Turgon | Glamdring | iai color=#bfe9ff | @ The Silmarillion
-lotr:Aredhel | White Lady | rampage ride=horse self color=#ffffff word="GALLOP!" | @ The Silmarillion
-lotr:Idril Celebrindal | The Secret Way | pit | @ The Silmarillion
-lotr:Tuor | Ulmo's Wave | rampage ride=wave self | @ The Silmarillion
-lotr:Eärendil | Vingilot | bomb fly color=#e8f4ff size=1.4 star | @ The Silmarillion
+lotr:Amrod | Twin Hunters | copycat color=#ff8a4b say="I'm Amrod. He's Amras." | @ The Silmarillion
+lotr:Amras | Twin Hunters | copycat color=#ffb347 pace=1.15 say="I'm Amras. He's Amrod." | @ The Silmarillion
+lotr:Finrod Felagund | Song Against Song | horn mouth color=#ffe9a8 word="LA LAAA!" drift=notes sky=#2a2410 say="I chanted against Sauron. This is rehearsal." | @ The Silmarillion: the song duel with Sauron
+lotr:Turgon | Glamdring | iai color=#bfe9ff drift=snow say="The Hidden City stays hidden." | @ The Silmarillion
+lotr:Aredhel | White Lady | rampage ride=horse self color=#ffffff word=GALLOP! drift=petals say="I go where I please. Through you, if need be." | @ The Silmarillion
+lotr:Idril Celebrindal | The Secret Way | pit say="Every good city needs a back door." | @ The Silmarillion
+lotr:Tuor | Ulmo's Wave | rampage ride=wave self drift=drops say="Ulmo told me this would happen." | @ The Silmarillion
+lotr:Eärendil | Vingilot | bomb fly color=#e8f4ff size=1.4 star drift=gems sky=#06102e aura=#e8f4ff say="The morning star has risen!" | @ The Silmarillion
 lotr:Elwing | On White Wings | talons color=#f4f8ff dark=#c8d8e8 head=#ffffff say="Fly!" | @ The Silmarillion
-lotr:Dior Eluchíl | The Nauglamír | stare color=#ffe9a8 | @ The Silmarillion
-lotr:Lúthien Tinúviel | The Song That Put Morgoth to Sleep | lullaby color=#c9b6ff | @ The Silmarillion
-lotr:Beren Erchamion | A Leap from the Ground | piledriver word="BEREN!" | @ The Silmarillion
-lotr:Húrin Thalion | Day Shall Come Again | rush color=#ffd23f say="Day shall come again!" | @ The Silmarillion
-lotr:Túrin Turambar | Gurthang | greatsword color=#3a3a4a | @ The Silmarillion
-lotr:Nienor Níniel | Forgetting | dreamfall color=#8fd0ff | @ The Silmarillion
-lotr:Thingol | Aranrúth | iai color=#c9b6ff | @ The Silmarillion
-lotr:Melian | The Girdle | forcefield color=#8dffb0 | @ The Silmarillion
-lotr:Beleg Cúthalion | Strongbow | shoot one color=#2a2a34 | @ The Silmarillion
-lotr:Mablung | Heavy Hand | onepunch color=#c9a05a word="HEAVY HAND!" | @ The Silmarillion
-lotr:Huan the Hound | Greatest of Hounds | fetch word="GOOD BOY!" | @ The Silmarillion
-lotr:Carcharoth | The Red Maw | chomp color=#5a2a2a dark=#2a1010 self size=1.2 | @ The Silmarillion
-lotr:Glaurung | Dragon-Spell | stare fire color=#ffd23f | @ The Silmarillion
-lotr:Ancalagon the Black | Fall of Ancalagon | squash obj=fist color=#2a2a34 size=1.8 self word="CRUSH!" | @ The Silmarillion
-lotr:Gothmog (Lord of Balrogs) | Whips of Flame | lash color=#ff8a2a | @ The Silmarillion
-lotr:Ecthelion of the Fountain | Into the Fountain | piledriver word="SPLASH!" | @ The Fall of Gondolin
-lotr:Ar-Pharazôn | The Great Armament | airstrike obj=arrow pose=point color=#ffd23f | @ The Silmarillion
-lotr:Tar-Míriel | The Great Wave | rampage ride=wave color=#3a6a8a | @ The Silmarillion
-lotr:Amandil | Lord of Andúnië | disarm color=#8fd0ff | @ The Silmarillion
-lotr:Tar-Palantir | The Far-Sighted | quiz color=#ffb347 ask="THE PALANTÍR SEES" sub="What will happen to you next?" | @ The Silmarillion
-lotr:Tar-Aldarion | The Mariner King | hurl kind=barrel color=#8fd0ff | @ Unfinished Tales
-lotr:Manwë | Winds of Manwë | tempest color=#d8ecff | @ The Silmarillion
-lotr:Varda (Elbereth) | Kindler of the Stars | airstrike obj=star color=#ffffff pose=armsUp | @ The Silmarillion
-lotr:Ulmo | Lord of Waters | engulf color=#2f7ab8 word="GLUG!" | @ The Silmarillion
-lotr:Aulë | The Hammer of the Smith | squash obj=hammer size=1.6 pose=overhead word="AULË!" | @ The Silmarillion
-lotr:Yavanna | Giver of Fruits | tree color=#e0b84a leaf=#c8d8e8 | @ The Silmarillion: the Two Trees
+lotr:Dior Eluchíl | The Nauglamír | stare color=#ffe9a8 drift=gems say="My grandmother sang Morgoth to sleep. I just glare." | @ The Silmarillion
+lotr:Lúthien Tinúviel | The Song That Put Morgoth to Sleep | lullaby color=#6a7aff word=LÚTHIEN! drift=stars sky=#0c0a2a pace=.85 end=dance say="Sleep now, as the Dark Lord slept." | @ The Silmarillion
+lotr:Beren Erchamion | A Leap from the Ground | piledriver word=BEREN! say="Even now a Silmaril is in my hand!" | @ The Silmarillion
+lotr:Húrin Thalion | Day Shall Come Again | greatsword color=#ffd23f drift=sparks say="Day shall come again!" end=flex | @ The Silmarillion
+lotr:Túrin Turambar | Gurthang | greatsword color=#3a3a4a drift=crystals sky=#0c0a14 say="Master of doom, by doom not yet mastered!" | @ The Silmarillion
+lotr:Nienor Níniel | Forgetting | dreamfall color=#8fd0ff drift=drops say="Who am I? And who were you?" | @ The Silmarillion
+lotr:Thingol | Aranrúth | iai color=#c9b6ff say="I sit at home. The trouble comes to me." | @ The Silmarillion
+lotr:Melian | The Girdle | forcefield color=#8dffb0 drift=leaves say="None pass the Girdle unless I will it." | @ The Silmarillion
+lotr:Beleg Cúthalion | Strongbow | shoot one color=#2a2a34 drift=leaves say="The black arrow always comes back to me." | @ The Silmarillion
+lotr:Mablung | Heavy Hand | onepunch color=#c9a05a word="HEAVY HAND!" say="They call me Heavy Hand for a reason." | @ The Silmarillion
+lotr:Huan the Hound | Greatest of Hounds | fetch word="GOOD BOY!" drift=leaves say="(speaks three times in his life, and this is not one)" | @ The Silmarillion
+lotr:Carcharoth | The Red Maw | chomp color=#5a2a2a dark=#2a1010 self size=1.2 drift=gems sky=#2a0808 say="(swallowed a Silmaril, still hungry)" | @ The Silmarillion
+lotr:Glaurung | Dragon-Spell | stare fire color=#ffd23f drift=coins sky=#2a2006 say="Hail, $foe. Well met. Look at me." | @ The Silmarillion
+lotr:Ancalagon the Black | Fall of Ancalagon | squash obj=fist color=#2a2a34 size=1.8 self word=CRUSH! drift=stones sky=#0a0606 pace=.8 say="The sun itself goes dark." | @ The Silmarillion
+lotr:Gothmog (Lord of Balrogs) | Whips of Flame | lash color=#ff8a2a pace=1.1 drift=embers say="Fëanor fell to me. You will not take long." | @ The Silmarillion
+lotr:Ecthelion of the Fountain | Into the Fountain | engulf color=#8fd0ff word=SPLASH! drift=drops say="We both go in. Only I come out." | @ The Fall of Gondolin
+lotr:Ar-Pharazôn | The Great Armament | airstrike obj=arrow pose=point color=#ffd23f say="I sailed against the gods. Who are you?" | @ The Silmarillion
+lotr:Tar-Míriel | The Great Wave | rampage ride=wave color=#3a6a8a drift=drops say="The wave comes for us all." | @ The Silmarillion
+lotr:Amandil | Lord of Andúnië | disarm color=#8fd0ff say="One last voyage, and you are not invited." | @ The Silmarillion
+lotr:Tar-Palantir | The Far-Sighted | quiz color=#ffb347 ask="THE PALANTÍR SEES" sub="What will happen to you next?" say="I saw this coming an age ago." | @ The Silmarillion
+lotr:Tar-Aldarion | The Mariner King | hurl kind=barrel color=#8fd0ff drift=drops say="All hands! Cargo overboard!" | @ Unfinished Tales
+lotr:Manwë | Winds of Manwë | talons color=#ffffff dark=#c8dcf0 head=#ffffff cry=WHOOOSH! drift=feathers sky=#2a4a6a aura=#d8ecff say="The winds of the world carry my word." | @ The Silmarillion
+lotr:Varda (Elbereth) | Kindler of the Stars | airstrike obj=star color=#ffffff pose=armsUp drift=stars sky=#04041e aura=#ffffff say="I kindled every star you have ever seen." | @ The Silmarillion
+lotr:Ulmo | Lord of Waters | engulf color=#2f7ab8 word=GLUG! drift=bubbles sky=#04203a say="I am in every river, and now in your boots." | @ The Silmarillion
+lotr:Aulë | The Hammer of the Smith | squash obj=hammer size=1.6 pose=overhead word=AULË! drift=stones sky=#2a1a0a say="I made the Dwarves. I can unmake you." | @ The Silmarillion
+lotr:Yavanna | Giver of Fruits | tree color=#e0b84a leaf=#c8d8e8 drift=petals sky=#1e2a06 say="The forest remembers every axe." | @ The Silmarillion: the Two Trees
 lotr:Námo (Mandos) | The Doom of Mandos | souls color=#c9b6ff say="Your doom is spoken." | @ The Silmarillion
-lotr:Vairë | Woven Into the Tapestry | paper color=#c98bff | @ The Silmarillion
-lotr:Irmo (Lórien) | Gardens of Lórien | dreamfall color=#8dffb0 | @ The Silmarillion
+lotr:Vairë | Woven Into the Tapestry | paper color=#c98bff drift=fluff sky=#1a0a2a say="Your thread ends here." | @ The Silmarillion
+lotr:Irmo (Lórien) | Gardens of Lórien | dreamfall color=#8dffb0 drift=petals aura=#8dffb0 pace=.85 say="Rest in my gardens." | @ The Silmarillion
 lotr:Estë | Rest | lullaby color=#d8d0e8 say="Rest." | @ The Silmarillion
-lotr:Nienna | A Thousand Tears | bubbles color=#8fd0ff | @ The Silmarillion
-lotr:Oromë | The Valaróma | horn trim=#ffe9a8 word="VALARÓMA!" | @ The Silmarillion
-lotr:Vána | Ever-Young | kiss color=#ff8fc8 | @ The Silmarillion
-lotr:Tulkas | Laughs While Wrestling | piledriver word="HA HA HA!" | @ The Silmarillion
-lotr:Nessa | Swifter Than Deer | patronus kind=doe color=#d8ffb0 word="CATCH ME!" | @ The Silmarillion
-lotr:Ossë | Storm at Sea | tempest color=#58a8c8 | @ The Silmarillion
-lotr:Uinen | Lady of the Calms | lullaby color=#58c8c0 | @ The Silmarillion
-lotr:Arien | The Sun | bomb fly color=#ffb347 size=1.6 | @ The Silmarillion
-lotr:Tilion | The Moon | squash obj=moon size=1.5 pose=lift word="MOON!" | @ The Silmarillion
+lotr:Nienna | A Thousand Tears | engulf color=#7a9ac8 word=... drift=drops sky=#101a2e pace=.8 say="I weep for you already." | @ The Silmarillion
+lotr:Oromë | The Valaróma | horn trim=#ffe9a8 word=VALARÓMA! drift=leaves sky=#16260a say="The Hunt is up!" | @ The Silmarillion
+lotr:Vána | Ever-Young | lullaby color=#ff8fc8 word=BLOOM! drift=petals sky=#2e1a26 say="Flowers open when I pass. You close." | @ The Silmarillion
+lotr:Tulkas | Laughs While Wrestling | pieces word="HA HA HA!" drift=fluff aura=#ffd23f end=laugh say="Ha! Is that all? Ha ha ha!" | @ The Silmarillion
+lotr:Nessa | Swifter Than Deer | patronus kind=doe color=#d8ffb0 word="CATCH ME!" drift=leaves end=dance say="Catch me if you can dance!" | @ The Silmarillion
+lotr:Ossë | Storm at Sea | tempest color=#58a8c8 drift=drops sky=#06182a pace=1.3 say="I love a good storm!" | @ The Silmarillion
+lotr:Uinen | Lady of the Calms | lullaby color=#58c8c0 drift=bubbles say="Hush, husband. Hush, sea. Hush, you." | @ The Silmarillion
+lotr:Arien | The Sun | bomb fly color=#ffb347 size=1.6 drift=embers say="Do not look straight at me." | @ The Silmarillion
+lotr:Tilion | The Moon | squash obj=moon size=1.5 pose=lift word=MOON! drift=moons sky=#060a20 say="Late again, but worth the wait!" | @ The Silmarillion
 
 // Harry Potter, second batch
 harrypotter:Harry Potter | Expecto Patronum | patronus kind=stag say="Expecto Patronum!" drift=sparks color=#dfeeff end=stand | @ https://harrypotter.fandom.com/wiki/Patronus_Charm
@@ -1169,183 +1169,183 @@ harrypotter:Obscurus | Black Storm | inhale color=#1a1a24 word=FWOOSH! drift=emb
 harrypotter:Fluffy | Three Heads, One Snack | chomp color=#5a4030 dark=#3a2a20 self size=1.3 word="CHOMP! x3" say="Grrr! Grrr! Grrr!" | @ Philosopher's Stone (2001)
 
 // Pokémon, second batch: the last stage of a move they are known for
-pokemon:Bulbasaur | Vine Whip | lash color=#5dbf5a | @ Pokémon
-pokemon:Charmander | What? Charmander Is Evolving! | evolve color=#ff9a3c word="CHARMELEON!" | @ Pokémon
-pokemon:Charmeleon | Flamethrower | toasty color=#ff8a2a word="FLAMETHROWER!" | @ Pokémon
-pokemon:Wartortle | Rapid Spin | spindash color=#4a7ac8 glow=#bfe9ff | @ Pokémon
-pokemon:Caterpie | String Shot | webbed card="FROM CATERPIE" | @ Pokémon
-pokemon:Metapod | Harden. Harden. Harden. | evolve color=#8dff6a word="BUTTERFREE!" | @ Pokémon
-pokemon:Butterfree | Sleep Powder | lullaby color=#c9b6ff | @ Pokémon
-pokemon:Butterfree|Gigantamax Butterfree | G-Max Befuddle | whirl color=#c9b6ff word="BEFUDDLED!" | @ Pokémon Sword and Shield
-pokemon:Weedle | What? Weedle Is Evolving! | evolve color=#ffd23f word="KAKUNA!" | @ Pokémon
-pokemon:Kakuna | One Angry Beedrill | evolve color=#ffb347 word="BEEDRILL!" | @ Pokémon
-pokemon:Beedrill | Twineedle | swarm kind=bee color=#ffd23f word="TWINEEDLE!" | @ Pokémon
-pokemon:Beedrill|Mega Beedrill | Fell Stinger | rush color=#ffd23f through | @ Pokémon Omega Ruby and Alpha Sapphire
-pokemon:Pidgey | Sand Attack | tempest sand color=#d8b88a | @ Pokémon
-pokemon:Pidgeotto | Gust | tempest color=#d8ecff | @ Pokémon
-pokemon:Pidgeot | Sky Attack | talons self color=#c9945a dark=#8a5a30 head=#f4e0b8 | @ Pokémon
-pokemon:Pidgeot|Mega Pidgeot | Hurricane | whirl color=#d8ecff word="HURRICANE!" | @ Pokémon Omega Ruby and Alpha Sapphire
-pokemon:Rattata | Top Percentage | leaper | @ Pokémon: Youngster Joey's Rattata
-pokemon:Raticate | Super Fang | chomp kind=plain color=#b8804a self word="SUPER FANG!" | @ Pokémon
-pokemon:Spearow | The Whole Flock | swarm kind=crow color=#a85a3a word="SPEAROW!" | @ Pokémon, the first episode
-pokemon:Fearow | Drill Run | rampage ride=spark self color=#d8b88a word="DRILL!" | @ Pokémon
-pokemon:Ekans | Wrap | choke hand | @ Pokémon
-pokemon:Arbok | Glare | stare color=#c98bff | @ Pokémon
-pokemon:Sandshrew | Dig | phase color=#d8b88a word="DIG!" | @ Pokémon
-pokemon:Sandshrew|Alolan Sandshrew | Ice Ball | spindash color=#bfe4ff glow=#ffffff | @ Pokémon Sun and Moon
-pokemon:Sandslash | Sandstorm | tempest sand color=#c9a05a | @ Pokémon
-pokemon:Sandslash|Alolan Sandslash | Icicle Spear | airstrike obj=blade flat color=#bfe9ff | @ Pokémon Sun and Moon
-pokemon:Nidoran♀ | Double Kick | flurry color=#8fb8e8 | @ Pokémon
-pokemon:Nidorina | Bite | chomp kind=plain color=#6aa0c8 self | @ Pokémon
-pokemon:Nidoqueen | Superpower | piledriver word="SUPERPOWER!" | @ Pokémon
-pokemon:Nidoran♂ | Horn Attack | launch color=#c98bff | @ Pokémon
-pokemon:Nidorino | What? Nidorino Is Evolving! | evolve color=#c98bff word="NIDOKING!" | @ Pokémon
-pokemon:Nidoking | Earthquake | quake glow=#c98bff word="EARTHQUAKE!" | @ Pokémon
-pokemon:Clefable | Moonblast | squash obj=moon | @ Pokémon
-pokemon:Vulpix | Fire Spin | whirl color=#ff8a2a word="FIRE SPIN!" | @ Pokémon
-pokemon:Vulpix|Alolan Vulpix | Powder Snow | shatter | @ Pokémon Sun and Moon
-pokemon:Ninetales | Thousand-Year Curse | swarm kind=ghost color=#ff9a3c word="CURSED!" | @ the Pokédex: touching a tail brings a 1,000-year curse
-pokemon:Ninetales|Alolan Ninetales | Aurora Beam | beam from=mouth color=#bfe9ff size=1.3 coil | @ Pokémon Sun and Moon
-pokemon:Wigglytuff | Hyper Voice | horn mouth color=#ff8fc8 word="WIGGLYYY!" | @ Pokémon
-pokemon:Zubat | A Wild Zubat Appeared. Again. | swarm kind=crow color=#6a5aa8 word="ZUBAT! ZUBAT!" | @ Pokémon: every cave
-pokemon:Golbat | Leech Life | souls close color=#8dff6a | @ Pokémon
-pokemon:Oddish | Absorb | souls color=#8dff6a | @ Pokémon
+pokemon:Bulbasaur | Vine Whip | lash color=#5dbf5a drift=leaves say="Bulba... SAUR!" | @ Pokémon
+pokemon:Charmander | What? Charmander Is Evolving! | evolve color=#ff9a3c word=CHARMELEON! drift=embers say="Char! Char!" | @ Pokémon
+pokemon:Charmeleon | Flamethrower | toasty color=#ff8a2a word=FLAMETHROWER! drift=embers say="Charrr... MELEON!" | @ Pokémon
+pokemon:Wartortle | Rapid Spin | spindash color=#4a7ac8 glow=#bfe9ff drift=drops say="War-TOR-tle!" | @ Pokémon
+pokemon:Caterpie | String Shot | webbed card="FROM CATERPIE" drift=webs say="Caterpie? Pie!" | @ Pokémon
+pokemon:Metapod | Harden. Harden. Harden. | evolve color=#8dff6a word=BUTTERFREE! drift=leaves say="(stares, unmoving)" | @ Pokémon
+pokemon:Butterfree | Sleep Powder | lullaby color=#c9b6ff drift=fluff say="Freee! Freee!" | @ Pokémon
+pokemon:Butterfree|Gigantamax Butterfree | G-Max Befuddle | whirl color=#c9b6ff word=BEFUDDLED! drift=sparks sky=#1a0a2e say="FREEEEEE!" | @ Pokémon Sword and Shield
+pokemon:Weedle | What? Weedle Is Evolving! | evolve color=#ffd23f word=KAKUNA! drift=leaves say="Weedle! Weeee!" | @ Pokémon
+pokemon:Kakuna | One Angry Beedrill | evolve color=#ffb347 word=BEEDRILL! say="Kakuna. Ka. Ku. Na." | @ Pokémon
+pokemon:Beedrill | Twineedle | swarm kind=bee color=#ffd23f word=TWINEEDLE! drift=flies say="Bzzz! Beedrill!" | @ Pokémon
+pokemon:Beedrill|Mega Beedrill | Fell Stinger | rush color=#ffd23f through aura=#ffd23f pace=1.3 say="BZZZZZ-DRILL!" | @ Pokémon Omega Ruby and Alpha Sapphire
+pokemon:Pidgey | Sand Attack | tempest sand color=#d8b88a drift=feathers say="Pidge! Pidgey!" | @ Pokémon
+pokemon:Pidgeotto | Gust | tempest color=#d8ecff drift=feathers say="Pidge-OTTO!" | @ Pokémon
+pokemon:Pidgeot | Sky Attack | talons self color=#c9945a dark=#8a5a30 head=#f4e0b8 drift=feathers say="Pidgeooo!" | @ Pokémon
+pokemon:Pidgeot|Mega Pidgeot | Hurricane | whirl color=#d8ecff word=HURRICANE! drift=feathers sky=#1a2e44 pace=1.25 aura=#ffe9a8 say="PIDGEOOOOT!" | @ Pokémon Omega Ruby and Alpha Sapphire
+pokemon:Rattata | Top Percentage | leaper pace=1.3 say="Rat-ta-ta!" | @ Pokémon: Youngster Joey's Rattata
+pokemon:Raticate | Super Fang | chomp kind=plain color=#b8804a self word="SUPER FANG!" say="Raticate! Cate!" | @ Pokémon
+pokemon:Spearow | The Whole Flock | swarm kind=crow color=#a85a3a word=SPEAROW! say="Spear! Spear! Spearow!" | @ Pokémon, the first episode
+pokemon:Fearow | Drill Run | rampage ride=spark self color=#d8b88a word=DRILL! drift=feathers say="Feeear-OW!" | @ Pokémon
+pokemon:Ekans | Wrap | choke hand say="Ekansss. (read it backwards)" | @ Pokémon
+pokemon:Arbok | Glare | stare color=#c98bff drift=eyes say="Charrr-bok!" | @ Pokémon
+pokemon:Sandshrew | Dig | phase color=#d8b88a word=DIG! drift=stones say="Shrew! Sandshrew!" | @ Pokémon
+pokemon:Sandshrew|Alolan Sandshrew | Ice Ball | spindash color=#bfe4ff glow=#ffffff drift=snow say="Sandshrew! Brrr!" | @ Pokémon Sun and Moon
+pokemon:Sandslash | Sandstorm | tempest sand color=#c9a05a say="Sand! SLASH!" | @ Pokémon
+pokemon:Sandslash|Alolan Sandslash | Icicle Spear | airstrike obj=blade flat color=#bfe9ff drift=snow say="Slash! (tinkle, tinkle)" | @ Pokémon Sun and Moon
+pokemon:Nidoran♀ | Double Kick | flurry color=#8fb8e8 say="Nido! Nido!" | @ Pokémon
+pokemon:Nidorina | Bite | chomp kind=plain color=#6aa0c8 self say="Nidoriii-na!" | @ Pokémon
+pokemon:Nidoqueen | Superpower | piledriver word=SUPERPOWER! end=hips say="Nido-QUEEN!" | @ Pokémon
+pokemon:Nidoran♂ | Horn Attack | launch color=#c98bff say="Nido-ran-ran!" | @ Pokémon
+pokemon:Nidorino | What? Nidorino Is Evolving! | evolve color=#c98bff word=NIDOKING! say="Rino! Nidorino!" | @ Pokémon
+pokemon:Nidoking | Earthquake | quake glow=#c98bff word=EARTHQUAKE! drift=stones say="NIDO-KING!" | @ Pokémon
+pokemon:Clefable | Moonblast | squash obj=moon drift=moons say="Clefaaable!" | @ Pokémon
+pokemon:Vulpix | Fire Spin | whirl color=#ff8a2a word="FIRE SPIN!" drift=embers say="Vul! Vulpix!" | @ Pokémon
+pokemon:Vulpix|Alolan Vulpix | Powder Snow | shatter drift=snow say="Vul... pix! (a cold little sneeze)" | @ Pokémon Sun and Moon
+pokemon:Ninetales | Thousand-Year Curse | swarm kind=ghost color=#ff9a3c word=CURSED! drift=embers say="Niiine... tales." | @ the Pokédex: touching a tail brings a 1,000-year curse
+pokemon:Ninetales|Alolan Ninetales | Aurora Beam | beam from=mouth color=#bfe9ff size=1.3 coil drift=snow say="Ninetaaales." | @ Pokémon Sun and Moon
+pokemon:Wigglytuff | Hyper Voice | horn mouth color=#ff8fc8 word=WIGGLYYY! drift=notes say="Wiggly! Tuff!" | @ Pokémon
+pokemon:Zubat | A Wild Zubat Appeared. Again. | swarm kind=crow color=#6a5aa8 word="ZUBAT! ZUBAT!" drift=bats say="Zubat! Zubat! Zubat! Zubat!" | @ Pokémon: every cave
+pokemon:Golbat | Leech Life | souls close color=#8dff6a drift=bats say="Gol-BAT!" | @ Pokémon
+pokemon:Oddish | Absorb | souls color=#8dff6a drift=leaves say="Oddish, oddish!" | @ Pokémon
 pokemon:Gloom | That Smell | curse color=#c9b84a say="Gloooom." | @ the Pokédex: the smell of its nectar makes people faint
-pokemon:Vileplume | Petal Dance | lullaby color=#ff6a5a word="PETALS!" | @ Pokémon
-pokemon:Paras | Spore | lullaby color=#ffb347 | @ Pokémon
-pokemon:Parasect | The Mushroom Is in Charge | drag color=#ff8a5a eyes=#ffffff | @ the Pokédex: the mushroom controls the host
-pokemon:Venonat | Psybeam | beam from=eyes color=#ff8fc8 | @ Pokémon
-pokemon:Venomoth | Silver Wind | whirl color=#d8d0f0 word="FLUTTER!" | @ Pokémon
-pokemon:Diglett | Whatever Is Under There | plant color=#a8683a word="DIGLETT!" | @ Pokémon: nobody has seen its lower half
-pokemon:Dugtrio | Fissure | pit | @ Pokémon
-pokemon:Persian | Pay Day | airstrike obj=star color=#ffd23f | @ Pokémon
+pokemon:Vileplume | Petal Dance | lullaby color=#ff6a5a word=PETALS! drift=petals say="Vile! Vileplume!" | @ Pokémon
+pokemon:Paras | Spore | lullaby color=#ffb347 say="Paras, paras..." | @ Pokémon
+pokemon:Parasect | The Mushroom Is in Charge | drag color=#ff8a5a eyes=#ffffff drift=fluff say="(the mushroom says nothing)" | @ the Pokédex: the mushroom controls the host
+pokemon:Venonat | Psybeam | beam from=eyes color=#ff8fc8 drift=eyes say="Veno! Venonat!" | @ Pokémon
+pokemon:Venomoth | Silver Wind | whirl color=#d8d0f0 word=FLUTTER! drift=fluff say="Venomoth! Moth!" | @ Pokémon
+pokemon:Diglett | Whatever Is Under There | plant color=#a8683a word=DIGLETT! drift=stones say="Diglett dig! Diglett dig!" | @ Pokémon: nobody has seen its lower half
+pokemon:Dugtrio | Fissure | pit say="Trio! Trio! Trio!" | @ Pokémon
+pokemon:Persian | Pay Day | airstrike obj=star color=#ffd23f drift=coins say="Purrr-sian." | @ Pokémon
 pokemon:Psyduck | Headache | launch color=#ffd23f say="Psy... duck?" | @ Pokémon
-pokemon:Golduck | Hydro Pump | rampage ride=wave color=#58b8ff | @ Pokémon
-pokemon:Mankey | Thrash | flail | @ Pokémon
-pokemon:Primeape | Rage | rush fists color=#ff8a4b | @ Pokémon
-pokemon:Growlithe | Good Boy, Bad Mood | fetch color=#ff8a2a | @ Pokémon
-pokemon:Arcanine | Extreme Speed | iai color=#ffb347 | @ Pokémon
-pokemon:Poliwag | Hypnosis | stare color=#8fd0ff | @ Pokémon: the swirl on its belly
-pokemon:Poliwhirl | Bubble Beam | engulf color=#58b8ff word="BLOOP!" | @ Pokémon
-pokemon:Poliwrath | Submission | piledriver word="SUBMISSION!" | @ Pokémon
-pokemon:Abra | Teleport | portal color=#ffd23f | @ Pokémon
-pokemon:Kadabra | Spoon Bending | hurl color=#c98bff word="PSYCHIC!" | @ Pokémon
-pokemon:Machop | Seismic Toss | piledriver word="SEISMIC TOSS!" | @ Pokémon
-pokemon:Machoke | Vital Throw | flail | @ Pokémon
-pokemon:Bellsprout | Razor Leaf | airstrike obj=blade flat color=#5dbf5a | @ Pokémon
-pokemon:Weepinbell | Acid | engulf color=#a8d84a word="ACID!" | @ Pokémon
-pokemon:Victreebel | Swallowed Whole | inhale color=#8dbf5a word="GULP!" | @ Pokémon: it kept swallowing James
-pokemon:Tentacool | Poison Sting | shoot one color=#c98bff | @ Pokémon
-pokemon:Tentacruel | Eighty Tentacles | drag color=#4a8ac8 eyes=#ff5a4b | @ the Pokédex
-pokemon:Geodude | Rollout | spindash color=#8a8078 glow=#d8cbb4 | @ Pokémon
-pokemon:Graveler | Rock Slide | hurl word="ROCK SLIDE!" | @ Pokémon
-pokemon:Golem | Explosion | fuse color=#ff9a3c | @ Pokémon
-pokemon:Ponyta | Flame Charge | rampage ride=horse self color=#ffd8a0 | @ Pokémon
-pokemon:Rapidash | Blaze Rush | rampage ride=horse self color=#ffb347 word="GALLOP!" | @ Pokémon
+pokemon:Golduck | Hydro Pump | rampage ride=wave color=#58b8ff drift=drops say="Gol! DUCK!" | @ Pokémon
+pokemon:Mankey | Thrash | flail pace=1.3 say="Mankey! Man! Key!" | @ Pokémon
+pokemon:Primeape | Rage | rush fists color=#ff8a4b pace=1.25 say="PRIME! APE! PRIME! APE!" | @ Pokémon
+pokemon:Growlithe | Good Boy, Bad Mood | fetch color=#ff8a2a drift=embers say="Growl! Growlithe!" | @ Pokémon
+pokemon:Arcanine | Extreme Speed | iai color=#ffb347 drift=embers say="Arrrca-NINE!" | @ Pokémon
+pokemon:Poliwag | Hypnosis | stare color=#8fd0ff say="Poli, poli, wag!" | @ Pokémon: the swirl on its belly
+pokemon:Poliwhirl | Bubble Beam | engulf color=#58b8ff word=BLOOP! drift=bubbles say="Poli! WHIRL!" | @ Pokémon
+pokemon:Poliwrath | Submission | piledriver word=SUBMISSION! drift=drops end=flex say="Poli-WRATH!" | @ Pokémon
+pokemon:Abra | Teleport | portal color=#ffd23f drift=sparks say="Zzz... abra..." | @ Pokémon
+pokemon:Kadabra | Spoon Bending | hurl color=#c98bff word=PSYCHIC! say="Kadabra! (bends spoon)" | @ Pokémon
+pokemon:Machop | Seismic Toss | piledriver word="SEISMIC TOSS!" say="Chop! Machop!" | @ Pokémon
+pokemon:Machoke | Vital Throw | flail end=flex say="Maaa-CHOKE!" | @ Pokémon
+pokemon:Bellsprout | Razor Leaf | airstrike obj=blade flat color=#5dbf5a drift=leaves say="Bell! Bellsprout!" | @ Pokémon
+pokemon:Weepinbell | Acid | engulf color=#a8d84a word=ACID! say="Weepin... BELL!" | @ Pokémon
+pokemon:Victreebel | Swallowed Whole | inhale color=#8dbf5a word=GULP! drift=leaves say="VICTREEEEEE!" | @ Pokémon: it kept swallowing James
+pokemon:Tentacool | Poison Sting | shoot one color=#c98bff drift=bubbles say="Tenta, tenta. Cool." | @ Pokémon
+pokemon:Tentacruel | Eighty Tentacles | drag color=#4a8ac8 eyes=#ff5a4b drift=bubbles say="Tenta-CRUEL!" | @ the Pokédex
+pokemon:Geodude | Rollout | spindash color=#8a8078 glow=#d8cbb4 say="Geo! Dude!" | @ Pokémon
+pokemon:Graveler | Rock Slide | hurl word="ROCK SLIDE!" drift=stones say="Grav! Graveler!" | @ Pokémon
+pokemon:Golem | Explosion | fuse color=#ff9a3c drift=stones say="GOOO-LEM!" | @ Pokémon
+pokemon:Ponyta | Flame Charge | rampage ride=horse self color=#ffd8a0 drift=embers say="Neigh! Ponyta!" | @ Pokémon
+pokemon:Rapidash | Blaze Rush | rampage ride=horse self color=#ffb347 word=GALLOP! drift=embers pace=1.3 say="Rapi-DAAASH!" | @ Pokémon
 pokemon:Slowpoke | Yawn | lullaby color=#ff8fc8 say="...slow?" | @ Pokémon
-pokemon:Slowbro | Shell Slam | squash obj=hammer color=#c8b8a0 word="...BONK!" | @ Pokémon
-pokemon:Slowbro|Mega Slowbro | Withdrawn | spindash color=#c8b8a0 glow=#ff8fc8 | @ Pokémon Omega Ruby and Alpha Sapphire
-pokemon:Slowbro|Galarian Slowbro | Shell Side Arm | shoot one color=#c98bff | @ Pokémon Sword and Shield
-pokemon:Magnemite | Thunder Shock | zap color=#ffe45c | @ Pokémon
-pokemon:Magneton | Magnet Rise | hurl kind=barrel color=#ffe45c | @ Pokémon
-pokemon:Farfetch'd | Leek Slap | clonk kind=cane color=#8dd05a word="LEEK!" | @ Pokémon
-pokemon:Farfetch'd|Galarian Farfetch'd | Meteor Assault | rush color=#8dd05a | @ Pokémon Sword and Shield
-pokemon:Doduo | Double Hit | flurry color=#c9945a | @ Pokémon
-pokemon:Dodrio | Tri Attack | rush color=#ffb347 air | @ Pokémon
-pokemon:Seel | Icy Wind | tempest ice color=#d8f4ff | @ Pokémon
-pokemon:Dewgong | Sheer Cold | shatter | @ Pokémon
-pokemon:Grimer | Sludge | engulf color=#8a5aa8 word="BLORP!" | @ Pokémon
-pokemon:Muk | Sludge Hug | engulf color=#7a3f9a word="HUG!" | @ Pokémon: the friendly Muk that flattens Professor Oak
-pokemon:Muk|Alolan Muk | Toxic Rainbow | bomb color=#c98bff | @ Pokémon Sun and Moon
-pokemon:Shellder | Clamp | chomp kind=plain color=#8a5aa8 self word="CLAMP!" | @ Pokémon
-pokemon:Cloyster | Spike Cannon | airstrike obj=blade flat color=#b8a8d8 | @ Pokémon
-pokemon:Gastly | Lick | curse color=#a65cff | @ Pokémon
-pokemon:Haunter | From the Wall | phase color=#a65cff word="BOO!" | @ Pokémon
-pokemon:Onix | Bind | flail | @ Pokémon
-pokemon:Drowzee | Nose for Dreams | souls color=#ffd23f | @ the Pokédex: it eats dreams through its nose
+pokemon:Slowbro | Shell Slam | squash obj=hammer color=#c8b8a0 word=...BONK! pace=.7 say="Slow... ... ...bro." | @ Pokémon
+pokemon:Slowbro|Mega Slowbro | Withdrawn | spindash color=#c8b8a0 glow=#ff8fc8 pace=.8 drift=bubbles say="(content noises from inside the shell)" | @ Pokémon Omega Ruby and Alpha Sapphire
+pokemon:Slowbro|Galarian Slowbro | Shell Side Arm | shoot one color=#c98bff pace=.85 say="Slow... ... ...bang." | @ Pokémon Sword and Shield
+pokemon:Magnemite | Thunder Shock | zap color=#ffe45c drift=sparks say="Bzzt. Magnemite. Bzzt." | @ Pokémon
+pokemon:Magneton | Magnet Rise | hurl kind=barrel color=#ffe45c drift=sparks say="Magne! Magne! Magneton!" | @ Pokémon
+pokemon:Farfetch'd | Leek Slap | clonk kind=cane color=#8dd05a word=LEEK! drift=feathers say="Farfetch'd! Fetch'd!" | @ Pokémon
+pokemon:Farfetch'd|Galarian Farfetch'd | Meteor Assault | rush color=#8dd05a pace=.85 say="FAR! FETCH! 'D!" | @ Pokémon Sword and Shield
+pokemon:Doduo | Double Hit | flurry color=#c9945a say="Do! Duo!" | @ Pokémon
+pokemon:Dodrio | Tri Attack | rush color=#ffb347 air drift=feathers say="Do! Dri! O! (all three at once)" | @ Pokémon
+pokemon:Seel | Icy Wind | tempest ice color=#d8f4ff drift=snow say="Seel! Seel! Arf!" | @ Pokémon
+pokemon:Dewgong | Sheer Cold | shatter drift=snow say="Dewww-gong!" | @ Pokémon
+pokemon:Grimer | Sludge | engulf color=#8a5aa8 word=BLORP! drift=flies say="Griiimer..." | @ Pokémon
+pokemon:Muk | Sludge Hug | engulf color=#7a3f9a word=HUG! drift=flies say="Muuuuuk." | @ Pokémon: the friendly Muk that flattens Professor Oak
+pokemon:Muk|Alolan Muk | Toxic Rainbow | bomb color=#c98bff drift=gems say="MUK! (in seven colours)" | @ Pokémon Sun and Moon
+pokemon:Shellder | Clamp | chomp kind=plain color=#8a5aa8 self word=CLAMP! drift=bubbles say="Shell! Der! (sticks tongue out)" | @ Pokémon
+pokemon:Cloyster | Spike Cannon | airstrike obj=blade flat color=#b8a8d8 drift=gems say="Cloy-STER!" | @ Pokémon
+pokemon:Gastly | Lick | curse color=#a65cff say="Gaaaast-ly..." | @ Pokémon
+pokemon:Haunter | From the Wall | phase color=#a65cff word=BOO! drift=eyes say="Haunt! Haunt! Haunter!" | @ Pokémon
+pokemon:Onix | Bind | flail drift=stones say="Ooo-NIX!" | @ Pokémon
+pokemon:Drowzee | Nose for Dreams | souls color=#ffd23f pace=.85 say="Drow... zee... drow... zee..." | @ the Pokédex: it eats dreams through its nose
 pokemon:Hypno | Watch the Pendulum | lullaby color=#ffd23f say="Watch closely..." | @ Pokémon
-pokemon:Krabby | Vice Grip | pieces word="SNIP!" | @ Pokémon
-pokemon:Kingler | Guillotine | iai neck color=#ff8a4b | @ Pokémon
-pokemon:Kingler|Gigantamax Kingler | G-Max Foam Burst | engulf color=#d8ecff word="FOAM!" | @ Pokémon Sword and Shield
-pokemon:Exeggcute | Egg Bomb | bomb color=#ffb8c8 | @ Pokémon
-pokemon:Exeggutor | Wood Hammer | tree wood=#a8783a word="WOOD HAMMER!" | @ Pokémon
-pokemon:Exeggutor|Alolan Exeggutor | Very Long Neck | flick color=#8dbf5a word="BONK!" | @ Pokémon Sun and Moon
-pokemon:Cubone | Bonemerang | clonk kind=cane color=#f4f1e4 word="BONE!" | @ Pokémon
-pokemon:Marowak | Bone Rush | flurry color=#f4f1e4 word="BONE RUSH!" | @ Pokémon
-pokemon:Marowak|Alolan Marowak | Shadow Bone | whirl color=#8dff9a word="SHADOW BONE!" | @ Pokémon Sun and Moon
-pokemon:Hitmonchan | Three Elemental Punches | flurry fin=uppercut color=#ff8a4b word="K.O. PUNCH!" | @ Pokémon: Fire, Ice and Thunder Punch
-pokemon:Lickitung | Lick | lash color=#ff8fc8 word="SLURP!" | @ Pokémon
-pokemon:Koffing | Self-Destruct | fuse color=#a65cff | @ Pokémon
-pokemon:Weezing | Smokescreen | blackout color=#c98bff word=COUGH,WHEEZE,COUGH,THUD,WHEEZE | @ Pokémon
-pokemon:Rhyhorn | Take Down | rampage ride=boar color=#8a8f98 | @ the Pokédex: once it starts to run it cannot turn
-pokemon:Rhydon | Horn Drill | plant color=#8a8f98 word="DRILL!" | @ Pokémon
-pokemon:Chansey | Egg to the Face | pie color=#ffe0ec word="EGG!" | @ Pokémon: Soft-Boiled, thrown
-pokemon:Tangela | All Vines | drag color=#3f6ac8 eyes=#ffffff | @ Pokémon
-pokemon:Kangaskhan | Dizzy Punch | rush fists color=#c9945a | @ Pokémon
-pokemon:Kangaskhan|Mega Kangaskhan | Parental Bond | copycat color=#c9945a word="BOTH OF US!" | @ Pokémon X and Y
-pokemon:Horsea | Ink | blackout color=#8fd0ff word=PFFT,SPLAT,EEK,THUD,BLUB | @ Pokémon
-pokemon:Seadra | Whirlpool | whirl color=#58b8ff word="WHIRLPOOL!" | @ Pokémon
-pokemon:Goldeen | Horn Drill | launch color=#ff8a5a | @ Pokémon
-pokemon:Seaking | Waterfall | rampage ride=wave self color=#58b8ff | @ Pokémon
-pokemon:Staryu | Swift | airstrike obj=star flat color=#ffd23f | @ Pokémon
-pokemon:Starmie | Power Gem | zap color=#ff5a8a | @ Pokémon
-pokemon:Mr. Mime | Light Screen | forcefield color=#ffb8dc | @ Pokémon
-pokemon:Jynx | Lovely Kiss | kiss color=#c98bff | @ Pokémon
-pokemon:Electabuzz | Thunder Punch | onepunch color=#ffe45c glow=#ffe45c word="THUNDER PUNCH!" | @ Pokémon
-pokemon:Magmar | Lava Plume | toasty color=#ff6a2a word="LAVA PLUME!" | @ Pokémon
-pokemon:Pinsir | Guillotine | pieces word="SNAP!" | @ Pokémon
-pokemon:Pinsir|Mega Pinsir | Aerial Guillotine | iai cuts=1 color=#c9b88a | @ Pokémon X and Y
-pokemon:Tauros | Stampede | rampage ride=boar color=#a86a3a word="STAMPEDE!" | @ Pokémon
-pokemon:Magikarp | Splash | splash | @ Pokémon: and then it was a Gyarados
-pokemon:Lapras | Perish Song | horn mouth color=#8fd0ff word="LAAAAA!" | @ Pokémon
-pokemon:Lapras|Gigantamax Lapras | G-Max Resonance | shatter | @ Pokémon Sword and Shield
-pokemon:Ditto | Transform | copycat color=#c98bff word="DITTO!" | @ Pokémon
-pokemon:Eevee | But Which One? | evolve color=#ffd8a0 word="SURPRISE!" | @ Pokémon: eight evolutions
-pokemon:Eevee|Gigantamax Eevee | G-Max Cuddle | squash obj=fist self color=#e8c090 word="CUDDLE!" | @ Pokémon Sword and Shield
-pokemon:Vaporeon | Acid Armor | engulf color=#4aa0d8 word="SPLOOSH!" | @ Pokémon: it melts into water
-pokemon:Jolteon | Pin Missile | airstrike obj=blade flat color=#ffe45c | @ Pokémon
-pokemon:Flareon | Flare Blitz | rampage ride=spark self color=#ff8a2a word="FLARE BLITZ!" | @ Pokémon
-pokemon:Porygon | File Not Found | switchoff | @ Pokémon
-pokemon:Omanyte | Helix Fossil | hurl color=#58b8ff word="PRAISE HELIX!" | @ Twitch Plays Pokémon (2014)
-pokemon:Omastar | Shell Smash | shatter shot | @ Pokémon
-pokemon:Kabuto | Aqua Jet | rush color=#58b8ff through | @ Pokémon
-pokemon:Kabutops | Slash | iai cuts=1 color=#c9945a | @ Pokémon
-pokemon:Aerodactyl | From Above | talons self color=#a8a0c0 dark=#6a6488 head=#a8a0c0 | @ Pokémon
-pokemon:Aerodactyl|Mega Aerodactyl | Stone Edge | quake color=#8a8078 word="STONE EDGE!" | @ Pokémon X and Y
-pokemon:Articuno | Blizzard | tempest ice color=#8fd0ff | @ Pokémon
-pokemon:Moltres | Sky Attack | bomb fly color=#ff8a2a | @ Pokémon
-pokemon:Dratini | What? Dratini Is Evolving! | evolve color=#8fb8ff word="DRAGONAIR!" | @ Pokémon
-pokemon:Dragonair | Aqua Tail | lash color=#58a8ff | @ Pokémon
-pokemon:Mew | Bubble Trouble | forcefield color=#ff8fc8 | @ Pokémon: the first film, where Mew fights from a bubble
+pokemon:Krabby | Vice Grip | pieces word=SNIP! say="Kooki! Kooki!" | @ Pokémon
+pokemon:Kingler | Guillotine | iai neck color=#ff8a4b drift=bubbles say="King! LER!" | @ Pokémon
+pokemon:Kingler|Gigantamax Kingler | G-Max Foam Burst | engulf color=#d8ecff word=FOAM! drift=bubbles sky=#0a2a3a say="KING! KING! KINGLER!" | @ Pokémon Sword and Shield
+pokemon:Exeggcute | Egg Bomb | bomb color=#ffb8c8 say="Egg! Egg! Egg! Egg! Egg! Egg!" | @ Pokémon
+pokemon:Exeggutor | Wood Hammer | tree wood=#a8783a word="WOOD HAMMER!" drift=leaves say="Eggs! Egg! Gutor! (the heads disagree)" | @ Pokémon
+pokemon:Exeggutor|Alolan Exeggutor | Very Long Neck | flick color=#8dbf5a word=BONK! drift=leaves say="Exeggutooooooooor!" | @ Pokémon Sun and Moon
+pokemon:Cubone | Bonemerang | clonk kind=cane color=#f4f1e4 word=BONE! drift=bones say="Cubone... bone... (sniff)" | @ Pokémon
+pokemon:Marowak | Bone Rush | flurry color=#f4f1e4 word="BONE RUSH!" drift=bones say="Maro! WAK!" | @ Pokémon
+pokemon:Marowak|Alolan Marowak | Shadow Bone | whirl color=#8dff9a word="SHADOW BONE!" drift=embers say="Marowak. (the bone burns green)" | @ Pokémon Sun and Moon
+pokemon:Hitmonchan | Three Elemental Punches | flurry fin=uppercut color=#ff8a4b word="K.O. PUNCH!" end=flex say="Chan! Chan! Hitmon-CHAN!" | @ Pokémon: Fire, Ice and Thunder Punch
+pokemon:Lickitung | Lick | lash color=#ff8fc8 word=SLURP! drift=drops say="Lickiii... TUNG!" | @ Pokémon
+pokemon:Koffing | Self-Destruct | fuse color=#a65cff say="Koff! Koffing!" | @ Pokémon
+pokemon:Weezing | Smokescreen | blackout color=#c98bff word=COUGH,WHEEZE,COUGH,THUD,WHEEZE say="Weeez! Zing!" | @ Pokémon
+pokemon:Rhyhorn | Take Down | rampage ride=boar color=#8a8f98 say="Rhy! Horn!" | @ the Pokédex: once it starts to run it cannot turn
+pokemon:Rhydon | Horn Drill | plant color=#8a8f98 word=DRILL! drift=stones say="Rhy-DON!" | @ Pokémon
+pokemon:Chansey | Egg to the Face | pie color=#ffe0ec word=EGG! drift=hearts say="Chansey, chansey!" | @ Pokémon: Soft-Boiled, thrown
+pokemon:Tangela | All Vines | drag color=#3f6ac8 eyes=#ffffff drift=leaves say="Tang! Tangela!" | @ Pokémon
+pokemon:Kangaskhan | Dizzy Punch | rush fists color=#c9945a say="Kangas! KHAN!" | @ Pokémon
+pokemon:Kangaskhan|Mega Kangaskhan | Parental Bond | copycat color=#c9945a word="BOTH OF US!" aura=#c98bff say="KHAN! (and a tiny Khan!)" | @ Pokémon X and Y
+pokemon:Horsea | Ink | blackout color=#8fd0ff word=PFFT,SPLAT,EEK,THUD,BLUB drift=bubbles say="Horsea! Sea!" | @ Pokémon
+pokemon:Seadra | Whirlpool | whirl color=#58b8ff word=WHIRLPOOL! drift=drops say="Seaaa-dra!" | @ Pokémon
+pokemon:Goldeen | Horn Drill | launch color=#ff8a5a drift=drops say="Goldeen, goldeen!" | @ Pokémon
+pokemon:Seaking | Waterfall | rampage ride=wave self color=#58b8ff drift=drops say="Sea! KING!" | @ Pokémon
+pokemon:Staryu | Swift | airstrike obj=star flat color=#ffd23f drift=stars say="Hyah!" | @ Pokémon
+pokemon:Starmie | Power Gem | zap color=#ff5a8a drift=gems say="Hoooo-ah!" | @ Pokémon
+pokemon:Mr. Mime | Light Screen | forcefield color=#ffb8dc say="(mimes a wall, then a goodbye)" | @ Pokémon
+pokemon:Jynx | Lovely Kiss | kiss color=#c98bff drift=hearts say="Jyyynx. Mwah!" | @ Pokémon
+pokemon:Electabuzz | Thunder Punch | onepunch color=#ffe45c glow=#ffe45c word="THUNDER PUNCH!" drift=sparks say="Electa-BUZZ!" | @ Pokémon
+pokemon:Magmar | Lava Plume | toasty color=#ff6a2a word="LAVA PLUME!" drift=embers say="Mag! MAR!" | @ Pokémon
+pokemon:Pinsir | Guillotine | pieces word=SNAP! say="Pin! Pin! SIR!" | @ Pokémon
+pokemon:Pinsir|Mega Pinsir | Aerial Guillotine | iai cuts=1 color=#c9b88a drift=flies say="PINNN-SIR! (now with wings)" | @ Pokémon X and Y
+pokemon:Tauros | Stampede | rampage ride=boar color=#a86a3a word=STAMPEDE! pace=1.25 say="Tau! ROS!" | @ Pokémon
+pokemon:Magikarp | Splash | splash drift=drops say="Karp! Karp! Karp!" | @ Pokémon: and then it was a Gyarados
+pokemon:Lapras | Perish Song | horn mouth color=#8fd0ff word=LAAAAA! drift=notes say="Laaaa-prasss." | @ Pokémon
+pokemon:Lapras|Gigantamax Lapras | G-Max Resonance | tempest ice color=#8dd8ff drift=notes aura=#8fd0ff sky=#06203a pace=.85 say="LAAA-PRAAAS! (five thousand notes at once)" | @ Pokémon Sword and Shield
+pokemon:Ditto | Transform | copycat color=#c98bff word=DITTO! say="Ditto. Ditto. Ditto." | @ Pokémon
+pokemon:Eevee | But Which One? | evolve color=#ffd8a0 word=SURPRISE! say="Vee? Eevee!" | @ Pokémon: eight evolutions
+pokemon:Eevee|Gigantamax Eevee | G-Max Cuddle | squash obj=fist self color=#e8c090 word=CUDDLE! drift=hearts say="EEEEE-VEEEEE!" | @ Pokémon Sword and Shield
+pokemon:Vaporeon | Acid Armor | engulf color=#4aa0d8 word=SPLOOSH! drift=bubbles say="Vaporeon! Vapor!" | @ Pokémon: it melts into water
+pokemon:Jolteon | Pin Missile | airstrike obj=blade flat color=#ffe45c drift=sparks say="Jolt! Jolteon!" | @ Pokémon
+pokemon:Flareon | Flare Blitz | rampage ride=spark self color=#ff8a2a word="FLARE BLITZ!" drift=embers say="Flare! Flareon!" | @ Pokémon
+pokemon:Porygon | File Not Found | switchoff drift=code say="PORY-GON. DISK ERROR." | @ Pokémon
+pokemon:Omanyte | Helix Fossil | hurl color=#58b8ff word="PRAISE HELIX!" drift=stones say="Omaaa-nyte!" | @ Twitch Plays Pokémon (2014)
+pokemon:Omastar | Shell Smash | shatter shot drift=drops say="Oma! STAR!" | @ Pokémon
+pokemon:Kabuto | Aqua Jet | rush color=#58b8ff through say="Kabuto! Buto!" | @ Pokémon
+pokemon:Kabutops | Slash | iai cuts=1 color=#c9945a drift=drops say="Kabu! TOPS!" | @ Pokémon
+pokemon:Aerodactyl | From Above | talons self color=#a8a0c0 dark=#6a6488 head=#a8a0c0 drift=stones say="SKREEE! Aero!" | @ Pokémon
+pokemon:Aerodactyl|Mega Aerodactyl | Stone Edge | quake color=#8a8078 word="STONE EDGE!" say="AEROOO-DACTYL!" | @ Pokémon X and Y
+pokemon:Articuno | Blizzard | tempest ice color=#8fd0ff drift=snow aura=#bfe9ff say="Kyaaa-uno!" | @ Pokémon
+pokemon:Moltres | Sky Attack | talons self color=#ffb02a dark=#ff5a1a head=#ffd23f cry=TRES! drift=embers sky=#2e0e00 say="Gyaaa-oh! TRES!" pace=.9 | @ Pokémon
+pokemon:Dratini | What? Dratini Is Evolving! | evolve color=#8fb8ff word=DRAGONAIR! say="Dratiii!" | @ Pokémon
+pokemon:Dragonair | Aqua Tail | lash color=#58a8ff drift=drops say="Dragonaaair." | @ Pokémon
+pokemon:Mew | Bubble Trouble | forcefield color=#ff8fc8 drift=bubbles pace=1.1 aura=#ffb8e0 say="Mew? Mew!" | @ Pokémon: the first film, where Mew fights from a bubble
 
 // Anime, the last four
-anime:Jinbe | Five Thousand Brick Fist | onepunch color=#58b8ff word="FISH-MAN KARATE!" | @ One Piece
+anime:Jinbe | Five Thousand Brick Fist | onepunch color=#58b8ff word="FISH-MAN KARATE!" drift=drops sky=#06203a say="I am not afraid of Big Mom. Why would I fear you?" | @ One Piece
 anime:Shenron | Your Wish Is Granted | wings say="Your wish has been granted." | @ Dragon Ball
-anime:Koro-sensei | Mach 20 Lesson | rush color=#ffe45c air | @ Assassination Classroom
+anime:Koro-sensei | Mach 20 Lesson | rush color=#ffe45c air drift=stars end=laugh pace=1.3 aura=#ffe45c say="Nurufufufu! Class dismissed, $foe!" | @ Assassination Classroom
 anime:Doraemon | Fourth-Dimensional Pocket | hurl kind=barrel color=#58b8ff say="Not this one... not this one..." word="FOUND IT!" | @ Doraemon
 
 // Invincible, second batch
-invincible:Thragg | Bare Hands | pieces word="THRAGG!" | @ Invincible
-invincible:Anissa | Straight Through | rampage ride=spark self color=#d8dee8 | @ Invincible
-invincible:Thaedus | The Great Betrayer | onepunch color=#ffffff word="BEARD POWER!" | @ Invincible
-invincible:Kregg | One-Eyed Glare | flail | @ Invincible
-invincible:Kid Omni-Man | Little Brother | rush fists air color=#ff8a4b | @ Invincible
+invincible:Thragg | Bare Hands | rush fists color=#e8e8f0 drift=stones sky=#1a0a0a pace=.85 aura=#ffffff say="I am Viltrum." | @ Invincible
+invincible:Anissa | Straight Through | rampage ride=spark self color=#d8dee8 drift=feathers say="I was hoping you would resist." | @ Invincible
+invincible:Thaedus | The Great Betrayer | onepunch color=#ffffff word="BEARD POWER!" drift=planets say="I turned on an empire. You are easy." | @ Invincible
+invincible:Kregg | One-Eyed Glare | piledriver word=KREGG! drift=stones sky=#14101a say="Viltrum does not ask twice." | @ Invincible
+invincible:Kid Omni-Man | Little Brother | rush fists air color=#ff8a4b drift=sparks say="My brother would have let you go." | @ Invincible
 invincible:Allen the Alien | Champion Evaluation | launch color=#ffb347 say="Wait, is this the right planet?" | @ Invincible
 invincible:The Immortal | Got Better | rush fists color=#ffd23f say="I've been dead before." | @ Invincible
-invincible:Robot | Drones | swarm kind=drone color=#ff8a2a word="DEPLOYED!" | @ Invincible
-invincible:Dupli-Kate | All of Me | copycat color=#c98bff word="US!" | @ Invincible
-invincible:Monster Girl | Bigger on the Outside | evolve color=#8dff6a name="She gets younger every time..." word="SMASH!" | @ Invincible
-invincible:Shrinking Ray | Down to Size | shrinkray | @ Invincible
-invincible:Black Samson | Suit Up | onepunch color=#ffd23f word="SAMSON!" | @ Invincible
-invincible:Bulletproof | Return to Sender | forcefield color=#ffd23f | @ Invincible
-invincible:Darkwing | Midnight City | blackout color=#6a4aa8 | @ Invincible
-invincible:War Woman | War Mace | plant color=#ffd23f word="WAR!" | @ Invincible
+invincible:Robot | Drones | swarm kind=drone color=#ff8a2a word=DEPLOYED! say="The outcome was computed in advance." | @ Invincible
+invincible:Dupli-Kate | All of Me | copycat color=#c98bff word=US! say="Count us!" | @ Invincible
+invincible:Monster Girl | Bigger on the Outside | evolve color=#8dff6a name="She gets younger every time..." word=SMASH! say="Who are you calling a kid?" | @ Invincible
+invincible:Shrinking Ray | Down to Size | shrinkray say="Pick on someone your own size. Oh, wait." | @ Invincible
+invincible:Black Samson | Suit Up | onepunch color=#ffd23f word=SAMSON! say="Guess I still have it!" | @ Invincible
+invincible:Bulletproof | Return to Sender | forcefield color=#ffd23f say="The name kind of gives it away." | @ Invincible
+invincible:Darkwing | Midnight City | blackout color=#6a4aa8 drift=bats say="The night belongs to Midnight City." | @ Invincible
+invincible:War Woman | War Mace | plant color=#ffd23f word=WAR! say="The Guardians stand as one!" | @ Invincible
 invincible:Cecil Stedman | Teleport Clearance | portal color=#8dff6a say="Get them out of here." | @ Invincible
-invincible:Dinosaurus | Extinction Event | squash obj=meteor size=1.5 color=#ff8a2a | @ Invincible
-invincible:Powerplex | All of It Back | zap color=#58b8ff | @ Invincible
-invincible:Red Rush | Before You Blinked | rush fists color=#ff3b2a | @ Invincible
-invincible:Aquarus | Water Column | engulf color=#3f9ae0 word="SPLASH!" | @ Invincible
-invincible:Martian Man | Any Shape at All | menagerie color=#8dbf5a dark=#4a7a2f word="SHAPES!" | @ Invincible
+invincible:Dinosaurus | Extinction Event | squash obj=meteor size=1.5 color=#ff8a2a drift=bones say="Mankind is the disaster. I am the cure." | @ Invincible
+invincible:Powerplex | All of It Back | zap color=#58b8ff drift=sparks say="This is for Chicago!" | @ Invincible
+invincible:Red Rush | Before You Blinked | rush fists color=#ff3b2a pace=1.4 say="To me, this took a whole afternoon." | @ Invincible
+invincible:Aquarus | Water Column | engulf color=#3f9ae0 word=SPLASH! drift=bubbles say="The seven seas send you their regards!" | @ Invincible
+invincible:Martian Man | Any Shape at All | menagerie color=#8dbf5a dark=#4a7a2f word=SHAPES! say="I wore the human shape out of politeness." | @ Invincible
 invincible:Mauler Twins | No, You're the Clone | copycat color=#58a8ff say="I'm the original!" word="WHICH ONE?" | @ Invincible
 
 // The Boys: finishers made for them (2026-12-31)
@@ -1354,40 +1354,40 @@ theboys:Homelander|V-One Homelander | Crowned God | godcomplex halo color=#ff5a2
 theboys:Ryan Butcher | His Father's Eyes | godcomplex ground color=#ff5a3a say="Leave them alone!" | @ https://en.wikipedia.org/wiki/The_Boys_season_2
 theboys:Billy Butcher | Diabolical | crowbar say="Diabolical." | @ https://www.slashfilm.com/2177564/the-boys-series-finale-deaths-explained/
 theboys:Billy Butcher|Temp V Butcher | Even Playing Field | godcomplex ground color=#ffc83a say="Oi. Over here." | @ https://en.wikipedia.org/wiki/The_Boys_season_3
-theboys:Billy Butcher|Compound V Butcher | What's Under the Coat | tendrils word="SLAM!" | @ https://www.looper.com/2143005/the-boys-season-5-how-powerful-billy-butcher
+theboys:Billy Butcher|Compound V Butcher | What's Under the Coat | tendrils word=SLAM! drift=flies sky=#14060a say="Oi! Diabolical, innit?" | @ https://www.looper.com/2143005/the-boys-season-5-how-powerful-billy-butcher
 theboys:Hughie Campbell | Beginner's Luck | trapcage color=#ffb347 say="Please work, please work..." word="KABOOM!" | @ https://en.wikipedia.org/wiki/Hughie_Campbell
 theboys:Hughie Campbell|Temp V Hughie | Arrived Without Luggage | clothesoff say="Don't look!" | @ https://en.wikipedia.org/wiki/The_Boys_season_3
-theboys:Starlight | Lights Out | lightsout | @ https://en.wikipedia.org/wiki/Starlight_(The_Boys)
+theboys:Starlight | Lights Out | lightsout drift=sparks say="I don't need the cape to do this." | @ https://en.wikipedia.org/wiki/Starlight_(The_Boys)
 theboys:Mother's Milk | Quiet, Please | gagged say="That's better." | @ https://www.slashfilm.com/2177564/the-boys-series-finale-deaths-explained/
 theboys:Frenchie | Made to Measure | trapcage say="Mind your step, mon ami." | @ https://the-boys.fandom.com/wiki/Frenchie
-theboys:Kimiko | Bare Hands | flurry fin=kick color=#e8e8f0 word="CRUNCH!" quiet | @ https://the-boys.fandom.com/wiki/Kimiko_Miyashiro
-theboys:Kimiko|Irradiated Kimiko | No More Powers | chestblast rise color=#ff9a4a word="POWERLESS!" | @ https://en.wikipedia.org/wiki/The_Boys_season_5
+theboys:Kimiko | Bare Hands | flurry fin=kick color=#e8e8f0 word=CRUNCH! quiet drift=petals say="(signs something very rude)" | @ https://the-boys.fandom.com/wiki/Kimiko_Miyashiro
+theboys:Kimiko|Irradiated Kimiko | No More Powers | chestblast rise color=#ff9a4a word=POWERLESS! drift=atoms sky=#2a1206 say="(signs: this will only hurt you)" | @ https://en.wikipedia.org/wiki/The_Boys_season_5
 theboys:A-Train | Can't Stop | runthrough say="Can't stop!" | @ https://the-boys.fandom.com/wiki/A-Train
 theboys:The Deep | A Friend from the Sea | whalefall say="He came all this way." | @ https://en.wikipedia.org/wiki/The_Deep_(The_Boys)
-theboys:Queen Maeve | Out the Window | towerdive | @ https://en.wikipedia.org/wiki/The_Boys_season_3
-theboys:Black Noir | Not a Word | blackout color=#e8e8f0 word="...,......,..." | @ https://the-boys.fandom.com/wiki/Black_Noir
+theboys:Queen Maeve | Out the Window | towerdive say="I used to believe in this." | @ https://en.wikipedia.org/wiki/The_Boys_season_3
+theboys:Black Noir | Not a Word | blackout color=#e8e8f0 word=...,......,... say="(silence, then a nod)" | @ https://the-boys.fandom.com/wiki/Black_Noir
 theboys:Black Noir II | Dramatic Pause | napdrop say="What's my motivation?" | @ https://the-boys.fandom.com/wiki/Black_Noir_II
-theboys:Soldier Boy | The Original | chestblast color=#ffb03a word="POWERLESS!" | @ https://en.wikipedia.org/wiki/Soldier_Boy
-theboys:Stormfront | Purple Storm | zap sky color=#a35cff | @ https://en.wikipedia.org/wiki/Stormfront_(The_Boys)
+theboys:Soldier Boy | The Original | chestblast color=#ffb03a word=POWERLESS! drift=embers sky=#2a1a04 say="I'm the upgrade, sweetheart? No. I'm the original." | @ https://en.wikipedia.org/wiki/Soldier_Boy
+theboys:Stormfront | Purple Storm | zap sky=#1a0a2e color=#a35cff drift=sparks say="I have been doing this for a very long time." | @ https://en.wikipedia.org/wiki/Stormfront_(The_Boys)
 theboys:Victoria Neuman | Under Pressure | pressure say="No further questions." | @ https://the-boys.fandom.com/wiki/Victoria_Neuman
-theboys:Firecracker | Snap, Crackle | firestring | @ https://the-boys.fandom.com/wiki/Firecracker
+theboys:Firecracker | Snap, Crackle | firestring say="Stay tuned, folks!" | @ https://the-boys.fandom.com/wiki/Firecracker
 theboys:Sister Sage | Four Moves Ahead | foreseen say="Right on schedule." | @ https://the-boys.fandom.com/wiki/Sister_Sage
-theboys:Lamplighter | Carry the Flame | lampfire | @ https://the-boys.fandom.com/wiki/Lamplighter
+theboys:Lamplighter | Carry the Flame | lampfire say="I was supposed to be watching." | @ https://the-boys.fandom.com/wiki/Lamplighter
 theboys:Translucent | Now You See Me | unseen say="Up here." | @ https://the-boys.fandom.com/wiki/Translucent
 theboys:Crimson Countess | Encore | bomb fly color=#ff3b2a size=1.2 say="One more song!" | @ https://the-boys.fandom.com/wiki/Crimson_Countess
 theboys:Gunpowder | The Long Way Round | ricochet say="Never miss." | @ https://the-boys.fandom.com/wiki/Gunpowder
-theboys:Mindstorm | The Same Room Again | nightmare | @ https://the-boys.fandom.com/wiki/Mindstorm
+theboys:Mindstorm | The Same Room Again | nightmare drift=eyes sky=#14101e say="You will be in there for a very long time." | @ https://the-boys.fandom.com/wiki/Mindstorm
 theboys:Tek Knight | Privately Owned Prison | arrest say="I could smell the lie." word="CASE CLOSED!" | @ https://www.denofgeek.com/tv/gen-v-what-are-tek-knights-powers
 theboys:Oh Father | Can I Get an Amen | sermon say="Can I get an amen?" | @ https://nerdist.com/article/daveed-diggs-character-oh-father-in-the-boys-comic-history-tv/
-theboys:Bombsight | Bombs Away | divebomb color=#58a8ff | @ https://nerdist.com/article/the-boys-vought-rising-supe-character-bombsight-explained/
-theboys:Marie Moreau | In the Blood | tendrils from=hands color=#a81a2a lite=#ff6a6a word="WHIP-CRACK!" | @ https://the-boys.fandom.com/wiki/Marie_Moreau
-theboys:Jordan Li | Best of Both | twobodies | @ https://the-boys.fandom.com/wiki/Jordan_Li
-theboys:Emma Meyer | An Earful | earful shout="HEY! IN HERE!" | @ https://the-boys.fandom.com/wiki/Emma_Meyer
+theboys:Bombsight | Bombs Away | divebomb color=#58a8ff drift=feathers say="Target in sight!" | @ https://nerdist.com/article/the-boys-vought-rising-supe-character-bombsight-explained/
+theboys:Marie Moreau | In the Blood | tendrils from=hands color=#a81a2a lite=#ff6a6a word=WHIP-CRACK! drift=drops sky=#20060a say="I'm done being scared of it." | @ https://the-boys.fandom.com/wiki/Marie_Moreau
+theboys:Jordan Li | Best of Both | twobodies say="Which one of me do you want to lose to?" | @ https://the-boys.fandom.com/wiki/Jordan_Li
+theboys:Emma Meyer | An Earful | earful shout="HEY! IN HERE!" say="Little Cricket, big finish!" | @ https://the-boys.fandom.com/wiki/Emma_Meyer
 theboys:Emma Meyer|Giant Emma | Not So Little Cricket | stomp say="Oops." | @ https://the-boys.fandom.com/wiki/Emma_Meyer
 theboys:Cate Dunlap | Gloves Off | ordered say="Now go to sleep." | @ https://the-boys.fandom.com/wiki/Cate_Dunlap
-theboys:Sam Riordan | Puppet Show | feltworld | @ https://www.slashfilm.com/1418306/sam-gen-v-puppet-massacre-something-no-viewer-will-ever-forget/
-theboys:Golden Boy | Falling Star | divebomb fire color=#ffb02a word="GOLDEN!" | @ https://the-boys.fandom.com/wiki/Golden_Boy
-theboys:Andre Anderson | Scrap Metal | scrapheap | @ https://the-boys.fandom.com/wiki/Andre_Anderson
+theboys:Sam Riordan | Puppet Show | feltworld say="You look a lot nicer in felt." | @ https://www.slashfilm.com/1418306/sam-gen-v-puppet-massacre-something-no-viewer-will-ever-forget/
+theboys:Golden Boy | Falling Star | divebomb fire color=#ffb02a word=GOLDEN! drift=embers sky=#2a1600 say="Number one in the rankings!" | @ https://the-boys.fandom.com/wiki/Golden_Boy
+theboys:Andre Anderson | Scrap Metal | scrapheap say="My dad makes this look easy." | @ https://the-boys.fandom.com/wiki/Andre_Anderson
 theboys:Cipher | Borrowed Body | borrowed say="Class dismissed." | @ https://en.wikipedia.org/wiki/Gen_V
 theboys:Stan Edgar | Your Services Are Not Required | terminated say="Nothing personal. Only business." | @ https://nerdist.com/article/the-boys-series-finale-character-endings-explained-who-is-dead-alive/
 theboys:Grace Mallory | Called It In | airstrike obj=missile pose=point say="Now." | @ https://the-boys.fandom.com/wiki/Grace_Mallory
@@ -1400,165 +1400,165 @@ rangers:Yellow Ranger | Megazord Power Sword | megazord color=#f2c81e trim=#f4f8
 rangers:Pink Ranger | Megazord Power Sword | megazord color=#ff7ab8 say="It's Morphin Time!" shared | @ Mighty Morphin Power Rangers (1993)
 rangers:White Ranger | White Tigerzord | megazord color=#f4f4f8 say="It's Morphin Time!" shared | @ Mighty Morphin Power Rangers (1994)
 // Titles and animations below are our own inventions, not scenes from the shows.
-rangers:Rita Repulsa | Out of Time | hourglass color=#c9a2ff | @ original design
-rangers:Lord Zedd | Storm Warning | tempest color=#ff5a5a | @ original design
-rangers:Goldar | Golden Dive | talons color=#ffd23f | @ original design
-rangers:Scorpina | Sting in the Tail | lash color=#ffcf5a | @ original design
-rangers:Ivan Ooze | Swallowed Whole | engulf color=#a35cff | @ original design
-rangers:King Mondo | Ground Down | cogs color=#ffc24a | @ original design
-rangers:Divatox | Buried Treasure | seachest color=#ff7ad0 | @ original design
-rangers:Zordon | First Light | dawn color=#7fb8ff | @ original design
-rangers:Alpha 5 | Spare Parts | toolbox color=#ff5a4a | @ original design
+rangers:Rita Repulsa | Out of Time | hourglass color=#c9a2ff drift=moons sky=#1a0a2e say="Ah! After ten thousand years, I'm free!" | @ original design
+rangers:Lord Zedd | Storm Warning | tempest color=#ff5a5a drift=sparks sky=#2a0606 say="You dare come to MY palace?" | @ original design
+rangers:Goldar | Golden Dive | talons color=#ffd23f end=sword say="The glory is mine, my Empress!" | @ original design
+rangers:Scorpina | Sting in the Tail | lash color=#ffcf5a say="I never lose my sting." | @ original design
+rangers:Ivan Ooze | Swallowed Whole | engulf color=#a35cff drift=drops sky=#1a0630 say="From this moment forth, the world is at your end!" | @ original design
+rangers:King Mondo | Ground Down | cogs color=#ffc24a say="The Machine Empire does not rust!" | @ original design
+rangers:Divatox | Buried Treasure | seachest color=#ff7ad0 say="Ugh! Do I have to do everything myself?" | @ original design
+rangers:Zordon | First Light | dawn color=#7fb8ff drift=stars sky=#0a1a3a say="May the power protect you." | @ original design
+rangers:Alpha 5 | Spare Parts | toolbox color=#ff5a4a say="Ay-yi-yi-yi-yi!" | @ original design
 
 // Action movies, second batch
-actionmovies:Hector | Honorable Duel | disarm color=#c9a05a | @ Troy (2004)
-actionmovies:Paris | The Heel | shoot one color=#c9a05a | @ Troy (2004)
-actionmovies:Agamemnon | A Thousand Ships | airstrike obj=arrow pose=point | @ Troy (2004)
+actionmovies:Hector | Honorable Duel | disarm color=#c9a05a say="I've seen this moment in my dreams." | @ Troy (2004)
+actionmovies:Paris | The Heel | shoot one color=#c9a05a say="I shot for the heel this time too." | @ Troy (2004)
+actionmovies:Agamemnon | A Thousand Ships | airstrike obj=arrow pose=point say="The gods protect only the strong!" | @ Troy (2004)
 actionmovies:Gorgo | Not Quickly | iai color=#dfe7f2 say="This will not be over quickly." | @ 300 (2006)
-actionmovies:Xerxes | Our Arrows Will Blot Out the Sun | airstrike obj=arrow pose=armsUp color=#c9a05a | @ 300 (2006)
+actionmovies:Xerxes | Our Arrows Will Blot Out the Sun | airstrike obj=arrow pose=armsUp color=#c9a05a drift=coins say="I am a generous god." | @ 300 (2006)
 actionmovies:Stelios | We Will Fight in the Shade | leaper finger say="Then we will fight in the shade." | @ 300 (2006)
-actionmovies:Thulsa Doom | Snake Form | chomp color=#4a5a3a dark=#2a3a20 self | @ Conan the Barbarian (1982)
+actionmovies:Thulsa Doom | Snake Form | chomp color=#4a5a3a dark=#2a3a20 self say="What is steel compared to the hand that wields it?" | @ Conan the Barbarian (1982)
 actionmovies:Valeria | Do You Want to Live Forever? | whirl color=#dfe7f2 say="Do you want to live forever?" | @ Conan the Barbarian (1982)
-actionmovies:Subotai | Hyrkanian Bow | airstrike obj=arrow flat | @ Conan the Barbarian (1982)
-actionmovies:Aslan | Deep Magic | horn mouth color=#ffd23f word="ROOOAR!" | @ The Lion, the Witch and the Wardrobe (2005)
+actionmovies:Subotai | Hyrkanian Bow | airstrike obj=arrow flat say="He is Conan, Cimmerian. He won't cry. So I shoot for him." | @ Conan the Barbarian (1982)
+actionmovies:Aslan | Deep Magic | talons color=#ffd23f dark=#c98a2a head=#ffe9a8 cry=ROOOAR! drift=petals aura=#ffe9a8 sky=#2a2006 say="I was there when the Deep Magic was written." | @ The Lion, the Witch and the Wardrobe (2005)
 actionmovies:Peter Pevensie | Rhindon | iai color=#ffd23f say="For Narnia!" | @ The Lion, the Witch and the Wardrobe (2005)
-actionmovies:Lucy Pevensie | Little Dagger, Big Lion | patronus kind=cat color=#ffd98a word="ASLAN!" | @ The Lion, the Witch and the Wardrobe (2005)
+actionmovies:Lucy Pevensie | Little Dagger, Big Lion | patronus kind=cat color=#ffd98a word=ASLAN! say="He's not a tame lion, you know." | @ The Lion, the Witch and the Wardrobe (2005)
 actionmovies:Viggo Tarasov | John Wick Is Coming | bangflag say="It wasn't what you did..." | @ John Wick (2014)
-actionmovies:Iosef Tarasov | Nice Car | rampage ride=car color=#4a4e58 word="NICE CAR!" | @ John Wick (2014)
-actionmovies:Ms. Perkins | House Rules | blackout color=#ff8fc8 | @ John Wick (2014)
-actionmovies:Sheriff Will Teasle | Drive Out of Town | arrest | @ First Blood (1982)
+actionmovies:Iosef Tarasov | Nice Car | rampage ride=car color=#4a4e58 word="NICE CAR!" say="How much for the car?" | @ John Wick (2014)
+actionmovies:Ms. Perkins | House Rules | blackout color=#ff8fc8 say="Rules were made for guests like you." | @ John Wick (2014)
+actionmovies:Sheriff Will Teasle | Drive Out of Town | arrest say="We don't want guys like you in this town." | @ First Blood (1982)
 actionmovies:Colonel Sam Trautman | A Good Supply of Body Bags | bangflag say="A good supply of body bags." | @ First Blood (1982)
-actionmovies:Deputy Art Galt | Night Shift | clonk kind=cane color=#2a2a34 | @ First Blood (1982)
-actionmovies:Dillon | You Son of a... | onepunch color=#c9a05a word="HANDSHAKE!" | @ Predator (1987)
-actionmovies:Billy Sole | On the Log | iai color=#dfe7f2 | @ Predator (1987)
+actionmovies:Deputy Art Galt | Night Shift | clonk kind=cane color=#2a2a34 say="Nobody gives me any lip on my shift!" | @ First Blood (1982)
+actionmovies:Dillon | You Son of a... | onepunch color=#c9a05a word=HANDSHAKE! say="The CIA got you pushing too many pencils?" | @ Predator (1987)
+actionmovies:Billy Sole | On the Log | iai color=#dfe7f2 say="There's something out there. And it's you." | @ Predator (1987)
 actionmovies:Dwayne Hicks | Close Encounters | shoot walk color=#ffb347 say="For close encounters." | @ Aliens (1986)
 actionmovies:Bishop | Knife Trick | flurry color=#dfe7f2 say="Trust me." word="DO NOT BLINK!" | @ Aliens (1986)
-actionmovies:Robin of Locksley | Two Arrows at Once | airstrike obj=arrow flat color=#4a7a3a | @ Robin Hood: Prince of Thieves (1991)
+actionmovies:Robin of Locksley | Two Arrows at Once | airstrike obj=arrow flat color=#4a7a3a say="I'll cut your heart out with two arrows!" | @ Robin Hood: Prince of Thieves (1991)
 actionmovies:Sheriff of Nottingham | With a Spoon | clonk kind=pan say="With a spoon!" word="SPOON!" | @ Robin Hood: Prince of Thieves (1991)
-actionmovies:Azeem | Black Powder | house kind=tnt | @ Robin Hood: Prince of Thieves (1991)
-actionmovies:Guy of Gisborne | Crossed Swords | rush color=#dfe7f2 | @ Robin Hood: Prince of Thieves (1991)
+actionmovies:Azeem | Black Powder | house kind=tnt say="God is great, and so is this powder." | @ Robin Hood: Prince of Thieves (1991)
+actionmovies:Guy of Gisborne | Crossed Swords | rush color=#dfe7f2 say="Why a spoon? I brought a sword." | @ Robin Hood: Prince of Thieves (1991)
 actionmovies:Commodus | Thumbs Down | plant color=#ffd23f say="Am I not merciful?" | @ Gladiator (2000)
 actionmovies:Proximo | Win the Crowd | hook say="Win the crowd." | @ Gladiator (2000)
-actionmovies:Lucilla | One Word to the Senate | arrest word="GUARDS!" | @ Gladiator (2000)
-actionmovies:Robert the Bruce | Bannockburn | greatsword color=#dfe7f2 | @ Braveheart (1995)
+actionmovies:Lucilla | One Word to the Senate | arrest word=GUARDS! say="Rome is worth one good life. Not yours." | @ Gladiator (2000)
+actionmovies:Robert the Bruce | Bannockburn | greatsword color=#dfe7f2 say="You have bled with Wallace. Now bleed for me!" | @ Braveheart (1995)
 actionmovies:King Edward I | Archers | airstrike obj=arrow pose=point color=#8a1f2a say="Archers." | @ Braveheart (1995)
-actionmovies:Murron MacClannough | A Thistle | kiss color=#c98bff | @ Braveheart (1995)
+actionmovies:Murron MacClannough | A Thistle | kiss color=#c98bff drift=petals say="Your heart is free. Your feet are not." | @ Braveheart (1995)
 actionmovies:Nathan Algren | No Mind | iai cuts=1 color=#dfe7f2 say="No mind." | @ The Last Samurai (2003)
 actionmovies:Katsumoto | Perfect | iai color=#ff8fc8 say="They are all perfect." | @ The Last Samurai (2003)
-actionmovies:Ujio | Three Moves to Win | disarm color=#dfe7f2 word="AGAIN!" | @ The Last Samurai (2003)
-actionmovies:Colonel Bagley | Gatling Guns | airstrike obj=bullet flat | @ The Last Samurai (2003)
+actionmovies:Ujio | Three Moves to Win | disarm color=#dfe7f2 word=AGAIN! say="Too many mind." | @ The Last Samurai (2003)
+actionmovies:Colonel Bagley | Gatling Guns | airstrike obj=bullet flat say="Bring up the new guns!" | @ The Last Samurai (2003)
 actionmovies:Imperator Furiosa | Remember Me? | rampage ride=truck self color=#5a616e say="Remember me?" | @ Mad Max: Fury Road (2015)
 actionmovies:Nux | Witness Me! | bomb fly color=#ff8a2a say="Witness me!" | @ Mad Max: Fury Road (2015)
 actionmovies:Sarah Connor | You're Terminated | squash obj=hammer size=1.4 say="You're terminated." word="CRUNCH!" | @ The Terminator (1984)
-actionmovies:John Connor (1991) | Easy Money | switchoff | @ Terminator 2 (1991)
-actionmovies:Hans Gruber | The Roof | coolwalk word="NAKATOMI!" | @ Die Hard (1988)
-actionmovies:Karl Vreski | Shoot the Glass | shatter shot | @ Die Hard (1988)
-actionmovies:Al Powell | Twinkie | shoot one color=#ffb347 | @ Die Hard (1988)
-actionmovies:Gogo Yubari | Meteor Hammer | whirl color=#d8dee8 word="GOGO!" | @ Kill Bill: Volume 1 (2003)
+actionmovies:John Connor (1991) | Easy Money | switchoff say="No problemo!" | @ Terminator 2 (1991)
+actionmovies:Hans Gruber | The Roof | coolwalk word=NAKATOMI! say="I am an exceptional thief, and this is my exit." | @ Die Hard (1988)
+actionmovies:Karl Vreski | Shoot the Glass | shatter shot say="No one kills you but me!" | @ Die Hard (1988)
+actionmovies:Al Powell | Twinkie | shoot one color=#ffb347 say="They're for my wife. She's pregnant." | @ Die Hard (1988)
+actionmovies:Gogo Yubari | Meteor Hammer | whirl color=#d8dee8 word=GOGO! say="(giggles)" | @ Kill Bill: Volume 1 (2003)
 actionmovies:Vernita Green | Cereal Box | shoot one color=#ff8a4b say="Hungry?" | @ Kill Bill: Volume 1 (2003)
-actionmovies:Yu Shu Lien | Every Weapon in the Room | hurl kind=barrel color=#d8dee8 | @ Crouching Tiger, Hidden Dragon (2000)
-actionmovies:Li Mu Bai | Green Destiny | iai color=#8dffb0 | @ Crouching Tiger, Hidden Dragon (2000)
-actionmovies:Jen Yu | Over the Bamboo | rush air color=#8dffb0 | @ Crouching Tiger, Hidden Dragon (2000)
-actionmovies:Jade Fox | Poison Darts | airstrike obj=blade flat color=#4a7a4a | @ Crouching Tiger, Hidden Dragon (2000)
-actionmovies:Han | Hall of Mirrors | claws color=#d8dee8 | @ Enter the Dragon (1973)
-actionmovies:Roper | A Fair Bet | coinflip word="YOU LOSE" | @ Enter the Dragon (1973)
+actionmovies:Yu Shu Lien | Every Weapon in the Room | hurl kind=barrel color=#d8dee8 say="A sword by itself rules nothing." | @ Crouching Tiger, Hidden Dragon (2000)
+actionmovies:Li Mu Bai | Green Destiny | iai color=#8dffb0 drift=leaves say="No growth without resistance." | @ Crouching Tiger, Hidden Dragon (2000)
+actionmovies:Jen Yu | Over the Bamboo | rush air color=#8dffb0 drift=leaves say="I am the Invincible Sword Goddess!" | @ Crouching Tiger, Hidden Dragon (2000)
+actionmovies:Jade Fox | Poison Darts | airstrike obj=blade flat color=#4a7a4a say="My secrets died with the master. So will you." | @ Crouching Tiger, Hidden Dragon (2000)
+actionmovies:Han | Hall of Mirrors | claws color=#d8dee8 say="You have offended my tournament." | @ Enter the Dragon (1973)
+actionmovies:Roper | A Fair Bet | coinflip word="YOU LOSE" say="I had money on me." | @ Enter the Dragon (1973)
 actionmovies:Williams | Too Busy Looking Good | flurry color=#ffb347 say="Too busy lookin' good!" | @ Enter the Dragon (1973)
-actionmovies:Kim Mills | Grenade on the Roof | coolwalk color=#ffb347 | @ Taken 2 (2012)
+actionmovies:Kim Mills | Grenade on the Roof | coolwalk color=#ffb347 say="Dad? How many grenades is too many?" | @ Taken 2 (2012)
 actionmovies:Marko Hoxha | Good Luck | phase color=#8d95a3 say="Good luck." | @ Taken (2008)
-actionmovies:Lenore Mills | My Ex-Husband Is on His Way | arrest word="HE FOUND YOU!" | @ Taken (2008)
-actionmovies:Marie Kreutz | Mini, Paris, Stairs | rampage ride=car self color=#d63a34 | @ The Bourne Identity (2002)
-actionmovies:Alexander Conklin | Get Me Everybody | airstrike obj=bullet pose=point | @ The Bourne Identity (2002)
-actionmovies:The Professor | From the Tall Grass | shoot one color=#c9a05a | @ The Bourne Identity (2002)
+actionmovies:Lenore Mills | My Ex-Husband Is on His Way | arrest word="HE FOUND YOU!" say="He has a very particular set of skills. I am one of them." | @ Taken (2008)
+actionmovies:Marie Kreutz | Mini, Paris, Stairs | rampage ride=car self color=#d63a34 say="I take ten thousand. And I drive." | @ The Bourne Identity (2002)
+actionmovies:Alexander Conklin | Get Me Everybody | airstrike obj=bullet pose=point say="You're U.S. government property. You're malfunctioning." | @ The Bourne Identity (2002)
+actionmovies:The Professor | From the Tall Grass | shoot one color=#c9a05a say="Look at this. Look at what they make you give." | @ The Bourne Identity (2002)
 actionmovies:Ethan Hunt | This Message Will Self-Destruct | fuse color=#ff8a2a word="SELF-DESTRUCT!" say="Five seconds." | @ Mission: Impossible
-actionmovies:August Walker | Reloading the Arms | flurry fin=uppercut color=#8d95a3 word="RELOADED!" | @ Mission: Impossible - Fallout (2018)
-actionmovies:Ilsa Faust | Scissor Takedown | piledriver word="OPERA!" | @ Mission: Impossible - Rogue Nation (2015)
-actionmovies:Solomon Lane | The Glass Box | forcefield color=#8fd0ff | @ Mission: Impossible - Rogue Nation (2015)
-actionmovies:Rick O'Connell | Guns Out | shoot walk color=#ffb347 | @ The Mummy (1999)
+actionmovies:August Walker | Reloading the Arms | flurry fin=uppercut color=#8d95a3 word=RELOADED! say="The greater the suffering, the greater the peace." | @ Mission: Impossible - Fallout (2018)
+actionmovies:Ilsa Faust | Scissor Takedown | piledriver word=OPERA! say="You know where to find me." | @ Mission: Impossible - Rogue Nation (2015)
+actionmovies:Solomon Lane | The Glass Box | forcefield color=#8fd0ff say="Human nature is my weapon of choice." | @ Mission: Impossible - Rogue Nation (2015)
+actionmovies:Rick O'Connell | Guns Out | shoot walk color=#ffb347 say="Looks to me like I've got all the bullets!" | @ The Mummy (1999)
 actionmovies:Evelyn Carnahan | Book of the Dead | clonk kind=book color=#c9a05a say="I am a librarian!" word="SHHH!" | @ The Mummy (1999)
-actionmovies:Ardeth Bay | Medjai Scimitars | whirl color=#dfe7f2 word="MEDJAI!" | @ The Mummy (1999)
-actionmovies:Hector Barbossa | Best Start Believing | swarm kind=ghost color=#8dffc9 word="YE'RE IN ONE!" | @ Pirates of the Caribbean: The Curse of the Black Pearl (2003)
-actionmovies:Will Turner | Three Hours a Day | disarm color=#d8dee8 | @ Pirates of the Caribbean: The Curse of the Black Pearl (2003)
+actionmovies:Ardeth Bay | Medjai Scimitars | whirl color=#dfe7f2 word=MEDJAI! say="Know this: this creature is the bringer of death." | @ The Mummy (1999)
+actionmovies:Hector Barbossa | Best Start Believing | swarm kind=ghost color=#8dffc9 word="YE'RE IN ONE!" drift=coins say="You best start believing in ghost stories!" | @ Pirates of the Caribbean: The Curse of the Black Pearl (2003)
+actionmovies:Will Turner | Three Hours a Day | disarm color=#d8dee8 say="I practise three hours a day!" | @ Pirates of the Caribbean: The Curse of the Black Pearl (2003)
 actionmovies:Elizabeth Swann | Hoist the Colours | airstrike obj=fireball pose=point say="Hoist the colours!" | @ Pirates of the Caribbean: At World's End (2007)
-actionmovies:Rama | Fifteenth Floor | flurry fin=knee color=#ff8a4b | @ The Raid (2011)
-actionmovies:Mad Dog | Put the Gun Away | flail | @ The Raid (2011)
-actionmovies:Andi | Not So Easy | flurry color=#8d95a3 | @ The Raid (2011)
-actionmovies:Tama Riyadi | Pest Control | arrest word="EVICTED!" | @ The Raid (2011)
-actionmovies:Neytiri | Arrow from the Ikran | talons color=#3f9ab8 dark=#246a80 head=#58c8d8 | @ Avatar (2009)
-actionmovies:Snake Eyes | Silent Interlude | blackout color=#8d95a3 word=...,...,THUD,...,... | @ G.I. Joe: A Real American Hero #21
-actionmovies:Storm Shadow | Ear That Sees | airstrike obj=blade flat color=#d8dee8 | @ G.I. Joe
+actionmovies:Rama | Fifteenth Floor | flurry fin=knee color=#ff8a4b say="I have a door to get to." | @ The Raid (2011)
+actionmovies:Mad Dog | Put the Gun Away | flail say="Pulling a trigger is like ordering takeout." | @ The Raid (2011)
+actionmovies:Andi | Not So Easy | flurry color=#8d95a3 say="I had backup. Backup was late." | @ The Raid (2011)
+actionmovies:Tama Riyadi | Pest Control | arrest word=EVICTED! say="Good morning, everyone. We have company." | @ The Raid (2011)
+actionmovies:Neytiri | Arrow from the Ikran | talons color=#3f9ab8 dark=#246a80 head=#58c8d8 drift=feathers say="You have a strong heart. But stupid. Like a child." | @ Avatar (2009)
+actionmovies:Snake Eyes | Silent Interlude | blackout color=#8d95a3 word=...,...,THUD,...,... say="(has taken a vow of silence)" | @ G.I. Joe: A Real American Hero #21
+actionmovies:Storm Shadow | Ear That Sees | airstrike obj=blade flat color=#d8dee8 say="When you seek revenge, dig two graves. Yours is ready." | @ G.I. Joe
 
 // Cartoons, second batch
 toons:Bugs Bunny | Duck Season! Fire! | backfire sign="DUCK SEASON!" foesay="Rabbit season!" say="Duck season! Fire!" | @ (GMAN) Rabbit Fire (1951)
-toons:Bugs Bunny|Big Chungus (Bugs Bunny) | Big Chungus | squash obj=ball color=#9aa0ab size=1.7 self word="CHUNGUS!" | @ Wabbit Twouble (1941)
-toons:Lola Bunny | Don't Ever Call Me Doll | crossover | @ Space Jam (1996)
+toons:Bugs Bunny|Big Chungus (Bugs Bunny) | Big Chungus | squash obj=ball color=#9aa0ab size=1.7 self word=CHUNGUS! drift=fluff say="Ehh, what's up, chunk?" | @ Wabbit Twouble (1941)
+toons:Lola Bunny | Don't Ever Call Me Doll | crossover say="Nice playing with ya!" | @ Space Jam (1996)
 toons:Porky Pig | Th-Th-That's All, Folks! | hook say="Th-th-that's all, folks!" | @ Looney Tunes
 toons:Speedy Gonzales | ¡Ándale! ¡Ándale! | rush color=#ffd23f say="¡Ándale! ¡Arriba!" | @ Looney Tunes
 toons:Sylvester | Sufferin' Succotash | chomp kind=plain color=#2a2a34 self say="Sufferin' succotash!" | @ Looney Tunes
-toons:Tweety | Hyde and Go Tweet | evolve color=#ffe45c name="I tawt I taw..." word="PUTTY TAT!" | @ Hyde and Go Tweet (1960)
+toons:Tweety | Hyde and Go Tweet | evolve color=#ffe45c name="I tawt I taw..." word="PUTTY TAT!" say="I did! I did taw a puddy tat!" | @ Hyde and Go Tweet (1960)
 toons:Foghorn Leghorn | That's a Joke, Son | clonk kind=bag color=#8a5a30 say="That's a joke, son!" word="PADDLED!" | @ Looney Tunes
-toons:Pepé Le Pew | Perfume | kiss color=#8dff6a | @ Looney Tunes
+toons:Pepé Le Pew | Perfume | kiss color=#8dff6a drift=hearts say="Ah, le sweet dreams, mon ami!" | @ Looney Tunes
 toons:Elmer Fudd | Kill the Wabbit | tempest color=#58b8ff say="Kill the wabbit!" | @ What's Opera, Doc? (1957)
-toons:Michigan J. Frog | Hello! Ma Baby | hook boo="RIBBIT.,BOO!,FRAUD!" | @ One Froggy Evening (1955)
-toons:Mickey Mouse | Steamboat Willie | rampage ride=wave self color=#8d95a3 word="TOOT TOOT!" | @ Steamboat Willie (1928)
-toons:Minnie Mouse | Yoo-Hoo! | kiss color=#ff5a8a | @ Disney
+toons:Michigan J. Frog | Hello! Ma Baby | hook boo=RIBBIT.,BOO!,FRAUD! drift=notes say="Hello, my ragtime gal!" | @ One Froggy Evening (1955)
+toons:Mickey Mouse | Steamboat Willie | rampage ride=wave self color=#8d95a3 word="TOOT TOOT!" drift=notes say="Oh boy! Ha-ha!" | @ Steamboat Willie (1928)
+toons:Minnie Mouse | Yoo-Hoo! | kiss color=#ff5a8a drift=hearts say="Yoo-hoo! Toodle-oo!" | @ Disney
 toons:Donald Duck | Tantrum | rush fists color=#58b8ff say="Aw, phooey!" | @ Disney
 toons:Goofy | Olympic Champ | squash self obj=ball color=#ff8a4b say="Yaaa-hoo-hoo-hooey!" word="GAWRSH!" | @ The Art of Skiing (1941)
-toons:Pluto | Fetch! | fetch color=#ffb347 | @ Disney
+toons:Pluto | Fetch! | fetch color=#ffb347 say="Woof! (wags everything)" | @ Disney
 toons:Phil | Two Words | clonk kind=cane say="I am retired!" | @ Hercules (1997)
-toons:Mulan | The Avalanche | rampage ride=wave color=#e8f4ff word="AVALANCHE!" | @ Mulan (1998)
-toons:Simba | Practicing My Roar | horn mouth color=#ffb347 word="ROOAAR!" | @ The Lion King (1994)
-toons:Simba|Adult King Simba | Pride Rock | claws color=#ffb347 word="ROAR!" | @ The Lion King (1994)
-toons:Baloo | Bear Necessities | piledriver word="SCRATCH THAT!" | @ The Jungle Book (1967)
+toons:Mulan | The Avalanche | rampage ride=wave color=#e8f4ff word=AVALANCHE! drift=snow say="Let's get down to business!" | @ Mulan (1998)
+toons:Simba | Practicing My Roar | horn mouth color=#ffb347 word=ROOAAR! drift=leaves say="I laugh in the face of danger!" | @ The Lion King (1994)
+toons:Simba|Adult King Simba | Pride Rock | claws color=#ffb347 word=ROAR! drift=leaves say="It is time." | @ The Lion King (1994)
+toons:Baloo | Bear Necessities | piledriver word="SCRATCH THAT!" drift=leaves say="Just the bare necessities, little britches!" | @ The Jungle Book (1967)
 toons:Tarzan | On the Vine | webswing say="Aah-ah-aah!" | @ Tarzan (1999)
 toons:Maui | You're Welcome | talons self color=#8a5a30 dark=#5a3818 head=#8a5a30 say="You're welcome!" cry="CHEE-HOO!" | @ Moana (2016)
 toons:Stitch | Record Player | leaper say="Meega nala kweesta!" | @ Lilo & Stitch (2002)
-toons:Stitch|Experiment 626 Unrestrained | Four Arms, Four Blasters | airstrike obj=laser flat color=#8dff6a | @ Lilo & Stitch (2002)
+toons:Stitch|Experiment 626 Unrestrained | Four Arms, Four Blasters | airstrike obj=laser flat color=#8dff6a say="Meega, nala kweesta!" | @ Lilo & Stitch (2002)
 toons:Aladdin | One Jump Ahead | disarm say="One jump ahead!" | @ Aladdin (1992)
-toons:Jasmine | Rajah | patronus kind=cat color=#ffb347 word="RAJAH!" | @ Aladdin (1992)
-toons:Ariel | Part of Your World | rampage ride=wave self color=#58c8c0 word="SPLASH!" | @ The Little Mermaid (1989)
-toons:King Triton | The Trident | zap color=#ffd23f | @ The Little Mermaid (1989)
-toons:Sebastian | Under the Sea | drag color=#d6452a eyes=#ffffff | @ The Little Mermaid (1989)
-toons:Belle | Provincial Book Club | clonk kind=book color=#58a8ff | @ Beauty and the Beast (1991)
-toons:Beast | Get Out! | horn mouth color=#8a5a30 word="GET OUT!" | @ Beauty and the Beast (1991)
-toons:Gaston | No One Fights Like Gaston | piledriver word="GASTON!" | @ Beauty and the Beast (1991)
+toons:Jasmine | Rajah | patronus kind=cat color=#ffb347 word=RAJAH! say="I am not a prize to be won!" | @ Aladdin (1992)
+toons:Ariel | Part of Your World | rampage ride=wave self color=#58c8c0 word=SPLASH! drift=bubbles say="I've got gadgets and gizmos a-plenty!" | @ The Little Mermaid (1989)
+toons:King Triton | The Trident | rampage ride=spark self color=#ffd23f word=TRIDENT! drift=bubbles sky=#04243a pace=.9 say="As long as you live under my ocean!" | @ The Little Mermaid (1989)
+toons:Sebastian | Under the Sea | drag color=#d6452a eyes=#ffffff drift=bubbles say="Teenagers! Opponents! They're all the same!" | @ The Little Mermaid (1989)
+toons:Belle | Provincial Book Club | clonk kind=book color=#58a8ff drift=pages say="There must be more than this provincial fight!" | @ Beauty and the Beast (1991)
+toons:Beast | Get Out! | horn mouth color=#8a5a30 word="GET OUT!" drift=petals say="GET OOOUT!" | @ Beauty and the Beast (1991)
+toons:Gaston | No One Fights Like Gaston | piledriver word=GASTON! end=flex say="I use antlers in all of my decorating!" | @ Beauty and the Beast (1991)
 toons:Lumière | Be Our Guest | toasty hands color=#ffd23f say="Be our guest!" word="FLAMBÉ!" | @ Beauty and the Beast (1991)
 toons:Quasimodo | The Bells | squash obj=bell size=1.3 word="BONG!" say="Sanctuary!" | @ The Hunchback of Notre Dame (1996)
-toons:Esmeralda | Puff of Smoke | vanish color=#c98bff | @ The Hunchback of Notre Dame (1996)
-toons:Frollo | Hellfire | toasty color=#ff5a2a word="HELLFIRE!" | @ The Hunchback of Notre Dame (1996)
+toons:Esmeralda | Puff of Smoke | vanish color=#c98bff drift=cards say="I just burn and vanish, boys." | @ The Hunchback of Notre Dame (1996)
+toons:Frollo | Hellfire | toasty color=#ff5a2a word=HELLFIRE! drift=embers say="And He shall smite the wicked!" | @ The Hunchback of Notre Dame (1996)
 toons:Phoebus | Achilles, Heel | rampage ride=horse self color=#f4f4f4 say="Achilles, heel!" | @ The Hunchback of Notre Dame (1996)
 toons:Mufasa | Everything the Light Touches | bomb color=#ffd98a size=1.4 say="Remember who you are." | @ The Lion King (1994)
-toons:Timon | Hula | hook boo="LUAU!,YUP!,BUGS!" | @ The Lion King (1994)
+toons:Timon | Hula | hook boo=LUAU!,YUP!,BUGS! drift=leaves say="Hakuna matata! Nothing personal!" | @ The Lion King (1994)
 toons:Pumbaa | They Call Me MR. Pig! | rampage ride=boar color=#8a4a3a say="They call me MISTER pig!" | @ The Lion King (1994)
-toons:Mushu | Last Rocket | fireworks card="CHINA" word="DISHONOR!" | @ Mulan (1998)
-toons:Shan Yu | How Many Men Does It Take? | iai color=#8d95a3 | @ Mulan (1998)
-toons:Anna | Right in the Nose | onepunch color=#ff8a4b word="HANS OFF!" | @ Frozen (2013)
-toons:Olaf | Warm Hugs | pieces word="WARM HUG!" | @ Frozen (2013)
-toons:Lilo | Voodoo Spoons | curse color=#ff5a4b | @ Lilo & Stitch (2002): "My friends need to be punished"
+toons:Mushu | Last Rocket | fireworks card=CHINA word=DISHONOR! say="Dishonor on you! Dishonor on your cow!" | @ Mulan (1998)
+toons:Shan Yu | How Many Men Does It Take? | iai color=#8d95a3 drift=snow say="How many does it take to deliver a message? One." | @ Mulan (1998)
+toons:Anna | Right in the Nose | onepunch color=#ff8a4b word="HANS OFF!" drift=snow say="Wait, what? I actually hit you?" | @ Frozen (2013)
+toons:Olaf | Warm Hugs | pieces word="WARM HUG!" drift=snow say="Hi, I'm Olaf, and I like warm hugs!" | @ Frozen (2013)
+toons:Lilo | Voodoo Spoons | curse color=#ff5a4b drift=flies say="My friends need to be punished." | @ Lilo & Stitch (2002): "My friends need to be punished"
 toons:Peter Pan | To Neverland | orbit say="Second star to the right!" | @ Peter Pan (1953)
-toons:Captain Hook | Walk the Plank | chomp kind=dragon color=#4a9a5a word="TICK TOCK!" | @ Peter Pan (1953): the crocodile comes for everybody
-toons:Snow White | Friends of the Forest | swarm kind=squirrel color=#a86a3a word="WHISTLE!" | @ Snow White and the Seven Dwarfs (1937)
+toons:Captain Hook | Walk the Plank | chomp kind=dragon color=#4a9a5a word="TICK TOCK!" drift=coins say="Do you hear a clock?" | @ Peter Pan (1953): the crocodile comes for everybody
+toons:Snow White | Friends of the Forest | swarm kind=squirrel color=#a86a3a word=WHISTLE! drift=petals say="Whistle while you work, everyone!" | @ Snow White and the Seven Dwarfs (1937)
 toons:Cinderella | Midnight | vanish color=#8fd0ff say="It's midnight!" | @ Cinderella (1950)
 toons:Woody | Reach for the Sky | lash color=#c9a05a say="Reach for the sky!" | @ Toy Story (1995)
-toons:Mr. Incredible | Car Toss | rampage ride=car color=#3f8a5a word="CAR TOSS!" | @ The Incredibles (2004)
-toons:Elastigirl | Stretched | onepunch color=#ff5a4b size=1.4 word="STREEETCH!" | @ The Incredibles (2004)
-toons:Dash | Hundred Little Punches | flurry color=#ff5a4b | @ The Incredibles (2004)
-toons:Violet | Force Bubble | forcefield color=#c98bff | @ The Incredibles (2004)
-toons:Edna Mode | No Capes! | inhale gear color=#5a616e word="NO CAPES!" | @ The Incredibles (2004)
-toons:Sulley | Top Scarer | horn mouth color=#58c8e8 word="RAAAARGH!" | @ Monsters, Inc. (2001)
+toons:Mr. Incredible | Car Toss | rampage ride=car color=#3f8a5a word="CAR TOSS!" say="I'm not strong enough to lose again." | @ The Incredibles (2004)
+toons:Elastigirl | Stretched | onepunch color=#ff5a4b size=1.4 word=STREEETCH! say="Leave the saving of the world to the men? I don't think so!" | @ The Incredibles (2004)
+toons:Dash | Hundred Little Punches | flurry color=#ff5a4b pace=1.35 say="Nobody even saw that, did they?" | @ The Incredibles (2004)
+toons:Violet | Force Bubble | forcefield color=#c98bff say="Normal? What do I know about normal?" | @ The Incredibles (2004)
+toons:Edna Mode | No Capes! | inhale gear color=#5a616e word="NO CAPES!" say="I never look back, darling." | @ The Incredibles (2004)
+toons:Sulley | Top Scarer | horn mouth color=#58c8e8 word=RAAAARGH! say="And that is how you get the top score." | @ Monsters, Inc. (2001)
 toons:Mike Wazowski | Put That Thing Back | portal color=#8dff6a say="Put that thing back!" | @ Monsters, Inc. (2001)
-toons:Remy | Anyone Can Cook | clonk kind=pan color=#c98a4a word="BON APPÉTIT!" | @ Ratatouille (2007)
+toons:Remy | Anyone Can Cook | clonk kind=pan color=#c98a4a word="BON APPÉTIT!" say="Anyone can cook. You are well done." | @ Ratatouille (2007)
 toons:WALL-E | Compacted | squash obj=hammer color=#c9a05a word="CUBE!" say="Waaall-E!" | @ WALL-E (2008)
-toons:Donkey | Never Stops Talking | horn mouth color=#8d95a3 word="AND ANOTHER THING!" | @ Shrek (2001)
-toons:Puss in Boots | Those Eyes | stare color=#8dff6a | @ Shrek 2 (2004)
-toons:Master Shifu | Finger Hold | fivepoint | @ Kung Fu Panda (2008)
-toons:Tigress | Tiger Style | claws color=#ff9a3c word="TIGER STYLE!" | @ Kung Fu Panda (2008)
-toons:Patrick Star | No, This Is Patrick | squash self obj=fist color=#ff8fa8 word="IS THIS THE KRUSTY KRAB?" | @ SpongeBob SquarePants
-toons:Sandy Cheeks | Texas Karate | flurry fin=uppercut color=#c9945a say="Hi-yah!" word="TEXAS!" | @ SpongeBob SquarePants
-toons:Squidward | Clarinet Solo | horn color=#8fd0c8 trim=#2a2a34 word="SQUEEEAK!" | @ SpongeBob SquarePants
-toons:Mr. Krabs | That'll Be Extra | pieces word="ME MONEY!" | @ SpongeBob SquarePants
+toons:Donkey | Never Stops Talking | horn mouth color=#8d95a3 word="AND ANOTHER THING!" say="And in the morning, I'm making waffles!" | @ Shrek (2001)
+toons:Puss in Boots | Those Eyes | stare color=#8dff6a say="Fear me, if you dare!" | @ Shrek 2 (2004)
+toons:Master Shifu | Finger Hold | fivepoint drift=petals say="There is now a level zero." | @ Kung Fu Panda (2008)
+toons:Tigress | Tiger Style | claws color=#ff9a3c word="TIGER STYLE!" drift=leaves say="I do not go around. I go through." | @ Kung Fu Panda (2008)
+toons:Patrick Star | No, This Is Patrick | squash self obj=fist color=#ff8fa8 word="IS THIS THE KRUSTY KRAB?" drift=bubbles say="No, this is Patrick!" | @ SpongeBob SquarePants
+toons:Sandy Cheeks | Texas Karate | flurry fin=uppercut color=#c9945a say="Don't you dare take the name of Texas in vain!" word=TEXAS! drift=bubbles | @ SpongeBob SquarePants
+toons:Squidward | Clarinet Solo | horn color=#8fd0c8 trim=#2a2a34 word=SQUEEEAK! drift=notes say="Another sophisticated performance." | @ SpongeBob SquarePants
+toons:Mr. Krabs | That'll Be Extra | pieces word="ME MONEY!" drift=coins say="That'll be a dollar fifty for the beating!" | @ SpongeBob SquarePants
 toons:Plankton | Went to College | shrinkray color=#8dff6a say="I went to college!" | @ SpongeBob SquarePants
 toons:Bart Simpson | Slingshot | shoot one color=#ffb347 say="Eat my shorts!" | @ The Simpsons
-toons:Lisa Simpson | Saxophone Solo | horn color=#ffd23f trim=#ffd23f word="SAXOMOPHONE!" | @ The Simpsons
+toons:Lisa Simpson | Saxophone Solo | horn color=#ffd23f trim=#ffd23f word=SAXOMOPHONE! drift=notes say="If anyone wants me, I'll be in my room." | @ The Simpsons
 toons:Marge Simpson | Mmmmmm | stare color=#58a8ff say="Mmmmmm." | @ The Simpsons
 toons:Fred Flintstone | Yabba Dabba Doo | squash obj=ball color=#8a8078 say="Yabba dabba doo!" word="STRIKE!" | @ The Flintstones
 toons:Barney Rubble | Bowling with Boulders | hurl say="Hee hee, hey Fred!" word="SPARE!" | @ The Flintstones
@@ -1566,50 +1566,50 @@ toons:Shaggy | Zero Point Five Percent | launch color=#8dff6a say="Like, zoinks!
 toons:Velma | Jinkies! | clonk kind=book color=#ff8a2a say="Jinkies!" word="CASE CLOSED!" | @ Scooby-Doo
 toons:Fred Jones | It Was Old Man Jenkins! | chained card="A TRAP" word="UNMASKED!" say="Let's split up, gang!" | @ Scooby-Doo
 toons:Yogi Bear | Pic-a-Nic Basket | clonk kind=bag color=#c9945a say="Hey hey hey!" word="BASKET!" | @ The Yogi Bear Show
-toons:Bluto | Two Fists | rush fists color=#5a616e | @ Popeye
-toons:Leonardo | Twin Katana | whirl color=#58a8ff word="LEO!" | @ Teenage Mutant Ninja Turtles
-toons:Raphael | Turtle Temper | claws color=#ff5a4b word="RAPH!" | @ Teenage Mutant Ninja Turtles
+toons:Bluto | Two Fists | rush fists color=#5a616e say="Two fists beat one can of spinach!" | @ Popeye
+toons:Leonardo | Twin Katana | whirl color=#58a8ff word=LEO! say="Turtles fight with honor." | @ Teenage Mutant Ninja Turtles
+toons:Raphael | Turtle Temper | claws color=#ff5a4b word=RAPH! pace=1.15 say="I'm just getting warmed up!" | @ Teenage Mutant Ninja Turtles
 toons:Michelangelo | Cowabunga | whirl color=#ffb347 say="Cowabunga!" word="NUNCHUCKS!" | @ Teenage Mutant Ninja Turtles
-toons:Donatello | Does Machines | plant color=#a65cff word="BO STAFF!" | @ Teenage Mutant Ninja Turtles
+toons:Donatello | Does Machines | plant color=#a65cff word="BO STAFF!" say="I calculated that angle, by the way." | @ Teenage Mutant Ninja Turtles
 toons:Master Splinter | I Have Made a Funny | clonk kind=cane say="I made a funny!" | @ Teenage Mutant Ninja Turtles (1990)
-toons:Uncle Iroh | Dragon of the West | beam from=mouth color=#ff8a2a size=1.4 | @ Avatar: The Last Airbender
+toons:Uncle Iroh | Dragon of the West | beam from=mouth color=#ff8a2a size=1.4 drift=embers say="And now, a calming cup of jasmine tea." | @ Avatar: The Last Airbender
 toons:Sokka | Boomerang | disarm color=#8fd0ff say="Boomerang!" word="IT CAME BACK!" | @ Avatar: The Last Airbender
-toons:Blossom | Ice Breath | shatter | @ The Powerpuff Girls
-toons:Bubbles | Sonic Scream | horn mouth color=#8fd0ff word="EEEEEEE!" | @ The Powerpuff Girls
-toons:Buttercup | Toughest Fighter | rush fists air color=#8dff6a | @ The Powerpuff Girls
-toons:Professor Utonium | Chemical X | evolve color=#ff8fc8 name="Sugar, spice, and..." word="CHEMICAL X!" | @ The Powerpuff Girls
+toons:Blossom | Ice Breath | shatter kick drift=petals aura=#ff8fb8 say="Commander and the leader, that's me!" | @ The Powerpuff Girls
+toons:Bubbles | Sonic Scream | horn mouth color=#8fe0ff drift=bubbles pace=1.15 word=EEEEEEE! say="I'm hardcore!" | @ The Powerpuff Girls
+toons:Buttercup | Toughest Fighter | rush fists air color=#8dff6a drift=stones say="Blah blah blah, let's get 'em!" | @ The Powerpuff Girls
+toons:Professor Utonium | Chemical X | evolve color=#ff8fc8 name="Sugar, spice, and..." word="CHEMICAL X!" say="Oops. That was the Chemical X." | @ The Powerpuff Girls
 toons:Mojo Jojo | Giant Robot | megazord color=#6a4aa8 trim=#8dff6a say="For I am Mojo Jojo!" word="CURSES!" | @ The Powerpuff Girls
 toons:Johnny Bravo | Hoo! Hah! Hoo! | hook say="Hoo! Hah! Hoo!" boo="MAMA!,HOO!,HAH!" | @ Johnny Bravo
 toons:Dexter | What Does This Button Do? | bomb color=#8dff6a say="Do not touch that!" | @ Dexter's Laboratory
 toons:Courage the Cowardly Dog | The Things I Do for Love | fuse color=#ff8fc8 say="The things I do for love!" word="AAAAAH!" | @ Courage the Cowardly Dog
-toons:Snoopy | The Flying Ace | airstrike obj=bullet ships | @ Peanuts
+toons:Snoopy | The Flying Ace | airstrike obj=bullet ships say="(curse you, Red Baron!)" | @ Peanuts
 toons:Charlie Brown | Good Grief | hurl say="Good grief." word="I GOT A ROCK!" | @ It's the Great Pumpkin, Charlie Brown (1966)
 toons:Lucy van Pelt | Pulls the Football | onepunch color=#58a8ff word="AAUGH!" say="I'll hold it for you." | @ Peanuts
-toons:Peppermint Patty | Line Drive | swat | @ Peanuts
+toons:Peppermint Patty | Line Drive | swat say="Right in the ol' strike zone, Chuck!" | @ Peanuts
 toons:Bandit | Dad Games | copycat color=#58a8ff say="For real life?" | @ Bluey
-toons:Bluey | Keepy Uppy | forcefield color=#ffb8d8 word="KEEPY UPPY!" | @ Bluey
+toons:Bluey | Keepy Uppy | forcefield color=#ffb8d8 word="KEEPY UPPY!" say="Keep it up! Don't let it touch the ground!" | @ Bluey
 toons:Hank Hill | Boot | squash obj=boot color=#8a5a30 self say="I tell you what." word="KICKED!" | @ King of the Hill
 toons:Bob Belcher | Burger of the Day | pie color=#c9843a say="Oh my god." word="NEW BACON-INGS!" | @ Bob's Burgers
 toons:Rick Sanchez | Portal Gun | portal color=#8dff3a say="Wubba lubba dub dub!" | @ Rick and Morty
 toons:Morty | Aw Geez | bangflag say="Aw, geez!" | @ Rick and Morty
-toons:Twilight Sparkle | Friendship Is Magic | beam pose=point color=#c98bff size=1.4 coil | @ My Little Pony: Friendship Is Magic
-toons:Rainbow Dash | Sonic Rainboom | rampage ride=spark self color=#58b8ff word="RAINBOOM!" | @ My Little Pony: Friendship Is Magic
-toons:Pinkie Pie | Party Cannon | fireworks card="PARTY!" word="PARTY!" | @ My Little Pony: Friendship Is Magic
-toons:Flame Princess | Burning Hot | bomb color=#ff8a2a size=1.4 | @ Adventure Time
-toons:Ice King | Ice Lightning | shatter | @ Adventure Time
-toons:Light Fury | Plasma Blast | airstrike obj=fireball fly color=#c98bff | @ How to Train Your Dragon: The Hidden World (2019)
-toons:Dragon (Shrek) | Donkey's Better Half | chomp kind=dragon color=#c0392b self | @ Shrek (2001)
+toons:Twilight Sparkle | Friendship Is Magic | beam pose=point color=#c98bff size=1.4 coil drift=stars aura=#c98bff say="The magic of friendship, in beam form!" | @ My Little Pony: Friendship Is Magic
+toons:Rainbow Dash | Sonic Rainboom | rampage ride=spark self color=#58b8ff word=RAINBOOM! drift=gems say="It needs to be about twenty percent cooler!" | @ My Little Pony: Friendship Is Magic
+toons:Pinkie Pie | Party Cannon | fireworks card=PARTY! word=PARTY! drift=candy say="You just lost! That calls for a PARTY!" | @ My Little Pony: Friendship Is Magic
+toons:Flame Princess | Burning Hot | bomb color=#ff8a2a size=1.4 drift=embers sky=#2e0e00 say="You do not want to mess with my temperature." | @ Adventure Time
+toons:Ice King | Ice Lightning | shatter drift=snow say="Where are my manners? Gunter, freeze them!" | @ Adventure Time
+toons:Light Fury | Plasma Blast | airstrike obj=fireball fly color=#c98bff drift=stars aura=#ffffff say="(a shimmer, a whistle, gone)" | @ How to Train Your Dragon: The Hidden World (2019)
+toons:Dragon (Shrek) | Donkey's Better Half | chomp kind=dragon color=#c0392b self drift=hearts sky=#2a0a06 say="(bats her eyelashes, then doesn't)" | @ Shrek (2001)
 toons:Shere Khan | Count to Ten | claws color=#ff8a2a word="TEN!" say="I'll count to ten." | @ The Jungle Book (1967)
-toons:Princess Bubblegum | For Science | candy color=#ff8fc8 | @ Adventure Time
+toons:Princess Bubblegum | For Science | candy color=#ff8fc8 drift=atoms say="I have a hypothesis about your face." | @ Adventure Time
 toons:Manny (Ice Age) | Not Fat, Fluffy | rampage ride=boar color=#7a4a30 say="It's all this fur!" word="TRUMPET!" | @ Ice Age (2002)
-toons:Pink Diamond | Shattered | shatter shot | @ Steven Universe
-toons:Lapis Lazuli | Took the Ocean | engulf color=#3f7ae0 word="OCEAN!" | @ Steven Universe
-toons:Amethyst | Whip Crack | lash color=#a65cff | @ Steven Universe
+toons:Pink Diamond | Shattered | stomp color=#d85a98 word=TANTRUM! drift=gems aura=#ff8fc8 say="Why won't you just let me do what I want!" leg=#ff8fc8 | @ Steven Universe
+toons:Lapis Lazuli | Took the Ocean | engulf color=#3f7ae0 word=OCEAN! drift=bubbles sky=#041a3a aura=#3f7ae0 say="You want the ocean? Take all of it!" | @ Steven Universe
+toons:Amethyst | Whip Crack | lash color=#a65cff drift=gems say="Amethyst! Ha! That rules!" | @ Steven Universe
 toons:Captain Planet | The Power Is Yours | hurl color=#58c8ff say="The power is yours!" word="RECYCLED!" | @ Captain Planet and the Planeteers
 
 // The Muppets, second batch
 muppets:Kermit the Frog | It's Time to Get Things Ended | hook say="Yaaaay!" | @ The Muppet Show
-muppets:Rowlf the Dog | Piano Solo | squash obj=piano word="PLINK!" | @ The Muppet Show
+muppets:Rowlf the Dog | Piano Solo | squash obj=piano word=PLINK! drift=notes say="Goodnight, folks. I play requests." | @ The Muppet Show
 muppets:Beaker | Meep! | fuse color=#ff8a4b say="Meep meep meep!" word="MEEP!" | @ The Muppet Show
 muppets:Dr. Bunsen Honeydew | Muppet Labs | curse color=#8dff6a say="The future is being made today!" | @ The Muppet Show
 muppets:Statler | From the Balcony | pie tomato say="Do-ho-ho-ho!" | @ The Muppet Show
@@ -1617,222 +1617,222 @@ muppets:Waldorf | From the Balcony | pie tomato word="BOO!" say="That was terrib
 muppets:Sam Eagle | A Salute to All Nations | talons self color=#3f6ab8 dark=#24427a head=#58a8e8 say="But mostly America." | @ Muppet*Vision 3D (1991)
 muppets:Pepe the King Prawn | Okay | flurry color=#ff8a4b say="I am a KING prawn, okay!" | @ Muppets Tonight
 muppets:Scooter | Fifteen Seconds to Curtain | hook say="Curtain!" boo="15 SECONDS!,10!,5!" | @ The Muppet Show
-muppets:Rizzo the Rat | Rat Pack | swarm kind=squirrel color=#8d8f98 word="RATS!" | @ The Muppets
-muppets:Robin the Frog | Halfway Down the Stairs | squash self obj=fist color=#8dd05a size=.7 word="RIBBIT!" | @ The Muppet Show
-muppets:Camilla the Chicken | Hen Party | swarm kind=crow color=#f4f4f4 word="BAWK!" | @ The Muppet Show
-muppets:Dr. Teeth | Electric Mayhem | zap color=#ffd23f | @ The Muppet Movie (1979)
-muppets:Floyd Pepper | Bass Solo | clonk kind=cane color=#ff8fc8 word="TWANG!" | @ The Muppet Show
+muppets:Rizzo the Rat | Rat Pack | swarm kind=squirrel color=#8d8f98 word=RATS! say="Hey, fellas! Free cheese!" | @ The Muppets
+muppets:Robin the Frog | Halfway Down the Stairs | squash self obj=fist color=#8dd05a size=.7 word=RIBBIT! say="I'm little, but I'm heavy!" | @ The Muppet Show
+muppets:Camilla the Chicken | Hen Party | swarm kind=crow color=#f4f4f4 word=BAWK! drift=feathers say="Bawk, bawk, BAWK!" | @ The Muppet Show
+muppets:Dr. Teeth | Electric Mayhem | zap color=#ffd23f drift=notes say="Golden teeth and golden tones, welcome to my presence!" | @ The Muppet Movie (1979)
+muppets:Floyd Pepper | Bass Solo | clonk kind=cane color=#ff8fc8 word=TWANG! drift=notes say="Fer sure, man. Lights out." | @ The Muppet Show
 muppets:Janice | Fer Sure | lullaby color=#ffe45c say="Like, fer sure." | @ The Muppet Show
-muppets:Zoot | One Note | horn color=#58a8ff trim=#ffd23f word="HOOONK!" | @ The Muppet Show
-muppets:Lips | High C | horn color=#ff8a2a trim=#ffd23f word="WAAAAH!" | @ The Muppet Show
+muppets:Zoot | One Note | horn color=#58a8ff trim=#ffd23f word=HOOONK! drift=notes pace=.85 say="(one note, perfectly late)" | @ The Muppet Show
+muppets:Lips | High C | horn color=#ff8a2a trim=#ffd23f word=WAAAAH! drift=notes say="Mmm-hm! Yeah! Wah-wah!" | @ The Muppet Show
 muppets:Lew Zealand | Boomerang Fish | clonk kind=fish color=#8fb8c8 say="I throw the fish away!" | @ The Muppet Show
-muppets:Sweetums | You Forgot Me! | rampage ride=truck self color=#8a5a30 | @ The Muppet Movie (1979)
-muppets:Uncle Deadly | Phantom of the Muppet Show | blackout color=#58a8ff | @ The Muppet Show
+muppets:Sweetums | You Forgot Me! | rampage ride=truck self color=#8a5a30 say="Hey! Wait for me!" | @ The Muppet Movie (1979)
+muppets:Uncle Deadly | Phantom of the Muppet Show | blackout color=#58a8ff say="Welcome to MY theatre." | @ The Muppet Show
 muppets:Link Hogthrob | Pigs in Space | orbit say="Pigs... in... spaaace!" | @ The Muppet Show
-muppets:Dr. Julius Strangepork | Dissolvatron | atoms color=#8dff6a | @ The Muppet Show: Pigs in Space
-muppets:Marvin Suggs | Muppaphone | plant color=#ff8a4b word="OW! OW! OOF!" | @ The Muppet Show
+muppets:Dr. Julius Strangepork | Dissolvatron | atoms color=#8dff6a drift=gears say="Und now, ze Dissolvatron!" | @ The Muppet Show: Pigs in Space
+muppets:Marvin Suggs | Muppaphone | plant color=#ff8a4b word="OW! OW! OOF!" drift=notes say="And a-one, and a-two, and OW!" | @ The Muppet Show
 muppets:Mahna Mahna | Mahna Mahna | copycat color=#8dff6a say="Mahna mahna!" word="DOO DOO DOO DOO!" | @ The Muppet Show
-muppets:Bobo the Bear | Hibernation | piledriver word="BEAR HUG!" | @ Muppets Tonight
+muppets:Bobo the Bear | Hibernation | piledriver word="BEAR HUG!" say="I just came in to ask for honey." | @ Muppets Tonight
 muppets:Clifford | Host with the Most | hook say="Good night, everybody!" | @ Muppets Tonight
-muppets:Walter | The Whistle | horn mouth color=#ffd23f word="TWEEEEEE!" | @ The Muppets (2011)
+muppets:Walter | The Whistle | horn mouth color=#ffd23f word=TWEEEEEE! drift=notes say="(the whistle of a lifetime)" | @ The Muppets (2011)
 muppets:Constantine | World's Number One Criminal | fuse color=#8dff6a say="It's time to light the lights!" word="NUMBER ONE!" | @ Muppets Most Wanted (2014)
 muppets:Johnny Fiama | Encore | hook say="Thank you, thank you!" boo="BRAVO!,ENCORE!,NOT YOU!" | @ Muppets Tonight
 muppets:Sal Minella | You Want I Should? | flail say="You want I should bop him?" | @ Muppets Tonight
 muppets:Spa'am | Boar Boar Boar | rampage ride=boar say="Boar boar boar!" | @ Muppet Treasure Island (1996)
-muppets:Bean Bunny | Just Adorable | stare color=#ffb8d8 | @ The Tale of the Bunny Picnic (1986)
-muppets:Beauregard | The Mop | clonk kind=cane color=#c9a05a word="MOPPED!" | @ The Muppet Show
-muppets:Thog | Gentle Giant | squash obj=fist self color=#58a8e0 size=1.5 word="THOG!" | @ The Great Santa Claus Switch (1970)
-muppets:Doglion | Bark and Bite | chomp kind=plain color=#8a5a30 self | @ The Muppet Show
+muppets:Bean Bunny | Just Adorable | stare color=#ffb8d8 drift=hearts say="But I'm just so CUTE!" | @ The Tale of the Bunny Picnic (1986)
+muppets:Beauregard | The Mop | clonk kind=cane color=#c9a05a word=MOPPED! drift=bubbles say="I like to leave things clean." | @ The Muppet Show
+muppets:Thog | Gentle Giant | squash obj=fist self color=#58a8e0 size=1.5 word=THOG! say="Thog sorry! Thog like you!" | @ The Great Santa Claus Switch (1970)
+muppets:Doglion | Bark and Bite | chomp kind=plain color=#8a5a30 self say="Rrrowf! (which end is which?)" | @ The Muppet Show
 muppets:Seymour | Going Down | pit say="Going down!" | @ Muppets Tonight: he runs the elevator
 muppets:The Newsman | Here Is a Muppet News Flash | squash obj=tnt say="This just in..." word="NEWS FLASH!" | @ The Muppet Show: the news always falls on somebody
 muppets:Pops | Stage Door | hook say="Who are you?" boo="WHO?,OUT!,WHO?" | @ The Muppet Show
-muppets:Hilda | A Stitch in Time | webbed card="HAND WASH ONLY" | @ The Muppet Show
-muppets:Annie Sue | Stage Kiss | kiss color=#ffb8d8 | @ The Muppet Show
-muppets:Big Bird | Friendly Hug | talons self color=#ffe45c dark=#d8b82a head=#ffe45c cry="ABC-DEF-GHI!" word="WHOOPS!" | @ Sesame Street
+muppets:Hilda | A Stitch in Time | webbed card="HAND WASH ONLY" say="This will have to be taken in a little." | @ The Muppet Show
+muppets:Annie Sue | Stage Kiss | kiss color=#ffb8d8 drift=hearts say="I've always looked up to you, sir!" | @ The Muppet Show
+muppets:Big Bird | Friendly Hug | talons self color=#ffe45c dark=#d8b82a head=#ffe45c cry=ABC-DEF-GHI! word=WHOOPS! drift=feathers say="Gee, I only wanted to say hello!" | @ Sesame Street
 muppets:Mr. Snuffleupagus | Oh Dear | rampage ride=boar color=#8a5a3a say="Oh, dear..." word="STOMP!" | @ Sesame Street
 muppets:Elmo | Tickle | kiss color=#ff5a4b say="Elmo loves you!" | @ Sesame Street
-muppets:Oscar the Grouch | Into the Can | inhale color=#6a9a4a word="SCRAM!" | @ Sesame Street
+muppets:Oscar the Grouch | Into the Can | inhale color=#6a9a4a word=SCRAM! drift=flies say="Scram! And have a rotten day!" | @ Sesame Street
 muppets:Grover | Near! Far! | rush through color=#58a8ff say="Near! Far!" | @ Sesame Street
-muppets:Bert | Pigeon Club | swarm kind=crow color=#a8b0c0 word="PIGEONS!" | @ Sesame Street
+muppets:Bert | Pigeon Club | swarm kind=crow color=#a8b0c0 word=PIGEONS! say="Meet my pigeons." | @ Sesame Street
 muppets:Ernie | Rubber Duckie | squash obj=duck say="Rubber Duckie!" word="SQUEAK!" | @ Sesame Street
 muppets:Abby Cadabby | Pumpkin | critter kind=pumpkin color=#ff8fc8 say="That's so magic!" | @ Sesame Street
-muppets:Zoe | Rocco Says So | hurl color=#ff9a3c word="ROCCO!" | @ Sesame Street: Rocco is a rock
-muppets:Rosita | Un Abrazo | piledriver word="¡ABRAZO!" | @ Sesame Street
-muppets:Telly Monster | Triangle Trouble | airstrike obj=blade color=#c98bff | @ Sesame Street
-muppets:Herry Monster | Doesn't Know His Own Strength | pieces word="OOPS!" | @ Sesame Street
+muppets:Zoe | Rocco Says So | hurl color=#ff9a3c word=ROCCO! say="Rocco says it's YOUR turn!" | @ Sesame Street: Rocco is a rock
+muppets:Rosita | Un Abrazo | piledriver word=¡ABRAZO! drift=hearts say="¡Un abrazo muy fuerte!" | @ Sesame Street
+muppets:Telly Monster | Triangle Trouble | airstrike obj=blade color=#c98bff say="Oh no, oh no, oh no! Was that me?" | @ Sesame Street
+muppets:Herry Monster | Doesn't Know His Own Strength | pieces word=OOPS! say="Aw, gee. Don't know my own strength." | @ Sesame Street
 muppets:Prairie Dawn | Pageant | hook say="Places, everybody!" boo="LINE!,CUE!,EXIT!" | @ Sesame Street
 muppets:Baby Bear | Too Hot | engulf color=#e8d8a8 say="Pohwidge!" word="PORRIDGE!" | @ Sesame Street
-muppets:Curly Bear | Little Sister | flail | @ Sesame Street
-muppets:Two-Headed Monster | Which Way? | pieces word="RIP!" | @ Sesame Street
-muppets:Guy Smiley | Beat the Time | quiz color=#ff5a4b ask="GUY SMILEY ASKS" sub="Can you get up before the bell?" | @ Sesame Street
+muppets:Curly Bear | Little Sister | flail say="Mine! Mine! Mine!" | @ Sesame Street
+muppets:Two-Headed Monster | Which Way? | pieces word=RIP! say="Pull! No, you pull!" | @ Sesame Street
+muppets:Guy Smiley | Beat the Time | quiz color=#ff5a4b ask="GUY SMILEY ASKS" sub="Can you get up before the bell?" drift=coins say="America's favourite game show host wins again!" | @ Sesame Street
 muppets:Mr. Johnson | Waiter! | pie color=#e8c84a say="Waiter!" word="SOUP!" | @ Sesame Street
-muppets:Slimey the Worm | Worm on the Moon | squash obj=moon size=1.3 word="WASA!" | @ Sesame Street: Slimey to the Moon
-muppets:Honkers | Honk | horn mouth color=#ff8a4b word="HONK HONK!" | @ Sesame Street
-muppets:Murray Monster | Word on the Street | horn mouth color=#ff9a3c word="WORD!" | @ Sesame Street
-muppets:Frazzle | Snarl | chomp kind=plain color=#ff8a2a self word="RRRRGH!" | @ Sesame Street
-muppets:Gladys the Cow | A Star Is Milked | rampage ride=boar color=#c98a5a word="MOO!" | @ Sesame Street
-muppets:Sherlock Hemlock | Egad! | quiz color=#8dbf5a ask="EGAD!" sub="Who took the last sandwich?" | @ Sesame Street
-muppets:Roosevelt Franklin | Class Is in Session | clonk kind=book color=#c98bff word="LEARNED!" | @ Sesame Street
-muppets:Barkley | Fetch! | fetch color=#ffb347 | @ Sesame Street
-muppets:Hoots the Owl | Put Down the Duckie | horn color=#c98bff trim=#ffd23f word="PUT DOWN THE DUCKIE!" | @ Sesame Street
-muppets:Little Bird | Tiny Tornado | bugsize color=#ffe45c word="TWEET!" | @ Sesame Street
-muppets:Bernice | Pigeon Post | talons self color=#a8b0c0 dark=#6a7288 head=#c8d0dc cry="COO!" | @ Sesame Street
+muppets:Slimey the Worm | Worm on the Moon | squash obj=moon size=1.3 word=WASA! say="(the tiniest cheer)" | @ Sesame Street: Slimey to the Moon
+muppets:Honkers | Honk | horn mouth color=#ff8a4b word="HONK HONK!" say="Honk! Honk-a-honk!" | @ Sesame Street
+muppets:Murray Monster | Word on the Street | horn mouth color=#ff9a3c word=WORD! say="What's the word on the street? It's KNOCKOUT!" | @ Sesame Street
+muppets:Frazzle | Snarl | chomp kind=plain color=#ff8a2a self word=RRRRGH! say="Frrrazzle!" | @ Sesame Street
+muppets:Gladys the Cow | A Star Is Milked | rampage ride=boar color=#c98a5a word=MOO! say="I was born for the theatre! Moo!" | @ Sesame Street
+muppets:Sherlock Hemlock | Egad! | quiz color=#8dbf5a ask=EGAD! sub="Who took the last sandwich?" say="Egad! The world's greatest detective has it!" | @ Sesame Street
+muppets:Roosevelt Franklin | Class Is in Session | clonk kind=book color=#c98bff word=LEARNED! say="Roosevelt Franklin, class, say my name!" | @ Sesame Street
+muppets:Barkley | Fetch! | fetch color=#ffb347 say="Ruff! Ruff! (on Sesame Street)" | @ Sesame Street
+muppets:Hoots the Owl | Put Down the Duckie | horn color=#c98bff trim=#ffd23f word="PUT DOWN THE DUCKIE!" drift=notes say="You gotta put down the duckie, $foe!" | @ Sesame Street
+muppets:Little Bird | Tiny Tornado | bugsize color=#ffe45c word=TWEET! drift=feathers say="Small is big enough! Tweet!" | @ Sesame Street
+muppets:Bernice | Pigeon Post | talons self color=#a8b0c0 dark=#6a7288 head=#c8d0dc cry=COO! drift=feathers say="Coo. Coo. (unimpressed)" | @ Sesame Street
 muppets:Forgetful Jones | Now Where Was I? | bangflag say="I forgot!" | @ Sesame Street
-muppets:Ji-Young | Rock Chord | horn mouth color=#ff8fc8 word="POWER CHORD!" | @ Sesame Street
+muppets:Ji-Young | Rock Chord | horn mouth color=#ff8fc8 word="POWER CHORD!" drift=notes say="This next one is LOUD!" | @ Sesame Street
 muppets:Lefty the Salesman | Would You Like to Buy an O? | vanish color=#c9a05a say="Psst! Buy an O?" | @ Sesame Street
 muppets:The Amazing Mumford | À la Peanut Butter Sandwiches! | critter kind=toad color=#ff8a4b say="À la peanut butter sandwiches!" | @ Sesame Street
-muppets:Grundgetta | Trash Day | pie color=#8a9a4a word="GARBAGE!" | @ Sesame Street
-muppets:Bruno the Trashman | Collected | rampage ride=truck color=#5a8a4a word="TRASH DAY!" | @ Sesame Street
-muppets:Gobo Fraggle | Postcard from Uncle Matt | paper color=#ffb347 | @ Fraggle Rock
-muppets:Wembley Fraggle | Indecision | coinflip word="UM... HEADS?" | @ Fraggle Rock
-muppets:Boober Fraggle | Laundry Day | engulf color=#d8f0ff word="SUDS!" | @ Fraggle Rock
-muppets:Mokey Fraggle | A Poem | lullaby color=#c98bff | @ Fraggle Rock
+muppets:Grundgetta | Trash Day | pie color=#8a9a4a word=GARBAGE! drift=flies say="It smells terrible. You'll love it." | @ Sesame Street
+muppets:Bruno the Trashman | Collected | rampage ride=truck color=#5a8a4a word="TRASH DAY!" drift=flies say="(empties the can, says nothing)" | @ Sesame Street
+muppets:Gobo Fraggle | Postcard from Uncle Matt | paper color=#ffb347 drift=pages say="Dear nephew Gobo, duck!" | @ Fraggle Rock
+muppets:Wembley Fraggle | Indecision | coinflip word="UM... HEADS?" say="Um. Yes. No. Maybe. Whoops!" | @ Fraggle Rock
+muppets:Boober Fraggle | Laundry Day | engulf color=#d8f0ff word=SUDS! drift=bubbles say="There is nothing like clean socks. And doom." | @ Fraggle Rock
+muppets:Mokey Fraggle | A Poem | lullaby color=#c98bff drift=petals say="I call this one Ode to Your Nap." | @ Fraggle Rock
 muppets:Red Fraggle | Cannonball! | bomb fly color=#ff5a4b say="Cannonball!" | @ Fraggle Rock
 muppets:Uncle Traveling Matt | Silly Creatures | bangflag say="Silly creatures!" | @ Fraggle Rock
-muppets:Sprocket | Dig In | fetch color=#c9945a | @ Fraggle Rock
-muppets:Doc | It Almost Works | hurl kind=crate color=#8fd0ff word="IT WORKS!" | @ Fraggle Rock
+muppets:Sprocket | Dig In | fetch color=#c9945a say="Woof! (points at the Fraggle hole)" | @ Fraggle Rock
+muppets:Doc | It Almost Works | hurl kind=crate color=#8fd0ff word="IT WORKS!" drift=gears say="See, Sprocket? It almost works!" | @ Fraggle Rock
 muppets:Junior Gorg | Gotcha, Fraggle! | flail say="Gotcha!" | @ Fraggle Rock
-muppets:Pa Gorg | King of the Universe | squash obj=boot color=#6a4a2a size=1.6 self | @ Fraggle Rock
-muppets:Ma Gorg | Radish Soup | squash obj=turnip size=1.3 word="RADISH!" | @ Fraggle Rock
-muppets:Cotterpin Doozer | Under Construction | house color=#8dff6a | @ Fraggle Rock
-muppets:Marjory the Trash Heap | The Trash Heap Has Spoken | engulf color=#7a8a4a word="SPOKEN!" | @ Fraggle Rock
+muppets:Pa Gorg | King of the Universe | squash obj=boot color=#6a4a2a size=1.6 self say="I am the King of the Universe!" | @ Fraggle Rock
+muppets:Ma Gorg | Radish Soup | squash obj=turnip size=1.3 word=RADISH! say="Supper time, and you're the garnish!" | @ Fraggle Rock
+muppets:Cotterpin Doozer | Under Construction | house color=#8dff6a drift=gears say="Done! Now build the next one!" | @ Fraggle Rock
+muppets:Marjory the Trash Heap | The Trash Heap Has Spoken | engulf color=#7a8a4a word=SPOKEN! drift=flies say="The Trash Heap has spoken! Nyeeah!" | @ Fraggle Rock
 muppets:Philo and Gunge | Nyaaah! | copycat color=#c9a05a say="Nyaaah!" | @ Fraggle Rock
-muppets:Cantus | There Is No Right Way | horn color=#8dffb0 trim=#c9a05a word="HMMMMM!" | @ Fraggle Rock
-muppets:Emmet Otter | Jug Band | clonk kind=bag color=#a8683a word="JUG!" | @ Emmet Otter's Jug-Band Christmas (1977)
-muppets:Ma Otter | Our World | lullaby color=#8fd0ff | @ Emmet Otter's Jug-Band Christmas (1977)
+muppets:Cantus | There Is No Right Way | horn color=#8dffb0 trim=#c9a05a word=HMMMMM! drift=notes say="There are no rules, and those are the rules." | @ Fraggle Rock
+muppets:Emmet Otter | Jug Band | clonk kind=bag color=#a8683a word=JUG! drift=notes say="This one's for Ma!" | @ Emmet Otter's Jug-Band Christmas (1977)
+muppets:Ma Otter | Our World | lullaby color=#8fd0ff drift=stars say="Our world is a cradle, dear. Nighty night." | @ Emmet Otter's Jug-Band Christmas (1977)
 
 // Basketball: what each of them was known for
-nba:Kareem Abdul-Jabbar | Skyhook | buzzer hook word="SKYHOOK!" | @ NBA
-nba:Magic Johnson | Showtime | dunk oop word="SHOWTIME!" color=#ffd23f | @ NBA
-nba:Bill Russell | Eleven Rings | swat word="ELEVEN RINGS!" color=#5dbf5a | @ NBA
+nba:Kareem Abdul-Jabbar | Skyhook | buzzer hook word=SKYHOOK! say="You can't block the sky." | @ NBA
+nba:Magic Johnson | Showtime | dunk oop word=SHOWTIME! color=#ffd23f drift=stars say="It's winnin' time!" | @ NBA
+nba:Bill Russell | Eleven Rings | swat word="ELEVEN RINGS!" color=#5dbf5a drift=rings say="I ran out of fingers for the rings." | @ NBA
 nba:Wilt Chamberlain | One Hundred Points | airstrike obj=basketball say="Ninety-eight... one hundred." | @ NBA: March 2, 1962
 nba:Larry Bird | Who's Coming in Second? | buzzer word="GAME!" color=#5dbf5a say="Who's coming in second?" | @ NBA: the 1988 Three-Point Contest
-nba:Tim Duncan | Off the Glass | buzzer bank word="FUNDAMENTALS!" color=#c8d2dc | @ NBA
-nba:Kobe Bryant | Mamba Mentality | buzzer word="KOBE!" color=#c98bff | @ NBA
-nba:Stephen Curry | Splash, Ten in a Row | airstrike obj=basketball | @ (GMAN) about ten balls in a row; NBA
-nba:Kevin Durant | Pull-Up from Anywhere | buzzer word="TOO TALL!" color=#58b8ff | @ NBA
-nba:Hakeem Olajuwon | Dream Shake | crossover word="DREAM SHAKE!" color=#ff5a4b | @ NBA
-nba:Giannis Antetokounmpo | Two Dribbles from Half Court | dunk word="GREEK FREAK!" color=#5dbf5a | @ NBA
-nba:Nikola Jokić | Sombor Shuffle | buzzer hook word="SOMBOR SHUFFLE!" color=#ffd23f | @ NBA
-nba:Oscar Robertson | Triple-Double | flurry word="TRIPLE-DOUBLE!" color=#5dbf5a | @ NBA
-nba:Jerry West | Mr. Clutch | buzzer word="CLUTCH!" color=#ffd23f | @ NBA: sixty feet in the 1970 Finals
-nba:Moses Malone | Fo', Fo', Fo' | plant word="FO' FO' FO'!" color=#ff5a4b | @ NBA
-nba:Dirk Nowitzki | One-Legged Fadeaway | buzzer word="FADEAWAY!" color=#58a8ff | @ NBA
-nba:Kevin Garnett | Anything Is Possible | horn mouth word="ANYTHING IS POSSIBLE!" color=#5dbf5a | @ NBA: the 2008 Finals
-nba:Charles Barkley | Round Mound of Rebound | onepunch word="TURRIBLE!" color=#ff8a2a | @ NBA
-nba:Karl Malone | The Mailman Delivers | rampage ride=truck color=#c98bff word="DELIVERED!" | @ NBA
-nba:Julius Erving | From the Free Throw Line | dunk word="DR. J!" color=#ff5a4b | @ NBA
-nba:Elgin Baylor | Hang Time | dunk rev word="HANG TIME!" color=#58a8ff | @ NBA
+nba:Tim Duncan | Off the Glass | buzzer bank word=FUNDAMENTALS! color=#c8d2dc say="Good morning, good afternoon, good night." | @ NBA
+nba:Kobe Bryant | Mamba Mentality | buzzer word=KOBE! color=#c98bff say="Mamba out." | @ NBA
+nba:Stephen Curry | Splash, Ten in a Row | airstrike obj=basketball drift=drops say="Night, night." | @ (GMAN) about ten balls in a row; NBA
+nba:Kevin Durant | Pull-Up from Anywhere | buzzer word="TOO TALL!" color=#58b8ff say="You know who I am. I'm Kevin Durant." | @ NBA
+nba:Hakeem Olajuwon | Dream Shake | crossover word="DREAM SHAKE!" color=#ff5a4b drift=moons say="Shake, and shake again. Sweet dreams." | @ NBA
+nba:Giannis Antetokounmpo | Two Dribbles from Half Court | dunk word="GREEK FREAK!" color=#5dbf5a say="There is no failure in sports. Only dunks." | @ NBA
+nba:Nikola Jokić | Sombor Shuffle | buzzer hook word="SOMBOR SHUFFLE!" color=#ffd23f say="The job is done. We can go home now." | @ NBA
+nba:Oscar Robertson | Triple-Double | flurry word=TRIPLE-DOUBLE! color=#5dbf5a say="Ten, ten, ten, and you." | @ NBA
+nba:Jerry West | Mr. Clutch | buzzer word=CLUTCH! color=#ffd23f say="They made me the logo for a reason." | @ NBA: sixty feet in the 1970 Finals
+nba:Moses Malone | Fo', Fo', Fo' | plant word="FO' FO' FO'!" color=#ff5a4b say="Fo', fo', fo'." | @ NBA
+nba:Dirk Nowitzki | One-Legged Fadeaway | buzzer word=FADEAWAY! color=#58a8ff say="One leg is plenty." | @ NBA
+nba:Kevin Garnett | Anything Is Possible | horn mouth word="ANYTHING IS POSSIBLE!" color=#5dbf5a say="ANYTHING IS POSSIBLE!" | @ NBA: the 2008 Finals
+nba:Charles Barkley | Round Mound of Rebound | onepunch word=TURRIBLE! color=#ff8a2a say="That defence was turrible. Just turrible." | @ NBA
+nba:Karl Malone | The Mailman Delivers | rampage ride=truck color=#c98bff word=DELIVERED! say="Special delivery! Sign here." | @ NBA
+nba:Julius Erving | From the Free Throw Line | dunk word="DR. J!" color=#ff5a4b say="The doctor will see you now." | @ NBA
+nba:Elgin Baylor | Hang Time | dunk rev word="HANG TIME!" color=#58a8ff pace=.85 say="I'll come down when I feel like it." | @ NBA
 nba:Allen Iverson | The Step-Over | crossover say="We talking about practice?" color=#58a8ff | @ NBA: the 2001 Finals
 nba:Dwyane Wade | Flash | dunk word="FLASH!" color=#ff5a4b say="This is my house!" | @ NBA
-nba:Steve Nash | Seven Seconds or Less | dunk oop word="7 SECONDS!" color=#ff8a2a | @ NBA
-nba:Chris Paul | Point God | dunk oop word="LOB CITY!" color=#ff5a4b | @ NBA
-nba:Isiah Thomas | On One Ankle | crossover word="ZEKE!" color=#58a8ff | @ NBA: the 1988 Finals
-nba:John Stockton | To the Finals | buzzer word="STOCKTON!" color=#c98bff | @ NBA: Game 6, 1997
-nba:Scottie Pippen | Over Ewing | dunk word="OVER YOU!" color=#ff5a4b | @ NBA: the 1994 playoffs
-nba:David Robinson | The Admiral | swat word="ANCHORS AWEIGH!" color=#c8d2dc | @ NBA
-nba:Patrick Ewing | Protect the Rim | swat word="NOT TODAY!" color=#ff8a2a | @ NBA
-nba:Kawhi Leonard | Four Bounces | buzzer bank word="...BOARD MAN!" color=#ff5a4b | @ NBA: Game 7, 2019
-nba:James Harden | Step-Back | crossover word="STEP BACK!" color=#ff5a4b | @ NBA
-nba:Russell Westbrook | Why Not? | dunk word="WHY NOT?" color=#58b8ff | @ NBA
-nba:Kevin McHale | The Torture Chamber | crossover word="UP AND UNDER!" color=#5dbf5a | @ NBA
-nba:George Mikan | The First Big Man | buzzer hook word="MR. BASKETBALL!" color=#58a8ff | @ NBA
-nba:Bob Pettit | Fifty Points for the Title | buzzer word="FIFTY!" color=#ff5a4b | @ NBA: Game 6, the 1958 Finals
+nba:Steve Nash | Seven Seconds or Less | dunk oop word="7 SECONDS!" color=#ff8a2a pace=1.3 say="Six seconds left. Plenty." | @ NBA
+nba:Chris Paul | Point God | dunk oop word="LOB CITY!" color=#ff5a4b say="I already knew that play." | @ NBA
+nba:Isiah Thomas | On One Ankle | crossover word=ZEKE! color=#58a8ff say="One good ankle is all I need." | @ NBA: the 1988 Finals
+nba:John Stockton | To the Finals | buzzer word=STOCKTON! color=#c98bff say="Short shorts. Long shot." | @ NBA: Game 6, 1997
+nba:Scottie Pippen | Over Ewing | dunk word="OVER YOU!" color=#ff5a4b say="Sit down. And say hi to the front row." | @ NBA: the 1994 playoffs
+nba:David Robinson | The Admiral | swat word="ANCHORS AWEIGH!" color=#c8d2dc say="Permission to land? Denied." | @ NBA
+nba:Patrick Ewing | Protect the Rim | swat word="NOT TODAY!" color=#ff8a2a say="Not at the Garden." | @ NBA
+nba:Kawhi Leonard | Four Bounces | buzzer bank word="...BOARD MAN!" color=#ff5a4b say="What it do, baby!" | @ NBA: Game 7, 2019
+nba:James Harden | Step-Back | crossover word="STEP BACK!" color=#ff5a4b say="One step back. Two steps back. Bye." | @ NBA
+nba:Russell Westbrook | Why Not? | dunk word="WHY NOT?" color=#58b8ff pace=1.25 say="Why not?" | @ NBA
+nba:Kevin McHale | The Torture Chamber | crossover word="UP AND UNDER!" color=#5dbf5a say="Welcome to the torture chamber." | @ NBA
+nba:George Mikan | The First Big Man | buzzer hook word="MR. BASKETBALL!" color=#58a8ff say="They widened the lane because of me." | @ NBA
+nba:Bob Pettit | Fifty Points for the Title | buzzer word=FIFTY! color=#ff5a4b say="Fifty points. Nineteen in the fourth." | @ NBA: Game 6, the 1958 Finals
 nba:John Havlicek | Havlicek Stole the Ball! | swat word="STOLEN!" color=#5dbf5a say="It's all over!" | @ NBA: the 1965 playoffs
-nba:Rick Barry | Granny Style | squash obj=ball word="UNDERHAND!" | @ NBA: he shot free throws underhand
-nba:Dominique Wilkins | The Human Highlight Film | dunk rev word="HIGHLIGHT!" color=#ff5a4b | @ NBA
-nba:Clyde Drexler | Glide | dunk word="GLIDE!" color=#ff5a4b | @ NBA
-nba:Gary Payton | The Glove | swat word="THE GLOVE!" color=#5dbf5a | @ NBA
-nba:Jason Kidd | Coast to Coast | dunk oop word="ASSIST!" color=#58a8ff | @ NBA
-nba:Ray Allen | The Corner Three | buzzer word="GAME SIX!" color=#ff5a4b | @ NBA: the 2013 Finals
-nba:Reggie Miller | Eight Points, Nine Seconds | airstrike obj=basketball flat | @ NBA: May 7, 1995
+nba:Rick Barry | Granny Style | squash obj=ball word=UNDERHAND! say="Underhanded? Yes. And it goes in." | @ NBA: he shot free throws underhand
+nba:Dominique Wilkins | The Human Highlight Film | dunk rev word=HIGHLIGHT! color=#ff5a4b say="Roll the highlight film!" | @ NBA
+nba:Clyde Drexler | Glide | dunk word=GLIDE! color=#ff5a4b pace=.85 say="I don't jump. I glide." | @ NBA
+nba:Gary Payton | The Glove | swat word="THE GLOVE!" color=#5dbf5a say="They call me The Glove. Feel free to cry." | @ NBA
+nba:Jason Kidd | Coast to Coast | dunk oop word=ASSIST! color=#58a8ff say="Coast to coast, no stops." | @ NBA
+nba:Ray Allen | The Corner Three | buzzer word="GAME SIX!" color=#ff5a4b say="Corner three. Game six. Put the ropes away." | @ NBA: the 2013 Finals
+nba:Reggie Miller | Eight Points, Nine Seconds | airstrike obj=basketball flat pace=1.3 say="Eight points, nine seconds. Time me." | @ NBA: May 7, 1995
 nba:Paul Pierce | I Called Game | buzzer word="TRUTH!" color=#5dbf5a say="I called game." | @ NBA
-nba:Dwight Howard | Superman Dunk | dunk word="SUPERMAN!" color=#58a8ff | @ NBA: the 2008 Dunk Contest
-nba:Yao Ming | The Great Wall | swat word="GREAT WALL!" color=#ff5a4b | @ NBA
-nba:Dennis Rodman | The Worm | leaper | @ NBA
-nba:Ben Wallace | Fear the Fro | swat word="FEAR THE FRO!" color=#58a8ff | @ NBA
-nba:Dikembe Mutombo | Finger Wag | swat finger word="NOT IN MY HOUSE!" | @ NBA
-nba:Manute Bol | Seven Foot Seven | swat word="7 FOOT 7!" color=#ffd23f | @ NBA
-nba:Spud Webb | Five Foot Seven, Slam Champion | dunk rev word="SPUD!" color=#ff5a4b | @ NBA: the 1986 Dunk Contest
-nba:Muggsy Bogues | Down Low | bugsize color=#58c8c0 word="MUGGSY!" | @ NBA
-nba:Tony Parker | Teardrop | buzzer hook word="TEARDROP!" color=#c8d2dc | @ NBA
-nba:Manu Ginóbili | Euro Step | crossover word="EURO STEP!" color=#c8d2dc | @ NBA
-nba:Vince Carter | It's Over | dunk rev word="IT'S OVER!" color=#c98bff | @ NBA: the 2000 Dunk Contest
-nba:Tracy McGrady | 13 Points, 33 Seconds | airstrike obj=basketball flat | @ NBA: December 9, 2004
-nba:Carmelo Anthony | Jab Step | buzzer word="THREE TO THE DOME!" color=#ff8a2a | @ NBA
-nba:Chris Bosh | Photobomb | copycat color=#ff5a4b word="PHOTOBOMB!" | @ NBA
-nba:Pau Gasol | Soft Touch | buzzer hook word="SOFT TOUCH!" color=#c98bff | @ NBA
-nba:Anthony Davis | The Brow | dunk oop word="THE BROW!" color=#c98bff | @ NBA
-nba:Joel Embiid | Trust the Process | crossover word="THE PROCESS!" color=#58a8ff | @ NBA
-nba:Luka Dončić | Luka Magic | buzzer word="LUKA MAGIC!" color=#58a8ff | @ NBA
-nba:Damian Lillard | Dame Time | buzzer word="DAME TIME!" color=#ff5a4b | @ NBA: the 2019 series winner, and the wave
-nba:Kyrie Irving | The Handle | crossover word="UNCLE DREW!" color=#ffd23f | @ NBA
-nba:Jayson Tatum | Fifty-One | dunk word="TATUM!" color=#5dbf5a | @ NBA: Game 7, 2023
-nba:Klay Thompson | Sixty on Eleven Dribbles | airstrike obj=basketball flat | @ NBA: December 5, 2016
-nba:Draymond Green | Flagrant Two | onepunch kick word="FLAGRANT 2!" color=#ffd23f | @ NBA
-nba:Jimmy Butler | Big Face Coffee | crossover word="PLAYOFF JIMMY!" color=#ff5a4b | @ NBA
-nba:Paul George | Playoff P | dunk word="PLAYOFF P!" color=#58a8ff | @ NBA
-nba:Bill Walton | Throw It Down, Big Man | dunk word="THROW IT DOWN!" color=#ff5a4b | @ NBA, and his broadcasts
-nba:Wes Unseld | Outlet Pass | squash obj=ball word="OUTLET PASS!" pose=toss | @ NBA
+nba:Dwight Howard | Superman Dunk | dunk word=SUPERMAN! color=#58a8ff say="Somebody hold my cape!" | @ NBA: the 2008 Dunk Contest
+nba:Yao Ming | The Great Wall | swat word="GREAT WALL!" color=#ff5a4b say="You cannot climb this wall." | @ NBA
+nba:Dennis Rodman | The Worm | leaper say="Every loose ball is mine. Even you." | @ NBA
+nba:Ben Wallace | Fear the Fro | swat word="FEAR THE FRO!" color=#58a8ff say="Fear the 'fro!" | @ NBA
+nba:Dikembe Mutombo | Finger Wag | swat finger word="NOT IN MY HOUSE!" say="No, no, no! Not in my house!" | @ NBA
+nba:Manute Bol | Seven Foot Seven | swat word="7 FOOT 7!" color=#ffd23f say="I did not even have to jump." | @ NBA
+nba:Spud Webb | Five Foot Seven, Slam Champion | dunk rev word=SPUD! color=#ff5a4b say="Who's short now?" | @ NBA: the 1986 Dunk Contest
+nba:Muggsy Bogues | Down Low | bugsize color=#58c8c0 word=MUGGSY! say="You forgot to look down." | @ NBA
+nba:Tony Parker | Teardrop | buzzer hook word=TEARDROP! color=#c8d2dc say="Un, deux, teardrop." | @ NBA
+nba:Manu Ginóbili | Euro Step | crossover word="EURO STEP!" color=#c8d2dc say="I went left. You went to the floor." | @ NBA
+nba:Vince Carter | It's Over | dunk rev word="IT'S OVER!" color=#c98bff say="It's over. It's over!" | @ NBA: the 2000 Dunk Contest
+nba:Tracy McGrady | 13 Points, 33 Seconds | airstrike obj=basketball flat pace=1.2 say="Thirty-three seconds? That's loads." | @ NBA: December 9, 2004
+nba:Carmelo Anthony | Jab Step | buzzer word="THREE TO THE DOME!" color=#ff8a2a say="Three to the dome!" | @ NBA
+nba:Chris Bosh | Photobomb | copycat color=#ff5a4b word=PHOTOBOMB! say="Did they get me in the picture?" | @ NBA
+nba:Pau Gasol | Soft Touch | buzzer hook word="SOFT TOUCH!" color=#c98bff say="Suave. Muy suave." | @ NBA
+nba:Anthony Davis | The Brow | dunk oop word="THE BROW!" color=#c98bff say="Did that raise an eyebrow?" | @ NBA
+nba:Joel Embiid | Trust the Process | crossover word="THE PROCESS!" color=#58a8ff say="Trust the process." | @ NBA
+nba:Luka Dončić | Luka Magic | buzzer word="LUKA MAGIC!" color=#58a8ff say="Everybody acting tough when they up." | @ NBA
+nba:Damian Lillard | Dame Time | buzzer word="DAME TIME!" color=#ff5a4b say="Do you know what time it is?" | @ NBA: the 2019 series winner, and the wave
+nba:Kyrie Irving | The Handle | crossover word="UNCLE DREW!" color=#ffd23f say="Don't reach, young blood." | @ NBA
+nba:Jayson Tatum | Fifty-One | dunk word=TATUM! color=#5dbf5a say="We did it!" | @ NBA: Game 7, 2023
+nba:Klay Thompson | Sixty on Eleven Dribbles | airstrike obj=basketball flat say="Eleven dribbles. Sixty points. Nice day." | @ NBA: December 5, 2016
+nba:Draymond Green | Flagrant Two | onepunch kick word="FLAGRANT 2!" color=#ffd23f say="That was a natural motion!" | @ NBA
+nba:Jimmy Butler | Big Face Coffee | crossover word="PLAYOFF JIMMY!" color=#ff5a4b say="That coffee will be twenty dollars." | @ NBA
+nba:Paul George | Playoff P | dunk word="PLAYOFF P!" color=#58a8ff say="Call me Playoff P." | @ NBA
+nba:Bill Walton | Throw It Down, Big Man | dunk word="THROW IT DOWN!" color=#ff5a4b say="Throw it down, big man! Throw it DOWN!" | @ NBA, and his broadcasts
+nba:Wes Unseld | Outlet Pass | squash obj=ball word="OUTLET PASS!" pose=toss say="That's what I call an outlet." | @ NBA
 nba:Willis Reed | Here Comes Willis | buzzer color=#ff8a2a say="Here comes Willis!" word="WILLIS!" | @ NBA: Game 7, 1970
-nba:Dave Cowens | Big Red | rampage ride=boar color=#ff5a2a word="BIG RED!" | @ NBA
-nba:Bob Cousy | Houdini of the Hardwood | crossover word="HOUDINI!" color=#5dbf5a | @ NBA
-nba:Pete Maravich | Pistol Pete | buzzer word="PISTOL PETE!" color=#ff8a2a | @ NBA: Pistol Pete
-nba:Walt Frazier | Swishing and Dishing | crossover word="CLYDE!" color=#ff8a2a | @ NBA
-nba:Earl Monroe | Spin Move | whirl color=#ff8a2a word="THE PEARL!" | @ NBA
-nba:George Gervin | Finger Roll | buzzer hook word="FINGER ROLL!" color=#8fd0ff | @ NBA: the Iceman
-nba:Bernard King | Sixty on Christmas | airstrike obj=basketball flat | @ NBA: December 25, 1984
-nba:Adrian Dantley | Pump Fake | crossover word="PUMP FAKE!" color=#c98bff | @ NBA
-nba:Alex English | Smooth | buzzer word="SMOOTH!" color=#ffd23f | @ NBA
-nba:James Worthy | Big Game James | dunk word="BIG GAME JAMES!" color=#ffd23f | @ NBA
-nba:Robert Parish | The Chief | buzzer word="THE CHIEF!" color=#5dbf5a | @ NBA
-nba:Alonzo Mourning | Zo | swat word="ZO!" color=#ff5a4b | @ NBA
-nba:Shawn Kemp | Reign Man | dunk word="REIGN MAN!" color=#5dbf5a | @ NBA: the 1992 playoffs
-nba:Blake Griffin | Over the Hood | rampage ride=car color=#c8ccd4 word="OVER THE HOOD!" | @ NBA: the 2011 Dunk Contest
-nba:Amar'e Stoudemire | Stand Tall and Talented | dunk word="STAT!" color=#ff8a2a | @ NBA
-nba:Chris Webber | Behind the Back | dunk word="C-WEBB!" color=#ffd23f | @ NBA: over Barkley, 1993
-nba:Kevin Love | Full-Court Outlet | squash obj=ball word="FULL COURT!" pose=toss | @ NBA
-nba:Ja Morant | Twelve | dunk rev word="JA!" color=#58c8ff | @ NBA
-nba:Zion Williamson | Freight Train | rampage ride=train word="ZION!" | @ NBA
-nba:Shai Gilgeous-Alexander | Midrange Assassin | crossover word="SHAI!" color=#58b8ff | @ NBA
-nba:Victor Wembanyama | The Alien | flick color=#c8d2dc word="ALIEN!" | @ NBA
-nba:Rudy Gobert | Stifle Tower | swat word="STIFLE TOWER!" color=#58c8ff | @ NBA
+nba:Dave Cowens | Big Red | rampage ride=boar color=#ff5a2a word="BIG RED!" say="I dive for everything!" | @ NBA
+nba:Bob Cousy | Houdini of the Hardwood | crossover word=HOUDINI! color=#5dbf5a say="Now you see the ball." | @ NBA
+nba:Pete Maravich | Pistol Pete | buzzer word="PISTOL PETE!" color=#ff8a2a say="If I have a choice, I go with the show!" | @ NBA: Pistol Pete
+nba:Walt Frazier | Swishing and Dishing | crossover word=CLYDE! color=#ff8a2a say="Swishing and dishing, wishing and finishing!" | @ NBA
+nba:Earl Monroe | Spin Move | whirl color=#ff8a2a word="THE PEARL!" say="I don't know where I'm going next. Neither do you." | @ NBA
+nba:George Gervin | Finger Roll | buzzer hook word="FINGER ROLL!" color=#8fd0ff say="One thing I can do is finger roll." | @ NBA: the Iceman
+nba:Bernard King | Sixty on Christmas | airstrike obj=basketball flat drift=snow say="Merry Christmas. Here's sixty." | @ NBA: December 25, 1984
+nba:Adrian Dantley | Pump Fake | crossover word="PUMP FAKE!" color=#c98bff say="Fake. Fake. Fake. There you go." | @ NBA
+nba:Alex English | Smooth | buzzer word=SMOOTH! color=#ffd23f say="Smooth as the Rocky Mountain air." | @ NBA
+nba:James Worthy | Big Game James | dunk word="BIG GAME JAMES!" color=#ffd23f say="Big game? I'm your man." | @ NBA
+nba:Robert Parish | The Chief | buzzer word="THE CHIEF!" color=#5dbf5a say="The Chief has spoken." | @ NBA
+nba:Alonzo Mourning | Zo | swat word=ZO! color=#ff5a4b say="Good Mourning. Good night." | @ NBA
+nba:Shawn Kemp | Reign Man | dunk word="REIGN MAN!" color=#5dbf5a drift=drops say="Here comes the Reign!" | @ NBA: the 1992 playoffs
+nba:Blake Griffin | Over the Hood | rampage ride=car color=#c8ccd4 word="OVER THE HOOD!" say="Nobody scratch the car!" | @ NBA: the 2011 Dunk Contest
+nba:Amar'e Stoudemire | Stand Tall and Talented | dunk word=STAT! color=#ff8a2a say="Standing tall and talented!" | @ NBA
+nba:Chris Webber | Behind the Back | dunk word=C-WEBB! color=#ffd23f say="Time out? I don't need one." | @ NBA: over Barkley, 1993
+nba:Kevin Love | Full-Court Outlet | squash obj=ball word="FULL COURT!" pose=toss say="Go long!" | @ NBA
+nba:Ja Morant | Twelve | dunk rev word=JA! color=#58c8ff say="Too small!" | @ NBA
+nba:Zion Williamson | Freight Train | rampage ride=train word=ZION! say="All aboard!" | @ NBA
+nba:Shai Gilgeous-Alexander | Midrange Assassin | crossover word=SHAI! color=#58b8ff say="Easy two." | @ NBA
+nba:Victor Wembanyama | The Alien | flick color=#c8d2dc word=ALIEN! say="I come in peace. Mostly." | @ NBA
+nba:Rudy Gobert | Stifle Tower | swat word="STIFLE TOWER!" color=#58c8ff say="Non." | @ NBA
 nba:Kyle Lowry | Takes the Charge | swat say="That's a charge!" word="CHARGE!" color=#ff5a4b | @ NBA
 nba:Rasheed Wallace | Ball Don't Lie | squash obj=ball say="Ball don't lie!" word="BALL DON'T LIE!" | @ NBA
-nba:Derrick Rose | Too Big, Too Strong, Too Fast | dunk word="D-ROSE!" color=#ff5a4b | @ NBA
-nba:Robert Horry | Big Shot Rob | buzzer word="BIG SHOT ROB!" color=#ffd23f | @ NBA: Game 4, 2002
-nba:Dennis Johnson | Bird Stole It | swat word="STEAL!" color=#5dbf5a | @ NBA: he took Bird's pass in 1987
-nba:Sam Jones | Too Late | buzzer bank word="TOO LATE!" color=#5dbf5a | @ NBA: the bank shot was his signature
-nba:Hal Greer | Jump Shot at the Line | buzzer word="GREER!" color=#ff5a4b | @ NBA: he shot free throws as jump shots
-nba:Nate Archibald | Tiny | bugsize color=#58a8ff word="TINY!" | @ NBA
-nba:Dave Bing | Detroit Muscle | dunk word="BING!" color=#58a8ff | @ NBA
-nba:Lenny Wilkens | Left Hand Only | playbook word="LEFTY!" color=#5dbf5a | @ NBA
-nba:Tim Hardaway | Killer Crossover | crossover word="UTEP TWO-STEP!" color=#ffd23f | @ NBA
-nba:Penny Hardaway | Lil' Penny | copycat color=#58a8ff word="LIL' PENNY!" | @ NBA
-nba:Grant Hill | First Step | crossover word="FIRST STEP!" color=#58c8c0 | @ NBA
+nba:Derrick Rose | Too Big, Too Strong, Too Fast | dunk word=D-ROSE! color=#ff5a4b say="Too big, too fast, too strong, too good!" | @ NBA
+nba:Robert Horry | Big Shot Rob | buzzer word="BIG SHOT ROB!" color=#ffd23f say="Leave me open. Go on." | @ NBA: Game 4, 2002
+nba:Dennis Johnson | Bird Stole It | swat word=STEAL! color=#5dbf5a say="Right place, right time, every time." | @ NBA: he took Bird's pass in 1987
+nba:Sam Jones | Too Late | buzzer bank word="TOO LATE!" color=#5dbf5a say="Too late!" | @ NBA: the bank shot was his signature
+nba:Hal Greer | Jump Shot at the Line | buzzer word=GREER! color=#ff5a4b say="Free throws are jump shots. Jump shots are free." | @ NBA: he shot free throws as jump shots
+nba:Nate Archibald | Tiny | bugsize color=#58a8ff word=TINY! say="Tiny is just a nickname." | @ NBA
+nba:Dave Bing | Detroit Muscle | dunk word=BING! color=#58a8ff say="Built in Detroit." | @ NBA
+nba:Lenny Wilkens | Left Hand Only | playbook word=LEFTY! color=#5dbf5a say="You knew I'd go left. So?" | @ NBA
+nba:Tim Hardaway | Killer Crossover | crossover word="UTEP TWO-STEP!" color=#ffd23f say="I got skills!" | @ NBA
+nba:Penny Hardaway | Lil' Penny | copycat color=#58a8ff word="LIL' PENNY!" say="Lil' Penny says hi." | @ NBA
+nba:Grant Hill | First Step | crossover word="FIRST STEP!" color=#58c8c0 say="First step's the one that gets you." | @ NBA
 nba:Rajon Rondo | The Fake | vanish color=#5dbf5a say="Fooled you." | @ NBA: the behind-the-back fake
-nba:Andre Iguodala | Finals MVP | swat word="FINALS MVP!" color=#ffd23f | @ NBA: the 2015 Finals
-nba:Bill Laimbeer | Bad Boys | piledriver word="BAD BOYS!" | @ NBA
-nba:Devin Booker | Seventy | airstrike obj=basketball | @ NBA: March 24, 2017
-nba:Anthony Edwards | Ant-Man | dunk word="ANT!" color=#58a8ff | @ NBA
-nba:Elvin Hayes | The Big E | buzzer word="TURNAROUND!" color=#ff5a4b | @ NBA
-nba:Bob McAdoo | Rainbow Jumper | buzzer word="McADOO!" color=#58a8ff | @ NBA
-nba:Nate Thurmond | Quadruple-Double | swat word="QUADRUPLE!" color=#ffd23f | @ NBA: the first on record, 1974
-nba:Phil Jackson | The Triangle | playbook card="THE TRIANGLE" word="ZEN!" color=#ffd23f | @ NBA
-nba:Red Auerbach | Victory Cigar | playbook card="GAME OVER" word="VICTORY CIGAR!" color=#5dbf5a | @ NBA
-nba:Gregg Popovich | Pounding the Rock | playbook card="POUND THE ROCK" word="NEXT QUESTION!" color=#c8d2dc | @ NBA
-nba:Pat Riley | Showtime | playbook card="SHOWTIME" word="THREE-PEAT!" color=#ffd23f | @ NBA
-nba:Steve Kerr | Strength in Numbers | playbook card="STRENGTH IN #S" word="SPLASH!" color=#58a8ff | @ NBA
-nba:Erik Spoelstra | Heat Culture | playbook card="HEAT CULTURE" word="CULTURE!" color=#ff5a4b | @ NBA
-nba:Chuck Daly | The Jordan Rules | playbook card="THE RULES" word="BAD BOYS!" color=#58a8ff | @ NBA
-nba:Red Holzman | Hit the Open Man | playbook card="OPEN MAN" word="SEE THE BALL!" color=#ff8a2a | @ NBA
-nba:Larry Brown | Play the Right Way | playbook card="THE RIGHT WAY" word="THE RIGHT WAY!" color=#58a8ff | @ NBA
-nba:Doc Rivers | Ubuntu | playbook card="UBUNTU" word="UBUNTU!" color=#5dbf5a | @ NBA
-nba:Jerry Sloan | Pick and Roll | playbook card="PICK AND ROLL" word="AGAIN!" color=#c98bff | @ NBA
-nba:Don Nelson | Nellie Ball | playbook card="NELLIE BALL" word="HACK-A-WHO?" color=#ffd23f | @ NBA
+nba:Andre Iguodala | Finals MVP | swat word="FINALS MVP!" color=#ffd23f say="I'll take the trophy, thanks." | @ NBA: the 2015 Finals
+nba:Bill Laimbeer | Bad Boys | piledriver word="BAD BOYS!" say="What foul?" | @ NBA
+nba:Devin Booker | Seventy | airstrike obj=basketball say="Seventy. And I was just warm." | @ NBA: March 24, 2017
+nba:Anthony Edwards | Ant-Man | dunk word=ANT! color=#58a8ff say="Top dog. Right here." | @ NBA
+nba:Elvin Hayes | The Big E | buzzer word=TURNAROUND! color=#ff5a4b say="Turnaround. Every time." | @ NBA
+nba:Bob McAdoo | Rainbow Jumper | buzzer word=McADOO! color=#58a8ff say="Too far out? Watch." | @ NBA
+nba:Nate Thurmond | Quadruple-Double | swat word=QUADRUPLE! color=#ffd23f say="Blocks count too, you know." | @ NBA: the first on record, 1974
+nba:Phil Jackson | The Triangle | playbook card="THE TRIANGLE" word=ZEN! color=#ffd23f say="Breathe in. Breathe out. Lie down." | @ NBA
+nba:Red Auerbach | Victory Cigar | playbook card="GAME OVER" word="VICTORY CIGAR!" color=#5dbf5a say="Somebody light my cigar." | @ NBA
+nba:Gregg Popovich | Pounding the Rock | playbook card="POUND THE ROCK" word="NEXT QUESTION!" color=#c8d2dc say="I want some nasty!" | @ NBA
+nba:Pat Riley | Showtime | playbook card=SHOWTIME word=THREE-PEAT! color=#ffd23f say="No rebounds, no rings." | @ NBA
+nba:Steve Kerr | Strength in Numbers | playbook card="STRENGTH IN #S" word=SPLASH! color=#58a8ff say="Strength in numbers!" | @ NBA
+nba:Erik Spoelstra | Heat Culture | playbook card="HEAT CULTURE" word=CULTURE! color=#ff5a4b say="We have enough." | @ NBA
+nba:Chuck Daly | The Jordan Rules | playbook card="THE RULES" word="BAD BOYS!" color=#58a8ff say="There are rules for guys like you." | @ NBA
+nba:Red Holzman | Hit the Open Man | playbook card="OPEN MAN" word="SEE THE BALL!" color=#ff8a2a say="See the ball. Hit the open man." | @ NBA
+nba:Larry Brown | Play the Right Way | playbook card="THE RIGHT WAY" word="THE RIGHT WAY!" color=#58a8ff say="Play the right way!" | @ NBA
+nba:Doc Rivers | Ubuntu | playbook card=UBUNTU word=UBUNTU! color=#5dbf5a say="I am because we are." | @ NBA
+nba:Jerry Sloan | Pick and Roll | playbook card="PICK AND ROLL" word=AGAIN! color=#c98bff say="Run it again." | @ NBA
+nba:Don Nelson | Nellie Ball | playbook card="NELLIE BALL" word=HACK-A-WHO? color=#ffd23f say="Everybody's a point guard now!" | @ NBA
 nba:Tom Thibodeau | Ice! Ice! Ice! | playbook card="48 MINUTES" word="ICE!" say="Ice! Ice! Ice!" color=#ff5a4b | @ NBA
-nba:Rick Carlisle | Flow | playbook card="FLOW" word="FLOW!" color=#58a8ff | @ NBA
-nba:Mike D'Antoni | Seven Seconds or Less | playbook card="SHOOT IT" word="7 SECONDS!" color=#ff8a2a | @ NBA
+nba:Rick Carlisle | Flow | playbook card=FLOW word=FLOW! color=#58a8ff say="The flow found you." | @ NBA
+nba:Mike D'Antoni | Seven Seconds or Less | playbook card="SHOOT IT" word="7 SECONDS!" color=#ff8a2a say="Don't think. Shoot!" | @ NBA
 harrypotter:Albus Dumbledore|Dumbledore with Elder Wand | Duel at the Ministry | whirl color=#ffe9a8 word="THE ELDER WAND!" drift=feathers aura=#ffe9a8 end=bow say="It is over, $foe." | @ Order of the Phoenix (2007): the whirling water
 harrypotter:Lord Voldemort|Voldemort with Elder Wand | Master of Death | beam pose=point color=#9dff8a size=1.6 drift=skulls sky=#06230f end=brood say="I am extraordinary. But the wand... resists me." | @ Deathly Hallows - Part 2 (2011)
 games:Bowser|Fury Bowser | Fury Unleashed | quake glow=#ff5a2a word=FURY! drift=embers sky=#1a0a06 say="RRROOOOAAARRR!" | @ Bowser's Fury (2021)
@@ -1880,6 +1880,80 @@ starwars:Luke Skywalker|Dark Empire Luke | Dark Empire | choke color=#5dff7a dri
 starwars:Rey|Rey with Dyad Empowerment | Dyad | iai color=#58b8ff cuts drift=crystals aura=#8fd0ff say="We're one in the Force." | @ The Rise of Skywalker (2019)
 starwars:Emperor Palpatine|Sith Eternal Palpatine | All the Sith | tempest color=#8fb8ff drift=skulls sky=#0a0a24 say="I am all the Sith!" | @ The Rise of Skywalker (2019)
 starwars:Emperor Palpatine|Clone Emperor Palpatine | Dark Empire Reborn | souls color=#9fb8ff drift=eyes sky=#140a24 say="Did you think one death would do it?" | @ Dark Empire (1991)
+lotr:Gandalf|Gandalf the White | Turn of the Tide | bomb fly color=#ffffff size=1.3 drift=feathers aura=#ffffff sky=#2a3040 say="I come back to you now, at the turn of the tide." | @ The Two Towers (2002)
+lotr:Gandalf|Olórin (Uncloaked Maia) | The Secret Fire Unveiled | beam pose=palm color=#ffd27a size=1.9 drift=embers sky=#3a2206 aura=#ffd27a say="I am a servant of the Secret Fire." | @ The Silmarillion
+lotr:Saruman|Saruman of Many Colours | The White Light Broken | whirl color=#c98bff word="MANY COLOURS!" drift=gems sky=#1e1236 say="White! It serves as a beginning." | @ The Fellowship of the Ring
+lotr:Sauron|Sauron with the One Ring | In the Darkness Bind Them | drag color=#ff6a1a eyes=#ffd23f drift=rings sky=#3a0e00 aura=#ff6a1a say="One Ring to rule them all." | @ The Lord of the Rings
+lotr:Morgoth (Melkor)|Melkor Unbound | Discord of Melkor | tendrils color=#2a0a14 lite=#ff3b2a word=DISCORD! drift=stars sky=#140006 say="Before the world was, I was your master." | @ The Silmarillion
+pokemon:Venusaur|Mega Venusaur | Frenzy Plant | quake color=#5dbf5a glow=#8dff6a word="FRENZY PLANT!" drift=petals sky=#0a2410 say="VENUUU-SAAAUR!" | @ Pokémon X and Y
+pokemon:Venusaur|Gigantamax Venusaur | G-Max Vine Lash | lash color=#3f9a4a word="VINE LASH!" drift=leaves pace=.75 sky=#1a0620 say="VEEEE-NUUUU-SAAAUR!" | @ Pokémon Sword and Shield
+pokemon:Charizard|Mega Charizard X | Dragon Claw | claws flips color=#58a8ff glow=#58a8ff word="DRAGON CLAW!" drift=embers sky=#060a24 say="ZARRRD! (in blue)" | @ Pokémon X
+pokemon:Charizard|Mega Charizard Y | Blast Burn | beam from=mouth color=#ffb02a size=1.9 drift=sparks sky=#3a1e06 pace=.9 say="CHAAA-ZAAAARD!" | @ Pokémon Y
+pokemon:Charizard|Gigantamax Charizard | G-Max Wildfire | divebomb fire color=#ff8a3a word=WILDFIRE! drift=embers sky=#3a0c00 say="RRROAAR-ZARD!" | @ Pokémon Sword and Shield
+pokemon:Blastoise|Mega Blastoise | Mega Launcher | beam from=mouth color=#3a9aff size=2 drift=drops sky=#06203a say="BLAAASTOISE!" | @ Pokémon X and Y
+pokemon:Blastoise|Gigantamax Blastoise | G-Max Cannonade | airstrike obj=missile color=#4a8ae0 pose=armsUp drift=drops sky=#04142e say="TOOOOISE!" | @ Pokémon Sword and Shield
+pokemon:Pikachu|Gigantamax Pikachu | G-Max Volt Crash | squash self obj=fist color=#ffe45c size=1.7 word="VOLT CRASH!" drift=sparks sky=#2e2606 say="PIII-KAAA-CHUUUU! (but huge)" | @ Pokémon Sword and Shield
+pokemon:Alakazam|Mega Alakazam | Five Spoons | borrowed color=#ffd23f think="Checkmate in zero moves." word=ZAAAM! drift=eyes sky=#240a2e say="KAAA-ZAAAM!" | @ Pokémon X and Y
+pokemon:Machamp|Gigantamax Machamp | G-Max Chi Strike | onepunch size=1.9 color=#ff8a4b glow=#ff5a2a word="CHI STRIKE!" drift=stones sky=#2e1006 pace=.85 say="MAAACHAAAMP!" | @ Pokémon Sword and Shield
+pokemon:Gengar|Mega Gengar | The Third Eye Opens | phase color=#ff5ad0 word="SHADOW BALL!" drift=eyes sky=#1a0024 say="GENNN-GAAAR..." | @ Pokémon X and Y
+pokemon:Gengar|Gigantamax Gengar | G-Max Terror | inhale color=#a65cff word=TERROR! drift=skulls sky=#12001e say="GAR! GAR! GAR!" | @ Pokémon Sword and Shield
+pokemon:Gyarados|Mega Gyarados | Mega Crunch | chomp kind=dragon color=#3a6ac0 dark=#1a2a5a size=1.5 self word=CRUNCH! drift=drops sky=#1e0610 say="GYAAA-RA-DOOOS!" | @ Pokémon X and Y
+pokemon:Snorlax|Gigantamax Snorlax | G-Max Replenish | tree color=#8dd05a leaf=#5dbf5a word=REPLENISH! drift=leaves sky=#10240e say="SNOOOR-LAAAX. (there is a tree on him now)" | @ Pokémon Sword and Shield
+pokemon:Mewtwo|Mega Mewtwo X | Low Sweep, High Kick | rush fists color=#c98bff kick drift=sparks aura=#c98bff sky=#140a2e say="My fists think faster than you do." | @ Pokémon X
+pokemon:Mewtwo|Mega Mewtwo Y | Pure Mind | atoms color=#e08fff drift=eyes sky=#2a0630 say="I have no need of a body at all." | @ Pokémon Y
+anime:Goku|Great Ape | Full Moon | squash self obj=fist color=#6a4a2a size=1.9 word=SMASH! drift=moons sky=#1a0e06 say="GRRRAAAAOOOH!" | @ Dragon Ball
+anime:Goku|Super Saiyan | Angry Kamehameha | beam pose=palm color=#8fe0ff size=1.7 drift=stones aura=#ffe45c sky=#2e2606 say="I am the hope of the universe. I am Goku!" | @ Dragon Ball Z
+anime:Goku|Super Saiyan 4 | 10x Kamehameha | beam pose=palm color=#ff4a3a size=2 drift=embers aura=#ff8a8a sky=#2e0606 say="Ten times Kamehameha!" | @ Dragon Ball GT
+anime:Goku|Super Saiyan Blue | Blue Kaio-ken | rush fists air color=#58b8ff drift=sparks aura=#58c8ff sky=#1e0610 pace=1.25 say="Kaio-ken... times ten!" | @ Dragon Ball Super
+anime:Goku|Ultra Instinct | Autonomous Ultra Instinct | rush through color=#e8f0ff drift=sparks aura=#dfe8ff sky=#1a1e3a pace=1.45 say="(the body moves on its own)" | @ Dragon Ball Super
+anime:Frieza|Golden Frieza | Golden Death Beam | shoot one color=#ffd23f drift=coins aura=#ffd23f sky=#2a1e00 say="I trained. For once in my life." | @ Dragon Ball Z: Resurrection F (2015)
+anime:Frieza|Black Frieza | One Hit Is Enough | onepunch size=1.4 color=#5a4a7a glow=#c98bff word="ONE HIT!" drift=crystals sky=#08040e say="Ten years in a room. One punch for you." | @ Dragon Ball Super (manga)
+anime:Ichigo Kurosaki|Bankai (Tensa Zangetsu) | Tensa Zangetsu | iai color=#ff2a3a cuts drift=sparks sky=#1a0408 aura=#2a2a34 end=sword say="Ban... kai!" | @ Bleach
+anime:Ichigo Kurosaki|Vasto Lorde Ichigo | Cero | beam from=eyes color=#ff3b2a size=1.9 drift=skulls sky=#0e0606 say="I... protect..." | @ Bleach
+anime:Ichigo Kurosaki|Mugetsu (Final Getsuga Tenshō) | Moonless Sky | greatsword color=#16161e whole drift=moons sky=#000000 pace=.8 say="Mugetsu." | @ Bleach
+anime:Piccolo|Orange Piccolo | Potential Unleashed | flick color=#ff9a3c word=ORANGE! drift=balls aura=#ff9a3c sky=#2a1404 say="Shenron was feeling generous." | @ Dragon Ball Super: Super Hero (2022)
+anime:Tobi (Obito Uchiha)|Ten-Tails Jinchūriki Obito | Truth-Seeking Orbs | forcefield color=#16161e word=TRUTH-SEEKER! drift=eyes sky=#1a1420 say="I am the one who will end all wars." | @ Naruto Shippuden
+anime:Vegeta|Super Saiyan | Big Bang Attack | beam pose=palm color=#5a8aff size=1.45 drift=stones aura=#ffe45c say="I am the prince of all Saiyans!" | @ Dragon Ball Z
+anime:Vegeta|Super Saiyan Blue (Evolved) | Gamma Burst Flash | bomb fly color=#3a7aff size=1.7 drift=sparks aura=#3a8aff sky=#040a2a say="Trunks, Bulma... this is for you!" | @ Dragon Ball Super
+anime:Vegeta|Ultra Ego | Hakai Pride | allday drift=skulls aura=#a63aff sky=#1e0630 say="Hit me harder! I only get stronger!" | @ Dragon Ball Super (manga)
+anime:Vegeta|Super Saiyan 3 | Prince With Long Hair | launch color=#ffe45c drift=sparks aura=#ffe45c sky=#2a2000 pace=1.2 say="So much hair. So much power." | @ Dragon Ball Heroes
+anime:Gohan|Super Saiyan 2 | Father-Son Kamehameha | beam pose=palm color=#8fd0ff size=1.9 coil drift=sparks sky=#0a1430 aura=#ffe45c say="I won't let you hurt anyone any more!" | @ Dragon Ball Z
+anime:Gohan|Ultimate Gohan | Potential Unlocked | rush fists color=#ffffff kick drift=pages aura=#ffffff say="I didn't come here to fight you. I came to finish you." | @ Dragon Ball Z
+anime:Gohan|Beast Gohan | Beast Cannon | beam pose=point color=#ff5a8a size=1.3 coil drift=sparks aura=#e8e0ff sky=#22061a say="Thank you for teaching me this one, Piccolo." | @ Dragon Ball Super: Super Hero (2022)
+anime:Cell|Super Perfect Cell | Solar Kamehameha | beam pose=palm color=#58e0ff size=2.1 drift=planets sky=#06202e aura=#ffe45c say="Solar... Kamehameha!" | @ Dragon Ball Z
+anime:Majin Buu|Super Buu | Absorbed | engulf color=#ff8fc8 word=ABSORBED! drift=candy sky=#2a0620 say="I want to fight someone strong. You are a snack." | @ Dragon Ball Z
+anime:Majin Buu|Kid Buu | Planet Burst | squash obj=ball color=#ff5ab0 size=2 pose=armsUp drift=planets sky=#1a0010 pace=1.2 say="Ba! Buuu! Hee hee hee!" | @ Dragon Ball Z
+anime:Broly|Legendary Super Saiyan (Full Power) | Gigantic Roar | bomb color=#8dff6a size=1.9 drift=stones aura=#8dff6a sky=#0a2406 say="GRAAAAAAH!" | @ Dragon Ball Super: Broly (2018)
+anime:Future Trunks|Super Saiyan Rage | Sword of Hope | greatsword color=#58c8ff drift=sparks aura=#ffe45c sky=#0a1e30 end=sword say="This is the hope of everyone left!" | @ Dragon Ball Super
+anime:Goku Black|Super Saiyan Rosé | Blades of Judgment | airstrike obj=blade color=#ff5aa8 pose=point drift=petals aura=#ff8fc8 sky=#2a0418 say="Rosé. Do you find the colour beautiful?" | @ Dragon Ball Super
+anime:Master Roshi|MAX Power | The Original Kamehameha | beam pose=palm color=#58a8ff size=1.6 long drift=balls aura=#8fd0ff say="I still have a trick or two, youngster!" | @ Dragon Ball
+invincible:Invincible|Emperor Mark | Long Live the Emperor | runthrough color=#8d1a2a word=MINE! drift=planets sky=#1e0406 aura=#d63a34 say="This whole world already belongs to me." | @ Invincible (alternate worlds)
+rangers:Red Ranger|Rocky DeSantos · Mighty Morphin · Red Ninja Ranger | Ninja Ape Strike | blackout color=#ff3b2a word=APE!,HI-YA!,THUD drift=leaves say="The Ape! Ninja power rules!" | @ Mighty Morphin Power Rangers
+rangers:Red Ranger|Nick Russell (Bowen) · Mystic Force · Red Mystic Legend Warrior | Phoenix Unleashed | patronus kind=phoenix color=#ff5a2a word=PHOENIX! drift=embers aura=#ff8a2a say="Mighty as the phoenix! Legend power!" | @ Power Rangers Mystic Force
+rangers:Red Ranger|Nick Russell (Bowen) · Mystic Force · Red Dragon Fire Ranger | Fire Heart | chomp kind=dragon color=#d63a24 size=1.6 drift=embers word="FIRE HEART!" sky=#2e0a00 say="Fire Heart, we ride!" | @ Power Rangers Mystic Force
+rangers:Red Ranger|Casey Rhodes · Jungle Fury · Jungle Master Red Ranger | Jungle Master Tiger | claws flips color=#ff5a2a word=TIGER! drift=leaves aura=#ff5a2a say="Spirit of the Tiger! Master mode!" | @ Power Rangers Jungle Fury
+rangers:Red Ranger|Andros · In Space Battlizer · Red Ranger | Red Battlized Ranger | airstrike obj=missile fly color=#ff4a3a drift=stars aura=#ff4a3a say="Battlizer, three zero zero!" | @ Power Rangers in Space
+rangers:Blue Ranger|Billy Cranston · Mighty Morphin · Blue Ninja Ranger | Ninja Wolf Strike | blackout color=#58a8ff word=WOLF!,AWOO!,THUD drift=leaves say="The Wolf! Affirmative, we won!" | @ Mighty Morphin Power Rangers
+rangers:Blue Ranger|Madison Rocca · Mystic Force · Blue Mystic Legend Warrior | Mermaid's Tide | rampage ride=wave self color=#3a8aff drift=bubbles aura=#58b8ff word=LEGEND! say="Fluid as the sea! Legend power!" | @ Power Rangers Mystic Force
+rangers:Blue Ranger|Theo Martin · Jungle Fury · Jungle Master Blue Ranger | Jungle Master Jaguar | rush kick color=#3a7aff drift=leaves aura=#58a8ff pace=1.25 say="Spirit of the Jaguar! Master mode!" | @ Power Rangers Jungle Fury
+rangers:Black Ranger|Adam Park · Mighty Morphin · Black Ninja Ranger | Ninja Frog Leap | leaper drift=leaves pace=1.2 aura=#3a3a4a say="The Frog! Yes, the frog!" | @ Mighty Morphin Power Rangers
+rangers:Black Ranger|Tommy Oliver · Dino Thunder · Black Dino Ranger | Invisible Professor | vanish color=#3a3a4a drift=gems aura=#5a5a6a say="Brachio power! Still got it!" | @ Power Rangers Dino Thunder
+rangers:Yellow Ranger|Aisha Campbell · Mighty Morphin · Yellow Ninja Ranger | Ninja Bear Hug | piledriver word=BEAR! drift=leaves aura=#ffd23f say="The Bear! Ninja power!" | @ Mighty Morphin Power Rangers
+rangers:Yellow Ranger|Lily Chilman · Jungle Fury · Jungle Master Yellow Ranger | Jungle Master Cheetah | rush fists color=#ffd23f drift=leaves aura=#ffd23f pace=1.45 say="Spirit of the Cheetah! Master mode!" | @ Power Rangers Jungle Fury
+rangers:Pink Ranger|Katherine Hillard · Mighty Morphin · Pink Ninja Ranger | Crane Dive | talons self color=#ff8fc8 dark=#d85a98 head=#ffe0ee cry=CRANE! drift=feathers say="The Crane! Kat power!" | @ Mighty Morphin Power Rangers
+rangers:Pink Ranger|Kimberly Hart · Mighty Morphin · Pink Ninja Ranger | Ninja Crane Spin | whirl color=#ff8fc8 word=CRANE! drift=petals aura=#ffb8dc say="The Crane! Like, totally over!" | @ Mighty Morphin Power Rangers
+rangers:Pink Ranger|Vida Rocca · Mystic Force · Pink Mystic Legend Warrior | Sprite Storm | tempest color=#ff8fc8 drift=notes aura=#ff8fc8 say="Ever-changing as the wind! Legend power!" | @ Power Rangers Mystic Force
+rangers:White Ranger|Tommy Oliver · Mighty Morphin · White Ninja Ranger | Falcon Strike | talons self color=#ffffff dark=#c8ccd4 head=#ffd23f cry=FALCON! drift=feathers aura=#ffffff pace=1.2 say="The Falcon! Ninja power now!" | @ Mighty Morphin Power Rangers
+rangers:Rita Repulsa|Mistress Vile | Vile Spell | curse color=#8dff6a drift=skulls sky=#0a240a say="I have such a headache. Have one too!" | @ Mighty Morphin Power Rangers
+rangers:Rita Repulsa|Mystic Mother | Mystic Mother's Light | forcefield color=#ffe9a8 word=MYSTIC! drift=stars aura=#ffffff sky=#2a2440 say="The good magic was in me all along." | @ Power Rangers Mystic Force
+rangers:Goldar|Goldar Maximus | Goldar Maximus | greatsword color=#ffd23f drift=feathers aura=#ffd23f sky=#2a1a00 end=sword say="Wings back, sword back, and no more orders!" | @ Power Rangers Beast Morphers (2020)
+rangers:Scorpina|Scorpion Form | Monster Sting | plant color=#ffb02a word=STUNG! drift=stones sky=#2a1a06 say="(click, click, stab)" | @ Mighty Morphin Power Rangers
+rangers:Ivan Ooze|Ivan-Ecto Morphicon | Ecto-Morphicon Crush | squash self obj=fist color=#8a4ad0 size=1.8 word=ECTO! drift=gears sky=#14042a say="Ooze into something more comfortable? I did!" | @ Mighty Morphin Power Rangers: The Movie (1995)
+toons:Elsa|Fifth Spirit Elsa | The Fifth Spirit | tempest ice color=#c8a8ff drift=crystals sky=#0c0a34 aura=#dff1ff say="Show yourself!" | @ Frozen II (2019)
+toons:SpongeBob SquarePants|Invincibubble SpongeBob | Bubble Blast | forcefield color=#8fe0ff word="BUBBLE BLAST!" drift=bubbles aura=#ffe45c say="I'm Invincibubble, and I'm ready!" | @ The SpongeBob Movie: Sponge Out of Water (2015)
+toons:Popeye|Spinach-Powered Popeye | Strong to the Finich | onepunch size=1.8 color=#5dbf5a glow=#8dff6a word="TOOT TOOT!" drift=leaves aura=#8dff6a end=flex say="I'm strong to the finich, 'cause I eats me spinach!" | @ Popeye the Sailor
+toons:Optimus Prime|Jetfire-Powered Optimus Prime | Jetfire Power | divebomb fire color=#58a8ff word="ROLL OUT!" drift=gears sky=#1a1e2e say="I rise. You fall." | @ Transformers: Revenge of the Fallen (2009)
+toons:Megatron|Galvatron (Megatron Reborn) | Will Anyone Else Object? | dust color=#ff8a2a palm glow=#c98bff drift=gears sky=#240a2e say="I, Galvatron, shall crush you!" | @ The Transformers: The Movie (1986)
 `;
   // ------------------------------------------------------------ reading the table
   const CELESTIALS = ['Arishem the Judge', 'Tiamut the Dreaming Celestial', 'Eson the Searcher', 'Exitar the Exterminator', 'Nezarr the Calculator', 'Ziran the Tester', 'Jemiah the Analyzer', 'Gammenon the Gatherer', 'Hargen the Measurer', 'Oneg the Prober', 'Tefral the Surveyor'];
