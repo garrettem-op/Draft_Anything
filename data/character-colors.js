@@ -1861,6 +1861,8 @@
     "theboys:Andre Anderson": ["gray", "Steel-grey streetwear (judgement call) (The Boys and Gen V, Prime Video)"],
     "theboys:Cipher": ["black", "Neat dark suit (The Boys and Gen V, Prime Video)"],
     "theboys:Stan Edgar": ["black", "Dark, flawless business suit (The Boys and Gen V, Prime Video)"],
-    "theboys:Grace Mallory": ["green", "Olive field jacket (judgement call) (The Boys and Gen V, Prime Video)"]
+    "theboys:Grace Mallory": ["green", "Olive field jacket (judgement call) (The Boys and Gen V, Prime Video)"],
+    "mcu:Dweller-in-Darkness": ["gray", "Dark gray rhino-like hide"],
+    "mcu:Great Protector": ["white", "Pearl white scales with red accents"]
   };
 })(typeof window !== 'undefined' ? window : globalThis);

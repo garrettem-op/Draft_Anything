@@ -47363,6 +47363,56 @@ const notes={
    "Druig is an Eternal, with psychic, flight, teleport powers beyond an ordinary human, so No Powers does not apply."
   ]
  },
+ "mcu:Dweller-in-Darkness": {
+  "magic": [
+   "no",
+   "Draining souls is how his kind feeds, as natural to him as eating; he casts no spells and commands no mystic energy in the film."
+  ],
+  "aquatic": [
+   "no",
+   "He fights above the lake on his wings; the water of Ta Lo belongs to the Great Protector, who uses it against him."
+  ],
+  "fire": [
+   "no",
+   "His throat and veins glow when he feeds, but that is the light of the souls he swallows; he breathes no flame."
+  ],
+  "ice": [
+   "no",
+   "He bites, claws, grabs and drains souls; nothing he does in the film or the comics freezes or chills a target."
+  ],
+  "electric": [
+   "no",
+   "The glow that runs through his veins is stolen soul energy; he throws no lightning and no electric current."
+  ],
+  "tech": [
+   "no",
+   "A beast of hide, teeth and tentacles who uses no machines, gadgets or armor, and who predates the people of Ta Lo."
+  ],
+  "stealth": [
+   "no",
+   "Once free he is a 250-metre giant roaring over the lake; the voices he sends are bait, and he never hides or sneaks."
+  ],
+  "teleport": [
+   "no",
+   "He had to be let out through a broken gate and then crossed the valley on the wing; he cannot jump from place to place."
+  ],
+  "women": [
+   "no",
+   "The Dweller is called he in the film and in the comics; the woman's voice he uses on Wenwu is an imitation of Ying Li."
+  ],
+  "red": [
+   "no",
+   "Dark gray hide leads his look; the raw-meat red of his gums shows only when he opens his mouth."
+  ],
+  "kids": [
+   "no",
+   "An ancient being who was already leading the Soul Eaters thousands of years before the events of the film."
+  ],
+  "mortal": [
+   "no",
+   "A winged giant from another dimension who eats souls has nothing in common with an ordinary, unpowered person."
+  ]
+ },
  "mcu:Ebony Maw": {
   "magic": [
    "no",
@@ -48637,6 +48687,48 @@ const notes={
   "mortal": [
    "no",
    "Grandmaster is an Elder of the Universe, with healing, teleport, flight, tech powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:Great Protector": {
+  "psychic": [
+   "no",
+   "She resists the Dweller's pull on her soul, but she neither reads nor controls minds and speaks to no one by thought."
+  ],
+  "fire": [
+   "no",
+   "A water dragon with no fiery breath: the film's artists built her around the lake, and every attack she makes is water or coils."
+  ],
+  "ice": [
+   "no",
+   "Her water holds firm as a column or a rope while it stays liquid; she freezes nothing and brings no cold."
+  ],
+  "electric": [
+   "no",
+   "Her weapons are water, coils and jaws; no lightning or current comes from her anywhere in the battle over the lake."
+  ],
+  "tech": [
+   "no",
+   "A living dragon; her scales are made into armor by the people of Ta Lo, and she herself uses no machine or gadget."
+  ],
+  "stealth": [
+   "no",
+   "She sleeps in the lake until she is needed and then fights in the open sky, a shining white dragon over a hundred metres long."
+  ],
+  "teleport": [
+   "no",
+   "She travels by swimming and flying with Shang-Chi on her head, and never vanishes from one place to appear in another."
+  ],
+  "red": [
+   "no",
+   "Pearl white scales lead her look; the red runs along them as an accent and never takes over."
+  ],
+  "kids": [
+   "no",
+   "An ancient guardian who was already defending Ta Lo thousands of years before Shang-Chi was born."
+  ],
+  "mortal": [
+   "no",
+   "A dragon who commands water and lends out mystic power is as far as can be from an ordinary person."
   ]
  },
  "mcu:Green Goblin": {

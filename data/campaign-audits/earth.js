@@ -1864,6 +1864,8 @@
  "theboys:Andre Anderson": ["no", "Andre Anderson does not command earth, stone or sand; his power is metal moved by magnetism."],
  "theboys:Cipher": ["no", "Cipher does not command earth, stone or sand; his power is moving other people's bodies like puppets."],
  "theboys:Stan Edgar": ["no", "Stan Edgar does not command earth, stone or sand; his power is power, secrets and perfect calm."],
- "theboys:Grace Mallory": ["no", "Grace Mallory does not command earth, stone or sand; her power is field command and a steady pistol."]
+ "theboys:Grace Mallory": ["no", "Grace Mallory does not command earth, stone or sand; her power is field command and a steady pistol."],
+ "mcu:Dweller-in-Darkness": ["no", "He was locked inside a mountain and broke out of it with brute strength, without commanding stone, soil or sand."],
+ "mcu:Great Protector": ["no", "Her element is water; the mountain that holds the Dweller was closed with a gate and not by any power over stone."]
 };
 })(typeof window!=='undefined'?window:globalThis);

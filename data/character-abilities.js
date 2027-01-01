@@ -18619,9 +18619,132 @@ const CHARACTER_ABILITY_RECORDS_THEBOYS = {
     }
   ]
 };
+const CHARACTER_ABILITY_RECORDS_SHANGCHI = {
+  "mcu:Dweller-in-Darkness": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies on massive bat-like wings, out of the mountain and across the lake of Ta Lo in the final battle of the film.",
+      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Dweller-in-Darkness",
+      "continuity": "Shang-Chi and the Legend of the Ten Rings (2021)",
+      "verification": "credible",
+      "audit": "2027-01-shang-chi",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "Speaks inside the minds of people far away in the voices of lost loved ones, which is how he lured Xu Wenwu to the Dark Gate as Ying Li.",
+      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Dweller-in-Darkness",
+      "continuity": "Shang-Chi and the Legend of the Ten Rings (2021)",
+      "verification": "credible",
+      "audit": "2027-01-shang-chi",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Heals easily from ordinary wounds and restores himself with every soul he swallows, growing bigger and stronger as he feeds.",
+      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Dweller-in-Darkness",
+      "continuity": "Shang-Chi and the Legend of the Ten Rings (2021)",
+      "verification": "credible",
+      "audit": "2027-01-shang-chi",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "About 250 metres from the head to the tips of his tentacles, larger than the Great Protector herself.",
+      "source": "https://www.cgw.com/Press-Center/In-Focus/2021/Shang-Chi-Dragon-Beast-and-Demons.aspx",
+      "continuity": "Shang-Chi and the Legend of the Ten Rings (2021)",
+      "verification": "credible",
+      "audit": "2027-01-shang-chi",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    }
+  ],
+  "mcu:Great Protector": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies without wings, faster than the Dweller-in-Darkness, and carries Shang-Chi on her head through the final battle.",
+      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Great_Protector",
+      "continuity": "Shang-Chi and the Legend of the Ten Rings (2021)",
+      "verification": "credible",
+      "audit": "2027-01-shang-chi",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    },
+    {
+      "tag": "magic",
+      "tags": [
+        "innate-magic"
+      ],
+      "kind": "innate-magic",
+      "feat": "A mystical guardian who gives part of her own power to others: Ying Li, Ying Nan and through them Shang-Chi fight with it.",
+      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Great_Protector",
+      "continuity": "Shang-Chi and the Legend of the Ten Rings (2021)",
+      "verification": "credible",
+      "audit": "2027-01-shang-chi",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    },
+    {
+      "tag": "aquatic",
+      "tags": [
+        "water-control"
+      ],
+      "kind": "water-control",
+      "feat": "Lives at the bottom of Ta Lo's lake, swims at any depth and turns water into solid ropes and columns to hold the Dweller.",
+      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Great_Protector",
+      "continuity": "Shang-Chi and the Legend of the Ten Rings (2021)",
+      "verification": "credible",
+      "audit": "2027-01-shang-chi",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Heals and regenerates with great speed, and brings the drowning Shang-Chi back at the bottom of the lake.",
+      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Great_Protector",
+      "continuity": "Shang-Chi and the Legend of the Ten Rings (2021)",
+      "verification": "credible",
+      "audit": "2027-01-shang-chi",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "About 130 metres long by the film's visual effects team, big enough for Shang-Chi to stand on her head.",
+      "source": "https://www.cgw.com/Press-Center/In-Focus/2021/Shang-Chi-Dragon-Beast-and-Demons.aspx",
+      "continuity": "Shang-Chi and the Legend of the Ten Rings (2021)",
+      "verification": "credible",
+      "audit": "2027-01-shang-chi",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    }
+  ]
+};
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS, CHARACTER_ABILITY_RECORDS_EDITING_HUB, CHARACTER_ABILITY_RECORDS_VERIFY_DC_1, CHARACTER_ABILITY_RECORDS_VERIFY_DC_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_1, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_4, CHARACTER_ABILITY_RECORDS_VERIFY_FLASH_THOR, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_1, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_2, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_1, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_2, CHARACTER_ABILITY_RECORDS_VERIFY_HARRYPOTTER_1, CHARACTER_ABILITY_RECORDS_VERIFY_LOTR_1, CHARACTER_ABILITY_RECORDS_VERIFY_POKEMON_1, CHARACTER_ABILITY_RECORDS_VERIFY_MUPPETS_1, CHARACTER_ABILITY_RECORDS_VERIFY_OPEN_1, CHARACTER_ABILITY_RECORDS_BEASTS, CHARACTER_ABILITY_RECORDS_ROHIRRIM, CHARACTER_ABILITY_RECORDS_THEBOYS]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS, CHARACTER_ABILITY_RECORDS_EDITING_HUB, CHARACTER_ABILITY_RECORDS_VERIFY_DC_1, CHARACTER_ABILITY_RECORDS_VERIFY_DC_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_1, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_4, CHARACTER_ABILITY_RECORDS_VERIFY_FLASH_THOR, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_1, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_2, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_1, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_2, CHARACTER_ABILITY_RECORDS_VERIFY_HARRYPOTTER_1, CHARACTER_ABILITY_RECORDS_VERIFY_LOTR_1, CHARACTER_ABILITY_RECORDS_VERIFY_POKEMON_1, CHARACTER_ABILITY_RECORDS_VERIFY_MUPPETS_1, CHARACTER_ABILITY_RECORDS_VERIFY_OPEN_1, CHARACTER_ABILITY_RECORDS_BEASTS, CHARACTER_ABILITY_RECORDS_ROHIRRIM, CHARACTER_ABILITY_RECORDS_THEBOYS, CHARACTER_ABILITY_RECORDS_SHANGCHI]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -19067,6 +19190,8 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Proxima Midnight": [],
     "Corvus Glaive": ["stealth", "infiltration", "healing", "self-regeneration"],
     "Cull Obsidian": [],
+    "Dweller-in-Darkness": ["flight", "natural-flight", "psychic", "telepathy", "healing", "self-regeneration", "giants", "giant-sized"],
+    "Great Protector": ["flight", "natural-flight", "magic", "innate-magic", "aquatic", "water-control", "healing", "self-regeneration", "giants", "giant-sized"],
   }),
   toons: Object.freeze({
     "Bugs Bunny": ["stealth", "infiltration", "teleport", "self-teleport", "portals", "teleports-others"],
@@ -20322,6 +20447,7 @@ const CHARACTER_ABILITY_SOURCE_TIERS = Object.freeze({
   'wikibound.info':'community', 'looneytuneswiki.com':'community', 'doomwiki.org':'community', 'raymanpc.com':'community',
   'starwars.archivum.wiki':'community', 'thewitcher3.wiki.fextralife.com':'community', 'masseffect2.wiki.fextralife.com':'community', 'masseffect3.wiki.fextralife.com':'community', 'zeldadungeon.net':'community', 'assassinscreedwiki.accesstheanimus.com':'community', 'giantbomb.com':'editorial', 'game8.co':'community',
   'journeytothewestresearch.com':'community', 'wikizilla.org':'community', 'maxroll.gg':'community', 'litcharts.com':'editorial', 'pcgamer.com':'editorial', 'tvline.com':'editorial', 'slashfilm.com':'editorial', 'fandomwire.com':'editorial',
+  'cgw.com':'editorial', 'beforesandafters.com':'editorial',
   'gamerguides.com':'community', 'comicbasics.com':'community', 'fortressofsolitude.co.za':'community',
   'ranker.com':'community', 'autoassembly.org.uk':'community', 'dcuguide.com':'community', 'minecraft.wiki':'community',
   'mightyavengers.net':'community', 'marvelcodex.com':'community', 'uncannyxmen.net':'community', 'comicbookrealm.com':'community',

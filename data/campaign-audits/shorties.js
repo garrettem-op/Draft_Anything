@@ -1864,6 +1864,8 @@
  "toons:Yogi Bear": ["no","Yogi Bear stands over 5'3\"."],
  "toons:Yosemite Sam": ["yes","Looney Tunes: Hare Trigger (1945): Yosemite Sam is an outlaw known for his short stature, who needs steps to climb on his horse.","https://en.wikipedia.org/wiki/Knighty_Knight_Bugs"],
  "toons:Zuko": ["yes","Avatar: The Last Airbender (2005): Zuko is charted at 5'3\" (160 cm).","https://www.deviantart.com/stopstealingmy7up/art/Avatar-The-Last-Airbender-Official-Height-Chart-458851750"],
- "toons:Zuko|Blue Spirit Zuko": ["yes","Avatar: The Last Airbender (2005): the mask does not change his charted 5'3\" (160 cm).","https://www.deviantart.com/stopstealingmy7up/art/Avatar-The-Last-Airbender-Official-Height-Chart-458851750"]
+ "toons:Zuko|Blue Spirit Zuko": ["yes","Avatar: The Last Airbender (2005): the mask does not change his charted 5'3\" (160 cm).","https://www.deviantart.com/stopstealingmy7up/art/Avatar-The-Last-Airbender-Official-Height-Chart-458851750"],
+ "mcu:Dweller-in-Darkness": ["no", "At about 250 metres from head to tentacle tip he is one of the largest beings in the Marvel films."],
+ "mcu:Great Protector": ["no", "Around 130 metres from nose to tail, she is far too large for a challenge about short characters."]
 };
 })(typeof window!=='undefined'?window:globalThis);

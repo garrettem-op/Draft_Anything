@@ -1,19 +1,19 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "d13d0e02eeaf0cfb458623ffe5dcd84b90e6eab02d878b6917876bde6710df9b",
- "grants": 2583,
+ "indexDigest": "d0bd8002b0c4bf79680fc565a285aae31c1ed47ac25340de4877323488b54de3",
+ "grants": 2592,
  "totals": {
   "owner-ruling": 38,
   "corroborated": 11,
-  "credible": 1524,
+  "credible": 1533,
   "needs-review": 755,
   "investigate": 0,
   "unsourced": 255
  },
  "checkedBy": {
   "owner": 38,
-  "review": 497,
+  "review": 506,
   "automated": 1793,
   "none": 255
  },
@@ -29,7 +29,7 @@
   "mcu": {
    "owner-ruling": 4,
    "corroborated": 0,
-   "credible": 219,
+   "credible": 228,
    "needs-review": 284,
    "investigate": 0,
    "unsourced": 91
@@ -135,7 +135,7 @@
   "flight": {
    "owner-ruling": 6,
    "corroborated": 0,
-   "credible": 246,
+   "credible": 248,
    "needs-review": 125,
    "investigate": 0,
    "unsourced": 73
@@ -143,7 +143,7 @@
   "magic": {
    "owner-ruling": 5,
    "corroborated": 2,
-   "credible": 181,
+   "credible": 182,
    "needs-review": 50,
    "investigate": 0,
    "unsourced": 14
@@ -151,7 +151,7 @@
   "psychic": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 137,
+   "credible": 138,
    "needs-review": 68,
    "investigate": 0,
    "unsourced": 21
@@ -159,7 +159,7 @@
   "aquatic": {
    "owner-ruling": 1,
    "corroborated": 4,
-   "credible": 43,
+   "credible": 44,
    "needs-review": 32,
    "investigate": 0,
    "unsourced": 38
@@ -215,7 +215,7 @@
   "healing": {
    "owner-ruling": 1,
    "corroborated": 0,
-   "credible": 115,
+   "credible": 117,
    "needs-review": 122,
    "investigate": 0,
    "unsourced": 12
@@ -223,7 +223,7 @@
   "giants": {
    "owner-ruling": 6,
    "corroborated": 2,
-   "credible": 73,
+   "credible": 75,
    "needs-review": 28,
    "investigate": 0,
    "unsourced": 7
@@ -232,7 +232,7 @@
  "communityOnly": {
   "owner-ruling": 31,
   "corroborated": 1,
-  "credible": 1218,
+  "credible": 1225,
   "needs-review": 693,
   "investigate": 0,
   "unsourced": 0
@@ -241,7 +241,7 @@
   "community\tminecraft.wiki": 7,
   "community\ten.wikipedia.org": 685,
   "official\ttombraider.com": 1,
-  "community\t*.fandom.com": 1023,
+  "community\t*.fandom.com": 1030,
   "official\tstarwars.com": 33,
   "official\tmarvel.com": 13,
   "community\tvimeo.com": 1,
@@ -331,7 +331,8 @@
   "community\twikizilla.org": 2,
   "editorial\ttvline.com": 1,
   "editorial\tlooper.com": 3,
-  "editorial\tnerdist.com": 1
+  "editorial\tnerdist.com": 1,
+  "editorial\tcgw.com": 2
  },
  "conditions": [
   {
@@ -10055,6 +10056,123 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Corvus_Glaive"
+  },
+  {
+   "id": "mcu:Dweller-in-Darkness",
+   "pool": "mcu",
+   "character": "Dweller-in-Darkness",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/Dweller-in-Darkness"
+  },
+  {
+   "id": "mcu:Dweller-in-Darkness",
+   "pool": "mcu",
+   "character": "Dweller-in-Darkness",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/Dweller-in-Darkness"
+  },
+  {
+   "id": "mcu:Dweller-in-Darkness",
+   "pool": "mcu",
+   "character": "Dweller-in-Darkness",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/Dweller-in-Darkness"
+  },
+  {
+   "id": "mcu:Dweller-in-Darkness",
+   "pool": "mcu",
+   "character": "Dweller-in-Darkness",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://www.cgw.com/Press-Center/In-Focus/2021/Shang-Chi-Dragon-Beast-and-Demons.aspx"
+  },
+  {
+   "id": "mcu:Great Protector",
+   "pool": "mcu",
+   "character": "Great Protector",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/Great_Protector"
+  },
+  {
+   "id": "mcu:Great Protector",
+   "pool": "mcu",
+   "character": "Great Protector",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/Great_Protector"
+  },
+  {
+   "id": "mcu:Great Protector",
+   "pool": "mcu",
+   "character": "Great Protector",
+   "tag": "aquatic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/Great_Protector"
+  },
+  {
+   "id": "mcu:Great Protector",
+   "pool": "mcu",
+   "character": "Great Protector",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/Great_Protector"
+  },
+  {
+   "id": "mcu:Great Protector",
+   "pool": "mcu",
+   "character": "Great Protector",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://www.cgw.com/Press-Center/In-Focus/2021/Shang-Chi-Dragon-Beast-and-Demons.aspx"
   },
   {
    "id": "toons:Bugs Bunny",

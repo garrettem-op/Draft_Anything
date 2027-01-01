@@ -318,6 +318,8 @@ mcu:Bullseye | Never Miss | shoot one color=#ffffff say="I never miss." | @ Dare
 mcu:Mantis | Sleep | lullaby color=#8dffb0 say="Sleep." | @ Guardians of the Galaxy Vol. 2 (2017)
 mcu:Ebony Maw | Rejoice | choke color=#c9d2dc say="Rejoice!" | @ Avengers: Infinity War (2018)
 mcu:Cull Obsidian | Hammer Time | plant color=#6a6a74 say="Rrrgh. Sorry, lunch first." | @ Avengers: Infinity War (2018)
+mcu:Dweller-in-Darkness | Come Closer | darkgate say="One more voice for the dark." | @ Shang-Chi and the Legend of the Ten Rings (2021)
+mcu:Great Protector | Heart of the Lake | guardian say="Ta Lo is under my watch." | @ Shang-Chi and the Legend of the Ten Rings (2021)
 
 // DC
 dc:Batman|The Batman Who Laughs | Ha Ha Ha | bangflag say="Ha ha ha!" | @ Dark Nights: Metal

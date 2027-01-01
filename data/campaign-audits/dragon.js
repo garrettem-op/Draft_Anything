@@ -1864,6 +1864,8 @@
  "theboys:Andre Anderson": ["no", "Andre Anderson is a supe, never a dragon or dragon-kin."],
  "theboys:Cipher": ["no", "Cipher is a supe, never a dragon or dragon-kin."],
  "theboys:Stan Edgar": ["no", "Stan Edgar is a human without powers, never a dragon or dragon-kin."],
- "theboys:Grace Mallory": ["no", "Grace Mallory is a human without powers, never a dragon or dragon-kin."]
+ "theboys:Grace Mallory": ["no", "Grace Mallory is a human without powers, never a dragon or dragon-kin."],
+ "mcu:Dweller-in-Darkness": ["no", "Wyvern-like in shape, but the film treats him as a soul-eating demon and the leader of the Soul Eaters; the dragon of that battle is his enemy, the Great Protector."],
+ "mcu:Great Protector": ["yes", "Shang-Chi and the Legend of the Ten Rings (2021): she is the water dragon who guards Ta Lo, drawn from the dragons of Chinese legend.", "https://en.wikipedia.org/wiki/Shang-Chi_and_the_Legend_of_the_Ten_Rings"]
 };
 })(typeof window!=='undefined'?window:globalThis);

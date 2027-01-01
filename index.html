@@ -1535,6 +1535,7 @@ html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; heig
 <script src="data/mcu-ghost-rider-profiles.js"></script>
 <script src="data/mcu-top45-profiles.js"></script>
 <script src="data/mcu-black-order-profiles.js"></script>
+<script src="data/mcu-shang-chi-profiles.js"></script>
 <script src="data/roster-december-profiles.js"></script>
 <script src="data/toons-profiles.js?v=20261223-jafar"></script>
 <script src="data/toons-top45-profiles.js"></script>
@@ -1607,13 +1608,13 @@ html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; heig
 <script src="data/campaign-highlights.js?v=20261227"></script>
 <script src="data/campaign.js?v=20261231-shorties"></script>
 <!-- Stand-in figures, the battle viewer and the hero-select lobby. Presentation only. -->
-<script src="battle-viewer/looks.js?v=20270101-half1"></script>
-<script src="battle-viewer/avatars.js?v=20261231-dragons2"></script>
-<script src="battle-viewer/attack-looks.js?v=20261231-wraith4"></script>
+<script src="battle-viewer/looks.js?v=20270101-shangchi1"></script>
+<script src="battle-viewer/avatars.js?v=20270101-shangchi1"></script>
+<script src="battle-viewer/attack-looks.js?v=20270101-shangchi1"></script>
 <script src="battle-viewer/effects.js?v=20261227-games"></script>
 <script src="battle-viewer/moves.js?v=20261227-barrage"></script>
-<script src="battle-viewer/finishers.js?v=20270101-own-words2"></script>
-<script src="battle-viewer/finisher-acts.js?v=20270101-own-words2"></script>
+<script src="battle-viewer/finishers.js?v=20270101-shangchi3"></script>
+<script src="battle-viewer/finisher-acts.js?v=20270101-shangchi3"></script>
 <script src="battle-viewer/support-art.js?v=20261230-support1"></script>
 <script src="battle-viewer/viewer.js?v=20270101-half1"></script>
 <script src="battle-viewer/sounds.js?v=20261227-barrage"></script>
@@ -2286,6 +2287,8 @@ POOLS.mcu = { id: 'mcu', name: 'Marvel Cinematic Universe', short: 'MCU', blurb:
 ["Proxima Midnight","","Thanos's spear-wielding warrior daughter",[86,92,86,66,84,90,88,95,92,80,86,78]],
 ["Corvus Glaive","","Thanos's immortal glaive-wielding general",[88,90,88,70,84,94,86,88,92,84,84,86]],
 ["Cull Obsidian","","Black Order chain-hammer brute, Black Dwarf in the comics",[66,58,97,94,70,97,55,62,66,45,70,50]],
+["Dweller-in-Darkness","","Soul-eating giant sealed behind Ta Lo's Dark Gate",[76,64,97,99,78,97,72,80,72,82,86,90]],
+["Great Protector","","Water dragon of Ta Lo who fights beside Shang-Chi",[86,88,93,99,90,93,80,86,86,86,90,84]],
 ]};
 
 // Cartoon characters. Order: spd agi str siz lep end tch acc ref iq clu ldr
@@ -3124,7 +3127,7 @@ const FIGHT_TAGS = {
     'Sersi': 'M', 'Sprite': 'M', 'Monica Rambeau': 'FR', 'America Chavez': 'C', 'Echo': 'C', 'Kingpin': 'C', 'Daredevil': 'C',
     'Jessica Jones': 'C', 'Luke Cage': 'C', 'Iron Fist': 'CM', 'The Punisher': 'RX', 'Deadpool': 'CRX', 'Wolverine': 'C', 'Professor X': 'M',
     'Cassandra Nova': 'M', 'Elektra': 'C', 'Miek': 'C', 'Sentry': 'FC', 'Bill Foster': 'C', 'Jean Grey': 'MF', 'Doctor Doom': 'TMF',
-    'Mister Fantastic': 'T', 'Invisible Woman': 'M', 'Human Torch': 'FRX', 'The Thing': 'C', 'H.E.R.B.I.E.': 'T', 'Silver Surfer': 'FR', 'Blade': 'RX', 'Vulcan': 'FRM', 'Surtur': 'CM', 'Gladiator (Marvel)': 'FC', 'Wonder Man': 'C', 'Knull': 'FMC', 'Ghost Rider (Johnny Blaze)': 'CRM', 'Venom': 'CM', 'Carnage': 'CM', 'Red Hulk': 'C', 'Mephisto': 'MF', 'Colossus': 'C', 'Miles Morales': 'CTM', 'Ebony Maw': 'M', 'Proxima Midnight': 'CR', 'Corvus Glaive': 'C', 'Cull Obsidian': 'C',
+    'Mister Fantastic': 'T', 'Invisible Woman': 'M', 'Human Torch': 'FRX', 'The Thing': 'C', 'H.E.R.B.I.E.': 'T', 'Silver Surfer': 'FR', 'Blade': 'RX', 'Vulcan': 'FRM', 'Surtur': 'CM', 'Gladiator (Marvel)': 'FC', 'Wonder Man': 'C', 'Knull': 'FMC', 'Ghost Rider (Johnny Blaze)': 'CRM', 'Venom': 'CM', 'Carnage': 'CM', 'Red Hulk': 'C', 'Mephisto': 'MF', 'Colossus': 'C', 'Miles Morales': 'CTM', 'Ebony Maw': 'M', 'Proxima Midnight': 'CR', 'Corvus Glaive': 'C', 'Cull Obsidian': 'C', 'Dweller-in-Darkness': 'CFM', 'Great Protector': 'MFC',
     'Galactus': 'M', 'Franklin Richards': 'M', 'Stick': 'C', 'The Watcher': 'M', 'Arishem the Judge': 'M', 'Tiamut the Dreaming Celestial': 'M', 'Eson the Searcher': 'M', 'Exitar the Exterminator': 'M', 'Nezarr the Calculator': 'M', 'Ziran the Tester': 'M', 'Jemiah the Analyzer': 'M', 'Gammenon the Gatherer': 'M', 'Hargen the Measurer': 'M', 'Oneg the Prober': 'M', 'Tefral the Surveyor': 'M', 'Cyclops': 'RM', 'Storm': 'FRM', 'Rogue': 'FC', 'Beast': 'C', 'Nightcrawler': 'C', 'Gambit': 'RXC', 'Kitty Pryde': 'CT', 'Magneto': 'FM', 'Mystique': 'C', 'Sabretooth': 'C', 'Apocalypse': 'FM', 'Juggernaut': 'C', 'Mister Sinister': 'MT', 'Captain Carter': 'C', 'Erik Selvig': 'T', 'Bullseye': 'R',
   },
   toons: {
@@ -3266,7 +3269,7 @@ const SYN_DEF = {
     ['talokan', 'Talokanil', 1, ['Namor', 'Attuma']],
     ['asgard', 'Asgardians', 1, ['Thor', 'Loki', 'Odin', 'Hela', 'Heimdall', 'Sif', 'Valkyrie']],
     ['gods', 'Gods & Royals', 0.5, ['Thor', 'Odin', 'Loki', 'Hela', 'Hercules', 'Zeus', 'Heimdall', 'Namor', 'Black Panther', 'Shuri', 'Killmonger']],
-    ['villains', 'Villains', 0.6, ['Thanos', 'Ultron', 'Red Skull', 'Vulture', 'Mysterio', 'Green Goblin', 'Doc Ock', 'Electro', 'Sandman', 'Kang the Conqueror', 'Ego', 'Ronan the Accuser', 'Abomination', 'Whiplash', 'Obadiah Stane', 'Killmonger', 'Hela', 'Kaecilius', 'Mordo', 'Xu Wenwu', 'Kingpin', 'Gorr the God Butcher', 'Zemo', 'Agatha Harkness', 'Taskmaster', 'Cassandra Nova', 'Attuma', 'Taserface', 'Ghost', 'Loki', 'Doctor Doom', 'Galactus', 'Bullseye', 'Knull']],
+    ['villains', 'Villains', 0.6, ['Thanos', 'Ultron', 'Red Skull', 'Vulture', 'Mysterio', 'Green Goblin', 'Doc Ock', 'Electro', 'Sandman', 'Kang the Conqueror', 'Ego', 'Ronan the Accuser', 'Abomination', 'Whiplash', 'Obadiah Stane', 'Killmonger', 'Hela', 'Kaecilius', 'Mordo', 'Xu Wenwu', 'Kingpin', 'Gorr the God Butcher', 'Zemo', 'Agatha Harkness', 'Taskmaster', 'Cassandra Nova', 'Attuma', 'Taserface', 'Ghost', 'Loki', 'Doctor Doom', 'Galactus', 'Bullseye', 'Knull', 'Dweller-in-Darkness']],
     ['webs', 'Friendly Neighborhood', 1, ['Spider-Man', 'Ned Leeds', 'MJ', 'Aunt May', 'Happy Hogan']],
     ['rogues', 'Spider-Man\'s Rogues', 0.8, ['Vulture', 'Mysterio', 'Green Goblin', 'Doc Ock', 'Electro', 'Sandman']],
     ['stark', 'Stark Circle', 1, ['Iron Man', 'Pepper Potts', 'Happy Hogan', 'Howard Stark', 'War Machine', 'Ironheart', 'Vision', 'Obadiah Stane']],
@@ -3278,7 +3281,7 @@ const SYN_DEF = {
     ['quantum', 'Quantum Family', 1, ['Ant-Man', 'The Wasp', 'Janet van Dyne', 'Hank Pym', 'Ghost', 'Bill Foster']],
     ['eternals', 'Eternals', 1, ['Ikaris', 'Thena', 'Makkari', 'Gilgamesh', 'Ajak', 'Kingo', 'Druig', 'Phastos', 'Sersi', 'Sprite']],
     ['mystic', 'Masters of the Mystic Arts', 0.9, ['Doctor Strange', 'Wong', 'The Ancient One', 'Mordo', 'Kaecilius', 'Scarlet Witch', 'Agatha Harkness']],
-    ['tenrings', 'Shang-Chi\'s Circle', 0.9, ['Shang-Chi', 'Katy', 'Xu Wenwu', 'Wong', 'Abomination']],
+    ['tenrings', 'Shang-Chi\'s Circle', 0.9, ['Shang-Chi', 'Katy', 'Xu Wenwu', 'Wong', 'Abomination', 'Dweller-in-Darkness', 'Great Protector']],
     ['defenders', 'Street-Level Heroes', 0.8, ['Daredevil', 'Jessica Jones', 'Luke Cage', 'Iron Fist', 'The Punisher', 'Echo', 'Elektra', 'Kingpin', 'Stick', 'Bullseye']],
     ['mutants', 'Mutants', 0.8, ['Wolverine', 'Professor X', 'Cassandra Nova', 'Deadpool', 'Namor', 'Ms. Marvel', 'Jean Grey', 'Cyclops', 'Storm', 'Rogue', 'Beast', 'Nightcrawler', 'Gambit', 'Kitty Pryde', 'Magneto', 'Mystique', 'Sabretooth', 'Apocalypse', 'Juggernaut', 'Mister Sinister']],
     ['xmen', 'X-Men', 1, ['Cyclops', 'Jean Grey', 'Storm', 'Wolverine', 'Professor X', 'Beast', 'Rogue', 'Nightcrawler', 'Gambit', 'Kitty Pryde']],
@@ -3286,8 +3289,8 @@ const SYN_DEF = {
     ['teens', 'Next Generation', 0.6, ['Spider-Man', 'Ms. Marvel', 'Kate Bishop', 'Ironheart', 'America Chavez', 'Shuri', 'Yelena Belova']],
     ['archers', 'Sharpshooters', 0.5, ['Hawkeye', 'Kate Bishop', 'Yondu', 'Katy', 'The Punisher', 'Gamora', 'Taserface', 'Bullseye']],
     ['geniuses', 'Geniuses', 0.6, ['Iron Man', 'Bruce Banner', 'Smart Hulk', 'Shuri', 'Hank Pym', 'Ironheart', 'Howard Stark', 'Rocket', 'Phastos', 'Mysterio', 'Whiplash', 'Doc Ock', 'Mister Fantastic', 'Invisible Woman', 'Doctor Doom', 'Bill Foster', 'Erik Selvig', 'Mole Man']],
-    ['fliers', 'Airborne', 0.5, ['Iron Man', 'Thor', 'Captain Marvel', 'Falcon', 'Vision', 'War Machine', 'Vulture', 'Ikaris', 'Valkyrie', 'Namor', 'Scarlet Witch', 'Human Torch', 'Silver Surfer', 'Sentry', 'Doctor Doom']],
-    ['heavy', 'Heavyweights', 0.5, ['Hulk', 'Smart Hulk', 'Thor', 'Thanos', 'Drax', 'Korg', 'Groot', 'Abomination', 'Gilgamesh', 'Hercules', 'Luke Cage', 'She-Hulk', 'Sandman', 'The Thing', 'Sentry', 'Galactus']],
+    ['fliers', 'Airborne', 0.5, ['Iron Man', 'Thor', 'Captain Marvel', 'Falcon', 'Vision', 'War Machine', 'Vulture', 'Ikaris', 'Valkyrie', 'Namor', 'Scarlet Witch', 'Human Torch', 'Silver Surfer', 'Sentry', 'Doctor Doom', 'Dweller-in-Darkness', 'Great Protector']],
+    ['heavy', 'Heavyweights', 0.5, ['Hulk', 'Smart Hulk', 'Thor', 'Thanos', 'Drax', 'Korg', 'Groot', 'Abomination', 'Gilgamesh', 'Hercules', 'Luke Cage', 'She-Hulk', 'Sandman', 'The Thing', 'Sentry', 'Galactus', 'Dweller-in-Darkness', 'Great Protector']],
     ['ff', 'Fantastic Four', 1, ['Mister Fantastic', 'Invisible Woman', 'Human Torch', 'The Thing', 'H.E.R.B.I.E.', 'Franklin Richards']],
     ['firststeps', 'Earth-828', 0.6, ['Mister Fantastic', 'Invisible Woman', 'Human Torch', 'The Thing', 'H.E.R.B.I.E.', 'Franklin Richards', 'Silver Surfer', 'Galactus', 'Mole Man']],
     ['devourer', 'Galactus and His Herald', 1, ['Galactus', 'Silver Surfer']],
@@ -7367,7 +7370,7 @@ function handleJoinLink() {
 </script>
 <!-- Battle Viewer: every Battle Royale result can be watched as an animated battle. Presentation only. -->
 <script src="data/terrain-music.js?v=20261219-hub"></script>
-<script src="battle-viewer/open-battle.js?v=20270101-half1"></script>
+<script src="battle-viewer/open-battle.js?v=20270101-shangchi1"></script>
 <script src="battle-viewer/ingame.js?v=20261227-open"></script>
 <script src="battle-viewer/victory.js?v=20261227"></script>
 </body>
