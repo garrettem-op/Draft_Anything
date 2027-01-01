@@ -96,7 +96,7 @@ test('nobody borrows somebody else\'s words', () => {
   // Pools that have been gone through: everybody speaks, and no two say the same unless the line says it is shared.
   const said = new Map();
   for (const r of finishers.ROWS) if (!r.foes && r.opts.say && !r.opts.shared) { const q = [r.opts.say, r.opts.after].join(' ').toLowerCase(), b = r.who.split('|')[0]; if (!said.has(q)) said.set(q, new Set()); said.get(q).add(b); }
-  const DONE = ['mcu', 'harrypotter'];
+  const DONE = ['mcu', 'harrypotter', 'dc', 'games', 'starwars'];
   for (const who of Object.keys(everyone)) if (DONE.includes(who.split(':')[0])) assert.ok(pick(who).opts.say, who + ' has nothing to say');
   for (const [q, s] of said) { const l = [...s].filter(w => DONE.includes(w.split(':')[0])); if (l.length) assert.equal(s.size, 1, q + ': ' + [...s].join(', ')); }
 });
