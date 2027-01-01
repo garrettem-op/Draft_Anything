@@ -180,6 +180,8 @@
       'proxima-midnight': 'skin=#7f8fa6 hair=black hs=long ears=horns out=black chest=dark legs=black boots=black prop=spear',
       'corvus-glaive': 'skin=#8a8f94 hair=white out=black chest=dark cape=black back=cape boots=black face=angry prop=staff',
       'cull-obsidian': 'skin=#7a7670 bald out=dark chest=dark legs=dark face=angry bulk=1.7 h=1.3 prop=club',
+      'dweller-in-darkness': 'sp=c ears=none face=dragon back=wings wing=#3c3440 horns=swept skin=#565362 belly=#8a5560 eyes=#ff9a3c hornCol=#1c1a22 dorsal=#2a2732 tentacles=9 arms4 claws crackCol=#ff8a3c cracks bulk=1.5 h=1.45',
+      'great-protector': 'sp=c ears=none face=dragon serpent horns=antlers skin=#f1ece4 belly=#f7c9b8 mane=#c8323a hornCol=#d9b27a whisk=#f4a9a0 eyes=#5fc4e8 claws h=1.45 bulk=1.3',
       'venom': 'skin=#1c1c24 out=black emblem=spider acc=white face=tusks bulk=1.45 h=1.15',
       'carnage': 'skin=#c9282d out=red sleeves=red legs=red gloves=red boots=red acc=black face=tusks claws bulk=1.1',
       'red-hulk': 'skin=#c9282d bald bare out=dark legs=black face=angry bulk=1.6 h=1.25',

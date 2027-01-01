@@ -1729,6 +1729,51 @@
       const k = S.q(3.15, 4.3); if (k > 0 && k < 1) { const r = 175 * out(Math.min(1, k * 1.5)); S.glow(mx, -30, r * 1.5, col, .8 * (1 - k)); S.oval(mx, -10, r, r * .86, '#f4e4ff', .9 * (1 - k)); S.ring(mx, -10, r, 12 * (1 - k), col, 1 - k, .86); }
       S.flash(3.15, .25, '#f4e4ff', .9); S.shards(mx, -50, 210, S.q(3.15, 4.2), '#6a6f88', 22, 13); S.smoke(mx, 0, 150, S.q(3.4, 4.8), '#b8a8b8', 12); S.word(p.word || 'KA-BOOOM!', G + 6, -S.HB - 74, 3.2, col, 36, 1);
     } },
+    /* A loved one calls from the dark. It is not them. The soul goes down his throat, and he grows a little. */
+    darkgate: { dur: 5.8, ko: 3.7, hits: [[.3, 'cast', 'mind'], [1.2, 'cast', 'mind'], [2.35, 'hit', 'whip'], [2.7, 'cast', 'drain'], [3.7, 'cast', 'shadow'], [4.5, 'fall']], draw(S, p) {
+      const col = p.color || '#ff9a3c', H = S.HA / 100, dark = S.e(.1, .7) * (1 - S.e(4.4, 5)), walk = S.e(1, 2.2), x = G - 62 * walk, held = S.s >= 2.35, high = clamp(125 - S.HB, 16, 50), up = high * S.o(2.4, 2.75), k = S.e(2.7, 3.6), fed = S.e(3.5, 3.8) * (1 - S.e(4.5, 5.1)), mx = -G + 31 * H, my = -S.HA * .66;
+      S.fill('#07050e', .72 * dark);
+      // The gate behind him: a slab of scales in the rock, its seams alight.
+      for (const d of [-1, 1]) { S.shape([[0, -206], [d * 62, -178], [d * 88, -96], [d * 84, 4], [0, 4]].map(([a, b]) => [-G + a + d * (4 + 10 * S.e(.3, 1.3)), b]), '#2a2836', .9 * dark); for (let j = 0; j < 4; j++) S.line([[-G + d * (22 + 10 * S.e(.3, 1.3)), -168 + j * 42], [-G + d * 78, -150 + j * 42]], 2, '#4a4660', .8 * dark); }
+      S.line([[-G, -204], [-G, 2]], 14, col, .5 * dark * S.e(.3, 1.3));
+      const ghost = S.q(.5, 1) * (1 - S.q(2.2, 2.4)), gx = -6 - 8 * walk, gy = -4 + 3 * Math.sin(S.s * 3);
+      S.att({ sx: 1 + .14 * fed, sy: 1 + .14 * fed, alpha: .35 + .65 * Math.max(1 - S.q(.1, .5), S.q(2.05, 2.35)), pose: S.pose([[0, 'guard'], [.6, 'stand'], [2.15, 'stand'], [2.35, 'roar', 'snap'], [3.7, 'roar'], [3.9, 'stand'], [4.3, 'armsUp'], [5.2, 'guard']]) });
+      // The one they miss most, held out as bait.
+      if (ghost > 0) { S.glow(gx, gy - 48, 74, '#ffe9b8', .7 * ghost); S.shape([[gx - 16, gy - 2], [gx - 9, gy - 52], [gx + 9, gy - 52], [gx + 16, gy - 2]], '#fff3d6', .85 * ghost, null); S.oval(gx, gy - 66, 13, 15, '#fff3d6', .9 * ghost); S.line([[gx + 7, gy - 46], [gx + 27, gy - 40 - 5 * Math.sin(S.s * 5)]], 6, '#fff3d6', .85 * ghost); }
+      for (const [t, str, dx] of [[.5, 'Come closer…', 30], [1.3, 'I am here…', 44]]) { const a = pulse(S.q(t, t + 1)); S.text(str, dx, -Math.max(112, Math.min(S.HB + 14, 150)) - 12 * S.q(t, t + 1), 14, '#ffe9b8', a); }
+      const lift = S.s < 3.7 ? up : high * (1 - S.q(4.05, 4.3) ** 2);
+      if (S.s < 4.3) S.def({ x: S.s < 4.05 ? x : lerp(x, G, S.q(4.05, 4.3)), up: lift + (S.s < 2.2 ? Math.abs(Math.sin(walk * 13)) * 3 : 0), tint: k > .8 ? 'dry' : k > .35 ? 'grey' : null, sx: 1 - .16 * k, pose: S.pose([[0, 'dazed'], [1, 'sway'], [2.2, 'stand'], [2.4, 'hang', 'snap'], [3.7, 'limp']]) }); else S.fall(G, S.o(4.3, 4.6), { tint: 'dry', sx: .84 });
+      if (S.on(2.25, 4.1)) { const g = S.o(2.25, 2.4) * (1 - S.q(3.95, 4.1)), ty = -lift - S.HB * .34, pts = []; for (let j = 0; j <= 14; j++) { const q = j / 14 * g; pts.push([lerp(-G + 20, x + 4, q), lerp(-12, ty, q) + 26 * Math.sin(q * Math.PI)]); } S.line(pts, 15, '#0c0c12'); S.line(pts, 10.5, '#4a4655'); if (g > .95) for (const d of [-7, 3]) { S.line([[x - 17, ty + d], [x, ty + d + 6], [x + 17, ty + d - 2]], 9, '#0c0c12'); S.line([[x - 17, ty + d], [x, ty + d + 6], [x + 17, ty + d - 2]], 5.6, '#565362'); } }
+      const hx = x, hy = -lift - S.HB * .72;
+      if (held && S.on(2.6, 3.75)) { for (let j = 0; j < 26; j++) { const q = (S.s * 1.1 + S.hash(j)) % 1; S.dot(lerp(hx, mx, q), lerp(hy, my, q) + Math.sin(q * 8 + j) * 13 * pulse(q), 5.5 * (1 - q * .5), j % 4 ? col : '#ffffff', .8 * pulse(q)); } const q = S.e(2.8, 3.65), sx = lerp(hx, mx, q), sy = lerp(hy, my, q) - 18 * pulse(q); S.glow(sx, sy, 40, '#fff3d6', .85); S.oval(sx, sy, 12 * (1 - .5 * q), 14 * (1 - .5 * q), '#fff8e6', .95, col, 1.8); S.dot(sx - 4, sy - 2, 2, '#0c0c12'); S.dot(sx + 4, sy - 2, 2, '#0c0c12'); S.oval(sx, sy + 5, 2.4, 3.4, '#0c0c12'); }
+      // Down it goes, lit from inside all the way.
+      if (S.on(3.65, 4.4)) { const q = S.q(3.65, 4.3); S.glow(lerp(mx, -G, q), lerp(my, -S.HA * .22, q), 46, col, .95 * (1 - q * q)); } S.glow(-G, -S.HA * .35, 110, col, .55 * fed);
+      S.say('A', p.say, 4.3, 1.4); S.word(p.word || 'GULP', -G + 18, -S.HA - 6, 3.72, col, 26, .7); S.land(G, 4.55);
+    } },
+    /* The lake stands up, holds its guest in place, and the guardian of Ta Lo goes straight through the middle. */
+    guardian: { dur: 6.1, ko: 3.05, hits: [[.25, 'cast', 'water'], [1, 'cast', 'water'], [1.7, 'hit', 'water'], [2.7, 'cast', 'wind'], [3.05, 'hit', 'water', 'splash'], [4.45, 'fall']], draw(S, p) {
+      const col = p.color || '#4fc4ee', pale = '#d8f6ff', lake = S.e(.1, .7) * (1 - S.e(4.5, 5.2)), col0 = S.o(.9, 1.5) * (1 - S.q(3.1, 3.5)), high = clamp(135 - S.HB, 30, 92), up = high * S.o(1, 1.6), wob = 5 * Math.sin(S.s * 5), top = -(up + 30) * (col0 > 0 ? 1 : 0);
+      S.fill('#0a2a44', .5 * lake);
+      const wave = (y, c, a, sp) => { const pts = [[-700, 90]]; for (let j = 0; j <= 46; j++) { const X = -700 + j * 1400 / 46; pts.push([X, y + 4.5 * Math.sin(X * .035 + S.s * sp)]); } pts.push([700, 90]); S.shape(pts, c, a, null); }; wave(-15, col, .5 * lake, 3);
+      // Gone below at first, then up out of the lake, then through the column and round again.
+      const dive = S.q(.35, .8), rise = S.q(1.55, 2.1), dash = S.q(2.7, 3.35), back = S.e(4, 4.6);
+      if (S.s < .8) S.att({ up: 24 * pulse(S.q(.15, .55)) - 190 * dive * dive, rot: 1.1 * S.e(.3, .7), mid: 1, pose: 'guard' });
+      // The pillar of water, and the ropes that hold whoever is in it.
+      if (col0 > 0) { const w = 42 * col0, h = (up + S.HB + 26) * Math.min(1, col0 * 1.2), L = [], R = []; for (let j = 0; j <= 12; j++) { const q = j / 12, b = w * (1.25 - .3 * Math.sin(q * Math.PI)) + 4 * Math.sin(q * 11 - S.s * 9); L.push([G - b, -h * q]); R.unshift([G + b, -h * q]); } S.shape([...L, ...R], col, .62 * col0, pale, 3); for (let j = 0; j < 9; j++) { const q = (S.s * .9 + j / 9) % 1, a = S.s * 6 + j; S.line([[G + Math.cos(a) * w, -h * q], [G + Math.cos(a + .9) * w, -h * Math.min(1, q + .09)]], 4, pale, .7 * col0 * pulse(q)); } }
+      if (S.s < 3.05) S.def({ up: up + (S.s > 1.5 ? wob : 0), pose: S.pose([[0, 'dazed'], [.9, 'stand'], [1.2, 'star'], [1.8, 'star'], [2.5, 'hang'], [3.05, 'hang']]) }); else { const q = S.q(3.05, 4.35); if (q < 1) S.def({ x: G + 26 * pulse(q), up: high + high * pulse(Math.min(1, q * 1.15)) - (high - 8) * q * q, rot: q * 7.3, mid: 1, pose: q < .8 ? 'star' : 'fallen' }); else S.fall(G, 1); }
+      if (S.on(1.6, 3.05)) { const g = S.o(1.6, 1.8), y = -up - wob - S.HB * .42; for (const d of [-1, 1]) { const pts = []; for (let j = 0; j <= 10; j++) { const q = j / 10 * g; pts.push([G + d * lerp(128, 10, q), lerp(6, y, q) + Math.sin(q * 9 + S.s * 8) * 7 * (1 - q)]); } S.line(pts, 12, '#2f8ab8', .9); S.line(pts, 7, pale, .95); } S.ring(G, y, 19 * g, 7, pale, .95, .4); }
+      for (let j = 0; j < 8; j++) S.oval(G + Math.sin(j * 5 + S.s * 2) * 26, -((S.s * .7 + S.hash(j)) % 1) * (up + 70), 3 + 3 * S.hash(j), 3 + 3 * S.hash(j), null, .8 * col0, pale, 1.6);
+      if (S.on(1.5, 2.7)) { S.glow(-G, -60 - 46 * rise, 120, pale, .45 * rise); S.att({ up: -160 + 196 * out(rise) + 4 * Math.sin(S.s * 4), rot: -.18 * (1 - S.q(2.1, 2.5)) + .16 * S.q(2.45, 2.7), mid: 1, pose: S.pose([[1.5, 'armsUp'], [2.2, 'armsUp'], [2.45, 'roar', 'snap'], [2.7, 'guard']]) }); }
+      if (S.on(2.7, 3.35)) { const X = lerp(-G, 330, dash ** 1.25), Y = 14 + .6 * high * pulse(Math.min(1, dash * 1.3)); S.line([[Math.max(-G - 20, X - 190), -Y - 40], [X - 24, -Y - 62]], 46, col, .45); S.streaks(X - 30, -Y - 60, 150, 84, pale, .9, 9); S.att({ x: X, up: Y, rot: .22, mid: 1, sx: 1.14, sy: .94, pose: 'guard' }); }
+      if (S.s >= 4) { S.att({ x: lerp(-330, -G, back), up: 120 * (1 - back) ** 1.3, rot: .2 * (1 - back), mid: 1, pose: S.pose([[4, 'guard'], [4.7, 'stand'], [5.3, 'guard']]) }); S.streaks(lerp(-330, -G, back) - 40, -130 * (1 - back) - 50, 110, 60, pale, .6 * (1 - back), 6); }
+      wave(-5, col, .62 * lake, -4); S.line([[-700, -5], [700, -5]], 1.6, pale, .35 * lake);
+      if (S.on(.5, 1.2)) for (const d of [-1, 1]) S.smoke(-G + d * 14, -8, 52, S.q(.5, 1.2), pale, 8); if (S.on(1.6, 2.3)) S.smoke(-G, -12, 84, S.q(1.6, 2.3), pale, 12);
+      S.burst(G, -high - 32, 130, S.q(3.05, 3.4), pale, 16);
+      for (let j = 0; j < 34; j++) { const q = S.q(3.05, 4.1 + .5 * S.hash(j)), a = S.hash(j * 3) * TAU, d = 150 * out(q) * (.35 + .8 * S.hash(j * 7)); if (q > 0 && q < 1) S.dot(G + Math.cos(a) * d, -high - 32 + Math.sin(a) * d * .7 + 190 * q * q, 7 * (1 - q * .6) * (.5 + S.hash(j + 50)), j % 3 ? col : pale, .9 * (1 - q * .6)); }
+      // What is left of the lake hangs in the air for a moment.
+      ['#ff8a8a', '#ffd86b', '#8de88a', '#7ab8ff'].forEach((h, i) => { const pts = []; for (let j = 0; j <= 20; j++) { const a = Math.PI * (1 + j / 20); pts.push([G * .3 + Math.cos(a) * (150 - i * 9), -14 + Math.sin(a) * (150 - i * 9)]); } S.line(pts, 9, h, .42 * pulse(S.q(3.5, 5.1))); });
+      S.say('A', p.say, 4.6, 1.4); S.word(p.word || 'SPLASH!', G - 30, -178, 3.08, '#2f9ad0', 32, .9); S.land(G, 4.4);
+    } },
     /* Only the clothes are left. */
     vanish: { dur: 3.6, ko: 1.7, hits: [[.4, 'cast', 'saber'], [1.7, 'hit', 'saber'], [2.4, 'cast', 'wind']], draw(S, p) {
       const near = S.e(.2, .8), ax = lerp(-G, G - 54, near) - (2 * G - 54) * S.e(2.9, 3.5), col = p.color || '#ff4b4b', k = S.e(1.7, 2.2); S.att({ x: ax, pose: S.pose([[0, 'guard'], [.8, 'cutHigh'], [1.5, 'cutHigh'], [1.7, 'cutDown', 'snap'], [2.3, 'cutDown'], [2.8, 'stand']]) });

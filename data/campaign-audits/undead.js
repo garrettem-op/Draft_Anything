@@ -1864,6 +1864,8 @@
  "theboys:Andre Anderson": ["no", "Andre Anderson is a living supe, never a revived corpse, ghost or spirit."],
  "theboys:Cipher": ["no", "Cipher is a living supe, never a revived corpse, ghost or spirit."],
  "theboys:Stan Edgar": ["no", "Stan Edgar is a living human without powers, never a revived corpse, ghost or spirit."],
- "theboys:Grace Mallory": ["no", "Grace Mallory is a living human without powers, never a revived corpse, ghost or spirit."]
+ "theboys:Grace Mallory": ["no", "Grace Mallory is a living human without powers, never a revived corpse, ghost or spirit."],
+ "mcu:Dweller-in-Darkness": ["no", "He devours the souls of others but is a living creature with flesh and blood of his own, neither a ghost nor a risen corpse."],
+ "mcu:Great Protector": ["no", "She is alive for the whole film, even after the Dweller has drained most of her soul."]
 };
 })(typeof window!=='undefined'?window:globalThis);

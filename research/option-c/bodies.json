@@ -881,6 +881,14 @@
   "theboys:Grace Mallory": {
    "grade": "hardy",
    "mechanism": "Decades of field experience"
+  },
+  "mcu:Dweller-in-Darkness": {
+   "grade": "extreme",
+   "mechanism": "Thick hide that shrugs off ordinary weapons"
+  },
+  "mcu:Great Protector": {
+   "grade": "superhuman",
+   "mechanism": "Scales that armor the warriors of Ta Lo"
   }
  },
  "noDurability": {

@@ -268,3 +268,41 @@ Order: spd agi str siz lep end tch acc ref iq clu ldr = `66,58,97,94,70,97,55,62
 | Game IQ | 45 | The Order's blunt instrument. | https://www.marvel.com/characters/cull-obsidian/on-screen |
 | Clutch | 70 | Fights on after losing a hand. | https://www.marvel.com/characters/cull-obsidian/on-screen |
 | Leadership | 50 | A follower, never a leader. | https://www.marvel.com/characters/cull-obsidian/on-screen |
+
+## New character: Dweller-in-Darkness (MCU pool, added 2027-01-01)
+
+Order: spd agi str siz lep end tch acc ref iq clu ldr = `76,64,97,99,78,97,72,80,72,82,86,90`. Research record: `research/option-c/batches/claude-mcu-20270101-shang-chi.json`.
+
+| Attribute | Rating | Why | Source |
+| --- | --- | --- | --- |
+| Speed | 76 | Crosses the lake of Ta Lo on the wing, but the Great Protector is faster (MCU Wiki). | https://marvelcinematicuniverse.fandom.com/wiki/Dweller-in-Darkness |
+| Agility | 64 | A 250-metre body with nine trailing tentacles turns slowly. | https://marvelcinematicuniverse.fandom.com/wiki/Dweller-in-Darkness |
+| Strength | 97 | Overpowers the Great Protector and holds her while he drains her (MCU Wiki). | https://marvelcinematicuniverse.fandom.com/wiki/Dweller-in-Darkness |
+| Size | 99 | About 250 metres from head to tentacle tip (Computer Graphics World). | https://www.cgw.com/Press-Center/In-Focus/2021/Shang-Chi-Dragon-Beast-and-Demons.aspx |
+| Leap | 78 | Massive wings carry him out of the mountain and over the lake. | https://marvelcinematicuniverse.fandom.com/wiki/Dweller-in-Darkness |
+| Endurance | 97 | Shrugs off attacks and heals ordinary wounds easily (MCU Wiki). | https://marvelcinematicuniverse.fandom.com/wiki/Dweller-in-Darkness |
+| Touch | 72 | Fights with claws, tentacles and hunger, not with technique. | https://marvelcinematicuniverse.fandom.com/wiki/Dweller-in-Darkness |
+| Accuracy | 80 | Snatches single people and the Protector with his tentacles and claws. | https://marvelcinematicuniverse.fandom.com/wiki/Dweller-in-Darkness |
+| Reflexes | 72 | Katy's arrow reached his throat before he could react. | https://marvelcinematicuniverse.fandom.com/wiki/Dweller-in-Darkness |
+| Game IQ | 82 | Lured Xu Wenwu to the gate for years by speaking as his dead wife (MCU Wiki). | https://marvelcinematicuniverse.fandom.com/wiki/Dweller-in-Darkness |
+| Clutch | 86 | Grows stronger with every soul, but loses his prey when struck in the throat. | https://marvelcinematicuniverse.fandom.com/wiki/Dweller-in-Darkness |
+| Leadership | 90 | Leads the Soul Eaters, who bring him what they take (MCU Wiki). | https://marvelcinematicuniverse.fandom.com/wiki/Dweller-in-Darkness |
+
+## New character: Great Protector (MCU pool, added 2027-01-01)
+
+Order: spd agi str siz lep end tch acc ref iq clu ldr = `86,88,93,99,90,93,80,86,86,86,90,84`. Research record: `research/option-c/batches/claude-mcu-20270101-shang-chi.json`.
+
+| Attribute | Rating | Why | Source |
+| --- | --- | --- | --- |
+| Speed | 86 | Faster in the air than the Dweller-in-Darkness (MCU Wiki). | https://marvelcinematicuniverse.fandom.com/wiki/Great_Protector |
+| Agility | 88 | A long, wingless body that winds through air and water alike. | https://marvelcinematicuniverse.fandom.com/wiki/Great_Protector |
+| Strength | 93 | Wrestles the Dweller with her coils and pins him with columns of water (MCU Wiki; befores & afters). | https://marvelcinematicuniverse.fandom.com/wiki/Great_Protector |
+| Size | 99 | About 130 metres long with some 8,000 scales (Computer Graphics World). | https://www.cgw.com/Press-Center/In-Focus/2021/Shang-Chi-Dragon-Beast-and-Demons.aspx |
+| Leap | 90 | Rises from the bottom of the lake straight into the sky. | https://marvelcinematicuniverse.fandom.com/wiki/Great_Protector |
+| Endurance | 93 | Survives having most of her soul drained and fights on (MCU Wiki). | https://marvelcinematicuniverse.fandom.com/wiki/Great_Protector |
+| Touch | 80 | Shapes water into solid constructs and fine bubbles of air. | https://marvelcinematicuniverse.fandom.com/wiki/Great_Protector |
+| Accuracy | 86 | Guided an air bubble to the face of the drowning Shang-Chi (MCU Wiki). | https://marvelcinematicuniverse.fandom.com/wiki/Great_Protector |
+| Reflexes | 86 | Quick enough to catch and carry Shang-Chi in the middle of the battle. | https://marvelcinematicuniverse.fandom.com/wiki/Great_Protector |
+| Game IQ | 86 | An ancient guardian who chooses whom to trust with her power. | https://marvelcinematicuniverse.fandom.com/wiki/Great_Protector |
+| Clutch | 90 | Returns to the fight after being nearly drained and helps to finish it. | https://marvelcinematicuniverse.fandom.com/wiki/Great_Protector |
+| Leadership | 84 | Ta Lo has followed and honored her for thousands of years. | https://marvelcinematicuniverse.fandom.com/wiki/Great_Protector |

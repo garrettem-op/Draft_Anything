@@ -1864,6 +1864,8 @@
  "theboys:Andre Anderson": ["no", "Andre Anderson keeps one body and one face; his form never changes into other people, creatures or objects."],
  "theboys:Cipher": ["no", "Cipher drives other people's bodies from a distance; his own body never changes into anyone else."],
  "theboys:Stan Edgar": ["no", "Stan Edgar keeps one body and one face; his form never changes into other people, creatures or objects."],
- "theboys:Grace Mallory": ["no", "Grace Mallory keeps one body and one face; her form never changes into other people, creatures or objects."]
+ "theboys:Grace Mallory": ["no", "Grace Mallory keeps one body and one face; her form never changes into other people, creatures or objects."],
+ "mcu:Dweller-in-Darkness": ["no", "He copies voices, not bodies: Wenwu only hears Ying Li, while the Dweller keeps his own winged shape and merely grows with each soul."],
+ "mcu:Great Protector": ["no", "She is a dragon in every scene and never takes the shape of a human or of anything else."]
 };
 })(typeof window!=='undefined'?window:globalThis);

@@ -316,7 +316,15 @@
         c.strokeStyle = INK; c.lineWidth = 2.4;
       }
       // A great reptile's tail, thick at the hips and tapering out behind, with small plates along the top.
-      if (lizard || dragon && !serpent) {
+      const many = dragon && !serpent && s.tentacles > 1 ? s.tentacles : 0;
+      // A body that trails off into long tentacles instead of legs and a tail: face=dragon tentacles=<how many>.
+      for (let k = 0; k < many; k++) {
+        const i = (k * 2 + (k * 2 >= many ? 1 - many % 2 : 0)) % many, q = many > 1 ? i / (many - 1) * 2 - 1 : 0, L = 30 + 44 * Math.abs(q), d = q < 0 ? -1 : 1, lift = i % 2 ? 30 : 15, N = 12, pts = [];
+        for (let j = 0; j <= N; j++) { const t = j / N; pts.push([q * 15 + d * L * t, 36 + 22 * Math.sin(Math.min(1, t * 1.25) * Math.PI / 2) - lift * Math.max(0, t - .55) ** 1.4 * 2.6, 7.2 * (1 - t) + 1.3]); }
+        const up = [], low = []; pts.forEach(([x, y, w], j) => { const a = pts[Math.max(0, j - 1)], b = pts[Math.min(N, j + 1)], n = Math.atan2(b[1] - a[1], b[0] - a[0]) + Math.PI / 2; up.push([x - Math.cos(n) * w, y - Math.sin(n) * w]); low.unshift([x + Math.cos(n) * w, y + Math.sin(n) * w]); });
+        poly([...up, ...low]); fs(shade(skin, i % 2 ? .8 : .95));
+      }
+      if (lizard || dragon && !serpent && !many) {
         const u = -bw;
         if (s.dorsal) for (const [x, y, z, a] of [[-1, 13, .72, -52], [-13, 22, .62, -34], [-25, 31, .5, -22], [-37, 35, .38, -12]]) plate(u + x, y, z, a);
         c.beginPath(); c.moveTo(u + 12, 16); c.bezierCurveTo(u - 6, 22, u - 16, 38, u - 36, 37); c.quadraticCurveTo(u - 50, 36, u - 54, 22); c.quadraticCurveTo(u - 60, 44, u - 38, 48); c.bezierCurveTo(u - 14, 52, u + 2, 48, u + 16, 42); c.closePath(); fs(shade(skin, .92));
@@ -334,7 +342,7 @@
       }
       // Jagged plates down the back, glowing at the edges: dorsal=<colour>.
       if (s.dorsal) for (const [x, y, z, a] of serpent ? [] : dragon ? [[-bw + 1, 2, .6, -58], [-23, -10, .7, -52], [-21, -26, .6, -62]] : lizard ? [[-15, -38, .7, -28], [-bw - 1, -4, 1, -58], [-23, -22, 1.15, -46]] : [[-31, 14, .72, -58], [31, 14, .72, 58], [-26, -14, .95, -40], [26, -14, .95, 40], [-13, -34, 1.1, -16], [13, -34, 1.1, 16], [0, -38, 1.3, 0]]) plate(x, y, z, a);
-      if (s.tentacles) for (let i = -2; i <= 2; i++) { c.beginPath(); c.moveTo(i * 6, 38); c.quadraticCurveTo(i * 9 + 4, 48, i * 10, 54); c.lineWidth = 6; c.stroke(); c.lineWidth = 3.4; c.strokeStyle = skin; c.stroke(); c.strokeStyle = INK; c.lineWidth = 2.4; }
+      if (s.tentacles && !many) for (let i = -2; i <= 2; i++) { c.beginPath(); c.moveTo(i * 6, 38); c.quadraticCurveTo(i * 9 + 4, 48, i * 10, 54); c.lineWidth = 6; c.stroke(); c.lineWidth = 3.4; c.strokeStyle = skin; c.stroke(); c.strokeStyle = INK; c.lineWidth = 2.4; }
       if (s.shell) { c.beginPath(); c.ellipse(0, 26, bw + 7, 20, 0, 0, 7); fs(s.shellCol || shade(skin, .6)); }
       // shell=2: a great domed shell that rises behind the head, ringed with plates and flecked with stars.
       if (s.shell > 1) {
@@ -348,7 +356,7 @@
       const boots = s.boots || (s.species === 'human' ? INK : shade(skin, .75)), hands = s.gloves || (s.claws && s.species === 'creature' ? shade(skin, .8) : skin);
       if (P) { if (!s.tentacles && !s.ghostly && !serpent) { drawLimb(joints.lb, 9, legs, boots, true); drawLimb(joints.lf, 9, legs, boots, true); } }
       else if (!s.tentacles && !s.ghostly && !serpent) for (const d of [-1, 1]) { rr(d * (bw * .5) - 5.5, 36, 11, 13, 4); fs(legs); rr(d * (bw * .5) - 7, 45, 14, 6, 3); fs(s.boots || (s.species === 'human' ? INK : shade(skin, .75))); }
-      if (lizard || dragon && !serpent) {
+      if (lizard || dragon && !serpent && !many) {
         if (!P) for (const d of [-1, 1]) { c.beginPath(); c.ellipse(d * bw * .62, 35, 10.5, 11, d * -.2, 0, 7); fs(skin); }
         if (!P) for (const d of [-1, 1]) for (let i = -1; i <= 1; i++) { const x = d * (bw * .5) + i * 4.6; poly([[x - 2, 48], [x + 2, 48], [x, 53]]); c.fillStyle = '#f2ecd8'; c.fill(); c.lineWidth = 1; c.stroke(); c.lineWidth = 2.4; }
       }

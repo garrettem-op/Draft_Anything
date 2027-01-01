@@ -1864,6 +1864,8 @@
  "theboys:Andre Anderson": ["no", "Andre Anderson does not fight with handheld firearms; he relies on metal moved by magnetism."],
  "theboys:Cipher": ["no", "Cipher does not fight with handheld firearms; he relies on moving other people's bodies like puppets."],
  "theboys:Stan Edgar": ["no", "Stan Edgar does not fight with handheld firearms; he relies on power, secrets and perfect calm."],
- "theboys:Grace Mallory": ["yes", "Shoots attackers in the firefight at the Nicaraguan camp in 1984 (shown in S3E3).", "https://the-boys.fandom.com/wiki/Grace_Mallory"]
+ "theboys:Grace Mallory": ["yes", "Shoots attackers in the firefight at the Nicaraguan camp in 1984 (shown in S3E3).", "https://the-boys.fandom.com/wiki/Grace_Mallory"],
+ "mcu:Dweller-in-Darkness": ["no", "He kills by grabbing people and swallowing their souls, and no firearm ever comes near his claws."],
+ "mcu:Great Protector": ["no", "She attacks with streams and ropes of water that she commands by will, and no gun is ever part of it."]
 };
 })(typeof window!=='undefined'?window:globalThis);

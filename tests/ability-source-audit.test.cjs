@@ -64,7 +64,8 @@ const VAGUE_LONG = 'He has the power to fly through the sky at will.';
 // Moved 2026-12-31: The War of the Rohirrim characters added (stealth grants for Helm Hammerhand and Fréaláf Hildeson; CHARACTER_ABILITY_RECORDS_ROHIRRIM).
 // Moved 2026-12-31: Sun Wukong, Godzilla, Maturin and Kurama added with their forms (CHARACTER_ABILITY_RECORDS_BEASTS).
 // Moved 2026-12-31: The Boys pool, 36 characters and six forms.
-const PINNED_INDEX_DIGEST = 'd13d0e02eeaf0cfb458623ffe5dcd84b90e6eab02d878b6917876bde6710df9b';
+// Moved 2027-01-01: the Dweller-in-Darkness and the Great Protector added.
+const PINNED_INDEX_DIGEST = 'd0bd8002b0c4bf79680fc565a285aae31c1ed47ac25340de4877323488b54de3';
 
 test('every host cited by an evidence record has a source type', () => {
   const types = new Set(CHARACTER_ABILITY_SOURCE_TYPES);
