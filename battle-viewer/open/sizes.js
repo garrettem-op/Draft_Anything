@@ -85,9 +85,10 @@ export function metres(id,s,form=''){const f=form.split('|')[1];if(f){if(/^Gigan
 // The height on the field, as a multiple of an ordinary adult. True to life from about 0.9 m to 3.9 m. Past that a battle could
 // not be seen, so the smallest are kept big enough to find and the giants are eased in, still in order: the largest beings there
 // are, Galactus and the Celestials, stand about five times a man.
-// `id` is only for VAST: those who must still dwarf the other giants there. Ancalagon's fall broke the mountain towers of Thangorodrim
+// `id` is only for VAST: those who stand over the other giants in a fight. Ancalagon's fall broke the mountain towers of Thangorodrim
 // (The Silmarillion, ch. 24), and no text gives his size, so his 1,500 m is an estimate (owner, 2026-12-31: vastly larger than every other dragon).
-const VAST={'lotr:ancalagon-the-black':8};
+// On the field he is only a little taller than the next dragon, so that the fight stays readable (owner, 2027-01-01: about half of the 8 he had).
+const VAST={'lotr:ancalagon-the-black':4.5};
 export function stature(m,id){if(VAST[id])return VAST[id];const r=m/HUMAN;return r<.5?Math.max(.27,.5*(r/.5)**.45):r<=2.2?r:Math.min(5,2.2*(r/2.2)**.25)}
 
 // the troops, in metres (goblins, Gungans, Na’vi and marines in powered suits are not man-sized)
