@@ -1866,6 +1866,8 @@
  "theboys:Stan Edgar": ["no", "Stan Edgar holds no royal title by birth, marriage or reign; his role is chief executive of Vought."],
  "theboys:Grace Mallory": ["no", "Grace Mallory holds no royal title by birth, marriage or reign; her role is CIA officer and founder of the Boys."],
  "mcu:Dweller-in-Darkness": ["no", "He leads the Soul Eaters by strength, and the Fear Lord name of the comics marks a kind of demon; he holds no throne or royal title."],
- "mcu:Great Protector": ["no", "She is the guardian whom Ta Lo honors, and she serves the village without a crown, throne or royal blood."]
+ "mcu:Great Protector": ["no", "She is the guardian whom Ta Lo honors, and she serves the village without a crown, throne or royal blood."],
+ "mcu:Dormammu": ["yes", "Marvel Comics: he reigns over the Dark Dimension as its lord and regent, a throne he and his sister Umar fight over.", "https://en.wikipedia.org/wiki/Dormammu"],
+ "mcu:Annihilus": ["no", "A warlord who holds the Negative Zone by force of arms; Lord of the Negative Zone is his own boast, not a crown."]
 };
 })(typeof window!=='undefined'?window:globalThis);

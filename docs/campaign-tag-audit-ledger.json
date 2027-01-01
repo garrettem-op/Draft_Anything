@@ -937,13 +937,13 @@
     "needsIndividualReview": "no sufficient independent yes/no decision yet"
   },
   "totals": {
-    "characters": 1510,
+    "characters": 1512,
     "forms": 337,
-    "abilityGranted": 2592,
-    "abilityMissing": 15528,
-    "traitGranted": 1115,
+    "abilityGranted": 2604,
+    "abilityMissing": 15540,
+    "traitGranted": 1116,
     "traitRejected": 168,
-    "traitUnreviewed": 4757,
+    "traitUnreviewed": 4764,
     "formTagsPending": 5392
   },
   "byPool": {
@@ -12828,6 +12828,78 @@
             "decision": "yes",
             "basis": "https://www.cgw.com/Press-Center/In-Focus/2021/Shang-Chi-Dragon-Beast-and-Demons.aspx",
             "reason": "The film and its makers call the dragon she; her eyes were modeled on Fala Chen, who plays Ying Li."
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Dormammu": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "magic",
+            "psychic",
+            "fire",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "notGranted": [
+            "aquatic",
+            "ice",
+            "electric",
+            "tech",
+            "stealth"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "yes",
+            "basis": "https://www.denofgeek.com/comics/doctor-strange-who-is-dormammu/",
+            "reason": "His head and hands are living red-orange mystic flame over a dark red costume; the owner ruled that a burning head counts as red for Johnny Blaze."
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Annihilus": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "psychic",
+            "tech",
+            "teleport",
+            "healing"
+          ],
+          "notGranted": [
+            "magic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "stealth",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
           },
           "red": {
             "decision": "needs-individual-review"

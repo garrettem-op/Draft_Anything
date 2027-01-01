@@ -1774,6 +1774,57 @@
       ['#ff8a8a', '#ffd86b', '#8de88a', '#7ab8ff'].forEach((h, i) => { const pts = []; for (let j = 0; j <= 20; j++) { const a = Math.PI * (1 + j / 20); pts.push([G * .3 + Math.cos(a) * (150 - i * 9), -14 + Math.sin(a) * (150 - i * 9)]); } S.line(pts, 9, h, .42 * pulse(S.q(3.5, 5.1))); });
       S.say('A', p.say, 4.6, 1.4); S.word(p.word || 'SPLASH!', G - 30, -178, 3.08, '#2f9ad0', 32, .9); S.land(G, 4.4);
     } },
+    /* The sky is swallowed by the Dark Dimension and the dread lord's own face fills it. Two dead worlds close like a fist. bargain = the victim asks for a deal. */
+    darkdimension: { dur: 5.6, ko: 3.75, hits: [[.25, 'cast', 'shadow'], [1.3, 'cast', 'fire'], [2.45, 'cast', 'shadow'], [3.1, 'cast', 'fire'], [3.75, 'hit', 'fire', 'boom'], [4.75, 'fall']], draw(S, p) {
+      const col = p.color || '#ff7a24', dark = S.e(.1, .9) * (1 - S.e(4.7, 5.4)), gone = S.e(.5, 1.05) * (1 - S.e(4.75, 5.25)), rise = S.o(.9, 1.7) * (1 - S.e(4.5, 5)), X = -18, Y = -112 + 60 * (1 - rise), R = 84 * rise, mouth = S.e(2.95, 3.2) * (1 - S.e(4.1, 4.4)), neon = ['#c03cff', '#2fd6c8', '#ff3c9a', '#5a6cff'];
+      S.fill('#12061f', .93 * dark);
+      // Ribbons of wrong-coloured light and dead worlds hanging in them.
+      for (let j = 0; j < 9; j++) { const pts = [], y = -250 + j * 36; for (let i = 0; i <= 16; i++) pts.push([-420 + i * 52, y + 20 * Math.sin(i * .7 + j * 1.9 + S.s * 1.3) + 10 * Math.sin(i * 1.7 - S.s)]); S.line(pts, 9 + 9 * S.hash(j), neon[j % 4], .22 * dark); S.line(pts, 2.4, neon[j % 4], .6 * dark); }
+      for (let j = 0; j < 7; j++) { const x = -250 + j * 84 + 6 * Math.sin(S.s + j), y = -40 - 190 * S.hash(j * 3), r = 7 + 11 * S.hash(j * 5); S.glow(x, y, r * 2.3, neon[(j + 1) % 4], .5 * dark); S.oval(x, y, r, r, '#2c1244', dark, neon[(j + 1) % 4], 2); S.dot(x - r * .3, y - r * .3, r * .28, '#4a2470', dark); }
+      // His body burns away into the sky, and comes back at the end.
+      S.att({ alpha: 1 - gone, sy: 1 + .25 * gone, up: 24 * gone, pose: S.pose([[0, 'guard'], [.35, 'armsUp'], [5, 'armsUp'], [5.5, 'guard']]) });
+      if (S.on(.3, 1.3)) S.fire(-G, 0, 80, S.HA * 1.1, pulse(S.q(.3, 1.3))); if (S.on(4.6, 5.5)) S.fire(-G, 0, 80, S.HA, pulse(S.q(4.6, 5.5)));
+      if (R > 1) {
+        const T = [[0, 1.05], [-.5, .92], [-.86, .5], [-1.12, .1], [-.93, -.14], [-1.22, -.72], [-.82, -.6], [-.9, -1.3], [-.46, -.94], [-.3, -1.72], [.05, -1.04], [.42, -1.56], [.54, -.88], [.98, -1.2], [.86, -.54], [1.24, -.62], [.96, -.1], [1.14, .14], [.86, .5], [.5, .92]];
+        const flame = (r, c, a, sp, edge) => { const at = (i, q) => { const [x, y] = T[i % T.length], tip = i % 2 && y < .2 ? 1 : 0, w = tip * .09; return [x + w * Math.sin(S.s * sp + i * 1.9), y + w * 1.4 * Math.sin(S.s * sp * .8 + i)]; }, pts = []; for (let i = 0; i < T.length; i++) { const a0 = at(i), b = at(i + 1); for (let j = 0; j < 5; j++) { const q = j / 5, bow = .09 * pulse(q) * (i % 2 ? 1 : -1); pts.push([X + r * (lerp(a0[0], b[0], q) + bow * (a0[1] < -.2 ? .6 : 0)), Y + r * (lerp(a0[1], b[1], q) + .1 * pulse(q) * (a0[1] < .1 ? 1 : .5))]); } } S.shape(pts, c, a, edge, 3); };
+        S.glow(X, Y, R * 2.5, '#c0287a', .5 * rise); flame(R, '#a81f2c', rise, 7, '#1a0610'); flame(R * .87, col, rise, 9, null); flame(R * .68, '#ffb23c', rise, 11, null);
+        // Ripples of light run over the face, like a stone dropped in burning water.
+        for (let j = 0; j < 3; j++) { const q = (S.s * .5 + j / 3) % 1; S.ring(X, Y + R * .1, R * .8 * q, 2.4, '#fff0b0', .4 * rise * (1 - q), 1.05); }
+        const ex = R * .33, ey = Y - R * .12, lit = .6 + .4 * S.e(2.2, 2.6);
+        for (const d of [-1, 1]) { S.shape([[X + d * ex * .25, ey + R * .1], [X + d * ex * 1.75, ey - R * .2], [X + d * ex * 1.6, ey + R * .12], [X + d * ex * .7, ey + R * .19]], '#2a0614', rise, null); S.glow(X + d * ex, ey + R * .03, R * .3, '#fff6c0', lit * rise); S.oval(X + d * ex, ey + R * .04, R * .14, R * .065, '#ffffff', rise, null, 1, d * -.3); }
+        S.shape([[X - R * .07, Y + R * .22], [X, Y + R * .1], [X + R * .07, Y + R * .22]], '#7a1420', .8 * rise, null);
+        const open = R * (.07 + .2 * mouth + .03 * Math.sin(S.s * 13) * S.on(1.7, 2.9)); S.shape([[X - R * .42, Y + R * .36], [X - R * .2, Y + R * .42 - open * .3], [X, Y + R * .38 - open * .2], [X + R * .2, Y + R * .42 - open * .3], [X + R * .42, Y + R * .36], [X + R * .26, Y + R * .46 + open], [X, Y + R * .5 + open * 1.15], [X - R * .26, Y + R * .46 + open]], '#2a0614', rise, null);
+        if (mouth > 0) S.glow(X, Y + R * .5, R * .5 * mouth, '#ffe27a', mouth);
+      }
+      // Whoever he is looking at hangs there, very small.
+      const lift = 26 * S.e(1.4, 2.2) * (1 - S.q(4.3, 4.7) ** 2), shut = S.e(2.3, 3) * (1 - S.q(3.7, 3.78)), burnt = S.s >= 3.75;
+      if (S.s < 4.3) S.def({ up: lift + 3 * Math.sin(S.s * 4) * S.e(1.5, 2), rot: burnt ? .25 * Math.sin(S.s * 30) * (1 - S.q(3.75, 4.2)) : 0, mid: 1, sx: 1 - .14 * shut, tint: burnt ? 'burnt' : null, pose: S.pose([[0, 'dazed'], [1, 'dazed'], [1.8, 'stand'], [2.6, 'stand'], [3, 'star'], [3.75, 'hang', 'snap'], [4.2, 'limp']]) }); else S.fall(G, S.o(4.3, 4.75), { tint: 'burnt' });
+      if (S.on(2.1, 3.78)) for (const d of [-1, 1]) { const q = S.e(2.2, 3), x = G + d * lerp(210, 36, q), y = -lift - S.HB * .45; S.glow(x, y, 62, neon[d > 0 ? 1 : 0], .6); S.oval(x, y, 31, 31, '#2c1244', 1, '#0c0c12', 3); S.oval(x, y, 31, 31, null, 1, neon[d > 0 ? 1 : 0], 1.8); for (let j = 0; j < 4; j++) S.dot(x - 14 + 9 * j, y - 13 + 8 * ((j * 3) % 4), 3 + j % 3, '#4a2470'); }
+      if (S.on(3.1, 4.15)) { const k = S.o(3.1, 3.3) * (1 - S.q(3.95, 4.15)), ty = -lift - S.HB * .5; S.beam(X, Y + R * .5, lerp(X, G, S.o(3.1, 3.3)), lerp(Y + R * .5, ty, S.o(3.1, 3.3)), 34 * k, col); if (S.s > 3.3) S.fire(G, ty + 30, 60, 90, k); }
+      S.flash(3.75, .16, '#ffe2a0', .7); S.boom(G, -lift - S.HB * .45, 74, 3.75, .8, col);
+      if (p.bargain) S.say('B', 'Dormammu, I\'ve come to bargain.', 1.3, 1.05);
+      if (p.bargain) S.say('A', 'No.', 2.42, .6, 0); if (p.word) S.word(p.word, X + 4, Y - R * .9, 2.5, '#a81f2c', 30, .6); S.land(G, 4.72);
+    } },
+    /* The Rod goes up, the Negative Zone tears open, and the Wave comes through it. What is left gets the Rod itself. */
+    annihilationwave: { dur: 5.4, ko: 3.85, hits: [[.35, 'cast', 'cosmic'], [1.1, 'cast', 'wind'], [1.9, 'hit', 'jab'], [2.3, 'hit', 'jab'], [2.7, 'hit', 'jab'], [3.45, 'cast', 'beam'], [3.85, 'hit', 'beam', 'boom'], [4.85, 'fall']], draw(S, p) {
+      const col = p.color || '#ffd86a', H = S.HA / 100, dark = S.e(.2, .9) * (1 - S.e(4.6, 5.3)), rift = S.o(.55, 1.2) * (1 - S.e(4, 4.6)), rx = -G - 18, ry = -S.HA - 62, up = 30 * S.e(.2, .8) * (1 - S.e(4.7, 5.2));
+      S.fill('#0c1030', .8 * dark);
+      for (let j = 0; j < 26; j++) S.dot(-280 + 560 * S.hash(j), -270 * S.hash(j + 60), 1.1 + 1.3 * S.hash(j * 7), '#dfe6ff', .8 * dark);
+      // The way into the Negative Zone: a ragged hole in the sky with a sick green light behind it.
+      if (rift > 0) { const edge = (r, c, a, e) => S.shape(Array.from({ length: 26 }, (_, i) => { const a1 = i / 26 * TAU, q = (i % 2 ? .78 : 1.06 + .22 * S.hash(i)) * r; return [rx + Math.cos(a1) * 104 * q, ry + Math.sin(a1) * 50 * q]; }), c, a, e, 3); S.glow(rx, ry, 170 * rift, '#8dff6a', .5 * rift); edge(rift, '#8e5bd0', 1, '#0c0c12'); edge(rift * .84, '#10240e', 1, null); S.glow(rx, ry, 70 * rift, '#8dff6a', .7); }
+      const bug = (x, y, a, z, c) => { const f = Math.sin(S.s * 60 + x) * 5 * z, u = Math.cos(a), v = Math.sin(a), q = (m, n) => [x + (u * m - v * n) * z, y + (v * m + u * n) * z]; for (const d of [-1, 1]) S.shape([q(1, 0), q(-9, d * (12 + f / z)), q(-13, d * 4)], '#d8ffe0', .8, '#0c0c12', 1); S.shape([q(11, 0), q(4, 5), q(-9, 4.5), q(-16, 0), q(-9, -4.5), q(4, -5)], c, 1, '#0c0c12', 1.6); for (const d of [-1, 1]) { S.line([q(10, d * 2), q(16, d * 5), q(18, d * 1.5)], 1.8, '#0c0c12'); S.dot(...q(6, d * 2.4), 1.6 * z, '#ffe14a'); } };
+      S.att({ up, pose: S.pose([[0, 'guard'], [.35, 'armsUp'], [1.5, 'armsUp'], [1.8, 'point', 'snap'], [3, 'point'], [3.25, 'armsUp'], [3.5, 'point', 'snap'], [4.5, 'point'], [5.2, 'guard']]) });
+      const rodX = S.on(1.8, 3.2) || S.s > 3.5 ? -G + 32 * H : -G + 8, rodY = S.on(1.8, 3.2) || S.s > 3.5 ? -up - S.HA * .5 : -up - S.HA * 1.02, charge = S.e(.3, .8) * (1 - S.e(1.4, 1.8)) + S.e(3.1, 3.5) * (1 - S.e(4.3, 4.6));
+      S.glow(rodX, rodY, 54 * charge, col, .9); for (let j = 0; j < 6; j++) { const a = S.s * 6 + j * TAU / 6; S.dot(rodX + Math.cos(a) * 24 * charge, rodY + Math.sin(a) * 24 * charge, 2.6, '#ffffff', charge); }
+      // Thousands of them, out of the hole and down.
+      const in0 = S.e(1.2, 1.7), eaten = S.q(1.8, 3.1), lift = 34 * S.e(2, 2.9) * (1 - S.q(4.35, 4.8) ** 2), shot = S.s >= 3.85, cx = G, cy = -lift - S.HB * .48;
+      if (S.s < 4.4) S.def({ x: G + (S.on(1.8, 3.3) ? 3 * Math.sin(S.s * 50) : 0), up: lift, rot: shot ? .3 * S.o(3.85, 4.1) : 0, mid: 1, tint: shot ? 'burnt' : null, pose: S.pose([[0, 'dazed'], [1.3, 'stand'], [1.8, 'star', 'snap'], [3.2, 'star'], [3.85, 'hang', 'snap'], [4.3, 'limp']]) }); else S.fall(G, S.o(4.4, 4.8), { tint: 'burnt' });
+      if (S.on(1.1, 3.5)) for (let j = 0; j < 30; j++) { const q = (S.s * 1.15 + S.hash(j)) % 1; if (S.s - q / 1.15 < 1 || S.s - q / 1.15 > 2.7) continue; const bend = (S.hash(j * 3) - .5) * 120, at = k => [lerp(rx, cx, k) + bend * .25 * pulse(k), lerp(ry, cy, k * k) + bend * pulse(k) * .6], a = at(q), b = at(Math.min(1, q + .03)); bug(a[0], a[1], Math.atan2(b[1] - a[1], b[0] - a[0]), .7 + .8 * q, j % 3 ? '#6a8a3a' : '#7a4ab0'); }
+      if (S.on(1.7, 3.88)) { const n = Math.round(30 * Math.min(1, in0 * eaten * 2.4)), fling = S.e(3.2, 3.85); for (let j = 0; j < n; j++) { const a = S.hash(j) * TAU + S.s * (j % 2 ? 7 : -6), r = (16 + 44 * S.hash(j * 5)) * (1 + 3.5 * fling); bug(cx + Math.cos(a) * r, cy + Math.sin(a) * r * .95, a + (j % 2 ? 1.6 : -1.6), 1.1, j % 3 ? '#6a8a3a' : '#7a4ab0'); } }
+      if (S.on(3.5, 4.35)) { const k = S.o(3.5, 3.62) * (1 - S.q(4.1, 4.35)), g = S.o(3.5, 3.84); S.beam(rodX, rodY, lerp(rodX, cx + (shot ? 260 : 0), shot ? 1 : g), lerp(rodY, cy, g), 30 * k, col); }
+      S.flash(3.85, .15, '#fff6d8', .7); S.boom(cx, cy, 78, 3.85, .8, col); S.burst(cx, cy, 130, S.q(3.85, 4.2), col, 14);
+      S.word(p.word || 'SKREEE!', G - 6, -S.HB - 74, 1.95, '#6a8a3a', 26, .8); S.land(G, 4.78);
+    } },
     /* Only the clothes are left. */
     vanish: { dur: 3.6, ko: 1.7, hits: [[.4, 'cast', 'saber'], [1.7, 'hit', 'saber'], [2.4, 'cast', 'wind']], draw(S, p) {
       const near = S.e(.2, .8), ax = lerp(-G, G - 54, near) - (2 * G - 54) * S.e(2.9, 3.5), col = p.color || '#ff4b4b', k = S.e(1.7, 2.2); S.att({ x: ax, pose: S.pose([[0, 'guard'], [.8, 'cutHigh'], [1.5, 'cutHigh'], [1.7, 'cutDown', 'snap'], [2.3, 'cutDown'], [2.8, 'stand']]) });

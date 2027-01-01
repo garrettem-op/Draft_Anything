@@ -17,7 +17,7 @@
     dark: '#2a2a32', black: '#1c1c24', bone: '#e8e0d0', rust: '#a8492b', blond: '#d9b25a', ginger: '#c8642a', auburn: '#8a3a2a', toy: '#f6cf57', bronze: '#b08a3c', felt: '#56b947' };
   const KEY = { sp: 'species', hs: 'hairStyle', out: 'outfit', acc: 'accent', hg: 'headgear', h: 'height', vs: 'visorShape' };
   const SPECIES = { h: 'human', c: 'creature', r: 'robot' };
-  const COLOUR = new Set(['skin', 'hair', 'outfit', 'accent', 'helm', 'visor', 'cape', 'saber', 'sleeves', 'legs', 'belt', 'gloves', 'boots', 'mask', 'patch', 'eyes', 'chest', 'stripe', 'earTip', 'belly', 'nose', 'crest', 'collar', 'propCol', 'shellCol', 'trim', 'hornCol', 'robe', 'drape', 'shoulders', 'lapels', 'fur', 'dorsal', 'crackCol', 'mane', 'orb', 'tuft', 'whisk', 'brow', 'tailFire', 'wing', 'ruff', 'moon', 'hatCol']);
+  const COLOUR = new Set(['skin', 'hair', 'outfit', 'accent', 'helm', 'visor', 'cape', 'saber', 'sleeves', 'legs', 'belt', 'gloves', 'boots', 'mask', 'patch', 'eyes', 'chest', 'stripe', 'earTip', 'belly', 'nose', 'crest', 'collar', 'propCol', 'shellCol', 'trim', 'hornCol', 'robe', 'drape', 'shoulders', 'lapels', 'fur', 'dorsal', 'crackCol', 'mane', 'orb', 'tuft', 'whisk', 'brow', 'tailFire', 'wing', 'ruff', 'moon', 'hatCol', 'rod']);
   function parse(line) {
     const o = {};
     for (const tok of line.trim().split(/\s+/)) {
@@ -182,6 +182,8 @@
       'cull-obsidian': 'skin=#7a7670 bald out=dark chest=dark legs=dark face=angry bulk=1.7 h=1.3 prop=club',
       'dweller-in-darkness': 'sp=c ears=none face=dragon back=wings wing=#3c3440 horns=prow skin=#565362 belly=#8a5560 hornCol=#1c1a22 dorsal=#2a2732 tentacles=9 arms4 claws crackCol=#ff8a3c cracks bulk=1.5 h=1.45',
       'great-protector': 'sp=c ears=none face=dragon serpent horns=antlers skin=#f1ece4 belly=#f7c9b8 mane=#c8323a hornCol=#d9b27a whisk=#f4a9a0 eyes=#5fc4e8 claws h=1.45 bulk=1.3',
+      'dormammu': 'hs=none face=flame skin=#ff7a24 hair=#ffc23c eyes=#fff3b0 out=#4a1c3e sleeves=#4a1c3e legs=#2c1430 chest=#8a2436 shoulders=#8a2436 belt=#c0392b gloves=#ff7a24 boots=#8a2436 cracks crackCol=#ff9a3c bulk=1.4 h=1.45 aura=fire',
+      'annihilus': 'face=mandibles skin=#7fb24a ears=antenna hg=cowl helm=#6b3fa0 eyes=#ffe14a out=#6b3fa0 chest=#8e5bd0 shoulders=#6b3fa0 sleeves=#7fb24a legs=#55307f gloves=#8e5bd0 boots=#55307f belt=#3a2358 back=batwings wing=#4f8a3a claws rod=#ffd86a bulk=1.2 h=1.01',
       'venom': 'skin=#1c1c24 out=black emblem=spider acc=white face=tusks bulk=1.45 h=1.15',
       'carnage': 'skin=#c9282d out=red sleeves=red legs=red gloves=red boots=red acc=black face=tusks claws bulk=1.1',
       'red-hulk': 'skin=#c9282d bald bare out=dark legs=black face=angry bulk=1.6 h=1.25',

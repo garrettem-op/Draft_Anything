@@ -44649,6 +44649,52 @@ const notes={
    "America Chavez is a super-strong hero from another dimension, with teleport, flight powers beyond an ordinary human, so No Powers does not apply."
   ]
  },
+ "mcu:Annihilus": {
+  "magic": [
+   "no",
+   "The Cosmic Control Rod is a device built on Tyannan science, and he is a conqueror and technologist who casts no spells."
+  ],
+  "aquatic": [
+   "no",
+   "His wars are fought in space, in the air and on planets; he lives on volcanic Arthros, far from any sea."
+  ],
+  "fire": [
+   "no",
+   "The Rod throws cosmic energy that breaks matter apart; flame is only something his shell withstands."
+  ],
+  "ice": [
+   "no",
+   "Cold is a thing his armored shell survives in open space, never a weapon that he turns on others."
+  ],
+  "electric": [
+   "no",
+   "His beams are cosmic energy from the Control Rod, described as concussive or disintegrating and never as lightning."
+  ],
+  "stealth": [
+   "no",
+   "He arrives at the head of a fleet that blots out the stars and boasts of what he will do next."
+  ],
+  "giants": [
+   "no",
+   "Stands 5 ft 11 in by the published figures; the gigantic body of Infinity Relativity was a brief mutation."
+  ],
+  "women": [
+   "no",
+   "Annihilus is referred to as he throughout his comics history and in every animated series."
+  ],
+  "red": [
+   "no",
+   "Green skin and wings under purple armor are his colors, and red appears at most in his eyes."
+  ],
+  "kids": [
+   "no",
+   "An old tyrant who has prolonged his life with the Rod; his rebirth as an infant was short and his mind stayed old."
+  ],
+  "mortal": [
+   "no",
+   "An alien insect with a 50-ton lift and a cosmic weapon at his throat is far from an ordinary person."
+  ]
+ },
  "mcu:Ant-Man": {
   "magic": [
    "no",
@@ -47253,6 +47299,40 @@ const notes={
   "mortal": [
    "no",
    "Strange Supreme has absorbed countless demons and creatures and is barely human any more."
+  ]
+ },
+ "mcu:Dormammu": {
+  "aquatic": [
+   "no",
+   "His realm is a void of energy and his attacks are flame and magic; he neither lives in water nor commands it."
+  ],
+  "ice": [
+   "no",
+   "He burns: his body and weapons are mystic flame, and cold plays no part in the magic he throws."
+  ],
+  "electric": [
+   "no",
+   "The energy he projects is mystic flame and dark magic, not lightning or electric current."
+  ],
+  "tech": [
+   "no",
+   "An ancient mystic being who predates machines and rules by magic; even his worst schemes run on spells and pacts."
+  ],
+  "stealth": [
+   "no",
+   "He announces himself with a burning head and a booming threat; servants do the quiet work while he waits."
+  ],
+  "women": [
+   "no",
+   "Dormammu is called he in the film and comics; his sister Umar is the woman of the family."
+  ],
+  "kids": [
+   "no",
+   "He is older than recorded time and was ruling the Dark Dimension long before humans existed."
+  ],
+  "mortal": [
+   "no",
+   "An immortal being of pure mystic energy who rules a dimension is nobody's idea of an ordinary person."
   ]
  },
  "mcu:Drax": {

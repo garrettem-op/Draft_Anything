@@ -18742,9 +18742,171 @@ const CHARACTER_ABILITY_RECORDS_SHANGCHI = {
     }
   ]
 };
+const CHARACTER_ABILITY_RECORDS_DORMAMMU = {
+  "mcu:Dormammu": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies under his own power at supersonic speed in the comics, and hangs in the open void of the Dark Dimension in the film.",
+      "source": "https://marvel.fandom.com/wiki/Dormammu_(Earth-616)",
+      "continuity": "Doctor Strange (2016)",
+      "verification": "credible",
+      "audit": "2027-01-dormammu-annihilus",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    },
+    {
+      "tag": "magic",
+      "tags": [
+        "innate-magic"
+      ],
+      "kind": "innate-magic",
+      "feat": "Commands all the magic of the Dark Dimension and lends it to followers such as Kaecilius and Baron Mordo.",
+      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Dormammu",
+      "continuity": "Doctor Strange (2016)",
+      "verification": "credible",
+      "audit": "2027-01-dormammu-annihilus",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "Has telepathic and telekinetic powers, takes over the bodies of others (Strange, the Hood, Ego) and hurls a moon-like ball at Strange by thought.",
+      "source": "https://marvel.fandom.com/wiki/Dormammu_(Earth-616)",
+      "continuity": "Doctor Strange (2016)",
+      "verification": "credible",
+      "audit": "2027-01-dormammu-annihilus",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    },
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "A Faltine whose head and hands burn with mystic flame; he merged with the Flames of Regency, and losing his flame weakens him.",
+      "source": "https://en.wikipedia.org/wiki/Dormammu",
+      "continuity": "Doctor Strange (2016)",
+      "verification": "credible",
+      "audit": "2027-01-dormammu-annihilus",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "Teleports himself and others between dimensions whenever no barrier holds him out.",
+      "source": "https://marvel.fandom.com/wiki/Dormammu_(Earth-616)",
+      "continuity": "Doctor Strange (2016)",
+      "verification": "credible",
+      "audit": "2027-01-dormammu-annihilus",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Immortal: when his body is destroyed, as it was by Eternity, he re-forms and returns.",
+      "source": "https://www.marvel.com/articles/comics/last-annihilation-history-dormammu-guardians-of-the-galaxy-16",
+      "continuity": "Doctor Strange (2016)",
+      "verification": "credible",
+      "audit": "2027-01-dormammu-annihilus",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    },
+    {
+      "tag": "giants",
+      "tags": [
+        "giant-sized"
+      ],
+      "kind": "giant-sized",
+      "feat": "A colossal face that fills the sky over Doctor Strange in the film, and able to grow to enormous size in the comics.",
+      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Dormammu",
+      "continuity": "Doctor Strange (2016)",
+      "verification": "credible",
+      "audit": "2027-01-dormammu-annihilus",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    }
+  ],
+  "mcu:Annihilus": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies under his own power on insect wings, at about 150 mph in air and also through space.",
+      "source": "https://en.wikipedia.org/wiki/Annihilus",
+      "continuity": "Marvel Comics Earth-616: Fantastic Four Annual #6 (1968) on, and Annihilation (2006)",
+      "verification": "credible",
+      "audit": "2027-01-dormammu-annihilus",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    },
+    {
+      "tag": "psychic",
+      "tags": [
+        "telepathy"
+      ],
+      "kind": "telepathy",
+      "feat": "Struck at Thanos with a mental attack before they came to blows, and commands his soldiers through a hive mind.",
+      "source": "https://www.cbr.com/thanos-vs-annihilus-who-wins/",
+      "continuity": "Marvel Comics Earth-616: Fantastic Four Annual #6 (1968) on, and Annihilation (2006)",
+      "verification": "credible",
+      "audit": "2027-01-dormammu-annihilus",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "Masters Tyannan technology, fights with the Cosmic Control Rod and armor, and builds warships and doomsday weapons.",
+      "source": "https://www.writeups.org/annihilus-marvel-comics-fantastic-four/",
+      "continuity": "Marvel Comics Earth-616: Fantastic Four Annual #6 (1968) on, and Annihilation (2006)",
+      "verification": "credible",
+      "audit": "2027-01-dormammu-annihilus",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "Has used the Cosmic Control Rod to teleport himself, and opened wormholes while he held the Quantum Bands.",
+      "source": "https://comicvine.gamespot.com/annihilus/29-10964/",
+      "continuity": "Marvel Comics Earth-616: Fantastic Four Annual #6 (1968) on, and Annihilation (2006)",
+      "verification": "credible",
+      "audit": "2027-01-dormammu-annihilus",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Reborn whenever he is killed: his body releases a new self that keeps all his memories.",
+      "source": "https://en.wikipedia.org/wiki/Annihilus",
+      "continuity": "Marvel Comics Earth-616: Fantastic Four Annual #6 (1968) on, and Annihilation (2006)",
+      "verification": "credible",
+      "audit": "2027-01-dormammu-annihilus",
+      "limitation": "Reviewed when the character was added; see the research record for limits."
+    }
+  ]
+};
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS, CHARACTER_ABILITY_RECORDS_EDITING_HUB, CHARACTER_ABILITY_RECORDS_VERIFY_DC_1, CHARACTER_ABILITY_RECORDS_VERIFY_DC_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_1, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_4, CHARACTER_ABILITY_RECORDS_VERIFY_FLASH_THOR, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_1, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_2, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_1, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_2, CHARACTER_ABILITY_RECORDS_VERIFY_HARRYPOTTER_1, CHARACTER_ABILITY_RECORDS_VERIFY_LOTR_1, CHARACTER_ABILITY_RECORDS_VERIFY_POKEMON_1, CHARACTER_ABILITY_RECORDS_VERIFY_MUPPETS_1, CHARACTER_ABILITY_RECORDS_VERIFY_OPEN_1, CHARACTER_ABILITY_RECORDS_BEASTS, CHARACTER_ABILITY_RECORDS_ROHIRRIM, CHARACTER_ABILITY_RECORDS_THEBOYS, CHARACTER_ABILITY_RECORDS_SHANGCHI]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS, CHARACTER_ABILITY_RECORDS_EDITING_HUB, CHARACTER_ABILITY_RECORDS_VERIFY_DC_1, CHARACTER_ABILITY_RECORDS_VERIFY_DC_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_1, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_4, CHARACTER_ABILITY_RECORDS_VERIFY_FLASH_THOR, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_1, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_2, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_1, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_2, CHARACTER_ABILITY_RECORDS_VERIFY_HARRYPOTTER_1, CHARACTER_ABILITY_RECORDS_VERIFY_LOTR_1, CHARACTER_ABILITY_RECORDS_VERIFY_POKEMON_1, CHARACTER_ABILITY_RECORDS_VERIFY_MUPPETS_1, CHARACTER_ABILITY_RECORDS_VERIFY_OPEN_1, CHARACTER_ABILITY_RECORDS_BEASTS, CHARACTER_ABILITY_RECORDS_ROHIRRIM, CHARACTER_ABILITY_RECORDS_THEBOYS, CHARACTER_ABILITY_RECORDS_SHANGCHI, CHARACTER_ABILITY_RECORDS_DORMAMMU]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -19192,6 +19354,8 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Cull Obsidian": [],
     "Dweller-in-Darkness": ["flight", "natural-flight", "psychic", "telepathy", "healing", "self-regeneration", "giants", "giant-sized"],
     "Great Protector": ["flight", "natural-flight", "magic", "innate-magic", "aquatic", "water-control", "healing", "self-regeneration", "giants", "giant-sized"],
+    "Dormammu": ["flight", "natural-flight", "magic", "innate-magic", "psychic", "telepathy", "fire", "fire-control", "teleport", "self-teleport", "healing", "self-regeneration", "giants", "giant-sized"],
+    "Annihilus": ["flight", "natural-flight", "psychic", "telepathy", "tech", "gadgets", "teleport", "self-teleport", "healing", "self-regeneration"],
   }),
   toons: Object.freeze({
     "Bugs Bunny": ["stealth", "infiltration", "teleport", "self-teleport", "portals", "teleports-others"],
@@ -20448,6 +20612,7 @@ const CHARACTER_ABILITY_SOURCE_TIERS = Object.freeze({
   'starwars.archivum.wiki':'community', 'thewitcher3.wiki.fextralife.com':'community', 'masseffect2.wiki.fextralife.com':'community', 'masseffect3.wiki.fextralife.com':'community', 'zeldadungeon.net':'community', 'assassinscreedwiki.accesstheanimus.com':'community', 'giantbomb.com':'editorial', 'game8.co':'community',
   'journeytothewestresearch.com':'community', 'wikizilla.org':'community', 'maxroll.gg':'community', 'litcharts.com':'editorial', 'pcgamer.com':'editorial', 'tvline.com':'editorial', 'slashfilm.com':'editorial', 'fandomwire.com':'editorial',
   'cgw.com':'editorial', 'beforesandafters.com':'editorial',
+  'writeups.org':'community', 'marveldirectory.com':'community',
   'gamerguides.com':'community', 'comicbasics.com':'community', 'fortressofsolitude.co.za':'community',
   'ranker.com':'community', 'autoassembly.org.uk':'community', 'dcuguide.com':'community', 'minecraft.wiki':'community',
   'mightyavengers.net':'community', 'marvelcodex.com':'community', 'uncannyxmen.net':'community', 'comicbookrealm.com':'community',

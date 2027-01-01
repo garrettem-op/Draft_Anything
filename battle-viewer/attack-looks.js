@@ -310,6 +310,8 @@ mcu:Corvus Glaive | blade | Vibranium-piercing glaive = blade #ffcf4a | Ambush f
 mcu:Cull Obsidian | brute | Chain-hammer smash = whip #c9a36a | Hammer snare = grip #c9a36a
 mcu:Dweller-in-Darkness | beast | Soul consumption = drain #ff9a3c pose:roar | Tentacle grab = whip #565362
 mcu:Great Protector | water #6fd8f4 pose:roar | Water constructs = water #6fd8f4 rain sky | Coil and crush = whip #f1ece4
+mcu:Dormammu | fire #ff7a24 | Dark Dimension magic = beam #c03cff pose:roar | Flames of the Faltine = fire #ff7a24
+mcu:Annihilus | cosmic #ffd86a | Cosmic Control Rod = beam #ffd86a | Annihilation Wave = swarm #8e5bd0 sky
 // Cartoons (every identity, 2026-12-27)
 toons:Bugs Bunny | fists | Cartoon physics manipulation => Duck Season! Fire! = backfire @ https://en.wikipedia.org/wiki/Rabbit_Fire
 toons:Bugs Bunny|Big Chungus (Bugs Bunny) | brute | Body-slam crushing = smash fin:slam

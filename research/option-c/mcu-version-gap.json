@@ -1820,6 +1820,26 @@
       "comics": "Guardian dragon of Ta Lo in service of the Jade Emperor, who judges Shang-Chi",
       "suggestedPrimary": "film",
       "primary": null
+    },
+    {
+      "id": "mcu:dormammu",
+      "name": "Dormammu",
+      "gap": 1,
+      "direction": "up",
+      "film": "Giant face that rules the Dark Dimension, beaten by a time loop (2016)",
+      "comics": "Flame-headed Faltine who has overthrown Eternity and possessed Ego and the Hood",
+      "suggestedPrimary": "film",
+      "primary": null
+    },
+    {
+      "id": "mcu:annihilus",
+      "name": "Annihilus",
+      "gap": 0,
+      "direction": "side",
+      "film": "No film version yet",
+      "comics": "Insect warlord of the Negative Zone who led the Annihilation Wave and captured Galactus",
+      "suggestedPrimary": "film",
+      "primary": null
     }
   ],
   "ownerDecision": {

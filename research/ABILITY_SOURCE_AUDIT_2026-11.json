@@ -1,19 +1,19 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "d0bd8002b0c4bf79680fc565a285aae31c1ed47ac25340de4877323488b54de3",
- "grants": 2592,
+ "indexDigest": "c5f9ec9d48b52a8483f383b3850d5d3f559f6f1af8b26252af6a6b7425d7acb7",
+ "grants": 2604,
  "totals": {
   "owner-ruling": 38,
   "corroborated": 11,
-  "credible": 1533,
+  "credible": 1545,
   "needs-review": 755,
   "investigate": 0,
   "unsourced": 255
  },
  "checkedBy": {
   "owner": 38,
-  "review": 506,
+  "review": 518,
   "automated": 1793,
   "none": 255
  },
@@ -29,7 +29,7 @@
   "mcu": {
    "owner-ruling": 4,
    "corroborated": 0,
-   "credible": 228,
+   "credible": 240,
    "needs-review": 284,
    "investigate": 0,
    "unsourced": 91
@@ -135,7 +135,7 @@
   "flight": {
    "owner-ruling": 6,
    "corroborated": 0,
-   "credible": 248,
+   "credible": 250,
    "needs-review": 125,
    "investigate": 0,
    "unsourced": 73
@@ -143,7 +143,7 @@
   "magic": {
    "owner-ruling": 5,
    "corroborated": 2,
-   "credible": 182,
+   "credible": 183,
    "needs-review": 50,
    "investigate": 0,
    "unsourced": 14
@@ -151,7 +151,7 @@
   "psychic": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 138,
+   "credible": 140,
    "needs-review": 68,
    "investigate": 0,
    "unsourced": 21
@@ -167,7 +167,7 @@
   "fire": {
    "owner-ruling": 1,
    "corroborated": 3,
-   "credible": 119,
+   "credible": 120,
    "needs-review": 30,
    "investigate": 0,
    "unsourced": 15
@@ -191,7 +191,7 @@
   "tech": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 127,
+   "credible": 128,
    "needs-review": 92,
    "investigate": 0,
    "unsourced": 32
@@ -207,7 +207,7 @@
   "teleport": {
    "owner-ruling": 7,
    "corroborated": 0,
-   "credible": 146,
+   "credible": 148,
    "needs-review": 49,
    "investigate": 0,
    "unsourced": 13
@@ -215,7 +215,7 @@
   "healing": {
    "owner-ruling": 1,
    "corroborated": 0,
-   "credible": 117,
+   "credible": 119,
    "needs-review": 122,
    "investigate": 0,
    "unsourced": 12
@@ -223,7 +223,7 @@
   "giants": {
    "owner-ruling": 6,
    "corroborated": 2,
-   "credible": 75,
+   "credible": 76,
    "needs-review": 28,
    "investigate": 0,
    "unsourced": 7
@@ -232,18 +232,18 @@
  "communityOnly": {
   "owner-ruling": 31,
   "corroborated": 1,
-  "credible": 1225,
+  "credible": 1235,
   "needs-review": 693,
   "investigate": 0,
   "unsourced": 0
  },
  "hosts": {
   "community\tminecraft.wiki": 7,
-  "community\ten.wikipedia.org": 685,
+  "community\ten.wikipedia.org": 688,
   "official\ttombraider.com": 1,
-  "community\t*.fandom.com": 1030,
+  "community\t*.fandom.com": 1035,
   "official\tstarwars.com": 33,
-  "official\tmarvel.com": 13,
+  "official\tmarvel.com": 14,
   "community\tvimeo.com": 1,
   "community\tsilmarillionwritersguild.org": 2,
   "official\tin.portal-pokemon.com": 3,
@@ -263,7 +263,7 @@
   "editorial\tthewrap.com": 1,
   "community\tcomicbasics.com": 1,
   "community\tfortressofsolitude.co.za": 1,
-  "community\tcomicvine.gamespot.com": 25,
+  "community\tcomicvine.gamespot.com": 26,
   "community\tmarvelcodex.com": 1,
   "community\tautoassembly.org.uk": 1,
   "community\tseibertron.com": 1,
@@ -321,7 +321,7 @@
   "editorial\tcatalog.afi.com": 1,
   "editorial\tgamesradar.com": 3,
   "community\tcomicbookrealm.com": 1,
-  "editorial\tcbr.com": 5,
+  "editorial\tcbr.com": 6,
   "community\tmasseffect2.wiki.fextralife.com": 1,
   "editorial\tfilmsite.org": 6,
   "dialogue\tthinkmovies.it": 1,
@@ -332,7 +332,8 @@
   "editorial\ttvline.com": 1,
   "editorial\tlooper.com": 3,
   "editorial\tnerdist.com": 1,
-  "editorial\tcgw.com": 2
+  "editorial\tcgw.com": 2,
+  "community\twriteups.org": 1
  },
  "conditions": [
   {
@@ -10173,6 +10174,162 @@
     "editorial"
    ],
    "source": "https://www.cgw.com/Press-Center/In-Focus/2021/Shang-Chi-Dragon-Beast-and-Demons.aspx"
+  },
+  {
+   "id": "mcu:Dormammu",
+   "pool": "mcu",
+   "character": "Dormammu",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Dormammu_(Earth-616)"
+  },
+  {
+   "id": "mcu:Dormammu",
+   "pool": "mcu",
+   "character": "Dormammu",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/Dormammu"
+  },
+  {
+   "id": "mcu:Dormammu",
+   "pool": "mcu",
+   "character": "Dormammu",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Dormammu_(Earth-616)"
+  },
+  {
+   "id": "mcu:Dormammu",
+   "pool": "mcu",
+   "character": "Dormammu",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Dormammu"
+  },
+  {
+   "id": "mcu:Dormammu",
+   "pool": "mcu",
+   "character": "Dormammu",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Dormammu_(Earth-616)"
+  },
+  {
+   "id": "mcu:Dormammu",
+   "pool": "mcu",
+   "character": "Dormammu",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "official"
+   ],
+   "source": "https://www.marvel.com/articles/comics/last-annihilation-history-dormammu-guardians-of-the-galaxy-16"
+  },
+  {
+   "id": "mcu:Dormammu",
+   "pool": "mcu",
+   "character": "Dormammu",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/Dormammu"
+  },
+  {
+   "id": "mcu:Annihilus",
+   "pool": "mcu",
+   "character": "Annihilus",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Annihilus"
+  },
+  {
+   "id": "mcu:Annihilus",
+   "pool": "mcu",
+   "character": "Annihilus",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://www.cbr.com/thanos-vs-annihilus-who-wins/"
+  },
+  {
+   "id": "mcu:Annihilus",
+   "pool": "mcu",
+   "character": "Annihilus",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.writeups.org/annihilus-marvel-comics-fantastic-four/"
+  },
+  {
+   "id": "mcu:Annihilus",
+   "pool": "mcu",
+   "character": "Annihilus",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://comicvine.gamespot.com/annihilus/29-10964/"
+  },
+  {
+   "id": "mcu:Annihilus",
+   "pool": "mcu",
+   "character": "Annihilus",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Annihilus"
   },
   {
    "id": "toons:Bugs Bunny",

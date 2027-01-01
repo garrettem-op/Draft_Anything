@@ -10,7 +10,7 @@
  */
 (function (root) {
   'use strict';
-  const VERSION = '20270101-dweller2';
+  const VERSION = '20270101-dormammu1';
 
   // How an attack looks: only the drawing style and colour (attack-looks.js).
   function lookOf(LOOKS, who, move) {

@@ -1866,6 +1866,8 @@
  "theboys:Stan Edgar": ["no", "Stan Edgar does not command earth, stone or sand; his power is power, secrets and perfect calm."],
  "theboys:Grace Mallory": ["no", "Grace Mallory does not command earth, stone or sand; her power is field command and a steady pistol."],
  "mcu:Dweller-in-Darkness": ["no", "He was locked inside a mountain and broke out of it with brute strength, without commanding stone, soil or sand."],
- "mcu:Great Protector": ["no", "Her element is water; the mountain that holds the Dweller was closed with a gate and not by any power over stone."]
+ "mcu:Great Protector": ["no", "Her element is water; the mountain that holds the Dweller was closed with a gate and not by any power over stone."],
+ "mcu:Dormammu": ["no", "Throwing a planetoid is telekinesis; stone and soil are not his element, mystic flame is."],
+ "mcu:Annihilus": ["no", "The Rod bends energy and matter in general, and rock or sand is not something he is known for."]
 };
 })(typeof window!=='undefined'?window:globalThis);

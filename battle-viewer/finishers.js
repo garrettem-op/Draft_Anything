@@ -320,6 +320,9 @@ mcu:Ebony Maw | Rejoice | choke color=#c9d2dc say="Rejoice!" | @ Avengers: Infin
 mcu:Cull Obsidian | Hammer Time | plant color=#6a6a74 say="Rrrgh. Sorry, lunch first." | @ Avengers: Infinity War (2018)
 mcu:Dweller-in-Darkness | Come Closer | darkgate say="One more voice for the dark." | @ Shang-Chi and the Legend of the Ten Rings (2021)
 mcu:Great Protector | Heart of the Lake | guardian say="Ta Lo is under my watch." | @ Shang-Chi and the Legend of the Ten Rings (2021)
+mcu:Dormammu | The Dark Dimension | darkdimension say="Your world is now my world." | @ Doctor Strange (2016)
+mcu:Dormammu > Doctor Strange | No Bargain | darkdimension bargain say="You've come to die." | @ Doctor Strange (2016)
+mcu:Annihilus | Annihilation Wave | annihilationwave say="I am Annihilus! The living death that walks!" | @ Annihilation (2006); his old title in the Fantastic Four
 
 // DC
 dc:Batman|The Batman Who Laughs | Ha Ha Ha | bangflag say="Ha ha ha!" | @ Dark Nights: Metal

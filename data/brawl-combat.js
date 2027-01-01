@@ -166,6 +166,8 @@
     "mcu:Nezarr the Calculator": [1,570,2.3],
     "mcu:Ziran the Tester": [1,570,2.3],
     'mcu:Odin': [1,570,2.3],
+    // Dormammu: rules a whole dimension and has overthrown Eternity, but played Odin to a draw and lost to Strange away from home.
+    'mcu:Dormammu': [1,570,2.3],
     // Maturin: brought the universe into being and beat It before the Earth existed (It; It: Welcome to Derry).
     'actionmovies:Maturin': [1,570,2.3],
     'mcu:The Watcher': [1,570,2.3],
@@ -881,6 +883,8 @@
     ["mcu:Cull Obsidian|Chain-hammer smash", "impact"],
     ["mcu:Dweller-in-Darkness|Soul consumption", "focused"],
     ["mcu:Great Protector|Water constructs", "area"],
+    ["mcu:Dormammu|Dark Dimension magic", "area"],
+    ["mcu:Annihilus|Cosmic Control Rod", "piercing"],
     ["toons:Twilight Sparkle|Magic beam and teleport", "disrupt"],
     ["toons:Rainbow Dash|Sonic Rainboom dive", "impact"],
     ["toons:Pinkie Pie|Party cannon blast", "disrupt"],
@@ -1604,6 +1608,8 @@
     ["mcu:Cull Obsidian|Chain-hammer smash", {"name": "Hammer snare", "effect": "disrupt"}],
     ["mcu:Dweller-in-Darkness|Soul consumption", {"name": "Tentacle grab", "effect": "disrupt"}],
     ["mcu:Great Protector|Water constructs", {"name": "Coil and crush", "effect": "disrupt"}],
+    ["mcu:Dormammu|Dark Dimension magic", {"name": "Flames of the Faltine", "effect": "channelled"}],
+    ["mcu:Annihilus|Cosmic Control Rod", {"name": "Annihilation Wave", "effect": "area"}],
     ["toons:Twilight Sparkle|Magic beam and teleport", {"name": "Shield bubble", "effect": "barrier"}],
     ["toons:Rainbow Dash|Sonic Rainboom dive", {"name": "Cloud buck", "effect": "disrupt"}],
     ["toons:Pinkie Pie|Party cannon blast", {"name": "Surprise pop-up", "effect": "disrupt"}],

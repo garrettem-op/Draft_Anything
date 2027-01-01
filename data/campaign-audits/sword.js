@@ -1866,6 +1866,8 @@
  "theboys:Stan Edgar": ["no", "Stan Edgar fights with power, secrets and perfect calm and never swings a sword in a cited fight."],
  "theboys:Grace Mallory": ["no", "Grace Mallory fights with field command and a steady pistol and never swings a sword in a cited fight."],
  "mcu:Dweller-in-Darkness": ["no", "He has claws, teeth and nine tentacles, and in the film and comics he never wields a blade of any kind."],
- "mcu:Great Protector": ["no", "She fights with coils, jaws and water; the blades of Ta Lo are in the hands of its villagers."]
+ "mcu:Great Protector": ["no", "She fights with coils, jaws and water; the blades of Ta Lo are in the hands of its villagers."],
+ "mcu:Dormammu": ["no", "He destroys people with flame, blasts and the shape of his own realm, and has no use for a blade."],
+ "mcu:Annihilus": ["no", "The Cosmic Control Rod and his claws do his killing, and blades are left to the soldiers of the Wave."]
 };
 })(typeof window!=='undefined'?window:globalThis);

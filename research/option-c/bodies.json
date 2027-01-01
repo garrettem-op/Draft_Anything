@@ -889,6 +889,14 @@
   "mcu:Great Protector": {
    "grade": "superhuman",
    "mechanism": "Scales that armor the warriors of Ta Lo"
+  },
+  "mcu:Dormammu": {
+   "grade": "extreme",
+   "mechanism": "Immortal and nearly invulnerable body of mystic energy"
+  },
+  "mcu:Annihilus": {
+   "grade": "extreme",
+   "mechanism": "Armored insect exoskeleton that resists heavy blows, heat and vacuum"
   }
  },
  "noDurability": {

@@ -70,6 +70,9 @@ const EXPECTED_BASE=[
   // Spawn (2026-12-17)
   ['games:Spawn','flight',true],['games:Spawn','teleport',true],['games:Spawn','healing',true],['games:Spawn','red',true],['games:Spawn','mortal',false],['games:Spawn','ice',false],['games:Spawn','giants',false],
   // Thanos's Black Order (2026-12-16)
+  // Dormammu and Annihilus (2027-01-01).
+  ["mcu:Dormammu","magic",true],["mcu:Dormammu","red",true],["mcu:Dormammu","giants",true],["mcu:Dormammu","healing",true],["mcu:Dormammu","stealth",false],
+  ["mcu:Annihilus","tech",true],["mcu:Annihilus","healing",true],["mcu:Annihilus","psychic",true],["mcu:Annihilus","magic",false],["mcu:Annihilus","giants",false],
   // The Dweller-in-Darkness and the Great Protector (2027-01-01).
   ["mcu:Dweller-in-Darkness","psychic",true],["mcu:Dweller-in-Darkness","magic",false],["mcu:Dweller-in-Darkness","healing",true],["mcu:Dweller-in-Darkness","giants",true],
   ["mcu:Great Protector","aquatic",true],["mcu:Great Protector","women",true],["mcu:Great Protector","fire",false],["mcu:Great Protector","red",false],
@@ -160,7 +163,7 @@ test('sweep: every ledger decision (196 bases x 16 tags, 47 forms x 16 tags, Inv
     }
   }
   assert.equal([...grounded].filter(k=>!k.includes('|')).length,99);assert.equal([...grounded].filter(k=>k.includes('|')).length,31);
-  assert.equal(bases,1508);assert.equal(forms,334);assert.equal(cells,1842*16);
+  assert.equal(bases,1510);assert.equal(forms,334);assert.equal(cells,1844*16);
 });
 
 test('Ghost Protocol: Black Panther and all three of his forms qualify for stealth (Sambisa ambush, Civil War)',()=>{

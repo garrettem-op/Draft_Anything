@@ -1866,6 +1866,8 @@
  "toons:Zuko": ["yes","Avatar: The Last Airbender (2005): Zuko is charted at 5'3\" (160 cm).","https://www.deviantart.com/stopstealingmy7up/art/Avatar-The-Last-Airbender-Official-Height-Chart-458851750"],
  "toons:Zuko|Blue Spirit Zuko": ["yes","Avatar: The Last Airbender (2005): the mask does not change his charted 5'3\" (160 cm).","https://www.deviantart.com/stopstealingmy7up/art/Avatar-The-Last-Airbender-Official-Height-Chart-458851750"],
  "mcu:Dweller-in-Darkness": ["no", "At about 250 metres from head to tentacle tip he is one of the largest beings in the Marvel films."],
- "mcu:Great Protector": ["no", "Around 130 metres from nose to tail, she is far too large for a challenge about short characters."]
+ "mcu:Great Protector": ["no", "Around 130 metres from nose to tail, she is far too large for a challenge about short characters."],
+ "mcu:Dormammu": ["no", "He towers over whole worlds in the film and stands over six feet in his ordinary comics body."],
+ "mcu:Annihilus": ["no", "The published figure is 5 ft 11 in, well over the limit for this challenge."]
 };
 })(typeof window!=='undefined'?window:globalThis);
