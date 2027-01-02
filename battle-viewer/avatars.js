@@ -196,7 +196,7 @@
       const kind = look.species || 'human';
       Object.assign(s, { species: kind, skin: TOY, ears: kind === 'human' ? 'human' : 'none', face: 'plain', back: null, aura: null, prop: null, headgear: null, helm: null, bare: kind === 'human' ? 0 : 1,
         tail: 0, scarf: null, emblem: null, ghostly: 0, claws: 0, number: '', sleeveless: 0, shell: 0, tentacles: 0, comb: 0, spikes: 0, horn: 0, crest: null, visor: null, stripe: null, cape: null,
-        eyes: null, cracks: 0, legs: null, belt: null, gloves: null, boots: null, mask: null, patch: null, chest: null, visorShape: null, arms4: 0, sleeves: null, collar: null, belly: null, earTip: null, lapels: null, top: null, trim: null, robe: null, drape: null, shoulders: null, tails: 0, dorsal: null, crackCol: null, fur: null, ruff: null, gown: 0, bell: 0, moon: null, hatCol: null, knife: 0, serpent: 0, soft: 0, mane: null, orb: null, tuft: null, whisk: null, horns: null, brow: null, noArms: 0, tailFire: null, wing: null, watch: null, badge: null, circuit: null, facets: null, seams: null, starry: null, lure: null, tailBands: null, stinger: null, placket: null, twin: null, hoodRim: null });
+        eyes: null, cracks: 0, legs: null, belt: null, gloves: null, boots: null, mask: null, patch: null, chest: null, visorShape: null, arms4: 0, sleeves: null, collar: null, belly: null, earTip: null, lapels: null, top: null, trim: null, robe: null, drape: null, shoulders: null, tails: 0, dorsal: null, crackCol: null, fur: null, ruff: null, gown: 0, bell: 0, moon: null, hatCol: null, knife: 0, serpent: 0, soft: 0, mane: null, orb: null, tuft: null, whisk: null, horns: null, brow: null, noArms: 0, tailFire: null, wing: null, watch: null, badge: null, circuit: null, facets: null, seams: null, starry: null, lure: null, tailBands: null, stinger: null, placket: null, twin: null, hoodRim: null, jaw: 0 });
       if (kind !== 'human') s.hairStyle = 'none';
       Object.assign(s, look);
       if (kind !== 'human') { if (look.outfit) s.bare = look.bare || 0; else s.outfit = s.skin; }
@@ -640,7 +640,7 @@
       if (s.flat) { rr(-27, HY - 25, 54, 49, 21); fs(skin); } else { lick(1, shade(skin, .78), 1); lick(.86, skin); }
       lick(.62, hair0());
     }
-    else { rr(-27, HY - 25, 54, 49, 21); fs(mask ? s.helm : s.face === 'skull' ? '#f2f2ee' : skin); }
+    else { if (s.jaw) { c.beginPath(); c.moveTo(-27, HY - 4); c.bezierCurveTo(-27, HY - 30, 27, HY - 30, 27, HY - 4); c.lineTo(28, HY + 12); c.quadraticCurveTo(27, HY + 19, 17, HY + 27); c.lineTo(-17, HY + 27); c.quadraticCurveTo(-27, HY + 19, -28, HY + 12); c.closePath(); fs(mask ? s.helm : s.face === 'skull' ? '#f2f2ee' : skin); } else { rr(-27, HY - 25, 54, 49, 21); fs(mask ? s.helm : s.face === 'skull' ? '#f2f2ee' : skin); } }
 
     // hair
     const hair = s.hair;

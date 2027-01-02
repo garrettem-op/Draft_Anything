@@ -70,6 +70,7 @@ export function figure(s,o={}){LO=!!o.lo;const P=Z(),H=(...a)=>add(P,'head',...a
  const Q=(geo,p,r,z,c,m=3)=>H(geo,p,r,z,c,m); // p from the head's own middle
  const cap=(c,g=1,y=.13,z=-.06)=>Q(BLOB(.74),[0,.476+y,z],null,[.672*g,.5*g,.565*g],c);
  Q(BLOB(.74),[0,.476,0],null,[.648,.588,.54],shut?helm:s.face==='skull'?'#f2f2ee':skin);
+ if(s.jaw)Q(BLOB(.5),[0,.13,.1],null,[.56,.27,.45],skin);
  for(const[dx,dy,r]of HEADS[s.heads]||[]){const R=r*U,X=dx*U,Y=.476-dy*U;Q(SPH(14,10),[X,Y,-.04],null,[R,R,R*.9],skin);for(const d of[-1,1])Q(SPH(6,5),[X+d*R*.36,Y,R*.8-.04],null,[R*.16,R*.16,R*.1],ink)}
  // A head of fire: tongues of flame all round and over the top.
  if(s.face==='flame')for(const[k,c,z]of[[0,dark(skin,.8),-.2],[1,skin,0],[2,hair,.16]])for(let j=0,n=9-k*2;j<n;j++){const a=(j/(n-1)-.5)*(k===2?1.9:3.1),L=(1.05-Math.abs(a)*.2+(j%2?.28:0))*(1-k*.14);Q(CONE(.24,L,6),[Math.sin(a)*.56,.52+Math.cos(a)*(.62+L*.12),z],[k?-.12:-.3,0,-a*.72],null,c,0)}

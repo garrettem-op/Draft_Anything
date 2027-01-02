@@ -769,7 +769,7 @@
     toons: {
       'barnacle-boy': 'skin=#d89a7a hair=grey hs=side face=moustache out=teal legs=navy boots=bone belt=bone gloves=bone cape=navy back=cape emblem=circle acc=bone h=0.94',
       'mermaid-man': 'skin=#d89a7a hair=white face=longbeard bald out=teal legs=navy boots=gold belt=gold gloves=gold cape=navy back=cape emblem=circle acc=gold h=0.98 bulk=1.25',
-      'the-crimson-chin': 'skin=#8a5a3c hair=black hs=side face=domino mask=crimson out=crimson legs=white gloves=white boots=white belt=white cape=navy back=cape emblem=diamond acc=white h=1.11 bulk=1.45',
+      'the-crimson-chin': 'jaw skin=#8a5a3c hair=black hs=side face=domino mask=crimson out=crimson legs=white gloves=white boots=white belt=white cape=navy back=cape emblem=diamond acc=white h=1.11 bulk=1.45',
       'wanda': 'skin=#c98a5e hair=auburn hs=ponytail face=smile out=indigo robe=indigo belt=amber boots=amber prop=wand propCol=amber back=insect wing=#d8ecff h=0.60 bulk=.95',
       'cosmo': 'skin=#e8b48a hair=sand hs=fuzzy face=smile out=indigo lapels=amber legs=indigo boots=amber belt=amber prop=wand propCol=amber back=insect wing=#d8ecff h=0.60 bulk=1.1',
       'timmy-turner': 'skin=#a8714a hair=dkbrown hs=curly face=smile out=navy lapels=yellow legs=grey boots=yellow belt=dark h=0.71',
