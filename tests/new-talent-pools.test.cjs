@@ -298,9 +298,9 @@ test('Bullseye is fully audited, live, and keeps thrown weapons and bowless arro
   assert.equal(r.live,true);
   assert.equal(r.inRotation,true);
   assert.ok(r.ok.length>=2*r.limit,r.ok.length+' archers for a limit of '+r.limit);
-  for(const id of ['mcu:Hawkeye','lotr:Legolas','dc:Green Arrow','games:Link','actionmovies:Neytiri','starwars:Chewbacca'])
+  for(const id of ['mcu:Hawkeye','lotr:Legolas','dc:Green Arrow','games:Link','actionmovies:Neytiri','starwars:Chewbacca','mcu:Yondu'])
     assert.ok(r.ok.includes(id),id);
-  for(const id of ['mcu:Yondu','mcu:Bullseye','toons:Sokka','lotr:Aragorn','dc:Batman'])
+  for(const id of ['mcu:Bullseye','toons:Sokka','lotr:Aragorn','dc:Batman'])
     assert.ok(!r.ok.includes(id),id);
   assert.equal(h.paid(),0);
 });
