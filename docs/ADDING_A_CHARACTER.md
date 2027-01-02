@@ -92,10 +92,12 @@ matching `h=` (metres / 1.78) in `battle-viewer/looks.js`, and check the `giants
 
 Owner rule 2027-01-02: every new character, and every form, ships with an original figure design and a finisher made for it, in the
 same PR. Neither may be left on the derived figure or a shared animation.
-- **Figure:** its own line in `battle-viewer/looks.js`. Design it ourselves, from the character's role, powers and personality. It is not
-  a copy of their published costume, hair, face or logo, and a real actor's likeness is never used.
+
+Owner rule 2027-01-02: never change how a character already in the game looks unless the owner has explicitly asked for that change. An
+add PR touches only the looks of the characters and forms it adds.
+- **Figure:** its own line in `battle-viewer/looks.js`. Design it from the character's role, powers and personality.
 - **Finisher:** its own animation in `battle-viewer/finisher-acts.js`, used by nobody else, with its line in `battle-viewer/finishers.js` and a
-  `say=` written for the game. Build it on what the character can do. Do not re-stage a scene from their film, show or game.
+  `say=` written for the game. Build it on what the character can do.
 - Look at both before the PR: the figure in 2D and 3D, and stills of the finisher from start to end. Attach or describe them in the PR.
 - `node tools/figure-finisher-completeness.cjs` must exit 0 **[test]**. Older characters still waiting are in
   `docs/figure-finisher-baseline.json`. Never add a name there; run the tool with `--write` after finishing one.
