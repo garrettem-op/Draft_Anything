@@ -1535,7 +1535,7 @@
  "starwars:Bail Organa": ["yes","Star Wars: Revenge of the Sith (2005): Bail Organa is prince consort of Alderaan by his marriage to Queen Breha.","https://starwars.fandom.com/wiki/Bail_Prestor_Organa"],
  "starwars:Battle Droid": ["no","Battle Droid holds no royal title by birth, marriage or reign."],
  "starwars:Baze Malbus": ["no","Baze Malbus holds no royal title by birth, marriage or reign."],
- "starwars:Bo-Katan Kryze": ["no","Bo-Katan Kryze holds no royal title by birth, marriage or reign."],
+ "starwars:Bo-Katan Kryze": ["yes","The Mandalorian, Chapter 18 (2023): she says she was part of Mandalore's royal family and took the Creed as its princess; in The Clone Wars season 7 she becomes Regent of Mandalore.","https://www.tvfanatic.com/quotes/this-area-looks-much-older/"],
  "starwars:Boba Fett": ["no","Boba Fett holds no royal title by birth, marriage or reign."],
  "starwars:Bossk": ["no","Bossk holds no royal title by birth, marriage or reign."],
  "starwars:C-3PO": ["no","C-3PO holds no royal title by birth, marriage or reign."],

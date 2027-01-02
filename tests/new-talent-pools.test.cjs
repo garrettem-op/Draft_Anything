@@ -374,7 +374,7 @@ test('Royal Court is fully audited, live, and keeps nicknames and nobility out',
   assert.equal(r.live,true);
   assert.equal(r.inRotation,true);
   assert.ok(r.ok.length>=2*r.limit,r.ok.length+' royals for a limit of '+r.limit);
-  for(const id of ['mcu:Black Panther','dc:Aquaman','lotr:Aragorn','toons:Simba','starwars:Leia Organa','games:Princess Peach'])
+  for(const id of ['mcu:Black Panther','dc:Aquaman','lotr:Aragorn','toons:Simba','starwars:Leia Organa','starwars:Bo-Katan Kryze','games:Princess Peach'])
     assert.ok(r.ok.includes(id),id);
   for(const id of ['mcu:Kingpin','mcu:Ghost Rider (Johnny Blaze)','pokemon:Nidoking','starwars:Count Dooku','lotr:Denethor II'])
     assert.ok(!r.ok.includes(id),id);
