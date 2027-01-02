@@ -1896,6 +1896,7 @@
  "starwars:Dash Rendar": ["no", "Lightsabers are for the people he is paid to protect; he carries a blaster."],
  "mcu:Aldrich Killian": ["no", "Lets soldiers and actors do the fighting and holds nothing sharper than a pen."],
  "mcu:Aldrich Killian|Extremis Killian": ["no", "Cuts armour open with the edge of his hand, and heat is his only blade."],
- "invincible:Space Racer": ["no", "He settles fights at range with the Infinity Ray or by ramming with his bike; no sword appears in any cited fight of his."]
+ "invincible:Space Racer": ["no", "He settles fights at range with the Infinity Ray or by ramming with his bike; no sword appears in any cited fight of his."],
+ "lotr:Lurtz": ["yes", "The Fellowship of the Ring (2001): Lurtz fights Aragorn sword to sword at Amon Hen until his sword arm is cut off.", "https://lotr.fandom.com/wiki/Lurtz"]
 };
 })(typeof window!=='undefined'?window:globalThis);

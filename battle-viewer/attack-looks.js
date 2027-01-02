@@ -1057,6 +1057,7 @@ lotr:Beorn|Beorn (Bear Form) | beast | Colossal paw swipes = claw | Trampling ch
 lotr:Azog | blade
 lotr:Bolg | blade
 lotr:Uglúk | blade
+lotr:Lurtz | arrow
 lotr:Shagrat | blade
 lotr:Gorbag | blade
 lotr:Troll Chieftain | brute

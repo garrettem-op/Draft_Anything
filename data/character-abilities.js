@@ -20574,6 +20574,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Azog": [],
     "Bolg": [],
     "Uglúk": [],
+    "Lurtz": [],
     "Shagrat": [],
     "Gorbag": [],
     "Troll Chieftain": ["giants", "giant-sized"],

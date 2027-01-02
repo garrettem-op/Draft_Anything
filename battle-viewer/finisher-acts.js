@@ -2252,6 +2252,36 @@
       if (S.s < 3.45) S.def({ pose: S.pose([[0, 'guard'], [.9, 'duck', 'snap'], [1.5, 'shrug'], [2, 'laugh'], [3, 'laugh'], [3.25, 'shrug']]) }); else S.fall(G - 26 * S.o(3.45, 4), S.o(3.75, 4.5), { tint: S.on(3.45, 3.7) ? 'glow' : 'burnt' });
       S.flash(3.45, .14, '#e8fffc'); S.burst(G, y, 90, S.q(3.45, 3.95), col); S.smoke(G, 0, 60, S.q(4.1, 4.8)); S.word(p.word || 'WELCOME BACK!', G + 6, -H - 34, 3.47, '#b8643a', 24); S.say('A', p.say, 1.65, 1.3);
     } },
+    /* Backed against a tree: two arrows pin the sleeves, the shield pins the neck, and the third arrow ends it. */
+    treepin: { dur: 5.2, ko: 3.5, hits: [[.5, 'cast', 'arrow'], [.72, 'block', 'rocks'], [1.25, 'cast', 'arrow'], [1.47, 'block', 'rocks'], [2, 'cast', 'throw'], [2.3, 'hit', 'smash'], [3.28, 'cast', 'arrow'], [3.5, 'hit', 'smash', 'star'], [4.75, 'fall']], draw(S, p) {
+      const H = S.HB, tx = G + 20, grow = S.o(0, .28), sway = S.on(.72, .95) || S.on(1.47, 1.7) || S.on(2.3, 2.6) || S.on(3.5, 3.9) ? 2.2 * Math.sin(S.s * 60) : 0, free = S.q(4.05, 4.2), slide = S.q(4.2, 4.75);
+      S.fill('#1a2414', .3 * S.e(0, .4) * (1 - S.e(4.6, 5.1)));
+      // the tree, and leaves that come down at every hit
+      S.shape([[-30, 4], [-19, -40], [-17, -250 * grow], [19, -250 * grow], [21, -40], [34, 4]].map(([x, y]) => [tx + x + sway * (-y / 250), y]), '#6a4a32', 1, '#0c0c12', 3);
+      for (const [x, y, l] of [[-8, -30, 46], [6, -70, 60], [-4, -140, 50], [9, -170, 40]]) S.line([[tx + x, y * grow], [tx + x + 2, (y - l) * grow]], 2, '#4a3222', .8);
+      for (const [x, y, r] of [[-52, -250, 46], [48, -256, 48], [0, -286, 56]]) S.oval(tx + x + sway * 1.6, y * grow, r * grow, r * .74 * grow, '#4f7a35', 1, '#0c0c12', 3);
+      for (const [t, n] of [[.72, 5], [1.47, 5], [2.3, 8], [3.5, 12]]) { const k = S.q(t, t + 1.5); if (k > 0 && k < 1) for (let j = 0; j < n; j++) S.oval(tx - 90 + 180 * S.hash(j + t * 40) + 14 * Math.sin(S.s * 5 + j), -240 + 236 * k * (.7 + .3 * S.hash(j + 9)), 6, 3, j % 2 ? '#7fa845' : '#c98a3a', 1 - k * k, null, 0, S.s * 4 + j); }
+      // the victim: each arm is caught in turn, then the neck, and nothing helps
+      const pinned = S.s >= 2.3, tug = S.on(2.55, 3.3) ? 2.4 * Math.sin(S.s * 34) : 0;
+      if (slide < 1) S.def({ x: G + 4 + tug - 4 * free, up: 9 * (1 - S.q(4.05, 4.2)) * S.o(2.3, 2.4), rot: slide * slide * -1.35, pose: S.s < 4.05 ? S.pose([[0, 'guard'], [.66, 'block'], [.74, 'reel', 'snap'], [1.1, 'dazed'], [1.47, 'star', 'snap'], [2.2, 'star'], [2.3, 'neck', 'snap'], [2.6, 'kick'], [2.85, 'neck'], [3.1, 'kick'], [3.3, 'neck'], [3.5, 'star', 'snap'], [3.9, 'limp']]) : 'limp', tint: S.on(3.5, 3.62) ? 'white' : null });
+      else S.def({ x: G - 2, up: 9, rot: -1.35, pose: 'limp' });
+      // three arrows: [loosed, lands, x, y]
+      const shots = [[.5, .72, G - 20, -H * .5], [1.25, 1.47, G + 30, -H * .52], [3.28, 3.5, G + 2, -H * .36]], from = [-G + 34, -S.HA * .52];
+      shots.forEach(([t0, t1, x, y], i) => {
+        const k = S.q(t0, t1), a = Math.atan2(y - from[1], x - from[0]); if (k <= 0 || free >= 1) return;
+        if (k < 1) { const px = lerp(from[0], x, k), py = lerp(from[1], y, k) - 10 * pulse(k); S.streaks(px - 30, py, 80, 12, '#f2ead8', .8, 5); DROP.arrow(S, px, py, a, '#3a2c22'); }
+        else { const w = a + .1 * Math.sin((S.s - t1) * 50) * (1 - S.q(t1, t1 + .5)); S.line([[x, y], [x - Math.cos(w) * 42, y - Math.sin(w) * 42]], 3.6, '#3a2c22', 1 - free); for (const d of [-1, 1]) S.line([[x - Math.cos(w) * 42, y - Math.sin(w) * 42], [x - Math.cos(w) * 50, y - Math.sin(w) * 50 + d * 6]], 3, '#1c1c24', 1 - free); }
+        S.burst(x, y, i === 2 ? 96 : 34, S.q(t1, t1 + .35), i === 2 ? '#ffe45c' : '#c8a878', i === 2 ? 16 : 9);
+      });
+      // the shield: thrown flat, and its two lower points bite into the trunk on each side of the neck
+      const sk = S.q(2, 2.3), drop = S.q(4.05, 4.5);
+      if (sk > 0) { const x = sk < 1 ? lerp(-G + 20, G + 4, sk) : G + 4 - 46 * drop, y = sk < 1 ? lerp(-S.HA * .6, -H * .62 - 9, sk) - 26 * pulse(sk) : lerp(-H * .62 - 9, -7, drop * drop), c = S.c;
+        c.save(); c.translate(x, y); c.rotate(sk < 1 ? sk * TAU * 2 : drop * 1.5); S.shape([[-25, -24], [-9, -17], [9, -17], [25, -24], [27, 3], [18, 26], [10, 8], [-10, 8], [-18, 26], [-27, 3]], '#4c4d54', 1, '#0c0c12', 3); S.line([[-18, -13], [18, -13]], 2.4, '#8d95a2'); S.oval(0, -4, 6, 6, '#8d95a2', 1, '#0c0c12'); c.restore(); }
+      S.burst(G + 4, -H * .66, 60, S.q(2.3, 2.62), '#dfe6ee', 12);
+      S.att({ x: -G + 46 * S.e(2.45, 3) - 46 * S.e(4.5, 5), tint: S.on(1.8, 2.5) ? '+empty' : null, pose: S.pose([[0, 'nock'], [.2, 'nock'], [.45, 'draw'], [.52, 'aim', 'snap'], [.8, 'nock'], [1.2, 'draw'], [1.27, 'aim', 'snap'], [1.6, 'windup'], [1.95, 'windup'], [2.05, 'toss', 'snap'], [2.45, 'stand'], [2.75, 'nock'], [3.2, 'draw'], [3.3, 'aim', 'snap'], [3.9, 'aim'], [4.2, 'stand']]) });
+      S.word('THUNK!', G - 50, -H - 26, .72, '#8a6a42', 20, .5); S.word('THUNK!', G + 60, -H - 30, 1.47, '#8a6a42', 20, .5); S.word('CLANG!', G - 6, -H - 44, 2.32, '#8d95a2', 26, .6); S.word(p.word || 'THREE!', G + 84, -H * .62, 3.52, '#a8763a', 28, .8);
+      S.flash(3.5, .14); S.land(G - 20, 4.75);
+    } },
     /* A hatch opens overhead. Delivery, delivery, delivery, and a bill. */
     cargodrop: { dur: 5.2, ko: 3.2, hits: [[.45, 'cast', 'beep'], [1, 'cast', 'wind'], [2, 'hit', 'smash', 'star'], [2.6, 'hit', 'smash', 'star'], [3.2, 'hit', 'smash', 'boom'], [4.4, 'fall']], draw(S, p) {
       const col = p.color || '#3f9a9a', H = S.HB, ship = S.e(.8, 1.5) * (1 - S.e(3.5, 4.1)), sy = -330 + 78 * ship, t = [2, 2.6, 3.2], cs = ['#b8743a', '#7a8a9a', col], open = S.o(1.5, 1.8);

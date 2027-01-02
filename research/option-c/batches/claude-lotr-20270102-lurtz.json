@@ -1,0 +1,133 @@
+{
+ "batchId": "Claude manual-research batch lotr-20270102-lurtz",
+ "schemaVersion": 1,
+ "pool": "lotr",
+ "researchedBy": "Claude (claude-opus-5-6), 2027-01-02",
+ "method": "LOTR wiki, Tolkien Gateway, Wikipedia and Dimensions pages on the character, read on 2027-01-02.",
+ "characters": [
+  {
+   "id": "lotr:Lurtz",
+   "continuity": "Peter Jackson's The Fellowship of the Ring (2001), and the video games that continue that version; he is not in Tolkien's books",
+   "summary": "Lurtz is the first of the Uruk-hai that Saruman breeds at Isengard. He leads the band that attacks the Fellowship at Amon Hen, shoots Boromir down with three arrows and dies in a duel with Aragorn.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Skilled archer who put three arrows into Boromir from a distance",
+     "Brutal, unorthodox swordplay mixed with close brawling",
+     "Led the first battalion of Uruk-hai at Amon Hen"
+    ],
+    "range": "melee / bow"
+   },
+   "defense": {
+    "mechanisms": [
+     "Very high pain tolerance: pulled himself further onto the sword that had run him through",
+     "Light leather armor of an Uruk-hai scout band"
+    ]
+   },
+   "weaknesses": [
+    "Less skilled with a sword than a master like Aragorn",
+    "Blindly loyal and quick to rage"
+   ],
+   "depictionScope": "all",
+   "depictions": [
+    {
+     "title": "The Lord of the Rings: The Fellowship of the Ring (2001)",
+     "kind": "source"
+    },
+    {
+     "title": "The Lord of the Rings: The Battle for Middle-earth (2004) and its sequel",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Runs on foot, tireless and unafraid of daylight"
+   ],
+   "limitations": [
+    "A mortal Uruk with no powers; ordinary weapons kill him"
+   ],
+   "sources": [
+    {
+     "url": "https://lotr.fandom.com/wiki/Lurtz",
+     "supports": "LOTR wiki: first and largest Uruk-hai bred at Isengard, second-in-command to Saruman, the three arrows that fell Boromir, the duel with Aragorn, his sword and bow, his pain tolerance, and his later video game roles."
+    },
+    {
+     "url": "https://tolkiengateway.net/wiki/Lurtz",
+     "supports": "Tolkien Gateway: film-only Uruk-hai captain with sword and bow; very strong; early advantage over Aragorn by brute strength but weaker with a sword; slain at Amon Hen."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Lurtz",
+     "supports": "Wikipedia: leads the attack on the Fellowship at Amon Hen, shoots Boromir with three arrows from a distance, drives Aragorn's sword deeper into himself to get at him, and is beheaded."
+    },
+    {
+     "url": "https://www.dimensions.com/element/lurtz",
+     "supports": "Dimensions: 6'4\" (1.93 m) as portrayed by Lawrence Makoare."
+    },
+    {
+     "url": "https://lotr.fandom.com/wiki/Uruk-hai",
+     "supports": "LOTR wiki, Uruk-hai: the scouts' light leather armour and strong bows, and the bladed shields carried at Amon Hen."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Shot Boromir with three arrows and left him mortally wounded.",
+     "citation": "The Fellowship of the Ring (2001), Amon Hen",
+     "depiction": "The Lord of the Rings: The Fellowship of the Ring (2001)",
+     "source": 2
+    },
+    {
+     "claim": "Choked an Orc to death within moments of being born.",
+     "citation": "The Fellowship of the Ring (2001), Isengard",
+     "depiction": "The Lord of the Rings: The Fellowship of the Ring (2001)",
+     "source": 0
+    },
+    {
+     "claim": "Held an early advantage over Aragorn in single combat through brute strength, and drew blood.",
+     "citation": "The Fellowship of the Ring (2001), Amon Hen",
+     "depiction": "The Lord of the Rings: The Fellowship of the Ring (2001)",
+     "source": 1
+    },
+    {
+     "claim": "Run through the stomach, he drove the sword deeper into himself to get at Aragorn.",
+     "citation": "The Fellowship of the Ring (2001), Amon Hen",
+     "depiction": "The Lord of the Rings: The Fellowship of the Ring (2001)",
+     "source": 2
+    },
+    {
+     "claim": "Fights as a hero of Isengard whose arrow pins an enemy hero to the spot.",
+     "citation": "The Battle for Middle-earth (2004)",
+     "depiction": "The Lord of the Rings: The Battle for Middle-earth (2004) and its sequel",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Boromir",
+     "result": "win",
+     "citation": "The Lord of the Rings: The Fellowship of the Ring (2001)",
+     "note": "Shot him three times from a distance during the attack on Amon Hen.",
+     "depiction": "The Lord of the Rings: The Fellowship of the Ring (2001)",
+     "source": 2
+    },
+    {
+     "opponent": "Aragorn",
+     "result": "loss",
+     "citation": "The Lord of the Rings: The Fellowship of the Ring (2001)",
+     "note": "Held his own at first, then lost his sword arm and his head.",
+     "depiction": "The Lord of the Rings: The Fellowship of the Ring (2001)",
+     "source": 2
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "No comic depiction was found.",
+    "Fights are taken from written summaries of the film, not from watching it.",
+    "His height is the actor's; no height is given in the film."
+   ],
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2027-01-02",
+   "reviewNotes": "Each feat and result was checked against the cited page on 2027-01-02. Campaign rulings are in data/campaign-dispositions/lotr-lurtz.cjs."
+  }
+ ]
+}

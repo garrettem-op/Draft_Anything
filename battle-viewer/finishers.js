@@ -1034,6 +1034,7 @@ lotr:Beorn|Beorn (Bear Form) | Bear With Me | flail drift=leaves say="GRRRRAAAUU
 lotr:Azog | Pale Orc | whirl color=#d8dee8 word=AZOG! drift=snow say="I will wipe out the line of $foe!" | @ The Hobbit: The Battle of the Five Armies (2014)
 lotr:Bolg | Mace | plant color=#5a616e word=WHAM! drift=bones say="Father sends his regards." | @ The Hobbit: The Battle of the Five Armies (2014)
 lotr:Uglúk | Back on the Menu | chomp kind=plain color=#4a4a3a say="Meat's back on the menu, boys!" | @ The Two Towers (2002)
+lotr:Lurtz | Pinned to the Tree | treepin say="Three arrows. I still have a full quiver." | @ original finisher, after his arrows and thrown shield at Amon Hen in The Fellowship of the Ring (2001)
 lotr:Shagrat | Tower Guard | flurry color=#ff8a4b say="Nobody gets past the tower guard. Nobody!" | @ The Return of the King
 lotr:Gorbag | Bag Snatched | vanish color=#8dff6a say="Mine now." | @ The Return of the King
 lotr:Troll Chieftain | Troll Foot | squash obj=boot color=#6a6a5a size=1.5 self drift=bones say="Mutton yesterday. $foe today." | @ The Return of the King (2003)

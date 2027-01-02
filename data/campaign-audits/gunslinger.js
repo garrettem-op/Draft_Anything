@@ -1896,6 +1896,7 @@
  "starwars:Dash Rendar": ["yes", "Star Wars: fights the whole game with a blaster in his hand and is among the best shots in the trade.", "https://en.wikipedia.org/wiki/Star_Wars:_Shadows_of_the_Empire_(video_game)"],
  "mcu:Aldrich Killian": ["no", "Has guards to carry the guns; his own weapons are contracts."],
  "mcu:Aldrich Killian|Extremis Killian": ["no", "Has no more use for guards or guns once the serum is in his blood."],
- "invincible:Space Racer": ["yes", "The Infinity Ray is a handheld gun and his defining weapon; he kills Viltrumites with it in the Viltrumite War (Image Comics Database: Space Racer).", "https://imagecomics.fandom.com/wiki/Space_Racer"]
+ "invincible:Space Racer": ["yes", "The Infinity Ray is a handheld gun and his defining weapon; he kills Viltrumites with it in the Viltrumite War (Image Comics Database: Space Racer).", "https://imagecomics.fandom.com/wiki/Space_Racer"],
+ "lotr:Lurtz": ["no", "Lurtz lives in a world without guns or blasters; his ranged weapon is a bow."]
 };
 })(typeof window!=='undefined'?window:globalThis);

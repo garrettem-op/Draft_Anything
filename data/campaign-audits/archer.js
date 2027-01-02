@@ -1896,6 +1896,7 @@
  "starwars:Dash Rendar": ["no", "Everything he fires needs a power pack, and a bow never comes into it."],
  "mcu:Aldrich Killian": ["no", "Deals in biology and business, and the bow belongs to another Avengers film."],
  "mcu:Aldrich Killian|Extremis Killian": ["no", "Close combat is all he wants, and he never looks for a weapon to shoot."],
- "invincible:Space Racer": ["no", "His one ranged weapon is an energy gun with a trigger; he never draws a bow or a crossbow in the cited record."]
+ "invincible:Space Racer": ["no", "His one ranged weapon is an energy gun with a trigger; he never draws a bow or a crossbow in the cited record."],
+ "lotr:Lurtz": ["yes", "The Fellowship of the Ring (2001): Lurtz shoots Boromir with three arrows at Amon Hen.", "https://en.wikipedia.org/wiki/Lurtz"]
 };
 })(typeof window!=='undefined'?window:globalThis);

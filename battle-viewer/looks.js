@@ -17,7 +17,7 @@
     dark: '#2a2a32', black: '#1c1c24', bone: '#e8e0d0', rust: '#a8492b', blond: '#d9b25a', ginger: '#c8642a', auburn: '#8a3a2a', toy: '#f6cf57', bronze: '#b08a3c', felt: '#56b947' };
   const KEY = { sp: 'species', hs: 'hairStyle', out: 'outfit', acc: 'accent', hg: 'headgear', h: 'height', vs: 'visorShape' };
   const SPECIES = { h: 'human', c: 'creature', r: 'robot' };
-  const COLOUR = new Set(['skin', 'hair', 'outfit', 'accent', 'helm', 'visor', 'cape', 'saber', 'sleeves', 'legs', 'belt', 'gloves', 'boots', 'mask', 'patch', 'eyes', 'chest', 'stripe', 'earTip', 'belly', 'nose', 'crest', 'collar', 'propCol', 'shellCol', 'trim', 'hornCol', 'robe', 'drape', 'shoulders', 'lapels', 'fur', 'dorsal', 'crackCol', 'mane', 'orb', 'tuft', 'whisk', 'brow', 'tailFire', 'wing', 'ruff', 'moon', 'hatCol', 'rod', 'watch', 'badge', 'circuit', 'facets', 'seams', 'starry', 'lure', 'tailBands', 'stinger', 'placket', 'twin', 'hoodRim', 'rideCol', 'rideTrim', 'rideGlow']);
+  const COLOUR = new Set(['skin', 'hair', 'outfit', 'accent', 'helm', 'visor', 'cape', 'saber', 'sleeves', 'legs', 'belt', 'gloves', 'boots', 'mask', 'patch', 'eyes', 'chest', 'stripe', 'earTip', 'belly', 'nose', 'crest', 'collar', 'propCol', 'shellCol', 'trim', 'hornCol', 'robe', 'drape', 'shoulders', 'lapels', 'fur', 'dorsal', 'crackCol', 'mane', 'palm', 'orb', 'tuft', 'whisk', 'brow', 'tailFire', 'wing', 'ruff', 'moon', 'hatCol', 'rod', 'watch', 'badge', 'circuit', 'facets', 'seams', 'starry', 'lure', 'tailBands', 'stinger', 'placket', 'twin', 'hoodRim', 'rideCol', 'rideTrim', 'rideGlow']);
   function parse(line) {
     const o = {};
     for (const tok of line.trim().split(/\s+/)) {
@@ -488,6 +488,8 @@
       'beorn': 'hair=dkbrown hs=mane face=beard bare out=dkbrown bulk=1.5 h=1.25',
       'azog': 'skin=#d8d8d0 bald face=scar bare out=dkbrown bulk=1.45 h=1.2 prop=club propCol=steel',
       'bolg': 'skin=#c8c8b8 bald face=tusks bare out=dark chest=steel bulk=1.4 h=1.15 prop=club',
+      // palm= is a pale hand painted across the face.
+      'lurtz': 'skin=#6a4a3c hair=black hs=long bald=0 ears=elf face=tusks palm=#f0ece0 out=#35302e sleeves=#4a3a30 chest=#55565c legs=#35302e belt=dkbrown gloves=#3a2a22 boots=black prop=bow bulk=1.35 h=1.08',
       'morgoth-melkor': 'hg=crown helm=dark skin=dark out=black chest=dark cape=black back=cape face=angry bulk=1.5 h=1.25 aura=dark prop=hammer',
       'bard-the-bowman': 'hair=black hs=long out=dkbrown cape=navy back=cape prop=bow',
       'isildur': 'hg=helmetopen helm=silver hair=black out=navy chest=silver cape=navy back=cape prop=sword',
