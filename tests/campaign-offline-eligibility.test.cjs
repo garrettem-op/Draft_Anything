@@ -53,9 +53,9 @@ function harness(){
   return {ctx,calls,pools,find,allows,html};
 }
 
-test('All 972 roster records and seven talent pools participate in the local audit',()=>{
+test('All 973 roster records and seven talent pools participate in the local audit',()=>{
   const h=harness();
-  assert.equal(poolIds.reduce((sum,id)=>sum+h.pools[id].entries.length,0),972);
+  assert.equal(poolIds.reduce((sum,id)=>sum+h.pools[id].entries.length,0),973);
   assert.ok(h.html.indexOf('data/campaign-eligibility.js')>0);
   assert.ok(h.html.indexOf('data/campaign-eligibility.js')<h.html.indexOf('data/campaign.js'));
   assert.match(h.html,/taxonomy: Array\.isArray\(e\[4\]\)/);
@@ -149,7 +149,7 @@ test('Other campaign constraints and Commander-only exceptions stay strict',()=>
   assert.equal(h.calls.paid,0);
 });
 
-test('Scanning all 972 character descriptions against all 12 themes never calls paid AI',()=>{
+test('Scanning all 973 character descriptions against all 12 themes never calls paid AI',()=>{
   const h=harness();
   for(const pool of poolIds){
     for(const e of h.pools[pool].entries){

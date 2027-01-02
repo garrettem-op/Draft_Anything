@@ -1868,6 +1868,18 @@
  "mcu:Dweller-in-Darkness": ["no", "He was locked inside a mountain and broke out of it with brute strength, without commanding stone, soil or sand."],
  "mcu:Great Protector": ["no", "Her element is water; the mountain that holds the Dweller was closed with a gate and not by any power over stone."],
  "mcu:Dormammu": ["no", "Throwing a planetoid is telekinesis; stone and soil are not his element, mystic flame is."],
- "mcu:Annihilus": ["no", "The Rod bends energy and matter in general, and rock or sand is not something he is known for."]
+ "mcu:Annihilus": ["no", "The Rod bends energy and matter in general, and rock or sand is not something he is known for."],
+ "toons:Ben Tennyson": ["no", "Rock and crystal answer to Diamondhead; the boy has no hold over the ground he stands on."],
+ "toons:Ben Tennyson|Heatblast": ["yes", "Ben 10 Wiki: his body is molten rock, and he has limited terrakinesis, sending fire through the ground to move it.", "https://ben10.fandom.com/wiki/Heatblast_(Classic)"],
+ "toons:Ben Tennyson|Wildmutt": ["no", "Digs through soil and stone with his claws, as a badger would; the earth does not obey him."],
+ "toons:Ben Tennyson|Diamondhead": ["yes", "Ben 10 Wiki: he raises crystals out of the ground at a distance and controls them, and his own body is mineral.", "https://ben10.fandom.com/wiki/Diamondhead_(Classic)"],
+ "toons:Ben Tennyson|XLR8": ["no", "Kicks up dust in passing, which is as close as he comes to commanding it."],
+ "toons:Ben Tennyson|Grey Matter": ["no", "Soil is something he could get lost in, not something he commands."],
+ "toons:Ben Tennyson|Four Arms": ["no", "Breaks pavement with his fists and his clap, by force and not by command over stone."],
+ "toons:Ben Tennyson|Stinkfly": ["no", "Spends his fights above the ground and has no power over it."],
+ "toons:Ben Tennyson|Ripjaws": ["no", "Mud is only the bottom of the lake to him, not something he can command."],
+ "toons:Ben Tennyson|Upgrade": ["no", "Came from the living soil of Galvan B, but his command is over machines and not over ground."],
+ "toons:Ben Tennyson|Ghostfreak": ["no", "Passes straight through rock, which shows how little he has to do with it."],
+ "toons:Ben Tennyson|Alien X": ["no", "Could rewrite the ground like everything else, but stone and sand are no power he is known for."]
 };
 })(typeof window!=='undefined'?window:globalThis);

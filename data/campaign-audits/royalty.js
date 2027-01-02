@@ -1868,6 +1868,18 @@
  "mcu:Dweller-in-Darkness": ["no", "He leads the Soul Eaters by strength, and the Fear Lord name of the comics marks a kind of demon; he holds no throne or royal title."],
  "mcu:Great Protector": ["no", "She is the guardian whom Ta Lo honors, and she serves the village without a crown, throne or royal blood."],
  "mcu:Dormammu": ["yes", "Marvel Comics: he reigns over the Dark Dimension as its lord and regent, a throne he and his sister Umar fight over.", "https://en.wikipedia.org/wiki/Dormammu"],
- "mcu:Annihilus": ["no", "A warlord who holds the Negative Zone by force of arms; Lord of the Negative Zone is his own boast, not a crown."]
+ "mcu:Annihilus": ["no", "A warlord who holds the Negative Zone by force of arms; Lord of the Negative Zone is his own boast, not a crown."],
+ "toons:Ben Tennyson": ["no", "The son of Carl and Sandra Tennyson of Bellwood, with no crown and no claim to one."],
+ "toons:Ben Tennyson|Heatblast": ["no", "A Pyronite body with the mind of a Bellwood schoolboy, and no throne on Pyros."],
+ "toons:Ben Tennyson|Wildmutt": ["no", "Vulpimancers are wild beasts of Vulpin and have no kings, least of all Ben."],
+ "toons:Ben Tennyson|Diamondhead": ["no", "The Petrosapiens have their own guardians on Petropia; Ben borrows the body, not a title."],
+ "toons:Ben Tennyson|XLR8": ["no", "Kinecelerans of Kinet crown nobody in the series, and he is just Ben."],
+ "toons:Ben Tennyson|Grey Matter": ["no", "Galvans honour their First Thinker, and that is Azmuth, never Ben."],
+ "toons:Ben Tennyson|Four Arms": ["no", "Princess Looma claimed him as a fiance after he beat her, but he never married into the Tetramand crown."],
+ "toons:Ben Tennyson|Stinkfly": ["no", "There is no queen bee story here; Lepidopterrans give him no rank."],
+ "toons:Ben Tennyson|Ripjaws": ["no", "Rules no undersea kingdom; he is a visitor with a time limit."],
+ "toons:Ben Tennyson|Upgrade": ["no", "Mechamorphs take orders from Azmuth's design and have no king to speak of."],
+ "toons:Ben Tennyson|Ghostfreak": ["no", "Zs'Skayr calls himself a High Ecto-Lord, but that is the other mind in the DNA and not Ben."],
+ "toons:Ben Tennyson|Alien X": ["no", "Celestialsapiens have a court and judges, and Ben stood before it as the accused, not as a ruler."]
 };
 })(typeof window!=='undefined'?window:globalThis);

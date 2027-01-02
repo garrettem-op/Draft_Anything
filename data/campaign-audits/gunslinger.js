@@ -1868,6 +1868,18 @@
  "mcu:Dweller-in-Darkness": ["no", "He kills by grabbing people and swallowing their souls, and no firearm ever comes near his claws."],
  "mcu:Great Protector": ["no", "She attacks with streams and ropes of water that she commands by will, and no gun is ever part of it."],
  "mcu:Dormammu": ["no", "He once sent enchanted bullets through human helpers, but fires no gun himself."],
- "mcu:Annihilus": ["no", "He fires from the Rod at his throat; the guns and cannons belong to his ships and troops."]
+ "mcu:Annihilus": ["no", "He fires from the Rod at his throat; the guns and cannons belong to his ships and troops."],
+ "toons:Ben Tennyson": ["no", "Plumber agents like his grandfather carry blasters; Ben puts his trust in the watch instead."],
+ "toons:Ben Tennyson|Heatblast": ["no", "Needs no gun when his palms are flamethrowers, and is never seen holding one."],
+ "toons:Ben Tennyson|Wildmutt": ["no", "Has no fingers for a trigger and no eyes to look down a sight with."],
+ "toons:Ben Tennyson|Diamondhead": ["no", "The shards fly like bullets, but there is no firearm, only an arm."],
+ "toons:Ben Tennyson|XLR8": ["no", "Takes guns away from people in a blur and never keeps or fires them."],
+ "toons:Ben Tennyson|Grey Matter": ["no", "Could redesign a blaster in a minute, and could not lift one."],
+ "toons:Ben Tennyson|Four Arms": ["no", "Crushes guns in his grip and has never been shown firing one."],
+ "toons:Ben Tennyson|Stinkfly": ["no", "Squirts goo from his eyestalks, which no reading of the rule makes a gun."],
+ "toons:Ben Tennyson|Ripjaws": ["no", "Webbed claws and water-filled barrels do not go together, and he has never used a gun."],
+ "toons:Ben Tennyson|Upgrade": ["no", "Becomes the gun when he needs one, which is merging with a machine and not gunfighting."],
+ "toons:Ben Tennyson|Ghostfreak": ["no", "Guns are for people who can be shot back at; he uses none of them."],
+ "toons:Ben Tennyson|Alien X": ["no", "Erases a threat outright when the vote passes, without a gun."]
 };
 })(typeof window!=='undefined'?window:globalThis);

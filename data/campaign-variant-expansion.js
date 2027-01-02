@@ -3475,6 +3475,85 @@
       "continuity": "The Boys and Gen V (Prime Video)",
       "source": "https://the-boys.fandom.com/wiki/Emma_Meyer"
     }
+  ],
+  "toons:Ben Tennyson": [
+    {
+      "name": "Heatblast",
+      "changes": {"acc": 10, "end": 4, "lep": 12, "siz": 4, "agi": 2, "spd": 2, "iq": -6, "tch": 2, "ldr": -4},
+      "origin": "One of the first ten aliens in the Omnitrix, Ben 10 (2005)",
+      "continuity": "Ben 10 (2005) and its sequels",
+      "source": "https://ben10.fandom.com/wiki/Heatblast_(Classic)"
+    },
+    {
+      "name": "Wildmutt",
+      "changes": {"agi": 10, "spd": 4, "str": 4, "ref": 14, "lep": 8, "acc": -10, "iq": -15, "ldr": -15, "tch": -12, "end": 2},
+      "origin": "One of the first ten aliens in the Omnitrix, Ben 10 (2005)",
+      "continuity": "Ben 10 (2005) and its sequels",
+      "source": "https://ben10.fandom.com/wiki/Wildmutt"
+    },
+    {
+      "name": "Diamondhead",
+      "changes": {"str": 12, "end": 15, "acc": 6, "siz": 6, "spd": -10, "agi": -8, "lep": -10, "ref": -2, "tch": 2},
+      "origin": "One of the first ten aliens in the Omnitrix, Ben 10 (2005)",
+      "continuity": "Ben 10 (2005) and its sequels",
+      "source": "https://ben10.fandom.com/wiki/Diamondhead_(Classic)"
+    },
+    {
+      "name": "XLR8",
+      "changes": {"spd": 15, "agi": 14, "ref": 14, "str": -12, "end": -10, "lep": 4, "acc": -4, "iq": -2},
+      "origin": "One of the first ten aliens in the Omnitrix, Ben 10 (2005)",
+      "continuity": "Ben 10 (2005) and its sequels",
+      "source": "https://ben10.fandom.com/wiki/XLR8_(Classic)"
+    },
+    {
+      "name": "Grey Matter",
+      "changes": {"iq": 15, "tch": 12, "siz": -15, "str": -15, "spd": -15, "end": -15, "lep": -12, "agi": 4, "acc": -4},
+      "origin": "One of the first ten aliens in the Omnitrix, Ben 10 (2005)",
+      "continuity": "Ben 10 (2005) and its sequels",
+      "source": "https://ben10.fandom.com/wiki/Grey_Matter_(Classic)"
+    },
+    {
+      "name": "Four Arms",
+      "changes": {"str": 15, "siz": 15, "end": 13, "lep": 6, "spd": -12, "agi": -12, "acc": -6, "iq": -6},
+      "origin": "One of the first ten aliens in the Omnitrix, Ben 10 (2005)",
+      "continuity": "Ben 10 (2005) and its sequels",
+      "source": "https://ben10.fandom.com/wiki/Four_Arms_(Classic)"
+    },
+    {
+      "name": "Stinkfly",
+      "changes": {"lep": 15, "agi": 8, "spd": 4, "acc": 6, "str": -6, "end": -8, "iq": -2, "tch": -4},
+      "origin": "One of the first ten aliens in the Omnitrix, Ben 10 (2005)",
+      "continuity": "Ben 10 (2005) and its sequels",
+      "source": "https://ben10.fandom.com/wiki/Stinkfly_(Classic)"
+    },
+    {
+      "name": "Ripjaws",
+      "changes": {"str": 8, "end": 4, "siz": 10, "ref": 4, "spd": -6, "agi": -4, "lep": -8, "tch": -6, "iq": -6},
+      "origin": "One of the first ten aliens in the Omnitrix, Ben 10 (2005)",
+      "continuity": "Ben 10 (2005) and its sequels",
+      "source": "https://ben10.fandom.com/wiki/Ripjaws_(Classic)"
+    },
+    {
+      "name": "Upgrade",
+      "changes": {"iq": 10, "tch": 15, "end": 8, "acc": 8, "str": 4, "siz": 6, "agi": 4, "spd": -6},
+      "origin": "One of the first ten aliens in the Omnitrix, Ben 10 (2005)",
+      "continuity": "Ben 10 (2005) and its sequels",
+      "source": "https://ben10.fandom.com/wiki/Upgrade_(Classic)"
+    },
+    {
+      "name": "Ghostfreak",
+      "changes": {"lep": 15, "end": 8, "agi": 10, "ref": 6, "str": -8, "tch": 6, "clu": 2, "iq": 4, "ldr": -8, "siz": 2},
+      "origin": "One of the first ten aliens in the Omnitrix, Ben 10 (2005)",
+      "continuity": "Ben 10 (2005) and its sequels",
+      "source": "https://ben10.fandom.com/wiki/Ghostfreak"
+    },
+    {
+      "name": "Alien X",
+      "changes": {"spd": 15, "agi": 10, "str": 15, "siz": 15, "lep": 15, "end": 15, "tch": 15, "acc": 15, "iq": 15, "ref": -15, "clu": -15, "ldr": -4},
+      "origin": "The Celestialsapien, first used in \"X = Ben + 2\", Ben 10: Alien Force (2008)",
+      "continuity": "Ben 10 (2005) and its sequels",
+      "source": "https://ben10.fandom.com/wiki/Alien_X_(Classic)"
+    }
   ]
 };
   for (const [key, forms] of Object.entries(root.DA_RANGERS?.forms || {})) DATA[key] = forms;

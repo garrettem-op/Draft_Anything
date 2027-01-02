@@ -344,3 +344,24 @@ Order: spd agi str siz lep end tch acc ref iq clu ldr = `84,84,92,66,92,93,84,88
 | Game IQ | 88 | Mastered the technology of the Tyannans and built an empire with it. | https://en.wikipedia.org/wiki/Annihilus |
 | Clutch | 84 | Held Galactus and the Silver Surfer captive, but lost everything to Nova at the last moment. | https://en.wikipedia.org/wiki/Annihilus |
 | Leadership | 94 | Leads the Annihilation Wave, a hive-minded fleet that overran whole star systems. | https://en.wikipedia.org/wiki/Annihilus |
+
+## New character: Ben Tennyson (Toons pool, added 2027-01-02)
+
+Order: spd agi str siz lep end tch acc ref iq clu ldr = `84,80,80,58,80,80,78,80,82,72,90,86`. Research record: `research/option-c/batches/claude-toons-20270102-ben10.json`.
+
+A form may move a rating by 15 at most, so Ben is rated as he fights: with the Omnitrix on his wrist and ten aliens to call on, not as an unarmed ten-year-old. Each alien then moves from there.
+
+| Attribute | Rating | Why | Source |
+| --- | --- | --- | --- |
+| Speed | 84 | Rated with the Omnitrix on his wrist: XLR8 runs 500 mph, the boy himself is an ordinary runner. | https://ben10.fandom.com/wiki/Ben_Tennyson_(Classic) |
+| Agility | 80 | A nimble ten-year-old who can become a wall-climber or a flyer when he needs one. | https://ben10.fandom.com/wiki/Ben_Tennyson_(Classic) |
+| Strength | 80 | Borrowed from Four Arms and Diamondhead; without the watch he is as strong as any boy his age. | https://ben10.fandom.com/wiki/Ben_Tennyson_(Classic) |
+| Size | 58 | About 1.42 m himself, with shapes from a few inches up to twelve feet. | https://comicvine.gamespot.com/profile/denezo/lists/ben-10-characters-heights/105622/ |
+| Leap | 80 | Stinkfly, Ghostfreak and Heatblast fly, and Four Arms leaps over buildings. | https://ben10.fandom.com/wiki/Ben_Tennyson_(Classic) |
+| Endurance | 80 | Takes hits well in alien form, but the watch times out and leaves him as himself. | https://ben10.fandom.com/wiki/Ben_Tennyson_(Classic) |
+| Touch | 78 | Learns each new body fast and mixes them, though he often gets a different alien from the one he dialled. | https://ben10.fandom.com/wiki/Ben_Tennyson_(Classic) |
+| Accuracy | 80 | Plays baseball and goalkeeper, and aims fire, crystal and slime as the aliens. | https://ben10.fandom.com/wiki/Ben_Tennyson_(Classic) |
+| Reflexes | 82 | Years of fights that start without warning. | https://ben10.fandom.com/wiki/Ben_Tennyson_(Classic) |
+| Game IQ | 72 | A B-plus student who wins by improvising; he is rated below the planners. | https://ben10.fandom.com/wiki/Ben_Tennyson_(Classic) |
+| Clutch | 90 | Beat Vilgax several times with the watch about to run out. | https://ben10.fandom.com/wiki/Ben_Tennyson_(Classic) |
+| Leadership | 86 | Led a whole alliance against the Highbreed in Alien Force. | https://ben10.fandom.com/wiki/Ben_Tennyson_(Classic) |

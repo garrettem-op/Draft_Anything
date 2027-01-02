@@ -1868,6 +1868,18 @@
  "mcu:Dweller-in-Darkness": ["no", "At about 250 metres from head to tentacle tip he is one of the largest beings in the Marvel films."],
  "mcu:Great Protector": ["no", "Around 130 metres from nose to tail, she is far too large for a challenge about short characters."],
  "mcu:Dormammu": ["no", "He towers over whole worlds in the film and stands over six feet in his ordinary comics body."],
- "mcu:Annihilus": ["no", "The published figure is 5 ft 11 in, well over the limit for this challenge."]
+ "mcu:Annihilus": ["no", "The published figure is 5 ft 11 in, well over the limit for this challenge."],
+ "toons:Ben Tennyson": ["yes", "Comic Vine's height list gives him 4 ft 8 in (1.42 m) at ten, under the 5 ft 3 in limit.", "https://comicvine.gamespot.com/profile/denezo/lists/ben-10-characters-heights/105622/"],
+ "toons:Ben Tennyson|Heatblast": ["no", "Stands over six feet on the height list, a foot above the limit."],
+ "toons:Ben Tennyson|Wildmutt": ["no", "The height list puts him at 5 ft 3 in to 5 ft 6 in, so he is at or over the line, not clearly under it."],
+ "toons:Ben Tennyson|Diamondhead": ["no", "At six and a half feet or more he is one of the taller forms."],
+ "toons:Ben Tennyson|XLR8": ["no", "The list gives about 5 ft 7 in standing, so his crouch does not make him a shorty."],
+ "toons:Ben Tennyson|Grey Matter": ["yes", "Ben 10 Wiki: about 4 to 6 inches tall, far under the 5 ft 3 in limit.", "https://ben10.fandom.com/wiki/Grey_Matter_(Classic)"],
+ "toons:Ben Tennyson|Four Arms": ["no", "Twelve feet of him makes this the easiest no of all the forms."],
+ "toons:Ben Tennyson|Stinkfly": ["no", "Listed at 5 ft 3 in to 5 ft 6 in, which is at the limit or over it, so not claimed."],
+ "toons:Ben Tennyson|Ripjaws": ["no", "At well over six feet he towers over the limit for this challenge."],
+ "toons:Ben Tennyson|Upgrade": ["no", "About a foot over the limit in his usual shape, and taller when he stretches."],
+ "toons:Ben Tennyson|Ghostfreak": ["no", "Man-sized on the height list, about half a foot above the limit."],
+ "toons:Ben Tennyson|Alien X": ["no", "The fan list gives about six feet for his usual size, over the line."]
 };
 })(typeof window!=='undefined'?window:globalThis);

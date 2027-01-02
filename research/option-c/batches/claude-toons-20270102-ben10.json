@@ -1,0 +1,1199 @@
+{
+ "batchId": "Claude manual-research batch toons-20270102-ben10 (Ben Tennyson and eleven aliens)",
+ "schemaVersion": 1,
+ "pool": "toons",
+ "researchedBy": "Claude (claude-opus-5-6), 2027-01-02",
+ "method": "The Ben 10 Wiki, Wikipedia, CBR and a Comic Vine height list, read page by page.",
+ "characters": [
+  {
+   "id": "toons:Ben Tennyson",
+   "continuity": "Ben Tennyson of the original Ben 10 continuity: the 2005 series and its sequels Alien Force, Ultimate Alien and Omniverse, aged ten as in the 2005 series; the 2016 reboot is a separate continuity and is not counted",
+   "summary": "Ben Tennyson is a ten-year-old on a summer road trip with his grandfather Max and cousin Gwen when a pod falls from the sky and a strange watch locks onto his wrist. The Omnitrix lets him turn into alien heroes for about ten minutes at a time. He starts with ten of them, uses them to fight Vilgax, Kevin and every monster on the road, and in the sequels grows into the protector of Earth, unlocking far more, Alien X among them.",
+   "offense": {
+    "domains": [
+     "technology",
+     "physical"
+    ],
+    "techniques": [
+     "Omnitrix: turns him into one of ten alien heroes",
+     "Quick changes from one alien to the next",
+     "Improvised fighting and street brawling",
+     "Omnitrix feedback pulse when the watch is hit or misused"
+    ],
+    "range": "melee / depends on the alien"
+   },
+   "defense": {
+    "mechanisms": [
+     "Omnitrix failsafe that changes him when his life is in danger",
+     "Changes shape to suit the threat"
+    ]
+   },
+   "weaknesses": [
+    "The Omnitrix times out after about ten minutes and leaves him an ordinary boy",
+    "Often gets a different alien from the one he picked",
+    "Each alien brings its own weakness"
+   ],
+   "depictions": [
+    {
+     "title": "Ben 10 (2005)",
+     "kind": "source"
+    },
+    {
+     "title": "Ben 10: Alien Force, Ultimate Alien and Omniverse (2008-2014)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "On foot, or as the alien of the moment"
+   ],
+   "limitations": [
+    "Has to wait for the watch to recharge"
+   ],
+   "sources": [
+    {
+     "url": "https://ben10.fandom.com/wiki/Ben_Tennyson_(Classic)",
+     "supports": "Ben 10 Wiki: age, look, personality, fighting skill, leadership against the Highbreed, the Omnitrix and its time limit, wins over Vilgax and losses."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Ben_Tennyson",
+     "supports": "Wikipedia: history across the four series, age ten in the 2005 series, the Omnitrix and the aliens."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Ben_10_(2005_TV_series)_episodes",
+     "supports": "Wikipedia: episode list of the 2005 series, with \"And Then There Were 10\" (27 December 2005) first."
+    },
+    {
+     "url": "https://comicvine.gamespot.com/profile/denezo/lists/ben-10-characters-heights/105622/",
+     "supports": "Comic Vine fan list of Ben 10 heights: Ben 4 ft 8 in at ten."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Used Four Arms, Heatblast and the rest to stop a giant drone at the campsite on the day he found the Omnitrix.",
+     "citation": "Ben 10 (2005), \"And Then There Were 10\" (Wikipedia: episode list)",
+     "depiction": "Ben 10 (2005)",
+     "source": 2
+    },
+    {
+     "claim": "Defeated Vilgax, conqueror of worlds, several times.",
+     "citation": "Ben 10 and its sequels (Ben 10 Wiki: Ben Tennyson)",
+     "depiction": "Ben 10 (2005)",
+     "source": 0
+    },
+    {
+     "claim": "Led the alliance that ended the Highbreed invasion of Earth.",
+     "citation": "Ben 10: Alien Force (Ben 10 Wiki: Ben Tennyson)",
+     "depiction": "Ben 10: Alien Force, Ultimate Alien and Omniverse (2008-2014)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Vilgax",
+     "result": "win",
+     "citation": "See source",
+     "note": "Beaten by Ben more than once across the series",
+     "depiction": "Ben 10 (2005)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "tech",
+     "claim": "Wears the Omnitrix, the most advanced device in its galaxy, and it is the source of everything he does in a fight.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "How many aliens the Omnitrix holds in practice: he starts with ten, more than sixty are named on screen, and the watch is said to hold over a million."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2027-01-02",
+   "reviewNotes": "Each feat was checked against the cited reference page on 2027-01-02. Campaign rulings are in data/campaign-dispositions/toons-ben10.cjs."
+  },
+  {
+   "id": "toons:Ben Tennyson|Heatblast",
+   "continuity": "Ben Tennyson of the original Ben 10 continuity: the 2005 series and its sequels Alien Force, Ultimate Alien and Omniverse, aged ten as in the 2005 series; the 2016 reboot is a separate continuity and is not counted; this record covers the Heatblast form (One of the first ten aliens in the Omnitrix, Ben 10 (2005))",
+   "summary": "Heatblast is a Pyronite, a being of dark molten rock with a body full of fire. He is the first alien Ben ever becomes. He throws fireballs and jets of flame, flies by pushing himself forward on fire, drinks in heat and fire that is thrown at him, and once, when Ben had a cold, fought with ice instead.",
+   "offense": {
+    "domains": [
+     "energy"
+    ],
+    "techniques": [
+     "Fireballs and streams of flame",
+     "Flies on a jet of his own fire",
+     "Vanishes in a fiery tornado and reappears elsewhere",
+     "Channels fire through the ground"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Magma body that absorbs heat and fire"
+    ]
+   },
+   "weaknesses": [
+    "Water, fire extinguishers and cold put him out",
+    "Sets fire to things he means to save"
+   ],
+   "depictions": [
+    {
+     "title": "Ben 10 (2005)",
+     "kind": "source"
+    },
+    {
+     "title": "Ben 10: Alien Force, Ultimate Alien and Omniverse (2008-2014)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Channels fire through the ground"
+   ],
+   "limitations": [
+    "The Omnitrix times out after about ten minutes"
+   ],
+   "sources": [
+    {
+     "url": "https://ben10.fandom.com/wiki/Heatblast_(Classic)",
+     "supports": "Ben 10 Wiki: Pyronite body, fire control, flight, teleport in a fiery tornado, limited control of the ground, heat absorption, ice powers when sick, weaknesses."
+    },
+    {
+     "url": "https://www.cbr.com/ben-10-original-aliens-ranked/",
+     "supports": "CBR: the ten original aliens compared, with their powers and sizes."
+    },
+    {
+     "url": "https://comicvine.gamespot.com/profile/denezo/lists/ben-10-characters-heights/105622/",
+     "supports": "Comic Vine fan list of Ben 10 heights."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Buried Vilgax in boiling tar.",
+     "citation": "Ben 10 (2005) (Ben 10 Wiki: Heatblast)",
+     "depiction": "Ben 10 (2005)",
+     "source": 0
+    },
+    {
+     "claim": "Beat the insect master Clancy with ice powers while he had a cold.",
+     "citation": "Ben 10 (2005), \"Side Effects\" (Ben 10 Wiki: Heatblast)",
+     "depiction": "Ben 10 (2005)",
+     "source": 0
+    },
+    {
+     "claim": "Destroyed the Fountain of Youth in a tantrum.",
+     "citation": "Ben 10 (2005), \"Don't Drink the Water\" (Ben 10 Wiki: Heatblast)",
+     "depiction": "Ben 10 (2005)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies fast under his own power, pushing himself along with fire after some practice, and also rides a slab of burning rock.",
+     "source": 0
+    },
+    {
+     "tag": "fire",
+     "claim": "His whole body burns, and he throws fireballs and jets of flame and drinks in fire aimed at him.",
+     "source": 0
+    },
+    {
+     "tag": "ice",
+     "claim": "In \"Side Effects\" a cold turns his flames blue and he fires blasts of ice from his hands, beating Clancy with them.",
+     "source": 0
+    },
+    {
+     "tag": "tech",
+     "claim": "The Omnitrix dial is still on his chest; he is Galvan technology at work, and the watch can change him again.",
+     "source": 0
+    },
+    {
+     "tag": "teleport",
+     "claim": "Spins up a fiery tornado round himself and is gone, to appear in another place, in the wiki's list of his powers.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The wiki gives no exact figure for his height; the fan list is an estimate."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2027-01-02",
+   "reviewNotes": "Each feat was checked against the cited reference page on 2027-01-02. Campaign rulings are in data/campaign-dispositions/toons-ben10.cjs.",
+   "formDifferences": "A body of magma and flame in place of the boy. He gains range, flight and fire; water and fire extinguishers become dangerous. The mind, the age and the Omnitrix stay the same."
+  },
+  {
+   "id": "toons:Ben Tennyson|Wildmutt",
+   "continuity": "Ben Tennyson of the original Ben 10 continuity: the 2005 series and its sequels Alien Force, Ultimate Alien and Omniverse, aged ten as in the 2005 series; the 2016 reboot is a separate continuity and is not counted; this record covers the Wildmutt form (One of the first ten aliens in the Omnitrix, Ben 10 (2005))",
+   "summary": "Wildmutt is a Vulpimancer, an orange beast somewhere between a dog and an ape, with no eyes at all. He sees by smell and sound through the gills on his neck, tracks anything, climbs, leaps and digs, and cannot speak a word.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Pounce with claws and teeth",
+     "Tracks by smell and sound instead of sight",
+     "Burrows through earth and stone",
+     "Fires quills from his back"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Hears and smells an attack before it lands"
+    ]
+   },
+   "weaknesses": [
+    "Loud noise and strong smells overwhelm him",
+    "A cold leaves him blind",
+    "Cannot speak"
+   ],
+   "depictions": [
+    {
+     "title": "Ben 10 (2005)",
+     "kind": "source"
+    },
+    {
+     "title": "Ben 10: Alien Force, Ultimate Alien and Omniverse (2008-2014)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Fires quills from his back"
+   ],
+   "limitations": [
+    "The Omnitrix times out after about ten minutes"
+   ],
+   "sources": [
+    {
+     "url": "https://ben10.fandom.com/wiki/Wildmutt",
+     "supports": "Ben 10 Wiki: Vulpimancer, eyeless, smell and hearing, claws, quills, digging, feats and weaknesses."
+    },
+    {
+     "url": "https://www.cbr.com/ben-10-original-aliens-ranked/",
+     "supports": "CBR: the ten original aliens compared, with their powers and sizes."
+    },
+    {
+     "url": "https://comicvine.gamespot.com/profile/denezo/lists/ben-10-characters-heights/105622/",
+     "supports": "Comic Vine fan list of Ben 10 heights."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Ripped the roof off a car.",
+     "citation": "Ben 10 (2005) (Ben 10 Wiki: Wildmutt)",
+     "depiction": "Ben 10 (2005)",
+     "source": 0
+    },
+    {
+     "claim": "Dug his way through solid stone.",
+     "citation": "Ben 10 (2005) (Ben 10 Wiki: Wildmutt)",
+     "depiction": "Ben 10 (2005)",
+     "source": 0
+    },
+    {
+     "claim": "Survived a steel tower falling on him.",
+     "citation": "Ben 10 (2005) (Ben 10 Wiki: Wildmutt)",
+     "depiction": "Ben 10 (2005)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "tech",
+     "claim": "The Omnitrix is strapped to his front shoulder and made him what he is, so he still fights through the device.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The wiki gives no exact figure for his height; the fan list is an estimate."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2027-01-02",
+   "reviewNotes": "Each feat was checked against the cited reference page on 2027-01-02. Campaign rulings are in data/campaign-dispositions/toons-ben10.cjs.",
+   "formDifferences": "A four-legged beast body. He gains speed, balance and senses that catch an attack before it lands; he loses speech, hands and planning. The mind inside is still Ben, and the Omnitrix sits on his shoulder."
+  },
+  {
+   "id": "toons:Ben Tennyson|Diamondhead",
+   "continuity": "Ben Tennyson of the original Ben 10 continuity: the 2005 series and its sequels Alien Force, Ultimate Alien and Omniverse, aged ten as in the 2005 series; the 2016 reboot is a separate continuity and is not counted; this record covers the Diamondhead form (One of the first ten aliens in the Omnitrix, Ben 10 (2005))",
+   "summary": "Diamondhead is a Petrosapien, a man-shaped body of pale green crystal almost as hard as diamond. He fires shards, grows walls and spikes of crystal out of the ground, turns his arms into blades and hammers, and bounces energy beams back at whoever fired them.",
+   "offense": {
+    "domains": [
+     "energy"
+    ],
+    "techniques": [
+     "Crystal shards fired from his hands",
+     "Spikes and walls of crystal raised from the ground",
+     "Arms shaped into blades and bludgeons"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Crystal body that turns aside blades and energy beams",
+     "Regrows broken crystal, to a limited extent"
+    ]
+   },
+   "weaknesses": [
+    "Sonic attacks crack him",
+    "A strong enough blow shatters him"
+   ],
+   "depictions": [
+    {
+     "title": "Ben 10 (2005)",
+     "kind": "source"
+    },
+    {
+     "title": "Ben 10: Alien Force, Ultimate Alien and Omniverse (2008-2014)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Arms shaped into blades and bludgeons"
+   ],
+   "limitations": [
+    "The Omnitrix times out after about ten minutes"
+   ],
+   "sources": [
+    {
+     "url": "https://ben10.fandom.com/wiki/Diamondhead_(Classic)",
+     "supports": "Ben 10 Wiki: Petrosapien, crystal generation and control, blades, deflected energy, limited regeneration, weaknesses, fights."
+    },
+    {
+     "url": "https://www.cbr.com/ben-10-original-aliens-ranked/",
+     "supports": "CBR: the ten original aliens compared, with their powers and sizes."
+    },
+    {
+     "url": "https://comicvine.gamespot.com/profile/denezo/lists/ben-10-characters-heights/105622/",
+     "supports": "Comic Vine fan list of Ben 10 heights."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Overpowered Vilgax one on one.",
+     "citation": "Ben 10 (2005) (Ben 10 Wiki: Diamondhead)",
+     "depiction": "Ben 10 (2005)",
+     "source": 0
+    },
+    {
+     "claim": "Beat Malware.",
+     "citation": "Ben 10: Omniverse (Ben 10 Wiki: Diamondhead)",
+     "depiction": "Ben 10: Alien Force, Ultimate Alien and Omniverse (2008-2014)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "tech",
+     "claim": "Carries the Omnitrix dial on his chest and exists only because the device recorded a Petrosapien.",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Regrows chipped and broken parts of his body, although the wiki sets a limit on how much he can recover.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The wiki gives no exact figure for his height; the fan list is an estimate."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2027-01-02",
+   "reviewNotes": "Each feat was checked against the cited reference page on 2027-01-02. Campaign rulings are in data/campaign-dispositions/toons-ben10.cjs.",
+   "formDifferences": "A body of living crystal. He gains toughness, strength and range and gives up speed. He can regrow what is broken off, within limits. The boy inside and the Omnitrix on his chest are the same."
+  },
+  {
+   "id": "toons:Ben Tennyson|XLR8",
+   "continuity": "Ben Tennyson of the original Ben 10 continuity: the 2005 series and its sequels Alien Force, Ultimate Alien and Omniverse, aged ten as in the 2005 series; the 2016 reboot is a separate continuity and is not counted; this record covers the XLR8 form (One of the first ten aliens in the Omnitrix, Ben 10 (2005))",
+   "summary": "XLR8 is a Kineceleran, a lean blue alien built like a raptor, with a black helmet, a striped tail and a black ball under each foot that he glides on. He goes from nothing to 500 miles an hour in two seconds, runs up walls and over water, and whips up a tornado by running in circles.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Hundreds of strikes at 500 mph",
+     "Vortex made by running in circles",
+     "Runs up walls and across water"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Too fast to hit in the open"
+    ]
+   },
+   "weaknesses": [
+    "Ice, mud and anything slippery under his feet",
+    "Little raw strength",
+    "Sonic attacks"
+   ],
+   "depictions": [
+    {
+     "title": "Ben 10 (2005)",
+     "kind": "source"
+    },
+    {
+     "title": "Ben 10: Alien Force, Ultimate Alien and Omniverse (2008-2014)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Runs up walls and across water"
+   ],
+   "limitations": [
+    "The Omnitrix times out after about ten minutes"
+   ],
+   "sources": [
+    {
+     "url": "https://ben10.fandom.com/wiki/XLR8_(Classic)",
+     "supports": "Ben 10 Wiki: Kineceleran, 500 mph in two seconds, vortexes, running on water, claws and tail, weaknesses."
+    },
+    {
+     "url": "https://www.cbr.com/ben-10-original-aliens-ranked/",
+     "supports": "CBR: the ten original aliens compared, with their powers and sizes."
+    },
+    {
+     "url": "https://comicvine.gamespot.com/profile/denezo/lists/ben-10-characters-heights/105622/",
+     "supports": "Comic Vine fan list of Ben 10 heights."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Reached 500 mph in two seconds.",
+     "citation": "Ben 10 (2005) (Ben 10 Wiki: XLR8)",
+     "depiction": "Ben 10 (2005)",
+     "source": 0
+    },
+    {
+     "claim": "Beat Exo-Skull.",
+     "citation": "Ben 10: Omniverse (Ben 10 Wiki: XLR8)",
+     "depiction": "Ben 10: Alien Force, Ultimate Alien and Omniverse (2008-2014)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "tech",
+     "claim": "The Omnitrix sits on his chest and it made him a Kineceleran, so the gadget is still at work.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The wiki gives no exact figure for his height; the fan list is an estimate."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2027-01-02",
+   "reviewNotes": "Each feat was checked against the cited reference page on 2027-01-02. Campaign rulings are in data/campaign-dispositions/toons-ben10.cjs.",
+   "formDifferences": "The fastest of the first ten. He gains speed, balance and reflexes and loses strength and toughness. The same boy is behind the visor, with the Omnitrix on his chest."
+  },
+  {
+   "id": "toons:Ben Tennyson|Grey Matter",
+   "continuity": "Ben Tennyson of the original Ben 10 continuity: the 2005 series and its sequels Alien Force, Ultimate Alien and Omniverse, aged ten as in the 2005 series; the 2016 reboot is a separate continuity and is not counted; this record covers the Grey Matter form (One of the first ten aliens in the Omnitrix, Ben 10 (2005))",
+   "summary": "Grey Matter is a Galvan, a grey, frog-like alien only a few inches tall and one of the cleverest beings in the galaxy. He takes engines apart from the inside, builds machines from scraps, climbs walls, breathes under water and can steer a much bigger creature by pressing on its nerves.",
+   "offense": {
+    "domains": [
+     "technology"
+    ],
+    "techniques": [
+     "Steers an opponent by its nerves",
+     "Builds and sabotages machines from spare parts",
+     "Climbs walls on padded hands"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Small enough to slip through any gap"
+    ]
+   },
+   "weaknesses": [
+    "A few inches tall and easily caught",
+    "Almost no strength"
+   ],
+   "depictions": [
+    {
+     "title": "Ben 10 (2005)",
+     "kind": "source"
+    },
+    {
+     "title": "Ben 10: Alien Force, Ultimate Alien and Omniverse (2008-2014)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Climbs walls on padded hands"
+   ],
+   "limitations": [
+    "The Omnitrix times out after about ten minutes"
+   ],
+   "sources": [
+    {
+     "url": "https://ben10.fandom.com/wiki/Grey_Matter_(Classic)",
+     "supports": "Ben 10 Wiki: Galvan, a few inches tall, intellect, machines from spare parts, gills, climbing pads, nerve control, feats."
+    },
+    {
+     "url": "https://www.cbr.com/ben-10-original-aliens-ranked/",
+     "supports": "CBR: the ten original aliens compared, with their powers and sizes."
+    },
+    {
+     "url": "https://comicvine.gamespot.com/profile/denezo/lists/ben-10-characters-heights/105622/",
+     "supports": "Comic Vine fan list of Ben 10 heights."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Worked out the alien circuitry of the cyborg bounty hunter Kraab.",
+     "citation": "Ben 10 (2005) (Ben 10 Wiki: Grey Matter)",
+     "depiction": "Ben 10 (2005)",
+     "source": 0
+    },
+    {
+     "claim": "Broke a coolant pipe to freeze the Vreedle Brothers.",
+     "citation": "Ben 10 sequels (Ben 10 Wiki: Grey Matter)",
+     "depiction": "Ben 10: Alien Force, Ultimate Alien and Omniverse (2008-2014)",
+     "source": 0
+    },
+    {
+     "claim": "Repaired a warp-drive engine.",
+     "citation": "Ben 10 sequels (Ben 10 Wiki: Grey Matter)",
+     "depiction": "Ben 10: Alien Force, Ultimate Alien and Omniverse (2008-2014)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "aquatic",
+     "claim": "Has gills and breathes under water, which the Ben 10 Wiki calls amphibious.",
+     "source": 0
+    },
+    {
+     "tag": "tech",
+     "claim": "Takes machines apart from inside, repaired a warp drive and builds devices from spare parts.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The wiki gives no exact figure for his height; the fan list is an estimate."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2027-01-02",
+   "reviewNotes": "Each feat was checked against the cited reference page on 2027-01-02. Campaign rulings are in data/campaign-dispositions/toons-ben10.cjs.",
+   "formDifferences": "Tiny and brilliant. He gains intellect and fine hands and gives up size, strength, speed and toughness, as far as a form is allowed to fall. He still has Ben's nerve and the Omnitrix on his back."
+  },
+  {
+   "id": "toons:Ben Tennyson|Four Arms",
+   "continuity": "Ben Tennyson of the original Ben 10 continuity: the 2005 series and its sequels Alien Force, Ultimate Alien and Omniverse, aged ten as in the 2005 series; the 2016 reboot is a separate continuity and is not counted; this record covers the Four Arms form (One of the first ten aliens in the Omnitrix, Ben 10 (2005))",
+   "summary": "Four Arms is a Tetramand, a red mountain of muscle about twelve feet tall with four arms and four eyes. He lifts trucks, leaps over buildings, shrugs off lasers and fire, and claps all four hands together for a shockwave that flattens a street.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Four-fisted pummel",
+     "Shockwave from clapping his hands",
+     "Leaps several stories high"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Tough red hide that shrugs off lasers and fire"
+    ]
+   },
+   "weaknesses": [
+    "Electricity",
+    "Too big and heavy for tight places",
+    "Slow next to quick opponents"
+   ],
+   "depictions": [
+    {
+     "title": "Ben 10 (2005)",
+     "kind": "source"
+    },
+    {
+     "title": "Ben 10: Alien Force, Ultimate Alien and Omniverse (2008-2014)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Leaps several stories high"
+   ],
+   "limitations": [
+    "The Omnitrix times out after about ten minutes"
+   ],
+   "sources": [
+    {
+     "url": "https://ben10.fandom.com/wiki/Four_Arms_(Classic)",
+     "supports": "Ben 10 Wiki: Tetramand, about 12 feet tall, strength, shockwave clap, leaps, resistance to fire and lasers, weaknesses, fights."
+    },
+    {
+     "url": "https://www.cbr.com/ben-10-original-aliens-ranked/",
+     "supports": "CBR: the ten original aliens compared, with their powers and sizes."
+    },
+    {
+     "url": "https://comicvine.gamespot.com/profile/denezo/lists/ben-10-characters-heights/105622/",
+     "supports": "Comic Vine fan list of Ben 10 heights."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Beat the Tetramand princess Looma in single combat.",
+     "citation": "Ben 10: Omniverse (Ben 10 Wiki: Four Arms)",
+     "depiction": "Ben 10: Alien Force, Ultimate Alien and Omniverse (2008-2014)",
+     "source": 0
+    },
+    {
+     "claim": "Fought the alien-armored biker Rojo in the street.",
+     "citation": "Ben 10 (2005), \"The Alliance\" (Ben 10 Wiki: Four Arms)",
+     "depiction": "Ben 10 (2005)",
+     "source": 0
+    },
+    {
+     "claim": "Leapt seven stories in one jump.",
+     "citation": "Ben 10 (2005) (Ben 10 Wiki: Four Arms)",
+     "depiction": "Ben 10 (2005)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "tech",
+     "claim": "The dial rides on his shoulder; the Omnitrix made this body and will take it back in ten minutes.",
+     "source": 0
+    },
+    {
+     "tag": "giants",
+     "claim": "The Ben 10 Wiki and CBR put him at about twelve feet, well over the eight-foot line.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The wiki gives no exact figure for his height; the fan list is an estimate."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2027-01-02",
+   "reviewNotes": "Each feat was checked against the cited reference page on 2027-01-02. Campaign rulings are in data/campaign-dispositions/toons-ben10.cjs.",
+   "formDifferences": "The strong one. He gains strength, size and toughness and loses speed, balance and fine aim. The personality is Ben at his most sure of himself, with the Omnitrix on a shoulder."
+  },
+  {
+   "id": "toons:Ben Tennyson|Stinkfly",
+   "continuity": "Ben Tennyson of the original Ben 10 continuity: the 2005 series and its sequels Alien Force, Ultimate Alien and Omniverse, aged ten as in the 2005 series; the 2016 reboot is a separate continuity and is not counted; this record covers the Stinkfly form (One of the first ten aliens in the Omnitrix, Ben 10 (2005))",
+   "summary": "Stinkfly is a Lepidopterran, a greenish-yellow insect with four wings, four legs, eyes on stalks and a smell nobody forgets. He flies fast, sprays slime that burns or glues people to the spot, and has a tail sharp enough to cut steel.",
+   "offense": {
+    "domains": [
+     "energy"
+    ],
+    "techniques": [
+     "Sprays sticky slime from his eyestalks",
+     "Dive with a tail that cuts steel",
+     "Flies on four insect wings"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Hard to pin down in the air"
+    ]
+   },
+   "weaknesses": [
+    "Wet or slimed wings ground him",
+    "Electricity",
+    "The smell gives him away"
+   ],
+   "depictions": [
+    {
+     "title": "Ben 10 (2005)",
+     "kind": "source"
+    },
+    {
+     "title": "Ben 10: Alien Force, Ultimate Alien and Omniverse (2008-2014)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Flies on four insect wings"
+   ],
+   "limitations": [
+    "The Omnitrix times out after about ten minutes"
+   ],
+   "sources": [
+    {
+     "url": "https://ben10.fandom.com/wiki/Stinkfly_(Classic)",
+     "supports": "Ben 10 Wiki: Lepidopterran, wings, slime from the eyestalks, blade-like tail, smell, weaknesses."
+    },
+    {
+     "url": "https://www.cbr.com/ben-10-original-aliens-ranked/",
+     "supports": "CBR: the ten original aliens compared, with their powers and sizes."
+    },
+    {
+     "url": "https://comicvine.gamespot.com/profile/denezo/lists/ben-10-characters-heights/105622/",
+     "supports": "Comic Vine fan list of Ben 10 heights."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Cut through steel with his tail.",
+     "citation": "Ben 10 (2005) (Ben 10 Wiki: Stinkfly)",
+     "depiction": "Ben 10 (2005)",
+     "source": 0
+    },
+    {
+     "claim": "Glued enemies to the spot with slime from the air.",
+     "citation": "Ben 10 (2005) (Ben 10 Wiki: Stinkfly)",
+     "depiction": "Ben 10 (2005)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies under his own power on four insect wings, fast enough to carry Gwen and dodge drones.",
+     "source": 0
+    },
+    {
+     "tag": "tech",
+     "claim": "Still carries the Omnitrix on his back, the device that wrote him and can unwrite him.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The wiki gives no exact figure for his height; the fan list is an estimate."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2027-01-02",
+   "reviewNotes": "Each feat was checked against the cited reference page on 2027-01-02. Campaign rulings are in data/campaign-dispositions/toons-ben10.cjs.",
+   "formDifferences": "A light flying insect. He gains flight, agility and a sticky ranged attack and loses strength and toughness. The boy inside hates the smell too, and the Omnitrix comes along."
+  },
+  {
+   "id": "toons:Ben Tennyson|Ripjaws",
+   "continuity": "Ben Tennyson of the original Ben 10 continuity: the 2005 series and its sequels Alien Force, Ultimate Alien and Omniverse, aged ten as in the 2005 series; the 2016 reboot is a separate continuity and is not counted; this record covers the Ripjaws form (One of the first ten aliens in the Omnitrix, Ben 10 (2005))",
+   "summary": "Ripjaws is a Piscciss Volann, a pale grey deep-sea alien with a mouth full of long teeth and a glowing lure over his forehead. Under water his legs join into a tail and he swims like a shark; his jaws bite through steel. On land he dries out and soon struggles to breathe.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Bite that goes through steel",
+     "Claws and tail swipe",
+     "Swims like a shark with his legs joined into a tail"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Tough scaled hide that stands deep-sea pressure"
+    ]
+   },
+   "weaknesses": [
+    "Dries out and suffocates away from water",
+    "Bright light draws and distracts him"
+   ],
+   "depictions": [
+    {
+     "title": "Ben 10 (2005)",
+     "kind": "source"
+    },
+    {
+     "title": "Ben 10: Alien Force, Ultimate Alien and Omniverse (2008-2014)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Swims like a shark with his legs joined into a tail"
+   ],
+   "limitations": [
+    "The Omnitrix times out after about ten minutes"
+   ],
+   "sources": [
+    {
+     "url": "https://ben10.fandom.com/wiki/Ripjaws_(Classic)",
+     "supports": "Ben 10 Wiki: Piscciss Volann, jaws that bite through metal, claws, legs that become a tail, breathing water, drying out on land."
+    },
+    {
+     "url": "https://www.cbr.com/ben-10-original-aliens-ranked/",
+     "supports": "CBR: the ten original aliens compared, with their powers and sizes."
+    },
+    {
+     "url": "https://comicvine.gamespot.com/profile/denezo/lists/ben-10-characters-heights/105622/",
+     "supports": "Comic Vine fan list of Ben 10 heights."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Saved a boat from the Krakken on his first outing.",
+     "citation": "Ben 10 (2005), \"The Krakken\" (Wikipedia: episode list)",
+     "depiction": "Ben 10 (2005)",
+     "source": 0
+    },
+    {
+     "claim": "Held his own against Vulkanus under water.",
+     "citation": "Ben 10 sequels (Ben 10 Wiki: Ripjaws)",
+     "depiction": "Ben 10: Alien Force, Ultimate Alien and Omniverse (2008-2014)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "aquatic",
+     "claim": "Breathes water, and his legs join into a tail so that he swims like a shark; on land he dries out.",
+     "source": 0
+    },
+    {
+     "tag": "tech",
+     "claim": "The Omnitrix is fixed to his chest and keeps him in this shape until it times out.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The wiki gives no exact figure for his height; the fan list is an estimate."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2027-01-02",
+   "reviewNotes": "Each feat was checked against the cited reference page on 2027-01-02. Campaign rulings are in data/campaign-dispositions/toons-ben10.cjs.",
+   "formDifferences": "The sea fighter. He gains bite strength and size and everything that goes with living in water, and loses speed and staying power on dry land. He is the same boy, with the Omnitrix on his chest."
+  },
+  {
+   "id": "toons:Ben Tennyson|Upgrade",
+   "continuity": "Ben Tennyson of the original Ben 10 continuity: the 2005 series and its sequels Alien Force, Ultimate Alien and Omniverse, aged ten as in the 2005 series; the 2016 reboot is a separate continuity and is not counted; this record covers the Upgrade form (One of the first ten aliens in the Omnitrix, Ben 10 (2005))",
+   "summary": "Upgrade is a Galvanic Mechamorph, a living liquid machine in black with green circuit lines and one round green eye. He flows over any device, takes it over and makes it better than it was, fires a beam from his eye, stretches into tools and weapons, and pulls himself back together when he is knocked apart.",
+   "offense": {
+    "domains": [
+     "technology"
+    ],
+    "techniques": [
+     "Plasma beam from his eye",
+     "Merges with machines and improves them",
+     "Shapes his body into tools and weapons",
+     "Electric charges that shock an opponent"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Liquid body that rejoins its separated pieces"
+    ]
+   },
+   "weaknesses": [
+    "Electric shocks from stronger sources",
+    "Magnets, acid and electromagnetic pulses"
+   ],
+   "depictions": [
+    {
+     "title": "Ben 10 (2005)",
+     "kind": "source"
+    },
+    {
+     "title": "Ben 10: Alien Force, Ultimate Alien and Omniverse (2008-2014)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Electric charges that shock an opponent"
+   ],
+   "limitations": [
+    "The Omnitrix times out after about ten minutes"
+   ],
+   "sources": [
+    {
+     "url": "https://ben10.fandom.com/wiki/Upgrade_(Classic)",
+     "supports": "Ben 10 Wiki: Galvanic Mechamorph, merging with and improving machines, plasma beam, shapeshifting, rejoining pieces, electric charges, weaknesses."
+    },
+    {
+     "url": "https://www.cbr.com/ben-10-original-aliens-ranked/",
+     "supports": "CBR: the ten original aliens compared, with their powers and sizes."
+    },
+    {
+     "url": "https://comicvine.gamespot.com/profile/denezo/lists/ben-10-characters-heights/105622/",
+     "supports": "Comic Vine fan list of Ben 10 heights."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Took over and wrecked the Mechadroids.",
+     "citation": "Ben 10 (2005), \"Secrets\" (Ben 10 Wiki: Upgrade)",
+     "depiction": "Ben 10 (2005)",
+     "source": 0
+    },
+    {
+     "claim": "Merged with machines and came out unscathed after repairing them.",
+     "citation": "Ben 10: Destroy All Aliens (Ben 10 Wiki: Upgrade)",
+     "depiction": "Ben 10 (2005)",
+     "source": 0
+    },
+    {
+     "claim": "Took the shape of a Tetramand, extra arms and all.",
+     "citation": "Ben 10: Destroy All Aliens (Ben 10 Wiki: Upgrade)",
+     "depiction": "Ben 10 (2005)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "electric",
+     "claim": "Gives off electric charges strong enough to shock an opponent into submission, in the wiki's list of his powers.",
+     "source": 0
+    },
+    {
+     "tag": "tech",
+     "claim": "He is living technology that merges with any machine, improves it and turns it on its owner.",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Rejoins pieces of himself that are knocked off and comes out of wrecked machines unscathed.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The wiki gives no exact figure for his height; the fan list is an estimate."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2027-01-02",
+   "reviewNotes": "Each feat was checked against the cited reference page on 2027-01-02. Campaign rulings are in data/campaign-dispositions/toons-ben10.cjs.",
+   "formDifferences": "A body of living technology. He gains command over machines, a beam, a stretching shape and the knack of rejoining; magnets and heavy current become dangerous. Ben and the Omnitrix are still in there."
+  },
+  {
+   "id": "toons:Ben Tennyson|Ghostfreak",
+   "continuity": "Ben Tennyson of the original Ben 10 continuity: the 2005 series and its sequels Alien Force, Ultimate Alien and Omniverse, aged ten as in the 2005 series; the 2016 reboot is a separate continuity and is not counted; this record covers the Ghostfreak form (One of the first ten aliens in the Omnitrix, Ben 10 (2005))",
+   "summary": "Ghostfreak is an Ectonurite, a grey phantom-like alien with black lines across his skin and a single eye that slides along them. He passes through walls, turns invisible, flies, slips into other people's bodies and scares them out of their wits. The mind of Zs'Skayr hides in his DNA, which is why Ben came to fear using him.",
+   "offense": {
+    "domains": [
+     "psychic"
+    ],
+    "techniques": [
+     "Possesses an opponent and moves their body",
+     "Claws and hidden tentacles",
+     "Telekinesis"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Intangible: blows pass through him"
+    ]
+   },
+   "weaknesses": [
+    "Has to concentrate to stay intangible",
+    "Heat vision can track him",
+    "The mind of Zs'Skayr waits in his DNA"
+   ],
+   "depictions": [
+    {
+     "title": "Ben 10 (2005)",
+     "kind": "source"
+    },
+    {
+     "title": "Ben 10: Alien Force, Ultimate Alien and Omniverse (2008-2014)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Telekinesis"
+   ],
+   "limitations": [
+    "The Omnitrix times out after about ten minutes"
+   ],
+   "sources": [
+    {
+     "url": "https://ben10.fandom.com/wiki/Ghostfreak",
+     "supports": "Ben 10 Wiki: Ectonurite, intangibility, invisibility, possession, telekinesis, telepathy, flight, living being, weaknesses."
+    },
+    {
+     "url": "https://www.cbr.com/ben-10-original-aliens-ranked/",
+     "supports": "CBR: the ten original aliens compared, with their powers and sizes."
+    },
+    {
+     "url": "https://comicvine.gamespot.com/profile/denezo/lists/ben-10-characters-heights/105622/",
+     "supports": "Comic Vine fan list of Ben 10 heights."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Scared the clown Zombozo until he fell apart.",
+     "citation": "Ben 10 (2005), \"Last Laugh\" (Ben 10 Wiki: Ghostfreak)",
+     "depiction": "Ben 10 (2005)",
+     "source": 0
+    },
+    {
+     "claim": "Defeated the bounty hunter Kraab.",
+     "citation": "Ben 10 (2005), \"Hunted\" (Ben 10 Wiki: Ghostfreak)",
+     "depiction": "Ben 10 (2005)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Floats and flies at speed with no wings, and has no legs to walk on anyway.",
+     "source": 0
+    },
+    {
+     "tag": "psychic",
+     "claim": "Takes over other people's bodies, and the wiki lists telekinesis and telepathy among his powers.",
+     "source": 0
+    },
+    {
+     "tag": "tech",
+     "claim": "Wears the Omnitrix on his chest; it is the device that holds his DNA, and his trouble starts when he gets out of it.",
+     "source": 0
+    },
+    {
+     "tag": "stealth",
+     "claim": "Turns invisible and passes through walls, and used it to frighten Zombozo without being seen.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The wiki gives no exact figure for his height; the fan list is an estimate."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2027-01-02",
+   "reviewNotes": "Each feat was checked against the cited reference page on 2027-01-02. Campaign rulings are in data/campaign-dispositions/toons-ben10.cjs.",
+   "formDifferences": "A phantom. He gains flight, a body that blows pass through, and possession, and loses raw strength. He is Ben with something else whispering in the back of his head, and the Omnitrix on his chest."
+  },
+  {
+   "id": "toons:Ben Tennyson|Alien X",
+   "continuity": "Ben Tennyson of the original Ben 10 continuity: the 2005 series and its sequels Alien Force, Ultimate Alien and Omniverse, aged ten as in the 2005 series; the 2016 reboot is a separate continuity and is not counted; this record covers the Alien X form (The Celestialsapien, first used in \"X = Ben + 2\", Ben 10: Alien Force (2008))",
+   "summary": "Alien X is a Celestialsapien, a silent figure as black as space and full of stars, with three horns and white hands. He can do anything he can think of, up to making a whole universe again after it has been destroyed. The catch is that he may not lift a finger until three minds agree: Bellicus, the voice of rage, Serena, the voice of love, and Ben.",
+   "offense": {
+    "domains": [
+     "reality"
+    ],
+    "techniques": [
+     "Rewrites reality with a thought",
+     "Stops and turns back time",
+     "Creates and recreates matter, up to a universe",
+     "Telekinesis and mind control",
+     "Teleports, duplicates himself and alters his size"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Nearly impossible to harm; survived the end of the universe",
+     "Regrows severed limbs"
+    ]
+   },
+   "weaknesses": [
+    "Cannot act until Serena, Bellicus and Ben agree",
+    "Magic and other Celestialsapiens can affect him",
+    "Osmosians can absorb his power"
+   ],
+   "depictions": [
+    {
+     "title": "Ben 10 (2005)",
+     "kind": "source"
+    },
+    {
+     "title": "Ben 10: Alien Force, Ultimate Alien and Omniverse (2008-2014)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Teleports, duplicates himself and alters his size"
+   ],
+   "limitations": [
+    "The Omnitrix times out after about ten minutes"
+   ],
+   "sources": [
+    {
+     "url": "https://ben10.fandom.com/wiki/Alien_X_(Classic)",
+     "supports": "Ben 10 Wiki: reality, time and space, levitation and flight, teleporting, size change, duplication, telekinesis and mind control, regrown limbs, the vote between Serena and Bellicus, every appearance."
+    },
+    {
+     "url": "https://ben10.fandom.com/wiki/Celestialsapien_(Classic)",
+     "supports": "Ben 10 Wiki: the Celestialsapien species, their powers and the limits on them."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Ben_10:_Omniverse_episodes",
+     "supports": "Wikipedia: Omniverse episodes, \"So Long, and Thanks for All the Smoothies\" and \"Universe vs. Tennyson\"."
+    },
+    {
+     "url": "https://comicvine.gamespot.com/profile/denezo/lists/ben-10-characters-heights/105622/",
+     "supports": "Comic Vine fan list of Ben 10 heights."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Recreated the entire universe after the Annihilaargh destroyed it.",
+     "citation": "Ben 10: Omniverse, \"So Long, and Thanks for All the Smoothies\" (Ben 10 Wiki: Alien X)",
+     "depiction": "Ben 10: Alien Force, Ultimate Alien and Omniverse (2008-2014)",
+     "source": 0
+    },
+    {
+     "claim": "Defeated the Galactic Gladiator, another Celestialsapien, and won the trial over the universe he had made.",
+     "citation": "Ben 10: Omniverse, \"Universe vs. Tennyson\" (Ben 10 Wiki: Alien X)",
+     "depiction": "Ben 10: Alien Force, Ultimate Alien and Omniverse (2008-2014)",
+     "source": 0
+    },
+    {
+     "claim": "Turned back a flood from a broken dam.",
+     "citation": "Ben 10: Alien Force, \"X = Ben + 2\" (Ben 10 Wiki: Alien X)",
+     "depiction": "Ben 10: Alien Force, Ultimate Alien and Omniverse (2008-2014)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Levitates and flies at great speed through open space, in \"The Forge of Creation\" and \"Universe vs. Tennyson\".",
+     "source": 0
+    },
+    {
+     "tag": "psychic",
+     "claim": "Has telekinesis and mind control on the wiki's list of his powers, and holds his own debates inside his head.",
+     "source": 0
+    },
+    {
+     "tag": "tech",
+     "claim": "The Omnitrix sits on the chest of a near-god, and it is the only reason that Ben can be one.",
+     "source": 0
+    },
+    {
+     "tag": "teleport",
+     "claim": "Teleports at will, and sent others across space in \"Universe vs. Tennyson\".",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Grows back severed limbs, as the Celestialsapiens show in \"Universe vs. Tennyson\".",
+     "source": 0
+    },
+    {
+     "tag": "giants",
+     "claim": "Alters his size at will, as shown between Celestialsapiens in \"Universe vs. Tennyson\", though he usually stands about six feet tall.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The wiki gives no exact figure for his height; the fan list is an estimate."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2027-01-02",
+   "reviewNotes": "Each feat was checked against the cited reference page on 2027-01-02. Campaign rulings are in data/campaign-dispositions/toons-ben10.cjs.",
+   "formDifferences": "From a boy with a watch to the most powerful being in the series. Almost every rating jumps, and his reactions and nerve fall, because every move has to be debated and voted on first. Ben is in his teens when he first uses him."
+  }
+ ]
+}

@@ -12,9 +12,9 @@ and need no record.
 
 | | Count |
 | --- | ---: |
-| Catalog forms | 337 |
-| Forms with at least one reviewed decision | 337 |
-| Reviewed form decisions | 4171 |
+| Catalog forms | 348 |
+| Forms with at least one reviewed decision | 348 |
+| Reviewed form decisions | 4336 |
 | Forms with no reviewed decision (follow-up) | 0 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -358,6 +358,17 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | theboys:Hughie Campbell → Temp V Hughie | teleport | red, kids, mortal |
 | theboys:Kimiko → Irradiated Kimiko | healing | red, kids, mortal |
 | toons:Aang → Avatar State Aang | aquatic, ice, flight, fire, giants, kids | magic, psychic, electric, tech, stealth, teleport, healing, red, mortal |
+| toons:Ben Tennyson → Alien X | flight, psychic, tech, teleport, healing, giants, kids | magic, aquatic, fire, ice, electric, stealth, red, mortal |
+| toons:Ben Tennyson → Diamondhead | tech, healing, kids | flight, magic, psychic, aquatic, fire, ice, electric, stealth, teleport, giants, red, mortal |
+| toons:Ben Tennyson → Four Arms | tech, giants, red, kids | flight, magic, psychic, aquatic, fire, ice, electric, stealth, teleport, healing, mortal |
+| toons:Ben Tennyson → Ghostfreak | flight, psychic, tech, stealth, kids | magic, aquatic, fire, ice, electric, teleport, healing, giants, red, mortal |
+| toons:Ben Tennyson → Grey Matter | aquatic, tech, kids | flight, magic, psychic, fire, ice, electric, stealth, teleport, healing, giants, red, mortal |
+| toons:Ben Tennyson → Heatblast | flight, fire, ice, tech, teleport, red, kids | magic, psychic, aquatic, electric, stealth, healing, giants, mortal |
+| toons:Ben Tennyson → Ripjaws | aquatic, tech, kids | flight, magic, psychic, fire, ice, electric, stealth, teleport, healing, giants, red, mortal |
+| toons:Ben Tennyson → Stinkfly | flight, tech, kids | magic, psychic, aquatic, fire, ice, electric, stealth, teleport, healing, giants, red, mortal |
+| toons:Ben Tennyson → Upgrade | electric, tech, healing, kids | flight, magic, psychic, aquatic, fire, ice, stealth, teleport, giants, red, mortal |
+| toons:Ben Tennyson → Wildmutt | tech, kids | flight, magic, psychic, aquatic, fire, ice, electric, stealth, teleport, healing, giants, red, mortal |
+| toons:Ben Tennyson → XLR8 | tech, kids | flight, magic, psychic, aquatic, fire, ice, electric, stealth, teleport, healing, giants, red, mortal |
 | toons:Bugs Bunny → Big Chungus (Bugs Bunny) | teleport | mortal, giants, flight, magic, psychic, aquatic, fire, ice, electric, tech, stealth, healing, red, kids |
 | toons:Elsa → Fifth Spirit Elsa | ice, magic | flight, psychic, aquatic, fire, electric, tech, stealth, teleport, healing, giants, red, kids, mortal |
 | toons:Jafar → Genie Jafar | flight, magic, fire, stealth, giants, red | psychic, aquatic, ice, electric, tech, teleport, healing, kids, mortal |

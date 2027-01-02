@@ -1868,6 +1868,18 @@
  "mcu:Dweller-in-Darkness": ["no", "He devours the souls of others but is a living creature with flesh and blood of his own, neither a ghost nor a risen corpse."],
  "mcu:Great Protector": ["no", "She is alive for the whole film, even after the Dweller has drained most of her soul."],
  "mcu:Dormammu": ["no", "He is an immortal spirit of living flame who was never a dead mortal; being destroyed only sends him away for a while."],
- "mcu:Annihilus": ["no", "Every rebirth gives him a new living body grown from the old one, so he is alive each time."]
+ "mcu:Annihilus": ["no", "Every rebirth gives him a new living body grown from the old one, so he is alive each time."],
+ "toons:Ben Tennyson": ["no", "A living ten-year-old who has never died and come back in the 2005 series."],
+ "toons:Ben Tennyson|Heatblast": ["no", "A living alien whose flame is his life, not the fire of a damned soul."],
+ "toons:Ben Tennyson|Wildmutt": ["no", "Warm, breathing and very much alive, with a nose that runs when he has a cold."],
+ "toons:Ben Tennyson|Diamondhead": ["no", "Living crystal, neither a statue brought to life nor a corpse."],
+ "toons:Ben Tennyson|XLR8": ["no", "As alive as anyone with a racing heart and a big appetite can be."],
+ "toons:Ben Tennyson|Grey Matter": ["no", "A living amphibian-like alien with a quick pulse and quicker mouth."],
+ "toons:Ben Tennyson|Four Arms": ["no", "Loud, hungry and alive, as far from undead as a fighter can get."],
+ "toons:Ben Tennyson|Stinkfly": ["no", "Alive and buzzing, however much he smells like something that died."],
+ "toons:Ben Tennyson|Ripjaws": ["no", "Alive, provided that somebody keeps him wet through the whole fight."],
+ "toons:Ben Tennyson|Upgrade": ["no", "A living machine from a moon brought to life, and nothing that died first."],
+ "toons:Ben Tennyson|Ghostfreak": ["no", "Ben 10 Wiki: \"Ghostfreak is a living being\"; he only looks like a ghost."],
+ "toons:Ben Tennyson|Alien X": ["no", "Outlived the end of the universe without dying, so there was nothing to come back from."]
 };
 })(typeof window!=='undefined'?window:globalThis);

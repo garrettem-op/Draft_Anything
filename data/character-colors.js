@@ -1865,6 +1865,18 @@
     "mcu:Dweller-in-Darkness": ["gray", "Dark gray rhino-like hide"],
     "mcu:Great Protector": ["white", "Pearl white scales with red accents"],
     "mcu:Dormammu": ["orange", "Head of red-orange mystic flame"],
-    "mcu:Annihilus": ["purple", "Purple armor over green insect skin"]
+    "mcu:Annihilus": ["purple", "Purple armor over green insect skin"],
+    "toons:Ben Tennyson": ["green", "Green Omnitrix, eyes and cargo trousers; the shirt is plain white"],
+    "toons:Ben Tennyson|Heatblast": ["orange", "Orange and yellow flame over dark molten rock"],
+    "toons:Ben Tennyson|Wildmutt": ["orange", "Orange fur over the whole body"],
+    "toons:Ben Tennyson|Diamondhead": ["green", "Pale green crystal; the suit is black and white"],
+    "toons:Ben Tennyson|XLR8": ["blue", "Blue skin and striped tail; the helmet and suit are black"],
+    "toons:Ben Tennyson|Grey Matter": ["gray", "Grey skin from head to foot"],
+    "toons:Ben Tennyson|Four Arms": ["red", "Red skin over the whole body"],
+    "toons:Ben Tennyson|Stinkfly": ["green", "Greenish-yellow insect body"],
+    "toons:Ben Tennyson|Ripjaws": ["gray", "Pale grey scales; the suit is black"],
+    "toons:Ben Tennyson|Upgrade": ["black", "Black body with green circuit lines"],
+    "toons:Ben Tennyson|Ghostfreak": ["gray", "Pale grey skin with black lines"],
+    "toons:Ben Tennyson|Alien X": ["black", "Body as black as space, sprinkled with white stars"]
   };
 })(typeof window !== 'undefined' ? window : globalThis);

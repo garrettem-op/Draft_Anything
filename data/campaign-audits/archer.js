@@ -1868,6 +1868,18 @@
  "mcu:Dweller-in-Darkness": ["no", "He is the one who gets shot: Katy puts an arrow in his throat, and he carries no bow himself."],
  "mcu:Great Protector": ["no", "Katy is the archer in that battle; the dragon she helps has claws and water and never handles a bow."],
  "mcu:Dormammu": ["no", "He strikes with bolts of magic from his hands and eyes and never draws a bow."],
- "mcu:Annihilus": ["no", "His ranged weapon is the energy of the Control Rod, and he has never fought with a bow."]
+ "mcu:Annihilus": ["no", "His ranged weapon is the energy of the Control Rod, and he has never fought with a bow."],
+ "toons:Ben Tennyson": ["no", "Throws baseballs rather than arrows, and never takes up a bow."],
+ "toons:Ben Tennyson|Heatblast": ["no", "His ranged attack is a fireball thrown by hand, with no bow in sight."],
+ "toons:Ben Tennyson|Wildmutt": ["no", "Shoots quills from his own back, which is not archery by any reading."],
+ "toons:Ben Tennyson|Diamondhead": ["no", "Flings shards by opening his hand, with no string and no arrow."],
+ "toons:Ben Tennyson|XLR8": ["no", "Would outrun an arrow before he ever thought of shooting one."],
+ "toons:Ben Tennyson|Grey Matter": ["no", "Drawing a bow is beyond arms that short, and no episode asks him to."],
+ "toons:Ben Tennyson|Four Arms": ["no", "Hands that size would snap a bow, and he has never tried one."],
+ "toons:Ben Tennyson|Stinkfly": ["no", "Spits slime at range and has no hands for a bow or an arrow."],
+ "toons:Ben Tennyson|Ripjaws": ["no", "There is no bow in his webbed hands, on land or at any depth."],
+ "toons:Ben Tennyson|Upgrade": ["no", "Fires his beam from the eye and has never bent a bow to do it."],
+ "toons:Ben Tennyson|Ghostfreak": ["no", "An arrow would fall through his hands, and he has never held one."],
+ "toons:Ben Tennyson|Alien X": ["no", "Would have to put an arrow to the vote first, and has never used a bow."]
 };
 })(typeof window!=='undefined'?window:globalThis);

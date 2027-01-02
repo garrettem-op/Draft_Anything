@@ -74,6 +74,10 @@ export function figure(s,o={}){LO=!!o.lo;const P=Z(),H=(...a)=>add(P,'head',...a
  // A head of fire: tongues of flame all round and over the top.
  if(s.face==='flame')for(const[k,c,z]of[[0,dark(skin,.8),-.2],[1,skin,0],[2,hair,.16]])for(let j=0,n=9-k*2;j<n;j++){const a=(j/(n-1)-.5)*(k===2?1.9:3.1),L=(1.05-Math.abs(a)*.2+(j%2?.28:0))*(1-k*.14);Q(CONE(.24,L,6),[Math.sin(a)*.56,.52+Math.cos(a)*(.62+L*.12),z],[k?-.12:-.3,0,-a*.72],null,c,0)}
  if(s.face==='mandibles')for(const x of[-1,1])H(CONE(.1,.5,6),[x*.3,.08,.5],[2.6,0,x*.9],null,dark(skin,1.1));
+ if(s.lure){H(shape('lure'+LO,()=>new T.TubeGeometry(new T.CatmullRomCurve3([[0,1,.1],[0,1.45,.2],[0,1.6,.6],[0,1.35,.92]].map(p=>new T.Vector3(...p))),LO?5:10,.04,6)),[0,0,0],null,null,skin);H(SPH(10,8),[0,1.27,.95],null,[.12,.12,.12],s.lure,2)}
+ if(s.face==='galvan')for(const x of[-1,1])H(SPH(14,10),[x*.31,.57,.44],null,[.29,.32,.14],s.eyes||'#7fd84a'),H(SPH(10,6),[x*.31,.57,.565],null,[.17,.055,.03],ink);
+ if(s.face==='angler')for(let k=-3;k<=3;k++){H(CONE(.045,.34,5),[k*.13,.2,.6],[PI,0,0],null,'#f6f2e4');if(k<3)H(CONE(.042,.3,5),[k*.13+.065,.02,.58],null,null,'#f6f2e4')}
+ if(s.face==='eyeless')for(let k=-3;k<=3;k++)H(CONE(.055,Math.abs(k)===2?.28:.18,5),[k*.14,.36,.57],[PI,0,0],null,'#f6f2e4');
  if(s.rod){Ch(CYL(.07,.07,.72,10),[0,.02,.36],[0,0,PI/2],null,s.rod,1);for(const x of[-1,1])Ch(CYL(.11,.11,.12,10),[x*.36,.02,.36],[0,0,PI/2],null,dark(s.rod,.78),1)}
  if(showHair){
   if(/^(short|side|bun|long|ponytail|buns|pigtails|flat|braid)$/.test(hs))cap(hair);
@@ -198,6 +202,7 @@ export function figure(s,o={}){LO=!!o.lo;const P=Z(),H=(...a)=>add(P,'head',...a
   if(e==='fin')for(const x of[-1,1])H(FLAT('fin',[[0,.2],[.34,.3],[.2,.08],[.36,-.02],[.18,-.1],[.24,-.28],[0,-.16]],.05),[x*.5,.5,-.05],[0,x*.5,0],[x,1,1],skin===TOY?'#4aa8d8':dark(skin,.8));
   if(e==='horns'&&plush)for(const x of[-1,1]){H(CONE(.1,.34,6),[x*.34,1.02,.02],[.1,0,x*-.6],null,s.hornCol||'#e6dcc0');H(CONE(.066,.32,6),[x*.47,1.22,.02],[.1,0,x*.05],null,s.hornCol||'#e6dcc0')}
   if(e==='trumpet')for(const x of[-1,1]){H(CYL(.09,.05,.22,8),[x*.56,.84,-.02],[0,0,x*-.9],null,skin);H(CYL(.06,.06,.03,8),[x*.655,.915,-.02],[0,0,x*-.9],null,dark(skin,.5))}
+  if(e==='stalks')for(const[x,y,r]of[[.3,1.42,.12],[-.3,1.42,.12],[.78,1.25,.2],[-.78,1.25,.2]]){const X=x*.5,Y=.9,L=Math.hypot(x-X,y-Y);H(CYL(.05,.07,L,6),[(x+X)/2,(y+Y)/2,.1],[0,0,-Math.atan2(x-X,y-Y)],null,skin);H(SPH(12,9),[x,y,.12],null,[r,r,r],s.eyes||'#f08a2a');H(SPH(8,6),[x,y,.12+r*.85],null,[r*.42,r*.42,r*.25],'#16161c')}
   if(e==='frog')for(const x of[-1,1]){H(SPH(12,9),[x*.26,.99,.12],null,[.19,.19,.19],skin);H(SPH(11,8),[x*.26,1.01,.2],null,[.15,.15,.13],'#fbfbf4');H(SPH(7,5),[x*.25,1.01,.325],null,[.055,.07,.03],'#16161c')}
   }
  // what grows from the body: wings, tail, shell, tentacles, a second pair of arms, a badge on the chest
@@ -213,7 +218,14 @@ export function figure(s,o={}){LO=!!o.lo;const P=Z(),H=(...a)=>add(P,'head',...a
   const many=drake&&!coil&&s.tentacles>1?s.tentacles:0;
   if(reptile&&!many){for(let k=0;k<9;k++){const u=k/8,r=.3*(1-u)+.05,z=-.25-1.35*u,y=.02-.2*Math.sin(u*PI*.8)+.34*Math.max(0,u-.6);Hi(SPH(10,8),[.22*u*u,y,z],null,[r,r,r*1.15],dark(skin,.95));if(s.dorsal&&k&&k<8)Hi(CONE(.12,.42*(1-u)+.12,4),[.22*u*u,y+r+.04,z],[-.5,0,0],[.5,1,1],s.dorsal,1)}}
   if(drake&&!coil&&!many){if(s.tailFire){Hi(SPH(9,7),[.22,.34,-1.68],null,[.17,.26,.17],s.tailFire,2);Hi(CONE(.13,.4,7),[.22,.64,-1.68],null,null,'#ffd45a',2)}else if(!s.soft)Hi(CONE(.17,.42,4),[.24,.36,-1.72],[-1.1,0,0],[1,1,.35],s.dorsal||dark(skin,.7))}
-  if(s.tail&&!reptile&&!coil)Hi(shape('tail',()=>new T.TubeGeometry(new T.CatmullRomCurve3([[0,.08,-.2],[.05,-.04,-.5],[.14,.08,-.82],[.16,.42,-.95],[.06,.66,-.86]].map(p=>new T.Vector3(...p))),10,.062,6)),[0,0,0],null,null,dark(skin,.95));if(s.tail&&!reptile&&!coil)Hi(SPH(8,6),[.06,.68,-.85],null,[.09,.12,.09],s.earTip||dark(skin,.8));
+  // A stiff tapering tail with bands (XLR8), or one that ends in a blade (Stinkfly).
+  const stiff=(s.tailBands||s.stinger)&&!reptile&&!coil;
+  if(stiff){for(let k=0;k<9;k++){const u=k/8,r=.17*(1-u)+.045;Hi(SPH(9,7),[0,.05+.5*u*u,-.22-1.1*u],null,[r,r,r*1.35],s.tailBands&&k%2?s.tailBands:skin)}if(s.stinger)Hi(CONE(.13,.6,4),[0,.86,-1.38],[-.35,0,0],[.4,1,1],s.stinger,1)}
+  if(s.back==='insect')for(const x of[-1,1])for(const[a,L]of[[.55,1.25],[-.2,1.05]])Ch(SPH(14,8),[x*(.12+Math.cos(a)*L*.5),.16+Math.sin(a)*L*.5,-.36],[0,x*.22,x*a],[L*.52,.2,.025],s.wing||'#dff0c8',1);
+  if(s.starry&&!LO)for(const[b,p]of[['upperarml',0],['upperarmr',0],['lowerarml',0],['lowerarmr',0]])add(P,b,SPH(5,4),[.02,.14,.14],null,[.028,.028,.028],s.starry,2);
+  if(s.starry&&!LO)for(let k=0;k<14;k++){const a=.9+k/13*4.5,y=-.1-.5*((k*7)%5)/5;Ch(SPH(5,4),[Math.sin(a)*(HW+.01),.2+y,Math.cos(a)*.3],null,[.03,.03,.03],s.starry,2)}
+  if(s.watch){add(P,'handslotl',CYL(.16,.16,.13,12),[0,-.13,-.02],null,null,'#23262c',1);add(P,'handslotl',CYL(.1,.1,.08,12),[0,-.13,.15],[PI/2,0,0],null,'#8d95a2',1);add(P,'handslotl',CYL(.062,.062,.1,10),[0,-.13,.16],[PI/2,0,0],null,s.watch,2)}
+  if(s.tail&&!stiff&&!reptile&&!coil)Hi(shape('tail',()=>new T.TubeGeometry(new T.CatmullRomCurve3([[0,.08,-.2],[.05,-.04,-.5],[.14,.08,-.82],[.16,.42,-.95],[.06,.66,-.86]].map(p=>new T.Vector3(...p))),10,.062,6)),[0,0,0],null,null,dark(skin,.95));if(s.tail&&!stiff&&!reptile&&!coil)Hi(SPH(8,6),[.06,.68,-.85],null,[.09,.12,.09],s.earTip||dark(skin,.8));
   if(s.tails)for(let k=0;k<s.tails;k++){const a=s.tails>1?(k/(s.tails-1)-.5)*2.7:0,L=1.6-.35*Math.abs(a)/1.35,x=Math.sin(a),y=Math.cos(a);Hi(SPH(8,8),[x*L*.5,.1+y*L*.5,-.42],[.25,0,-a],[.15,L*.56,.13],k%2?dark(skin,.9):skin);Hi(CONE(.11,.34,7),[x*L*1.02,.1+y*L*1.02,-.55],[.25,0,-a],null,s.earTip||dark(skin,.6))}
   if(s.dorsal&&!coil){const q=drake?.55:1;for(const[y,z,h]of[[.38,-.36,.75],[.04,-.44,.95],[-.3,-.4,.7]])for(const x of[-.17,0,.17])Ch(CONE(.2*q,h*q*(x?.7:1),4),[x,y,z-.14],[-.75,0,-x*2.2],[1,1,.4],s.dorsal,1);H(CONE(.2,.62,4),[0,1,-.4],[-.6,0,0],[q,q,.4],s.dorsal,1)}
   // Long tentacles that lie on the ground round a dragon's body and curl up at the tips: tentacles=<how many>.
@@ -221,7 +233,8 @@ export function figure(s,o={}){LO=!!o.lo;const P=Z(),H=(...a)=>add(P,'head',...a
    for(let i=0;i<=n;i++){const c=q.getPointAt(i/n),w=1-.75*i/n;for(let j=0;j<=r;j++){const m=i*(r+1)+j;p.setXYZ(m,c.x+(p.getX(m)-c.x)*w,c.y+(p.getY(m)-c.y)*w,c.z+(p.getZ(m)-c.z)*w)}}g.computeVertexNormals();return g}),[0,0,0],[0,a,0],[z,1,z],k%2?dark(skin,.84):skin)}
   if(s.tentacles&&!many)for(let k=0;k<7;k++){const a=k/7*PI*2;Hi(shape('tent'+LO,()=>new T.TubeGeometry(new T.CatmullRomCurve3([[.12,.1,0],[.24,-.12,0],[.32,-.28,0],[.52,-.35,0],[.66,-.27,0]].map(p=>new T.Vector3(...p))),LO?6:10,.085,6)),[0,0,0],[0,a+.2,0],null,k%2?dark(skin,.88):skin)}
   if(s.shell){const sh=s.shell>1?1.6:1;Ch(SPH(16,12),[0,-.18,-.24-(sh-1)*.22],null,[.44*sh,.5*sh,.27*sh],s.shellCol||dark(skin,.55));Ch(TOR(.42,.05,5,20),[0,-.18,-.14-(sh-1)*.22],null,[sh,1.12*sh,1],dark(skin,.8))}
-  if(s.arms4)for(const x of[-1,1]){const c=plush||bare?skin:sleeve;Ch(CAP(.08,.26),[x*.42,-.16,.06],[.5,0,x*.75],null,c);Ch(SPH(8,6),[x*.55,-.31,.16],null,[.1,.1,.1],s.gloves||skin)}
+  if(s.arms4>1)for(const x of[-1,1]){Ch(CAP(.12,.34),[x*(HW+.2),-.22,.12],[.45,0,x*.95],null,sleeve);Ch(SPH(9,7),[x*(HW+.45),-.42,.25],null,[.15,.15,.15],s.gloves||skin)}
+  else if(s.arms4)for(const x of[-1,1]){const c=plush||bare?skin:sleeve;Ch(CAP(.08,.26),[x*.42,-.16,.06],[.5,0,x*.75],null,c);Ch(SPH(8,6),[x*.55,-.31,.16],null,[.1,.1,.1],s.gloves||skin)}
   if(s.comb)for(let k=0;k<4;k++)H(SPH(7,5),[0,1.08+Math.sin(k*1.1)*.06,.26-k*.17],null,[.06,.14,.11],'#d63a34');
   if(s.horn)H(CONE(.13,.85,9),[0,1.28,.08],[-.22,0,0],null,s.hornCol||s.helm||'#e6dcc0');
   if(s.ruff)for(const x of[-1,1])for(const[a,l]of[[-.12,.42],[.28,.5],[.68,.46],[1.05,.36]])Ch(CONE(.13,l+.25,5),[x*(.28+Math.cos(a)*l*.55),.24+Math.sin(a)*l*.5,-.1],[0,0,x*(a-PI/2)],[1,1,.45],s.ruff);
@@ -233,7 +246,7 @@ export function figure(s,o={}){LO=!!o.lo;const P=Z(),H=(...a)=>add(P,'head',...a
 const HEADS={2:[[43,2,21]],3:[[-36,9,18],[36,9,18]],6:[[-37,12,15],[37,12,15],[-24,-30,14],[24,-30,14],[0,-40,13]]};
 export const U=.024,torsoWidth=s=>Math.min(.44,15*U*Math.max(.8,Math.min(1.5,s.bulk||1)));
 // The front of the figure as the game draws it in 2D: head on the right half, body on the left. draw = avatars.js draw().
-export function front(s,draw){const c=document.createElement('canvas');c.width=512;c.height=256;const g=c.getContext('2d'),q={skin:TOY,face:'plain',ears:'none',bulk:1,...s,height:1.12,back:null,prop:null,tail:0,shell:0,tentacles:0,heads:0,flat:1,arms4:0,comb:0,spikes:0,horn:0,ghostly:0,shoulders:null,ruff:null,gown:0,bell:0,top:null,crest:null,claws:0};
+export function front(s,draw){const c=document.createElement('canvas');c.width=512;c.height=256;const g=c.getContext('2d'),q={skin:TOY,face:'plain',ears:'none',bulk:1,...s,height:1.12,back:null,prop:null,tail:0,shell:0,tentacles:0,heads:0,lure:null,flat:1,arms4:0,comb:0,spikes:0,horn:0,ghostly:0,shoulders:null,ruff:null,gown:0,bell:0,top:null,crest:null,claws:0};
  const half=(x,o,f)=>{g.save();g.beginPath();g.rect(x,0,256,256);g.clip();f();draw(g,o,0,0,100,{bust:x>0});g.restore()};
  // 64 x 64 units each: the body from y -4 to 60, the head from -54 to 10 (a bust is drawn 21 lower)
  half(0,{...q,aura:null,face:'plain',headgear:null,hairStyle:'none',ears:'none',robe:s.gown?null:s.robe||null,...(s.gown?{legs:s.robe,boots:s.robe}:{})},()=>{g.translate(128,16+22.5*4);g.scale(4.6*torsoWidth(s)/(15*U*q.bulk),4.7);g.translate(0,-24)});

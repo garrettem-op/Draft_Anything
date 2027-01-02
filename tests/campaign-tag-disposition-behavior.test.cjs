@@ -70,6 +70,8 @@ const EXPECTED_BASE=[
   // Spawn (2026-12-17)
   ['games:Spawn','flight',true],['games:Spawn','teleport',true],['games:Spawn','healing',true],['games:Spawn','red',true],['games:Spawn','mortal',false],['games:Spawn','ice',false],['games:Spawn','giants',false],
   // Thanos's Black Order (2026-12-16)
+  // Ben Tennyson and his first ten aliens plus Alien X (2027-01-02).
+  ["toons:Ben Tennyson","tech",true],["toons:Ben Tennyson","kids",true],["toons:Ben Tennyson","fire",false],["toons:Ben Tennyson","flight",false],
   // Dormammu and Annihilus (2027-01-01).
   ["mcu:Dormammu","magic",true],["mcu:Dormammu","red",true],["mcu:Dormammu","giants",true],["mcu:Dormammu","healing",true],["mcu:Dormammu","stealth",false],
   ["mcu:Annihilus","tech",true],["mcu:Annihilus","healing",true],["mcu:Annihilus","psychic",true],["mcu:Annihilus","magic",false],["mcu:Annihilus","giants",false],
@@ -163,7 +165,7 @@ test('sweep: every ledger decision (196 bases x 16 tags, 47 forms x 16 tags, Inv
     }
   }
   assert.equal([...grounded].filter(k=>!k.includes('|')).length,99);assert.equal([...grounded].filter(k=>k.includes('|')).length,31);
-  assert.equal(bases,1510);assert.equal(forms,334);assert.equal(cells,1844*16);
+  assert.equal(bases,1511);assert.equal(forms,345);assert.equal(cells,1856*16);
 });
 
 test('Ghost Protocol: Black Panther and all three of his forms qualify for stealth (Sambisa ambush, Civil War)',()=>{

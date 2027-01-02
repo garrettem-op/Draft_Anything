@@ -93057,6 +93057,618 @@ const notes={
    "Belle is a young woman in the Disney Beauty and the Beast series, not a child, teenager or student hero."
   ]
  },
+ "toons:Ben Tennyson": {
+  "flight": [
+   "no",
+   "Cannot fly as himself; on the ground he is a boy on foot until the watch gives him an alien with wings or a jet of flame."
+  ],
+  "magic": [
+   "no",
+   "The watch is Galvan engineering; spells are the business of his cousin Gwen and of Hex, and he casts none."
+  ],
+  "psychic": [
+   "no",
+   "Reads nobody's mind and moves nothing by thought; only some of the aliens can do that, and those are ruled on separately."
+  ],
+  "aquatic": [
+   "no",
+   "He swims like any boy and needs air; breathing water belongs to his alien Ripjaws rather than to him."
+  ],
+  "fire": [
+   "no",
+   "Fire comes with Heatblast alone; as Ben he has a backpack, a big mouth and a watch."
+  ],
+  "ice": [
+   "no",
+   "Cold is no power of the boy; it turned up once, when he had a cold while being Heatblast."
+  ],
+  "electric": [
+   "no",
+   "A hit to the watch can give off a green pulse, but he neither makes nor steers electricity himself."
+  ],
+  "stealth": [
+   "no",
+   "Charges in shouting the name of his alien; sneaking is something Gwen has to remind him about."
+  ],
+  "teleport": [
+   "no",
+   "Travels in his grandfather's camper van, the Rust Bucket, and cannot blink from place to place."
+  ],
+  "healing": [
+   "no",
+   "Bruises and a broken arm healed at a normal boy's pace; the watch repairs the disguise, not the child."
+  ],
+  "giants": [
+   "no",
+   "Stands about 4 ft 8 in, the height of an ordinary ten-year-old, far below the eight-foot line."
+  ],
+  "women": [
+   "no",
+   "Ben is a boy, called he and him through four series; the girl in the van is his cousin Gwen."
+  ],
+  "red": [
+   "no",
+   "Known for a white T-shirt with a black stripe, green trousers and a green watch; no red in the design."
+  ],
+  "mortal": [
+   "no",
+   "With a device on his wrist that makes him into alien heroes, he is no ordinary person in any fight that counts."
+  ]
+ },
+ "toons:Ben Tennyson|Alien X": {
+  "magic": [
+   "no",
+   "His power is that of his species over reality itself; magic is listed as something that can be used against him."
+  ],
+  "aquatic": [
+   "no",
+   "Turned back a flood by turning back events; water is no element of his and he does not live in it."
+  ],
+  "fire": [
+   "no",
+   "Made every star there is, yet flame is not among his named powers and he throws none."
+  ],
+  "ice": [
+   "no",
+   "The cold of space is where he lives; no freezing attack is recorded for him."
+  ],
+  "electric": [
+   "no",
+   "Commands everything in general and lightning in no particular scene."
+  ],
+  "stealth": [
+   "no",
+   "Stands still and shines; he sees through mountains but has no need to hide behind them."
+  ],
+  "women": [
+   "no",
+   "Ben as a male Celestialsapien; Serena is one of the voices inside him and not the body."
+  ],
+  "red": [
+   "no",
+   "Black as space with white stars and green eyes, and nothing red."
+  ],
+  "mortal": [
+   "no",
+   "A being who can make a universe is the least mortal entry in the whole game."
+  ]
+ },
+ "toons:Ben Tennyson|Diamondhead": {
+  "flight": [
+   "no",
+   "Solid crystal and heavy with it; he stands his ground, or raises himself on a pillar at best."
+  ],
+  "magic": [
+   "no",
+   "His crystals grow by Petrosapien nature, and no charm or ritual is involved."
+  ],
+  "psychic": [
+   "no",
+   "Lifts and bursts only the crystal he made himself; minds and other objects are beyond him."
+  ],
+  "aquatic": [
+   "no",
+   "Sinks like the stone he is, and nothing in his record happens under the sea."
+  ],
+  "fire": [
+   "no",
+   "Withstands heat well, but what leaves his hands is crystal and never flame."
+  ],
+  "ice": [
+   "no",
+   "The shards look like ice and are mineral; there is no cold in them."
+  ],
+  "electric": [
+   "no",
+   "Energy bolts bounce off him; he makes no current of his own."
+  ],
+  "stealth": [
+   "no",
+   "Seven feet of glittering green crystal with a habit of taking hits in the open."
+  ],
+  "teleport": [
+   "no",
+   "Covers ground at a heavy walk and has never skipped the distance between two points."
+  ],
+  "giants": [
+   "no",
+   "About 6 ft 6 in to 6 ft 10 in on the height list, which is big and still under eight feet."
+  ],
+  "women": [
+   "no",
+   "Ben as a male Petrosapien, with a deep voice and he and him throughout."
+  ],
+  "red": [
+   "no",
+   "Pale green crystal in a black and white suit, with nothing red on him."
+  ],
+  "mortal": [
+   "no",
+   "A man of near-diamond who throws spikes out of the ground is well past mortal."
+  ]
+ },
+ "toons:Ben Tennyson|Four Arms": {
+  "flight": [
+   "no",
+   "Jumps seven stories and comes down again; it is a leap, with a crater at the end of it."
+  ],
+  "magic": [
+   "no",
+   "Muscle is the whole explanation; there is no spell in a Tetramand."
+  ],
+  "psychic": [
+   "no",
+   "Solves things with fists, all four of them, and never by reading or moving with the mind."
+  ],
+  "aquatic": [
+   "no",
+   "Heavy, dry-land muscle with no gills and no feat under water."
+  ],
+  "fire": [
+   "no",
+   "His hide resists fire, and that is protection, not a flame of his own."
+  ],
+  "ice": [
+   "no",
+   "There is nothing cold about him, in temper or in the way he attacks."
+  ],
+  "electric": [
+   "no",
+   "Electricity is the listed way to hurt him, which rules it out as his own weapon."
+  ],
+  "stealth": [
+   "no",
+   "Twelve feet tall, bright red and fond of shouting his own name."
+  ],
+  "teleport": [
+   "no",
+   "Arrives by leaping and landing hard, never by appearing out of nowhere."
+  ],
+  "healing": [
+   "no",
+   "Endures a great deal because his hide is thick; the record shows no fast healing."
+  ],
+  "women": [
+   "no",
+   "Ben as a male Tetramand, moustache-sized ego included, and always he."
+  ],
+  "mortal": [
+   "no",
+   "Four arms and the strength to throw a truck are plain enough proof."
+  ]
+ },
+ "toons:Ben Tennyson|Ghostfreak": {
+  "magic": [
+   "no",
+   "Looks like a haunting and is alien biology; Ectonurites are a species, not a spell."
+  ],
+  "aquatic": [
+   "no",
+   "Drifts through water as he does through walls, without living in it or moving it."
+  ],
+  "fire": [
+   "no",
+   "Sunlight burns the real Ectonurites; fire is no tool of his."
+  ],
+  "ice": [
+   "no",
+   "The chill he gives people is fear, with no drop in temperature recorded."
+  ],
+  "electric": [
+   "no",
+   "Fires no lightning and carries no charge; he works through fright and possession."
+  ],
+  "teleport": [
+   "no",
+   "Slips through walls at flying pace; he has to travel the distance, seen or not."
+  ],
+  "healing": [
+   "no",
+   "Avoids harm by letting it pass through him; the regrown skin on the wiki page was the work of Zs'Skayr, not Ben."
+  ],
+  "giants": [
+   "no",
+   "About 5 ft 9 in to 5 ft 10 in on the height list, the size of a man."
+  ],
+  "women": [
+   "no",
+   "Ben as a male Ectonurite, called he, with a whisper of a voice."
+  ],
+  "red": [
+   "no",
+   "Grey skin, black lines and a purple eye, and no red in any of it."
+  ],
+  "mortal": [
+   "no",
+   "An invisible phantom who walks through walls and wears other people is no mortal."
+  ]
+ },
+ "toons:Ben Tennyson|Grey Matter": {
+  "flight": [
+   "no",
+   "Falls off things rather than flying; his way up a wall is by the pads on his fingers."
+  ],
+  "magic": [
+   "no",
+   "Science is his whole nature; he would want to take a wizard's wand apart to see the wiring."
+  ],
+  "psychic": [
+   "no",
+   "Works a big creature by pinching its nerves from inside, which is anatomy and not telepathy."
+  ],
+  "fire": [
+   "no",
+   "Understands combustion perfectly and produces none of it himself."
+  ],
+  "ice": [
+   "no",
+   "Froze the Vreedle Brothers by breaking a coolant pipe, which is plumbing and not a power."
+  ],
+  "electric": [
+   "no",
+   "Rewires circuits with his hands; the current belongs to the machine."
+  ],
+  "stealth": [
+   "no",
+   "Fits through a keyhole, yet his cited feats are of building and sabotage; no sneaking mission is named for him."
+  ],
+  "teleport": [
+   "no",
+   "Crosses a room on foot, which takes him a while at his size."
+  ],
+  "healing": [
+   "no",
+   "A few inches of soft Galvan, with no quick healing noted and every reason to wish for it."
+  ],
+  "giants": [
+   "no",
+   "The smallest of the ten at 4 to 6 inches, the exact opposite of a giant."
+  ],
+  "women": [
+   "no",
+   "Ben as a male Galvan, he and him, in a very high and precise voice."
+  ],
+  "red": [
+   "no",
+   "Grey all over in a small white and black suit, without a trace of red."
+  ],
+  "mortal": [
+   "no",
+   "An alien genius who fits in a coffee mug is not an ordinary human being."
+  ]
+ },
+ "toons:Ben Tennyson|Heatblast": {
+  "magic": [
+   "no",
+   "His fire is the biology of a Pyronite from the star Pyros, not a spell or an enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "Hot-headed in every sense, yet he reads no minds and moves nothing except with flame."
+  ],
+  "aquatic": [
+   "no",
+   "Water is the quickest way to put him out, so the sea is the last place he would go."
+  ],
+  "electric": [
+   "no",
+   "Throws heat and flame, and once cold, but never lightning or an electric charge."
+  ],
+  "stealth": [
+   "no",
+   "A walking bonfire lights up the night and leaves scorched footprints, which makes hiding hopeless."
+  ],
+  "healing": [
+   "no",
+   "Drinking in heat makes him stronger, but the page credits him with no regrowth of wounds or lost limbs."
+  ],
+  "giants": [
+   "no",
+   "About 6 ft 3 in to 6 ft 6 in on the height list, tall for a man and well short of a giant."
+  ],
+  "women": [
+   "no",
+   "Ben as a male Pyronite, spoken of as he; nothing about the alien changes that."
+  ],
+  "mortal": [
+   "no",
+   "A creature of living magma that throws fire is as far from an ordinary mortal as a body can be."
+  ]
+ },
+ "toons:Ben Tennyson|Ripjaws": {
+  "flight": [
+   "no",
+   "At home in the deep and clumsy out of it; the air has nothing for him, not even breath."
+  ],
+  "magic": [
+   "no",
+   "A fish from an ocean world, with teeth where a sorcerer would have spells."
+  ],
+  "psychic": [
+   "no",
+   "The lure on his head draws eyes, not thoughts, and he moves things with his jaws."
+  ],
+  "fire": [
+   "no",
+   "Heat dries him out faster, so fire is something he has to run from."
+  ],
+  "ice": [
+   "no",
+   "Lives in cold water without ever freezing anyone or anything himself."
+  ],
+  "electric": [
+   "no",
+   "A deep-sea light is not an electric eel's shock; he bites instead."
+  ],
+  "stealth": [
+   "no",
+   "His lure glows in the dark and his teeth show when he smiles; ambush is not in his cited feats."
+  ],
+  "teleport": [
+   "no",
+   "Swims there, like any fish, and cannot skip the water in between."
+  ],
+  "healing": [
+   "no",
+   "Water revives him when he is dry, which is comfort rather than wounds closing."
+  ],
+  "giants": [
+   "no",
+   "About 6 ft 9 in on the height list, or some feet more with the tail out; counted by his standing height."
+  ],
+  "women": [
+   "no",
+   "Ben as a male Piscciss Volann, he and him, between gasps for water."
+  ],
+  "red": [
+   "no",
+   "Grey-green scales and a black suit, without any red on show."
+  ],
+  "mortal": [
+   "no",
+   "A seven-foot fish man who eats metal is no ordinary mortal at all."
+  ]
+ },
+ "toons:Ben Tennyson|Stinkfly": {
+  "magic": [
+   "no",
+   "An alien bug with an alien stink; nothing about him was ever enchanted."
+  ],
+  "psychic": [
+   "no",
+   "Smells trouble coming, but hears no thoughts and lifts only what his legs can hold."
+  ],
+  "aquatic": [
+   "no",
+   "Wet wings are his listed weakness, so he keeps well away from water."
+  ],
+  "fire": [
+   "no",
+   "Some of his slime is said to burn, yet it is a chemical spray and no flame is thrown."
+  ],
+  "ice": [
+   "no",
+   "Shoots goo at body temperature, without any frost or ice in it."
+  ],
+  "electric": [
+   "no",
+   "An electric shock knocks him out of the air, and he has none to give back."
+  ],
+  "stealth": [
+   "no",
+   "You can smell him before you see him, which is the joke in his name."
+  ],
+  "teleport": [
+   "no",
+   "Buzzes from place to place in full view and in every position in between."
+  ],
+  "healing": [
+   "no",
+   "A fragile flyer who stays down when he is hit, with no regrowth in his record."
+  ],
+  "giants": [
+   "no",
+   "About 5 ft 3 in to 5 ft 6 in, person-sized for an insect and nothing near eight feet."
+  ],
+  "women": [
+   "no",
+   "Ben as a male Lepidopterran, called he in every line of dialogue."
+  ],
+  "red": [
+   "no",
+   "Yellow-green like something from the back of the fridge, and not red."
+  ],
+  "mortal": [
+   "no",
+   "A man-sized flying insect that spits glue cannot pass for an ordinary mortal."
+  ]
+ },
+ "toons:Ben Tennyson|Upgrade": {
+  "flight": [
+   "no",
+   "Stretches into a parachute and glides down when he falls; that slows a drop and is not flight."
+  ],
+  "magic": [
+   "no",
+   "Built by Azmuth's science on Galvan B, and every trick he has is engineering."
+  ],
+  "psychic": [
+   "no",
+   "Talks to machines by joining with them; living minds stay closed to him."
+  ],
+  "aquatic": [
+   "no",
+   "Needs no air, so water does him no harm, but he neither lives in it nor commands it."
+  ],
+  "fire": [
+   "no",
+   "The eye fires plasma, a green beam of energy, and no flames are attributed to him."
+  ],
+  "ice": [
+   "no",
+   "Runs warm like any computer and has no cooling or freezing attack."
+  ],
+  "stealth": [
+   "no",
+   "Could hide inside a laptop, and did so to play games; no infiltration mission is cited for him."
+  ],
+  "teleport": [
+   "no",
+   "Flows and stretches from place to place, and needs a wire to travel along even at his quickest."
+  ],
+  "giants": [
+   "no",
+   "About 6 ft 7 in in his own shape; the vehicles he takes over are bigger, but they are not his body."
+  ],
+  "women": [
+   "no",
+   "Ben as a male Mechamorph, he and him, with one round eye and no mouth."
+  ],
+  "red": [
+   "no",
+   "Black and green are the only colors on him, whichever machine he wears."
+  ],
+  "mortal": [
+   "no",
+   "Liquid metal with a laser for an eye does not pass for an ordinary person."
+  ]
+ },
+ "toons:Ben Tennyson|Wildmutt": {
+  "flight": [
+   "no",
+   "Runs, climbs and leaps on four paws; nothing about the beast leaves the ground for longer than a jump."
+  ],
+  "magic": [
+   "no",
+   "An alien animal with sharp senses, not an enchanted one; no spell is part of his kit."
+  ],
+  "psychic": [
+   "no",
+   "Finds people by nose and ear rather than by mind, and cannot even speak to them."
+  ],
+  "aquatic": [
+   "no",
+   "A burrower and climber of a dry, dark world, with gills that smell the air instead of breathing water."
+  ],
+  "fire": [
+   "no",
+   "Bites and claws; the orange coat looks like a flame and burns nothing."
+  ],
+  "ice": [
+   "no",
+   "Cold is his enemy: a head cold blocks the gills and leaves him helpless."
+  ],
+  "electric": [
+   "no",
+   "Scratches, bites and throws quills, with no charge of any kind in him."
+  ],
+  "stealth": [
+   "no",
+   "Tracks others superbly but growls, crashes and drools on the way; the hunting is loud."
+  ],
+  "teleport": [
+   "no",
+   "Gets where he is going by running and digging, with a tunnel behind him to prove it."
+  ],
+  "healing": [
+   "no",
+   "Tough enough to walk away from a falling tower, but the record shows no wound closing on him."
+  ],
+  "giants": [
+   "no",
+   "About 5 ft 3 in to 5 ft 6 in on the height list, the bulk of a big gorilla rather than a giant."
+  ],
+  "women": [
+   "no",
+   "Ben as a male Vulpimancer, called he by Gwen and Max even when he only growls."
+  ],
+  "red": [
+   "no",
+   "Bright orange from nose to tail; the owner's red list does not stretch to orange fur."
+  ],
+  "mortal": [
+   "no",
+   "An eyeless alien beast that rips the roofs off cars is nobody's idea of an ordinary person."
+  ]
+ },
+ "toons:Ben Tennyson|XLR8": {
+  "flight": [
+   "no",
+   "Runs up walls and over lakes at full speed, but always with something under his feet."
+  ],
+  "magic": [
+   "no",
+   "Kineceleran muscle and frictionless feet explain the speed; there is no magic in it."
+  ],
+  "psychic": [
+   "no",
+   "Thinks fast and talks fast, without hearing or moving anything by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Skims across the top of the water and would sink if he stopped; he has no life below it."
+  ],
+  "fire": [
+   "no",
+   "Running hot is only an expression: no flame comes off him, whatever his speed."
+  ],
+  "ice": [
+   "no",
+   "Ice is exactly what trips him up, so he avoids it instead of making it."
+  ],
+  "electric": [
+   "no",
+   "The crackle viewers draw behind speedsters is not his; he makes wind, not current."
+  ],
+  "stealth": [
+   "no",
+   "Arrives in a gust that blows papers off desks; he relies on not being caught, not on being unseen."
+  ],
+  "teleport": [
+   "no",
+   "It only looks like vanishing: he crosses every yard in between, very quickly."
+  ],
+  "healing": [
+   "no",
+   "Takes damage badly and has no quick healing, a known gap next to other speedsters."
+  ],
+  "giants": [
+   "no",
+   "About 5 ft 7 in when he stands up straight, and lower in his running crouch."
+  ],
+  "women": [
+   "no",
+   "Ben as a male Kineceleran, referred to as he in every episode."
+  ],
+  "red": [
+   "no",
+   "Blue skin, black suit and a green-lit dial; red has no place in the design."
+  ],
+  "mortal": [
+   "no",
+   "Nobody mortal does five hundred miles an hour on foot, or stops as suddenly."
+  ]
+ },
  "toons:Blossom": {
   "magic": [
    "no",

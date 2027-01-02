@@ -57,7 +57,7 @@
    mcu:"Miles Morales|Groot|Kitty Pryde",
    muppets:"Elmo|Abby Cadabby|Zoe|Baby Bear|Robin the Frog|Curly Bear|Ji-Young|Little Bird|Big Bird|Grover|Mr. Snuffleupagus|Prairie Dawn|Roosevelt Franklin|Rosita|Telly Monster|Bean Bunny|Cotterpin Doozer",
    games:"Atreus|Ellie|Ness|Ash Ketchum|Link|Amy Rose|Chrono|Kirby|Knuckles|Mega Man|Sonic the Hedgehog|Sora|Spyro|Tails|Sakura Kasugano",
-   toons:"Dash|Violet|Bluey|Bart Simpson|Lisa Simpson|Morty|Blossom|Bubbles|Buttercup|Aang|Katara|Toph Beifong|Sokka|Zuko|Lilo|Charlie Brown|Lucy van Pelt|Peppermint Patty|Peter Pan|Dexter|Flame Princess|Donatello|Fred Jones|Leonardo|Michelangelo|Moana|Mulan|Raphael|Shaggy|Simba|Snow White|Velma",
+   toons:"Dash|Violet|Bluey|Bart Simpson|Lisa Simpson|Morty|Blossom|Bubbles|Buttercup|Aang|Katara|Toph Beifong|Sokka|Zuko|Lilo|Charlie Brown|Lucy van Pelt|Peppermint Patty|Peter Pan|Dexter|Flame Princess|Donatello|Fred Jones|Leonardo|Michelangelo|Moana|Mulan|Raphael|Shaggy|Simba|Snow White|Velma|Ben Tennyson",
    starwars:"Grogu|Omega|Ezra Bridger|Wicket"
  },
  mortal:{

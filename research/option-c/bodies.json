@@ -897,6 +897,54 @@
   "mcu:Annihilus": {
    "grade": "extreme",
    "mechanism": "Armored insect exoskeleton that resists heavy blows, heat and vacuum"
+  },
+  "toons:Ben Tennyson": {
+   "grade": "hardy",
+   "mechanism": "Changes shape to suit the threat"
+  },
+  "toons:Ben Tennyson|Heatblast": {
+   "grade": "superhuman",
+   "mechanism": "Magma body that absorbs heat and fire"
+  },
+  "toons:Ben Tennyson|Wildmutt": {
+   "grade": "superhuman",
+   "mechanism": "Hears and smells an attack before it lands"
+  },
+  "toons:Ben Tennyson|Diamondhead": {
+   "grade": "extreme",
+   "mechanism": "Crystal body that turns aside blades and energy beams"
+  },
+  "toons:Ben Tennyson|XLR8": {
+   "grade": "hardy",
+   "mechanism": "Too fast to hit in the open"
+  },
+  "toons:Ben Tennyson|Grey Matter": {
+   "grade": "hardy",
+   "mechanism": "Small enough to slip through any gap"
+  },
+  "toons:Ben Tennyson|Four Arms": {
+   "grade": "extreme",
+   "mechanism": "Tough red hide that shrugs off lasers and fire"
+  },
+  "toons:Ben Tennyson|Stinkfly": {
+   "grade": "hardy",
+   "mechanism": "Hard to pin down in the air"
+  },
+  "toons:Ben Tennyson|Ripjaws": {
+   "grade": "superhuman",
+   "mechanism": "Tough scaled hide that stands deep-sea pressure"
+  },
+  "toons:Ben Tennyson|Upgrade": {
+   "grade": "superhuman",
+   "mechanism": "Liquid body that rejoins its separated pieces"
+  },
+  "toons:Ben Tennyson|Ghostfreak": {
+   "grade": "superhuman",
+   "mechanism": "Intangible: blows pass through him"
+  },
+  "toons:Ben Tennyson|Alien X": {
+   "grade": "extreme",
+   "mechanism": "Nearly impossible to harm; survived the end of the universe"
   }
  },
  "noDurability": {

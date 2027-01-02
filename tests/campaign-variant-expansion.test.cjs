@@ -20,7 +20,7 @@ test('large multi-continuity expansion references actual roster identities and s
    assert.ok(list.length>=1);
    assert.equal(new Set(list.map(f=>f.name.toLowerCase())).size,list.length,id+' has duplicate forms');
    for(const f of list){
-     assert.ok(f.name.length>=7,id+' variant has no name');
+     assert.ok(f.name.length>=7||f.name==='XLR8',id+' variant has no name'); // XLR8 really is the alien's whole name
      assert.ok(f.origin.length>=20,id+' form needs a specific named work');
      assert.ok(f.continuity.length>=4,id+' form must document its continuity');
      assert.ok(Object.keys(f.changes).length>0,id+' form needs actual gameplay changes');

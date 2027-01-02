@@ -477,6 +477,18 @@ toons:Pink Diamond | fists | Shattering scream = sonic #ff8fd8 | Healing tears =
 toons:Lapis Lazuli | water | Water fist = construct #5fb4ff | Water clone = water
 toons:Amethyst | whip #b06cff | Whip lash = whip #b06cff | Spin dash = spin #b06cff
 toons:The Iron Giant | brute | Defensive ray = beam #ff5a5a pose:gaze | Iron fist = smash #dfe7f2 fin:hook
+toons:Ben Tennyson | hand | Omnitrix quick change = orb #5fd94a | Alien haymaker = smash #5fd94a fin:hook
+toons:Ben Tennyson|Heatblast | fire #ff8a24 | Pyronite fire blast = fire #ff8a24 | Fire tornado = fire #ffb52e pose:swirl
+toons:Ben Tennyson|Wildmutt | beast | Vulpimancer pounce = claw #e8792a | Quill volley = throw #ffb066 rain as:needle
+toons:Ben Tennyson|Diamondhead | ice #9fe0c4 | Petrosapien crystal spikes = ice #9fe0c4 rain | Crystal wall = quake #9fe0c4
+toons:Ben Tennyson|XLR8 | hand | Kineceleran blitz = blitz #4fb4f0 | Whirlwind run = wind #9fd4ff pose:swirl
+toons:Ben Tennyson|Grey Matter | hand | Galvan nerve pinch = grip #7fd84a | Machine sabotage = lightning #9fe0ff
+toons:Ben Tennyson|Four Arms | brute | Tetramand four-fist pummel = smash #ff7a5a fin:hook | Four-handed thunderclap = sonic #ffd0a0 pose:both
+toons:Ben Tennyson|Stinkfly | swoop | Lepidopterran slime spray = toxin #b8d83a | Tail-blade dive = blade #d8f07a sky
+toons:Ben Tennyson|Ripjaws | beast | Piscciss Volann jaw crush = claw #c8ff7a | Tail-fin sweep = wave #58b8ff
+toons:Ben Tennyson|Upgrade | beam #5fe04a | Mechamorph plasma beam = beam #5fe04a pose:gaze | Machine takeover = lightning #5fe04a pose:both
+toons:Ben Tennyson|Ghostfreak | shadow #a65cff | Ectonurite possession = shadow #a65cff pose:both | Phantom claws = claw #c9cdd2
+toons:Ben Tennyson|Alien X | cosmic #cfe0ff | Motion carried = reality #5fe04a pose:both | Cosmic standstill = cosmic #cfe0ff pose:both
 toons:Captain Planet | fists | Elemental fist = smash #7dff9a fin:hook | Element shift = fire pose:both
 // Video games (every identity, 2026-12-27). Whoever has been in Super Smash Bros. uses a special move from there where the
 // engine only has a label. Final Smashes are finishers, not special attacks.

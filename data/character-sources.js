@@ -1360,6 +1360,7 @@ window.DA_CHARACTER_SOURCES = {
   "toons:Bart Simpson": ["The Simpsons (1989)","Homer's skateboarding, prank-pulling ten-year-old son."],
   "toons:Beast": ["Beauty and the Beast (1991)","A prince cursed into a beast until he can learn to love and be loved.","https://en.wikipedia.org/wiki/Beauty_and_the_Beast_(1991_film)"],
   "toons:Belle": ["Beauty and the Beast (1991)","A book-loving young woman from a French village who sees past the Beast's curse.","https://en.wikipedia.org/wiki/Beauty_and_the_Beast_(1991_film)"],
+  "toons:Ben Tennyson": ["Ben 10 (2005)","A ten-year-old who finds the Omnitrix, a watch from space that turns him into alien heroes.","https://en.wikipedia.org/wiki/Ben_Tennyson"],
   "toons:Blossom": ["The Powerpuff Girls (1998)","The pink, red-haired leader of the Powerpuff Girls of Townsville."],
   "toons:Bluey": ["Bluey (2018)","A six-year-old Blue Heeler puppy in Brisbane who loves imaginative games."],
   "toons:Bluto": ["Popeye the Sailor (1933)","Popeye's huge, bearded bully rival for Olive Oyl.","https://popeye.com/About/"],
