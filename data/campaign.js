@@ -410,7 +410,7 @@ function campaignEligibleStageIds(sport){
 }
 // With the God-tier limit on, both lineups together can only use so many God-tier characters.
 function campaignUsableCount(cands,v=S.campaign){
-  if(v?.godCap===false||typeof DA_TIER_FILTER==='undefined')return cands.length;
+  if(v?.godCap===false||typeof DA_TIER_FILTER==='undefined'||DA_TIER_FILTER.godOnly(v?.tiers||'all'))return cands.length;
   const gods=cands.filter(DA_TIER_FILTER.isGod).length;
   return cands.length-gods+Math.min(gods,2*DA_TIER_FILTER.GOD_CAP);
 }

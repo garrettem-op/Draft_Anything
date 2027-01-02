@@ -1590,7 +1590,7 @@ html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; heig
 <script src="data/rage.js?v=20261227-rage1"></script>
 <script src="data/regeneration.js?v=20261231-theboys"></script>
 <script src="data/brawl-combat.js?v=20261231-wraith4"></script>
-<script src="data/power-tier-filter.js?v=20270101-heroes"></script>
+<script src="data/power-tier-filter.js?v=20270102-surge-scale"></script>
 <script src="data/knowledge-engine.js"></script>
 <script src="data/variant-form-research.js?v=20261231-wraith4"></script>
 <script src="data/campaign-disposition-notes.js?v=20261231-wraith4"></script>
@@ -1608,7 +1608,7 @@ html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; heig
 <script src="data/campaign-audits/animal.js?v=20261231-wraith4"></script>
 <script src="data/campaign-audits/shorties.js?v=20261231-wraith4"></script>
 <script src="data/campaign-highlights.js?v=20261227"></script>
-<script src="data/campaign.js?v=20270102-ben10a"></script>
+<script src="data/campaign.js?v=20270102-surge-scale"></script>
 <!-- Stand-in figures, the battle viewer and the hero-select lobby. Presentation only. -->
 <script src="battle-viewer/looks.js?v=20270102-ben10a"></script>
 <script src="battle-viewer/avatars.js?v=20270102-ben10a"></script>
@@ -1632,7 +1632,7 @@ html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; heig
 <script src="data/form-names.js?v=20261231-wraith4"></script>
 <script src="data/campaign-variant-expansion.js?v=20261231-wraith4"></script>
 <script src="data/variant-abilities.js?v=20261231-wraith4"></script>
-<script src="data/campaign-strategy.js?v=20270102-strongest20"></script>
+<script src="data/campaign-strategy.js?v=20270102-surge-scale"></script>
 <script src="data/after-action.js?v=20261229-names1"></script>
 <!-- Option C (Version 2) shadow evaluator. Default OFF; read-only; see docs/OPTION_C_SHADOW_EVALUATOR.md -->
 <script src="data/option-c/runtime.js?v=20261130-v2"></script>
@@ -6039,7 +6039,7 @@ async function createContest(armies = S.armies !== false) {
   if (!db || !S.cap.uid) return;
   S.h2h.busy = true; S.h2h.err = ''; render();
   const now = Date.now();
-  const doc = { code: makeCode(), sport: f.sport, poolId: f.poolId, poolName: getPool(f.poolId).name, rules: { timer: f.timer, order: f.order, first: f.first, style: f.style, upsets: f.upsets, ...(f.sport === 'brawl' && !armies ? { armies: false } : {}), ...(DA_TIER_FILTER.isAll(S.tiers) ? {} : { tiers: DA_TIER_FILTER.normalize(S.tiers) }), ...(S.godCap !== false && DA_TIER_FILTER.normalize(S.tiers).includes('god') ? { godCap: DA_TIER_FILTER.GOD_CAP } : {}), ...(typeof DA_RESEARCH_MOVES !== 'undefined' ? { researchPowers: DA_RESEARCH_MOVES.enabled() } : {}) },
+  const doc = { code: makeCode(), sport: f.sport, poolId: f.poolId, poolName: getPool(f.poolId).name, rules: { timer: f.timer, order: f.order, first: f.first, style: f.style, upsets: f.upsets, ...(f.sport === 'brawl' && !armies ? { armies: false } : {}), ...(DA_TIER_FILTER.isAll(S.tiers) ? {} : { tiers: DA_TIER_FILTER.normalize(S.tiers) }), ...(S.godCap !== false && DA_TIER_FILTER.normalize(S.tiers).includes('god') && !DA_TIER_FILTER.godOnly(S.tiers) ? { godCap: DA_TIER_FILTER.GOD_CAP } : {}), ...(typeof DA_RESEARCH_MOVES !== 'undefined' ? { researchPowers: DA_RESEARCH_MOVES.enabled() } : {}) },
     status: 'waiting', host: S.cap.uid, guest: null, names: { host: ((f.teamName || '').trim() || suggestedTeamName(f.poolId, 0, 'Home team')).slice(0, 32), guest: '' }, firstSide: null, picks: [], surges: {}, powerReady: {}, deadline: 0, createdAt: now, updatedAt: now };
   try { const ref = await db.collection('contests').add(doc); S.h2h.busy = false; openRoom(ref.id); }
   catch (e) { S.h2h.busy = false; S.h2h.err = dbErr(e); render(); }
