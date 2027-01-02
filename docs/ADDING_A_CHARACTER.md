@@ -88,11 +88,24 @@ Owner rule 2026-12-31: every new character has a height, so they are animated at
 Campaign challenges. Add their metres to `battle-viewer/open/sizes.js` (and to `FORMS` there for a form that changes size), a
 matching `h=` (metres / 1.78) in `battle-viewer/looks.js`, and check the `giants` ruling against it: about eight feet or more is a yes.
 
+### Figure and finisher
+
+Owner rule 2027-01-02: every new character, and every form, ships with an original figure design and a finisher made for it, in the
+same PR. Neither may be left on the derived figure or a shared animation.
+- **Figure:** its own line in `battle-viewer/looks.js`. Design it ourselves, from the character's role, powers and personality. It is not
+  a copy of their published costume, hair, face or logo, and a real actor's likeness is never used.
+- **Finisher:** its own animation in `battle-viewer/finisher-acts.js`, used by nobody else, with its line in `battle-viewer/finishers.js` and a
+  `say=` written for the game. Build it on what the character can do. Do not re-stage a scene from their film, show or game.
+- Look at both before the PR: the figure in 2D and 3D, and stills of the finisher from start to end. Attach or describe them in the PR.
+- `node tools/figure-finisher-completeness.cjs` must exit 0 **[test]**. Older characters still waiting are in
+  `docs/figure-finisher-baseline.json`. Never add a name there; run the tool with `--write` after finishing one.
+
 ## 8. Before opening the PR
 - `node tools/character-completeness.cjs` lists nothing under NEW.
 - `node tools/campaign-tag-completeness.cjs` reports `incomplete 0` and no OPEN (new) tags, and the PR description carries the 16-tag Campaign eligibility table for the base and every form (section 4).
 - `node tools/character-colors.cjs` exits 0 (every base and form has a main color).
 - Real height: every new base, and every form that changes size, is in `battle-viewer/open/sizes.js` in metres (owner ruling 2026-12-31). Use the figure its source gives, or a close estimate and say in the PR that it is one. Building-sized giants also need `h=1.45` in `battle-viewer/looks.js`, so that they tower over the others in the 2D viewer.
+- `node tools/figure-finisher-completeness.cjs` exits 0 (an original figure and an own finisher for every new base and form).
 - `node tools/character-sources.cjs` exits 0 (every draftable character names where they are from).
 - `node --test tests/*.test.cjs`, `node tests/browser-smoke.cjs`, and regenerate the roster explorer data.
 - Roster additions made later by ChatGPT or Gemini batches follow the same list. The PR states what was and was not tested.
