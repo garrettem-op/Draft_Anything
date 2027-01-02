@@ -1553,7 +1553,7 @@
  "starwars:Count Dooku": ["no","A count of Serenno is nobility, not royalty."],
  "starwars:Crosshair": ["no","Crosshair holds no royal title by birth, marriage or reign."],
  "starwars:Darth Bane": ["no","Darth Bane holds no royal title by birth, marriage or reign."],
- "starwars:Darth Maul": ["no","Darth Maul holds no royal title by birth, marriage or reign."],
+ "starwars:Darth Maul": ["yes","Star Wars: The Clone Wars: he beheads Pre Vizsla in a duel, takes the Darksaber and rules Mandalore (season 5) until Bo-Katan and the Republic depose him (season 7). Owner ruling 2027-01-02: his reign counts.","https://en.wikipedia.org/wiki/Darth_Maul"],
  "starwars:Darth Nihilus": ["no","Darth Nihilus holds no royal title by birth, marriage or reign."],
  "starwars:Darth Plagueis": ["no","Darth Plagueis holds no royal title by birth, marriage or reign."],
  "starwars:Darth Revan": ["no","Darth Revan holds no royal title by birth, marriage or reign."],
