@@ -1540,6 +1540,7 @@ html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; heig
 <script src="data/roster-december-profiles.js"></script>
 <script src="data/toons-profiles.js?v=20261223-jafar"></script>
 <script src="data/toons-top45-profiles.js"></script>
+<script src="data/toons-ben10-profiles.js"></script>
 <script src="data/games-profiles.js?v=20261209-motaro"></script>
 <script src="data/mixed-top45-profiles.js"></script>
 <script src="data/screenshot-beasts-profiles.js"></script>
@@ -1607,15 +1608,15 @@ html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; heig
 <script src="data/campaign-audits/animal.js?v=20261231-wraith4"></script>
 <script src="data/campaign-audits/shorties.js?v=20261231-wraith4"></script>
 <script src="data/campaign-highlights.js?v=20261227"></script>
-<script src="data/campaign.js?v=20261231-shorties"></script>
+<script src="data/campaign.js?v=20270102-ben10a"></script>
 <!-- Stand-in figures, the battle viewer and the hero-select lobby. Presentation only. -->
-<script src="battle-viewer/looks.js?v=20270101-dormammu1"></script>
-<script src="battle-viewer/avatars.js?v=20270101-dormammu1"></script>
-<script src="battle-viewer/attack-looks.js?v=20270101-dormammu1"></script>
+<script src="battle-viewer/looks.js?v=20270102-ben10a"></script>
+<script src="battle-viewer/avatars.js?v=20270102-ben10a"></script>
+<script src="battle-viewer/attack-looks.js?v=20270102-ben10a"></script>
 <script src="battle-viewer/effects.js?v=20261227-games"></script>
 <script src="battle-viewer/moves.js?v=20261227-barrage"></script>
-<script src="battle-viewer/finishers.js?v=20270101-dormammu1"></script>
-<script src="battle-viewer/finisher-acts.js?v=20270101-dormammu1"></script>
+<script src="battle-viewer/finishers.js?v=20270102-ben10a"></script>
+<script src="battle-viewer/finisher-acts.js?v=20270102-ben10a"></script>
 <script src="battle-viewer/support-art.js?v=20261230-support1"></script>
 <script src="battle-viewer/viewer.js?v=20270101-half1"></script>
 <script src="battle-viewer/sounds.js?v=20261227-barrage"></script>
@@ -2295,7 +2296,7 @@ POOLS.mcu = { id: 'mcu', name: 'Marvel Cinematic Universe', short: 'MCU', blurb:
 ]};
 
 // Cartoon characters. Order: spd agi str siz lep end tch acc ref iq clu ldr
-POOLS.toons = { id: 'toons', name: 'Cartoons', short: 'Cartoons', blurb: '152 animated legends, from Looney Tunes to Disney classics', entries: [
+POOLS.toons = { id: 'toons', name: 'Cartoons', short: 'Cartoons', blurb: '153 animated legends, from Looney Tunes to Disney classics', entries: [
 ["Bugs Bunny","🐰","Wisecracking trickster",[90,97,50,35,88,84,95,88,96,97,97,82]],
 ["Daffy Duck","🦆","Perpetually despicable",[74,85,40,30,70,95,66,60,72,52,24,40]],
 ["Road Runner","💨","Beep beep",[99,98,30,30,80,99,40,40,98,72,90,40]],
@@ -2430,6 +2431,7 @@ POOLS.toons = { id: 'toons', name: 'Cartoons', short: 'Cartoons', blurb: '152 an
 ["Bob Belcher","🍔","Burger chef",[44,50,50,54,40,87,97,60,60,78,74,74]],
 ["Rick Sanchez","","Smartest man in the universe",[99,85,85,56,99,78,99,99,92,99,66,30]],
 ["Morty","","Aw geez",[66,66,36,44,50,69,50,50,67,64,45,30]],
+["Ben Tennyson","⌚","Ten-year-old hero with the alien-changing Omnitrix",[84,80,80,58,80,80,78,80,82,72,90,86]],
 ["Twilight Sparkle","","Alicorn princess of friendship and master of magic",[80,72,40,40,70,70,92,90,82,95,88,92]],
 ["Rainbow Dash","","Fastest flier in Equestria, Element of Loyalty",[99,92,60,38,85,80,70,72,92,62,90,70]],
 ["Pinkie Pie","","Party pony who bends cartoon physics",[85,92,55,38,92,90,72,70,85,60,80,70]],
@@ -3134,6 +3136,7 @@ const FIGHT_TAGS = {
     'Galactus': 'M', 'Franklin Richards': 'M', 'Stick': 'C', 'The Watcher': 'M', 'Arishem the Judge': 'M', 'Tiamut the Dreaming Celestial': 'M', 'Eson the Searcher': 'M', 'Exitar the Exterminator': 'M', 'Nezarr the Calculator': 'M', 'Ziran the Tester': 'M', 'Jemiah the Analyzer': 'M', 'Gammenon the Gatherer': 'M', 'Hargen the Measurer': 'M', 'Oneg the Prober': 'M', 'Tefral the Surveyor': 'M', 'Cyclops': 'RM', 'Storm': 'FRM', 'Rogue': 'FC', 'Beast': 'C', 'Nightcrawler': 'C', 'Gambit': 'RXC', 'Kitty Pryde': 'CT', 'Magneto': 'FM', 'Mystique': 'C', 'Sabretooth': 'C', 'Apocalypse': 'FM', 'Juggernaut': 'C', 'Mister Sinister': 'MT', 'Captain Carter': 'C', 'Erik Selvig': 'T', 'Bullseye': 'R',
   },
   toons: {
+    'Ben Tennyson': 'CT',
     'Twilight Sparkle': 'MF', 'Rainbow Dash': 'F', 'Pinkie Pie': 'C', 'Flame Princess': 'MF', 'Megamind': 'TR', 'Ice King': 'MF', 'Light Fury': 'FR', 'Dragon (Shrek)': 'FR', 'Shere Khan': 'C', 'Princess Bubblegum': 'TM', 'Manny (Ice Age)': 'C', 'The Mask': 'MC', 'White Diamond': 'MR', 'Pink Diamond': 'M', 'Lapis Lazuli': 'MF', 'Amethyst': 'C', 'The Iron Giant': 'FRT', 'Captain Planet': 'FM',
     'Bugs Bunny': 'XC', 'Wile E. Coyote': 'XT', 'Tasmanian Devil': 'C', 'Tweety': 'F', 'Yosemite Sam': 'RX', 'Marvin the Martian': 'RXT',
     'Elmer Fudd': 'R', 'Mickey Mouse': 'M', 'Hercules': 'C', 'Mulan': 'CX', 'Simba': 'C', 'Baloo': 'C', 'Tarzan': 'C', 'Maui': 'MCF',
@@ -3338,7 +3341,7 @@ const SYN_DEF = {
     ['shrek', 'Far Far Away', 1, ['Shrek', 'Donkey', 'Puss in Boots']],
     ['peanuts', 'Peanuts Gang', 1, ['Snoopy', 'Charlie Brown', 'Lucy van Pelt', 'Peppermint Patty']],
     ['hb', 'Hanna-Barbera', 0.6, ['Fred Flintstone', 'Barney Rubble', 'Scooby-Doo', 'Shaggy', 'Velma', 'Fred Jones', 'Yogi Bear', 'Tom', 'Jerry']],
-    ['cn', 'Cartoon Network', 0.6, ['Blossom', 'Bubbles', 'Buttercup', 'Professor Utonium', 'Mojo Jojo', 'Johnny Bravo', 'Dexter', 'Courage the Cowardly Dog']],
+    ['cn', 'Cartoon Network', 0.6, ['Blossom', 'Bubbles', 'Buttercup', 'Professor Utonium', 'Mojo Jojo', 'Johnny Bravo', 'Dexter', 'Courage the Cowardly Dog', 'Ben Tennyson']],
     ['nick', 'Nickelodeon', 0.5, ['SpongeBob SquarePants', 'Patrick Star', 'Sandy Cheeks', 'Squidward', 'Mr. Krabs', 'Plankton', 'Aang', 'Toph Beifong', 'Zuko', 'Uncle Iroh', 'Katara', 'Sokka', 'Leonardo', 'Raphael', 'Michelangelo', 'Donatello', 'Master Splinter']],
     ['adult', 'Prime-Time Animation', 0.5, ['Homer Simpson', 'Bart Simpson', 'Lisa Simpson', 'Marge Simpson', 'Hank Hill', 'Bob Belcher', 'Rick Sanchez', 'Morty']],
     ['mentors', 'Mentors', 0.5, ['Master Splinter', 'Master Shifu', 'Uncle Iroh', 'Phil', 'Professor Utonium', 'Baloo', 'Edna Mode', 'Mufasa']],
@@ -7375,7 +7378,7 @@ function handleJoinLink() {
 </script>
 <!-- Battle Viewer: every Battle Royale result can be watched as an animated battle. Presentation only. -->
 <script src="data/terrain-music.js?v=20261219-hub"></script>
-<script src="battle-viewer/open-battle.js?v=20270101-dormammu1"></script>
+<script src="battle-viewer/open-battle.js?v=20270102-ben10a"></script>
 <script src="battle-viewer/ingame.js?v=20261227-open"></script>
 <script src="battle-viewer/victory.js?v=20261227"></script>
 </body>

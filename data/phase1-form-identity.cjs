@@ -80,6 +80,7 @@ add('toons','male','Bugs Bunny|Popeye|Mickey Mouse|Shrek|Simba|Aang|Zuko|Optimus
  'The corresponding animated films and television episodes portray these same characters in their altered forms');
 // Genie Jafar (2026-12-23): Jafar is a man in Aladdin (1992) and The Return of Jafar (1994).
 add('toons','male','Jafar','Aladdin (1992); The Return of Jafar (1994)');
+add('toons','male','Ben Tennyson','Ben 10 (2005): the same boy in an alien body, research/option-c/batches/claude-toons-20270102-ben10.json');
 /** Form-specific decision, not inherited power eligibility. */
 function formIdentityFinding(base,form){
  const record=identities[base?.id||base?.pool+':'+base?.n];

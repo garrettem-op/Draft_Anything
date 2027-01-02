@@ -65,8 +65,8 @@ const VAGUE_LONG = 'He has the power to fly through the sky at will.';
 // Moved 2026-12-31: Sun Wukong, Godzilla, Maturin and Kurama added with their forms (CHARACTER_ABILITY_RECORDS_BEASTS).
 // Moved 2026-12-31: The Boys pool, 36 characters and six forms.
 // Moved 2027-01-01: the Dweller-in-Darkness and the Great Protector added.
-// Moved 2027-01-01: Dormammu and Annihilus added.
-const PINNED_INDEX_DIGEST = 'c5f9ec9d48b52a8483f383b3850d5d3f559f6f1af8b26252af6a6b7425d7acb7';
+// Moved 2027-01-02: Ben Tennyson added.
+const PINNED_INDEX_DIGEST = 'd0e24e9111a3a8aa586ae5f66d8d60607da91c8d0cdbda218ef205f94f5f86fa';
 
 test('every host cited by an evidence record has a source type', () => {
   const types = new Set(CHARACTER_ABILITY_SOURCE_TYPES);

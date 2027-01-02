@@ -1868,6 +1868,18 @@
  "mcu:Dweller-in-Darkness": ["no", "Wyvern-like in shape, but the film treats him as a soul-eating demon and the leader of the Soul Eaters; the dragon of that battle is his enemy, the Great Protector."],
  "mcu:Great Protector": ["yes", "Shang-Chi and the Legend of the Ten Rings (2021): she is the water dragon who guards Ta Lo, drawn from the dragons of Chinese legend.", "https://en.wikipedia.org/wiki/Shang-Chi_and_the_Legend_of_the_Ten_Rings"],
  "mcu:Dormammu": ["no", "A Faltine, a being of mystic flame, whose natural form is fire and whose chosen shape is a man with a burning head."],
- "mcu:Annihilus": ["no", "Winged and monstrous, but an insect grown from a Tyannan spore, with nothing of a dragon in his origin."]
+ "mcu:Annihilus": ["no", "Winged and monstrous, but an insect grown from a Tyannan spore, with nothing of a dragon in his origin."],
+ "toons:Ben Tennyson": ["no", "A human boy with a small trace of Anodite in the family, and no dragon among his first ten aliens."],
+ "toons:Ben Tennyson|Heatblast": ["no", "Breathes no fire from a beast's jaws; he is a humanoid of rock and flame from a star."],
+ "toons:Ben Tennyson|Wildmutt": ["no", "A mammal-like hunter with fur, closer to a dog or an ape than to any dragon."],
+ "toons:Ben Tennyson|Diamondhead": ["no", "Made of mineral, in the shape of a man; dragons do not come into it."],
+ "toons:Ben Tennyson|XLR8": ["no", "Looks like a raptor in a helmet, which is a dinosaur's outline and not a dragon's."],
+ "toons:Ben Tennyson|Grey Matter": ["no", "Frog-faced and palm-sized, about as far from a dragon as the watch can take him."],
+ "toons:Ben Tennyson|Four Arms": ["no", "A red giant with no wings, scales or fire, so there is no dragon here."],
+ "toons:Ben Tennyson|Stinkfly": ["no", "He has four wings and a tail, but all of them on the body of a bug."],
+ "toons:Ben Tennyson|Ripjaws": ["no", "A fish with legs; sea serpents and dragons are a different chapter."],
+ "toons:Ben Tennyson|Upgrade": ["no", "Fits into any vehicle and remains a blob of circuits, never a dragon."],
+ "toons:Ben Tennyson|Ghostfreak": ["no", "A ghostly humanoid with one eye and a tail of vapor, no dragon at all."],
+ "toons:Ben Tennyson|Alien X": ["no", "Three horns on a human outline, with no wings, scales or tail of a dragon."]
 };
 })(typeof window!=='undefined'?window:globalThis);

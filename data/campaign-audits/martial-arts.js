@@ -1868,6 +1868,18 @@
  "mcu:Dweller-in-Darkness": ["no", "He relies on size, tentacles and hunger; the martial artists of Ta Lo are the people fighting against him."],
  "mcu:Great Protector": ["no", "Ta Lo's martial art flows from her power, but she herself fights as a beast, with body and water."],
  "mcu:Dormammu": ["no", "Strange beat him when he agreed to a hand-to-hand duel; brute power and magic are how he fights, not a trained art."],
- "mcu:Annihilus": ["no", "He overwhelms people with strength, claws and cosmic energy, and trained in no fighting art."]
+ "mcu:Annihilus": ["no", "He overwhelms people with strength, claws and cosmic energy, and trained in no fighting art."],
+ "toons:Ben Tennyson": ["yes", "Ben 10 Wiki: besides street fighting he shows savate, karate and boxing in the later series.", "https://ben10.fandom.com/wiki/Ben_Tennyson_(Classic)"],
+ "toons:Ben Tennyson|Heatblast": ["no", "Ben's brawling goes out of the window here: Heatblast stands back and throws fire."],
+ "toons:Ben Tennyson|Wildmutt": ["no", "Fights like an animal, by instinct, with no stance or school behind it."],
+ "toons:Ben Tennyson|Diamondhead": ["no", "Plants his feet and trades blows, trusting hardness over any trained technique."],
+ "toons:Ben Tennyson|XLR8": ["no", "A blur of hits is speed doing the job of skill, with no martial form in it."],
+ "toons:Ben Tennyson|Grey Matter": ["no", "Knows where the nerves are and presses; that is biology homework, not a fighting art."],
+ "toons:Ben Tennyson|Four Arms": ["no", "Brawls with brute force; it is the weight of the blow that wins, not schooling."],
+ "toons:Ben Tennyson|Stinkfly": ["no", "Swoops, sprays and stings as an insect would, with no trained style."],
+ "toons:Ben Tennyson|Ripjaws": ["no", "Bites first and thinks later, with no form or training in it."],
+ "toons:Ben Tennyson|Upgrade": ["no", "Wraps, zaps and absorbs; there is no fighting style under it."],
+ "toons:Ben Tennyson|Ghostfreak": ["no", "Scratches, grabs and haunts, with no trained form in any of it."],
+ "toons:Ben Tennyson|Alien X": ["no", "Won against the Galactic Gladiator by power and by winning the argument, not by trained technique."]
 };
 })(typeof window!=='undefined'?window:globalThis);

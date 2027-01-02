@@ -1868,6 +1868,18 @@
  "mcu:Dweller-in-Darkness": ["no", "He copies voices, not bodies: Wenwu only hears Ying Li, while the Dweller keeps his own winged shape and merely grows with each soul."],
  "mcu:Great Protector": ["no", "She is a dragon in every scene and never takes the shape of a human or of anything else."],
  "mcu:Dormammu": ["yes", "Marvel Comics: he changes his appearance at will and once passed as another Faltine, Flyx.", "https://marvel.fandom.com/wiki/Dormammu_(Earth-616)"],
- "mcu:Annihilus": ["no", "His giant body came from a mutation stolen from the Hulk, and he cannot take the shape of others."]
+ "mcu:Annihilus": ["no", "His giant body came from a mutation stolen from the Hulk, and he cannot take the shape of others."],
+ "toons:Ben Tennyson": ["yes", "\"And Then There Were 10\" (2005): the Omnitrix turns him into Heatblast, and he changes into many creatures from then on.", "https://ben10.fandom.com/wiki/Ben_Tennyson_(Classic)"],
+ "toons:Ben Tennyson|Heatblast": ["yes", "The Omnitrix rewrites Ben's body into a Pyronite, his very first change in \"And Then There Were 10\" (2005).", "https://ben10.fandom.com/wiki/Heatblast_(Classic)"],
+ "toons:Ben Tennyson|Wildmutt": ["yes", "Ben 10 (2005): the Omnitrix turns the boy into a Vulpimancer, a different creature altogether.", "https://ben10.fandom.com/wiki/Wildmutt"],
+ "toons:Ben Tennyson|Diamondhead": ["yes", "Ben 10 (2005): Ben becomes a Petrosapien, and can then reshape his arms into weapons as well.", "https://ben10.fandom.com/wiki/Diamondhead_(Classic)"],
+ "toons:Ben Tennyson|XLR8": ["yes", "Ben 10 (2005): the watch turns Ben into a Kineceleran, one of ten bodies he switches between.", "https://ben10.fandom.com/wiki/XLR8_(Classic)"],
+ "toons:Ben Tennyson|Grey Matter": ["yes", "Ben 10 (2005): the Omnitrix shrinks and rebuilds Ben into a Galvan.", "https://ben10.fandom.com/wiki/Grey_Matter_(Classic)"],
+ "toons:Ben Tennyson|Four Arms": ["yes", "Ben 10 (2005): the watch turns a four-foot-eight boy into a twelve-foot Tetramand.", "https://ben10.fandom.com/wiki/Four_Arms_(Classic)"],
+ "toons:Ben Tennyson|Stinkfly": ["yes", "Ben 10 (2005): the Omnitrix turns Ben into a Lepidopterran, wings, stalks and all.", "https://ben10.fandom.com/wiki/Stinkfly_(Classic)"],
+ "toons:Ben Tennyson|Ripjaws": ["yes", "Ben 10 (2005): Ben turns into a Piscciss Volann, and his legs turn into a tail and back besides.", "https://ben10.fandom.com/wiki/Ripjaws_(Classic)"],
+ "toons:Ben Tennyson|Upgrade": ["yes", "Ben 10 Wiki: he reshapes his own body into tools and weapons, and copied a Tetramand in Destroy All Aliens.", "https://ben10.fandom.com/wiki/Upgrade_(Classic)"],
+ "toons:Ben Tennyson|Ghostfreak": ["yes", "Ben 10 (2005): Ben becomes an Ectonurite, and can then climb into other bodies as well.", "https://ben10.fandom.com/wiki/Ghostfreak"],
+ "toons:Ben Tennyson|Alien X": ["yes", "Ben 10 Wiki: Ben turns into a Celestialsapien through the Omnitrix, and that body can reshape itself as well.", "https://ben10.fandom.com/wiki/Alien_X_(Classic)"]
 };
 })(typeof window!=='undefined'?window:globalThis);

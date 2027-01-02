@@ -17,7 +17,7 @@
     dark: '#2a2a32', black: '#1c1c24', bone: '#e8e0d0', rust: '#a8492b', blond: '#d9b25a', ginger: '#c8642a', auburn: '#8a3a2a', toy: '#f6cf57', bronze: '#b08a3c', felt: '#56b947' };
   const KEY = { sp: 'species', hs: 'hairStyle', out: 'outfit', acc: 'accent', hg: 'headgear', h: 'height', vs: 'visorShape' };
   const SPECIES = { h: 'human', c: 'creature', r: 'robot' };
-  const COLOUR = new Set(['skin', 'hair', 'outfit', 'accent', 'helm', 'visor', 'cape', 'saber', 'sleeves', 'legs', 'belt', 'gloves', 'boots', 'mask', 'patch', 'eyes', 'chest', 'stripe', 'earTip', 'belly', 'nose', 'crest', 'collar', 'propCol', 'shellCol', 'trim', 'hornCol', 'robe', 'drape', 'shoulders', 'lapels', 'fur', 'dorsal', 'crackCol', 'mane', 'orb', 'tuft', 'whisk', 'brow', 'tailFire', 'wing', 'ruff', 'moon', 'hatCol', 'rod']);
+  const COLOUR = new Set(['skin', 'hair', 'outfit', 'accent', 'helm', 'visor', 'cape', 'saber', 'sleeves', 'legs', 'belt', 'gloves', 'boots', 'mask', 'patch', 'eyes', 'chest', 'stripe', 'earTip', 'belly', 'nose', 'crest', 'collar', 'propCol', 'shellCol', 'trim', 'hornCol', 'robe', 'drape', 'shoulders', 'lapels', 'fur', 'dorsal', 'crackCol', 'mane', 'orb', 'tuft', 'whisk', 'brow', 'tailFire', 'wing', 'ruff', 'moon', 'hatCol', 'rod', 'watch', 'badge', 'circuit', 'facets', 'seams', 'starry', 'lure', 'tailBands', 'stinger', 'placket']);
   function parse(line) {
     const o = {};
     for (const tok of line.trim().split(/\s+/)) {
@@ -761,6 +761,7 @@
       'jinx': 'hair=cyan hs=pigtails out=dark prop=gun',
     },
     toons: {
+      'ben-tennyson': 'hair=brown hs=short out=white placket=black sleeves=white legs=olive boots=white collar=black watch=#5fd94a h=0.8 bulk=.9',
       'twilight-sparkle': 'sp=c skin=#c0a8e8 hair=indigo hs=long ears=horns face=muzzle out=lilac back=wings',
       'rainbow-dash': 'sp=c skin=#7fb8ee hair=red hs=long face=muzzle out=sky back=wings',
       'pinkie-pie': 'sp=c skin=#f08ab8 hair=hotpink hs=curly face=muzzle out=pink',
@@ -1201,6 +1202,17 @@
     'toons:Popeye|Spinach-Powered Popeye': 'bald face=smile hg=cap helm=white out=navy collar=red legs=blue bulk=1.6 h=1.15 aura=energy',
     'toons:Aang|Avatar State Aang': 'bald stripe=white eyes=white face=angry out=amber collar=orange h=0.85 aura=light',
     'toons:Jafar|Genie Jafar': 'sp=c skin=red ears=pointy face=angry hair=black hs=ponytail bare out=red gloves=gold ghostly bulk=1.7 h=1.5 aura=fire',
+    'toons:Ben Tennyson|Heatblast': 'hs=none face=flame skin=#ff8a24 hair=#ffe04a eyes=#fff6c0 out=#6e2418 sleeves=#6e2418 legs=#6e2418 gloves=#e0581c boots=#e0581c cracks crackCol=#ffb52e badge=#5fd94a aura=fire bulk=1.15 h=1.1',
+    'toons:Ben Tennyson|Wildmutt': 'sp=c skin=#e8792a face=eyeless belly=#f29a4e claws mane=#c95a18 badge=#5fd94a bulk=1.35 h=0.92',
+    'toons:Ben Tennyson|Diamondhead': 'hs=none skin=#9fe0c4 spikes helm=#7fcdb0 face=angry eyes=#f2e24a facets=#d8fff0 out=black sleeves=#9fe0c4 legs=white placket=white gloves=#9fe0c4 boots=#9fe0c4 shoulders=#7fcdb0 badge=#5fd94a bulk=1.35 h=1.15',
+    'toons:Ben Tennyson|XLR8': 'sp=c skin=#3f86d8 hg=helmet helm=black visor=#4fb4f0 crest=black out=black legs=#3f86d8 boots=black tail=1 tailBands=#15151c claws badge=#5fd94a bulk=.8 h=0.96',
+    'toons:Ben Tennyson|Grey Matter': 'sp=c skin=#9aa6a4 ears=none face=galvan eyes=#7fd84a belly=#b8c4c0 out=#e8ece8 placket=black legs=#9aa6a4 badge=#5fd94a h=0.6 bulk=.75',
+    'toons:Ben Tennyson|Four Arms': 'hs=none skin=#d03428 face=foureyes eyes=#f2c81e arms4=2 out=white stripe=black sleeveless=1 sleeves=#d03428 legs=black gloves=#d03428 boots=black badge=#5fd94a bulk=1.8 h=1.42',
+    'toons:Ben Tennyson|Stinkfly': 'sp=c skin=#a8b83a ears=stalks eyes=#f08a2a face=fly belly=#c8d46a back=insect wing=#dff0c8 tail=1 stinger=#6f7a24 claws badge=#5fd94a bulk=.85 h=0.92',
+    'toons:Ben Tennyson|Ripjaws': 'sp=c skin=#a9b8b4 ears=fin face=angler lure=#c8ff7a eyes=#e8ff9a out=black belly=black legs=#a9b8b4 boots=#8a9a96 claws badge=#5fd94a bulk=1.3 h=1.15',
+    'toons:Ben Tennyson|Upgrade': 'sp=c skin=#15151c face=oneeye eyes=#5fe04a circuit=#5fe04a badge=#5fd94a belly=#15151c boots=#15151c bulk=1.1 h=1.15',
+    'toons:Ben Tennyson|Ghostfreak': 'sp=c skin=#c9cdd2 face=oneeye eyes=#a65cff seams=#1c1c24 ghostly out=#c9cdd2 claws badge=#5fd94a aura=dark h=0.99',
+    'toons:Ben Tennyson|Alien X': 'sp=c skin=#12121c hg=horned helm=#12121c hornCol=#1c1c2c horn eyes=#5fe04a face=plain starry=#ffffff belly=#12121c boots=#12121c gloves=#f2f2ee badge=#5fd94a bulk=1.25 h=1.03',
     'games:Samus Aran|Metroid Suit Samus': 'hg=helmet helm=dkgreen visor=red vs=eyes spikes out=dkgreen chest=lime sleeves=dkgreen gloves=lime boots=dkgreen claws bulk=1.3 h=1.1 aura=energy',
     'games:Kirby|Hypernova Kirby': 'sp=c skin=hotpink ears=none face=cheeks boots=red h=0.7 bulk=1.6 aura=cosmic',
     'games:Sonic the Hedgehog|Hyper Sonic': 'sp=c skin=white hair=lilac hs=spiky ears=pointy face=muzzle belly=tan eyes=red gloves=white boots=red aura=light',

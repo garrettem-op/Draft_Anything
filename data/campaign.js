@@ -661,6 +661,7 @@ const CAMPAIGN_FLYERS=new Set([
 const CAMPAIGN_FLYER_FORMS=new Set([
   'mcu:Spider-Man|Cosmic Spider-Man (Captain Universe)','mcu:Ned Leeds|Hobgoblin (Ned Leeds)','mcu:Echo|Phoenix (Maya Lopez)',
   'mcu:Juggernaut|Trion Juggernaut','mcu:Venom|King in Black','mcu:The Punisher|Fist of the Beast','mcu:The Punisher|War Machine Armor (Frank Castle)',
+  'toons:Ben Tennyson|Heatblast','toons:Ben Tennyson|Stinkfly','toons:Ben Tennyson|Ghostfreak','toons:Ben Tennyson|Alien X',
   'toons:Jafar|Genie Jafar','toons:SpongeBob SquarePants|Invincibubble SpongeBob',
   'games:Sonic the Hedgehog|Super Sonic','games:Sonic the Hedgehog|Hyper Sonic','games:Sonic the Hedgehog|Darkspine Sonic',
   'games:Jin Kazama|Devil Jin','games:Jin Kazama|Angel Jin','games:Dante|Devil Trigger Dante','games:Dante|Sin Devil Trigger Dante','games:Mario|Tanooki Mario',

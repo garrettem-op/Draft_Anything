@@ -500,6 +500,18 @@ toons:Lightning McQueen | Ka-Chow | rampage ride=car self color=#d63a34 say="Ka-
 toons:Optimus Prime | Roll Out | rampage ride=truck self color=#d63a34 say="Autobots, roll out!" | @ Transformers
 toons:Megatron | Fusion Cannon | beam pose=palm color=#c98bff size=1.6 drift=gears sky=#1a0a2a say="Decepticons, take note!" | @ Transformers
 toons:The Iron Giant | Superman | orbit say="You stay. I go. No following." drift=gears | @ The Iron Giant (1999)
+toons:Ben Tennyson | It's Hero Time | herotime color=#5fd94a say="It's hero time!" | @ Ben 10 (2005), his call before every change
+toons:Ben Tennyson|Heatblast | Too Hot to Handle | firetornado color=#ff8a24 say="I'm hot! And I don't mean sweaty!" | @ Ben 10 (2005), Heatblast
+toons:Ben Tennyson|Wildmutt | Good Boy, Bad Dog | fetchdog color=#e8792a say="Grrr... RRRAAAGH! (He said fetch.)" | @ Ben 10 (2005), Wildmutt cannot speak
+toons:Ben Tennyson|Diamondhead | Hard as Diamond | crystalcage color=#9fe0c4 say="That's what I call rock solid." | @ Ben 10 (2005), Diamondhead
+toons:Ben Tennyson|XLR8 | Blink and You Miss It | lapping color=#4fb4f0 say="Sorry, were you still talking?" | @ Ben 10 (2005), XLR8
+toons:Ben Tennyson|Grey Matter | Inside Job | nervepinch color=#7fd84a say="The pons, the cerebellum, and... this one." | @ Ben 10 (2005), Grey Matter steering a bigger creature by its nerves
+toons:Ben Tennyson|Four Arms | Four of a Kind | fourfists color=#ff5a3c say="Talk to the hands. All four of them." | @ Ben 10 (2005), Four Arms
+toons:Ben Tennyson|Stinkfly | Stink Bomb | slimedrop color=#b8d83a say="Ew. And that was me holding back." | @ Ben 10 (2005), Stinkfly
+toons:Ben Tennyson|Ripjaws | Something in the Water | angler color=#3f8ab8 say="Ooh, look at the pretty light..." | @ Ben 10 (2005), Ripjaws and his lure
+toons:Ben Tennyson|Upgrade | Going Tech | upgradecar color=#5fe04a say="I made it better. You, not so much." | @ Ben 10 (2005), Upgrade merging with a vehicle
+toons:Ben Tennyson|Ghostfreak | Ghost of a Chance | ghostride color=#a65cff say="Boo." | @ Ben 10 (2005), Ghostfreak possessing an opponent
+toons:Ben Tennyson|Alien X | Motion Carried | motioncarried color=#5fe04a say="Seconded! Motion carried!" | @ Ben 10: Alien Force, "X = Ben + 2": Bellicus and Serena have to agree first
 toons:Aang | Energybending | curse color=#8fd0ff say="No more fighting." | @ Avatar: The Last Airbender
 toons:Aang|Avatar State Aang | Avatar State | godcomplex color=#8fe0ff drift=leaves aura=#8fe0ff sky=#0a2440 say="(a thousand lives speak at once)" | @ Avatar: The Last Airbender
 toons:Toph Beifong | I Am the Greatest Earthbender | plant color=#a5783c drift=stones end=hips say="I am the greatest earthbender in the world!" | @ Avatar: The Last Airbender

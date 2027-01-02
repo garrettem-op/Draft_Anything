@@ -1868,6 +1868,18 @@
  "mcu:Dweller-in-Darkness": ["yes", "Shang-Chi and the Legend of the Ten Rings (2021): a monstrous winged beast with four arms and nine tentacles, whose hide the artists modeled on rhinos, elephants and crocodiles.", "https://www.cgw.com/Press-Center/In-Focus/2021/Shang-Chi-Dragon-Beast-and-Demons.aspx"],
  "mcu:Great Protector": ["yes", "Shang-Chi and the Legend of the Ten Rings (2021): a dragon with scales, claws and a mane, which the artists modeled on living reptiles.", "https://screenrant.com/shang-chi-movie-vfx-team-artists-interview/"],
  "mcu:Dormammu": ["no", "A being of energy who takes the shape of a man, with nothing of a beast about him."],
- "mcu:Annihilus": ["yes", "Marvel Comics: a winged insect creature with an exoskeleton, grown from a spore on the planet Arthros.", "https://marveldirectory.com/individuals/a/annihilus.htm"]
+ "mcu:Annihilus": ["yes", "Marvel Comics: a winged insect creature with an exoskeleton, grown from a spore on the planet Arthros.", "https://marveldirectory.com/individuals/a/annihilus.htm"],
+ "toons:Ben Tennyson": ["no", "Human on both sides of the family that matter here; turning into creatures is covered by the shapeshifter ruling."],
+ "toons:Ben Tennyson|Heatblast": ["no", "Shaped like a man made of lava, with no animal feature on him."],
+ "toons:Ben Tennyson|Wildmutt": ["yes", "Ben 10 Wiki: a Vulpimancer is a dog-like alien beast that walks on four legs and hunts by smell.", "https://ben10.fandom.com/wiki/Wildmutt"],
+ "toons:Ben Tennyson|Diamondhead": ["no", "There is no beast in a humanoid of green crystal, whatever else he may be."],
+ "toons:Ben Tennyson|XLR8": ["no", "An upright, talking, technology-wearing alien with a raptor outline; judged a person and not an animal."],
+ "toons:Ben Tennyson|Grey Matter": ["no", "Frog-like to look at, but a speaking inventor of an advanced people; judged a person and not an animal."],
+ "toons:Ben Tennyson|Four Arms": ["no", "A four-armed humanoid with a people, a language and a planet; no animal."],
+ "toons:Ben Tennyson|Stinkfly": ["yes", "Ben 10 Wiki: a Lepidopterran is an insect-like alien with four wings, a stinger tail and eyestalks.", "https://ben10.fandom.com/wiki/Stinkfly_(Classic)"],
+ "toons:Ben Tennyson|Ripjaws": ["yes", "Ben 10 Wiki: a Piscciss Volann is a fish-like alien, part anglerfish and part shark in looks.", "https://ben10.fandom.com/wiki/Ripjaws_(Classic)"],
+ "toons:Ben Tennyson|Upgrade": ["no", "Shapeless black nanotech with an eye is no animal by any stretch."],
+ "toons:Ben Tennyson|Ghostfreak": ["no", "Looks like a phantom and resembles no beast of this or any world."],
+ "toons:Ben Tennyson|Alien X": ["no", "A humanoid full of stars has no animal in him, horns or not."]
 };
 })(typeof window!=='undefined'?window:globalThis);
