@@ -47,6 +47,38 @@ test('characters with real powers but no engine signature are not filed under No
     assert.equal(tierOf(pool, name), 'normal', name);
 });
 
+test('heroes without powers are their own group, apart from No powers (owner ruling 2027-01-01)', () => {
+  const groupOf = (pool, name) => run(`DA_TIER_FILTER.groupOf(ocCand(${JSON.stringify(pool)},${JSON.stringify(name)}))`);
+  for (const [pool, name] of [['dc', 'Batman'], ['dc', 'Nightwing'], ['mcu', 'Hawkeye'], ['mcu', 'Black Widow'], ['lotr', 'Aragorn'], ['starwars', 'Han Solo'], ['games', 'Lara Croft']])
+    assert.equal(groupOf(pool, name), 'hero', name);
+  for (const [pool, name] of [['dc', 'Alfred Pennyworth'], ['mcu', 'Aunt May'], ['mcu', 'Kingpin'], ['dc', 'Two-Face'], ['nba', 'Michael Jordan'], ['toons', 'Homer Simpson'], ['muppets', 'Kermit the Frog']])
+    assert.equal(groupOf(pool, name), 'plain', name);
+  assert.equal(groupOf('mcu', 'Iron Man'), 'powered');
+  const r = JSON.parse(run(`JSON.stringify((() => {
+    const F = DA_TIER_FILTER, stale = [], clash = [];
+    for (const [pool, names] of Object.entries(F.UNPOWERED_HEROES)) for (const n of names) {
+      const c = getCands(pool).find(x => x.n === n);
+      if (!c) stale.push(pool + ':' + n); else if (F.groupOf(c) !== 'hero') clash.push(pool + ':' + n);
+    }
+    for (const [pool, names] of Object.entries(F.UNPOWERED_HERO_FORMS)) for (const key of names) {
+      const [base, form] = key.split('|'), b = getCands(pool).find(x => x.n === base);
+      const f = b && (CAMPAIGN_VARIANTS[pool + ':' + base] || []).find(x => x.name === form);
+      if (!f) stale.push(pool + ':' + key); else if (F.groupOf(surgeFormCandidate(b, f)) !== 'hero') clash.push(pool + ':' + key);
+    }
+    const names = tiers => draftCands('dc', tiers).map(c => c.n), bat = getCands('dc').find(c => c.n === 'Batman');
+    const forms = tiers => F.filterForms(bat, CAMPAIGN_VARIANTS['dc:Batman'], tiers).map(f => f.name);
+    return { stale, clash, heroes: names(['hero']), plain: names(['plain']), old: names(['normal']).length,
+      saved: F.normalize(['super', 'powered', 'normal']), heroForms: forms(['hero']), plainForms: forms(['plain']) };
+  })())`));
+  assert.deepEqual(r.stale, [], 'every listed hero is on the roster');
+  assert.deepEqual(r.clash, [], 'a listed hero the engine now gives a power should leave the list');
+  assert.ok(r.heroes.includes('Batman') && !r.plain.includes('Batman') && r.plain.includes('Alfred Pennyworth'));
+  assert.equal(r.old, r.heroes.length + r.plain.length);
+  assert.deepEqual(r.saved, ['super', 'powered', 'hero', 'plain'], 'settings saved before the split keep both halves');
+  assert.ok(r.heroForms.includes('Kingdom Come Batman') && !r.heroForms.includes('The Batman Who Laughs'));
+  assert.ok(r.plainForms.includes('The Batman Who Laughs'));
+});
+
 test('Iron Man passes No Powers Allowed without losing his armored body in battle', () => {
   const r = JSON.parse(run(`JSON.stringify((() => {
     const pos = SPORTS.brawl.pos.find(p => p.id === 'd1'), find = (p, n) => getCands(p).find(c => c.n === n);
@@ -139,15 +171,15 @@ test('toggling never leaves zero tiers, and the panel shows plain labels only', 
     one: DA_TIER_FILTER.toggle(['god'], 'god'), off: DA_TIER_FILTER.toggle('all', 'god'),
     html: DA_TIER_FILTER.panelHTML({ tiers: ['super','powered','normal'], scope: 'c' }) })`));
   assert.deepEqual(r.one, ['god']);
-  assert.deepEqual(r.off, ['super', 'powered', 'normal']);
-  for (const label of ['God tier', 'Super tier', 'Powered', 'No powers']) assert.ok(r.html.includes(label), label);
+  assert.deepEqual(r.off, ['super', 'powered', 'hero', 'plain']);
+  for (const label of ['God tier', 'Super tier', 'Powered', 'Heroes without powers', 'No powers']) assert.ok(r.html.includes(label), label);
   assert.ok(!/tier [0-9]/i.test(r.html), 'no tier numbers are shown to players');
 });
 
 test('setup screens of Championship, Dealt Hand and Head-to-Head show the panel', () => {
   const html = run(`poolPicker('mcu', 'c-pool', 'basketball') + poolPicker('mcu', 'h-pool', 'basketball')`);
-  assert.equal((html.match(/data-act="tier-toggle" data-scope="c"/g) || []).length, 4);
-  assert.equal((html.match(/data-act="tier-toggle" data-scope="h"/g) || []).length, 4);
+  assert.equal((html.match(/data-act="tier-toggle" data-scope="c"/g) || []).length, 5);
+  assert.equal((html.match(/data-act="tier-toggle" data-scope="h"/g) || []).length, 5);
 });
 
 test('The Underdogs bars Super and God-tier characters whatever their average (owner ruling 2026-12-24)', () => {

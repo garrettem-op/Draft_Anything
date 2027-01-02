@@ -9,7 +9,7 @@ const app = loadApp(), json = code => JSON.parse(app.run(`JSON.stringify(${code}
 const withTiers = (tiers, code) => { app.run(`DA_TIER_FILTER.setActive(${JSON.stringify(tiers)})`); try { return json(code); } finally { app.run("DA_TIER_FILTER.setActive('all')"); } };
 // Chance that a surge ends in a form of the given tier, for every character that can reach one.
 const chances = tier => `Object.fromEntries(getCands('mashup').map(c=>{const o=variantOdds(c);return [c.pool+':'+c.n,o.reduce((n,e)=>n+(DA_TIER_FILTER.tierOf(surgeFormCandidate(c,e.form))==='${tier}'?e.percent:0),0)*variantSurgeSuccessChance(c,o)/100,o.reduce((n,e)=>n+e.percent,0)];}).filter(r=>r[1]>0).map(r=>{if(Math.abs(r[2]-100)>1e-6)throw Error(r[0]);return r.slice(0,2)}))`;
-const STEPS = [['god', 'super', 'powered', 'normal'], ['god', 'super', 'powered'], ['god', 'super'], ['god']];
+const STEPS = [['god', 'super', 'powered', 'hero', 'plain'], ['god', 'super', 'powered'], ['god', 'super'], ['god']];
 
 test('God tier forms: certain in a God tier only game, and never less likely as lower tiers are switched off', () => {
   const rows = STEPS.map(t => withTiers(t, chances('god')));
@@ -22,6 +22,8 @@ test('God tier forms: certain in a God tier only game, and never less likely as 
 
 test('the same holds one tier down, and a tier setting that changes nothing below a form leaves its odds alone', () => {
   for (const tier of ['super', 'powered']) for (const [who, p] of Object.entries(withTiers([tier], chances(tier)))) assert.ok(Math.abs(p - 100) < 1e-6, who + ' ' + p);
+  // Heroes without powers and No powers count as one step, so leaving one of them on keeps the normal odds.
+  for (const keep of ['hero', 'plain']) assert.equal(withTiers(['god', 'super', 'powered', keep], chances('god'))['mcu:Knull'], 20);
   const all = json(`variantSurgeSuccessChance(getCands('mcu').find(c=>c.n==='Knull'))`);
   assert.equal(all, 20);
 });

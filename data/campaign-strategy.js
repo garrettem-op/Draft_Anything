@@ -375,13 +375,16 @@ const STRONGEST_FORM_MIN=20;
 // A form is a long shot because it towers over the field. The fewer of the tiers below it are in play, the less it
 // does: with all of them on the normal odds stand, with none of them on it is certain, and in between the chance
 // climbs along a square curve (a God tier form at 20% goes 20, 29, 56, 100 as the tiers below it are switched off).
+const SURGE_TIERS=['god','super','powered','normal'];
 function surgeTierPressure(tier){
   if(typeof DA_TIER_FILTER==='undefined')return 0;
-  const ladder=DA_TIER_FILTER.ALL,on=DA_TIER_FILTER.getActive();
-  if(DA_TIER_FILTER.isAll(on)||!ladder.includes(tier))return 0;
-  if(on.length===1)return 1;
-  const below=ladder.slice(ladder.indexOf(tier)+1);
-  return below.length?(below.filter(t=>!on.includes(t)).length/below.length)**2:0;
+  const on=DA_TIER_FILTER.getActive();
+  if(DA_TIER_FILTER.isAll(on))return 0;
+  // Heroes without powers and No powers are one step here: both stand at the same height under everybody else.
+  const inPlay=t=>t==='normal'?on.includes('hero')||on.includes('plain'):on.includes(t);
+  if(SURGE_TIERS.every(t=>t===tier||!inPlay(t)))return 1;
+  const below=SURGE_TIERS.slice(SURGE_TIERS.indexOf(tier)+1);
+  return below.length?(below.filter(t=>!inPlay(t)).length/below.length)**2:0;
 }
 const surgeTierScaled=(percent,tier)=>percent+(100-percent)*surgeTierPressure(tier);
 // Owner settings from the editing hub (docs/EDITING_HUB.md), one line per character, keyed
@@ -438,7 +441,7 @@ function variantOdds(base,lineup=null){
   if(n>1&&typeof DA_TIER_FILTER!=='undefined'&&!DA_TIER_FILTER.isAll(DA_TIER_FILTER.getActive())){
     // The highest power tier this character can reach, as a group.
     const tiers=ranked.map(e=>DA_TIER_FILTER.tierOf(surgeFormCandidate(base,e.form)));
-    const top=DA_TIER_FILTER.ALL.find(t=>tiers.includes(t));
+    const top=SURGE_TIERS.find(t=>tiers.includes(t));
     raise(i=>tiers[i]===top,surgeTierScaled(weights.reduce((sum,w,i)=>sum+(tiers[i]===top?w:0),0),top));
     raise(isStrongest,STRONGEST_FORM_MIN);
   }
