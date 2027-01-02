@@ -2448,7 +2448,7 @@
    *   aura=#rrggbb  a light round the one who does it
    *   sky=#rrggbb   the colour the whole scene is bathed in
    *   end=bow       how they stand there afterwards (any pose) */
-  const COMMON = ['say', 'after', 'shared', 'pace', 'drift', 'aura', 'sky', 'end'];
+  const COMMON = ['say', 'silent', 'after', 'shared', 'pace', 'drift', 'aura', 'sky', 'end'];
   const readFor = str => clamp(.55 + str.length * .034, 1, 2.1); // seconds it takes to read
   const speaks = new Map(), hasOwnPlace = name => { if (!speaks.has(name)) speaks.set(name, /\bp\.say\b/.test(String(ACTS[name].draw))); return speaks.get(name); };
   const curve = (S, x, y, pts, col, a, w = 1.4) => S.shape(pts.map(q => [x + q[0], y + q[1]]), col, a, '#0c0c12', w);
