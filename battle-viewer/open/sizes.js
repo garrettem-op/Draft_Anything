@@ -16,7 +16,7 @@ mcu
  200
  1.7 black-widow 1.78 spider-man 2.39 groot 2.44 hulk 610 eson-the-searcher nezarr-the-calculator ziran-the-tester jemiah-the-analyzer gammenon-the-gatherer hargen-the-measurer oneg-the-prober tefral-the-surveyor 1609 galactus 6096 exitar-the-exterminator 482803 tiamut-the-dreaming-celestial 25750000 arishem-the-judge
 toons
- 1.27 timmy-turner .95 cosmo .95 wanda 1.98 the-crimson-chin 1.75 mermaid-man 1.68 barnacle-boy
+ 1.27 timmy-turner 1.07 cosmo 1.07 wanda 1.98 the-crimson-chin 1.75 mermaid-man 1.68 barnacle-boy
  .12 tweety .2 speedy-gonzales michigan-j-frog .25 sebastian .3 mushu .3 lumiere .5 mike-wazowski .4 snoopy
  .6 timon master-shifu .55 garfield tom road-runner .7 pluto daffy-duck pepe-le-pew sylvester marvin-the-martian courage-the-cowardly-dog .9 donald-duck lilo tasmanian-devil bluey blossom bubbles buttercup dexter scooby-doo pumbaa
  1 bugs-bunny lola-bunny porky-pig yosemite-sam edna-mode charlie-brown lucy-van-pelt peppermint-patty 1.1 wile-e-coyote mojo-jojo foghorn-leghorn bandit twilight-sparkle rainbow-dash pinkie-pie 1.15 dash 1.2 phil donkey elmer-fudd scar mufasa simba 1.25 goofy
@@ -29,7 +29,7 @@ muppets
  .65 kermit-the-frog constantine .7 elmo abby-cadabby baby-bear curly-bear hoots-the-owl .75 gonzo scooter dr-bunsen-honeydew zoe rosita prairie-dawn sprocket ernie statler waldorf .85 miss-piggy annie-sue fozzie-bear grover oscar-the-grouch rowlf-the-dog walter beaker the-count roosevelt-franklin ji-young forgetful-jones lefty-the-salesman frazzle murray-monster .95 telly-monster cookie-monster bert swedish-chef sam-eagle animal lew-zealand crazy-harry mahna-mahna marvin-suggs uncle-deadly dr-julius-strangepork the-newsman pops hilda lips zoot janice floyd-pepper dr-teeth clifford link-hogthrob johnny-fiama spa-am guy-smiley mr-johnson sherlock-hemlock the-amazing-mumford grundgetta bruno-the-trashman- two-headed-monster
  1.1 barkley beauregard 1.6 gladys-the-cow doc 1.7 marjory-the-trash-heap 1.8 seymour bruno-the-trashman herry-monster 2 bobo-the-bear 2.3 thog doglion big-mean-carl 2.49 big-bird mr-snuffleupagus 2.6 sweetums 6.7 junior-gorg ma-gorg 7 pa-gorg
 games
- 1 ice-climbers 1.6 roy 1.67 slippy-toad 1.7 peppy-hare
+ 1.2 ice-climbers 1.6 roy 1.67 slippy-toad 1.7 peppy-hare
  .4 meta-knight pikachu clank .5 jigglypuff pac-man ms-pac-man blinky q-bert .55 tom-nook diddy-kong .8 tails toad spyro 1 shadow-the-hedgehog knuckles amy-rose crash-bandicoot isabelle .9 rayman 1.1 sly-cooper dr-neo-cortex 1.3 ness mega-man atreus king-dedede sun-wukong 1.4 ash-ketchum
  1.5 ratchet fox-mccloud falco-lombardi wario 1.5 mario 1.55 yoshi sakura-kasugano ellie dr-wily 1.6 cammy jinx tracer aerith-gainsborough sora 1.65 luigi tifa-lockhart ciri jill-valentine marth chrono alyx-vance zelda chun-li 1.7 link creeper charizard mordin-solus ezreal cortana 1.75 chell cloud-strife lara-croft
  1.8 steve professor-oak 1.85 dr-eggman princess-peach 1.9 samus-aran captain-falcon marcus-fenix duke-nukem kratos- sagat- garrus-vakarian blanka raiden-mk 1.95 sephiroth doomguy m-bison dovahkiin arthas-menethil 2 mewtwo pyramid-head shang-tsung goro- 2.05 donkey-kong 2.1 kratos zangief winston thrall jax spawn 2.23 reinhardt ganondorf sagat

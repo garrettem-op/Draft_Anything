@@ -177,10 +177,10 @@ pokemon:Mewtwo | Psystrike | launch color=#a65cff drift=atoms pace=1.2 sky=#1a06
 games:Jigglypuff | Puff Up | puff size=2 word=PUFF! say="Jiggly... PUFF!" | @ https://www.ssbwiki.com/Puff_Up
 pokemon:Jigglypuff | Puff Up | puff size=2 word=PUFF! drift=notes say="Jigglyyy... PUFF!" | @ https://www.ssbwiki.com/Puff_Up
 games:Fox McCloud | Team Star Fox | airstrike obj=laser ships color=#5dff7a say="Do a barrel roll! Peppy taught me." | @ https://www.ssbwiki.com/Team_Star_Fox
-games:Ice Climbers | Cold Snap | icestatue color=#9fdcff drift=snow say="Two against one is fair up here!" | @ generic effect, line written for this game
-games:Roy | Burning Edge | greatsword color=#ff6a1e drift=embers say="For everyone who marched with me!" | @ generic effect, line written for this game
-games:Slippy Toad | Field Repair | clonk kind=laptop color=#5fc04a say="I can fix that. Not you, though." | @ generic effect, line written for this game
-games:Peppy Hare | Old Hand | shoot one color=#ff5a4a say="Experience, kid. It shows up on time." | @ generic effect, line written for this game
+games:Ice Climbers | Roped Together | icepillar say="Mind the step!" | @ original finisher, drawn and written for this game
+games:Roy | Closing the Ring | emberring say="No one else burns today. Only this." | @ original finisher, drawn and written for this game
+games:Slippy Toad | Mostly Tested | contraption say="It only blew up twice in testing!" | @ original finisher, drawn and written for this game
+games:Peppy Hare | Old Squadron | wingmates say="Boys, one more for old times." | @ original finisher, drawn and written for this game
 games:Falco Lombardi | Team Star Fox | airstrike obj=laser ships color=#58b8ff say="Personally, I prefer the air." | @ https://www.ssbwiki.com/Team_Star_Fox
 games:Captain Falcon | Blue Falcon | rampage ride=car color=#2a5ad0 say="Come on! Blue Falcon!" | @ https://www.ssbwiki.com/Blue_Falcon
 games:Ness | PK Starstorm | airstrike obj=star say="PK Starstorm!" drift=planets | @ https://www.ssbwiki.com/PK_Starstorm
@@ -327,8 +327,8 @@ mcu:Great Protector | Heart of the Lake | guardian say="Ta Lo is under my watch.
 mcu:Dormammu | The Dark Dimension | darkdimension say="Your world is now my world." | @ Doctor Strange (2016)
 mcu:Dormammu > Doctor Strange | No Bargain | darkdimension bargain say="You've come to die." | @ Doctor Strange (2016)
 mcu:Annihilus | Annihilation Wave | annihilationwave say="I am Annihilus! The living death that walks!" | @ Annihilation (2006); his old title in the Fantastic Four
-mcu:Aldrich Killian | Hostile Takeover | blackout color=#9fb4d8 say="Your contract ends here." | @ generic effect, line written for this game
-mcu:Aldrich Killian|Extremis Killian | Boiling Point | beam pose=palm color=#ff7a1e drift=embers say="You should have taken the meeting." | @ generic effect, line written for this game
+mcu:Aldrich Killian | Meeting Adjourned | declined say="I read your proposal." | @ original finisher, drawn and written for this game
+mcu:Aldrich Killian|Extremis Killian | Past the Red Line | meltline say="Is it warm in here, or is it me?" | @ original finisher, drawn and written for this game
 
 // DC
 dc:Batman|The Batman Who Laughs | Ha Ha Ha | bangflag say="Ha ha ha!" | @ Dark Nights: Metal
@@ -367,7 +367,7 @@ starwars:Count Dooku | Sith Lightning | zap color=#9fb8ff drift=sparks end=bow s
 starwars:General Grievous | Four Sabers | whirl color=#58c8ff word=COUGH! say="Your lightsabers will make a fine addition to my collection!" | @ Revenge of the Sith (2005)
 starwars:Ahsoka Tano | I Am No Jedi | iai cuts=1 color=#f4f6ff say="I am no Jedi." | @ Star Wars Rebels
 starwars:Han Solo | Shot First | shoot one color=#ff5a4b say="Sorry about the mess." | @ Star Wars (1977)
-starwars:Dash Rendar | Paid in Full | shoot color=#6fb7ff say="That one goes on your bill." | @ generic effect, line written for this game
+starwars:Dash Rendar | Cash on Delivery | cargodrop say="Drop it all. They can sign for it." | @ original finisher, drawn and written for this game
 starwars:Chewbacca | Let the Wookiee Win | pieces word=RRAAARGH! say="Rrrwaaaargh!" | @ Star Wars (1977)
 starwars:Boba Fett | As You Wish | airstrike obj=missile fly say="As you wish." | @ The Empire Strikes Back (1980)
 starwars:Jango Fett | Rocket Launch | bomb fly color=#ff9a3c say="I'm just a simple man, making my way." | @ Attack of the Clones (2002)
@@ -507,14 +507,14 @@ toons:Lightning McQueen | Ka-Chow | rampage ride=car self color=#d63a34 say="Ka-
 toons:Optimus Prime | Roll Out | rampage ride=truck self color=#d63a34 say="Autobots, roll out!" | @ Transformers
 toons:Megatron | Fusion Cannon | beam pose=palm color=#c98bff size=1.6 drift=gears sky=#1a0a2a say="Decepticons, take note!" | @ Transformers
 toons:The Iron Giant | Superman | orbit say="You stay. I go. No following." drift=gears | @ The Iron Giant (1999)
-toons:Timmy Turner | Lucky Break | clonk kind=laptop color=#f08ab8 say="Can we call that one a practice round?" | @ generic effect, line written for this game
-toons:Timmy Turner|Cleft the Boy Chin Wonder | Sidekick Special | flurry fin=kick color=#f2c81e say="Sidekicks get a turn too!" | @ generic effect, line written for this game
-toons:Cosmo | Oops | fireworks card=COSMO drift=stars word=OOPS! say="I meant to do that. Did I mean to do that?" | @ generic effect, line written for this game
-toons:Wanda | Tidied Away | bubbles color=#ff7ac8 drift=stars say="Somebody has to clean up around here." | @ generic effect, line written for this game
-toons:The Crimson Chin | Out of Town | launch color=#e0352f drift=sparks say="Your flight leaves now, villain!" | @ generic effect, line written for this game
-toons:Mermaid Man | Pocket Size | shrinkray color=#b06cff drift=bubbles say="Did they get smaller, or did I get closer?" | @ generic effect, line written for this game
-toons:Barnacle Boy | Seniority | zap color=#d8d020 drift=bubbles say="Respect your elders." | @ generic effect, line written for this game
-toons:Barnacle Boy|Barnacle Man | Changed Sides | blackout color=#d8d020 say="Nobody calls me the sidekick now." | @ generic effect, line written for this game
+toons:Timmy Turner | Careful What You Wish For | wishcoin say="One wish, please. A big one." | @ original finisher, drawn and written for this game
+toons:Timmy Turner|Cleft the Boy Chin Wonder | Sidekick Surprise | boxglove say="Sidekicks do the best traps." | @ original finisher, drawn and written for this game
+toons:Cosmo | Fourth Time Lucky | wrongspell say="Hold on. Let me try the other end." | @ original finisher, drawn and written for this game
+toons:Wanda | Everything in Its Place | packedaway say="There. Now the place looks decent." | @ original finisher, drawn and written for this game
+toons:The Crimson Chin | Last Page | panelbreak say="Continued never!" | @ original finisher, drawn and written for this game
+toons:Mermaid Man | Forty Winks Whirlpool | napwhirl say="Huh? Did I miss the fight?" | @ original finisher, drawn and written for this game
+toons:Barnacle Boy | Crusted Over | barnacled say="They grow on you." | @ original finisher, drawn and written for this game
+toons:Barnacle Boy|Barnacle Man | Dead Weight | anchordrop say="I carried that for sixty years. Your turn." | @ original finisher, drawn and written for this game
 toons:Ben Tennyson | It's Hero Time | herotime color=#5fd94a say="It's hero time!" | @ Ben 10 (2005), his call before every change
 toons:Ben Tennyson|Heatblast | Too Hot to Handle | firetornado color=#ff8a24 say="I'm hot! And I don't mean sweaty!" | @ Ben 10 (2005), Heatblast
 toons:Ben Tennyson|Wildmutt | Good Boy, Bad Dog | fetchdog color=#e8792a say="Grrr... RRRAAAGH! (He said fetch.)" | @ Ben 10 (2005), Wildmutt cannot speak
