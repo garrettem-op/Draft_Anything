@@ -30,7 +30,7 @@
 
   const BY_POOL = {
     mcu: {
-      'aldrich-killian': 'skin=#c98a62 hair=black hs=flat face=glasses out=steel lapels=white legs=steel boots=black belt=black h=1.01',
+      'aldrich-killian': 'skin=#d8a078 hair=dkbrown hs=side face=plain out=navy lapels=white legs=navy boots=black belt=black h=1.01',
       'blade': 'skin=#5a3a28 hair=black hs=mohawk face=shades out=black cape=black back=cape belt=silver gloves=black boots=black prop=sword bulk=1.15',
       'knull': 'skin=#d8d8e0 hair=white hs=long face=angry eyes=red out=black sleeves=black cape=black back=cape gloves=black boots=black emblem=spider acc=crimson prop=sword propCol=black aura=dark h=1.2 bulk=1.2',
       'ghost-rider-johnny-blaze': 'hair=orange hs=spiky face=skull out=black gloves=black boots=black belt=steel prop=whip propCol=steel aura=fire bulk=1.15',
@@ -325,7 +325,7 @@
       'anti-monitor': 'hg=helmet helm=blue visor=yellow vs=eyes spikes out=blue chest=steel bulk=1.5 h=1.25 aura=dark',
     },
     starwars: {
-      'dash-rendar': 'skin=#9a6844 hair=black hs=ponytail face=beard out=teal drape=sand sleeves=dark legs=dark boots=tan gloves=tan belt=tan prop=gun h=1.04 bulk=1.05',
+      'dash-rendar': 'skin=#b87a50 hair=black hs=side face=goggles visor=amber out=brown lapels=cream legs=navy boots=dkbrown gloves=dkbrown belt=tan prop=gun h=1.04 bulk=1.05',
       'luke-skywalker': 'hair=blond hs=side out=black gloves=black boots=black prop=saber saber=#5dff7a',
       'obi-wan-kenobi': 'hair=ginger hs=side face=beard out=cream cape=brown back=cape belt=brown boots=brown prop=saber saber=#58b8ff',
       'anakin-skywalker': 'hair=dkbrown hs=long face=scar out=dkbrown belt=brown gloves=black boots=dark prop=saber saber=#58b8ff',
@@ -626,10 +626,10 @@
       'leonidas': 'hair=dkbrown hg=helmetopen helm=bronze crest=dkbrown bare out=dkbrown cape=red back=cape face=beard prop=spear bulk=1.3',
     },
     games: {
-      'peppy-hare': 'sp=c skin=#8f9098 face=muzzle ears=long belly=#e8e4dc brow=white out=brown lapels=cream fur=cream legs=olive boots=dkbrown gloves=dkbrown belt=tan prop=gun h=0.96 bulk=1.05',
-      'slippy-toad': 'sp=c skin=#8a6a42 face=frog ears=frog belly=#d8c088 out=orange legs=orange belt=dark gloves=grey boots=grey prop=hammer propCol=silver h=0.94 bulk=1.25',
-      'roy': 'skin=#b97a50 hair=black hs=ponytail out=maroon chest=bronze shoulders=bronze legs=dark gloves=bronze boots=dkbrown belt=gold prop=sword propCol=#ff8a2a aura=fire h=0.90 bulk=1.02',
-      'ice-climbers': 'skin=#c98a5e hg=helmetopen helm=orange face=goggles visor=cyan out=orange lapels=dark legs=dark gloves=teal boots=teal belt=yellow fur=white prop=axe propCol=silver aura=ice h=0.67 bulk=1.1',
+      'peppy-hare': 'sp=c skin=#9a9aa2 face=muzzle ears=long belly=#e8e4dc brow=white out=olive lapels=orange legs=olive belt=orange gloves=dark boots=dark prop=gun h=0.96 bulk=1.05',
+      'slippy-toad': 'sp=c skin=#8a9a4a face=frog ears=frog belly=#d8d8a0 out=olive lapels=orange legs=olive belt=orange gloves=dark boots=dark prop=hammer propCol=silver h=0.94 bulk=1.25',
+      'roy': 'skin=#d8a078 hair=black hs=spiky out=crimson chest=bronze legs=cream gloves=dkbrown boots=dkbrown belt=gold cape=crimson back=cape prop=sword propCol=#ff8a2a aura=fire h=0.90 bulk=1.02',
+      'ice-climbers': 'skin=#c98a5e hg=hood helm=orange face=smile out=orange legs=dark gloves=dark boots=dark belt=dark fur=white prop=axe propCol=silver twin=teal h=0.67 bulk=1.1',
       'mordin-solus': 'skin=#b08a7a bald ears=horns hornCol=#b08a7a eyes=dark out=white belt=dark boots=dark prop=gun h=1.05 bulk=0.9',
       'dr-neo-cortex': 'skin=yellow hair=black hs=side face=beard out=white gloves=black boots=black prop=gun h=0.8',
       'chrono': 'hair=red hs=spiky hg=headband helm=white out=teal belt=brown boots=brown prop=sword',
@@ -767,12 +767,12 @@
       'jinx': 'hair=cyan hs=pigtails out=dark prop=gun',
     },
     toons: {
-      'barnacle-boy': 'skin=#d89a7a hair=grey hs=flat face=moustache out=grey shoulders=bone sleeves=teal legs=teal belt=bone boots=dkbrown gloves=bone h=0.94',
-      'mermaid-man': 'skin=#d89a7a hair=white face=longbeard hg=tricorn helm=navy out=navy lapels=cream legs=cream boots=brown belt=gold gloves=teal prop=trident propCol=gold h=0.98 bulk=1.25',
-      'the-crimson-chin': 'skin=#6b4630 hg=helmetopen helm=crimson crest=white out=white chest=crimson shoulders=crimson legs=dark gloves=crimson boots=crimson belt=gold cape=dark back=cape h=1.11 bulk=1.45',
-      'wanda': 'skin=#8a5a3c hair=silver hs=bun face=glasses out=violet robe=violet belt=gold boots=plum prop=wand propCol=gold h=0.60 bulk=.95',
-      'cosmo': 'skin=#e8b48a hair=orange hs=fuzzy face=moustache hg=tophat helm=indigo out=indigo lapels=mint legs=plum boots=mint prop=wand propCol=mint h=0.60 bulk=1.1',
-      'timmy-turner': 'skin=#a8714a hair=dkbrown hs=curly face=smile out=navy lapels=yellow emblem=diamond acc=yellow legs=grey boots=yellow belt=dark h=0.71',
+      'barnacle-boy': 'skin=#d89a7a hair=grey hs=side face=moustache out=teal legs=navy boots=bone belt=bone gloves=bone cape=navy back=cape emblem=circle acc=bone h=0.94',
+      'mermaid-man': 'skin=#d89a7a hair=white face=longbeard bald out=teal legs=navy boots=gold belt=gold gloves=gold cape=navy back=cape emblem=circle acc=gold h=0.98 bulk=1.25',
+      'the-crimson-chin': 'skin=#8a5a3c hair=black hs=side face=domino mask=crimson out=crimson legs=white gloves=white boots=white belt=white cape=navy back=cape emblem=diamond acc=white h=1.11 bulk=1.45',
+      'wanda': 'skin=#c98a5e hair=auburn hs=ponytail face=smile out=indigo robe=indigo belt=amber boots=amber prop=wand propCol=amber back=insect wing=#d8ecff h=0.60 bulk=.95',
+      'cosmo': 'skin=#e8b48a hair=sand hs=fuzzy face=smile out=indigo lapels=amber legs=indigo boots=amber belt=amber prop=wand propCol=amber back=insect wing=#d8ecff h=0.60 bulk=1.1',
+      'timmy-turner': 'skin=#a8714a hair=dkbrown hs=curly face=smile out=navy lapels=yellow legs=grey boots=yellow belt=dark h=0.71',
       'ben-tennyson': 'hair=brown hs=short out=white placket=black sleeves=white legs=olive boots=white collar=black watch=#5fd94a h=0.8 bulk=.9',
       'twilight-sparkle': 'sp=c skin=#c0a8e8 hair=indigo hs=long ears=horns face=muzzle out=lilac back=wings',
       'rainbow-dash': 'sp=c skin=#7fb8ee hair=red hs=long face=muzzle out=sky back=wings',
@@ -1299,9 +1299,9 @@
     'theboys:Hughie Campbell|Temp V Hughie': 'hair=brown hs=curly eyes=amber out=tan legs=white boots=white aura=energy h=1.06',
     'theboys:Kimiko|Irradiated Kimiko': 'hair=black hs=long eyes=amber out=black legs=dark boots=black aura=fire h=0.87',
     'theboys:Emma Meyer|Giant Emma': 'hair=blond hs=long out=pink lapels=white legs=sky boots=white h=1.48 bulk=1.15',
-    'toons:Timmy Turner|Cleft the Boy Chin Wonder': 'skin=#a8714a hair=dkbrown hs=curly face=goggles visor=orange out=teal sleeves=white legs=teal gloves=orange boots=orange belt=white cape=orange back=cape emblem=diamond acc=white h=0.71',
-    'toons:Barnacle Boy|Barnacle Man': 'skin=#d89a7a hg=helmetopen helm=steel spikes face=moustache hair=grey out=black chest=steel shoulders=bone legs=dark gloves=steel boots=steel belt=bone cape=indigo back=cape aura=dark h=0.94 bulk=1.15',
-    'mcu:Aldrich Killian|Extremis Killian': 'skin=#4a3a3a hs=none cracks crackCol=#ff8a2a eyes=amber face=angry out=dark sleeveless=1 sleeves=#4a3a3a legs=dark boots=black gloves=#4a3a3a aura=fire h=1.01 bulk=1.15',
+    'toons:Timmy Turner|Cleft the Boy Chin Wonder': 'skin=#a8714a hair=dkbrown hs=curly face=domino mask=navy out=white sleeves=navy legs=navy gloves=crimson boots=crimson belt=crimson cape=navy back=cape emblem=diamond acc=crimson h=0.71',
+    'toons:Barnacle Boy|Barnacle Man': 'skin=#d89a7a hair=grey hs=side face=moustache eyes=red out=black legs=black boots=steel belt=steel gloves=steel shoulders=steel cape=maroon back=cape emblem=circle acc=steel aura=dark h=0.94 bulk=1.15',
+    'mcu:Aldrich Killian|Extremis Killian': 'skin=#d8a078 hair=dkbrown hs=side eyes=#ff8a2a face=angry cracks crackCol=#ff6a1a out=navy lapels=#ff8a2a legs=navy boots=black belt=black aura=fire h=1.01 bulk=1.15',
     'anime:Jiren|Full Power Jiren': 'sp=c skin=grey ears=none face=angry out=red bare belly=grey belt=red legs=black gloves=white boots=white bulk=1.5 h=1.4 aura=fury',
   };
 
