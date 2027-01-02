@@ -254,9 +254,11 @@
     return 'rgb(' + ch(16) + ',' + ch(8) + ',' + ch(0) + ')';
   }
   // ------------------------------------------------------------ bodies that are not people
-  // body=<kind>: boulders (rock snake), cobra, spider, horse, hound, bear, car, droid, heap. Drawn whole, facing right, feet near y 50.
+  // body=<kind>: boulders (rock snake), cobra, spider, horse, hound, bear, car, droid, heap, grub (caterpillar), cocoon, bird (heads=2 is a two-headed
+  // runner), critter (small four-legged beast), jelly, fish, tadpole, crab, seal, snail, moth. Drawn whole, facing right, feet near y 50.
   // figure.js builds the same bodies in 3D. HEAD_AT: where the head is, and how much to enlarge it, for a round token.
-  const HEAD_AT = { boulders: [20, -24, 1.15], cobra: [0, -18, 1.1], spider: [20, 14, 1.25], horse: [36, -16, 1.2], hound: [34, -2, 1.25], bear: [34, 2, 1.15], car: [6, 30, .62], droid: [0, -4, .95], heap: [0, 8, .85] };
+  const HEAD_AT = { boulders: [20, -24, 1.15], cobra: [0, -18, 1.1], spider: [20, 14, 1.25], horse: [36, -16, 1.2], hound: [34, -2, 1.25], bear: [34, 2, 1.15], car: [6, 30, .62], droid: [0, -4, .95], heap: [0, 8, .85],
+    grub: [20, -6, 1.05], cocoon: [0, -18, 1], bird: [22, -18, 1.25], critter: [30, 2, 1.05], jelly: [0, -6, .8], fish: [10, 6, .8], tadpole: [8, 10, .85], crab: [4, 16, .75], seal: [26, -12, 1.1], snail: [6, 10, .8], moth: [0, -14, 1] };
   function drawBody(c, s, vis, edge) {
     const sk = vis(s.skin), dk = shade(s.skin, .74), lt = s.belly || shade(s.skin, 1.28), eyeCol = s.eyes || '#f2d24a', lw = edge;
     const fs = col => { c.fillStyle = vis(col); c.fill(); c.stroke(); }, fill = col => { c.fillStyle = col; c.fill(); };
@@ -295,10 +297,12 @@
       const flame = (pts, k = 1) => { for (const [z, col] of [[1, fire], [.55, '#ffe08a']]) { path(() => { pts.forEach((p, i) => { const m = [pts[0][0] + (p[0] - pts[0][0]) * z, pts[0][1] + (p[1] - pts[0][1]) * z]; i ? c.lineTo(...m) : c.moveTo(...m); }); }); z === 1 ? fs(col) : fill(col); } };
       if (fire) flame([[-34, 14], [-44, 2], [-50, -18], [-55, -2], [-68, -12], [-62, 6], [-74, 12], [-58, 20], [-60, 32], [-44, 26]]);
       else if (H || s.body === 'hound') { path(() => { c.moveTo(-32, top + 2); c.quadraticCurveTo(-54, top - 4, -62, top - 22); c.quadraticCurveTo(-66, top + 6, -34, top + 15); }); fs(s.skin); }
+      if (s.wing) for (const k of [1, 0]) { poly([[14 - k * 6, 12], [2 + k * 12, -30], [-16 + k * 12, -58], [-26 + k * 8, -36], [-44 + k * 6, -40], [-42 + k * 6, -20], [-58 + k * 4, -14], [-38, 0], [-18, 14]]); fs(k ? shade(s.wing, .7) : s.wing); }
       const leg = (x, far) => { const y0 = 28, k = far ? 4 : 0; limb([[x, y0], [x + (x < 0 ? -3 : 1), 39 - k], [x, 46 - k]], w, far ? dk : s.skin); rr(x - w * .75, 44 - k, w * 1.5 + 3, 7, 3); fs(foot); };
       leg(-19, 1); leg(27, 1);
       path(() => { c.moveTo(-36, top + 10); c.quadraticCurveTo(-34, top - 4, -14, top - (B ? 5 : 0)); c.quadraticCurveTo(4, top - (B ? 12 : 1), 26, top - 5); c.quadraticCurveTo(40, top + 8, 32, 33); c.quadraticCurveTo(0, B ? 42 : 32, -28, 34); c.quadraticCurveTo(-40, 28, -36, top + 10); }); fs(s.skin);
       if (s.belly) { ell(0, B ? 33 : 29, 22, 4.5); fill(lt); }
+      if (s.seams) for (const x of [-16, -8, 0, 8]) line([[x, 9], [x - 3, 19], [x, 29]], 2.2, s.seams);
       leg(-28); leg(20);
       if (H) {
         path(() => { c.moveTo(10, 10); c.quadraticCurveTo(16, -14, 27, -30); c.lineTo(42, -24); c.quadraticCurveTo(36, -4, 36, 16); }); fs(s.skin); c.lineWidth = lw;
@@ -335,6 +339,72 @@
       c.lineWidth = lw; rr(38, 2, 12, 15, 2); fs('#b8c0c8'); rr(38, 6, 12, 6, 0); fill('#c9282d'); path(() => { c.moveTo(-48, 18); c.quadraticCurveTo(-58, 4, -46, -2); c.quadraticCurveTo(-50, 8, -38, 14); }); fs('#f2c81e');
       for (const d of [-1, 1]) { ell(d * 11, 4, 8.5, 9.5); fs('#fdfbe8'); circ(d * 11 + 1, 6, 3.4); fill(INK); path(() => { c.moveTo(d * 11 - 10, 3); c.quadraticCurveTo(d * 11, -12, d * 11 + 10, 3); c.quadraticCurveTo(d * 11, -4, d * 11 - 10, 3); }); fs(dk); }
       ell(0, 16, 6, 5); fs(s.nose || '#c8642a'); path(() => { c.moveTo(-17, 25); c.quadraticCurveTo(0, 30, 17, 25); c.quadraticCurveTo(10, 40, 0, 40); c.quadraticCurveTo(-10, 40, -17, 25); }); fs('#5a1a20'); ell(0, 37, 7, 3); fill('#d8607a');
+    } else if (s.body === 'grub') {
+      if (s.stinger) { poly([[-52, 38], [-72, 28], [-54, 48]]); fs(s.stinger); }
+      const B = [[-47, 41, 9], [-34, 39, 11], [-18, 37, 13], [-1, 33, 14], [11, 21, 14.5]];
+      for (const [x, y, r] of B) { ell(x, y + r - 1, 4.5, 4); fs(s.boots || dk); circ(x, y, r); fs(s.skin); circ(x + 1, y + 2, r * .42); fill(lt); }
+      if (s.earTip) for (const d of [0, 1]) { path(() => { c.moveTo(14 + d * 10, -18); c.quadraticCurveTo(8 + d * 14, -34, 2 + d * 26, -38); c.quadraticCurveTo(16 + d * 12, -30, 21 + d * 8, -18); }); fs(s.earTip); }
+      if (s.hornCol) { poly([[13, -18], [22, -46], [31, -18]]); fs(s.hornCol); }
+      circ(21, -3, 20); fs(s.skin); eye(28, -6, 6, s.face === 'angry'); circ(40, 4, s.nose ? 5.5 : 2.6); fs(s.nose || dk); line([[25, 9], [33, 10]], 1.8, INK);
+    } else if (s.body === 'cocoon') {
+      path(() => { c.moveTo(0, -46); c.bezierCurveTo(26, -46, 27, -22, 24, -8); c.bezierCurveTo(36, 12, 18, 40, 0, 51); c.bezierCurveTo(-18, 40, -36, 12, -24, -8); c.bezierCurveTo(-27, -22, -26, -46, 0, -46); }); fs(s.skin);
+      for (const [y, w] of [[-5, 23], [10, 27], [23, 22], [34, 15]]) { c.beginPath(); c.moveTo(-w, y); c.quadraticCurveTo(0, y + 9, w, y); c.stroke(); }
+      for (const d of [-1, 1]) { eye(d * 10, -22, 6, 0); line([[d * 3, -28], [d * 18, -34]], 3, INK); poly([[d * 24, -4], [d * 34, 10], [d * 6, 24], [d * 16, 8]]); fs(dk); }
+    } else if (s.body === 'bird') {
+      const two = s.heads === 2, big = s.claws, wing = s.wing || dk, leg = s.boots || '#e0a03a', beak = s.nose || '#e0a03a', crest = s.tuft;
+      const head = (x, y, r) => {
+        if (crest) { poly([[x - r * .9, y + r * .1], [x - r * 1.9, y - r * .7], [x - r * 1.1, y - r * .75], [x - r * 1.5, y - r * 1.6], [x - r * .4, y - r * 1.2], [x - r * .1, y - r * 1.9], [x + r * .5, y - r * .7]]); fs(crest); }
+        circ(x, y, r); fs(s.skin); if (s.belly) { ell(x + r * .35, y + r * .45, r * .55, r * .42); fill(lt); }
+        poly(big ? [[x + r * .7, y - r * .35], [x + r * 1.7, y - r * .05], [x + r * 1.75, y + r * .75], [x + r * 1.3, y + r * .4], [x + r * .7, y + r * .45]] : [[x + r * .75, y - r * .3], [x + r * 1.8, y + r * .15], [x + r * .7, y + r * .5]]); fs(beak); eye(x + r * .3, y - r * .2, r * .27, big || s.face === 'angry'); };
+      if (!two) { poly([[-22, 14], [-60, 20], [-52, 27], [-62, 34], [-20, 30]]); fs(wing); if (big) { poly([[-2, 8], [6, -18], [-2, -52], [-16, -38], [-26, -46], [-28, -30], [-40, -32], [-26, 2]]); fs(dk); } }
+      for (const x of two ? [-8, 9] : [-6, 8]) { limb([[x, 30], [x + (two ? 5 : 1), 40], [x, 49]], two ? 4 : 3.4, leg); line([[x - 4, 50], [x + 9, 50]], 3.6, INK); }
+      if (two) { limb([[-6, 6], [-18, -12], [-13, -28]], 7, s.belly || s.skin); limb([[8, 4], [20, -14], [22, -34]], 7, s.belly || s.skin); ell(0, 16, 26, 20); fs(s.skin); head(-14, -33, 12); head(23, -39, 12); }
+      else { path(() => { c.moveTo(-32, 20); c.quadraticCurveTo(-26, 2, 4, -12); c.lineTo(30, -8); c.quadraticCurveTo(36, 20, 14, 34); c.quadraticCurveTo(-14, 42, -32, 20); }); fs(s.skin); path(() => { c.moveTo(30, -2); c.quadraticCurveTo(34, 20, 13, 31); c.quadraticCurveTo(2, 20, 12, 2); }); fill(lt);
+        if (s.ruff) for (const x of [8, 16, 24]) { poly([[x - 5, -4], [x + 5, -4], [x, 10]]); fs(s.ruff); } head(20, -19, big ? 15 : 17);
+        poly(big ? [[4, 12], [0, -14], [-20, -50], [-28, -34], [-42, -44], [-42, -26], [-58, -28], [-52, -12], [-64, -8], [-50, 4], [-26, 20]] : [[10, 8], [0, 0], [-16, 2], [-44, 20], [-32, 21], [-38, 29], [-22, 27], [-24, 34], [-4, 29], [8, 20]]); fs(wing); line(big ? [[-4, 8], [-24, -14], [-34, -24]] : [[2, 9], [-14, 13], [-28, 20]], 2, INK); }
+    } else if (s.body === 'critter') {
+      const long = s.ears === 'long', w = 6.5, foot = s.boots || s.skin, A = s.face === 'angry' || s.claws;
+      if (s.tails > 1) { path(() => { c.moveTo(-32, 24); c.bezierCurveTo(-74, 26, -72, -26, -40, -40); c.bezierCurveTo(-20, -50, -8, -34, -20, -26); c.bezierCurveTo(-48, -18, -48, 4, -30, 10); }); fs(s.tuft || dk); line([[-45, 12], [-54, -8], [-40, -30], [-24, -34]], 2, INK); }
+      else if (s.tuft) { path(() => { c.moveTo(-32, 24); c.bezierCurveTo(-66, 26, -66, -8, -50, -24); c.bezierCurveTo(-40, -14, -42, 6, -28, 12); }); fs(s.tuft); } else if (s.tail) { limb([[-36, 24], [-52, 20], [-62, 4], [-58, -8]], 3, s.tailBands || s.skin); }
+      for (const [x, y, h] of s.dorsal ? [[-34, 16, 13], [-22, 9, 16], [-8, 6, 16]] : []) { poly([[x - 6, y + 4], [x - 7, y - h], [x + 7, y + 1]]); fs(s.dorsal); }
+      const leg = (x, far) => { limb([[x, 32], [x, 44]], w, far ? dk : s.skin); ell(x + 2, 47, 8, 4.5); fs(far ? dk : foot); if (s.claws) for (const q of [5, 9]) line([[x + q, 46], [x + q + 4, 50]], 2, '#f6f2e4'); }; leg(-18, 1); leg(18, 1);
+      path(() => { c.moveTo(-40, 26); c.quadraticCurveTo(-38, 6, -8, 6); c.quadraticCurveTo(20, 4, 26, 18); c.quadraticCurveTo(24, 40, -4, 40); c.quadraticCurveTo(-38, 42, -40, 26); }); fs(s.skin); if (s.belly) { ell(-4, 36, 22, 4); fill(lt); }
+      if (s.facets) for (const [x, y] of [[-28, 16], [-14, 12], [0, 13], [-22, 25], [-8, 23], [6, 24]]) { c.beginPath(); c.arc(x, y, 7, .3, 2.8); c.strokeStyle = s.facets; c.stroke(); c.strokeStyle = INK; }
+      if (s.stripe) for (const x of [-30, -20, -10, 0]) line([[x, 11], [x - 3, 24]], 3.4, vis(s.stripe)); if (s.patch) for (const [x, y, r] of [[-28, 18, 5], [-14, 13, 4], [-16, 27, 4.5], [0, 21, 3.5]]) { circ(x, y, r); fill(vis(s.patch)); } leg(-28); leg(10);
+      const ear = (d) => { const x = 28 + d * 10, t = s.earTip || dk; if (long) { ell(x - 3, -28, 7.5, 19, -.2 + d * .2); fs(s.skin); ell(x - 3, -27, 3.6, 13, -.2 + d * .2); fill(vis(t)); } else if (s.ears === 'round') { circ(x - 2, -14, 9.5); fs(s.skin); circ(x - 2, -14, 5); fill(vis(t)); } else if (s.ears === 'pointy') { poly([[x - 9, -8], [x - 6 + d * 3, -31], [x + 7, -12]]); fs(s.skin); poly([[x - 5, -11], [x - 4 + d * 3, -24], [x + 3, -13]]); fill(vis(t)); } }; ear(-1);
+      if (s.mane) for (let i = 0; i < 11; i++) { const a = .9 + i * .44; c.save(); c.translate(27 + Math.cos(a) * 17, 6 + Math.sin(a) * 15); c.rotate(a); poly([[-3, -7], [15, 0], [-3, 7]]); fs(s.mane); c.restore(); } ear(1);
+      ell(29, 6, 20, 18); fs(s.skin); if (s.hornCol) { poly([[36, -10], [47, -30], [46, -5]]); fs(s.hornCol); }
+      if (s.face === 'bill') { path(() => { c.moveTo(40, 6); c.quadraticCurveTo(64, 4, 66, 13); c.quadraticCurveTo(58, 19, 38, 16); }); fs(s.nose); } else { ell(43, 12, 10, 7.5); fs(s.belly || s.skin); ell(51, 8, 3.2, 2.6); fill(s.nose || INK); line([[50, 15], [41, 16]], 1.8, INK); if (s.face === 'teeth') { rr(43.5, 15, 6.5, 8, 1); fs('#f6f2e4'); } if (s.face === 'fangs') for (const x of [41, 48]) { poly([[x - 2, 15], [x + 2, 15], [x, 22]]); fs('#f6f2e4'); } }
+      if (s.whisk) for (const y of [9, 14]) line([[38, y], [22, y - 4 + (y - 9) * 1.4]], 1.6, vis(s.whisk)); eye(34, 0, 5, A);
+    } else if (s.body === 'jelly') {
+      const n = s.tentacles > 1 ? s.tentacles : 4; for (let i = 0; i < n; i++) { const x = -24 + i * 48 / (n - 1), e = x * 1.45, b = i % 2 ? 5 : -5; limb([[x * .8, 14], [e + b, 28], [e - b, 39], [e + b, 50]], i % 2 ? 4.4 : 5.6, i % 2 ? dk : s.belly || s.skin); }
+      for (const d of s.hornCol ? [-1, 1] : []) { poly([[d * 28, 2], [d * 50, 12], [d * 26, 16]]); fs(s.hornCol); }
+      path(() => { c.moveTo(-36, 10); c.bezierCurveTo(-46, -56, 46, -56, 36, 10); c.quadraticCurveTo(0, 24, -36, 10); }); fs(s.skin); ell(-12, -27, 11, 6, -.5); fill(shade(s.skin, 1.25)); if (s.orb) for (const [x, y, r] of [[-21, -16, 6], [21, -16, 6], [0, -33, 5]]) { circ(x, y, r); fs(s.orb); circ(x - 2, y - 2, 1.6); fill('#fff'); }
+      for (const d of [-1, 1]) { eye(d * 12, 1, 5.4); if (s.face === 'angry') line([[d * 4, -4], [d * 19, -10]], 3, INK); }
+    } else if (s.body === 'fish') {
+      const fin = s.wing || lt; path(() => { c.moveTo(-22, 6); c.bezierCurveTo(-40, -28, -66, -30, -70, -16); c.quadraticCurveTo(-54, -4, -64, 4); c.quadraticCurveTo(-54, 10, -68, 28); c.quadraticCurveTo(-42, 34, -22, 12); }); fs(fin); for (const y of [-14, 4, 20]) line([[-34, 6], [-54, y]], 1.6, INK);
+      path(() => { c.moveTo(-14, -8); c.quadraticCurveTo(-18, -40, 4, -38); c.quadraticCurveTo(24, -30, 24, -6); }); fs(fin); path(() => { c.moveTo(-6, 24); c.quadraticCurveTo(-18, 44, -2, 46); c.quadraticCurveTo(12, 40, 12, 24); }); fs(fin);
+      ell(8, 7, 35, 21); fs(s.skin); c.save(); ell(8, 7, 35, 21); c.clip(); ell(12, 24, 32, 12); fill(lt); if (s.patch) for (const [x, y, r] of [[-14, -4, 8], [6, -10, 7], [-10, 14, 5]]) { circ(x, y, r); fill(s.patch); } c.restore(); ell(8, 7, 35, 21); c.stroke();
+      if (s.hornCol) { poly([[24, -11], [41, -32], [36, -5]]); fs(s.hornCol); } path(() => { c.moveTo(0, 8); c.quadraticCurveTo(-18, 10, -18, 24); c.quadraticCurveTo(-2, 24, 6, 14); }); fs(fin); eye(26, 1, 5.4, 0); ell(42, 11, 4, 5); fs(s.nose || '#f2a8a0');
+    } else if (s.body === 'tadpole') {
+      path(() => { c.moveTo(-18, 24); c.bezierCurveTo(-34, 30, -50, 8, -70, -4); c.bezierCurveTo(-74, 24, -56, 44, -16, 36); }); fs(s.wing || lt); for (const x of [-4, 18]) { limb([[x, 38], [x + 1, 45]], 6, s.skin); ell(x + 5, 48, 9, 4); fs(s.skin); }
+      circ(6, 12, 30); fs(s.skin); ell(16, 20, 18, 16); fs(s.belly || lt); eye(13, -12, 6.5, 0); eye(31, -7, 5.2, 0); ell(37, 4, 4.5, 3); fs(s.nose || '#f2a8a0');
+    } else if (s.body === 'crab') {
+      const dome = s.shellCol, cap = s.hatCol, big = s.shell === 2; for (const [x, f, far] of [[-20, -40, 1], [0, -6, 1], [-24, -50, 0], [-6, -18, 0], [10, 18, 0]]) limb([[x, 30], [(x + f) / 2 - 3, 26], [f, 50]], 5, far ? dk : s.boots || s.skin);
+      if (!dome) for (const k of [1, 0]) { limb([[22, 30], [40, 34 - k * 6], [50, 22 - k * 6]], 5.5, k ? dk : s.skin); path(() => { c.moveTo(46, 22 - k * 6); c.quadraticCurveTo(44, 6 - k * 6, 58, 4 - k * 6); c.lineTo(54, 14 - k * 6); c.lineTo(64, 11 - k * 6); c.quadraticCurveTo(64, 24 - k * 6, 50, 26 - k * 6); }); fs(k ? dk : s.skin); }
+      if (!dome) { ell(-4, 24, 33, 17); fs(s.skin); line([[-16, 9], [-20, 24], [-16, 39]], 1.8, INK); ell(20, 22, 17, 14); fs(s.skin); eye(20, 17, 5.6, 0); eye(32, 18, 4.6, 0); line([[22, 30], [32, 30]], 2, INK); if (s.face === 'teeth') for (const x of [24, 30]) { poly([[x - 2, 30], [x + 2, 30], [x, 36]]); fs('#f6f2e4'); } }
+      else { path(() => { c.moveTo(-50, 34); c.bezierCurveTo(-48, -20, 40, -24, 50, 30); c.quadraticCurveTo(4, 46, -50, 34); }); fs(dome); path(() => { c.moveTo(-30, 8); c.quadraticCurveTo(-4, -12, 20, 2); c.quadraticCurveTo(-4, -2, -30, 8); }); fill(shade(dome, 1.3)); path(() => { c.moveTo(4, 32); c.quadraticCurveTo(26, 20, 48, 28); c.quadraticCurveTo(30, 42, 4, 38); }); fill(vis('#1c1c24')); for (const x of [20, 34]) { circ(x, 31, 3.6); fill(eyeCol); } }
+      const shroom = (x, y, r, a) => { c.save(); c.translate(x, y); c.rotate(a); rr(-r * .28, -r * .3, r * .56, r * .8, 3); fs('#efe2c4'); path(() => { c.moveTo(-r, -r * .1); c.bezierCurveTo(-r, -r * 1.3, r, -r * 1.3, r, -r * .1); c.quadraticCurveTo(0, r * .25, -r, -r * .1); }); fs(cap); for (const [q, z, m] of [[-.5, -.45, .2], [.1, -.68, .22], [.55, -.35, .16]]) { circ(q * r, z * r, m * r); fill(s.patch || '#f2c81e'); } c.restore(); };
+      if (cap) big ? shroom(-8, 2, 44, 0) : (shroom(-24, 8, 15, -.35), shroom(0, 3, 15, .2));
+    } else if (s.body === 'seal') {
+      path(() => { c.moveTo(-40, 38); c.quadraticCurveTo(-64, 22, -74, 30); c.quadraticCurveTo(-66, 38, -76, 48); c.quadraticCurveTo(-58, 52, -38, 46); }); fs(s.skin); path(() => { c.moveTo(-48, 42); c.bezierCurveTo(-40, 16, -10, 20, 2, -6); c.lineTo(38, 0); c.bezierCurveTo(44, 30, 30, 51, 4, 51); c.lineTo(-36, 51); c.quadraticCurveTo(-46, 50, -48, 42); }); fs(s.skin); path(() => { c.moveTo(36, 12); c.bezierCurveTo(40, 34, 26, 50, 6, 50); c.quadraticCurveTo(22, 34, 22, 14); }); fill(lt);
+      if (s.hornCol) { poly([[16, -30], [26, -50], [31, -29]]); fs(s.hornCol); } circ(22, -12, 21); fs(s.skin); ell(37, -5, 12, 9); fs(s.belly || lt); ell(43, -11, 4, 3); fill(INK); eye(26, -17, 5, 0); for (const x of [33, 41]) { poly([[x - 2, 3], [x + 2.4, 3], [x, 11]]); fs('#f6f2e4'); } path(() => { c.moveTo(-2, 28); c.quadraticCurveTo(-4, 44, -22, 52); c.quadraticCurveTo(6, 56, 14, 32); }); fs(dk);
+    } else if (s.body === 'snail') {
+      for (const [x, e] of [[-16, -32], [-4, -12], [8, 10], [20, 32], [28, 50]]) limb([[x, 32], [(x + e) / 2 + 3, 44], [e, 49]], 5.5, x % 8 ? s.skin : dk); circ(-6, 6, 32); fs(s.shellCol); c.beginPath(); for (let a = 0; a < 13.5; a += .25) { const r = 31 - a * 2.2, X = -6 + Math.cos(a + .6) * r, Y = 6 + Math.sin(a + .6) * r; a ? c.lineTo(X, Y) : c.moveTo(X, Y); } c.stroke(); ell(-16, -14, 9, 5, -.7); fill(shade(s.shellCol, 1.25));
+      if (s.dorsal) for (const a of [-2.9, -2.35, -1.8, -1.25]) { c.save(); c.translate(-6 + Math.cos(a) * 31, 6 + Math.sin(a) * 31); c.rotate(a); poly([[-2, -5], [11, 0], [-2, 5]]); fs(s.dorsal); c.restore(); } ell(20, 22, 21, 17); fs(s.skin); eye(20, 18, 6, 0); eye(34, 19, 5, 0); line([[24, 31], [32, 31]], 2, INK);
+    } else if (s.body === 'moth') {
+      const wing = s.wing || lt; for (const d of [-1, 1]) { path(() => { c.moveTo(d * 6, 12); c.bezierCurveTo(d * 30, 12, d * 50, 26, d * 40, 42); c.bezierCurveTo(d * 30, 50, d * 14, 36, d * 6, 24); }); fs(shade(wing, .86)); path(() => { c.moveTo(d * 6, 10); c.bezierCurveTo(d * 20, -30, d * 54, -48, d * 68, -32); c.bezierCurveTo(d * 70, -4, d * 46, 20, d * 6, 20); }); fs(wing); line([[d * 10, 10], [d * 54, -24]], 1.8, INK); line([[d * 12, 14], [d * 54, -4]], 1.8, INK); if (s.patch) { circ(d * 50, -24, 5); fill(s.patch); } line([[d * 6, -30], [d * 12, -46], [d * 24, -50]], 3, INK); circ(d * 24, -50, 3.4); fs(s.earTip || dk); }
+      for (const [y, r] of [[38, 8], [27, 11], [12, 13]]) { ell(0, y, r, r * .85); fs(s.skin); } circ(0, -14, 19); fs(s.skin); for (const d of [-1, 1]) eye(d * 10, -15, 7, 0); line([[-4, -3], [4, -3]], 2, INK);
     }
   }
 

@@ -30,8 +30,8 @@
 
   const BY_POOL = {
     nba: {
-      'red-auerbach': 'skin=#b9814a hair=white hs=short out=grey lapels=white legs=grey belt=dark boots=dkbrown acc=green h=0.94 bulk=1.15',
-      'larry-bird': 'skin=#b9814a hair=blond hs=curly face=moustache out=#1f7a45 legs=#1f7a45 sleeveless acc=#f4f4f4 number=33 prop=ball boots=black h=1.1',
+      'red-auerbach': 'skin=#f0c8a4 hair=white hs=short out=grey lapels=white legs=grey belt=dark boots=dkbrown acc=green h=0.94 bulk=1.15',
+      'larry-bird': 'skin=#f0c8a4 hair=blond hs=curly face=moustache out=#1f7a45 legs=#1f7a45 sleeveless acc=#f4f4f4 number=33 prop=ball boots=black h=1.1',
       'shaquille-o-neal': 'skin=#b9814a bald out=gold legs=gold sleeveless acc=purple number=34 prop=ball boots=white bulk=1.5 h=1.25',
     },
     mcu: {
@@ -440,6 +440,10 @@
       'starkiller': 'hair=dkbrown hs=short out=dark prop=saber saber=#ff4b4b aura=electric',
     },
     lotr: {
+      'gwaihir': 'sp=c body=bird skin=brown belly=tan wing=dkbrown tuft=tan boots=amber claws ears=none eyes=amber bulk=1.4 h=1.25',
+      'thorondor': 'sp=c body=bird skin=#5a4634 belly=silver wing=#3a2e28 tuft=gold ruff=gold boots=gold claws ears=none eyes=gold bulk=1.5 h=1.25',
+      'landroval': 'sp=c body=bird skin=rust belly=sand wing=auburn tuft=cream boots=amber claws ears=none eyes=amber bulk=1.4 h=1.25',
+      'carcharoth': 'sp=c body=hound skin=#5a2028 mane=#2a1418 belly=#7a3030 eyes=red ears=pointy aura=fire bulk=1.5 h=1.25',
       'huan-the-hound': 'sp=c body=hound skin=#7d8088 belly=#c8ccd2 mane=#a8acb4 eyes=sky ears=pointy bulk=1.3 h=1.15',
       'yavanna': 'hair=green hs=leaves out=green robe=dkgreen gown bell belt=gold acc=gold aura=cosmic h=1.2',
       'melian': 'hair=black hs=long hg=tiara helm=silver out=dkgreen cape=dkgreen back=cape aura=light',
@@ -509,6 +513,10 @@
       'wrot': 'skin=#7f8878 bald ears=elf face=tusks bare out=dkbrown belt=brown boots=dark bulk=1.5 h=1.09',
     },
     harrypotter: {
+      'thestral': 'sp=c body=horse skin=#3c3c48 hair=dark wing=#55505c seams=#8d8d9a eyes=white boots=dark ears=none h=1.15',
+      'crookshanks': 'sp=c body=critter skin=orange belly=amber ears=pointy earTip=pink stripe=rust tuft=rust whisk=white face=angry eyes=yellow h=0.7',
+      'niffler': 'sp=c body=critter skin=#3f3f4e belly=#5c5c70 ears=none face=bill nose=#d8a088 tail eyes=white claws h=0.7',
+      'zouwu': 'sp=c body=critter tails=2 skin=amber belly=cream ears=pointy earTip=black stripe=dark tuft=hotpink mane=plum face=fangs claws eyes=white bulk=1.4 h=1.25',
       'tina-goldstein': 'hair=dkbrown hs=short out=#4a5a72 robe=#4a5a72 lapels=white belt=dkbrown boots=dkbrown prop=wand',
       'vincent-crabbe': 'hair=dkbrown hs=short face=angry out=dark robe=dark lapels=dkgreen boots=black prop=wand bulk=1.45 h=1.04',
       'nagini': 'sp=c skin=olive ears=none face=snout belly=sand tentacles bulk=1.1',
@@ -990,6 +998,36 @@
       'mokey-fraggle': 'skin=lilac hair=cyan hs=long out=grey h=0.8',
     },
     pokemon: {
+      'caterpie': 'sp=c body=grub skin=felt belly=lemon ears=none earTip=orange eyes=white h=0.7',
+      'weedle': 'sp=c body=grub skin=#cf9250 belly=sand ears=none hornCol=silver stinger=silver nose=rust eyes=white h=0.7',
+      'kakuna': 'sp=c body=cocoon skin=#e2bb3c ears=none eyes=white h=0.75',
+      'pidgey': 'sp=c body=bird skin=tan belly=cream wing=brown tuft=brown ears=none eyes=white h=0.7',
+      'pidgeotto': 'sp=c body=bird skin=tan belly=cream wing=dkbrown tuft=crimson ears=none eyes=white claws h=0.9',
+      'spearow': 'sp=c body=bird skin=#9a6238 belly=sand wing=crimson tuft=dkbrown nose=#e8a8a0 ears=none eyes=white face=angry h=0.7',
+      'rattata': 'sp=c body=critter skin=violet belly=cream ears=round earTip=pink face=teeth tail whisk=dark eyes=white h=0.7',
+      'raticate': 'sp=c body=critter skin=#c08a48 belly=cream ears=round earTip=dkbrown face=teeth tail tailBands=pink whisk=dark eyes=white claws h=0.85',
+      'sandshrew': 'sp=c body=critter skin=#dcb858 belly=white facets=#9a7430 ears=none face=muzzle tail claws eyes=white h=0.75',
+      'nidorina': 'sp=c body=critter skin=#6fa0d0 belly=cream ears=long earTip=#3f6a9a patch=#3f6a9a dorsal=#c8d8f0 tail claws eyes=white h=0.9',
+      'nidoran': 'sp=c body=critter skin=#b884cc belly=white ears=long earTip=teal patch=plum dorsal=lilac hornCol=white eyes=white h=0.7',
+      'nidorino': 'sp=c body=critter skin=#a066b8 belly=cream ears=long earTip=teal patch=plum dorsal=plum hornCol=white tail claws eyes=white h=0.9',
+      'clefable': 'sp=c skin=pink ears=pointy earTip=dkbrown face=smile hair=hotpink hs=curly belly=cream back=wings tail h=0.95',
+      'wigglytuff': 'sp=c skin=pink ears=long earTip=dark face=none belly=white hair=pink hs=curly h=0.9 bulk=1.35',
+      'gloom': 'sp=c skin=#5f78c0 ears=none face=smile hair=rust hs=leaves belly=sky h=0.75',
+      'paras': 'sp=c body=crab skin=orange belly=amber ears=none hatCol=red patch=yellow eyes=white h=0.7',
+      'parasect': 'sp=c body=crab shell=2 skin=orange belly=amber ears=none hatCol=crimson patch=amber eyes=white face=teeth h=0.95',
+      'venonat': 'sp=c skin=#8a5aa8 ears=antenna face=fangs hair=#8a5aa8 hs=fuzzy eyes=red belly=lilac h=0.8 bulk=1.45',
+      'venomoth': 'sp=c body=moth skin=lilac wing=#b49ad8 patch=plum ears=none earTip=plum eyes=white h=0.95',
+      'mankey': 'sp=c skin=cream ears=pointy earTip=brown face=pig hair=cream hs=fuzzy gloves=brown boots=brown tail h=0.7 bulk=1.2',
+      'poliwag': 'sp=c body=tadpole skin=blue belly=white wing=sky ears=none eyes=white h=0.7',
+      'poliwhirl': 'sp=c skin=blue ears=none face=none belly=white gloves=white h=0.9 bulk=1.4',
+      'tentacool': 'sp=c body=jelly skin=#6fc0ea belly=#9fd8f4 orb=red ears=none tentacles=4 eyes=white h=0.8',
+      'tentacruel': 'sp=c body=jelly skin=blue belly=steel orb=crimson hornCol=silver ears=none tentacles=10 face=angry eyes=white h=1.1',
+      'doduo': 'sp=c body=bird heads=2 skin=brown belly=tan boots=tan nose=sand ears=none eyes=white h=1',
+      'seel': 'sp=c body=seal skin=#dde8f2 belly=sand hornCol=cream ears=none eyes=white aura=ice h=0.85',
+      'drowzee': 'sp=c skin=yellow ears=round face=trunk legs=brown boots=brown belly=brown aura=psychic h=0.9 bulk=1.25',
+      'goldeen': 'sp=c body=fish skin=#f4f0ea belly=white wing=#f2a070 patch=orange hornCol=cream ears=none eyes=white h=0.8',
+      'omanyte': 'sp=c body=snail skin=sky shellCol=sand ears=none eyes=white h=0.7',
+      'kabuto': 'sp=c body=crab shellCol=#a06a34 skin=tan boots=amber eyes=red ears=none h=0.7',
       'ekans': 'sp=c skin=purple ears=none face=snout belly=yellow stripe=yellow tentacles h=0.75',
       'krabby': 'sp=c skin=orange ears=horns hornCol=cream face=none belly=cream claws bulk=1.2 h=0.65',
       'metapod': 'sp=c skin=felt ears=none face=angry shell belly=lime bulk=1.1 h=0.7',
@@ -1158,6 +1196,9 @@
 
   // Forms that change how a character looks, keyed 'pool:Base|Form'.
   const BY_FORM = {
+    // The two Nidoran share one id, so this one is found by name.
+    'pokemon:Nidoran♀': 'sp=c body=critter skin=#8fb0dc belly=white ears=long earTip=#5a74a8 patch=#5a74a8 dorsal=#c8d8f0 whisk=dark eyes=white h=0.7',
+    'pokemon:Sandshrew|Alolan Sandshrew': 'sp=c body=critter skin=#b8dcee belly=white facets=#5a8ab0 ears=none face=muzzle tail claws eyes=white aura=ice h=0.75',
     'harrypotter:Sirius Black|Sirius (Animagus Dog)': 'sp=c body=hound skin=#2e2e38 mane=#1c1c24 eyes=#9ab0c8 ears=floppy bulk=1.2 h=1.05',
     'lotr:Beorn|Beorn (Bear Form)': 'sp=c body=bear skin=#4a3222 belly=brown eyes=gold ears=none bulk=1.6 h=1.25',
     'games:Link|Wolf Link': 'sp=c body=hound skin=#59665c belly=#d8d4c4 mane=#3c463f eyes=sky ears=pointy bulk=1.1 h=1',
