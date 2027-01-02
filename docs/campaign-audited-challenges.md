@@ -17,7 +17,7 @@ Ten Campaign challenges added at the owner's request on 2026-12-12 (he named **S
 | --- | --- | --- | --- |
 | The Swordsmen | `sword` | fights with a sword in at least one cited scene: any long blade made as a sword (katana, sabre, broadsword, rapier, cutlass), lightsabers and energy swords included | knives and daggers, axes, spears, claws, a sword only held or carried, never swung in a fight |
 | Here Be Dragons | `dragon` | is a dragon in its own canon (including dragon-type or Pokédex-described dragons), can turn into one, or is Dragonborn (owner ruling 2026-12-12) | riding, taming, slaying or raising a dragon; dragon-themed names or titles (Dragon Warrior, Black Dragon clan) |
-| Bullseye | `archer` | fights with a bow or crossbow in a cited scene | thrown weapons, slingshots, arrows used without a bow |
+| Bullseye | `archer` | has a bow or crossbow as a signature weapon, shown in a cited scene (owner ruling 2027-01-02) | occasional or one-off bow use, thrown weapons, slingshots, arrows used without a bow |
 | Quick Draw | `gunslinger` | fires a handheld firearm or blaster in combat | vehicle, ship or mounted weapons; arm cannons built into the body (those are tech) |
 | Dojo Masters | `martial-arts` | is trained in a named martial art or formal hand-to-hand combat and uses it in a fight | untrained brawling, pure super-strength punching |
 | Shifting Shapes | `shapeshifter` | can change into other people, creatures or objects | growing or shrinking alone (Giant Problems covers that), one fixed alter-form (Banner to Hulk), costumes and make-up |
