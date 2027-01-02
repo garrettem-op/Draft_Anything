@@ -40,7 +40,7 @@ CI runs these on every PR (`.github/workflows/after-action-tests.yml`):
 
 - `node --test tests/*.test.cjs army-beta/core.test.mjs`
 - `node tests/volleyball-score-audit.test.js`
-- `node tests/browser-smoke.cjs` and `node tests/army-beta-browser.cjs` (both need Playwright)
+- `node tests/browser-smoke.cjs`, `node tests/draft-settings-browser.cjs` and `node tests/army-beta-browser.cjs` (all need Playwright)
 
 There is no `package.json`; install Playwright the way the workflow does. While fixing a failure, rerun only the failing file.
 

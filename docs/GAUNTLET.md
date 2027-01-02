@@ -8,7 +8,7 @@ Implements the first slice of issue #84 / Phase 3 of `docs/WHOLE_ROSTER_AUDIT_PR
 Open the game with `?gauntlet=1` (remembered on this device in `localStorage['da.flag.gauntlet']`); `?gauntlet=0` turns it off. With the flag off the mode button does not render and a stored `gauntlet` mode falls back to Championship.
 
 ## How it works
-- Pick a left pool and a right pool (same pool = rank within a universe; different pools = link universes). One character per side is dealt at random, never the same character or the same name listed in two pools. Orientation (left/right) is randomized.
+- Pick a left pool and a right pool (same pool = rank within a universe; different pools = link universes). One character per side is dealt at random, never the same character or the same name listed in two pools. Orientation (left/right) is randomized. The setup's power tiers decide who can be dealt; votes and the ladder keep every character.
 - Coverage-aware dealing: each draw samples candidate pairs and keeps the least-voted one, preferring rarely seen characters; the last 20 pairs are not repeated.
 - Choices: pick a side, "too close to call", skip, plus an optional "lean" marker on the next pick. Undo removes the last vote. Nothing about the engine's prediction is shown before voting.
 - Stable IDs are the existing `pool:slug` candidate IDs. Form/variant IDs (`pool:slug#form`) are accepted by the schema but the screen does not deal forms yet.

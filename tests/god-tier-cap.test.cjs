@@ -200,7 +200,7 @@ test('power surges cannot take a lineup past the limit', () => {
   assert.ok(!r.rolls.includes('King Thor'), 'rolled ' + r.rolls.join(', '));
 });
 
-test('the shared daily modes and Tap One never apply the limit', () => {
+test('modes without lineups never apply the lineup limit (Tap One and the custom grid use draftGodCap)', () => {
   const r = json(`
     const out = {};
     for (const m of ['grid', 'gauntlet', 'tapone', 'champ']) { S.mode = m; out[m] = activeGodCap(); }

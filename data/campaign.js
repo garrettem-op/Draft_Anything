@@ -470,6 +470,7 @@ function loadCampaign(){
   v.godCap=v.godCap!==false;
   v.armies=v.armies!==false;
   v.tiers=campaignTierSetting(v.tiers);
+  v.pools=campaignPoolSetting(v.pools);
   if(!v.rotatingBoard||v.board?.step!==v.step||!Array.isArray(v.board?.ids))v.board=null;
   campaignStats()?.ensure(v);
   campaignRecoverHistory(v);
@@ -483,7 +484,7 @@ function loadCampaign(){
 }
 function saveCampaign(){
   const v=S.campaign;
-  lsSet('da.campaign.v1',{status:v.status,defeat:v.defeat||null,step:v.step,sport:v.sport,teamName:v.teamName,roster:Object.fromEntries(Object.entries(v.roster||{}).map(([p,c])=>[p,c.id])),history:v.history,result:v.result,stageOrder:v.stageOrder,seed:v.seed,opponents:v.opponents||{},attempts:v.attempts||{},singleUse:!!v.singleUse,rotatingBoard:!!v.rotatingBoard,godCap:v.godCap!==false,armies:v.armies!==false,tiers:v.tiers||null,board:v.board||null,snake:v.snake||null,stageUsage:v.stageUsage||null,surge:v.surge||null,itemRolls:v.itemRolls||{},stats:v.stats||null,colorWheel:v.colorWheel||null,...(v.itemCarry!==undefined?{itemCarry:v.itemCarry}:{})});
+  lsSet('da.campaign.v1',{status:v.status,defeat:v.defeat||null,step:v.step,sport:v.sport,teamName:v.teamName,roster:Object.fromEntries(Object.entries(v.roster||{}).map(([p,c])=>[p,c.id])),history:v.history,result:v.result,stageOrder:v.stageOrder,seed:v.seed,opponents:v.opponents||{},attempts:v.attempts||{},singleUse:!!v.singleUse,rotatingBoard:!!v.rotatingBoard,godCap:v.godCap!==false,armies:v.armies!==false,tiers:v.tiers||null,pools:v.pools||null,board:v.board||null,snake:v.snake||null,stageUsage:v.stageUsage||null,surge:v.surge||null,itemRolls:v.itemRolls||{},stats:v.stats||null,colorWheel:v.colorWheel||null,...(v.itemCarry!==undefined?{itemCarry:v.itemCarry}:{})});
 }
 function campaignStage(){return campaignStages()[Math.min(9,S.campaign.step)];}
 function campaignSlots(sport,rule){
@@ -771,7 +772,7 @@ function campaignCharacterColor(c,form=null){
 const campaignWheelMemo=new Map();
 function campaignWheelColors(v=S.campaign){
   const sport=v?.sport||'basketball',list=campaignTierPool(typeof getCands==='function'?getCands('mashup'):[],v);
-  const need=2*campaignLimit(sport,'color-wheel'),key=sport+'|'+String(v?.tiers||'all')+'|'+list.length;
+  const need=2*campaignLimit(sport,'color-wheel'),key=sport+'|'+String(v?.tiers||'all')+'|'+String(v?.pools||'all')+'|'+list.length;
   if(campaignWheelMemo.has(key))return campaignWheelMemo.get(key);
   const counts=Object.fromEntries(CAMPAIGN_WHEEL_COLORS.map(x=>[x,0]));
   for(const c of list){const color=campaignCharacterColor(c);if(Object.hasOwn(counts,color))counts[color]++;}
@@ -1126,13 +1127,49 @@ function campaignTierSetting(tiers){
   return api&&Array.isArray(tiers)&&!api.isAll(tiers)?api.normalize(tiers):null;
 }
 function campaignTierPool(list,v=typeof S!=='undefined'?S.campaign:null){
-  return v?.tiers&&typeof DA_TIER_FILTER!=='undefined'?DA_TIER_FILTER.filter(list,v.tiers):list;
+  const open=campaignInPools(list,v?.pools);
+  return v?.tiers&&typeof DA_TIER_FILTER!=='undefined'?DA_TIER_FILTER.filter(open,v.tiers):open;
+}
+// Talent pools (owner request 2027-01-02). null means the whole Mashup. Characters keep their Mashup ids, so the
+// setting only narrows who can be drafted and old saves, history and replays still resolve.
+function campaignPoolSetting(pools){
+  if(!Array.isArray(pools)||typeof MASHUP_SOURCES==='undefined')return null;
+  const on=MASHUP_SOURCES.filter(id=>pools.includes(id));
+  return on.length===MASHUP_SOURCES.length?null:on;
+}
+const campaignPoolCache=new WeakMap();
+function campaignInPools(list,pools){
+  if(!Array.isArray(pools)||!Array.isArray(list))return list;
+  const key=pools.join(),by=campaignPoolCache.get(list)||new Map();
+  campaignPoolCache.set(list,by);
+  if(!by.has(key)){
+    const on=new Set(pools);
+    // The Mashup lists a Pokémon that is also in Video Games once, under Video Games. It belongs to both pools.
+    const shared=on.has('pokemon')&&!on.has('games')?new Set(getCands('pokemon').map(c=>c.n)):null;
+    by.set(key,list.filter(c=>on.has(c.pool)||(shared&&c.pool==='games'&&shared.has(c.n))));
+  }
+  return by.get(key);
+}
+function campaignSetPools(v,pools){
+  const next=campaignPoolSetting(pools);
+  if(!campaignSettingsOpen(v)||String(next)===String(v.pools??null))return false;
+  v.pools=next;
+  campaignClearDraft(v);
+  return true;
+}
+// A setting that changes who qualifies restarts the round-one draft and redraws the challenges.
+function campaignClearDraft(v){
+  v.roster={};v.snake=null;v.board=null;v.stageUsage=null;v.surge=null;v.variantTarget=null;v.selected=null;v.validation='';v.validationOpen=false;v.stageOrder=null;v.opponents={};
+}
+// The rules a player chose, carried into a restarted campaign or another sport.
+function campaignKeptRules(v){
+  return {teamName:v.teamName,singleUse:v.singleUse,rotatingBoard:v.rotatingBoard,godCap:v.godCap!==false,armies:v.armies!==false,tiers:v.tiers||null,pools:v.pools||null};
 }
 function campaignSetTiers(v,tiers){
   const next=campaignTierSetting(tiers);
   if(!campaignSettingsOpen(v)||String(next)===String(v.tiers))return false;
   v.tiers=next;
-  v.roster={};v.snake=null;v.board=null;v.stageUsage=null;v.surge=null;v.variantTarget=null;v.selected=null;v.validation='';v.validationOpen=false;v.stageOrder=null;v.opponents={};
+  campaignClearDraft(v);
   return true;
 }
 // God-tier limit (data/power-tier-filter.js): at most 2 God-tier characters in the player's lineup and in the CPU's,
@@ -1146,7 +1183,7 @@ function campaignSetGodCap(v,on){
   if(!campaignSettingsOpen(v)||(v.godCap!==false)===!!on)return false;
   v.godCap=!!on;
   // The limit decides which challenges can fill two lineups, so the challenges are redrawn too.
-  v.roster={};v.snake=null;v.board=null;v.stageUsage=null;v.surge=null;v.variantTarget=null;v.selected=null;v.validation='';v.validationOpen=false;v.stageOrder=null;v.opponents={};
+  campaignClearDraft(v);
   return true;
 }
 // Battle Royale armies for both sides. On by default; locked with the other campaign rules. No pick depends on it.
@@ -1165,6 +1202,9 @@ function campaignSetSingleUse(v,on){
 function renderCampaignSetup(){
   const v=S.campaign,existing=v.step>0||v.status!=='setup',open=campaignSettingsOpen(v),picks=Object.keys(v.roster||{}).length;
   const sw=(act,on,labels)=>`<div class="seg">${labels.map((label,i)=>`<button data-act="${act}" data-v="${i}" aria-pressed="${!!on===!!i}" ${open?'':'disabled'}>${label}</button>`).join('')}</div>`;
+  const playable=existing||campaignSportValid(v.sport),offered=campaignTierPool(getCands('mashup'),v).length;
+  // The CPU never repeats a character, so ten drafts need about this many different ones.
+  const thin=playable&&!existing&&offered<12*campaignLimit(v.sport,'final');
   const lockNote=open?'':'<p class="note camp-locked">Locked once a campaign is under way. Restart from challenge 1 to change these.</p>';
   return `<section class="setup camp-lobby">
     <div class="camp-hero">
@@ -1176,14 +1216,17 @@ function renderCampaignSetup(){
     ${campaignProgress()}
     <div class="camp-block"><h2 class="camp-h">Pick a sport</h2>
       <div class="sports camp-sports">${SPORT_ORDER.map(k=>`<button class="sport" data-act="camp-sport" data-sport="${k}" aria-pressed="${v.sport===k}" ${campaignSportValid(k)?'':'disabled title="Not enough eligible characters for all ten challenges"'}><span class="glyph">${sportGlyph(k)}</span><b>${esc(SPORTS[k].name)}</b>${campaignSportValid(k)?'':'<span>Not enough eligible characters</span>'}</button>`).join('')}</div>
-      <p class="note">Every campaign drafts from the All-Star Mashup. Changing sports starts a new campaign.</p>
+      <p class="note">Every campaign drafts from the talent pools chosen below. Changing sports starts a new campaign.</p>
     </div>
     <div class="camp-block"><h2 class="camp-h">Campaign rules</h2>
       <div class="camp-rule"><div class="camp-rule-head"><b>Single Use</b>${sw('camp-single-use',v.singleUse,['Off','On'])}</div><p class="note">On: once either side uses a character in a finished challenge, nobody can draft them again. Variants count as the same character.</p></div>
       <div class="camp-rule"><div class="camp-rule-head"><b>Draft Board</b>${sw('camp-board',v.rotatingBoard,['Classic','Rotating Board'])}</div><p class="note">Rotating Board: both teams draft from the same randomized board each challenge.${open&&picks?' Switching boards restarts your challenge 1 draft.':''}</p></div>
+      ${typeof poolMixPanel==='function'?poolMixPanel({selected:v.pools||MASHUP_SOURCES,scope:'camp',available:offered,disabled:!open,title:'Talent pools',note:'Choose which universes can appear in this campaign, for you and the CPU.'}):''}
       ${typeof tierFilterPanel==='function'?tierFilterPanel('mashup','camp',v.sport):''}
       ${typeof armySwitch==='function'?armySwitch('camp',v.sport):''}
       ${lockNote}
+      ${playable?'':'<p class="err">Too few characters for ten challenges with these settings. Add a talent pool or a power tier, or pick another sport.</p>'}
+      ${thin?'<p class="note">This is a small group of characters. Both sides may run out of legal picks before challenge 10, which ends the campaign.</p>':''}
     </div>
     <details class="panel da-aux camp-how"><summary>How Campaign works</summary>
       <p>Every new campaign draws nine themed challenges from the eligible pool, prioritizing ones you have not seen recently, then finishes with the two-boss Multiverse Siege. Win ten different challenges in order to claim the campaign crown.</p>
@@ -1192,7 +1235,7 @@ function renderCampaignSetup(){
       <p>Retries use fresh combat randomness against the same drafted opponent. If no legal lineup remains, the campaign ends. You can also concede a campaign. Completed wins remain saved on this device.</p>
     </details>
     ${renderCampaignDefeatHistory()}
-    <div class="cta-row camp-cta"><button class="btn primary big hero-lock" data-act="camp-start">${existing?'Resume campaign':'Begin the campaign'}</button>${existing?'<button class="btn" data-act="camp-reset">Restart from challenge 1</button>':''}</div>
+    <div class="cta-row camp-cta"><button class="btn primary big hero-lock" data-act="camp-start" ${playable?'':'disabled'}>${existing?'Resume campaign':'Begin the campaign'}</button>${existing?'<button class="btn" data-act="camp-reset">Restart from challenge 1</button>':''}</div>
   </section>`;
 }
 // Search state is local to the picker; the campaign roster and eligibility are unchanged.
@@ -1656,11 +1699,11 @@ function renderCampaign(){
   return S.campaign.defeat||status==='defeated'?renderCampaignDefeat():status==='draft'?renderCampaignDraft():status==='results'?renderCampaignResults():status==='complete'?renderCampaignComplete():renderCampaignSetup();
 }
 function campaignReset(){
-  const {sport,teamName,singleUse,rotatingBoard}=S.campaign,armies=S.campaign.armies!==false,old=S.campaign;
+  const {sport}=S.campaign,old=S.campaign;
   // No rerolls: an item revealed for the first challenge before any fight was played comes along to the new run.
   const shown=old.step===0&&!old.attempts?.[0]?old.itemRolls?.['0:1']:null;
   const itemCarry=shown?shown.mine:old.step===0&&!old.attempts?.[0]?old.itemCarry:undefined;
-  S.campaign={...campaignDefault(),sport,teamName,singleUse,rotatingBoard,armies};
+  S.campaign={...campaignDefault(),sport,...campaignKeptRules(old)};
   if(itemCarry!==undefined)S.campaign.itemCarry=itemCarry;
   S.campaign.stageOrder=campaignNewOrder(sport);saveCampaign();
 }

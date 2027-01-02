@@ -255,9 +255,11 @@ const GauntletFeed = (function feedFactory() {
   }
   /** A matchup already answered may only come back as a special card under the same rules as ordinary repeats. */
   function mayRepeat(key, counts, repeatAvoid) { return counts.decisive.size >= G.REPEAT_MIN_PAIRS && !repeatAvoid.has(key); }
+  // Past votes may hold characters whose power tier is switched off now; those are not dealt again.
+  const inPlay = (host, id) => !!host.cardById(id) && (!host.allowed || host.allowed(id));
   function surpriseDream(state, host, rng, votes, recent, F, info) {
     const rows = F.rows || computeRows(votes);
-    const top = rows.filter(r => r.games >= 3 && host.cardById(r.id)).slice(0, 8);
+    const top = rows.filter(r => r.games >= 3 && inPlay(host, r.id)).slice(0, 8);
     if (top.length < 4) return null;
     const counts = G.buildCounts(votes), arena = (info && info.counts) || counts, repeatAvoid = (info && info.repeatAvoid) || new Set();
     let best = null;
@@ -273,7 +275,7 @@ const GauntletFeed = (function feedFactory() {
   function surpriseTiebreak(state, host, rng, votes, recent, F, info) {
     const arena = (info && info.counts) || G.buildCounts(votes), repeatAvoid = (info && info.repeatAvoid) || new Set();
     const contested = G.contradictions(G.aggregate(votes)).contestedPairs
-      .filter(p => !recent.has(p.key) && mayRepeat(p.key, arena, repeatAvoid) && host.cardById(p.key.split('|')[0]) && host.cardById(p.key.split('|')[1]))
+      .filter(p => !recent.has(p.key) && mayRepeat(p.key, arena, repeatAvoid) && p.key.split('|').every(id => inPlay(host, id)))
       .sort((x, y) => (x.aWins + x.bWins) - (y.aWins + y.bWins) || (x.key < y.key ? -1 : 1));
     if (!contested.length) return null;
     const [a, b] = contested[0].key.split('|');
@@ -425,7 +427,7 @@ const GauntletFeed = (function feedFactory() {
         + '<div class="row gt-actions"><button class="btn" data-act="gaunt-tie">Too close to call</button><button class="btn" data-act="gaunt-skip">Skip / don’t know</button>'
         + '<button class="btn" data-act="gaunt-lean" aria-pressed="' + state.lean + '">' + (state.lean ? 'Next pick is a lean ✓' : 'Mark next pick as a lean') + '</button></div>';
     return '<div class="gt-vote gt-feed' + motionClass + '">' + hudHTML(state, host, F) + rewardHTML(state, host, F) + body
-      + '<div class="row gt-actions"><button class="btn small" data-act="gaunt-undo"' + (n ? '' : ' disabled') + '>Undo last</button><button class="btn small" data-act="gaunt-ladder">Ladder</button><button class="btn small" data-act="gaunt-setup">Change pools</button></div>'
+      + '<div class="row gt-actions"><button class="btn small" data-act="gaunt-undo"' + (n ? '' : ' disabled') + '>Undo last</button><button class="btn small" data-act="gaunt-ladder">Ladder</button><button class="btn small" data-act="gaunt-setup">Change pools or tiers</button></div>'
       + '<p class="note">The game’s own prediction is hidden on purpose. ' + (state.sync && state.sync.share ? 'Votes are saved here and shared anonymously.' : 'Votes are saved on this device only.') + ' Keys: ← → pick, T tie, S skip, U undo.</p></div>';
   }
 
