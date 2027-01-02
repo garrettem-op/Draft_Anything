@@ -1895,6 +1895,7 @@
  "games:Peppy Hare": ["no", "Sees the ground from a cockpit above, and would rather not meet it."],
  "starwars:Dash Rendar": ["no", "Canyons and trenches are for flying through; rock does not listen to him."],
  "mcu:Aldrich Killian": ["no", "Buys buildings and land with A.I.M. money and has no power over either."],
- "mcu:Aldrich Killian|Extremis Killian": ["no", "Melts steel decks by heat, and the earth itself does nothing for him."]
+ "mcu:Aldrich Killian|Extremis Killian": ["no", "Melts steel decks by heat, and the earth itself does nothing for him."],
+ "invincible:Space Racer": ["no", "He was trapped beneath a heap of boulders and could not shift them by any power; stone obeys nothing that he does."]
 };
 })(typeof window!=='undefined'?window:globalThis);

@@ -17,13 +17,14 @@ Code: `data/items.js` (catalog, pool rules, combat layer). Tests: `tests/v3-item
 
 ## Catalog
 
-37 items. The first 23: the six Infinity Stones, Ten Rings, Pym Particles, the One Ring, mithril coat, Sting, Darksaber, beskar armour, Elder Wand, Sword of Gryffindor, Felix Felicis, Helmet of Fate, kryptonite, Super Star, Chaos Emerald, energy sword, Green Destiny, spinach.
+38 items. The first 23: the six Infinity Stones, Ten Rings, Pym Particles, the One Ring, mithril coat, Sting, Darksaber, beskar armour, Elder Wand, Sword of Gryffindor, Felix Felicis, Helmet of Fate, kryptonite, Super Star, Chaos Emerald, energy sword, Green Destiny, spinach.
 
 The owner's second list (2026-12-11), all 14 added: Green Lantern power ring, a Silmaril (now all three Silmarils, at the owner's request), Light of the Evenstar, super-soldier serum, Wakandan heart-shaped herb, Palantír, Super Mushroom, Poison Mushroom, Pandora's Box, Mjolnir, Infinity Gauntlet, lightsaber, the Noisy Cricket, Aku Aku mask.
 
 - **Mjolnir and the Infinity Gauntlet** were excluded in the first pass (Mjolnir by the owner's own earlier ruling) and are in the pool by his later instruction. Anyone can lift Mjolnir here: there are no worthiness checks. The Gauntlet contains all six Stones, so it is never rolled when any Stone is on the field and no Stone is rolled beside it; it is rare (weight 0.2) and burns its wearer hard.
 - **Poison Mushroom** is the one item used on the other team (`target:'enemy'`): the player picks one opposing hero, who enters with less health and lands lighter blows. In a two-fight finale it is used on whoever stands in the same roster spot for the second rival.
 - New effect kinds for this batch: `vigor` (more health on entry), `regen` (mends a little each round), `sap` and `weaken` (the Poison Mushroom).
+- **Infinity Ray** (owner request 2027-01-02, with Space Racer): signature gear that the owner asked for by name, so it is in the pool. Every third blow gets past items (`strike.pierce`). On a Tank it also answers each new attacker; on the Commander it removes the enemy support piece. Its drawing is our own design.
 
 Each entry records: stable `id`, `artifacts` (identity of the unique object), `universe`, `continuity`, `basis` (`unbound`, or `shared` with at least two documented users), `users`, `evidence` (reference, URL, what it supports), `effect`, `effectText`, `limits`, `intrinsic` (how it sits beside gear a hero already has) and `weight`.
 

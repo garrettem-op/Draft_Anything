@@ -19257,9 +19257,39 @@ const CHARACTER_ABILITY_RECORDS_CHIN = {
     }
   ]
 };
+const CHARACTER_ABILITY_RECORDS_SPACE_RACER = {
+  "invincible:Space Racer": [
+    {
+      "tag": "flight",
+      "tags": [
+        "pilot"
+      ],
+      "kind": "pilot",
+      "feat": "He rides an armed hoverbike through open space and into battle, ramming enemies with it. It is a vehicle he rides, not flight of his own.",
+      "source": "https://imagecomics.fandom.com/wiki/Space_Racer",
+      "continuity": "Invincible (Image Comics, 2003-2018), issues #1-144",
+      "verification": "credible",
+      "audit": "2027-01-space-racer",
+      "limitation": "Reviewed when the character was added."
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "He fights with the Infinity Ray and an armed hoverbike, and links to both by technopathy, calling each to him with a thought.",
+      "source": "https://imagecomics.fandom.com/wiki/Space_Racer",
+      "continuity": "Invincible (Image Comics, 2003-2018), issues #1-144",
+      "verification": "credible",
+      "audit": "2027-01-space-racer",
+      "limitation": "Reviewed when the character was added."
+    }
+  ]
+};
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS, CHARACTER_ABILITY_RECORDS_EDITING_HUB, CHARACTER_ABILITY_RECORDS_VERIFY_DC_1, CHARACTER_ABILITY_RECORDS_VERIFY_DC_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_1, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_4, CHARACTER_ABILITY_RECORDS_VERIFY_FLASH_THOR, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_1, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_2, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_1, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_2, CHARACTER_ABILITY_RECORDS_VERIFY_HARRYPOTTER_1, CHARACTER_ABILITY_RECORDS_VERIFY_LOTR_1, CHARACTER_ABILITY_RECORDS_VERIFY_POKEMON_1, CHARACTER_ABILITY_RECORDS_VERIFY_MUPPETS_1, CHARACTER_ABILITY_RECORDS_VERIFY_OPEN_1, CHARACTER_ABILITY_RECORDS_BEASTS, CHARACTER_ABILITY_RECORDS_ROHIRRIM, CHARACTER_ABILITY_RECORDS_THEBOYS, CHARACTER_ABILITY_RECORDS_SHANGCHI, CHARACTER_ABILITY_RECORDS_DORMAMMU, CHARACTER_ABILITY_RECORDS_BEN10, CHARACTER_ABILITY_RECORDS_CHIN]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS, CHARACTER_ABILITY_RECORDS_EDITING_HUB, CHARACTER_ABILITY_RECORDS_VERIFY_DC_1, CHARACTER_ABILITY_RECORDS_VERIFY_DC_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_1, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_4, CHARACTER_ABILITY_RECORDS_VERIFY_FLASH_THOR, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_1, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_2, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_1, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_2, CHARACTER_ABILITY_RECORDS_VERIFY_HARRYPOTTER_1, CHARACTER_ABILITY_RECORDS_VERIFY_LOTR_1, CHARACTER_ABILITY_RECORDS_VERIFY_POKEMON_1, CHARACTER_ABILITY_RECORDS_VERIFY_MUPPETS_1, CHARACTER_ABILITY_RECORDS_VERIFY_OPEN_1, CHARACTER_ABILITY_RECORDS_BEASTS, CHARACTER_ABILITY_RECORDS_ROHIRRIM, CHARACTER_ABILITY_RECORDS_THEBOYS, CHARACTER_ABILITY_RECORDS_SHANGCHI, CHARACTER_ABILITY_RECORDS_DORMAMMU, CHARACTER_ABILITY_RECORDS_BEN10, CHARACTER_ABILITY_RECORDS_CHIN, CHARACTER_ABILITY_RECORDS_SPACE_RACER]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -20766,6 +20796,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Atom Eve": ["flight", "natural-flight", "psychic", "telekinesis", "healing", "self-regeneration"],
     "Allen the Alien": ["flight", "natural-flight", "psychic", "telepathy", "healing", "self-regeneration"],
     "Battle Beast": ["healing", "self-regeneration"],
+    "Space Racer": ["flight", "pilot", "tech", "gadgets"],
     "The Immortal": ["flight", "natural-flight", "healing", "self-regeneration"],
     "Robot": ["tech", "inventor"],
     "Rex Splode": ["tech", "cyborg", "stealth", "infiltration"],
@@ -20979,7 +21010,7 @@ const CHARACTER_ABILITY_SOURCE_TIERS = Object.freeze({
   'journeytothewestresearch.com':'community', 'wikizilla.org':'community', 'maxroll.gg':'community', 'litcharts.com':'editorial', 'pcgamer.com':'editorial', 'tvline.com':'editorial', 'slashfilm.com':'editorial', 'fandomwire.com':'editorial',
   'cgw.com':'editorial', 'beforesandafters.com':'editorial',
   'writeups.org':'community', 'marveldirectory.com':'community',
-  'gamerguides.com':'community', 'academickids.com':'community', 'featuredanimation.com':'community', 'fireemblemwiki.org':'community', 'reddit.sudovanilla.org':'community', 'serebii.net':'community', 'starfox-online.net':'community', 'thegamer.com':'community', 'comicbasics.com':'community', 'fortressofsolitude.co.za':'community',
+  'gamerguides.com':'community', 'aol.com':'community', 'academickids.com':'community', 'featuredanimation.com':'community', 'fireemblemwiki.org':'community', 'reddit.sudovanilla.org':'community', 'serebii.net':'community', 'starfox-online.net':'community', 'thegamer.com':'community', 'comicbasics.com':'community', 'fortressofsolitude.co.za':'community',
   'ranker.com':'community', 'autoassembly.org.uk':'community', 'dcuguide.com':'community', 'minecraft.wiki':'community',
   'mightyavengers.net':'community', 'marvelcodex.com':'community', 'uncannyxmen.net':'community', 'comicbookrealm.com':'community',
   'harrypotterstats.com':'community', 'comics.org':'community', 'vengeanceunbound.blogspot.com':'community',

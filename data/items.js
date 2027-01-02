@@ -288,6 +288,13 @@ const CATALOG=[
     effectText:'A tiny pistol with an enormous blast: every fourth blow hits far harder than it has any right to, and the kick knocks its holder about.',
     best:'tough opponents, with a hero healthy enough to take the kick',
     limits:'Fires on every fourth blow only. The recoil never finishes the holder on its own.',intrinsic:'Agency equipment, not a unique object.',weight:1},
+  {id:'infinity-ray',artifacts:['infinity-ray'],name:'Infinity Ray',kind:'weapon',universe:'Invincible',continuity:'Invincible (Image Comics and the Prime Video series)',
+    basis:'unbound',users:['Space Racer'],
+    evidence:[src('ray','Invincible, the Viltrumite War: its blasts pass through anything, kill Viltrumites and help to destroy the planet Viltrum','imagecomics.fandom.com/wiki/Space_Racer','What the gun does, and that only Space Racer can fire it in the story')],
+    effect:{strike:{share:.55,every:3,pierce:true}},
+    effectText:'Every third blow is a shot that nothing stops: it hits much harder, and no item can soften it.',
+    best:'opponents hiding behind shields, wards and armour items',
+    limits:'Fires on every third blow only. It gets past items, not past an opponent\'s own powers.',intrinsic:'One gun. A drafted Space Racer reserves it. In the story only he can fire it; here anyone can, at the owner\'s request (2027-01-02).',weight:.6},
   {id:'aku-aku-mask',artifacts:['aku-aku'],name:'Aku Aku mask',kind:'relic',universe:'Crash Bandicoot',continuity:'Crash Bandicoot series',
     basis:'shared',users:['Crash Bandicoot','Coco Bandicoot'],
     evidence:[src('aku','Crash Bandicoot (1996) onward: the mask takes a hit for Crash; a third mask makes him briefly invincible','en.wikipedia.org/wiki/Crash_Bandicoot_(video_game)','Aku Aku masks shield the player from damage')],
@@ -342,6 +349,7 @@ const INTRINSIC=Object.freeze([
   {id:'lotr:arwen-undomiel',artifacts:['evenstar']},{id:'lotr:aragorn',artifacts:['evenstar']},
   {id:'lotr:saruman',artifacts:['palantir']},{id:'lotr:denethor-ii',artifacts:['palantir']},
   {id:'games:crash-bandicoot',artifacts:['aku-aku']},
+  {id:'invincible:space-racer',artifacts:['infinity-ray']},
 ]);
 
 const byId=new Map(CATALOG.map(item=>[item.id,item]));
@@ -571,6 +579,10 @@ const ROLE_RULES={
     tank:[{parry:{every:3,share:.6}},'The blast knocks attackers back: every third blow aimed at the holder lands far lighter.'],
     damage:[null,'Every fourth blow hits far harder than it has any right to, and the kick knocks its holder about.'],
     commander:[null,null,'No army effect.']},
+  'infinity-ray':{duration:'permanent',best:['marksman'],
+    tank:[{riposte:{share:.35},strike:{share:.3,every:3,pierce:true}},'The first time each new attacker strikes the holder, a shot answers them. Every third blow hits harder, and no item can soften it.'],
+    damage:[null,'Every third blow is a shot that nothing stops: it hits much harder, and no item can soften it.'],
+    commander:[null,{attack:.1,noSupport:true},'One shot goes straight through the enemy\'s support piece (walker, tank or beast), which takes no part in the battle, and the army hits harder.']},
   'aku-aku-mask':{duration:'charges',
     tank:[{block:{charges:3,scope:'tanks'}},'Three charges: the mask takes the first three blows aimed at the holder or at the other tank.'],
     damage:[{block:{charges:2}},'Two charges: the mask takes the first two blows aimed at the holder.'],
@@ -587,7 +599,7 @@ const AGAINST={'power-stone':'high-health tanks','space-stone':'flanking armies 
   'silmaril':'sorcerers and cosmic powers','evenstar':'slow, grinding fights','super-soldier-serum':'anyone','heart-shaped-herb':'blades, fists and guns',
   'palantir':'fighters who must aim, and armies with a strong fighting style','super-mushroom':'opponents who deal damage in small amounts',
   'poison-mushroom':'the other team\'s strongest front-line hero','pandoras-box':'opponents it can beat before the evils take their toll',
-  'mjolnir':'a single heavy hitter','infinity-gauntlet':'everything','lightsaber':'gadget users and blaster fire','noisy-cricket':'tough opponents',
+  'mjolnir':'a single heavy hitter','infinity-gauntlet':'everything','lightsaber':'gadget users and blaster fire','noisy-cricket':'tough opponents','infinity-ray':'shields, wards and armour items',
   'aku-aku-mask':'opponents who open with their biggest blow'};
 const DURATION_TEXT={permanent:'Lasts the whole battle',cost:'Lasts the whole battle, at a cost',single:'Single use',role:'Lasts the whole battle, job by position',charges:'A few charges'};
 const BEST_MULT=1.5,LESS_MULT=.4,OTHERS_MULT=.5;
@@ -972,7 +984,7 @@ function validateCatalog(catalog=CATALOG){
   return true;
 }
 
-const VERSION='2026-12-11e';
+const VERSION='2027-01-02a';
 const api={VERSION,CATALOG,EXCLUDED,INTRINSIC,CONTAINS,get,identitiesOf,reserved,legalPool,rollFight,illegal,cpuEquip,attach,validateCatalog,stream,ROLE_RULES,roleOf,fitOf,jobFor,describe,armyEffects};
 if(root)root.DA_ITEMS=api;
 if(typeof module!=='undefined'&&module.exports)module.exports=api;

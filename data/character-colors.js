@@ -1765,6 +1765,7 @@
     "invincible:Atom Eve": ["pink", "Pink and white costume, pink energy (Invincible comic and Prime Video series)"],
     "invincible:Allen the Alien": ["green", "Green skin with one red eye (Invincible comic and Prime Video series)"],
     "invincible:Battle Beast": ["white", "White mane and dark armour (Invincible comic and Prime Video series)"],
+    "invincible:Space Racer": ["green", "Green skin under a yellow and purple suit (Invincible comic and Prime Video series)"],
     "invincible:The Immortal": ["blue", "Light blue and yellow suit (Invincible comic and Prime Video series)"],
     "invincible:Robot": ["gray", "Grey robot body (Invincible comic and Prime Video series)"],
     "invincible:Rex Splode": ["orange", "Orange costume (Invincible comic and Prime Video series)"],

@@ -480,6 +480,7 @@ anime:Tobi (Obito Uchiha) | Kamui | portal color=#ff5a4b say="Kamui." | @ Naruto
 invincible:Invincible | Think, Mark | rush fists color=#ffe45c air drift=stars aura=#ffe45c say="I'm never going to be like you!" | @ Invincible
 invincible:Conquest | Conquest | onepunch size=1.3 color=#c8ccd4 glow=#ff5a4b word=CRUNCH! drift=gears end=laugh say="I'm going to enjoy every second of this!" | @ Invincible
 invincible:Battle Beast | Worthy Foe | plant color=#c9d2dc drift=bones say="At last! No... still not a worthy opponent." | @ Invincible
+invincible:Space Racer | The Long Way Round | longwayround say="Give it a second. It always comes back around." | @ original finisher, drawn and written for this game
 invincible:Rex Splode | Boom | bomb color=#ff8a2a say="Boom, baby!" | @ Invincible
 
 // Cartoons

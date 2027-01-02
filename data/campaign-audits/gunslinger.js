@@ -1895,6 +1895,7 @@
  "games:Peppy Hare": ["yes", "Star Fox carries blasters, and Peppy has carried his through two wars.", "https://en.wikipedia.org/wiki/List_of_Star_Fox_characters"],
  "starwars:Dash Rendar": ["yes", "Star Wars: fights the whole game with a blaster in his hand and is among the best shots in the trade.", "https://en.wikipedia.org/wiki/Star_Wars:_Shadows_of_the_Empire_(video_game)"],
  "mcu:Aldrich Killian": ["no", "Has guards to carry the guns; his own weapons are contracts."],
- "mcu:Aldrich Killian|Extremis Killian": ["no", "Has no more use for guards or guns once the serum is in his blood."]
+ "mcu:Aldrich Killian|Extremis Killian": ["no", "Has no more use for guards or guns once the serum is in his blood."],
+ "invincible:Space Racer": ["yes", "The Infinity Ray is a handheld gun and his defining weapon; he kills Viltrumites with it in the Viltrumite War (Image Comics Database: Space Racer).", "https://imagecomics.fandom.com/wiki/Space_Racer"]
 };
 })(typeof window!=='undefined'?window:globalThis);

@@ -2235,6 +2235,23 @@
       if (S.s < 3.4) S.def({ x: G + 5 * (S.on(2.7, 2.85) - S.on(3.05, 3.2)), pose: S.pose([[0, 'guard'], [1, 'shrug'], [1.7, 'salute'], [2.6, 'armsUp'], [2.7, 'reel', 'snap'], [2.95, 'dazed'], [3.05, 'reel', 'snap'], [3.35, 'dazed']]) }); else S.fall(G, S.o(3.55, 4.3), { tint: 'burnt' });
       shots.slice(0, 2).forEach((t, i) => S.burst(G, -H * (.4 + .25 * i), 60, S.q(t, t + .3), col)); S.boom(G, -H * .45, 84, 3.4, .9, col); S.smoke(G, 0, 64, S.q(3.5, 4.5), '#4a4038'); S.word(p.word || 'DIRECT HIT!', G - 34, -H - 32, 3.42, '#3f6ab0', 24); S.say('A', p.say, .5, 1.3);
     } },
+    /* The shot goes off the wrong way. He waits for it: it goes all the way round and arrives from behind. */
+    longwayround: { dur: 5.3, ko: 3.45, hits: [[.35, 'cast', 'wind'], [1.3, 'cast', 'beam'], [3.25, 'cast', 'beam'], [3.45, 'hit', 'beam', 'boom'], [4.5, 'fall']], draw(S, p) {
+      const col = p.color || '#8fe8e0', H = S.HB, y = -Math.max(52, H * .5), by = -S.HA * .5, ride = S.o(0, .8), bx = lerp(-G - 330, -G - 34, ride), back = S.on(1.3, 3), night = S.e(.9, 1.5) * (1 - S.e(4, 4.7));
+      S.fill('#0c1226', .7 * night); for (let j = 0; j < 30; j++) S.dot(-330 + 660 * S.hash(j), -300 + 270 * S.hash(j + 50), 1 + 1.3 * S.hash(j + 90), '#e8f0ff', night * (.4 + .6 * Math.abs(Math.sin(S.s * 2 + j))));
+      // a small planet: the shot is seen going round it while everybody waits
+      const orb = S.e(1.6, 1.9) * (1 - S.e(3.1, 3.35)), px = 0, py = -196, a = Math.PI - S.q(1.75, 3.2) * TAU * .98;
+      if (orb > 0) { S.oval(px, py, 34 * orb, 34 * orb, '#c98a4a', orb, '#0c0c12', 3); S.oval(px - 8, py - 8, 14 * orb, 6 * orb, '#e0b070', orb, null); S.oval(px + 9, py + 12, 11 * orb, 5 * orb, '#a86a34', orb, null); for (let i = 0; i < 12; i++) S.dot(px + Math.cos(a + i * .09) * 54 * orb, py + Math.sin(a + i * .09) * 54 * orb, (5 - i * .36) * orb, i ? col : '#ffffff', orb * (1 - i / 13)); }
+      // the bike: a long low sled on two glowing rings
+      const hy = -20 + 3 * Math.sin(S.s * 5), L = q => q.map(([x, v]) => [bx + x, hy + v]);
+      if (ride < 1) S.streaks(bx - 60, hy, 90, 40, col, .7 * (1 - ride)); for (const d of [-38, 40]) { S.glow(bx + d, hy + 14, 22, col, .8); S.oval(bx + d, hy + 12, 17, 6, null, 1, col, 4); }
+      S.shape(L([[-62, -4], [-50, -18], [-14, -12], [22, -14], [44, -26], [50, -22], [66, -2], [40, 8], [-44, 8]]), '#b8643a', 1, '#0c0c12', 3); S.shape(L([[-46, -16], [-14, -11], [-16, -4], [-50, -4]]), '#2f5560'); S.line(L([[44, -25], [34, -40], [26, -40]]), 4, '#2a2018');
+      S.att({ x: lerp(-G - 330, -G, ride), up: 14 * (1 - S.e(.7, .95)), face: back ? -1 : 1, pose: S.pose([[0, 'guard'], [.85, 'point', 'snap'], [1.2, 'point'], [1.6, 'shrug'], [2.2, 'crossed'], [3.1, 'crossed'], [3.45, 'hips'], [4.6, 'salute']]) });
+      const out1 = S.q(1.3, 1.42), fade = 1 - S.q(1.5, 1.8); if (out1 > 0 && fade > 0) S.beam(-G - 20, by, lerp(-G - 20, -620, out1), by, 13 * fade, col, fade);
+      const inn = S.q(3.25, 3.45), gone = 1 - S.q(3.75, 4.05); if (inn > 0 && gone > 0) S.beam(620, y, lerp(620, S.s < 3.45 ? G : G - 60, inn), y, 20 * gone, col, gone);
+      if (S.s < 3.45) S.def({ pose: S.pose([[0, 'guard'], [.9, 'duck', 'snap'], [1.5, 'shrug'], [2, 'laugh'], [3, 'laugh'], [3.25, 'shrug']]) }); else S.fall(G - 26 * S.o(3.45, 4), S.o(3.75, 4.5), { tint: S.on(3.45, 3.7) ? 'glow' : 'burnt' });
+      S.flash(3.45, .14, '#e8fffc'); S.burst(G, y, 90, S.q(3.45, 3.95), col); S.smoke(G, 0, 60, S.q(4.1, 4.8)); S.word(p.word || 'WELCOME BACK!', G + 6, -H - 34, 3.47, '#b8643a', 24); S.say('A', p.say, 1.65, 1.3);
+    } },
     /* A hatch opens overhead. Delivery, delivery, delivery, and a bill. */
     cargodrop: { dur: 5.2, ko: 3.2, hits: [[.45, 'cast', 'beep'], [1, 'cast', 'wind'], [2, 'hit', 'smash', 'star'], [2.6, 'hit', 'smash', 'star'], [3.2, 'hit', 'smash', 'boom'], [4.4, 'fall']], draw(S, p) {
       const col = p.color || '#3f9a9a', H = S.HB, ship = S.e(.8, 1.5) * (1 - S.e(3.5, 4.1)), sy = -330 + 78 * ship, t = [2, 2.6, 3.2], cs = ['#b8743a', '#7a8a9a', col], open = S.o(1.5, 1.8);

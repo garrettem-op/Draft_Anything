@@ -16,7 +16,10 @@ test('catalog is complete, sourced and spans several universes; signature gear i
   // Mjolnir and the assembled Gauntlet were excluded at first and added by the owner later the same day.
   assert.ok(ITEMS.get('mjolnir')&&ITEMS.get('infinity-gauntlet')&&!ITEMS.EXCLUDED.some(x=>/mjolnir|gauntlet/i.test(x.name)));
   assert.ok(ITEMS.EXCLUDED.some(x=>x.name==='Lasso of Truth'));
-  assert.equal(ITEMS.CATALOG.length,37);
+  // The Infinity Ray is Space Racer's own gun; the owner asked for it as an item (2027-01-02).
+  assert.deepEqual(ITEMS.get('infinity-ray').users,['Space Racer']);
+  assert.ok(!ITEMS.legalPool([[{id:'invincible:space-racer',n:'Space Racer'}],[]]).some(i=>i.id==='infinity-ray'));
+  assert.equal(ITEMS.CATALOG.length,38);
   assert.equal(ITEMS.CATALOG.filter(i=>i.id.endsWith('-stone')).length,6);
 });
 test('every reservation and matchup id names a real roster entry and form',()=>{

@@ -70,6 +70,8 @@ const EXPECTED_BASE=[
   // Spawn (2026-12-17)
   ['games:Spawn','flight',true],['games:Spawn','teleport',true],['games:Spawn','healing',true],['games:Spawn','red',true],['games:Spawn','mortal',false],['games:Spawn','ice',false],['games:Spawn','giants',false],
   // Thanos's Black Order (2026-12-16)
+  // Space Racer (2027-01-02). He rides; he does not fly himself, so Skyborne turns him down.
+  ["invincible:Space Racer","tech",true],["invincible:Space Racer","psychic",false],["invincible:Space Racer","flight",false],
   // The Fairly OddParents, Mermaid Man and Barnacle Boy, and seven more (2027-01-02).
   ["toons:Timmy Turner","kids",true],["toons:Cosmo","magic",true],["toons:Mermaid Man","aquatic",true],["games:Roy","fire",true],["mcu:Aldrich Killian","fire",false],
   // Ben Tennyson and his first ten aliens plus Alien X (2027-01-02).
@@ -166,8 +168,8 @@ test('sweep: every ledger decision (196 bases x 16 tags, 47 forms x 16 tags, Inv
       cells++;
     }
   }
-  assert.equal([...grounded].filter(k=>!k.includes('|')).length,99);assert.equal([...grounded].filter(k=>k.includes('|')).length,31);
-  assert.equal(bases,1523);assert.equal(forms,348);assert.equal(cells,1871*16);
+  assert.equal([...grounded].filter(k=>!k.includes('|')).length,100);assert.equal([...grounded].filter(k=>k.includes('|')).length,31);
+  assert.equal(bases,1524);assert.equal(forms,348);assert.equal(cells,1872*16);
 });
 
 test('Ghost Protocol: Black Panther and all three of his forms qualify for stealth (Sambisa ambush, Civil War)',()=>{

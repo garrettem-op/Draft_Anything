@@ -279,6 +279,7 @@
  ["invincible:Atom Eve", "Matter-reshaping energy blast", "energy", 3, 0.24, ["energy", "melee"], 3, "https://imagecomics.fandom.com/wiki/Samantha_Eve_Wilkins", "Cannot reshape living matter, and big efforts drain her fast."],
  ["invincible:Allen the Alien", "Unopan champion haymakers", "melee", 3, 0.25, ["melee"], 3, "https://imagecomics.fandom.com/wiki/Allen_the_Alien", "His single eye is a weak point (#133)."],
  ["invincible:Battle Beast", "Dornian mace and claw onslaught", "melee", 3, 0.3, ["melee"], 3, "https://imagecomics.fandom.com/wiki/Thokk", "Battle rage makes him seek the strongest foe even at the cost of his life."],
+ ["invincible:Space Racer", "Infinity Ray", "energy", 3, 0.38, ["energy", "tech"], 3, "https://imagecomics.fandom.com/wiki/Space_Racer", "The shot has to hit: Thragg dodged it, and Omni-Man once beat him by knocking the gun away."],
  ["invincible:The Immortal", "Centuries-trained strikes", "melee", 3, 0.23, ["melee"], 3, "https://imagecomics.fandom.com/wiki/The_Immortal", "Dismemberment leaves him helpless until reassembled."],
  ["invincible:Robot", "Combat drone barrage", "tech", 2, 0.18, ["tech"], 3, "https://imagecomics.fandom.com/wiki/Rudolph_Conners", "Every power is a machine that can be broken or cut off from him."],
  ["invincible:Rex Splode", "Charged-object explosion", "energy", 2, 0.2, ["energy", "melee"], 3, "https://imagecomics.fandom.com/wiki/Rex_Sloan", "Only inorganic objects take a charge, and the blast can hurt him too."],

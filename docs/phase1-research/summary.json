@@ -21,13 +21,13 @@
   ],
   "policy": "No-knowledge means needs-review; a no decision requires concrete negative evidence or NBA class review.",
   "summary": {
-    "base": 1525,
+    "base": 1526,
     "forms": 351,
-    "cells": 30016,
-    "yes": 5062,
-    "no": 24888,
+    "cells": 30032,
+    "yes": 5064,
+    "no": 24902,
     "needsReview": 66,
-    "existingSourceYes": 2374,
+    "existingSourceYes": 2376,
     "existingCarryoverYes": 255,
     "existingTraitYes": 988,
     "individualFormYes": 1241,
@@ -38,8 +38,8 @@
     "classReviewNBA": 2010,
     "positiveEvidenceDerivedNo": 427,
     "formHolds": 0,
-    "ledgerYes": 5053,
-    "ledgerNo": 24883,
+    "ledgerYes": 5055,
+    "ledgerNo": 24897,
     "ledgerUnresolved": 0,
     "individualTraitYes": 6,
     "individualTraitNo": 936,
@@ -122,10 +122,10 @@
         "needsReview": 0
       },
       "invincible": {
-        "characters": 31,
+        "characters": 32,
         "forms": 1,
-        "yes": 71,
-        "no": 441,
+        "yes": 73,
+        "no": 455,
         "needsReview": 0
       },
       "theboys": {

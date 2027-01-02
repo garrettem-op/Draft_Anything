@@ -1895,6 +1895,7 @@
  "games:Peppy Hare": ["no", "A barrel roll turns his ship over and leaves the pilot as he was."],
  "starwars:Dash Rendar": ["no", "Pretends to be dead for a while, and never to be anyone else."],
  "mcu:Aldrich Killian": ["no", "Looks better groomed after thirteen years, by medicine and not by changing shape."],
- "mcu:Aldrich Killian|Extremis Killian": ["no", "Heals and glows, and keeps one face and one body through all of it."]
+ "mcu:Aldrich Killian|Extremis Killian": ["no", "Heals and glows, and keeps one face and one body through all of it."],
+ "invincible:Space Racer": ["no", "He has one alien body from first appearance to last and never takes the shape of another person, creature or object."]
 };
 })(typeof window!=='undefined'?window:globalThis);
