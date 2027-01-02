@@ -1,0 +1,146 @@
+{
+ "batchId": "Claude manual-research batch starwars-20270102-chin (Dash Rendar)",
+ "schemaVersion": 1,
+ "pool": "starwars",
+ "researchedBy": "Claude (claude-opus-5-6), 2027-01-02",
+ "method": "Wikipedia, Comic Vine, Giant Bomb and Wookieepedia, read page by page.",
+ "characters": [
+  {
+   "id": "starwars:Dash Rendar",
+   "continuity": "Dash Rendar of Star Wars: Shadows of the Empire (the 1996 video game, with the novel and the comics that tell the same story, now called Legends)",
+   "summary": "Dash Rendar is the man you play in Shadows of the Empire: a Corellian smuggler with a big mouth, a YT-2400 freighter called the Outrider and a droid called Leebo. He flies a snowspeeder at Hoth, chases Boba Fett's trail, fights IG-88 and breaks into Prince Xizor's palace. Everybody believes that he died over Coruscant, which suits him very well.",
+   "offense": {
+    "domains": [
+     "energy",
+     "physical",
+     "tech"
+    ],
+    "techniques": [
+     "Quick and accurate blaster shooting",
+     "Seeker, flame, stun and disruptor settings",
+     "Jetpack",
+     "Ace flying in the Outrider"
+    ],
+    "range": "ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Shoulder pads with panels that soak up blaster fire"
+    ]
+   },
+   "weaknesses": [
+    "Overconfident",
+    "No powers",
+    "Takes missing a shot very personally"
+   ],
+   "depictions": [
+    {
+     "title": "Star Wars: Shadows of the Empire (1996 video game)",
+     "kind": "source"
+    },
+    {
+     "title": "Star Wars: Shadows of the Empire (novel and comics)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "On foot, jetpack, swoop bike or the Outrider"
+   ],
+   "limitations": [
+    "The Outrider's guns stay outside a personal fight"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Star_Wars:_Shadows_of_the_Empire_(video_game)",
+     "supports": "Wikipedia, Shadows of the Empire (video game): the story, the missions, the opponents and the weapons."
+    },
+    {
+     "url": "https://comicvine.gamespot.com/app.php/dash-rendar/4005-51595/",
+     "supports": "Comic Vine, Dash Rendar: Corellian, Carida, Outrider, Leebo, faked death."
+    },
+    {
+     "url": "https://giantbomb.com/wiki/Characters/Dash_Rendar",
+     "supports": "Giant Bomb, Dash Rendar: smuggler for hire and player character."
+    },
+    {
+     "url": "https://starwars.fandom.com/wiki/Outrider/Legends",
+     "supports": "Wookieepedia, Outrider: the YT-2400 freighter and its owner."
+    },
+    {
+     "url": "https://swgames.fandom.com/wiki/Star_Wars:_Shadows_of_the_Empire",
+     "supports": "Star Wars games wiki, Shadows of the Empire: weapons and levels."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Destroyed the reactor core of Xizor's Skyhook and flew out of the explosion.",
+     "citation": "Shadows of the Empire (Wikipedia)",
+     "depiction": "Star Wars: Shadows of the Empire (1996 video game)",
+     "source": 0
+    },
+    {
+     "claim": "Beat IG-88 in the scrapyard of Ord Mantell.",
+     "citation": "Shadows of the Empire (Wikipedia)",
+     "depiction": "Star Wars: Shadows of the Empire (1996 video game)",
+     "source": 0
+    },
+    {
+     "claim": "Fought Boba Fett on foot and then his ship Slave I.",
+     "citation": "Shadows of the Empire (Wikipedia)",
+     "depiction": "Star Wars: Shadows of the Empire (1996 video game)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "IG-88",
+     "result": "win",
+     "citation": "See source",
+     "note": "Scrapyard on Ord Mantell",
+     "depiction": "Star Wars: Shadows of the Empire (1996 video game)",
+     "source": 0
+    },
+    {
+     "opponent": "Boba Fett",
+     "result": "win",
+     "citation": "See source",
+     "note": "Drove him off on Gall, with Slave I after him",
+     "depiction": "Star Wars: Shadows of the Empire (1996 video game)",
+     "source": 0
+    },
+    {
+     "opponent": "AT-ST walker",
+     "result": "win",
+     "citation": "See source",
+     "note": "On foot at Echo Base",
+     "depiction": "Star Wars: Shadows of the Empire (1996 video game)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies the Outrider through asteroid fields and the Skyhook, a snowspeeder at Hoth, and straps on a jetpack.",
+     "source": 0
+    },
+    {
+     "tag": "tech",
+     "claim": "Works with a jetpack, a blaster with exchangeable settings, panels that swallow blaster fire and a droid.",
+     "source": 0
+    },
+    {
+     "tag": "stealth",
+     "claim": "Gets into the palace of Prince Xizor through its sewers, past the guard of the largest crime syndicate there is.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "His height is not given in the pages read; 1.85 m is an estimate."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2027-01-02",
+   "reviewNotes": "Each feat was checked against the cited reference page on 2027-01-02. Campaign rulings are in data/campaign-dispositions/starwars-chin.cjs."
+  }
+ ]
+}

@@ -1880,6 +1880,21 @@
  "toons:Ben Tennyson|Ripjaws": ["no", "A fish with legs; sea serpents and dragons are a different chapter."],
  "toons:Ben Tennyson|Upgrade": ["no", "Fits into any vehicle and remains a blob of circuits, never a dragon."],
  "toons:Ben Tennyson|Ghostfreak": ["no", "A ghostly humanoid with one eye and a tail of vapor, no dragon at all."],
- "toons:Ben Tennyson|Alien X": ["no", "Three horns on a human outline, with no wings, scales or tail of a dragon."]
+ "toons:Ben Tennyson|Alien X": ["no", "Three horns on a human outline, with no wings, scales or tail of a dragon."],
+ "toons:Timmy Turner": ["no", "A human boy through and through; a dragon in his street would be something he had wished for."],
+ "toons:Timmy Turner|Cleft the Boy Chin Wonder": ["no", "A boy dressed up as a superhero, without a single scale on him."],
+ "toons:Cosmo": ["no", "His own shape is a small winged fairy, and a dragon would only be one more costume for him."],
+ "toons:Wanda": ["no", "Has been pink versions of most animals for an afternoon; underneath she is a fairy."],
+ "toons:The Crimson Chin": ["no", "Superhuman by radiation, with no dragon in his comic or his blood."],
+ "toons:Mermaid Man": ["no", "A man of the sea with a starfish on his face, which is as close to a sea monster as he gets."],
+ "toons:Barnacle Boy": ["no", "A human sidekick; the sea serpents of Bikini Bottom are on the other side."],
+ "toons:Barnacle Boy|Barnacle Man": ["no", "Man Ray and a talking bubble are strange company, and none of the three is a dragon."],
+ "games:Ice Climbers": ["no", "Two small people in parkas with fur on the hood, which is the only fur on them."],
+ "games:Roy": ["no", "Fights dragons and frees one; his own blood is human on the father's side, and he never changes shape."],
+ "games:Slippy Toad": ["no", "A frog from head to toe, and the dinosaurs are for Fox to deal with."],
+ "games:Peppy Hare": ["no", "A hare from Corneria, with long ears where a dragon would carry horns."],
+ "starwars:Dash Rendar": ["no", "Corellian and human, though he meets a few scaly things in the sewers."],
+ "mcu:Aldrich Killian": ["no", "Has dragons tattooed on his chest as part of the Mandarin act, which makes nobody a dragon."],
+ "mcu:Aldrich Killian|Extremis Killian": ["no", "Dragon tattoos and fire breath belong to the show he puts on; the body is a man's full of serum."]
 };
 })(typeof window!=='undefined'?window:globalThis);

@@ -1880,6 +1880,21 @@
  "toons:Ben Tennyson|Ripjaws": ["no", "Mud is only the bottom of the lake to him, not something he can command."],
  "toons:Ben Tennyson|Upgrade": ["no", "Came from the living soil of Galvan B, but his command is over machines and not over ground."],
  "toons:Ben Tennyson|Ghostfreak": ["no", "Passes straight through rock, which shows how little he has to do with it."],
- "toons:Ben Tennyson|Alien X": ["no", "Could rewrite the ground like everything else, but stone and sand are no power he is known for."]
+ "toons:Ben Tennyson|Alien X": ["no", "Could rewrite the ground like everything else, but stone and sand are no power he is known for."],
+ "toons:Timmy Turner": ["no", "Dirt is something he tracks into the house; he has no command over the ground."],
+ "toons:Timmy Turner|Cleft the Boy Chin Wonder": ["no", "Masonry only matters to him when a villain is thrown through it."],
+ "toons:Cosmo": ["no", "Rock and soil are no more his element than custard; he changes whatever is wished for."],
+ "toons:Wanda": ["no", "Moving continents takes a wish; the ground itself obeys her no more than it does anyone."],
+ "toons:The Crimson Chin": ["no", "He goes straight through rock with his chin and does not command any of it."],
+ "toons:Mermaid Man": ["no", "Sand and rock lie under his slippers and take no orders from him."],
+ "toons:Barnacle Boy": ["no", "The sand of the sea floor does nothing for him except get into his shoes."],
+ "toons:Barnacle Boy|Barnacle Man": ["no", "The line he crosses is drawn on a floor; the ground does nothing for him."],
+ "games:Ice Climbers": ["no", "They hammer through ice floors; stone and soil are out of their power."],
+ "games:Roy": ["no", "Fire is the gift of his blade; the ground gives him nothing but footing."],
+ "games:Slippy Toad": ["no", "Builds a tank to cross rough ground, since the ground does him no favours."],
+ "games:Peppy Hare": ["no", "Sees the ground from a cockpit above, and would rather not meet it."],
+ "starwars:Dash Rendar": ["no", "Canyons and trenches are for flying through; rock does not listen to him."],
+ "mcu:Aldrich Killian": ["no", "Buys buildings and land with A.I.M. money and has no power over either."],
+ "mcu:Aldrich Killian|Extremis Killian": ["no", "Melts steel decks by heat, and the earth itself does nothing for him."]
 };
 })(typeof window!=='undefined'?window:globalThis);

@@ -1880,6 +1880,21 @@
  "toons:Ben Tennyson|Ripjaws": ["yes", "Ben 10 (2005): Ben turns into a Piscciss Volann, and his legs turn into a tail and back besides.", "https://ben10.fandom.com/wiki/Ripjaws_(Classic)"],
  "toons:Ben Tennyson|Upgrade": ["yes", "Ben 10 Wiki: he reshapes his own body into tools and weapons, and copied a Tetramand in Destroy All Aliens.", "https://ben10.fandom.com/wiki/Upgrade_(Classic)"],
  "toons:Ben Tennyson|Ghostfreak": ["yes", "Ben 10 (2005): Ben becomes an Ectonurite, and can then climb into other bodies as well.", "https://ben10.fandom.com/wiki/Ghostfreak"],
- "toons:Ben Tennyson|Alien X": ["yes", "Ben 10 Wiki: Ben turns into a Celestialsapien through the Omnitrix, and that body can reshape itself as well.", "https://ben10.fandom.com/wiki/Alien_X_(Classic)"]
+ "toons:Ben Tennyson|Alien X": ["yes", "Ben 10 Wiki: Ben turns into a Celestialsapien through the Omnitrix, and that body can reshape itself as well.", "https://ben10.fandom.com/wiki/Alien_X_(Classic)"],
+ "toons:Timmy Turner": ["no", "He has been a dog, a girl and a superhero, each time because his godparents changed him, never by his own doing."],
+ "toons:Timmy Turner|Cleft the Boy Chin Wonder": ["no", "He changed clothes, not shape; the chin is false and comes off."],
+ "toons:Cosmo": ["yes", "The Fairly OddParents: turns into objects, animals and people all day long, always in green.", "https://fairlyoddparents.fandom.com/wiki/Fairy_Magic"],
+ "toons:Wanda": ["yes", "The Fairly OddParents: becomes pink squirrels, lamps, books and people whenever somebody walks in.", "https://fairlyoddparents.fandom.com/wiki/Fairy_Magic"],
+ "toons:The Crimson Chin": ["no", "He changes from a suit into a costume, and the man inside stays the same."],
+ "toons:Mermaid Man": ["no", "He changes the size of other people with the belt and stays himself throughout."],
+ "toons:Barnacle Boy": ["no", "He changes sides once in his long life, and his shape not even once."],
+ "toons:Barnacle Boy|Barnacle Man": ["no", "A new name and a worse mood are all that changed about the man."],
+ "games:Ice Climbers": ["no", "Popo stays Popo and Nana stays Nana in every game they appear in."],
+ "games:Roy": ["no", "His class changes from Lord to Master Lord, his shape never does."],
+ "games:Slippy Toad": ["no", "A toad every day of the week; his machines are what transform."],
+ "games:Peppy Hare": ["no", "A barrel roll turns his ship over and leaves the pilot as he was."],
+ "starwars:Dash Rendar": ["no", "Pretends to be dead for a while, and never to be anyone else."],
+ "mcu:Aldrich Killian": ["no", "Looks better groomed after thirteen years, by medicine and not by changing shape."],
+ "mcu:Aldrich Killian|Extremis Killian": ["no", "Heals and glows, and keeps one face and one body through all of it."]
 };
 })(typeof window!=='undefined'?window:globalThis);

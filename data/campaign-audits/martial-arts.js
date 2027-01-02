@@ -1880,6 +1880,21 @@
  "toons:Ben Tennyson|Ripjaws": ["no", "Bites first and thinks later, with no form or training in it."],
  "toons:Ben Tennyson|Upgrade": ["no", "Wraps, zaps and absorbs; there is no fighting style under it."],
  "toons:Ben Tennyson|Ghostfreak": ["no", "Scratches, grabs and haunts, with no trained form in any of it."],
- "toons:Ben Tennyson|Alien X": ["no", "Won against the Galactic Gladiator by power and by winning the argument, not by trained technique."]
+ "toons:Ben Tennyson|Alien X": ["no", "Won against the Galactic Gladiator by power and by winning the argument, not by trained technique."],
+ "toons:Timmy Turner": ["no", "In \"Kung Timmy\" the skill sits in a magic belt and headband, and it leaves him the moment he takes revenge."],
+ "toons:Timmy Turner|Cleft the Boy Chin Wonder": ["no", "Learned to fight from a comic book, in the style of a sidekick: one kick and a pun."],
+ "toons:Cosmo": ["no", "Muscles in Abra-Catastrophe! came from magic, and he swung them without a lesson in his life."],
+ "toons:Wanda": ["no", "Fights with magic and sarcasm; no dojo ever had her as a pupil."],
+ "toons:The Crimson Chin": ["no", "Brawls like a comic-book strongman, with haymakers, headlong charges and chin."],
+ "toons:Mermaid Man": ["no", "His style is a wild old man's charge with a battle cry, learned in no school."],
+ "toons:Barnacle Boy": ["no", "Was trained as a sidekick, which mostly means being thrown at the villain first."],
+ "toons:Barnacle Boy|Barnacle Man": ["no", "Wins by numbers and a mean streak rather than by any school of fighting."],
+ "games:Ice Climbers": ["no", "Swinging hammers in time is team play, with no martial art behind it."],
+ "games:Roy": ["no", "A swordsman of a noble house, schooled in the blade and in strategy and not in unarmed combat."],
+ "games:Slippy Toad": ["no", "Was taught to fly at the academy, and his fighting style is to shout for Fox."],
+ "games:Peppy Hare": ["no", "Teaches flying rather than fighting hand to hand, and would sooner avoid the second."],
+ "starwars:Dash Rendar": ["no", "A brawl is his last resort, and no school taught him the punches he throws."],
+ "mcu:Aldrich Killian": ["no", "Spent years leaning on a cane, and no trainer or dojo comes into his story."],
+ "mcu:Aldrich Killian|Extremis Killian": ["no", "Fights with strength and heat; the film gives him no trained style or master."]
 };
 })(typeof window!=='undefined'?window:globalThis);

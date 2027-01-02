@@ -1,0 +1,827 @@
+{
+ "batchId": "Claude manual-research batch toons-20270102-chin (Timmy Turner, Cosmo, Wanda, The Crimson Chin, Mermaid Man, Barnacle Boy)",
+ "schemaVersion": 1,
+ "pool": "toons",
+ "researchedBy": "Claude (claude-opus-5-6), 2027-01-02",
+ "method": "The Fairly OddParents and SpongeBob wikis, Wikipedia, TV Tropes, TheGamer and Hero Wiki, read page by page.",
+ "characters": [
+  {
+   "id": "toons:Timmy Turner",
+   "continuity": "Timmy Turner of The Fairly OddParents (2001 series and its television films), ten years old; the live-action films and the 2022 sequel series have an older Timmy and are not counted",
+   "summary": "Timmy Turner is a ten-year-old from Dimmsdale with a pink hat, buck teeth, careless parents and the worst babysitter alive. Because he is miserable he gets two fairy godparents, Cosmo and Wanda, who grant his wishes. Nearly every wish goes wrong, and it is Timmy, without powers of his own, who has to think of the way out.",
+   "offense": {
+    "domains": [
+     "physical",
+     "control"
+    ],
+    "techniques": [
+     "Quick thinking when a plan falls apart",
+     "Slingshots, pranks and skateboard escapes",
+     "Fast talking that turns enemies on each other"
+    ],
+    "range": "melee / thrown"
+   },
+   "defense": {
+    "mechanisms": [
+     "Takes a beating and gets up again"
+    ]
+   },
+   "weaknesses": [
+    "Without his godparents he is an ordinary ten-year-old",
+    "Wishes before he thinks",
+    "If anyone learns about his fairies he loses them"
+   ],
+   "depictions": [
+    {
+     "title": "The Fairly OddParents (2001)",
+     "kind": "source"
+    },
+    {
+     "title": "The Fairly OddParents television films (Abra-Catastrophe!, Channel Chasers, Wishology)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "On foot or by skateboard"
+   ],
+   "limitations": [
+    "The magic belongs to Cosmo and Wanda, who are characters of their own"
+   ],
+   "sources": [
+    {
+     "url": "https://thefairlyoddparents.fandom.com/wiki/Timmy_Turner",
+     "supports": "Timmy Turner page: age, height and weight, clothes, weaknesses, kung fu, and the fights with Crocker and the Darkness."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Wishology",
+     "supports": "Wikipedia, Wishology: the trilogy of television films with the Darkness, the Destructinator and the white wand."
+    },
+    {
+     "url": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/TheFairlyOddParentsS3E22KungTimmy",
+     "supports": "TV Tropes recap of \"Kung Timmy\": Cosmo and Wanda become a belt and headband that give him the kung fu."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_The_Fairly_OddParents_characters",
+     "supports": "Wikipedia, list of characters: who each character is, looks, personality and powers."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Turned the all-destroying Darkness with a guitar solo on the white wand.",
+     "citation": "Wishology (Wikipedia)",
+     "depiction": "The Fairly OddParents television films (Abra-Catastrophe!, Channel Chasers, Wishology)",
+     "source": 1
+    },
+    {
+     "claim": "Tricked the giant robot Destructinator into swallowing explosives.",
+     "citation": "Wishology (Wikipedia)",
+     "depiction": "The Fairly OddParents television films (Abra-Catastrophe!, Channel Chasers, Wishology)",
+     "source": 1
+    },
+    {
+     "claim": "Beat Mr. Crocker in the asteroid belt by breaking his helmet.",
+     "citation": "The Fairly OddParents (Timmy Turner page)",
+     "depiction": "The Fairly OddParents (2001)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Francis",
+     "result": "win",
+     "citation": "See source",
+     "note": "Won back his family's things in \"Kung Timmy\", with a magic belt and headband",
+     "depiction": "The Fairly OddParents (2001)",
+     "source": 2
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "How long he has really been ten: a later episode plays with the idea that he wished time to stand still."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2027-01-02",
+   "reviewNotes": "Each feat was checked against the cited reference page on 2027-01-02. Campaign rulings are in data/campaign-dispositions/toons-chin.cjs."
+  },
+  {
+   "id": "toons:Timmy Turner|Cleft the Boy Chin Wonder",
+   "continuity": "Timmy Turner of The Fairly OddParents (2001 series and its television films), ten years old; the live-action films and the 2022 sequel series have an older Timmy and are not counted; this record covers the Cleft the Boy Chin Wonder form (The Crimson Chin's sidekick, The Fairly OddParents (2001))",
+   "summary": "Cleft the Boy Chin Wonder is Timmy's superhero self in the Crimson Chin comics: red suit with a C, yellow cape, gloves and boots, a black mask and a false chin that opens to hand him whatever gadget the page needs. He fights beside the Chin and, when the hero loses heart, talks him back into the cape.",
+   "offense": {
+    "domains": [
+     "technology"
+    ],
+    "techniques": [
+     "Utility cleft: gadgets and weapons out of a false chin",
+     "Swings in on a line and kicks",
+     "Team moves with the Crimson Chin"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Superhero suit that softens the blows"
+    ]
+   },
+   "weaknesses": [
+    "Everything he has is in the suit and the chin",
+    "Still a ten-year-old sidekick"
+   ],
+   "depictions": [
+    {
+     "title": "The Fairly OddParents (2001)",
+     "kind": "source"
+    },
+    {
+     "title": "The Fairly OddParents television films (Abra-Catastrophe!, Channel Chasers, Wishology)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Grappling line"
+   ],
+   "limitations": [
+    "The magic belongs to Cosmo and Wanda, who are characters of their own"
+   ],
+   "sources": [
+    {
+     "url": "https://jimmyneutron.fandom.com/wiki/Cleft_the_Boy_Chin_Wonder",
+     "supports": "Cleft page: suit, mask, cape, utility belt and the utility cleft with its gadgets and weapons."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_The_Fairly_OddParents_characters",
+     "supports": "Wikipedia, list of characters: Timmy as Cleft, sidekick of the Crimson Chin."
+    },
+    {
+     "url": "https://thefairlyoddparents.fandom.com/wiki/Timmy_Turner",
+     "supports": "Timmy Turner page: the height of the boy inside the suit, 4 ft 2 in."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Talked the Crimson Chin out of quitting and got him back into the fight.",
+     "citation": "The Fairly OddParents, \"Chin Up!\" (Cleft page)",
+     "depiction": "The Fairly OddParents (2001)",
+     "source": 0
+    },
+    {
+     "claim": "Fought through the Crimson Chin's comic book as its second hero.",
+     "citation": "The Fairly OddParents (Wikipedia: list of characters)",
+     "depiction": "The Fairly OddParents (2001)",
+     "source": 1
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "tech",
+     "claim": "His utility belt and the utility cleft, a false chin packed with gadgets and weapons, are all he fights with.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The height is the one given for the regular character."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2027-01-02",
+   "reviewNotes": "Each feat was checked against the cited reference page on 2027-01-02. Campaign rulings are in data/campaign-dispositions/toons-chin.cjs.",
+   "formDifferences": "A wish puts Timmy in the comic book as the Crimson Chin's sidekick. He gains a red suit, a yellow cape, a utility belt and the \"utility cleft\", a false chin full of gadgets and weapons. The boy inside, his age and his wits are the same."
+  },
+  {
+   "id": "toons:Cosmo",
+   "continuity": "Cosmo of The Fairly OddParents (2001 series and its television films); A New Wish (2024) continues the same character",
+   "summary": "Cosmo is Timmy's fairy godfather: green hair, a floating crown, and a mind like a paper bag. He and his wife Wanda grant wishes with their wands, pose as goldfish and have been married for almost ten thousand years. He is childish, jealous and easily distracted, and one of the most powerful fairies there is, which is why his mistakes are so large.",
+   "offense": {
+    "domains": [
+     "magic"
+    ],
+    "techniques": [
+     "Grants wishes with a wand",
+     "Poofs himself and others anywhere, even across space",
+     "Turns into any object or animal",
+     "Flies without needing his wand"
+    ],
+    "range": "any"
+   },
+   "defense": {
+    "mechanisms": [
+     "Heals himself and re-forms after any accident",
+     "Turns into something harmless"
+    ]
+   },
+   "weaknesses": [
+    "Without his wand he can only float",
+    "Da Rules forbid some wishes",
+    "A butterfly net holds him",
+    "He misunderstands most instructions"
+   ],
+   "depictions": [
+    {
+     "title": "The Fairly OddParents (2001)",
+     "kind": "source"
+    },
+    {
+     "title": "The Fairly OddParents television films (Abra-Catastrophe!, Channel Chasers, Wishology)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Floats and poofs"
+   ],
+   "limitations": [
+    "Wishes need somebody to make them"
+   ],
+   "sources": [
+    {
+     "url": "https://fairlyoddparents.fandom.com/wiki/Fairy_Magic",
+     "supports": "Fairly Odd Parents Wiki, Fairy Magic: flight, shape-shifting, poofing, wishes, healing, and the limits set by Da Rules, nets and a missing wand."
+    },
+    {
+     "url": "https://fairlyoddparents.fandom.com/wiki/Fairy_Godparents",
+     "supports": "Fairly Odd Parents Wiki, Fairy Godparents: about the height of a human child, floating crown and wings, disguises that keep the face and colour, past godchildren."
+    },
+    {
+     "url": "https://www.thegamer.com/fairly-oddparents-cosmo-wanda-tidbits/",
+     "supports": "TheGamer: facts about Cosmo and Wanda, his rank among the most powerful fairies and the missiles sent to Pluto."
+    },
+    {
+     "url": "https://tvtropes.org/pmwiki/pmwiki.php/Awesome/AbraCatastrophe",
+     "supports": "TV Tropes, Abra-Catastrophe!: Cosmo comes back buff and beats Mr. Crocker."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_The_Fairly_OddParents_characters",
+     "supports": "Wikipedia, list of characters: who each character is, looks, personality and powers."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Sent missiles aimed at Earth to Pluto instead.",
+     "citation": "The Fairly OddParents, \"Vicky Loses Her Icky\" (TheGamer)",
+     "depiction": "The Fairly OddParents (2001)",
+     "source": 2
+    },
+    {
+     "claim": "Came back with muscles and thrashed Mr. Crocker, who held stolen fairy magic.",
+     "citation": "Abra-Catastrophe! (TV Tropes)",
+     "depiction": "The Fairly OddParents television films (Abra-Catastrophe!, Channel Chasers, Wishology)",
+     "source": 3
+    },
+    {
+     "claim": "Wished away Wanda's wand by accident.",
+     "citation": "The Fairly OddParents (TheGamer)",
+     "depiction": "The Fairly OddParents (2001)",
+     "source": 2
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Mr. Crocker",
+     "result": "win",
+     "citation": "See source",
+     "note": "Abra-Catastrophe!, after growing muscles",
+     "depiction": "The Fairly OddParents television films (Abra-Catastrophe!, Channel Chasers, Wishology)",
+     "source": 3
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Fairies float and fly on small wings, and keep doing so even when their wands are taken away.",
+     "source": 0
+    },
+    {
+     "tag": "magic",
+     "claim": "Grants wishes with a flick of his star-tipped wand, from a glass of water to a changed planet.",
+     "source": 0
+    },
+    {
+     "tag": "teleport",
+     "claim": "Poofs himself and whoever he takes along to any place, other planets included.",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Fairies heal themselves quickly with magic, and can mend people and broken things too.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "His exact height: the wiki says about that of a human child."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2027-01-02",
+   "reviewNotes": "Each feat was checked against the cited reference page on 2027-01-02. Campaign rulings are in data/campaign-dispositions/toons-chin.cjs."
+  },
+  {
+   "id": "toons:Wanda",
+   "continuity": "Wanda of The Fairly OddParents (2001 series and its television films); A New Wish (2024) continues the same character",
+   "summary": "Wanda is Timmy's fairy godmother: pink swirl of hair, yellow shirt, a floating crown and a warning for every wish. She has the same magic as her husband Cosmo and far more sense. She nags because she is usually right, loves chocolate, and once caused the end of the dinosaurs on a really bad day.",
+   "offense": {
+    "domains": [
+     "magic"
+    ],
+    "techniques": [
+     "Grants wishes with a wand",
+     "Poofs herself and others anywhere",
+     "Turns into any object or animal",
+     "Flies without needing her wand",
+     "Finds the loophole in Da Rules"
+    ],
+    "range": "any"
+   },
+   "defense": {
+    "mechanisms": [
+     "Heals herself and mends what is broken",
+     "Turns into something harmless"
+    ]
+   },
+   "weaknesses": [
+    "Without her wand she can only float",
+    "Da Rules forbid some wishes",
+    "A butterfly net holds her",
+    "Loses her head over chocolate"
+   ],
+   "depictions": [
+    {
+     "title": "The Fairly OddParents (2001)",
+     "kind": "source"
+    },
+    {
+     "title": "The Fairly OddParents television films (Abra-Catastrophe!, Channel Chasers, Wishology)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Floats and poofs"
+   ],
+   "limitations": [
+    "Wishes need somebody to make them"
+   ],
+   "sources": [
+    {
+     "url": "https://fairlyoddparents.fandom.com/wiki/Fairy_Magic",
+     "supports": "Fairly Odd Parents Wiki, Fairy Magic: flight, shape-shifting, poofing, wishes, healing, and the limits set by Da Rules, nets and a missing wand."
+    },
+    {
+     "url": "https://fairlyoddparents.fandom.com/wiki/Fairy_Godparents",
+     "supports": "Fairly Odd Parents Wiki, Fairy Godparents: about the height of a human child, floating crown and wings, disguises that keep the face and colour, past godchildren."
+    },
+    {
+     "url": "https://www.thegamer.com/fairly-oddparents-cosmo-wanda-tidbits/",
+     "supports": "TheGamer: facts about Cosmo and Wanda, the dinosaurs included."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Wishology",
+     "supports": "Wikipedia, Wishology: the trilogy of television films with the Darkness, the Destructinator and the white wand."
+    },
+    {
+     "url": "https://tvtropes.org/pmwiki/pmwiki.php/Awesome/AbraCatastrophe",
+     "supports": "TV Tropes, Abra-Catastrophe!: Wanda outwits Jorgen Von Strangle."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_The_Fairly_OddParents_characters",
+     "supports": "Wikipedia, list of characters: who each character is, looks, personality and powers."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Caused the extinction of the dinosaurs.",
+     "citation": "The Fairly OddParents, \"The Really Bad Day\" (TheGamer)",
+     "depiction": "The Fairly OddParents (2001)",
+     "source": 2
+    },
+    {
+     "claim": "Helped tear the Darkness's metal casing off the Earth with fairy magic.",
+     "citation": "Wishology (Wikipedia)",
+     "depiction": "The Fairly OddParents television films (Abra-Catastrophe!, Channel Chasers, Wishology)",
+     "source": 3
+    },
+    {
+     "claim": "Tricked Jorgen Von Strangle, the strongest fairy.",
+     "citation": "Abra-Catastrophe! (TV Tropes)",
+     "depiction": "The Fairly OddParents television films (Abra-Catastrophe!, Channel Chasers, Wishology)",
+     "source": 4
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Jorgen Von Strangle",
+     "result": "win",
+     "citation": "See source",
+     "note": "Outwitted him in Abra-Catastrophe!",
+     "depiction": "The Fairly OddParents television films (Abra-Catastrophe!, Channel Chasers, Wishology)",
+     "source": 4
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Floats beside Timmy on small wings in every episode, wand or no wand.",
+     "source": 0
+    },
+    {
+     "tag": "magic",
+     "claim": "Her wand turns a spoken wish into fact, and she knows the rule book that limits it by heart.",
+     "source": 0
+    },
+    {
+     "tag": "teleport",
+     "claim": "Poofs herself, Timmy and whole rooms from one place to another in a cloud of pink.",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Mends herself with magic in moments, and repairs people and things for her godson.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Her exact height: the wiki says about that of a human child."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2027-01-02",
+   "reviewNotes": "Each feat was checked against the cited reference page on 2027-01-02. Campaign rulings are in data/campaign-dispositions/toons-chin.cjs."
+  },
+  {
+   "id": "toons:The Crimson Chin",
+   "continuity": "The Crimson Chin of The Fairly OddParents (2001 series), the hero of Timmy's favourite comic book; his gritty, silent-film and other era versions are separate heroes in the same episode",
+   "summary": "The Crimson Chin is Charles Hampton Indigo, a mild reporter for The Daily Blabbity who was bitten on the chin by a radioactive celebrity. Now he defends Chincinnati in a red suit, with flight, tremendous strength, sharp senses, heat from his eyes and a chin that goes through walls. He is the hero of Timmy Turner's favourite comic and has stepped out of its pages more than once.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Chin strike that breaks robots",
+     "Super strength: lifts planes and trains",
+     "Laser vision",
+     "Flies",
+     "Super hearing and x-ray vision"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Invulnerable skin and a chin of steel"
+    ]
+   },
+   "weaknesses": [
+    "Chintonite",
+    "Magic",
+    "Takes himself very seriously"
+   ],
+   "depictions": [
+    {
+     "title": "The Fairly OddParents (2001)",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "Flies"
+   ],
+   "limitations": [
+    "Loses heart when he learns he is only a comic book"
+   ],
+   "sources": [
+    {
+     "url": "https://featuredanimation.com/crimson-chin",
+     "supports": "Featured Animation: strength, speed, hearing, x-ray vision, healing, invulnerability, laser eyes, and the weaknesses Chintonite and magic."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_The_Fairly_OddParents_characters",
+     "supports": "Wikipedia, list of characters: secret identity, flight, strength, heat vision and giant chin."
+    },
+    {
+     "url": "https://academickids.com/encyclopedia/index.php/Crimson_Chin",
+     "supports": "Academic Kids: bitten on the chin by a radioactive celebrity."
+    },
+    {
+     "url": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/TheFairlyOddparentsS0E10SuperHumor",
+     "supports": "TV Tropes recap of \"Super Humor\": destroys the robot with his chin."
+    },
+    {
+     "url": "https://fairlyoddparents.fandom.com/wiki/Alternate_Crimson_Chins",
+     "supports": "Fairly Odd Parents Wiki: the versions of the Chin from other eras."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Smashed a giant robot with strikes of his chin.",
+     "citation": "The Fairly OddParents, \"Super Humor\" (TV Tropes)",
+     "depiction": "The Fairly OddParents (2001)",
+     "source": 3
+    },
+    {
+     "claim": "Lifts cars, boats, planes and trains.",
+     "citation": "The Fairly OddParents (Featured Animation)",
+     "depiction": "The Fairly OddParents (2001)",
+     "source": 0
+    },
+    {
+     "claim": "Punched a giant robot across a room.",
+     "citation": "The Fairly OddParents (Featured Animation)",
+     "depiction": "The Fairly OddParents (2001)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies over Chincinnati under his own power with one fist, and the chin, out in front.",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Healing is on the list of his superpowers, next to strength and invulnerability.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "His height: he is drawn about a head taller than other adults."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2027-01-02",
+   "reviewNotes": "Each feat was checked against the cited reference page on 2027-01-02. Campaign rulings are in data/campaign-dispositions/toons-chin.cjs."
+  },
+  {
+   "id": "toons:Mermaid Man",
+   "continuity": "Mermaid Man of SpongeBob SquarePants (1999), retired superhero; his younger self appears in the old episodes the characters watch",
+   "summary": "Mermaid Man is the elderly superhero SpongeBob and Patrick worship. Once the protector of the deep, he now lives at the Shady Shoals rest home with his partner Barnacle Boy and forgets most things, except that he hates evil. He can throw balls of water, call on the creatures of the sea and, with his utility belt, shrink whatever he points it at.",
+   "offense": {
+    "domains": [
+     "tech",
+     "physical",
+     "aquatic"
+    ],
+    "techniques": [
+     "Shrink ray from the utility belt",
+     "Water balls",
+     "Raging whirlpool",
+     "Calls creatures of the sea"
+    ],
+    "range": "ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Hero's constitution that outlasted a career of villains"
+    ]
+   },
+   "weaknesses": [
+    "Very old and very forgetful",
+    "Mixes up friends and villains",
+    "The belt does what its dial says, whoever turns it"
+   ],
+   "depictions": [
+    {
+     "title": "SpongeBob SquarePants (1999)",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "Swims, walks, or drives the invisible boatmobile once it is found"
+   ],
+   "limitations": [
+    "Long retired"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Mermaid_Man_and_Barnacle_Boy",
+     "supports": "Wikipedia, Mermaid Man and Barnacle Boy: retired heroes of Bikini Bottom, their costumes, belt, powers and personalities."
+    },
+    {
+     "url": "https://hero.fandom.com/wiki/Mermaid_Man",
+     "supports": "Hero Wiki, Mermaid Man: height 5 ft 9 in, belt and powers; also gives Barnacle Boy 5 ft 6 in."
+    },
+    {
+     "url": "https://reddit.sudovanilla.org/64dhcv",
+     "supports": "Post that lists the pair's powers from the show: water balls, whirlpool, calling sea creatures, the belt."
+    },
+    {
+     "url": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/SpongeBobSquarePantsS3E5MermaidManAndBarnacleBoyIVDoingTime",
+     "supports": "TV Tropes recap of \"Mermaid Man and Barnacle Boy IV\": the belt shrinks Squidward and then the whole town."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "His belt shrank Squidward and then every citizen of Bikini Bottom.",
+     "citation": "SpongeBob SquarePants, \"Mermaid Man and Barnacle Boy IV\" (TV Tropes)",
+     "depiction": "SpongeBob SquarePants (1999)",
+     "source": 3
+    },
+    {
+     "claim": "Protected the sea for decades with Barnacle Boy before they retired.",
+     "citation": "SpongeBob SquarePants (Wikipedia)",
+     "depiction": "SpongeBob SquarePants (1999)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Barnacle Man, Man Ray and the Dirty Bubble",
+     "result": "loss",
+     "citation": "See source",
+     "note": "His new league loses to E.V.I.L. in \"Mermaid Man and Barnacle Boy V\"",
+     "depiction": "SpongeBob SquarePants (1999)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "aquatic",
+     "claim": "Lives on the sea floor, throws balls of water and calls the creatures of the deep to help.",
+     "source": 0
+    },
+    {
+     "tag": "tech",
+     "claim": "Carries a utility belt whose beam shrinks people and buildings until somebody turns the dial back.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "How old he is: the show only says that he is very old."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2027-01-02",
+   "reviewNotes": "Each feat was checked against the cited reference page on 2027-01-02. Campaign rulings are in data/campaign-dispositions/toons-chin.cjs."
+  },
+  {
+   "id": "toons:Barnacle Boy",
+   "continuity": "Barnacle Boy of SpongeBob SquarePants (1999), retired sidekick of Mermaid Man; his turn to villainy is the Barnacle Man form",
+   "summary": "Barnacle Boy is Mermaid Man's sidekick, still called a boy with white hair and a cane waiting for him. He is the sharp and grumpy half of the pair, looks after his partner at the rest home, and can fire sulfur vision from his eyes, throw balls of water and call on the creatures of the sea.",
+   "offense": {
+    "domains": [
+     "energy",
+     "aquatic",
+     "physical"
+    ],
+    "techniques": [
+     "Sulfur vision from his eyes",
+     "Water balls",
+     "Calls creatures of the sea"
+    ],
+    "range": "ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Hardened by decades as the sidekick"
+    ]
+   },
+   "weaknesses": [
+    "Old",
+    "Touchy about the word \"boy\"",
+    "Long retired"
+   ],
+   "depictions": [
+    {
+     "title": "SpongeBob SquarePants (1999)",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "Swims or drives the invisible boatmobile"
+   ],
+   "limitations": [
+    "Usually busy keeping Mermaid Man out of trouble"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Mermaid_Man_and_Barnacle_Boy",
+     "supports": "Wikipedia, Mermaid Man and Barnacle Boy: retired heroes of Bikini Bottom, their costumes, belt, powers and personalities."
+    },
+    {
+     "url": "https://spongebob.fandom.com/wiki/EVIL",
+     "supports": "SpongeBob Wiki, E.V.I.L.: Barnacle Boy's sulfur vision and his turn to the villains' side."
+    },
+    {
+     "url": "https://hero.fandom.com/wiki/Mermaid_Man",
+     "supports": "Hero Wiki: Barnacle Boy's height of 5 ft 6 in."
+    },
+    {
+     "url": "https://reddit.sudovanilla.org/64dhcv",
+     "supports": "Post that lists the pair's powers from the show: water balls, sea creatures, vision attack."
+    },
+    {
+     "url": "https://giantbomb.com/wiki/Characters/Barnacle_Boy",
+     "supports": "Giant Bomb, Barnacle Boy: sidekick with an attack fired from his eyes."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Fires sulfur vision from his eyes.",
+     "citation": "SpongeBob SquarePants, \"Mermaid Man and Barnacle Boy V\" (SpongeBob Wiki)",
+     "depiction": "SpongeBob SquarePants (1999)",
+     "source": 1
+    },
+    {
+     "claim": "Served as Mermaid Man's partner through their whole career.",
+     "citation": "SpongeBob SquarePants (Wikipedia)",
+     "depiction": "SpongeBob SquarePants (1999)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "aquatic",
+     "claim": "A hero who lives on the sea floor, throws balls of water and calls sea creatures with his partner.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The exact colours of his shirt differ between shops and fan pages; he is drawn here in red with a blue scarf and shorts."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2027-01-02",
+   "reviewNotes": "Each feat was checked against the cited reference page on 2027-01-02. Campaign rulings are in data/campaign-dispositions/toons-chin.cjs."
+  },
+  {
+   "id": "toons:Barnacle Boy|Barnacle Man",
+   "continuity": "Barnacle Boy of SpongeBob SquarePants (1999), retired sidekick of Mermaid Man; his turn to villainy is the Barnacle Man form; this record covers the Barnacle Man form (SpongeBob SquarePants, \"Mermaid Man and Barnacle Boy V\" (2002))",
+   "summary": "Barnacle Man is what happens when a sixty-eight-year-old sidekick is handed a children's meal. He walks over to the villains, forms the league E.V.I.L. with Man Ray and the Dirty Bubble and sets out on a crime spree, in costume and with his sulfur vision turned on his old friends. He wins, too, until Mermaid Man agrees to treat him as an adult.",
+   "offense": {
+    "domains": [
+     "energy"
+    ],
+    "techniques": [
+     "Sulfur vision at full strength",
+     "Crime spree with Man Ray and the Dirty Bubble",
+     "Bargains from a position of strength"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Hardened by decades as the sidekick"
+    ]
+   },
+   "weaknesses": [
+    "Old",
+    "All he wants is respect, and giving it to him ends the fight"
+   ],
+   "depictions": [
+    {
+     "title": "SpongeBob SquarePants (1999)",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "On foot, with his allies"
+   ],
+   "limitations": [
+    "Usually busy keeping Mermaid Man out of trouble"
+   ],
+   "sources": [
+    {
+     "url": "https://spongebob.fandom.com/wiki/EVIL",
+     "supports": "SpongeBob Wiki, E.V.I.L.: Barnacle Man, his allies, sulfur vision and costume."
+    },
+    {
+     "url": "https://tvtropes.org/pmwiki/pmwiki.php/Recap/SpongeBobSquarePantsChocolateWithNutsMermaidManAndBarnacleBoyV",
+     "supports": "TV Tropes recap of \"Mermaid Man and Barnacle Boy V\": he defects, and E.V.I.L. beats the heroes."
+    },
+    {
+     "url": "https://hero.fandom.com/wiki/Mermaid_Man",
+     "supports": "Hero Wiki: height of 5 ft 6 in."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "E.V.I.L. beat Mermaid Man and his new league of heroes.",
+     "citation": "SpongeBob SquarePants, \"Mermaid Man and Barnacle Boy V\" (TV Tropes)",
+     "depiction": "SpongeBob SquarePants (1999)",
+     "source": 1
+    },
+    {
+     "claim": "Made Mermaid Man accept his terms before he would come back.",
+     "citation": "SpongeBob SquarePants, \"Mermaid Man and Barnacle Boy V\" (TV Tropes)",
+     "depiction": "SpongeBob SquarePants (1999)",
+     "source": 1
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "aquatic",
+     "claim": "Still a man of the sea floor, now robbing it together with Man Ray and the Dirty Bubble.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The height is the one given for the regular character."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2027-01-02",
+   "reviewNotes": "Each feat was checked against the cited reference page on 2027-01-02. Campaign rulings are in data/campaign-dispositions/toons-chin.cjs.",
+   "formDifferences": "Refused a grown-up's Krabby Patty once too often, he crosses the line, calls himself Barnacle Man and joins Man Ray and the Dirty Bubble as E.V.I.L. His powers are the same; the anger, the allies and the wish to win are new."
+  }
+ ]
+}

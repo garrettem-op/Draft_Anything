@@ -937,14 +937,14 @@
     "needsIndividualReview": "no sufficient independent yes/no decision yet"
   },
   "totals": {
-    "characters": 1513,
-    "forms": 348,
-    "abilityGranted": 2605,
-    "abilityMissing": 15551,
-    "traitGranted": 1117,
+    "characters": 1525,
+    "forms": 351,
+    "abilityGranted": 2629,
+    "abilityMissing": 15671,
+    "traitGranted": 1128,
     "traitRejected": 168,
-    "traitUnreviewed": 4767,
-    "formTagsPending": 5568
+    "traitUnreviewed": 4804,
+    "formTagsPending": 5616
   },
   "byPool": {
     "nba": {
@@ -12877,6 +12877,43 @@
           }
         }
       },
+      "Aldrich Killian": {
+        "abilities": {
+          "granted": [
+            "tech"
+          ],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated mortal classification for this universe."
+          }
+        }
+      },
       "Annihilus": {
         "abilities": {
           "granted": [
@@ -17808,6 +17845,225 @@
             "decision": "yes",
             "basis": "https://en.wikipedia.org/wiki/Morty_Smith",
             "reason": "He is an ordinary human boy, and everything he does beyond that comes from gadgets."
+          }
+        }
+      },
+      "Timmy Turner": {
+        "abilities": {
+          "granted": [],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "yes",
+            "basis": "https://thefairlyoddparents.fandom.com/wiki/Timmy_Turner",
+            "reason": "Ten years old, in fifth grade, and the smallest person in most rooms he walks into."
+          },
+          "mortal": {
+            "decision": "yes",
+            "basis": "https://thefairlyoddparents.fandom.com/wiki/Timmy_Turner",
+            "reason": "An average kid whom no one understands, as the title song has it, with no power of his own at all."
+          }
+        }
+      },
+      "Cosmo": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "magic",
+            "teleport",
+            "healing"
+          ],
+          "notGranted": [
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Wanda": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "magic",
+            "teleport",
+            "healing"
+          ],
+          "notGranted": [
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated women classification for this universe."
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "The Crimson Chin": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "healing"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated red classification for this universe."
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Mermaid Man": {
+        "abilities": {
+          "granted": [
+            "aquatic",
+            "tech"
+          ],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "fire",
+            "ice",
+            "electric",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Barnacle Boy": {
+        "abilities": {
+          "granted": [
+            "aquatic"
+          ],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated red classification for this universe."
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
           }
         }
       },
@@ -27129,6 +27385,154 @@
           }
         }
       },
+      "Ice Climbers": {
+        "abilities": {
+          "granted": [
+            "ice"
+          ],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "yes",
+            "basis": "https://en.wikipedia.org/wiki/Ice_Climber",
+            "reason": "Two little climbers drawn and written as children, out to get their vegetables back."
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Roy": {
+        "abilities": {
+          "granted": [
+            "fire",
+            "healing"
+          ],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Slippy Toad": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "tech"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "yes",
+            "basis": "https://www.starfox-online.net/characters/star-fox/slippy.html",
+            "reason": "A frog with a toolbox and no power of any kind; all he can do comes out of a workshop."
+          }
+        }
+      },
+      "Peppy Hare": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "tech"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated red classification for this universe."
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "yes",
+            "basis": "https://www.starfox-online.net/characters/star-fox/peppy.html",
+            "reason": "An ageing pilot without a single power, who gets by on what he has learned."
+          }
+        }
+      },
       "Sun Wukong": {
         "abilities": {
           "granted": [
@@ -33482,6 +33886,43 @@
           },
           "mortal": {
             "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Dash Rendar": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "tech",
+            "stealth"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "yes",
+            "basis": "built-in-campaign-traits",
+            "reason": "Curated mortal classification for this universe."
           }
         }
       },
@@ -76870,6 +77311,189 @@
         "name": "Alien X",
         "origin": "The Celestialsapien, first used in \"X = Ben + 2\", Ben 10: Alien Force (2008)",
         "continuity": "Ben 10 (2005) and its sequels",
+        "combatAbilityRegistered": true,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
+      }
+    ],
+    "toons:Timmy Turner": [
+      {
+        "name": "Cleft the Boy Chin Wonder",
+        "origin": "The Crimson Chin's sidekick, The Fairly OddParents (2001)",
+        "continuity": "The Fairly OddParents (2001)",
+        "combatAbilityRegistered": true,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
+      }
+    ],
+    "toons:Barnacle Boy": [
+      {
+        "name": "Barnacle Man",
+        "origin": "SpongeBob SquarePants, \"Mermaid Man and Barnacle Boy V\" (2002)",
+        "continuity": "SpongeBob SquarePants (1999)",
+        "combatAbilityRegistered": true,
+        "abilityTags": {
+          "flight": {
+            "decision": "needs-form-specific-review"
+          },
+          "magic": {
+            "decision": "needs-form-specific-review"
+          },
+          "psychic": {
+            "decision": "needs-form-specific-review"
+          },
+          "aquatic": {
+            "decision": "needs-form-specific-review"
+          },
+          "fire": {
+            "decision": "needs-form-specific-review"
+          },
+          "ice": {
+            "decision": "needs-form-specific-review"
+          },
+          "electric": {
+            "decision": "needs-form-specific-review"
+          },
+          "tech": {
+            "decision": "needs-form-specific-review"
+          },
+          "stealth": {
+            "decision": "needs-form-specific-review"
+          },
+          "teleport": {
+            "decision": "needs-form-specific-review"
+          },
+          "healing": {
+            "decision": "needs-form-specific-review"
+          },
+          "giants": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "traitTags": {
+          "women": {
+            "decision": "needs-form-specific-review"
+          },
+          "red": {
+            "decision": "needs-form-specific-review"
+          },
+          "kids": {
+            "decision": "needs-form-specific-review"
+          },
+          "mortal": {
+            "decision": "needs-form-specific-review"
+          }
+        },
+        "inheritedBaseTagsAreSuggestionsOnly": true
+      }
+    ],
+    "mcu:Aldrich Killian": [
+      {
+        "name": "Extremis Killian",
+        "origin": "Iron Man 3 (2013), the fight on the Norco",
+        "continuity": "Iron Man 3 (2013)",
         "combatAbilityRegistered": true,
         "abilityTags": {
           "flight": {

@@ -1880,6 +1880,21 @@
  "toons:Ben Tennyson|Ripjaws": ["no", "Alive, provided that somebody keeps him wet through the whole fight."],
  "toons:Ben Tennyson|Upgrade": ["no", "A living machine from a moon brought to life, and nothing that died first."],
  "toons:Ben Tennyson|Ghostfreak": ["no", "Ben 10 Wiki: \"Ghostfreak is a living being\"; he only looks like a ghost."],
- "toons:Ben Tennyson|Alien X": ["no", "Outlived the end of the universe without dying, so there was nothing to come back from."]
+ "toons:Ben Tennyson|Alien X": ["no", "Outlived the end of the universe without dying, so there was nothing to come back from."],
+ "toons:Timmy Turner": ["no", "A living ten-year-old who complains about homework, which the dead are spared."],
+ "toons:Timmy Turner|Cleft the Boy Chin Wonder": ["no", "Alive, excited and up long past his bedtime inside a comic book."],
+ "toons:Cosmo": ["no", "Immortal by nature and never a ghost; fairies do not die of these accidents."],
+ "toons:Wanda": ["no", "Ageless and alive; being blown up by a wish is an ordinary working day for her."],
+ "toons:The Crimson Chin": ["no", "Alive in ink and colour; even a cancelled comic did not bury him."],
+ "toons:Mermaid Man": ["no", "Alive at the Shady Shoals rest home, however hard he sleeps in his chair."],
+ "toons:Barnacle Boy": ["no", "Old, sour and short of breath, and in spite of appearances alive."],
+ "toons:Barnacle Boy|Barnacle Man": ["no", "A pensioner on the wrong side of the law, and very much alive."],
+ "games:Ice Climbers": ["no", "Alive and rosy-cheeked under their hoods, in spite of all that cold."],
+ "games:Roy": ["no", "Came through the war alive and has an epilogue to show for it."],
+ "games:Slippy Toad": ["no", "Alive and talkative after being shot down more often than anyone on the team."],
+ "games:Peppy Hare": ["no", "Went into a fireball with the Great Fox and came out in an escape pod."],
+ "starwars:Dash Rendar": ["no", "Everyone thinks that he died over Coruscant, and everyone is wrong."],
+ "mcu:Aldrich Killian": ["no", "Alive, in good health by the end, and annoyed for thirteen years."],
+ "mcu:Aldrich Killian|Extremis Killian": ["no", "Burns from the inside and is alive until Pepper Potts ends it."]
 };
 })(typeof window!=='undefined'?window:globalThis);

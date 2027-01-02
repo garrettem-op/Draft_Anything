@@ -1880,6 +1880,21 @@
  "toons:Ben Tennyson|Ripjaws": ["no", "At well over six feet he towers over the limit for this challenge."],
  "toons:Ben Tennyson|Upgrade": ["no", "About a foot over the limit in his usual shape, and taller when he stretches."],
  "toons:Ben Tennyson|Ghostfreak": ["no", "Man-sized on the height list, about half a foot above the limit."],
- "toons:Ben Tennyson|Alien X": ["no", "The fan list gives about six feet for his usual size, over the line."]
+ "toons:Ben Tennyson|Alien X": ["no", "The fan list gives about six feet for his usual size, over the line."],
+ "toons:Timmy Turner": ["yes", "The character page gives him 4 ft 2 in (1.27 m), more than a foot under the limit.", "https://thefairlyoddparents.fandom.com/wiki/Timmy_Turner"],
+ "toons:Timmy Turner|Cleft the Boy Chin Wonder": ["yes", "The same boy of 4 ft 2 in (1.27 m); the false chin adds nothing to his height.", "https://thefairlyoddparents.fandom.com/wiki/Timmy_Turner"],
+ "toons:Cosmo": ["yes", "Fairy godparents are about as tall as a human child, well under the limit.", "https://fairlyoddparents.fandom.com/wiki/Fairy_Godparents"],
+ "toons:Wanda": ["yes", "Fairy godparents are about as tall as a human child, far under 5 ft 3 in.", "https://fairlyoddparents.fandom.com/wiki/Fairy_Godparents"],
+ "toons:The Crimson Chin": ["no", "Drawn a head taller than ordinary adults, far above the limit."],
+ "toons:Mermaid Man": ["no", "Hero Wiki lists him at 5 ft 9 in (1.75 m), six inches over the limit."],
+ "toons:Barnacle Boy": ["no", "Hero Wiki lists him at 5 ft 6 in (1.68 m), three inches above the limit."],
+ "toons:Barnacle Boy|Barnacle Man": ["no", "Measures the same 5 ft 6 in (1.68 m) as before, above the limit."],
+ "games:Ice Climbers": ["yes", "Estimate from the drawings: about 1 m each, half the height of an adult fighter and far below the limit.", "https://en.wikipedia.org/wiki/Ice_Climber"],
+ "games:Roy": ["yes", "The wiki gives about 160 cm, which is 5 ft 3 in, exactly on the limit.", "https://fireemblemwiki.org/wiki/Roy"],
+ "games:Slippy Toad": ["no", "Star Fox Online puts him at 1.67 m, which is 5 ft 6 in and above the limit."],
+ "games:Peppy Hare": ["no", "Star Fox Online puts him at 1.70 m, which is 5 ft 7 in and above the limit."],
+ "starwars:Dash Rendar": ["no", "An adult man drawn as tall as Han and Luke beside him, above the limit."],
+ "mcu:Aldrich Killian": ["no", "Estimate: played by a man of ordinary adult height, well above the limit."],
+ "mcu:Aldrich Killian|Extremis Killian": ["no", "Estimate: the same adult height as before the serum, above the limit."]
 };
 })(typeof window!=='undefined'?window:globalThis);

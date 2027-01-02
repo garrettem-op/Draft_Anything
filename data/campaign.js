@@ -650,9 +650,9 @@ const CAMPAIGN_FLYERS=new Set([
   'games:Kitana','games:Dhalsim','harrypotter:The Grey Lady (Helena Ravenclaw)','harrypotter:Nearly Headless Nick',
   'harrypotter:Bloody Baron','harrypotter:Moaning Myrtle',
   // Kept until the owner rules: known for piloting, for gliding on their own wings or gear, or for a flying mount.
-  'mcu:Kang the Conqueror','mcu:Rocket','toons:Baloo','toons:Snoopy','toons:Marvin the Martian','games:Fox McCloud','games:Falco Lombardi','games:Dr. Eggman',
+  'mcu:Kang the Conqueror','mcu:Rocket','toons:Baloo','toons:Snoopy','toons:Marvin the Martian','games:Fox McCloud','games:Falco Lombardi','games:Slippy Toad','games:Peppy Hare','games:Dr. Eggman',
   'starwars:Luke Skywalker','starwars:Obi-Wan Kenobi','starwars:Anakin Skywalker','starwars:Ahsoka Tano','starwars:Plo Koon',
-  'starwars:Rey','starwars:Kylo Ren','starwars:Darth Vader','starwars:Han Solo','starwars:Chewbacca','starwars:Lando Calrissian',
+  'starwars:Rey','starwars:Kylo Ren','starwars:Darth Vader','starwars:Han Solo','starwars:Dash Rendar','starwars:Chewbacca','starwars:Lando Calrissian',
   'starwars:Wedge Antilles','starwars:Nien Nunb','starwars:Hera Syndulla','starwars:Poe Dameron','starwars:Tech',
   'dc:Lobo','lotr:Eärendil','lotr:Arien','lotr:Tilion',
   'toons:Aang','toons:Buzz Lightyear','muppets:Rosita','games:Spyro','games:Knuckles','games:Rayman','games:Steve',

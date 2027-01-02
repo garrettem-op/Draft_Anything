@@ -1880,6 +1880,21 @@
  "toons:Ben Tennyson|Ripjaws": ["no", "All his edges are in his mouth and fingers, and he never holds a weapon."],
  "toons:Ben Tennyson|Upgrade": ["no", "Can shape tools and weapons from his body, and the cited ones are cannons and blasters, not a sword."],
  "toons:Ben Tennyson|Ghostfreak": ["no", "Claws and tentacles come out from under his skin, and steel never comes into it."],
- "toons:Ben Tennyson|Alien X": ["no", "Skurd once made a sword out of his DNA for another alien, and Alien X himself has never held one."]
+ "toons:Ben Tennyson|Alien X": ["no", "Skurd once made a sword out of his DNA for another alien, and Alien X himself has never held one."],
+ "toons:Timmy Turner": ["no", "He has swung toy swords in daydreams, and none of them is a weapon he fights with in the series."],
+ "toons:Timmy Turner|Cleft the Boy Chin Wonder": ["no", "His weapons come out of a rubber chin: gloves, nets and lines, with no blade he wields."],
+ "toons:Cosmo": ["no", "Carries a wand with a star on it and has no idea which end of a sword to hold."],
+ "toons:Wanda": ["no", "Solves things with a wand and a lecture, and has no use for a blade."],
+ "toons:The Crimson Chin": ["no", "His one pointed weapon is his chin, and he has never needed a sword beside it."],
+ "toons:Mermaid Man": ["no", "Has fought villains with shells, water and a belt, and never drew a sword on any of them."],
+ "toons:Barnacle Boy": ["no", "Fights with his eyes and with balls of water, and has never carried a blade on the job."],
+ "toons:Barnacle Boy|Barnacle Man": ["no", "Robs Bikini Bottom with his eyes and his allies and picks up no blade on the way."],
+ "games:Ice Climbers": ["no", "A wooden mallet apiece is the full armoury, and it has no edge."],
+ "games:Roy": ["yes", "Fire Emblem's Binding Blade is his sword, and every one of his attacks is made with it.", "https://fireemblemwiki.org/wiki/Roy"],
+ "games:Slippy Toad": ["no", "Spanners, a blaster and a cockpit are his tools, and there is no blade among them."],
+ "games:Peppy Hare": ["no", "Fights with a stick and a trigger and has never had a sword on his belt."],
+ "starwars:Dash Rendar": ["no", "Lightsabers are for the people he is paid to protect; he carries a blaster."],
+ "mcu:Aldrich Killian": ["no", "Lets soldiers and actors do the fighting and holds nothing sharper than a pen."],
+ "mcu:Aldrich Killian|Extremis Killian": ["no", "Cuts armour open with the edge of his hand, and heat is his only blade."]
 };
 })(typeof window!=='undefined'?window:globalThis);

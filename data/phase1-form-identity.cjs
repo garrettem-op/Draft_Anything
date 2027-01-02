@@ -81,6 +81,9 @@ add('toons','male','Bugs Bunny|Popeye|Mickey Mouse|Shrek|Simba|Aang|Zuko|Optimus
 // Genie Jafar (2026-12-23): Jafar is a man in Aladdin (1992) and The Return of Jafar (1994).
 add('toons','male','Jafar','Aladdin (1992); The Return of Jafar (1994)');
 add('toons','male','Ben Tennyson','Ben 10 (2005): the same boy in an alien body, research/option-c/batches/claude-toons-20270102-ben10.json');
+add('toons','male','Timmy Turner','The Crimson Chin\'s sidekick, The Fairly OddParents (2001), research/option-c/batches/claude-toons-20270102-chin.json');
+add('toons','male','Barnacle Boy','SpongeBob SquarePants, "Mermaid Man and Barnacle Boy V" (2002), research/option-c/batches/claude-toons-20270102-chin.json');
+add('mcu','male','Aldrich Killian','Iron Man 3 (2013), the fight on the Norco, research/option-c/batches/claude-mcu-20270102-chin.json');
 /** Form-specific decision, not inherited power eligibility. */
 function formIdentityFinding(base,form){
  const record=identities[base?.id||base?.pool+':'+base?.n];

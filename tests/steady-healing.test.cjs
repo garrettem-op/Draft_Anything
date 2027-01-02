@@ -33,10 +33,10 @@ test('a healer gives every wounded teammate a little health each round, but not 
 
 test('a regenerating character recovers on its own; one whose healing takes hours does not', () => {
   const r = run(`const one=n=>{const x=fight(team(n),team('Blade'),'regen'),f=x.sides[0].fighters[0];return {n:trickles(x).length,by:trickles(x).flatMap(e=>e.by),got:f.regenerated,mended:f.mended}};
-    return {wolverine:one('Wolverine'),deadpool:one('Deadpool'),conan:one('Conan'),cap:one('Captain America'),missing:Object.entries(DA_REGENERATION.WHO).flatMap(([p,l])=>l.filter(n=>!getCands(p).some(c=>c.n===n))),
-      form:DA_REGENERATION.has({pool:'mcu',n:'Some form',variantBase:'Wolverine'})};`);
+    return {wolverine:one('Wolverine'),deadpool:one('Deadpool'),conan:one('Conan'),cap:one('Captain America'),missing:Object.entries(DA_REGENERATION.WHO).flatMap(([p,l])=>l.filter(n=>{const [b,f]=n.split('|');return !getCands(p).some(c=>c.n===b)||f&&!CAMPAIGN_VARIANTS[p+':'+b].some(v=>v.name===f)})),
+      form:DA_REGENERATION.has({pool:'mcu',n:'Some form',variantBase:'Wolverine'}),formOnly:[DA_REGENERATION.has({pool:'mcu',n:'Extremis Killian',variantBase:'Aldrich Killian'}),DA_REGENERATION.has({pool:'mcu',n:'Aldrich Killian'})]};`);
   for (const k of ['wolverine', 'deadpool']) { assert.ok(r[k].got > 0, k); assert.deepEqual(r[k].by, []); assert.equal(r[k].mended, 0); }
-  assert.deepEqual(r.missing, [], 'every listed character is on the roster'); assert.equal(r.form, true, 'forms are included');
+  assert.deepEqual(r.missing, [], 'every listed character is on the roster'); assert.equal(r.form, true, 'forms are included'); assert.deepEqual(r.formOnly, [true, false], 'a form can regenerate when the regular character does not');
   for (const k of ['conan', 'cap']) assert.deepEqual(r[k], { n: 0, by: [], got: 0, mended: 0 });
 });
 

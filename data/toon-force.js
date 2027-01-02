@@ -4,6 +4,12 @@
  * Ratings are provisional gameplay design and named works, not official canonical stats.
  */
 const TOON_FORCE_PROFILES=Object.freeze({
+  "Timmy Turner": [74, "The Fairly OddParents: flattened, launched and blown up by wishes gone wrong, and back at school the next day.", "Most of it is magic happening to him, not something he can do."],
+  "Cosmo": [90, "The Fairly OddParents: squashed, melted, popped and put back together in almost every episode.", "Much of it is fairy magic, which is rated separately."],
+  "Wanda": [84, "The Fairly OddParents: takes the same explosions as Cosmo and comes out with her hair in place.", "She is the one who tries to stop the gag."],
+  "The Crimson Chin": [78, "The Fairly OddParents: a comic-book body that climbs out of the page and a chin that goes through walls.", "Plays it straight; the gag is that he never notices."],
+  "Mermaid Man": [84, "SpongeBob SquarePants: an old man thrown, flattened and shrunk in a town where that is ordinary.", "Needs reminding that he is in a fight."],
+  "Barnacle Boy": [79, "SpongeBob SquarePants: knocked about for decades and back in the boatmobile next week.", "Far too sour to enjoy any of it."],
   "Pinkie Pie": [
     80,
     "Friendship Is Magic: pops up in impossible places, produces a party cannon from nowhere and talks to the audience.",
@@ -238,6 +244,12 @@ const TOON_FORCE_PROFILES=Object.freeze({
 // Six fields: comic control, gag recovery, body deformation, props/space,
 // fourth-wall awareness, and translational sports applicability.
 const TOON_FORCE_FACETS=Object.freeze({
+  "Timmy Turner": [76, 82, 60, 58, 62, 60],
+  "Cosmo": [93, 95, 97, 84, 78, 70],
+  "Wanda": [82, 91, 94, 86, 74, 66],
+  "The Crimson Chin": [76, 86, 82, 64, 86, 68],
+  "Mermaid Man": [90, 82, 76, 86, 64, 58],
+  "Barnacle Boy": [84, 80, 70, 78, 60, 56],
   "Pinkie Pie": [
     86,
     80,

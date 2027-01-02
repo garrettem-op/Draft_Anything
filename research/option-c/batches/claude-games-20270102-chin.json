@@ -1,0 +1,416 @@
+{
+ "batchId": "Claude manual-research batch games-20270102-chin (Ice Climbers, Roy, Slippy Toad, Peppy Hare)",
+ "schemaVersion": 1,
+ "pool": "games",
+ "researchedBy": "Claude (claude-opus-5-6), 2027-01-02",
+ "method": "Wikipedia, SmashWiki, Serebii, Fire Emblem Wiki, Star Fox Online and Hero Wiki, read page by page.",
+ "characters": [
+  {
+   "id": "games:Ice Climbers",
+   "continuity": "Popo and Nana of Ice Climber (1985), including their fighting form in the Super Smash Bros. games; both climbers are one roster character, as in Smash",
+   "summary": "Popo and Nana are two climbers in thick parkas, blue and pink, with a wooden mallet each. In Ice Climber they break their way up thirty-two icy mountains to get back the vegetables a giant condor stole. In Super Smash Bros. they fight as one, throw ice, blow blizzards from their hands and pull each other up by a rope.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Blizzard from their hands that freezes",
+     "Ice Shot knocked along the ground",
+     "Squall Hammer: both spin together",
+     "Belay: one throws the other up on a rope",
+     "Iceberg that freezes everyone near it"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Two bodies that cover for each other"
+    ]
+   },
+   "weaknesses": [
+    "Each is much weaker when they are separated",
+    "Small"
+   ],
+   "depictions": [
+    {
+     "title": "Ice Climber (1985)",
+     "kind": "source"
+    },
+    {
+     "title": "Super Smash Bros. series",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Jump and climb"
+   ],
+   "limitations": [
+    "One fighter in the arena, drawn as two"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Ice_Climber",
+     "supports": "Wikipedia, Ice Climber: Popo and Nana, parkas, mallets, thirty-two mountains, vegetables, condor and Topi."
+    },
+    {
+     "url": "https://www.ssbwiki.com/Ice_Climbers",
+     "supports": "SmashWiki, Ice Climbers: how the two fight as one, their ice moves, their weakness apart, their place in the tier lists."
+    },
+    {
+     "url": "https://www.serebii.net/smashbrosultimate/characters/iceclimbers.shtml",
+     "supports": "Serebii, Ice Climbers in Super Smash Bros. Ultimate: the move list with Ice Shot, Squall Hammer, Belay, Blizzard and Iceberg."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Climbed thirty-two mountains, hammering through the ice, to get their vegetables back from a condor.",
+     "citation": "Ice Climber (Wikipedia)",
+     "depiction": "Ice Climber (1985)",
+     "source": 0
+    },
+    {
+     "claim": "Freeze opponents solid with a blizzard from their hands.",
+     "citation": "Super Smash Bros. series (SmashWiki)",
+     "depiction": "Super Smash Bros. series",
+     "source": 1
+    },
+    {
+     "claim": "Call up an iceberg that freezes everybody who touches it.",
+     "citation": "Super Smash Bros. series (Serebii)",
+     "depiction": "Super Smash Bros. series",
+     "source": 2
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "ice",
+     "claim": "Blow a blizzard from their hands, knock blocks of ice along the ground and call up a whole iceberg.",
+     "source": 1
+    }
+   ],
+   "unknowns": [
+    "Their height and age: neither game gives a figure."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2027-01-02",
+   "reviewNotes": "Each feat was checked against the cited reference page on 2027-01-02. Campaign rulings are in data/campaign-dispositions/games-chin.cjs."
+  },
+  {
+   "id": "games:Roy",
+   "continuity": "Roy of Fire Emblem: The Binding Blade (2002), with his appearances in Super Smash Bros. and Fire Emblem Heroes",
+   "summary": "Roy is the son of Eliwood, Marquess of Pherae. At fifteen he takes his sick father's place at the head of the Lycian army and fights Bern across the whole of Elibe. With the Binding Blade, a sword that throws fire and heals its bearer, he defeats King Zephiel and then spares the last Demon Dragon. In Smash he is the swordsman who wants to be close.",
+   "offense": {
+    "domains": [
+     "physical",
+     "energy"
+    ],
+    "techniques": [
+     "Flare Blade: a charged blow that explodes in fire",
+     "Double-Edge Dance, a string of sword cuts",
+     "Blazer, a rising cut wrapped in flame",
+     "Counter",
+     "Critical Hit"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Armour and a counter-stance",
+     "Binding Blade that heals its bearer"
+    ]
+   },
+   "weaknesses": [
+    "Weak with the tip of his blade",
+    "The Binding Blade wears out with use"
+   ],
+   "depictions": [
+    {
+     "title": "Fire Emblem: The Binding Blade (2002)",
+     "kind": "source"
+    },
+    {
+     "title": "Super Smash Bros. series",
+     "kind": "sequel"
+    },
+    {
+     "title": "Fire Emblem Heroes",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "On foot"
+   ],
+   "limitations": [
+    "The fire and healing are the sword's"
+   ],
+   "sources": [
+    {
+     "url": "https://fireemblemwiki.org/wiki/Roy",
+     "supports": "Fire Emblem Wiki, Roy: age, height, parents, command of the army, the fall of Zephiel, Idunn, later life."
+    },
+    {
+     "url": "https://fireemblemwiki.org/wiki/Binding_Blade",
+     "supports": "Fire Emblem Wiki, Binding Blade: fire at range, heals its bearer, raises defences, strong against dragons."
+    },
+    {
+     "url": "https://www.ssbwiki.com/Roy",
+     "supports": "SmashWiki, Roy: Flare Blade, Double-Edge Dance, Blazer, Counter, and how he differs from Marth."
+    },
+    {
+     "url": "https://feheroes.fandom.com/wiki/Roy:_Blazing_Lion",
+     "supports": "Fire Emblem Heroes Wiki: Roy as the Blazing Lion."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Defeated King Zephiel of Bern.",
+     "citation": "Fire Emblem: The Binding Blade (Fire Emblem Wiki)",
+     "depiction": "Fire Emblem: The Binding Blade (2002)",
+     "source": 0
+    },
+    {
+     "claim": "Led the armies of Lycia and then of Etruria to victory at fifteen.",
+     "citation": "Fire Emblem: The Binding Blade (Fire Emblem Wiki)",
+     "depiction": "Fire Emblem: The Binding Blade (2002)",
+     "source": 0
+    },
+    {
+     "claim": "Spared and freed the Demon Dragon Idunn after beating her.",
+     "citation": "Fire Emblem: The Binding Blade (Fire Emblem Wiki)",
+     "depiction": "Fire Emblem: The Binding Blade (2002)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Zephiel",
+     "result": "win",
+     "citation": "See source",
+     "note": "King of Bern, at the end of the war",
+     "depiction": "Fire Emblem: The Binding Blade (2002)",
+     "source": 0
+    },
+    {
+     "opponent": "Idunn",
+     "result": "win",
+     "citation": "See source",
+     "note": "Demon Dragon, spared with the Binding Blade",
+     "depiction": "Fire Emblem: The Binding Blade (2002)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "fire",
+     "claim": "The Binding Blade throws fire at range, and his Flare Blade ends in an explosion of flame.",
+     "source": 1
+    },
+    {
+     "tag": "healing",
+     "claim": "As long as he bears the Binding Blade it restores his wounds, in the middle of a battle if need be.",
+     "source": 1
+    }
+   ],
+   "unknowns": [],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2027-01-02",
+   "reviewNotes": "Each feat was checked against the cited reference page on 2027-01-02. Campaign rulings are in data/campaign-dispositions/games-chin.cjs."
+  },
+  {
+   "id": "games:Slippy Toad",
+   "continuity": "Slippy Toad of Star Fox 64 and the games that continue it; the first Star Fox (1993) tells the same war in an earlier version",
+   "summary": "Slippy Toad is the mechanic of the Star Fox team: a cheerful frog in a cap who built the Landmaster tank and the Blue-Marine submarine and reads out the weak points of every boss. In the air he needs rescuing more than anybody else. He is Fox's friend from the academy and the reason the ships fly at all.",
+   "offense": {
+    "domains": [
+     "tech",
+     "energy"
+    ],
+    "techniques": [
+     "Builds and repairs ships, tanks and weapons",
+     "Scans the enemy for weak points",
+     "Blaster",
+     "Flies an Arwing"
+    ],
+    "range": "ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Reflector and shield technology of his own making"
+    ]
+   },
+   "weaknesses": [
+    "The weakest pilot of the team",
+    "Panics under fire"
+   ],
+   "depictions": [
+    {
+     "title": "Star Fox 64 (1997)",
+     "kind": "source"
+    },
+    {
+     "title": "Star Fox Adventures, Assault and Command (2002 to 2006)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Arwing and other vehicles"
+   ],
+   "limitations": [
+    "On foot he has a blaster and his tools"
+   ],
+   "sources": [
+    {
+     "url": "https://www.starfox-online.net/characters/star-fox/slippy.html",
+     "supports": "Star Fox Online, Slippy: age 18, 1.67 m, 65.3 kg, role in the team."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Star_Fox_characters",
+     "supports": "Wikipedia, list of Star Fox characters: mechanic, inventions, friend of Fox."
+    },
+    {
+     "url": "https://hero.fandom.com/wiki/Slippy_Toad_(Star_Fox)",
+     "supports": "Hero Wiki, Slippy Toad: builder of the team's vehicles and gear."
+    },
+    {
+     "url": "https://www.tvtropes.org/pmwiki/pmwiki.php/Characters/StarFoxTeam",
+     "supports": "TV Tropes, Star Fox team: weak pilot, strong inventor, often rescued."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Built the Landmaster tank and the Blue-Marine submarine.",
+     "citation": "Star Fox 64 (Hero Wiki)",
+     "depiction": "Star Fox 64 (1997)",
+     "source": 2
+    },
+    {
+     "claim": "Reads the shield and weak point of every boss for the team.",
+     "citation": "Star Fox 64 (Wikipedia)",
+     "depiction": "Star Fox 64 (1997)",
+     "source": 1
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies an Arwing with the Star Fox team through the whole Lylat war, if never as its best pilot.",
+     "source": 1
+    },
+    {
+     "tag": "tech",
+     "claim": "Designed the Landmaster, the Blue-Marine and most of the team's gear, and scans each boss for its weak point.",
+     "source": 1
+    }
+   ],
+   "unknowns": [
+    "How he would do in a fight on foot without the team: the games keep him in vehicles."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2027-01-02",
+   "reviewNotes": "Each feat was checked against the cited reference page on 2027-01-02. Campaign rulings are in data/campaign-dispositions/games-chin.cjs."
+  },
+  {
+   "id": "games:Peppy Hare",
+   "continuity": "Peppy Hare of Star Fox 64 and the games that continue it; the first Star Fox (1993) tells the same war in an earlier version",
+   "summary": "Peppy Hare flew with James McCloud, was betrayed by Pigma on Venom and was the only one to come home. He brought the news to Fox, joined his new team and taught him everything, one piece of advice at a time. Later he flew the burning Great Fox into the enemy's shield to open the way, lived, and became General of Corneria.",
+   "offense": {
+    "domains": [
+     "tech",
+     "energy"
+    ],
+    "techniques": [
+     "Ace flying in an Arwing",
+     "Barrel roll that turns shots aside",
+     "Blaster",
+     "Tactics learned in two wars"
+    ],
+    "range": "ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Barrel roll and a veteran's caution"
+    ]
+   },
+   "weaknesses": [
+    "Getting old",
+    "No powers and no armour on foot"
+   ],
+   "depictions": [
+    {
+     "title": "Star Fox 64 (1997)",
+     "kind": "source"
+    },
+    {
+     "title": "Star Fox Adventures, Assault and Command (2002 to 2006)",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "Arwing"
+   ],
+   "limitations": [
+    "On foot he has a blaster and his experience"
+   ],
+   "sources": [
+    {
+     "url": "https://www.starfox-online.net/characters/star-fox/peppy.html",
+     "supports": "Star Fox Online, Peppy: age 41, 1.70 m, 71 kg, role in the team."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_Star_Fox_characters",
+     "supports": "Wikipedia, list of Star Fox characters: James's teammate, mentor, General."
+    },
+    {
+     "url": "https://hero.fandom.com/wiki/Peppy_Hare_(Star_Fox)",
+     "supports": "Hero Wiki, Peppy Hare: escape from Venom, the Great Fox and the Aparoid shield."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Escaped from Venom after Pigma's betrayal and brought the news home.",
+     "citation": "Star Fox 64 (Wikipedia)",
+     "depiction": "Star Fox 64 (1997)",
+     "source": 1
+    },
+    {
+     "claim": "Crashed the Great Fox into the Aparoid homeworld's shield to open the way.",
+     "citation": "Star Fox: Assault (Hero Wiki)",
+     "depiction": "Star Fox Adventures, Assault and Command (2002 to 2006)",
+     "source": 2
+    },
+    {
+     "claim": "Became General of the Cornerian army.",
+     "citation": "Star Fox Command (Wikipedia)",
+     "depiction": "Star Fox Adventures, Assault and Command (2002 to 2006)",
+     "source": 1
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Ace pilot of James McCloud's first Star Fox team and then of Fox's, in an Arwing both times.",
+     "source": 1
+    },
+    {
+     "tag": "tech",
+     "claim": "Flies an Arwing and fights with its lasers, shield and the blaster at his belt, as all his team do.",
+     "source": 1
+    }
+   ],
+   "unknowns": [
+    "A hint in the old comic that he can sense things at a distance is not followed up in any game."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2027-01-02",
+   "reviewNotes": "Each feat was checked against the cited reference page on 2027-01-02. Campaign rulings are in data/campaign-dispositions/games-chin.cjs."
+  }
+ ]
+}

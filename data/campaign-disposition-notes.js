@@ -21227,6 +21227,64 @@ const notes={
    "He survives being thrown into a volcano and other lethal falls, and the Tekken series gives him a superhuman body even without the Devil Gene."
   ]
  },
+ "games:Ice Climbers": {
+  "flight": [
+   "no",
+   "They gain height by jumping and by a rope, and come straight back down afterwards."
+  ],
+  "magic": [
+   "no",
+   "A mallet, a rope and the cold of the mountain; nobody in either game casts a spell."
+  ],
+  "psychic": [
+   "no",
+   "Move as one because they have practised it, and no game says that they hear each other's thoughts."
+  ],
+  "aquatic": [
+   "no",
+   "Their water is frozen; they climb on it and do not breathe or swim in it."
+  ],
+  "fire": [
+   "no",
+   "The one thing their parkas and their mountains have no place for is a flame."
+  ],
+  "electric": [
+   "no",
+   "Snow and ice do all the work, and no spark comes out of their gloves."
+  ],
+  "tech": [
+   "no",
+   "Wooden mallets and a climbing rope are tools from a time long before gadgets."
+  ],
+  "stealth": [
+   "no",
+   "Two bright parkas on a white slope, hammering as they go, are easy to spot."
+  ],
+  "teleport": [
+   "no",
+   "Get up a mountain ledge by ledge, which would be a strange choice for someone who could teleport."
+  ],
+  "healing": [
+   "no",
+   "Hurt in Smash the way all its fighters are, without a move that heals them."
+  ],
+  "giants": [
+   "no",
+   "The condor is big; the climbers come up to the waist of most fighters."
+  ],
+  "women": [
+   "no",
+   "A pair of a boy and a girl: Popo in blue is in front, and the identity is the two together."
+  ],
+  "red": [
+   "no",
+   "Parkas in blue and pink; the only red on the mountain is what some old box art shows."
+  ],
+  "mortal": [
+   "no",
+   "Freezing people with bare hands puts both of them outside the ordinary."
+  ]
+ },
  "games:Illidan Stormrage": {
   "psychic": [
    "no",
@@ -24497,6 +24555,56 @@ const notes={
    "Pac-Man is a living yellow disc who eats ghosts, so he is nothing like an ordinary human."
   ]
  },
+ "games:Peppy Hare": {
+  "magic": [
+   "no",
+   "An old soldier who believes in practice, engines and lasers, with no spell book in the cockpit."
+  ],
+  "psychic": [
+   "no",
+   "Guesses right because he has seen it all before; the games put it down to experience."
+  ],
+  "aquatic": [
+   "no",
+   "A hare, a pilot and no swimmer: he left the submarine run to others."
+  ],
+  "fire": [
+   "no",
+   "Shoots lasers and keeps his own ship from burning, which is all he has to do with fire."
+  ],
+  "ice": [
+   "no",
+   "Flew over Fichina's snow with the rest and brought no cold of his own."
+  ],
+  "electric": [
+   "no",
+   "His ship has the electrics, and the pilot has none to throw."
+  ],
+  "stealth": [
+   "no",
+   "A lecturer on an open radio channel, heard by friend and enemy alike."
+  ],
+  "teleport": [
+   "no",
+   "Flies the whole way there, and complains about the youngsters' flying while he does."
+  ],
+  "healing": [
+   "no",
+   "Ages and aches like any veteran; no wound of his closes by itself."
+  ],
+  "giants": [
+   "no",
+   "1.70 m from boots to forehead, and even with the ears no giant."
+  ],
+  "women": [
+   "no",
+   "Widower of Vivian and father of Lucy, and a hare rather than a doe."
+  ],
+  "kids": [
+   "no",
+   "Forty-one in Star Fox 64 and the oldest of the team in every game."
+  ]
+ },
  "games:Pikachu": {
   "flight": [
    "no",
@@ -25189,6 +25297,64 @@ const notes={
   "kids": [
    "no",
    "Reinhardt is a man in his sixties in the Overwatch series, not a child, teenager or student hero."
+  ]
+ },
+ "games:Roy": {
+  "flight": [
+   "no",
+   "Blazer carries him up for the length of one cut, after which he drops like any swordsman."
+  ],
+  "magic": [
+   "no",
+   "The fire sits in the sword he inherited from Hartmut's legend; he studies strategy and casts no spells."
+  ],
+  "psychic": [
+   "no",
+   "Reads battlefields and people well, by training under Cecilia and not by any power."
+  ],
+  "aquatic": [
+   "no",
+   "His war is fought over land and castles, and the sea is something his army crosses in ships."
+  ],
+  "ice": [
+   "no",
+   "The legendary ice weapons of Elibe are in other hands; his is the one that burns."
+  ],
+  "electric": [
+   "no",
+   "Lightning belongs to the mages of his army, and his blade throws only fire."
+  ],
+  "tech": [
+   "no",
+   "A forged sword of legend is no gadget, and his world has neither engines nor circuits."
+  ],
+  "stealth": [
+   "no",
+   "Leads from the front with a blue cape and a burning sword, where everybody can see him."
+  ],
+  "teleport": [
+   "no",
+   "Marches with his army for the whole war, and gets nowhere faster than his feet allow."
+  ],
+  "giants": [
+   "no",
+   "A boy of about 160 cm who has to look up at most of his own generals."
+  ],
+  "women": [
+   "no",
+   "Son of Eliwood, and the husband in any of six possible endings."
+  ],
+  "red": [
+   "no",
+   "Red hair over blue clothes, blue armour and a blue cape: what he wears is blue."
+  ],
+  "kids": [
+   "no",
+   "Fifteen and a general; he commands armies as a young man and is never treated as a child."
+  ],
+  "mortal": [
+   "no",
+   "Fights at the head of armies with a legendary sword that answers to him and burns what it touches."
   ]
  },
  "games:Ryu": {
@@ -26327,6 +26493,60 @@ const notes={
   "mortal": [
    "no",
    "His father made him a physically improved perfect soldier, he boosts his axe with dark magic, and his Fatal Blow is titled War God."
+  ]
+ },
+ "games:Slippy Toad": {
+  "magic": [
+   "no",
+   "Lylat runs on engines and lasers, and the cleverest engineer in it has no use for spells."
+  ],
+  "psychic": [
+   "no",
+   "Scans enemies with instruments and reads their gauges, which is as far into their heads as he gets."
+  ],
+  "aquatic": [
+   "no",
+   "Built a submarine for Aquas instead of diving in himself, frog or not."
+  ],
+  "fire": [
+   "no",
+   "Engine fires are what he puts out, and he makes none for a weapon."
+  ],
+  "ice": [
+   "no",
+   "Coolant is a tool of his trade and not something he throws at people."
+  ],
+  "electric": [
+   "no",
+   "Wires up everything from shields to radios, and electricity stays inside the machines."
+  ],
+  "stealth": [
+   "no",
+   "Announces on an open channel that somebody is on his tail, and asks for help."
+  ],
+  "teleport": [
+   "no",
+   "Warp gates are places the whole team flies through; he steps through none by his own power."
+  ],
+  "healing": [
+   "no",
+   "Repairs ships quickly and people not at all, himself included."
+  ],
+  "giants": [
+   "no",
+   "1.67 m and 65 kg, one of the smaller members of a small team."
+  ],
+  "women": [
+   "no",
+   "A male frog, whatever his voice in the English version made players think."
+  ],
+  "red": [
+   "no",
+   "White and blue flight suit with a yellow vest; the cap is the one thing on him that is red."
+  ],
+  "kids": [
+   "no",
+   "Eighteen and a paid member of a mercenary team, with a wife by the last game."
   ]
  },
  "games:Sly Cooper": {
@@ -44597,6 +44817,122 @@ const notes={
   "mortal": [
    "no",
    "Ajak is an Eternal, with psychic, healing, flight, teleport powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "mcu:Aldrich Killian": {
+  "flight": [
+   "no",
+   "Goes up in lifts and helicopters, and never on his own account."
+  ],
+  "magic": [
+   "no",
+   "A man of science and press conferences, for whom the Mandarin's mystique is a stage set."
+  ],
+  "psychic": [
+   "no",
+   "Manipulates people with a script, an actor and patience; their thoughts he has to guess."
+  ],
+  "aquatic": [
+   "no",
+   "A landlubber in a tailored suit, whose only ship is a captured oil tanker."
+  ],
+  "fire": [
+   "no",
+   "Before he takes the serum the burning is done by his volunteers and never by him."
+  ],
+  "ice": [
+   "no",
+   "Left standing on a cold roof one New Year's Eve, which is all the ice in his story."
+  ],
+  "electric": [
+   "no",
+   "Sells a brain scanner with a fine light show, and has no current of his own."
+  ],
+  "stealth": [
+   "no",
+   "Hides behind a hired actor and a good lawyer; he shakes every hand in the room and sneaks past nobody."
+  ],
+  "teleport": [
+   "no",
+   "Travels by private jet and helicopter, and arrives only when they do."
+  ],
+  "healing": [
+   "no",
+   "Walked with a cane for years, since nothing in him healed before he took his own serum."
+  ],
+  "giants": [
+   "no",
+   "Average height in a well-cut suit, and no larger than the people he bargains with."
+  ],
+  "women": [
+   "no",
+   "A man, once shy and stooped with a cane and later very sure of himself."
+  ],
+  "red": [
+   "no",
+   "Wears suits in grey, white and navy, and leaves the red to Iron Man."
+  ],
+  "kids": [
+   "no",
+   "A grown man with a doctorate on the night in Bern and thirteen years older after it."
+  ]
+ },
+ "mcu:Aldrich Killian|Extremis Killian": {
+  "flight": [
+   "no",
+   "Leaps between the decks and cranes of the Norco and has to land on each of them."
+  ],
+  "magic": [
+   "no",
+   "Extremis is a serum that rewrites the body, biology pushed too far and not sorcery."
+  ],
+  "psychic": [
+   "no",
+   "It made him stronger and hotter and left other people's minds closed to him."
+  ],
+  "aquatic": [
+   "no",
+   "Fights on a tanker in harbour, above the water line from first to last."
+  ],
+  "ice": [
+   "no",
+   "Heat is the one thing he gives off, and cold would be the last."
+  ],
+  "electric": [
+   "no",
+   "His light is the glow of a body at furnace heat, without any current in it."
+  ],
+  "tech": [
+   "no",
+   "Goes at the suits with his bare hands in the end, his laboratories far behind him."
+  ],
+  "stealth": [
+   "no",
+   "Takes off his shirt, glows orange and shouts who he is; the years of hiding are over."
+  ],
+  "teleport": [
+   "no",
+   "Crosses the deck very fast, and the eye can follow him the whole way."
+  ],
+  "giants": [
+   "no",
+   "Stands the same height as before, next to suits of armour a little taller than he is."
+  ],
+  "women": [
+   "no",
+   "A man, stripped to the waist for the fight and glowing as he does it."
+  ],
+  "red": [
+   "no",
+   "Fights bare-chested in dark trousers, and the glow under his skin is orange."
+  ],
+  "kids": [
+   "no",
+   "The same grown man of Iron Man 3, thirteen years after Bern."
+  ],
+  "mortal": [
+   "no",
+   "Regrowing arms and breathing fire put him far beyond ordinary people."
   ]
  },
  "mcu:America Chavez": {
@@ -85383,6 +85719,56 @@ const notes={
    "Darth Vader is a Force user (flight, psychic, tech in this game), with powers beyond any ordinary person in the original trilogy, Revenge of the Sith, Rogue One, Rebels and Obi-Wan Kenobi; the same holds for Vader of Mustafar (Fully Restored)."
   ]
  },
+ "starwars:Dash Rendar": {
+  "magic": [
+   "no",
+   "Believes in credits, a good blaster and himself, and leaves the Force to Luke."
+  ],
+  "psychic": [
+   "no",
+   "He can tell when a deal smells wrong, which takes experience and no power."
+  ],
+  "aquatic": [
+   "no",
+   "Wades through Xizor's sewers and holds his breath like everyone else."
+  ],
+  "fire": [
+   "no",
+   "His blaster has a flame setting; fire comes from a borrowed barrel, not from him."
+  ],
+  "ice": [
+   "no",
+   "Hoth was cold enough for him, and he took nothing of it along."
+  ],
+  "electric": [
+   "no",
+   "A stun setting on a blaster is as near as he comes to lightning."
+  ],
+  "teleport": [
+   "no",
+   "Faked his own death by jumping to hyperspace in a ship, and ships do not count as his own power."
+  ],
+  "healing": [
+   "no",
+   "Patches himself up with medical supplies found along the way, as a game hero does."
+  ],
+  "giants": [
+   "no",
+   "A tall Corellian of ordinary build, dwarfed by every walker he fights."
+  ],
+  "women": [
+   "no",
+   "A man, and one who mentions it to women more often than they would like."
+  ],
+  "red": [
+   "no",
+   "His hair is red; what he wears is a grey and brown flight outfit with big shoulder pads."
+  ],
+  "kids": [
+   "no",
+   "Old enough to have been thrown out of an academy, lost a family business and bought a ship."
+  ]
+ },
  "starwars:Death Trooper": {
   "flight": [
    "no",
@@ -92821,6 +93207,126 @@ const notes={
    "Bandit is the father of the family; the children are his daughters Bluey and Bingo."
   ]
  },
+ "toons:Barnacle Boy": {
+  "flight": [
+   "no",
+   "Keeps both feet on the sea floor and complains about how far he has to walk on them."
+  ],
+  "magic": [
+   "no",
+   "His powers come from a superhero's career under the sea, with nothing magical about them."
+  ],
+  "psychic": [
+   "no",
+   "Knows what Mermaid Man is thinking because it is always the same thing, not by reading it."
+  ],
+  "fire": [
+   "no",
+   "Sulfur vision is a stinking yellow beam, and it smells worse than it burns; flame is not his power."
+  ],
+  "ice": [
+   "no",
+   "Takes ice in his drink at the Krusty Krab and has no other dealings with the cold."
+  ],
+  "electric": [
+   "no",
+   "The beam out of his eyes is sulfur, not electricity, and his hands give off nothing."
+  ],
+  "tech": [
+   "no",
+   "The belt with the gadgets belongs to Mermaid Man; he has only ever asked to borrow it."
+  ],
+  "stealth": [
+   "no",
+   "Wears a sailor hat and a mask and complains loudly; nobody fails to notice him."
+  ],
+  "teleport": [
+   "no",
+   "Drives everywhere, and mostly as the chauffeur of his partner."
+  ],
+  "healing": [
+   "no",
+   "Every old wound still aches, and he will tell you about each of them."
+  ],
+  "giants": [
+   "no",
+   "Listed at 5 ft 6 in and a little bent; the tall one is Man Ray."
+  ],
+  "women": [
+   "no",
+   "Barnacle Boy, as the name says, though he would rather be called a man."
+  ],
+  "kids": [
+   "no",
+   "White hair, a bad back and a room in the rest home: \"boy\" is only the name."
+  ],
+  "mortal": [
+   "no",
+   "Anyone who fires sulfur out of his eyes has lost his claim to be ordinary."
+  ]
+ },
+ "toons:Barnacle Boy|Barnacle Man": {
+  "flight": [
+   "no",
+   "Crossing the line to evil is done on foot, and he stays on the ground afterwards as well."
+  ],
+  "magic": [
+   "no",
+   "Crime, not sorcery, is what he takes up after the affair of the Krabby Patty."
+  ],
+  "psychic": [
+   "no",
+   "Persuades the villains by talking to them, and his grudge is the only thing he projects."
+  ],
+  "fire": [
+   "no",
+   "The beam he turns on the heroes is sulfur; it stinks and stings and lights no fires."
+  ],
+  "ice": [
+   "no",
+   "The coldest thing about him is the way he treats his old partner."
+  ],
+  "electric": [
+   "no",
+   "Yellow sulfur comes from his eyes, and he leaves electric gadgets to other villains."
+  ],
+  "tech": [
+   "no",
+   "Goes over to evil without a belt; the wiki points out that his costume has none."
+  ],
+  "stealth": [
+   "no",
+   "Announces his defection at the Krusty Krab in front of every guest, the opposite of sneaking."
+  ],
+  "teleport": [
+   "no",
+   "Walks from the heroes' side to the villains' over a line on the floor, step by step."
+  ],
+  "healing": [
+   "no",
+   "Villainy did nothing for his bad back, and a hurt still stays a hurt."
+  ],
+  "giants": [
+   "no",
+   "Only his title got bigger; the man still measures 5 ft 6 in his boots."
+  ],
+  "women": [
+   "no",
+   "Barnacle Man, and he insists on every single letter of the second word."
+  ],
+  "red": [
+   "no",
+   "As a villain he goes in dark colours, and the red shirt stays behind with the boy."
+  ],
+  "kids": [
+   "no",
+   "The whole episode is about his being sixty-eight and not a child."
+  ],
+  "mortal": [
+   "no",
+   "A supervillain with a vision attack, a league and a battle plan is nobody's ordinary pensioner."
+  ]
+ },
  "toons:Barney Rubble": {
   "flight": [
    "no",
@@ -94409,6 +94915,56 @@ const notes={
   "kids": [
    "no",
    "Cinderella is a young woman of nineteen in the Disney Cinderella series, not a child, teenager or student hero."
+  ]
+ },
+ "toons:Cosmo": {
+  "psychic": [
+   "no",
+   "Magic of the wand, not of the mind: he cannot follow his own thoughts, let alone other people's."
+  ],
+  "aquatic": [
+   "no",
+   "Poses as a goldfish in Timmy's bowl, which is a disguise; his power does not lie in water."
+  ],
+  "fire": [
+   "no",
+   "Wishes can make fire as they can make anything, but flame is no speciality of his."
+  ],
+  "ice": [
+   "no",
+   "Ice appears when somebody wishes for it; he has no cold of his own to throw."
+  ],
+  "electric": [
+   "no",
+   "The sparkle on his wand is fairy magic, and lightning is not how he fights."
+  ],
+  "tech": [
+   "no",
+   "Machines confuse him; the fairies who rely on gadgets are the Pixies, and he is no Pixie."
+  ],
+  "stealth": [
+   "no",
+   "Hides as a green object with a face and then talks, which gives him away whenever it counts."
+  ],
+  "giants": [
+   "no",
+   "About as tall as a human child; he can turn big for a wish, but does not fight as a giant."
+  ],
+  "women": [
+   "no",
+   "A fairy godfather and a husband of nearly ten thousand years."
+  ],
+  "red": [
+   "no",
+   "Green hair and green eyes, a white shirt and a black tie; green is the colour of all his disguises."
+  ],
+  "kids": [
+   "no",
+   "Childish to the bone and thousands of years old at the same time, with a wife and later a baby."
+  ],
+  "mortal": [
+   "no",
+   "A fairy who changes reality with a stick is as far from an ordinary mortal as Dimmsdale gets."
   ]
  },
  "toons:Courage the Cowardly Dog": {
@@ -97479,6 +98035,64 @@ const notes={
   "mortal": [
    "no",
    "Galvatron is a Cybertronian machine rebuilt by Unicron and nowhere near an ordinary human."
+  ]
+ },
+ "toons:Mermaid Man": {
+  "flight": [
+   "no",
+   "Walks on the sea floor in slippers; off the ground he goes only when somebody throws him."
+  ],
+  "magic": [
+   "no",
+   "A hero with a belt and powers of the sea, and no spell to his name."
+  ],
+  "psychic": [
+   "no",
+   "Calls to the creatures of the sea out loud, and has trouble enough keeping hold of his own mind."
+  ],
+  "fire": [
+   "no",
+   "Under the sea he shrinks and soaks villains, and setting them alight is not on his list."
+  ],
+  "ice": [
+   "no",
+   "Cold is for the ice cream after bingo night at Shady Shoals; he freezes nobody."
+  ],
+  "electric": [
+   "no",
+   "The belt runs on a dial and a beam; he calls up no lightning with it or without it."
+  ],
+  "stealth": [
+   "no",
+   "Shouts \"EVIL!\" at the top of his voice before every fight and wears orange and purple."
+  ],
+  "teleport": [
+   "no",
+   "Takes the invisible boatmobile, when he can find it, and never simply appears somewhere."
+  ],
+  "healing": [
+   "no",
+   "Aches stay with him; decades of old injuries are the reason he retired."
+  ],
+  "giants": [
+   "no",
+   "His belt makes others small and never made him big; he is listed at 5 ft 9 in."
+  ],
+  "women": [
+   "no",
+   "An old man with a maid-like name, seashells on his chest and a grumpy partner."
+  ],
+  "red": [
+   "no",
+   "Orange shirt, purple shells and belt, green gloves and tights; red sits on his partner, not on him."
+  ],
+  "kids": [
+   "no",
+   "Among the oldest people in Bikini Bottom, with a room in the rest home to prove it."
+  ],
+  "mortal": [
+   "no",
+   "A human who breathes water and throws it in balls is some way past ordinary, slippers or not."
   ]
  },
  "toons:Michelangelo": {
@@ -101335,6 +101949,60 @@ const notes={
    "Tasmanian Devil is a cartoon beast, with a whirlwind spin and endless appetite beyond an ordinary human, so No Powers does not apply."
   ]
  },
+ "toons:The Crimson Chin": {
+  "magic": [
+   "no",
+   "Radioactive, not enchanted; magic is in fact one of the two things that can hurt him."
+  ],
+  "psychic": [
+   "no",
+   "His senses are sharp, but he reads faces and newspapers, not thoughts."
+  ],
+  "aquatic": [
+   "no",
+   "Patrols the sky over the city and has no powers that belong to the sea."
+  ],
+  "fire": [
+   "no",
+   "The beams from his eyes are lasers; he sets off no fires with his hands or breath."
+  ],
+  "ice": [
+   "no",
+   "Cold breath belongs to another cape; his kit is chin, fists, flight and eyes."
+  ],
+  "electric": [
+   "no",
+   "Struck by lightning in costume, he would only be annoyed; he throws none himself."
+  ],
+  "tech": [
+   "no",
+   "Needs no belt and no gadgets, and leaves those to his sidekick Cleft."
+  ],
+  "stealth": [
+   "no",
+   "Announces himself by name from a rooftop in a bright red suit."
+  ],
+  "teleport": [
+   "no",
+   "Gets there by flying very fast, and the whole city sees him doing it."
+  ],
+  "giants": [
+   "no",
+   "Tall and broad, with a chin that is gigantic on its own, yet he stands in an ordinary doorway."
+  ],
+  "women": [
+   "no",
+   "A square-jawed man, who is the reporter Charles Hampton Indigo by day."
+  ],
+  "kids": [
+   "no",
+   "A grown man with a job at The Daily Blabbity and a city to look after."
+  ],
+  "mortal": [
+   "no",
+   "Invulnerable, airborne and able to carry a train, so nothing ordinary is left of him."
+  ]
+ },
  "toons:The Iron Giant": {
   "magic": [
    "no",
@@ -101499,6 +102167,118 @@ const notes={
   "kids": [
    "no",
    "Tigress is a grown kung fu master; her orphanage years are a flashback."
+  ]
+ },
+ "toons:Timmy Turner": {
+  "flight": [
+   "no",
+   "Stays on the ground by himself; every time he goes up in the air a wish has put him there."
+  ],
+  "magic": [
+   "no",
+   "The magic is done by Cosmo and Wanda with their wands; Timmy only says what he wishes for."
+  ],
+  "psychic": [
+   "no",
+   "Reads comic books rather than minds, and the time he could hear thoughts was one more wish gone wrong."
+  ],
+  "aquatic": [
+   "no",
+   "An ordinary boy who needs air; he goes under water only when his godparents change him for the day."
+  ],
+  "fire": [
+   "no",
+   "He handles nothing hotter than a science project, and flames come from Vicky's side of the story."
+  ],
+  "ice": [
+   "no",
+   "A snowball is as cold as his own arsenal gets; frozen Dimmsdales are the work of wishes."
+  ],
+  "electric": [
+   "no",
+   "Electricity is for his game console; he throws no lightning and builds no shock weapon."
+  ],
+  "tech": [
+   "no",
+   "His room is full of toys and wished-for gadgets, but he builds none himself and depends on magic, not machines."
+  ],
+  "stealth": [
+   "no",
+   "Loud, impatient and dressed in pink, he is caught by Vicky far too often to count as a sneak."
+  ],
+  "teleport": [
+   "no",
+   "Poofing from place to place is what his fairies do with him; alone he takes the school bus."
+  ],
+  "healing": [
+   "no",
+   "Bruises and plaster casts stay until the next scene, and no wound of his closes by itself."
+  ],
+  "giants": [
+   "no",
+   "Stands 4 ft 2 in at sixty pounds, and the school bully looks like a tower beside him."
+  ],
+  "women": [
+   "no",
+   "A boy; the one time he spent a day as Timantha it took a wish to do it and another to undo it."
+  ],
+  "red": [
+   "no",
+   "His hat and shirt are pink, famously so, and his trousers are blue; red is the Crimson Chin's colour."
+  ]
+ },
+ "toons:Timmy Turner|Cleft the Boy Chin Wonder": {
+  "flight": [
+   "no",
+   "Swings and glides off rooftops on a line and a cape, and has to land like anybody else."
+  ],
+  "magic": [
+   "no",
+   "The wish that put him in the comic was fairy magic; what he fights with in there are gadgets."
+  ],
+  "psychic": [
+   "no",
+   "A sidekick's quick guesses and no more: he neither reads nor bends a mind."
+  ],
+  "aquatic": [
+   "no",
+   "The Chin's city is dry land, and nothing in the false chin lets him breathe under water."
+  ],
+  "fire": [
+   "no",
+   "His gadgets punch, tie up and blind, and flame throwers are left to the villains."
+  ],
+  "ice": [
+   "no",
+   "Freezing people is not among the tricks the cleft hands out in these stories."
+  ],
+  "electric": [
+   "no",
+   "Runs on springs, lines and gloves rather than on electricity."
+  ],
+  "stealth": [
+   "no",
+   "Bright red and yellow beside a man with a giant chin is no way to go unseen."
+  ],
+  "teleport": [
+   "no",
+   "Gets across town on a line behind the Crimson Chin, never by vanishing."
+  ],
+  "healing": [
+   "no",
+   "The suit takes the blows; bruises under it heal like any boy's."
+  ],
+  "giants": [
+   "no",
+   "Comes up to the Crimson Chin's elbow, as a proper sidekick should."
+  ],
+  "women": [
+   "no",
+   "Boy Wonder is the joke in the name: it is Timmy in a mask, a boy."
+  ],
+  "mortal": [
+   "no",
+   "A costumed superhero with a chin full of weapons has left the ordinary people of Dimmsdale behind."
   ]
  },
  "toons:Timon": {
@@ -102055,6 +102835,52 @@ const notes={
   "mortal": [
    "no",
    "WALL-E is a small cleaning robot, with flight, tech powers beyond an ordinary human, so No Powers does not apply."
+  ]
+ },
+ "toons:Wanda": {
+  "psychic": [
+   "no",
+   "She knows what Timmy is about to wish because she knows Timmy; there is no mind reading in it."
+  ],
+  "aquatic": [
+   "no",
+   "Lives in a goldfish bowl for show; she is a fairy of the air, and water gives her nothing."
+  ],
+  "fire": [
+   "no",
+   "Fire turns up when a wish asks for it, and never as a weapon of her own choosing."
+  ],
+  "ice": [
+   "no",
+   "She can wish up snow like any fairy, without having a power over cold."
+  ],
+  "electric": [
+   "no",
+   "Pink sparks fly from her wand, and they are magic rather than electricity."
+  ],
+  "tech": [
+   "no",
+   "Leaves machines to Timmy's wishes and trusts her wand and Da Rules."
+  ],
+  "stealth": [
+   "no",
+   "A pink squirrel with a worried face is a poor disguise, and she gives lectures while wearing it."
+  ],
+  "giants": [
+   "no",
+   "Child-sized like the other godparents, even with the swirl of hair counted."
+  ],
+  "red": [
+   "no",
+   "Pink hair, a yellow shirt and black trousers; all her disguises come out pink as well."
+  ],
+  "kids": [
+   "no",
+   "A married godmother who has been on the job since before the pyramids were built."
+  ],
+  "mortal": [
+   "no",
+   "She rewrites the world with a wand, which settles the question of being ordinary."
   ]
  },
  "toons:White Diamond": {
