@@ -937,13 +937,13 @@
     "needsIndividualReview": "no sufficient independent yes/no decision yet"
   },
   "totals": {
-    "characters": 1525,
+    "characters": 1526,
     "forms": 351,
-    "abilityGranted": 2629,
-    "abilityMissing": 15671,
+    "abilityGranted": 2631,
+    "abilityMissing": 15681,
     "traitGranted": 1128,
     "traitRejected": 168,
-    "traitUnreviewed": 4804,
+    "traitUnreviewed": 4808,
     "formTagsPending": 5616
   },
   "byPool": {
@@ -50385,6 +50385,41 @@
             "tech",
             "stealth",
             "teleport",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "needs-individual-review"
+          }
+        }
+      },
+      "Space Racer": {
+        "abilities": {
+          "granted": [
+            "flight",
+            "tech"
+          ],
+          "notGranted": [
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "stealth",
+            "teleport",
+            "healing",
             "giants"
           ],
           "reviewStatus": "existing-index; confirm positive and negative decisions individually"

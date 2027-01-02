@@ -1895,6 +1895,7 @@
  "games:Peppy Hare": ["no", "Teaches flying rather than fighting hand to hand, and would sooner avoid the second."],
  "starwars:Dash Rendar": ["no", "A brawl is his last resort, and no school taught him the punches he throws."],
  "mcu:Aldrich Killian": ["no", "Spent years leaning on a cane, and no trainer or dojo comes into his story."],
- "mcu:Aldrich Killian|Extremis Killian": ["no", "Fights with strength and heat; the film gives him no trained style or master."]
+ "mcu:Aldrich Killian|Extremis Killian": ["no", "Fights with strength and heat; the film gives him no trained style or master."],
+ "invincible:Space Racer": ["no", "He wins by aim, a fearsome gun and bold riding; no named fighting style or formal unarmed training is cited for him."]
 };
 })(typeof window!=='undefined'?window:globalThis);

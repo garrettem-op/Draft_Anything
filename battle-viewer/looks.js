@@ -1069,6 +1069,7 @@
       'atom-eve': 'hair=ginger hs=long out=pink belt=pink gloves=white boots=white aura=psychic',
       'allen-the-alien': 'sp=c skin=green face=alien out=blue belt=dark boots=dark bulk=1.3 h=1.1',
       'battle-beast': 'sp=c skin=tan hair=white hs=mane face=fangs out=dark chest=steel gloves=dark boots=dark prop=club propCol=steel bulk=1.5 h=1.25',
+      'space-racer': 'hg=helmet helm=#b8643a visor=#8fe8e0 out=#2f5560 lapels=tan legs=dark gloves=#b8643a boots=#b8643a belt=tan cape=#7a3f2a back=cape prop=gun bulk=1.2 h=1.11',
       'the-immortal': 'hair=black hs=short face=beard out=sky belt=yellow gloves=yellow boots=yellow bulk=1.15',
       'robot': 'sp=r face=robot out=steel chest=silver gloves=steel boots=steel acc=cyan back=jet',
       'rex-splode': 'hair=dkbrown hs=spiky out=orange gloves=black boots=black aura=fire',

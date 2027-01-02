@@ -36253,6 +36253,64 @@ const notes={
    "Shrinking Ray has superhuman powers (shrinking to six inches while keeping his punch), so he is no ordinary mortal."
   ]
  },
+ "invincible:Space Racer": {
+  "magic": [
+   "no",
+   "His gun and bike are machines he calls by thought through technopathy; he casts no spells and carries no enchanted object."
+  ],
+  "psychic": [
+   "no",
+   "His technopathy only reaches his own gun and bike. He reads no minds and moves no other object by thought (judgement call)."
+  ],
+  "aquatic": [
+   "no",
+   "He is a traveller of open space; no swimming or water-breathing power belongs to his gun-and-bike way of fighting."
+  ],
+  "fire": [
+   "no",
+   "The Infinity Ray bores a clean path through whatever it meets; it is an energy beam, not flame that he throws or commands."
+  ],
+  "ice": [
+   "no",
+   "His fighting comes down to one piercing beam and a fast bike, and neither of them freezes or chills anything."
+  ],
+  "electric": [
+   "no",
+   "His blasts are unstoppable energy shots rather than lightning, and he neither generates nor channels electric current."
+  ],
+  "stealth": [
+   "no",
+   "He rides straight into open battle on a loud bike; hiding, disguise and invisibility are no part of how he fights."
+  ],
+  "teleport": [
+   "no",
+   "He covers distance on his hoverbike. His gun comes back to his hand when called, but he never vanishes and reappears himself."
+  ],
+  "healing": [
+   "no",
+   "He ages very slowly and can go without food, but he does not regrow wounds or heal others; an explosion leaves him unconscious."
+  ],
+  "giants": [
+   "no",
+   "He is drawn as a tall, broad person who rides an ordinary-sized bike, well under the eight-foot line. His height is an estimate."
+  ],
+  "women": [
+   "no",
+   "He is a man, written as he and him throughout the comic, and Winston Duke voices him in the Prime Video series."
+  ],
+  "red": [
+   "no",
+   "His known colours are a green body and a yellow and purple suit, so red plays no part in the picture readers have of him."
+  ],
+  "kids": [
+   "no",
+   "He was already a seasoned fighter when Omni-Man buried him about a century before the story, so he is long past childhood."
+  ],
+  "mortal": [
+   "no",
+   "He ages far more slowly than a human, outlasts a century of burial and commands machines by thought, so he is no ordinary mortal."
+  ]
+ },
  "invincible:Thaedus": {
   "magic": [
    "no",

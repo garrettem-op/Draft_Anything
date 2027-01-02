@@ -1497,6 +1497,7 @@ invincible:Kid Omni-Man | fists | Half-Viltrumite flurry = combo fin:jab | Flyin
 invincible:Atom Eve | beam #ff8fd8 | Matter-reshaping energy blast = beam #ff8fd8 pose:palm | Force-field bubble = orb #ff8fd8 pose:both
 invincible:Allen the Alien | fists | Unopan champion haymakers = combo fin:hook | Coalition battle rush = blitz #ffb04a
 invincible:Battle Beast | blade | Dornian mace and claw onslaught => Mace to the gut = smash fin:cutDown @ https://fictionhorizon.com/thragg-vs-battle-beast-who-won-the-fight-and-how/ | Fang bite = claw fin:pounce
+invincible:Space Racer | gun #8fe8e0 | Infinity Ray = beam #8fe8e0 pose:aim | Hoverbike grapple line = blitz #ffb04a
 invincible:The Immortal | fists | Centuries-trained strikes = combo fin:cross | Aerial tackle = blitz #ffe04a
 invincible:Robot | beam #ffb04a pose:palm | Combat drone barrage = missile rain | Link-breaker pulse = beam #7dd8ff pose:palm
 invincible:Rex Splode | throw #ff8a5a | Charged-object explosion = throw #ff8a5a | Thrown charged card = throw #ff8a5a rain

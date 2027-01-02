@@ -961,6 +961,10 @@
   "mcu:Aldrich Killian|Extremis Killian": {
    "grade": "superhuman",
    "mechanism": "Extremis body that heals and regrows limbs"
+  },
+  "invincible:Space Racer": {
+   "grade": "superhuman",
+   "mechanism": "Survived a century buried under rock without food"
   }
  },
  "noDurability": {

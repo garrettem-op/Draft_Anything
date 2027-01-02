@@ -1193,6 +1193,7 @@
     ["invincible:Rex Splode",[],[],null,["expert","Acrobatics and martial arts",1],"https://imagecomics.fandom.com/wiki/Rex_Sloan",null,["hardy","Durable for a human: survived Monster Girl's beating (#9) and a…",1],null],
     ["invincible:Robot",[],[],null,null,"https://imagecomics.fandom.com/wiki/Rudolph_Conners",null,["hardy","Armoured drone bodies take the hits for him",1],null],
     ["invincible:Shrinking Ray",[],[],null,null,"https://imagecomics.fandom.com/wiki/Shrinking_Ray",null,["hardy","Hard to hit at six inches",1],null],
+    ["invincible:Space Racer",[],[],null,["expert","Expert marksman with the Infinity Ray, a gun whose shots pass…",1],"https://imagecomics.fandom.com/wiki/Space_Racer",null,["superhuman","Survived a century buried under rock without food",1],null],
     ["invincible:Thaedus",[],[],null,null,"https://imagecomics.fandom.com/wiki/Thaedus",null,["extreme","Viltrumite near-invulnerability",1],null],
     ["invincible:The Immortal",[],[],null,null,"https://imagecomics.fandom.com/wiki/The_Immortal",null,["extreme","Invulnerability: an anti-tank missile barely slows him",1],null],
     ["invincible:Thragg",[],[],null,["master","Training in every form of combat",1],"https://imagecomics.fandom.com/wiki/Thragg",null,["extreme","Viltrumite near-invulnerability: Dinosaurus's claws and teeth break…",1],null],
@@ -1921,6 +1922,7 @@
     ["Book of Amun-Ra",0.5,["actionmovies:Imhotep"],[["actionmovies:Evelyn Carnahan","Translates the Book of Amun-Ra to strip Imhotep of his immortality."]],"break","stripped of immortality by"],
     ["mud camouflage",0.3,["actionmovies:Jungle Hunter Predator"],[["actionmovies:Dutch Schaefer","Mud camouflage"]],"finish","caught by a trap laid under"],
     ["Sharingan",0.3,["anime:Kurama"],[["anime:Tobi (Obito Uchiha)","Sharingan genjutsu and hypnosis"]],"finish","brought under control by"],
+    ["Infinity Ray",0.3,["invincible:Invincible","invincible:Omni-Man","invincible:Conquest","invincible:Anissa","invincible:Thaedus","invincible:Kregg","invincible:Kid Omni-Man"],[["invincible:Space Racer","Expert marksman with the Infinity Ray, a gun whose shots pass throug…"]],"finish","shot through by"],
   ];
   const REVIEWED_POOLS = ["mcu","dc","starwars","lotr","harrypotter","actionmovies","muppets","toons","games","pokemon"];
   /* Researched identities with no combat extras (so "nothing documented" differs from "not researched"). */

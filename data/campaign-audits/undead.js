@@ -1895,6 +1895,7 @@
  "games:Peppy Hare": ["no", "Went into a fireball with the Great Fox and came out in an escape pod."],
  "starwars:Dash Rendar": ["no", "Everyone thinks that he died over Coruscant, and everyone is wrong."],
  "mcu:Aldrich Killian": ["no", "Alive, in good health by the end, and annoyed for thirteen years."],
- "mcu:Aldrich Killian|Extremis Killian": ["no", "Burns from the inside and is alive until Pepper Potts ends it."]
+ "mcu:Aldrich Killian|Extremis Killian": ["no", "Burns from the inside and is alive until Pepper Potts ends it."],
+ "invincible:Space Racer": ["no", "His century under the rocks was survival, not death: slowed aging kept him alive, and he was never raised from a grave."]
 };
 })(typeof window!=='undefined'?window:globalThis);

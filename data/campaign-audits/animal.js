@@ -1895,6 +1895,7 @@
  "games:Peppy Hare": ["yes", "Star Fox's hare, with fur, whiskers and a pair of very long ears.", "https://en.wikipedia.org/wiki/List_of_Star_Fox_characters"],
  "starwars:Dash Rendar": ["no", "A man from Corellia, and the animals in his story are the ones biting him."],
  "mcu:Aldrich Killian": ["no", "Human before and after his makeover, without an animal in the formula."],
- "mcu:Aldrich Killian|Extremis Killian": ["no", "Dragons are inked on him, and what is under the ink is human."]
+ "mcu:Aldrich Killian|Extremis Killian": ["no", "Dragons are inked on him, and what is under the ink is human."],
+ "invincible:Space Racer": ["no", "He is a thinking alien person with speech, rank and machines, not an animal, a hybrid of one or a were-creature."]
 };
 })(typeof window!=='undefined'?window:globalThis);

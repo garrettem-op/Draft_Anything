@@ -65,7 +65,7 @@ anime
  1.29 doraemon 1.53 krillin 1.64 vegeta 1.65 master-roshi android-18 1.7 future-trunks 1.75 goku goku-black saitama beerus tobi-obito-uchiha 1.76 gohan 1.81 ichigo-kurosaki 1.9 satoru-gojo 1.95 majin-buu 2.13 cell jiren 2.1 hit 2.26 piccolo 3 koro-sensei jinbe 60 shenron 100 kurama
  1.58 frieza 2.3 broly
 invincible
- .4 shrinking-ray 1.35 kid-omni-man robot 1.65 atom-eve dupli-kate red-rush 1.75 invincible rex-splode anissa cecil-stedman 1.88 omni-man the-immortal thaedus bulletproof war-woman 1.98 thragg conquest kregg black-samson aquarus 2.1 allen-the-alien 2.4 battle-beast mauler-twins monster-girl 2 martian-man 4 dinosaurus
+ .4 shrinking-ray 1.35 kid-omni-man robot 1.65 atom-eve dupli-kate red-rush 1.75 invincible rex-splode anissa cecil-stedman 1.88 omni-man the-immortal thaedus bulletproof war-woman 1.98 thragg conquest kregg black-samson aquarus space-racer 2.1 allen-the-alien 2.4 battle-beast mauler-twins monster-girl 2 martian-man 4 dinosaurus
 theboys
  1.5 ryan-butcher 1.55 kimiko stormfront emma-meyer 1.6 victoria-neuman sister-sage 1.63 firecracker 1.65 starlight crimson-countess marie-moreau jordan-li 1.69 bombsight 1.7 cate-dunlap grace-mallory 1.71 stan-edgar 1.73 frenchie queen-maeve 1.74 andre-anderson 1.78 mindstorm 1.79 homelander the-deep 1.8 mother-s-milk lamplighter translucent gunpowder tek-knight sam-riordan 1.83 soldier-boy oh-father 1.84 billy-butcher a-train golden-boy 1.88 hughie-campbell black-noir black-noir-ii 1.9 cipher
 rangers

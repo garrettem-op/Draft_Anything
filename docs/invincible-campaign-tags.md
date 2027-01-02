@@ -774,3 +774,26 @@ Audited challenges (10): yes = martial-arts; no on the rest.
 Audited challenges (10): yes = gunslinger; no on the rest.
 </details>
 
+<details><summary><b>Space Racer</b></summary>
+
+| Tag | Verdict | Reason | Source |
+| --- | --- | --- | --- |
+| flight | yes | He rides an armed hoverbike through open space and into battle, ramming enemies with it. It is a vehicle he rides, not flight of his own. | https://imagecomics.fandom.com/wiki/Space_Racer |
+| magic | no | His gun and bike are machines he calls by thought through technopathy; he casts no spells and carries no enchanted object. | https://imagecomics.fandom.com/wiki/Space_Racer |
+| psychic | no | His technopathy only reaches his own gun and bike. He reads no minds and moves no other object by thought (judgement call). | https://imagecomics.fandom.com/wiki/Space_Racer |
+| aquatic | no | He is a traveller of open space; no swimming or water-breathing power belongs to his gun-and-bike way of fighting. | https://imagecomics.fandom.com/wiki/Space_Racer |
+| fire | no | The Infinity Ray bores a clean path through whatever it meets; it is an energy beam, not flame that he throws or commands. | https://imagecomics.fandom.com/wiki/Space_Racer |
+| ice | no | His fighting comes down to one piercing beam and a fast bike, and neither of them freezes or chills anything. | https://imagecomics.fandom.com/wiki/Space_Racer |
+| electric | no | His blasts are unstoppable energy shots rather than lightning, and he neither generates nor channels electric current. | https://imagecomics.fandom.com/wiki/Space_Racer |
+| tech | yes | He fights with the Infinity Ray and an armed hoverbike, and links to both by technopathy, calling each to him with a thought. | https://imagecomics.fandom.com/wiki/Space_Racer |
+| stealth | no | He rides straight into open battle on a loud bike; hiding, disguise and invisibility are no part of how he fights. | https://imagecomics.fandom.com/wiki/Space_Racer |
+| teleport | no | He covers distance on his hoverbike. His gun comes back to his hand when called, but he never vanishes and reappears himself. | https://imagecomics.fandom.com/wiki/Space_Racer |
+| healing | no | He ages very slowly and can go without food, but he does not regrow wounds or heal others; an explosion leaves him unconscious. | https://imagecomics.fandom.com/wiki/Space_Racer |
+| giants | no | He is drawn as a tall, broad person who rides an ordinary-sized bike, well under the eight-foot line. His height is an estimate. | https://imagecomics.fandom.com/wiki/Space_Racer |
+| women | no | He is a man, written as he and him throughout the comic, and Winston Duke voices him in the Prime Video series. | https://www.aol.com/entertainment/space-racer-invincible-season-4-200000864.html |
+| red | no | His known colours are a green body and a yellow and purple suit, so red plays no part in the picture readers have of him. | https://www.aol.com/entertainment/space-racer-invincible-season-4-200000864.html |
+| kids | no | He was already a seasoned fighter when Omni-Man buried him about a century before the story, so he is long past childhood. | https://imagecomics.fandom.com/wiki/Space_Racer |
+| mortal | no | He ages far more slowly than a human, outlasts a century of burial and commands machines by thought, so he is no ordinary mortal. | https://imagecomics.fandom.com/wiki/Space_Racer |
+
+Audited challenges (11): yes = gunslinger; no on the rest.
+</details>

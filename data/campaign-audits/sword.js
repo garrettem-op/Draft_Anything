@@ -1895,6 +1895,7 @@
  "games:Peppy Hare": ["no", "Fights with a stick and a trigger and has never had a sword on his belt."],
  "starwars:Dash Rendar": ["no", "Lightsabers are for the people he is paid to protect; he carries a blaster."],
  "mcu:Aldrich Killian": ["no", "Lets soldiers and actors do the fighting and holds nothing sharper than a pen."],
- "mcu:Aldrich Killian|Extremis Killian": ["no", "Cuts armour open with the edge of his hand, and heat is his only blade."]
+ "mcu:Aldrich Killian|Extremis Killian": ["no", "Cuts armour open with the edge of his hand, and heat is his only blade."],
+ "invincible:Space Racer": ["no", "He settles fights at range with the Infinity Ray or by ramming with his bike; no sword appears in any cited fight of his."]
 };
 })(typeof window!=='undefined'?window:globalThis);

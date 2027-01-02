@@ -1895,6 +1895,7 @@
  "games:Peppy Hare": ["no", "Corneria's army gave up bows some centuries before he joined it."],
  "starwars:Dash Rendar": ["no", "Everything he fires needs a power pack, and a bow never comes into it."],
  "mcu:Aldrich Killian": ["no", "Deals in biology and business, and the bow belongs to another Avengers film."],
- "mcu:Aldrich Killian|Extremis Killian": ["no", "Close combat is all he wants, and he never looks for a weapon to shoot."]
+ "mcu:Aldrich Killian|Extremis Killian": ["no", "Close combat is all he wants, and he never looks for a weapon to shoot."],
+ "invincible:Space Racer": ["no", "His one ranged weapon is an energy gun with a trigger; he never draws a bow or a crossbow in the cited record."]
 };
 })(typeof window!=='undefined'?window:globalThis);
