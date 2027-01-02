@@ -179,6 +179,9 @@ test('every roster character gets a drawable stand-in figure, and famous ones lo
   const jafar = look('toons:jafar');
   assert.equal(jafar.headgear, 'vizier'); assert.equal(jafar.prop, 'cobra'); assert.equal(jafar.face, 'schemer');
   assert.ok(jafar.drape && jafar.shoulders && jafar.lapels && jafar.robe);
+  const pair = look('games:ice-climbers'), mate = avatars.mateOf(pair);
+  assert.match(pair.twin, /^#[0-9a-f]{6}$/i, 'the partner has a real colour, which the 3D figure needs');
+  assert.deepEqual([mate.outfit, mate.helm, mate.sleeves, mate.twin], [pair.twin, pair.twin, pair.twin, null], 'a pair is two people, not four');
   assert.ok(Object.keys(avatars.LOOKS).length > 800);
   // Chest marks are plain shapes of our own drawing (a simple spider at most), never a copied logo.
   for (const c of all) assert.ok([null, undefined, 'circle', 'diamond', 'stripe', 'spider'].includes(avatars.spec(describe(game, c)).emblem), c.id);

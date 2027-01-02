@@ -17,7 +17,7 @@
     dark: '#2a2a32', black: '#1c1c24', bone: '#e8e0d0', rust: '#a8492b', blond: '#d9b25a', ginger: '#c8642a', auburn: '#8a3a2a', toy: '#f6cf57', bronze: '#b08a3c', felt: '#56b947' };
   const KEY = { sp: 'species', hs: 'hairStyle', out: 'outfit', acc: 'accent', hg: 'headgear', h: 'height', vs: 'visorShape' };
   const SPECIES = { h: 'human', c: 'creature', r: 'robot' };
-  const COLOUR = new Set(['skin', 'hair', 'outfit', 'accent', 'helm', 'visor', 'cape', 'saber', 'sleeves', 'legs', 'belt', 'gloves', 'boots', 'mask', 'patch', 'eyes', 'chest', 'stripe', 'earTip', 'belly', 'nose', 'crest', 'collar', 'propCol', 'shellCol', 'trim', 'hornCol', 'robe', 'drape', 'shoulders', 'lapels', 'fur', 'dorsal', 'crackCol', 'mane', 'orb', 'tuft', 'whisk', 'brow', 'tailFire', 'wing', 'ruff', 'moon', 'hatCol', 'rod', 'watch', 'badge', 'circuit', 'facets', 'seams', 'starry', 'lure', 'tailBands', 'stinger', 'placket']);
+  const COLOUR = new Set(['skin', 'hair', 'outfit', 'accent', 'helm', 'visor', 'cape', 'saber', 'sleeves', 'legs', 'belt', 'gloves', 'boots', 'mask', 'patch', 'eyes', 'chest', 'stripe', 'earTip', 'belly', 'nose', 'crest', 'collar', 'propCol', 'shellCol', 'trim', 'hornCol', 'robe', 'drape', 'shoulders', 'lapels', 'fur', 'dorsal', 'crackCol', 'mane', 'orb', 'tuft', 'whisk', 'brow', 'tailFire', 'wing', 'ruff', 'moon', 'hatCol', 'rod', 'watch', 'badge', 'circuit', 'facets', 'seams', 'starry', 'lure', 'tailBands', 'stinger', 'placket', 'twin']);
   function parse(line) {
     const o = {};
     for (const tok of line.trim().split(/\s+/)) {
