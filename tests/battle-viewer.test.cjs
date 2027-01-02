@@ -165,7 +165,9 @@ test('every roster character gets a drawable stand-in figure, and famous ones lo
   assert.ok(yoda.height < .8); assert.equal(yoda.prop, 'saber');
   assert.ok(jordan.number !== '' && jordan.prop === 'ball');
   const forms = app.run('CAMPAIGN_VARIANTS'), formed = who => { const [base, form] = who.split('|'); return (forms[base] || []).some(f => f.name === form); };
-  for (const id of Object.keys(avatars.LOOKS)) assert.ok(id.includes('|') ? formed(id) : all.some(c => c.id === id), id + ' is a hand-written look for a character that is not on the roster');
+  // By id, or by name where two characters share one id (the Nidorans).
+  const named = new Set(app.run(`BUILTIN.filter(k=>k!=='mashup').flatMap(getCands).map(c=>c.pool+':'+c.n)`));
+  for (const id of Object.keys(avatars.LOOKS)) assert.ok(id.includes('|') ? formed(id) : all.some(c => c.id === id) || named.has(id), id + ' is a hand-written look for a character that is not on the roster');
   // A form can look unlike its base (Full Power Jiren: bigger, bare-chested, in a red aura); its base keeps its own look.
   const jiren = all.find(c => c.id === 'anime:jiren'), full = avatars.spec(describe(game, { ...jiren, n: 'Full Power Jiren', variantBase: 'Jiren' })), calm = look('anime:jiren');
   assert.equal(full.aura, 'fury'); assert.equal(full.bare, 1); assert.ok(full.bulk > calm.bulk && full.height > calm.height);
