@@ -365,6 +365,11 @@ const VARIANT_ODDS_TABLE=[
   [],[100],[75,25],[55,35,10],[45,30,20,5],[35,30,20,12,3],
   [30,25,20,15,8,2],[28,24,19,14,9,5,1],[25,22,18,14,10,6,4,1]
 ];
+// Owner request 2027-01-02 (GMAN): "all strongest forms in the game should have better odds. Like 20%".
+// The strongest form still available comes up in at least this percentage of surges, for every character;
+// one that already had better odds keeps them. The other forms give up their share in proportion.
+// Near-equal strongest forms (see variantOdds) share it, so "a strongest form" has the 20% between them.
+const STRONGEST_FORM_MIN=20;
 // Owner settings from the editing hub (docs/EDITING_HUB.md), one line per character, keyed
 // 'pool:Name'. `pick` replaces the computed Variant Surge pick chances (percent per form name;
 // renormalized over the forms still allowed in the lineup). `lands` replaces the single-form
@@ -405,6 +410,10 @@ function variantOdds(base,lineup=null){
     while(j<n&&ranked[j].power-ranked[i].power<=0.5)j++;
     const mean=weights.slice(i,j).reduce((a,b)=>a+b,0)/(j-i);
     for(let k=i;k<j;k++)weights[k]=mean;
+    if(j===n){
+      const top=mean*(j-i);
+      if(i&&top<STRONGEST_FORM_MIN)for(let k=0;k<n;k++)weights[k]*=k<i?(100-STRONGEST_FORM_MIN)/(100-top):STRONGEST_FORM_MIN/top;
+    }
     i=j;
   }
   const pick=variantOddsOverride(base)?.pick;
@@ -425,7 +434,8 @@ function variantOdds(base,lineup=null){
 // Multi-form characters already risk a weaker form, so they always transform. A lone form that
 // is not an upgrade (variantPowerEstimate <= 0.5: Lateral or Depowered) always lands, because a
 // fizzle there would be a free escape from a downgrade.
-// Ranges are [weakest in tier, strongest in tier], in percent.
+// Ranges are [weakest in tier, strongest in tier], in percent. A lone form is also its character's strongest,
+// so it never lands less often than STRONGEST_FORM_MIN (this lifts the strongest God tier forms, 10-19% before).
 const SINGLE_FORM_SURGE_RANGES=Object.freeze({god:[30,10],super:[55,30],powered:[80,55],normal:[95,80]});
 let SURGE_TIER_LADDER=null;
 function surgeStrength(c){
@@ -462,7 +472,7 @@ function singleFormSurgeDetail(base,entry){
   const form=surgeFormCandidate(base,entry.form);
   const tier=DA_TIER_FILTER.tierOf(form),range=SINGLE_FORM_SURGE_RANGES[tier]||SINGLE_FORM_SURGE_RANGES.normal;
   const rank=surgeTierRank(surgeTierLadder()[tier]||[],surgeStrength(form));
-  return {chance:Math.round(range[0]-rank*(range[0]-range[1])),tier,rank,reason:'tier range'};
+  return {chance:Math.max(STRONGEST_FORM_MIN,Math.round(range[0]-rank*(range[0]-range[1]))),tier,rank,reason:'tier range'};
 }
 function variantSurgeSuccessChance(base,odds=variantOdds(base)){
   if(odds.length!==1)return odds.length?100:0;

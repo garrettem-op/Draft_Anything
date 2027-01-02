@@ -80,3 +80,17 @@ test('fizzle reveal tells the player plainly and the record never transforms the
   const ss=find('mcu','Silver Surfer');app.sandbox.ss=ss;
   assert.equal(app.run("variantRoster({roster:{pg:ss},surge:[{id:ss.id,name:'Silver Surfer Black',fizzled:true}]}).pg.n"),'Silver Surfer');
 });
+
+test('the strongest form comes up in at least 20% of surges for everyone, and odds still add up to 100',()=>{
+  const rows=JSON.parse(app.run(`JSON.stringify(getCands('mashup').map(c=>({id:c.pool+':'+c.n,o:variantOdds(c).map(e=>({name:e.form.name,power:e.power,percent:e.percent})),lands:variantSurgeSuccessChance(c)})).filter(x=>x.o.length))`));
+  assert.ok(rows.length>=200);
+  for(const {id,o,lands} of rows){
+    assert.ok(Math.abs(o.reduce((n,e)=>n+e.percent,0)-100)<1e-6,id);
+    if(o.length===1){assert.ok(lands>=20,id+' '+lands);continue;}
+    // Near-equal strongest forms share their chance, so they are counted together.
+    let i=o.length-1;while(i>0&&o[i].power-o[i-1].power<=.5&&Math.abs(o[i].percent-o[i-1].percent)<1e-9)i--;
+    assert.ok(o.slice(i).reduce((n,e)=>n+e.percent,0)>=20-1e-6,id);
+  }
+  const of=id=>Object.fromEntries(rows.find(r=>r.id===id).o.map(e=>[e.name,+e.percent.toFixed(1)]));
+  assert.equal(of('toons:Ben Tennyson')['Alien X'],20);assert.equal(of('mcu:Hulk')['World Breaker Hulk'],20);
+});
