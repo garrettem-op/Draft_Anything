@@ -267,6 +267,7 @@ export function figure(s,o={}){LO=!!o.lo;const P=Z(),H=(...a)=>add(P,'head',...a
  if(pr==='whip')for(const[r,y]of[[.2,-.16],[.17,-.13]])Rh(TOR(r,.022,5,18),[0,y,.08],[0,PI/2,0],null,'#ffd25a',2);
  if(s.claws)for(const b of['handslotr','handslotl'])for(const x of[-1,0,1])add(P,b,plush?CONE(.035,.2,4):CONE(.022,.6,4),[x*.075,plush?.12:.32,.02],null,null,plush?'#f2eee0':'#cfd6de',plush?0:1);
  if(pr==='psi')for(const f of[Rh,Lh])f(FLAT('psi',[[-.05,0],[.05,0],[.045,.62],[0,.85],[-.045,.62]],.04),[0,.1,0],[0,PI/2,0],null,'#6fe8ff',2);
+ if(pr==='harp'){const g=s.propCol||'#e0b82e',bar=(x0,y0,x1,y1,r,col,m)=>Rh(CYL(1,1,1,6),[0,(y0+y1)/2,(x0+x1)/2],[Math.atan2(x1-x0,y1-y0),0,0],[r,Math.hypot(x1-x0,y1-y0),r],col,m);bar(-.1,-.35,-.1,.6,.05,g,1);bar(-.1,.6,.2,.68,.05,g,1);bar(.2,.68,.48,.48,.05,g,1);bar(.48,.48,-.1,-.35,.06,g,1);for(const[q,a,b]of[[0,.6,-.18],[.12,.62,-.02],[.24,.6,.14],[.36,.52,.3]])bar(q,a,q,b,.01,'#f4f4f4',1)}
  if(pr==='scythe'){Rh(CYL(.035,.035,2.2,7),[0,.3,0],null,null,'#5a4030');Rh(FLAT('scythe',[[0,.12],[-.35,.16],[-.7,.02],[-.98,-.3],[-.7,-.12],[-.35,-.04],[0,-.04]],.04),[0,1.32,0],[0,PI/2,0],null,'#d8dee8',1)}
  if(pr==='balloon'){Rh(CYL(.01,.01,1.1,4),[0,.55,0],null,null,'#f0f0f0');Rh(SPH(14,10),[0,1.4,0],null,[.3,.36,.3],'#d8262c')}
  if(o.glowFists)for(const b of['handslotr','handslotl'])add(P,b,SPH(9,7),[0,.02,.0],null,[.155,.155,.155],dark(o.glowFists,.6),2);
