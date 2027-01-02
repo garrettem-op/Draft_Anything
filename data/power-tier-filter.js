@@ -172,7 +172,9 @@
   const CAP_KEY = 'da.godCap.v1';
   let capActive = true;
   function setCap(on) { capActive = on !== false; return capActive; }
-  function capOn() { return capActive; }
+  // With God tier as the only tier in play the limit cannot be met by anybody, so it does not apply.
+  const godOnly = (tiers = active) => normalize(tiers).join() === 'god';
+  function capOn() { return capActive && !godOnly(); }
   function loadCap(storage) {
     try { const raw = storage && storage.getItem(CAP_KEY); return raw == null ? true : JSON.parse(raw) !== false; } catch (e) { return true; }
   }
@@ -194,17 +196,17 @@
   }
   // Would putting c into this lineup (at slot, replacing whoever is there) break the limit?
   function capBlocks(c, roster, slot, on = capActive) {
-    if (!on || !isGod(c)) return false;
+    if (!on || godOnly() || !isGod(c)) return false;
     return godCount(roster, { slot: slot == null ? undefined : slot, id: c.id }) >= GOD_CAP;
   }
   function capFilter(list, roster, slot, on = capActive) {
-    if (!on || !Array.isArray(list)) return list;
+    if (!on || godOnly() || !Array.isArray(list)) return list;
     return list.filter(c => !capBlocks(c, roster, slot, on));
   }
   // Power-surge forms for a character already in a lineup: when the rest of the lineup holds the limit, the
   // God-tier forms drop out of the roll, the same way the tier filter drops them.
   function capForms(base, forms, lineup, on = capActive) {
-    if (!on || !base || !lineup || !Array.isArray(forms) || !forms.length || !CLASSIFIED.has(base.pool)) return forms;
+    if (!on || godOnly() || !base || !lineup || !Array.isArray(forms) || !forms.length || !CLASSIFIED.has(base.pool)) return forms;
     if (godCount(lineup, { id: base.id }) < GOD_CAP) return forms;
     const root0 = base.variantBase ? { ...base, n: base.variantBase, variantBase: undefined, variantAbilities: undefined } : base;
     return forms.filter(f => f && tierOf(formCandidate(root0, f)) !== 'god');
@@ -212,7 +214,7 @@
   // Bring a finished lineup (slot -> character) under the limit: the God-tier members worth least at their spot
   // are swapped for the best allowed non-God-tier character left in pool. value(c, slot) ranks characters.
   function capRepair(roster, pool, value, on = capActive) {
-    if (!on || !roster || godCount(roster) <= GOD_CAP) return roster;
+    if (!on || godOnly() || !roster || godCount(roster) <= GOD_CAP) return roster;
     const out = { ...roster };
     const used = new Set(Object.values(out).filter(Boolean).map(c => c.id));
     const gods = Object.entries(out).filter(([, c]) => isGod(c)).sort((a, b) => value(a[1], a[0]) - value(b[1], b[0]));
@@ -246,7 +248,7 @@
   // (or "tier-all") with data-scope and data-tier. Reuses the Mashup selector's styles.
   // The God-tier limit switch, shown under the tiers while God tier is on (opts.cap: true/false; undefined hides it).
   function capHTML(o, cur, esc, dis) {
-    if (typeof o.cap !== 'boolean' || !cur.includes('god')) return '';
+    if (typeof o.cap !== 'boolean' || !cur.includes('god') || godOnly(cur)) return '';
     const scope = esc(String(o.scope || 'c'));
     const seg = [false, true].map(v => '<button type="button" data-act="godcap-toggle" data-scope="' + scope + '" data-v="' + (v ? 1 : 0) + '" aria-pressed="' + (o.cap === v) + '"' + dis + '>' + (v ? 'On' : 'Off') + '</button>').join('');
     return '<div class="camp-rule god-cap"><div class="camp-rule-head"><b>God-tier limit</b><div class="seg">' + seg + '</div></div>'
@@ -271,7 +273,7 @@
 
   const api = Object.freeze({ TIERS, ALL, STORE_KEY, normalize, isAll, signature, tierOf, allows, filter, filterForms,
     setActive, getActive, load, save, toggle, summary, panelHTML,
-    GOD_CAP, CAP_KEY, setCap, capOn, loadCap, saveCap, isGod, godCount, capBlocks, capFilter, capForms, capRepair });
+    GOD_CAP, CAP_KEY, godOnly, setCap, capOn, loadCap, saveCap, isGod, godCount, capBlocks, capFilter, capForms, capRepair });
   if (root) root.DA_TIER_FILTER = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : typeof globalThis !== 'undefined' ? globalThis : null);
