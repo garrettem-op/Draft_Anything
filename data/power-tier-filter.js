@@ -318,7 +318,7 @@
     const scope = esc(String(o.scope || 'c'));
     const seg = [false, true].map(v => '<button type="button" data-act="godcap-toggle" data-scope="' + scope + '" data-v="' + (v ? 1 : 0) + '" aria-pressed="' + (o.cap === v) + '"' + dis + '>' + (v ? 'On' : 'Off') + '</button>').join('');
     return '<div class="camp-rule god-cap"><div class="camp-rule-head"><b>God-tier limit</b><div class="seg">' + seg + '</div></div>'
-      + '<p class="note">On: each lineup may hold at most ' + GOD_CAP + ' God-tier characters, from any universe. Applies to ' + esc(o.capWho || 'you and every opponent') + '.</p></div>';
+      + '<p class="note">On: ' + (o.capRule ? esc(o.capRule) : 'each lineup may hold at most ' + GOD_CAP + ' God-tier characters, from any universe. Applies to ' + esc(o.capWho || 'you and every opponent') + '.') + '</p></div>';
   }
   function panelHTML(opts) {
     const o = opts || {}, cur = normalize(o.tiers), scope = String(o.scope || 'c');

@@ -43,6 +43,9 @@
   "index.html": "f50a523101dcd4224749bc19a2a25b4a0a14703986a4955c5a9bf4a08605e640"
  },
  "diverged": {
+  "data/daily-grid.js": "Custom grid beside the shared daily puzzle, built from the chosen pools, tiers and God-tier limit (owner request 2027-01-02); the daily puzzle is unchanged",
+  "data/gauntlet.js": "Power tiers chosen at setup decide who is dealt (owner request 2027-01-02); votes and ladder are unchanged",
+  "data/gauntlet-feed.js": "Special cards skip characters whose power tier is switched off (owner request 2027-01-02)",
   "data/toon-force.js": "ToonForce profiles for The Mask and Pinkie Pie, added with the Toons batch of the top-45 characters on 2026-12-14 (GMAN request).",
   "data/games-profiles.js": "Character Guides for the eight Street Fighter characters added on 2026-12-08 (owner request).",
   "data/phase1-form-identity.cjs": "Form identity entries for the Ken, Akuma, Cammy and Sakura Street Fighter forms added 2026-12-08.",

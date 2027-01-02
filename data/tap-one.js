@@ -3,16 +3,21 @@
  * (0 is a perfect build, 24 is the worst possible).
  *
  * Ratings are computed from the existing character data and are NEVER shown to the player. No paid AI calls.
- * Pools: DC Comics and MCU. Villainy needs an alignment signal: DC uses its affiliation groups and MCU its
- * "villains" group. Other pools can join once they have the same signal.
+ * Pools: every universe with enough villains, magic users and tech users to deal those rounds, or a mix of any
+ * universes. Villainy needs an alignment signal: DC uses its affiliation groups, MCU its "villains" group, and the
+ * others the story roles in data/story-roles.js. The setup's power tiers and God-tier limit apply to new runs.
  *
  * PROVISIONAL: the Martial Arts and Villainy mappings below are heuristics built from the 12 universal
  * attributes, archetypes and affiliations. They should be audited against reviewed character research
  * (PROJECT_VISION Priority 2) before this mode leaves the experimental flag. */
 const TapOne = (function tapOneFactory() {
   'use strict';
-  const POOLS = Object.freeze([{id: 'dc', label: 'DC'}, {id: 'mcu', label: 'MCU'}]);
-  const poolLabel = id => (POOLS.find(p => p.id === id) || POOLS[0]).label;
+  const POOLS = Object.freeze([{id: 'dc', label: 'DC'}, {id: 'mcu', label: 'MCU'}, {id: 'games', label: 'Games'}, {id: 'toons', label: 'Cartoons'},
+    {id: 'starwars', label: 'Star Wars'}, {id: 'muppets', label: 'Muppets'}, {id: 'actionmovies', label: 'Action movies'}]);
+  const isMix = id => typeof id === 'string' && (id === 'mashup' || id.startsWith('mashup:'));
+  const poolLabel = id => isMix(id) ? 'Mix' : (POOLS.find(p => p.id === id) || POOLS[0]).label;
+  const mixPools = () => typeof MASHUP_SOURCES === 'undefined' ? [] : MASHUP_SOURCES; // read late: the page defines it after this file
+  const MIX_KEY = 'da.tap-one.mix.v1';
   const ROUNDS = 8;
   const HAND = 4;
   const BEST_KEY = 'da.tap-one.best.v1';   // + '.' + pool
@@ -29,15 +34,18 @@ const TapOne = (function tapOneFactory() {
   const weighted = (c, w) => { let t = 0, n = 0; for (const [k, x] of Object.entries(w)) { t += c.a[I[k]] * x; n += x; } return t / n; };
   function isVillain(c) {
     if (c.pool === 'mcu') return Array.isArray(c.g) && c.g.includes('mcu:villains');
+    if (c.pool !== 'dc') return typeof DA_STORY_ROLES !== 'undefined' && DA_STORY_ROLES.roleOf(c) === 'villain';
     return Array.isArray(c.taxonomy) && c.taxonomy.some(g => VILLAIN_GROUP.test(g));
   }
-  // Trained-fighter credit for Martial Arts. DC uses archetypes; MCU uses its affiliation groups.
+  // Trained-fighter credit for Martial Arts. DC uses archetypes, MCU its affiliation groups, and
+  // the other pools the audited Campaign martial arts records.
   // PROVISIONAL: heuristics pending a research audit.
   function fighterBonus(c) {
     if (c.pool === 'mcu') {
       const g = Array.isArray(c.g) ? c.g : [];
       return g.some(x => ['mcu:redroom', 'mcu:tenrings', 'mcu:defenders'].includes(x)) ? 20 : g.some(x => ['mcu:shield', 'mcu:soldiers'].includes(x)) ? 8 : 0;
     }
+    if (c.pool !== 'dc') return typeof campaignAuditRecord === 'function' && campaignAuditRecord('martial-arts', c.pool + ':' + c.n)?.[0] === 'yes' ? 20 : 0;
     return /^(assassin|fighter)$/.test(c.archetype) ? 20 : c.archetype === 'tactician' ? 8 : 0;
   }
   const holdsTag = (c, tags) => typeof campaignHoldsAcceptedTag === 'function' ? campaignHoldsAcceptedTag(c, tags) : false;
@@ -75,7 +83,8 @@ const TapOne = (function tapOneFactory() {
   function newSeed() { return (Math.floor(Math.random() * 4294967295) + 1) >>> 0; }
 
   // Build all eight hands up front so a run is a plain serializable object. Nobody appears twice in a run.
-  function buildRun(seed, candidates, poolId) {
+  // cap: {max, is(c)} keeps a hand to at most max characters for which is(c) is true, as long as others are left.
+  function buildRun(seed, candidates, poolId, cap) {
     const rand = rng(seed);
     const valid = candidates.filter(c => c && Array.isArray(c.a) && c.a.length >= 12);
     let left = shuffled(valid, rand);
@@ -86,14 +95,25 @@ const TapOne = (function tapOneFactory() {
       left = left.filter(c => !used.has(c.id));
       return hand;
     };
+    const draw = (list, n, hand = []) => {
+      const out = [], held = cap ? hand.filter(cap.is).length : 0, over = [];
+      let count = held;
+      for (const c of list) {
+        if (out.length >= n) break;
+        if (cap && cap.is(c)) { if (count >= cap.max) { over.push(c); continue; } count++; }
+        out.push(c);
+      }
+      return out.length < n ? out.concat(over.slice(0, n - out.length)) : out;
+    };
     // Deal the scarce, tag-based categories first so earlier rounds can never use up their qualified characters.
     for (const cat of CATEGORIES) if (cat.qualifies) {
       const yes = left.filter(cat.qualifies), no = left.filter(c => !cat.qualifies(c));
-      let hand = yes.slice(0, 2).concat(no.slice(0, HAND - 2));
-      if (hand.length < HAND) hand = hand.concat(yes.slice(2, 2 + HAND - hand.length));
+      let hand = draw(yes, 2);
+      hand = hand.concat(draw(no, HAND - 2, hand));
+      if (hand.length < HAND) { const had = new Set(hand); hand = hand.concat(draw(yes.filter(c => !had.has(c)), HAND - hand.length, hand)); }
       dealt[cat.id] = shuffled(take(hand), rand);
     }
-    for (const cat of CATEGORIES) if (!cat.qualifies) dealt[cat.id] = take(left.slice(0, HAND));
+    for (const cat of CATEGORIES) if (!cat.qualifies) dealt[cat.id] = take(draw(left, HAND));
     const rounds = CATEGORIES.map(cat => ({cat: cat.id, hand: dealt[cat.id].map(c => c.id), pick: null, gap: null}));
     return {version: 1, seed, pool: poolId || POOLS[0].id, rounds};
   }
@@ -144,28 +164,47 @@ const TapOne = (function tapOneFactory() {
     const all = getCands(poolId), some = typeof draftCands === 'function' ? draftCands(poolId) : all;
     return some.length >= HAND * ROUNDS ? some : all;
   }
-  function fresh(poolId) { return buildRun(newSeed(), runCands(poolId), poolId); }
+  // Every round must be playable: enough characters, and a real choice in the magic, villain and tech rounds.
+  function playable(poolId) {
+    const all = getCands(poolId);
+    return all.length >= HAND * ROUNDS && CATEGORIES.every(cat => !cat.qualifies || all.filter(cat.qualifies).length >= 2);
+  }
+  function godCap() {
+    return typeof draftGodCap === 'function' && draftGodCap() ? {max: DA_TIER_FILTER.GOD_CAP, is: DA_TIER_FILTER.isGod} : null;
+  }
+  // null when a mix is too small to deal a run.
+  function fresh(poolId) { return isMix(poolId) && !playable(poolId) ? null : buildRun(newSeed(), runCands(poolId), poolId, godCap()); }
   function loadRun(poolId) {
     const run = readJSON(RUN_KEY + '.' + poolId);
     const ids = new Set(getCands(poolId).map(c => c.id));
     return validRun(run, poolId) && run.rounds.every(r => r.hand.every(id => ids.has(id))) ? run : fresh(poolId);
   }
   function newState() {
-    const saved = readJSON(POOL_KEY), pool = POOLS.some(p => p.id === saved) ? saved : POOLS[0].id;
+    const saved = readJSON(POOL_KEY), pool = isMix(saved) ? mixId() : POOLS.some(p => p.id === saved) ? saved : POOLS[0].id;
     return {pool, run: loadRun(pool), copied: false};
   }
-  function save(state) { writeJSON(RUN_KEY + '.' + state.pool, state.run); }
+  function save(state) { if (state.run) writeJSON(RUN_KEY + '.' + state.pool, state.run); }
   function lookupFn(poolId) { const map = new Map(getCands(poolId || POOLS[0].id).map(c => [c.id, c])); return id => map.get(id); }
   function choose(state, id) {
+    if (!state.run) return {accepted: false, reason: 'Choose more pools first.'};
     const result = pick(state.run, id, lookupFn(state.pool));
     if (result.accepted) { if (done(state.run)) recordBest(state.pool, total(state.run)); save(state); }
     return result;
   }
   function again(state) { state.run = fresh(state.pool); state.copied = false; save(state); }
   function setPool(state, poolId) {
-    if (!POOLS.some(p => p.id === poolId) || poolId === state.pool) return;
+    if (poolId === 'mix') poolId = mixId();
+    if (!(isMix(poolId) || POOLS.some(p => p.id === poolId)) || poolId === state.pool) return;
     state.pool = poolId; state.run = loadRun(poolId); state.copied = false; writeJSON(POOL_KEY, poolId);
   }
+
+  // The pools in the player's mix, remembered on this device. Everything until they choose.
+  function mixId() {
+    const saved = readJSON(MIX_KEY);
+    return mashupPoolId(Array.isArray(saved) ? saved : mixPools());
+  }
+  function mixSources(state) { return mashupSources(isMix(state.pool) ? state.pool : mixId()); }
+  function setMix(state, sources) { writeJSON(MIX_KEY, sources); setPool(state, 'mix'); }
 
   // ----- rendering -----
   // Original generic glyphs, one per category (24x24, drawn with currentColor).
@@ -245,20 +284,28 @@ const TapOne = (function tapOneFactory() {
     };
     requestAnimationFrame(tick);
   }
+  let tiersOpen = false; // every click redraws the page; keep the panel the way the player left it
+  const keepOpen = on => { tiersOpen = !!on; };
   function poolSwitchHTML(state) {
     return '<div class="to-pools" role="group" aria-label="Roster">' + POOLS.map(p =>
-      '<button type="button" class="btn small" data-act="tap-pool" data-pool="' + p.id + '" aria-pressed="' + (state.pool === p.id) + '">' + esc(p.label) + '</button>').join('') + '</div>';
+      '<button type="button" class="btn small" data-act="tap-pool" data-pool="' + p.id + '" aria-pressed="' + (state.pool === p.id) + '">' + esc(p.label) + '</button>').join('')
+      + '<button type="button" class="btn small" data-act="tap-pool" data-pool="mix" aria-pressed="' + isMix(state.pool) + '">Mix</button></div>';
+  }
+  // The draft settings sit under the cards, so the round itself stays at the top of the screen.
+  function settingsHTML(state) {
+    return (isMix(state.pool) && typeof poolMixPanel === 'function' ? poolMixPanel({selected: mixSources(state), sources: mixPools(), scope: 'tap', available: draftCands(state.pool).length,
+        title: 'Choose your mix', note: 'Characters are dealt from every pool you switch on. Changing this opens another run.'}) : '')
+      + (typeof tierFilterPanel === 'function' ? '<details class="to-tiers"' + (tiersOpen ? ' open' : '') + ' ontoggle="TapOne.keepOpen(this.open)"><summary>Power tiers and God-tier limit</summary>' + tierFilterPanel(state.pool, 'tap') + '</details>' : '');
   }
   function render(state) {
     const look = lookupFn(state.pool), run = state.run;
     return '<section class="to-shell">'
       + '<div class="mode-intro panel"><b>Tap One</b><span>Eight categories, four characters each. Tap the one who is best at it. Your score is how far you land from the best pick, so 0 is a perfect build.</span></div>'
       + poolSwitchHTML(state)
-      + (typeof tierFilterPanel === 'function' ? '<details class="to-tiers"><summary>Power tiers</summary>' + tierFilterPanel(state.pool, 'tap') + '</details>' : '')
-      + (done(run) ? resultHTML(run, state, look) : playHTML(run, look)) + '</section>';
+      + (!run ? '<div class="panel empty-state">These pools cannot deal all eight rounds. Add another pool below.</div>' : done(run) ? resultHTML(run, state, look) : playHTML(run, look)) + settingsHTML(state) + '</section>';
   }
 
-  return {POOLS, ROUNDS, HAND, CATEGORIES, isVillain, setPool, buildRun, gapFor, pick, current, total, done, titleFor, shareText,
+  return {POOLS, mixPools, mixSources, setMix, playable, keepOpen, ROUNDS, HAND, CATEGORIES, isVillain, setPool, buildRun, gapFor, pick, current, total, done, titleFor, shareText,
     validRun, newState, choose, again, render, best, lookupFn, flash, afterRender};
 })();
 if (typeof module !== 'undefined' && module.exports) module.exports = TapOne;

@@ -1,4 +1,6 @@
-/* Draft Anything: deterministic daily 3x3 character puzzle and persistent archive. No paid AI calls. */
+/* Draft Anything: deterministic daily 3x3 character puzzle and persistent archive. No paid AI calls.
+ * The daily puzzle is the same for everybody, so the draft settings never touch it. The custom grid beside it
+ * (owner request 2027-01-02) is a private puzzle built from the player's own pools, power tiers and God-tier limit. */
 const DailyGrid = (function dailyGridFactory() {
   'use strict';
   const START = '2026-11-09';
@@ -100,15 +102,56 @@ const DailyGrid = (function dailyGridFactory() {
     record.cells[index]=result;
     return {accepted:true,result};
   }
+  // ---------- custom grid ----------
+  const CUSTOM_KEY='da.daily-grid.custom.v1',CUSTOM_POOLS_KEY='da.daily-grid.custom-pools.v1',MIN_ANSWERS=3;
+  function readStore(key){ try { return JSON.parse(localStorage.getItem(key)||'null'); } catch { return null; } }
+  function writeStore(key,value){ try { localStorage.setItem(key,JSON.stringify(value)); } catch {} }
+  function customSources(){ return typeof MASHUP_SOURCES!=='undefined'?MASHUP_SOURCES:POOL_IDS; }
+  function customPools(){ const saved=readStore(CUSTOM_POOLS_KEY); return Array.isArray(saved)?customSources().filter(x=>saved.includes(x)):customSources().slice(); }
+  function customCands(pool){ return typeof draftCands==='function'?draftCands(pool):getCands(pool); }
+  function customCapOn(){ return typeof draftGodCap==='function'&&draftGodCap(); }
+  // Three random pools by three random traits, every square with at least three answers the settings allow. With the
+  // God-tier limit on, only other characters are counted, so the limit can never make a square impossible.
+  function buildCustom(pools,rand) {
+    const random=rand||Math.random,seed=()=>Math.floor(random()*4294967295)+1;
+    const index={spd:0,agi:1,str:2,siz:3,lep:4,end:5,tch:6,acc:7,ref:8,iq:9,clu:10,ldr:11},capped=customCapOn();
+    const good={};
+    for(const pool of pools) {
+      const list=customCands(pool).filter(c=>c.pool===pool&&Array.isArray(c.a)&&!(capped&&DA_TIER_FILTER.isGod(c)));
+      good[pool]=new Set(TRAITS.filter(t=>list.filter(c=>c.a[index[t.key]]>=t.min).length>=MIN_ANSWERS).map(t=>t.key));
+    }
+    for(const rows of permute(combinations(pools),seed())) {
+      const shared=TRAITS.filter(t=>rows.every(pool=>good[pool].has(t.key)));
+      if(shared.length<3)continue;
+      return {version:1,date:'custom',custom:true,rows:permute(rows,seed()),cols:permute(shared,seed()).slice(0,3).map(x=>({key:x.key,min:x.min,label:x.label}))};
+    }
+    return null;
+  }
+  function customRecord() {
+    const saved=readStore(CUSTOM_KEY),p=saved&&saved.puzzle;
+    if(p&&p.custom&&Array.isArray(p.rows)&&p.rows.length===3&&p.rows.every(x=>customSources().includes(x))&&Array.isArray(p.cols)&&p.cols.length===3
+      &&p.cols.every(c=>Object.hasOwn(traitByKey,c?.key))&&saved.cells&&typeof saved.cells==='object')return saved;
+    return null;
+  }
+  function newCustom(state) {
+    const puzzle=buildCustom(customPools());
+    writeStore(CUSTOM_KEY,puzzle?{puzzle,cells:{}}:null);
+    state.target=null;state.query='';
+  }
+  function setCustom(state,on) {
+    state.custom=!!on;state.target=null;state.query='';state.archiveOpen=false;
+    if(on&&!customRecord())newCustom(state);
+  }
+  function setCustomPools(state,pools) { writeStore(CUSTOM_POOLS_KEY,pools);newCustom(state); }
   function longDate(day) {
     return new Intl.DateTimeFormat('en-US',{month:'long',day:'numeric',year:'numeric',timeZone:'UTC'}).format(new Date(day+'T12:00:00Z'));
   }
   function newState() { return {date:today(),target:null,query:'',archiveOpen:false,archivePage:0}; }
-  function candidates(query) {
+  function candidates(query,custom) {
     const term=String(query||'').trim().toLowerCase();
     if(term.length<2)return [];
     const all=[];
-    for(const id of POOL_IDS) for(const c of getCands(id)) if(c.n.toLowerCase().includes(term)) all.push(c);
+    for(const id of custom||POOL_IDS) for(const c of custom?customCands(id):getCands(id)) if(c.n.toLowerCase().includes(term)) all.push(c);
     return all.sort((a,b)=>{
       const aStart=a.n.toLowerCase().startsWith(term)?0:1;
       const bStart=b.n.toLowerCase().startsWith(term)?0:1;
@@ -140,11 +183,11 @@ const DailyGrid = (function dailyGridFactory() {
     if(state.target==null)return '<div class="dg-help panel"><b>How to play</b><p>Select a square and search the existing talent pools for someone who matches both the row and column. You have one guess per square. A wrong answer locks it. Characters cannot be reused.</p></div>';
     const i=state.target,c=record.cells[i],p=record.puzzle,row=getPool(p.rows[Math.floor(i/3)])?.short||p.rows[Math.floor(i/3)],col=p.cols[i%3];
     if(c)return '<div class="dg-help panel"><div class="row" style="justify-content:space-between"><b>'+esc(c.name)+'</b><button class="btn small" data-act="grid-close">Close</button></div><p class="'+(c.ok?'dg-yes':'dg-no')+'">'+esc(c.reason)+'</p></div>';
-    const results=candidates(state.query);
+    const results=candidates(state.query,state.custom?customPools():null);
     return '<div class="dg-picker panel"><div class="row" style="justify-content:space-between"><b>'+esc(row)+' × '+esc(col.label)+' '+col.min+'+</b><button class="btn small" data-act="grid-close">Cancel</button></div>'
       +'<label class="field-label" for="dg-query"><span>Find a character</span><input id="dg-query" type="text" autocomplete="off" placeholder="Type at least 2 letters..." data-input="grid-query" value="'+esc(state.query)+'"></label>'
       +'<p class="note">Guesses are final. The list does not filter by eligibility.</p>'
-      +(state.query.trim().length<2?'<p class="note">Search all seven original talent pools.</p>':results.length
+      +(state.query.trim().length<2?'<p class="note">'+(state.custom?'Search the pools and power tiers in your settings.':'Search all seven original talent pools.')+'</p>':results.length
         ?'<div class="dg-results">'+results.map(c=>'<button class="dg-result" data-act="grid-guess" data-cid="'+esc(c.id)+'" type="button">'+avatar(c)+'<span class="dg-result-copy"><b>'+esc(c.n)+'</b><small>'+esc(getPool(c.pool)?.short||c.pool)+'</small></span><span aria-hidden="true">Select</span></button>').join('')+'</div>'
         :'<p class="note">No matching characters.</p>')+'</div>';
   }
@@ -164,16 +207,40 @@ const DailyGrid = (function dailyGridFactory() {
      +(items||'<p class="note">Earlier grids appear after the first day.</p>')
      +'<div class="row dg-pages"><button class="btn small" data-act="grid-newer" '+(!safePage?'disabled':'')+'>Newer</button><span class="note">Page '+(safePage+1)+' of '+(maxPage+1)+'</span><button class="btn small" data-act="grid-older" '+(safePage>=maxPage?'disabled':'')+'>Older</button></div></div>';
   }
+  function switchHTML(state) {
+    return '<div class="to-pools" role="group" aria-label="Which grid"><button type="button" class="btn small" data-act="grid-mode" data-v="daily" aria-pressed="'+!state.custom+'">Daily grid</button>'
+      +'<button type="button" class="btn small" data-act="grid-mode" data-v="custom" aria-pressed="'+!!state.custom+'">Custom grid</button></div>';
+  }
+  function renderCustom(state) {
+    const record=customRecord(),pools=customPools(),sc=record&&score(record);
+    return '<section class="dg-shell">'
+      +'<div class="mode-intro panel"><b>Custom Grid</b><span>A private nine-square puzzle built from your own settings. The shared daily grid stays the same for everybody.</span></div>'+switchHTML(state)
+      +'<div class="dg-head"><div><div class="eyebrow">Custom grid</div><h2 class="h">Your settings</h2></div><div class="row"><button class="btn small" data-act="grid-new">New grid</button><button class="btn small" data-act="grid-share" '+(!sc||!sc.attempts?'disabled':'')+'>Share</button></div></div>'
+      +(record?boardHTML(record,state)+pickerHTML(record,state):'<div class="panel empty-state">No grid fits these settings. Choose at least three pools, or switch a power tier back on.</div>')
+      +poolMixPanel({selected:pools,sources:customSources(),scope:'grid',min:3,available:pools.reduce((n,p)=>n+customCands(p).length,0),title:'Talent pools',note:'Choose which universes can appear. Changing this makes a new custom grid.'})
+      +tierFilterPanel(null,'grid')+'</section>';
+  }
   function render(state) {
+    if(state.custom)return renderCustom(state);
     const current=today();
     if(!validDay(state.date,current)) { state.date=current;state.target=null;state.query=''; }
     const record=recordFor(state.date),sc=score(record),isToday=state.date===current;
     return '<section class="dg-shell">'
-      +'<div class="mode-intro panel"><b>Daily Grid</b><span>One shared nine-square puzzle each day, inspired by intersection trivia. Choose a character who satisfies both clues. New puzzles arrive at midnight Eastern.</span></div>'
+      +'<div class="mode-intro panel"><b>Daily Grid</b><span>One shared nine-square puzzle each day, inspired by intersection trivia. Choose a character who satisfies both clues. New puzzles arrive at midnight Eastern.</span></div>'+switchHTML(state)
       +'<div class="dg-head"><div><div class="eyebrow">Grid #'+record.puzzle.number+' · '+esc(isToday?'Today':'Archive')+'</div><h2 class="h">'+esc(longDate(state.date))+'</h2></div><div class="row"><button class="btn small" data-act="grid-today" '+(isToday?'disabled':'')+'>Today</button><button class="btn small" data-act="grid-archive" aria-pressed="'+state.archiveOpen+'">'+(state.archiveOpen?'Hide archive':'Past grids')+'</button><button class="btn small" data-act="grid-share" '+(!sc.attempts?'disabled':'')+'>Share</button></div></div>'
       +boardHTML(record,state)+pickerHTML(record,state)+archiveHTML(state,current)+'</section>';
   }
   function choose(state,id) {
+    if(state.custom) {
+      const mine=customRecord(),pick=customPools().flatMap(pool=>customCands(pool)).find(x=>x.id===id);
+      if(!mine)return {accepted:false,reason:'Make a new grid first.'};
+      if(pick&&customCapOn()&&DA_TIER_FILTER.isGod(pick)&&!mine.cells[state.target]
+        &&Object.values(mine.cells).filter(x=>{const c=x&&getCands(x.pool).find(y=>y.id===x.id);return c&&DA_TIER_FILTER.isGod(c);}).length>=DA_TIER_FILTER.GOD_CAP)
+        return {accepted:false,reason:'God-tier limit: at most '+DA_TIER_FILTER.GOD_CAP+' God-tier answers per grid.'};
+      const made=attempt(mine,state.target,pick);
+      if(made.accepted) {writeStore(CUSTOM_KEY,mine);state.target=null;state.query='';}
+      return made;
+    }
     if(!validDay(state.date))return {accepted:false,reason:'That day is not available.'};
     const record=recordFor(state.date),candidate=POOL_IDS.flatMap(pool=>getCands(pool)).find(x=>x.id===id);
     const answer=attempt(record,state.target,candidate);
@@ -181,11 +248,11 @@ const DailyGrid = (function dailyGridFactory() {
     return answer;
   }
   function shareText(day) {
-    const record=recordFor(day),s=score(record);
-    return 'Draft Anything · Daily Grid #'+record.puzzle.number+' ('+day+')\n'
+    const custom=day==='custom',record=custom?customRecord():recordFor(day),s=score(record);
+    return 'Draft Anything · '+(custom?'Custom Grid':'Daily Grid #'+record.puzzle.number+' ('+day+')')+'\n'
       +[0,1,2].map(r=>[0,1,2].map(c=>{const answer=record.cells[r*3+c];return answer?(answer.ok?'🟩':'🟥'):'⬜';}).join('')).join('\n')
       +'\n'+s.correct+'/9 correct · '+s.attempts+'/9 played';
   }
-  return {START,POOL_IDS,TRAITS,today,validDay,isoDay,daysSinceStart,puzzle,recordFor,score,evaluate,attempt,newState,render,choose,shareText,longDate};
+  return {START,POOL_IDS,TRAITS,today,validDay,isoDay,daysSinceStart,puzzle,recordFor,score,evaluate,attempt,newState,render,choose,shareText,longDate,customSources,customPools,buildCustom,newCustom,setCustom,setCustomPools,customRecord};
 })();
 if (typeof module !== 'undefined' && module.exports) module.exports = DailyGrid;

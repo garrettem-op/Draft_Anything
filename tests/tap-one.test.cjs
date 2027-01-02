@@ -117,7 +117,7 @@
   }
   const mcuById = new Map(mcu.map(c => [c.id, c])), mcuLook = id => mcuById.get(id);
   assert.ok(T.isVillain(mcu[0]) && !T.isVillain(mcu[1]), 'MCU villains come from the villains group');
-  assert.deepEqual(T.POOLS.map(p => p.id), ['dc', 'mcu']);
+  assert.deepEqual(T.POOLS.map(p => p.id), ['dc', 'mcu', 'games', 'toons', 'starwars', 'muppets', 'actionmovies']);
   for (let seed = 1; seed <= 200; seed++) {
     const r = T.buildRun(seed, mcu, 'mcu');
     assert.equal(r.pool, 'mcu');
