@@ -246,7 +246,7 @@ export function figure(s,o={}){LO=!!o.lo;const P=Z(),H=(...a)=>add(P,'head',...a
 const HEADS={2:[[43,2,21]],3:[[-36,9,18],[36,9,18]],6:[[-37,12,15],[37,12,15],[-24,-30,14],[24,-30,14],[0,-40,13]]};
 export const U=.024,torsoWidth=s=>Math.min(.44,15*U*Math.max(.8,Math.min(1.5,s.bulk||1)));
 // The front of the figure as the game draws it in 2D: head on the right half, body on the left. draw = avatars.js draw().
-export function front(s,draw){const c=document.createElement('canvas');c.width=512;c.height=256;const g=c.getContext('2d'),q={skin:TOY,face:'plain',ears:'none',bulk:1,...s,height:1.12,back:null,prop:null,tail:0,shell:0,tentacles:0,heads:0,lure:null,flat:1,arms4:0,comb:0,spikes:0,horn:0,ghostly:0,shoulders:null,ruff:null,gown:0,bell:0,top:null,crest:null,claws:0};
+export function front(s,draw){const c=document.createElement('canvas');c.width=512;c.height=256;const g=c.getContext('2d'),q={skin:TOY,face:'plain',ears:'none',bulk:1,...s,height:1.12,back:null,prop:null,tail:0,shell:0,tentacles:0,heads:0,lure:null,flat:1,arms4:0,comb:0,spikes:0,horn:0,ghostly:0,shoulders:null,ruff:null,gown:0,bell:0,top:null,crest:null,twin:null,claws:0};
  const half=(x,o,f)=>{g.save();g.beginPath();g.rect(x,0,256,256);g.clip();f();draw(g,o,0,0,100,{bust:x>0});g.restore()};
  // 64 x 64 units each: the body from y -4 to 60, the head from -54 to 10 (a bust is drawn 21 lower)
  half(0,{...q,aura:null,face:'plain',headgear:null,hairStyle:'none',ears:'none',robe:s.gown?null:s.robe||null,...(s.gown?{legs:s.robe,boots:s.robe}:{})},()=>{g.translate(128,16+22.5*4);g.scale(4.6*torsoWidth(s)/(15*U*q.bulk),4.7);g.translate(0,-24)});

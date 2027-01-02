@@ -245,7 +245,10 @@
     const n = parseInt(hex.slice(1), 16), ch = sh => clamp(Math.round(((n >> sh) & 255) * f), 0, 255);
     return 'rgb(' + ch(16) + ',' + ch(8) + ',' + ch(0) + ')';
   }
+  // Two people who fight as one (Ice Climbers): twin=<colour> is the partner's outfit. They stand half a step behind.
+  const mates = new WeakMap(), mateOf = s => { if (!mates.has(s)) mates.set(s, { ...s, twin: null, outfit: s.twin, helm: s.headgear ? s.twin : s.helm, sleeves: s.twin, aura: null }); return mates.get(s); };
   function draw(c, s, x, y, h, o = {}) {
+    if (s.twin && !o.bust) { const k = h / 100 * clamp(s.height, .7, 1.25) / 1.12; draw(c, mateOf(s), x - 22 * k, y - 3 * k, h, o); draw(c, { ...s, twin: null }, x + 17 * k, y, h, o); return; }
     const bust = !!o.bust, k = h / 100 * (bust ? 1 : clamp(s.height, .7, 1.25) / 1.12);
     c.save(); c.translate(x, y); c.scale(k, k); if (bust) c.translate(0, 21); else c.translate(0, (1.12 - clamp(s.height, .7, 1.25)) * 40);
     c.lineJoin = 'round'; c.lineCap = 'round'; c.strokeStyle = '#0c0c12'; c.lineWidth = bust ? 2 : 2.4;
@@ -815,7 +818,7 @@
     c.restore();
   }
 
-  const api = { spec, draw, AURA, LOOKS: Object.assign({}, LOOKS, MORE) };
+  const api = { spec, draw, mateOf, AURA, LOOKS: Object.assign({}, LOOKS, MORE) };
   if (root) root.DA_AVATARS = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : typeof globalThis !== 'undefined' ? globalThis : null);
