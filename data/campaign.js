@@ -910,13 +910,13 @@ function campaignCpuRoll(c,pos,v,index=0){
 // CPU surge policy, decided before any roll from eligibility and odds alone:
 //  'qualify' - the base character does not qualify; it is drafted only by attempting a surge,
 //  'boost'   - a legal pick surges only when no possible form can disqualify it and the expected
-//              power gain is positive (the CPU does not gamble a locked legal pick),
+//              power gain is positive, or the character was only offered for the form (the CPU does not gamble a locked legal pick),
 //  'none'    - no surge.
 function campaignCpuSurgePlan(c,rule,pos,v){
   if(!c||pos?.coach||typeof variantOptions!=='function'||typeof useVariantSurge!=='function'||!variantOptions(c).length)return 'none';
   if(!campaignPickAllowed(c,rule,pos,'cpu',v))return campaignFormQualifyChance(c,rule,pos,'cpu',v)>0?'qualify':'none';
   if(campaignFormQualifyChance(c,rule,pos,'cpu',v)<1)return 'none';
-  return variantOdds(c).reduce((n,x)=>n+x.power*x.percent/100,0)>0?'boost':'none';
+  return surgeWorthTaking(c)?'boost':'none';
 }
 // Rolls the CPU has already made this round: {id: form name}. Successful gambles are in snake.forms,
 // failed ones in snake.failed. Like the player's v.surge records, a recorded roll is final.

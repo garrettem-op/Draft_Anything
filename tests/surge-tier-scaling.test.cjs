@@ -35,3 +35,18 @@ test('the God-tier limit steps aside when God tier is the only tier, and only th
   assert.equal(json(`campaignUsableCount(getCands('mcu').filter(DA_TIER_FILTER.isGod),{godCap:true,tiers:['god']})`) > 4, true);
   assert.equal(json(`campaignUsableCount(getCands('mcu').filter(DA_TIER_FILTER.isGod),{godCap:true,tiers:['god','super']})`), 4);
 });
+
+test('a God tier only draft also offers characters whose Variant Surge reaches God tier, and every one of them gets there', () => {
+  const r = withTiers(['god'], `(()=>{const all=getCands('mashup'),T=DA_TIER_FILTER,list=draftCands('mashup',['god']),extra=list.filter(c=>!T.isGod(c)),brawl=SPORTS.brawl.pos.find(p=>!p.coach&&!p.bench&&!p.side).id;
+    return {names:extra.map(c=>c.n),gods:all.filter(T.isGod).every(c=>list.includes(c)),
+      missed:all.filter(c=>!list.includes(c)&&variantOdds(c).length).map(c=>c.n),
+      stuck:extra.filter(c=>!T.isGod(cpuVariantRoster('brawl',{[brawl]:c},'t')[brawl])).map(c=>c.n),
+      camp:campaignTierPool(all,{tiers:['god']}).length===list.length,room:contestCands({poolId:'mashup',rules:{tiers:['god']}}).length===list.length,
+      mixed:draftCands('mashup',['god','super']).every(c=>['god','super'].includes(T.tierOf(c))),off:draftCands('mashup',['powered']).some(c=>c.n==='Hulk')};})()`);
+  assert.ok(r.names.length >= 50 && r.names.includes('Hulk') && r.names.includes('Ben Tennyson'), r.names.join());
+  assert.equal(r.gods, true);
+  assert.deepEqual([r.missed, r.stuck], [[], []], 'everyone who can surge to God tier is offered, and a CPU always takes the surge');
+  assert.deepEqual([r.camp, r.room, r.mixed, r.off], [true, true, true, false], 'Campaign and rooms agree; other settings are unchanged');
+  const T = json("[DA_TIER_FILTER.panelHTML({tiers:['god']}),DA_TIER_FILTER.panelHTML({tiers:['god'],surges:false}),DA_TIER_FILTER.panelHTML({tiers:['god','super']})]");
+  assert.match(T[0], /God-tier form.*always reaches it/); assert.doesNotMatch(T[1], /always reaches/); assert.doesNotMatch(T[2], /God-tier form/);
+});
