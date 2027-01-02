@@ -18921,9 +18921,345 @@ const CHARACTER_ABILITY_RECORDS_BEN10 = {
     }
   ]
 };
+const CHARACTER_ABILITY_RECORDS_CHIN = {
+  "toons:Cosmo": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Fairies float and fly on small wings, and keep doing so even when their wands are taken away.",
+      "source": "https://fairlyoddparents.fandom.com/wiki/Fairy_Magic",
+      "continuity": "The Fairly OddParents (2001)",
+      "verification": "credible",
+      "audit": "2027-01-chin",
+      "limitation": "Reviewed when the character was added."
+    },
+    {
+      "tag": "magic",
+      "tags": [
+        "spellcaster"
+      ],
+      "kind": "spellcaster",
+      "feat": "Grants wishes with a flick of his star-tipped wand, from a glass of water to a changed planet.",
+      "source": "https://fairlyoddparents.fandom.com/wiki/Fairy_Magic",
+      "continuity": "The Fairly OddParents (2001)",
+      "verification": "credible",
+      "audit": "2027-01-chin",
+      "limitation": "Reviewed when the character was added."
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "Poofs himself and whoever he takes along to any place, other planets included.",
+      "source": "https://fairlyoddparents.fandom.com/wiki/Fairy_Magic",
+      "continuity": "The Fairly OddParents (2001)",
+      "verification": "credible",
+      "audit": "2027-01-chin",
+      "limitation": "Reviewed when the character was added."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Fairies heal themselves quickly with magic, and can mend people and broken things too.",
+      "source": "https://fairlyoddparents.fandom.com/wiki/Fairy_Magic",
+      "continuity": "The Fairly OddParents (2001)",
+      "verification": "credible",
+      "audit": "2027-01-chin",
+      "limitation": "Reviewed when the character was added."
+    }
+  ],
+  "toons:Wanda": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Floats beside Timmy on small wings in every episode, wand or no wand.",
+      "source": "https://fairlyoddparents.fandom.com/wiki/Fairy_Magic",
+      "continuity": "The Fairly OddParents (2001)",
+      "verification": "credible",
+      "audit": "2027-01-chin",
+      "limitation": "Reviewed when the character was added."
+    },
+    {
+      "tag": "magic",
+      "tags": [
+        "spellcaster"
+      ],
+      "kind": "spellcaster",
+      "feat": "Her wand turns a spoken wish into fact, and she knows the rule book that limits it by heart.",
+      "source": "https://fairlyoddparents.fandom.com/wiki/Fairy_Magic",
+      "continuity": "The Fairly OddParents (2001)",
+      "verification": "credible",
+      "audit": "2027-01-chin",
+      "limitation": "Reviewed when the character was added."
+    },
+    {
+      "tag": "teleport",
+      "tags": [
+        "self-teleport"
+      ],
+      "kind": "self-teleport",
+      "feat": "Poofs herself, Timmy and whole rooms from one place to another in a cloud of pink.",
+      "source": "https://fairlyoddparents.fandom.com/wiki/Fairy_Magic",
+      "continuity": "The Fairly OddParents (2001)",
+      "verification": "credible",
+      "audit": "2027-01-chin",
+      "limitation": "Reviewed when the character was added."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Mends herself with magic in moments, and repairs people and things for her godson.",
+      "source": "https://fairlyoddparents.fandom.com/wiki/Fairy_Magic",
+      "continuity": "The Fairly OddParents (2001)",
+      "verification": "credible",
+      "audit": "2027-01-chin",
+      "limitation": "Reviewed when the character was added."
+    }
+  ],
+  "toons:The Crimson Chin": [
+    {
+      "tag": "flight",
+      "tags": [
+        "natural-flight"
+      ],
+      "kind": "natural-flight",
+      "feat": "Flies over Chincinnati under his own power with one fist, and the chin, out in front.",
+      "source": "https://featuredanimation.com/crimson-chin",
+      "continuity": "The Fairly OddParents (2001)",
+      "verification": "credible",
+      "audit": "2027-01-chin",
+      "limitation": "Reviewed when the character was added."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "Healing is on the list of his superpowers, next to strength and invulnerability.",
+      "source": "https://featuredanimation.com/crimson-chin",
+      "continuity": "The Fairly OddParents (2001)",
+      "verification": "credible",
+      "audit": "2027-01-chin",
+      "limitation": "Reviewed when the character was added."
+    }
+  ],
+  "toons:Mermaid Man": [
+    {
+      "tag": "aquatic",
+      "tags": [
+        "water-breathing"
+      ],
+      "kind": "water-breathing",
+      "feat": "Lives on the sea floor, throws balls of water and calls the creatures of the deep to help.",
+      "source": "https://en.wikipedia.org/wiki/Mermaid_Man_and_Barnacle_Boy",
+      "continuity": "SpongeBob SquarePants (1999)",
+      "verification": "credible",
+      "audit": "2027-01-chin",
+      "limitation": "Reviewed when the character was added."
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "Carries a utility belt whose beam shrinks people and buildings until somebody turns the dial back.",
+      "source": "https://en.wikipedia.org/wiki/Mermaid_Man_and_Barnacle_Boy",
+      "continuity": "SpongeBob SquarePants (1999)",
+      "verification": "credible",
+      "audit": "2027-01-chin",
+      "limitation": "Reviewed when the character was added."
+    }
+  ],
+  "toons:Barnacle Boy": [
+    {
+      "tag": "aquatic",
+      "tags": [
+        "water-breathing"
+      ],
+      "kind": "water-breathing",
+      "feat": "A hero who lives on the sea floor, throws balls of water and calls sea creatures with his partner.",
+      "source": "https://en.wikipedia.org/wiki/Mermaid_Man_and_Barnacle_Boy",
+      "continuity": "SpongeBob SquarePants (1999)",
+      "verification": "credible",
+      "audit": "2027-01-chin",
+      "limitation": "Reviewed when the character was added."
+    }
+  ],
+  "games:Ice Climbers": [
+    {
+      "tag": "ice",
+      "tags": [
+        "ice-control"
+      ],
+      "kind": "ice-control",
+      "feat": "Blow a blizzard from their hands, knock blocks of ice along the ground and call up a whole iceberg.",
+      "source": "https://www.ssbwiki.com/Ice_Climbers",
+      "continuity": "Ice Climber (1985)",
+      "verification": "credible",
+      "audit": "2027-01-chin",
+      "limitation": "Reviewed when the character was added."
+    }
+  ],
+  "games:Roy": [
+    {
+      "tag": "fire",
+      "tags": [
+        "fire-control"
+      ],
+      "kind": "fire-control",
+      "feat": "The Binding Blade throws fire at range, and his Flare Blade ends in an explosion of flame.",
+      "source": "https://fireemblemwiki.org/wiki/Binding_Blade",
+      "continuity": "Fire Emblem: The Binding Blade (2002)",
+      "verification": "credible",
+      "audit": "2027-01-chin",
+      "limitation": "Reviewed when the character was added."
+    },
+    {
+      "tag": "healing",
+      "tags": [
+        "self-regeneration"
+      ],
+      "kind": "self-regeneration",
+      "feat": "As long as he bears the Binding Blade it restores his wounds, in the middle of a battle if need be.",
+      "source": "https://fireemblemwiki.org/wiki/Binding_Blade",
+      "continuity": "Fire Emblem: The Binding Blade (2002)",
+      "verification": "credible",
+      "audit": "2027-01-chin",
+      "limitation": "Reviewed when the character was added."
+    }
+  ],
+  "games:Slippy Toad": [
+    {
+      "tag": "flight",
+      "tags": [
+        "pilot"
+      ],
+      "kind": "pilot",
+      "feat": "Flies an Arwing with the Star Fox team through the whole Lylat war, if never as its best pilot.",
+      "source": "https://en.wikipedia.org/wiki/List_of_Star_Fox_characters",
+      "continuity": "Star Fox 64 (1997)",
+      "verification": "credible",
+      "audit": "2027-01-chin",
+      "limitation": "Reviewed when the character was added."
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "Designed the Landmaster, the Blue-Marine and most of the team's gear, and scans each boss for its weak point.",
+      "source": "https://en.wikipedia.org/wiki/List_of_Star_Fox_characters",
+      "continuity": "Star Fox 64 (1997)",
+      "verification": "credible",
+      "audit": "2027-01-chin",
+      "limitation": "Reviewed when the character was added."
+    }
+  ],
+  "games:Peppy Hare": [
+    {
+      "tag": "flight",
+      "tags": [
+        "pilot"
+      ],
+      "kind": "pilot",
+      "feat": "Ace pilot of James McCloud's first Star Fox team and then of Fox's, in an Arwing both times.",
+      "source": "https://en.wikipedia.org/wiki/List_of_Star_Fox_characters",
+      "continuity": "Star Fox 64 (1997)",
+      "verification": "credible",
+      "audit": "2027-01-chin",
+      "limitation": "Reviewed when the character was added."
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "Flies an Arwing and fights with its lasers, shield and the blaster at his belt, as all his team do.",
+      "source": "https://en.wikipedia.org/wiki/List_of_Star_Fox_characters",
+      "continuity": "Star Fox 64 (1997)",
+      "verification": "credible",
+      "audit": "2027-01-chin",
+      "limitation": "Reviewed when the character was added."
+    }
+  ],
+  "starwars:Dash Rendar": [
+    {
+      "tag": "flight",
+      "tags": [
+        "pilot"
+      ],
+      "kind": "pilot",
+      "feat": "Flies the Outrider through asteroid fields and the Skyhook, a snowspeeder at Hoth, and straps on a jetpack.",
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_Shadows_of_the_Empire_(video_game)",
+      "continuity": "Star Wars: Shadows of the Empire (1996 video game)",
+      "verification": "credible",
+      "audit": "2027-01-chin",
+      "limitation": "Reviewed when the character was added."
+    },
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "Works with a jetpack, a blaster with exchangeable settings, panels that swallow blaster fire and a droid.",
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_Shadows_of_the_Empire_(video_game)",
+      "continuity": "Star Wars: Shadows of the Empire (1996 video game)",
+      "verification": "credible",
+      "audit": "2027-01-chin",
+      "limitation": "Reviewed when the character was added."
+    },
+    {
+      "tag": "stealth",
+      "tags": [
+        "infiltration"
+      ],
+      "kind": "infiltration",
+      "feat": "Gets into the palace of Prince Xizor through its sewers, past the guard of the largest crime syndicate there is.",
+      "source": "https://en.wikipedia.org/wiki/Star_Wars:_Shadows_of_the_Empire_(video_game)",
+      "continuity": "Star Wars: Shadows of the Empire (1996 video game)",
+      "verification": "credible",
+      "audit": "2027-01-chin",
+      "limitation": "Reviewed when the character was added."
+    }
+  ],
+  "mcu:Aldrich Killian": [
+    {
+      "tag": "tech",
+      "tags": [
+        "gadgets"
+      ],
+      "kind": "gadgets",
+      "feat": "Founder of A.I.M., whose laboratories turn the Extremis formula into soldiers and refit a captured suit of armour.",
+      "source": "https://en.wikipedia.org/wiki/Aldrich_Killian",
+      "continuity": "Iron Man 3 (2013)",
+      "verification": "credible",
+      "audit": "2027-01-chin",
+      "limitation": "Reviewed when the character was added."
+    }
+  ]
+};
 const CHARACTER_ABILITIES = (() => {
   const merged = {};
-  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS, CHARACTER_ABILITY_RECORDS_EDITING_HUB, CHARACTER_ABILITY_RECORDS_VERIFY_DC_1, CHARACTER_ABILITY_RECORDS_VERIFY_DC_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_1, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_4, CHARACTER_ABILITY_RECORDS_VERIFY_FLASH_THOR, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_1, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_2, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_1, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_2, CHARACTER_ABILITY_RECORDS_VERIFY_HARRYPOTTER_1, CHARACTER_ABILITY_RECORDS_VERIFY_LOTR_1, CHARACTER_ABILITY_RECORDS_VERIFY_POKEMON_1, CHARACTER_ABILITY_RECORDS_VERIFY_MUPPETS_1, CHARACTER_ABILITY_RECORDS_VERIFY_OPEN_1, CHARACTER_ABILITY_RECORDS_BEASTS, CHARACTER_ABILITY_RECORDS_ROHIRRIM, CHARACTER_ABILITY_RECORDS_THEBOYS, CHARACTER_ABILITY_RECORDS_SHANGCHI, CHARACTER_ABILITY_RECORDS_DORMAMMU, CHARACTER_ABILITY_RECORDS_BEN10]) {
+  for (const block of [CHARACTER_ABILITY_RECORDS_CURATED, CHARACTER_ABILITY_RECORDS_AUDIT, CHARACTER_ABILITY_RECORDS_NEW_POOLS, CHARACTER_ABILITY_RECORDS_DISNEY, CHARACTER_ABILITY_RECORDS_ROUND3, CHARACTER_ABILITY_RECORDS_TELEPORT_SCAN, CHARACTER_ABILITY_RECORDS_FORCE_GODS, CHARACTER_ABILITY_RECORDS_CELESTIALS, CHARACTER_ABILITY_RECORDS_STREET_FIGHTER, CHARACTER_ABILITY_RECORDS_MORTAL_KOMBAT, CHARACTER_ABILITY_RECORDS_CAMPAIGN_DISPOSITIONS, CHARACTER_ABILITY_RECORDS_XMEN, CHARACTER_ABILITY_RECORDS_KNULL, CHARACTER_ABILITY_RECORDS_GHOST_RIDER, CHARACTER_ABILITY_RECORDS_DECEMBER_ROSTER, CHARACTER_ABILITY_RECORDS_ANIME, CHARACTER_ABILITY_RECORDS_MARVEL45, CHARACTER_ABILITY_RECORDS_TOONS45, CHARACTER_ABILITY_RECORDS_MIXED45, CHARACTER_ABILITY_RECORDS_BLACKORDER, CHARACTER_ABILITY_RECORDS_SPAWN, CHARACTER_ABILITY_RECORDS_CATCHUP_GAMES1, CHARACTER_ABILITY_RECORDS_ACTIONMOVIES, CHARACTER_ABILITY_RECORDS_INVINCIBLE, CHARACTER_ABILITY_RECORDS_ANIME_2A, CHARACTER_ABILITY_RECORDS_CATCHUP_STARWARS, CHARACTER_ABILITY_RECORDS_EDITING_HUB, CHARACTER_ABILITY_RECORDS_VERIFY_DC_1, CHARACTER_ABILITY_RECORDS_VERIFY_DC_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_1, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_2, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_3, CHARACTER_ABILITY_RECORDS_VERIFY_MCU_4, CHARACTER_ABILITY_RECORDS_VERIFY_FLASH_THOR, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_1, CHARACTER_ABILITY_RECORDS_VERIFY_GAMES_2, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_1, CHARACTER_ABILITY_RECORDS_VERIFY_TOONS_2, CHARACTER_ABILITY_RECORDS_VERIFY_HARRYPOTTER_1, CHARACTER_ABILITY_RECORDS_VERIFY_LOTR_1, CHARACTER_ABILITY_RECORDS_VERIFY_POKEMON_1, CHARACTER_ABILITY_RECORDS_VERIFY_MUPPETS_1, CHARACTER_ABILITY_RECORDS_VERIFY_OPEN_1, CHARACTER_ABILITY_RECORDS_BEASTS, CHARACTER_ABILITY_RECORDS_ROHIRRIM, CHARACTER_ABILITY_RECORDS_THEBOYS, CHARACTER_ABILITY_RECORDS_SHANGCHI, CHARACTER_ABILITY_RECORDS_DORMAMMU, CHARACTER_ABILITY_RECORDS_BEN10, CHARACTER_ABILITY_RECORDS_CHIN]) {
     for (const [id, facts] of Object.entries(block)) {
       const list = merged[id] || (merged[id] = []);
       // The first record for a tag is authoritative; audit records only add missing tags.
@@ -19372,6 +19708,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Dweller-in-Darkness": ["flight", "natural-flight", "psychic", "telepathy", "healing", "self-regeneration", "giants", "giant-sized"],
     "Great Protector": ["flight", "natural-flight", "magic", "innate-magic", "aquatic", "water-control", "healing", "self-regeneration", "giants", "giant-sized"],
     "Dormammu": ["flight", "natural-flight", "magic", "innate-magic", "psychic", "telepathy", "fire", "fire-control", "teleport", "self-teleport", "healing", "self-regeneration", "giants", "giant-sized"],
+    "Aldrich Killian": ["tech", "gadgets"],
     "Annihilus": ["flight", "natural-flight", "psychic", "telepathy", "tech", "gadgets", "teleport", "self-teleport", "healing", "self-regeneration"],
   }),
   toons: Object.freeze({
@@ -19509,6 +19846,12 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Bob Belcher": [],
     "Rick Sanchez": ["flight", "pilot", "tech", "gadgets", "inventor", "teleport", "portals", "teleports-others", "healing", "self-regeneration"],
     "Morty": ["tech", "gadgets", "teleport", "portals"],
+    "Timmy Turner": [],
+    "Cosmo": ["flight", "natural-flight", "magic", "spellcaster", "teleport", "self-teleport", "healing", "self-regeneration"],
+    "Wanda": ["flight", "natural-flight", "magic", "spellcaster", "teleport", "self-teleport", "healing", "self-regeneration"],
+    "The Crimson Chin": ["flight", "natural-flight", "healing", "self-regeneration"],
+    "Mermaid Man": ["aquatic", "water-breathing", "tech", "gadgets"],
+    "Barnacle Boy": ["aquatic", "water-breathing"],
     "Ben Tennyson": ["tech", "gadgets"],
     "Twilight Sparkle": ["flight", "natural-flight", "magic", "spellcaster", "teleport", "self-teleport"],
     "Rainbow Dash": ["flight", "natural-flight"],
@@ -19770,6 +20113,10 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Motaro": ["teleport", "self-teleport", "giants", "giant-sized"],
     "Wario": ["flight", "powered-flight", "fire", "fire-weapon"],
     "Spawn": ["flight", "powered-flight", "magic", "innate-magic", "psychic", "mind-control", "fire", "fire-control", "stealth", "invisibility", "teleport", "self-teleport", "healing", "self-regeneration"],
+    "Ice Climbers": ["ice", "ice-control"],
+    "Roy": ["fire", "fire-control", "healing", "self-regeneration"],
+    "Slippy Toad": ["flight", "pilot", "tech", "gadgets"],
+    "Peppy Hare": ["flight", "pilot", "tech", "gadgets"],
     "Sun Wukong": ["flight", "natural-flight", "magic", "spellcaster", "aquatic", "water-breathing", "fire", "fire-control", "stealth", "invisibility", "healing", "self-regeneration"],
   }),
   pokemon: Object.freeze({
@@ -19954,6 +20301,7 @@ const CHARACTER_ABILITY_TAGS = Object.freeze({
     "Grand Inquisitor": ["flight", "pilot", "psychic", "telekinesis", "mind-control"],
     "Reva": ["psychic", "telepathy", "telekinesis"],
     "Supreme Leader Snoke": ["psychic", "telepathy", "telekinesis", "electric", "electric-control"],
+    "Dash Rendar": ["flight", "pilot", "tech", "gadgets", "stealth", "infiltration"],
     "Han Solo": ["flight", "pilot", "stealth", "infiltration"],
     "Chewbacca": ["flight", "pilot"],
     "Lando Calrissian": ["flight", "pilot", "stealth", "infiltration"],
@@ -20631,7 +20979,7 @@ const CHARACTER_ABILITY_SOURCE_TIERS = Object.freeze({
   'journeytothewestresearch.com':'community', 'wikizilla.org':'community', 'maxroll.gg':'community', 'litcharts.com':'editorial', 'pcgamer.com':'editorial', 'tvline.com':'editorial', 'slashfilm.com':'editorial', 'fandomwire.com':'editorial',
   'cgw.com':'editorial', 'beforesandafters.com':'editorial',
   'writeups.org':'community', 'marveldirectory.com':'community',
-  'gamerguides.com':'community', 'comicbasics.com':'community', 'fortressofsolitude.co.za':'community',
+  'gamerguides.com':'community', 'academickids.com':'community', 'featuredanimation.com':'community', 'fireemblemwiki.org':'community', 'reddit.sudovanilla.org':'community', 'serebii.net':'community', 'starfox-online.net':'community', 'thegamer.com':'community', 'comicbasics.com':'community', 'fortressofsolitude.co.za':'community',
   'ranker.com':'community', 'autoassembly.org.uk':'community', 'dcuguide.com':'community', 'minecraft.wiki':'community',
   'mightyavengers.net':'community', 'marvelcodex.com':'community', 'uncannyxmen.net':'community', 'comicbookrealm.com':'community',
   'harrypotterstats.com':'community', 'comics.org':'community', 'vengeanceunbound.blogspot.com':'community',

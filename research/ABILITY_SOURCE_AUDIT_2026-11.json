@@ -1,19 +1,19 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "d0e24e9111a3a8aa586ae5f66d8d60607da91c8d0cdbda218ef205f94f5f86fa",
- "grants": 2605,
+ "indexDigest": "db2695a90b01b6c97f81fa6471fea4dec94a01d97d247ee500d19e36faa8bd0b",
+ "grants": 2629,
  "totals": {
   "owner-ruling": 38,
   "corroborated": 11,
-  "credible": 1546,
+  "credible": 1570,
   "needs-review": 755,
   "investigate": 0,
   "unsourced": 255
  },
  "checkedBy": {
   "owner": 38,
-  "review": 519,
+  "review": 543,
   "automated": 1793,
   "none": 255
  },
@@ -29,7 +29,7 @@
   "mcu": {
    "owner-ruling": 4,
    "corroborated": 0,
-   "credible": 240,
+   "credible": 241,
    "needs-review": 284,
    "investigate": 0,
    "unsourced": 91
@@ -37,7 +37,7 @@
   "toons": {
    "owner-ruling": 9,
    "corroborated": 11,
-   "credible": 107,
+   "credible": 120,
    "needs-review": 29,
    "investigate": 0,
    "unsourced": 25
@@ -53,7 +53,7 @@
   "games": {
    "owner-ruling": 2,
    "corroborated": 0,
-   "credible": 260,
+   "credible": 267,
    "needs-review": 79,
    "investigate": 0,
    "unsourced": 17
@@ -69,7 +69,7 @@
   "starwars": {
    "owner-ruling": 1,
    "corroborated": 0,
-   "credible": 144,
+   "credible": 147,
    "needs-review": 10,
    "investigate": 0,
    "unsourced": 22
@@ -135,7 +135,7 @@
   "flight": {
    "owner-ruling": 6,
    "corroborated": 0,
-   "credible": 250,
+   "credible": 256,
    "needs-review": 125,
    "investigate": 0,
    "unsourced": 73
@@ -143,7 +143,7 @@
   "magic": {
    "owner-ruling": 5,
    "corroborated": 2,
-   "credible": 183,
+   "credible": 185,
    "needs-review": 50,
    "investigate": 0,
    "unsourced": 14
@@ -159,7 +159,7 @@
   "aquatic": {
    "owner-ruling": 1,
    "corroborated": 4,
-   "credible": 44,
+   "credible": 46,
    "needs-review": 32,
    "investigate": 0,
    "unsourced": 38
@@ -167,7 +167,7 @@
   "fire": {
    "owner-ruling": 1,
    "corroborated": 3,
-   "credible": 120,
+   "credible": 121,
    "needs-review": 30,
    "investigate": 0,
    "unsourced": 15
@@ -175,7 +175,7 @@
   "ice": {
    "owner-ruling": 1,
    "corroborated": 0,
-   "credible": 81,
+   "credible": 82,
    "needs-review": 18,
    "investigate": 0,
    "unsourced": 9
@@ -191,7 +191,7 @@
   "tech": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 129,
+   "credible": 134,
    "needs-review": 92,
    "investigate": 0,
    "unsourced": 32
@@ -199,7 +199,7 @@
   "stealth": {
    "owner-ruling": 8,
    "corroborated": 0,
-   "credible": 153,
+   "credible": 154,
    "needs-review": 94,
    "investigate": 0,
    "unsourced": 4
@@ -207,7 +207,7 @@
   "teleport": {
    "owner-ruling": 7,
    "corroborated": 0,
-   "credible": 148,
+   "credible": 150,
    "needs-review": 49,
    "investigate": 0,
    "unsourced": 13
@@ -215,7 +215,7 @@
   "healing": {
    "owner-ruling": 1,
    "corroborated": 0,
-   "credible": 119,
+   "credible": 123,
    "needs-review": 122,
    "investigate": 0,
    "unsourced": 12
@@ -232,16 +232,16 @@
  "communityOnly": {
   "owner-ruling": 31,
   "corroborated": 1,
-  "credible": 1236,
+  "credible": 1260,
   "needs-review": 693,
   "investigate": 0,
   "unsourced": 0
  },
  "hosts": {
   "community\tminecraft.wiki": 7,
-  "community\ten.wikipedia.org": 688,
+  "community\ten.wikipedia.org": 699,
   "official\ttombraider.com": 1,
-  "community\t*.fandom.com": 1036,
+  "community\t*.fandom.com": 1044,
   "official\tstarwars.com": 33,
   "official\tmarvel.com": 14,
   "community\tvimeo.com": 1,
@@ -284,7 +284,7 @@
   "editorial\tgiantbomb.com": 7,
   "community\tassassinscreedwiki.accesstheanimus.com": 1,
   "community\twiki.leagueoflegends.com": 3,
-  "community\tssbwiki.com": 5,
+  "community\tssbwiki.com": 6,
   "community\tthewitcher3.wiki.fextralife.com": 2,
   "community\twikirby.com": 13,
   "community\tgame8.co": 1,
@@ -333,7 +333,9 @@
   "editorial\tlooper.com": 3,
   "editorial\tnerdist.com": 1,
   "editorial\tcgw.com": 2,
-  "community\twriteups.org": 1
+  "community\twriteups.org": 1,
+  "community\tfeaturedanimation.com": 2,
+  "community\tfireemblemwiki.org": 2
  },
  "conditions": [
   {
@@ -10267,6 +10269,19 @@
    "source": "https://marvelcinematicuniverse.fandom.com/wiki/Dormammu"
   },
   {
+   "id": "mcu:Aldrich Killian",
+   "pool": "mcu",
+   "character": "Aldrich Killian",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Aldrich_Killian"
+  },
+  {
    "id": "mcu:Annihilus",
    "pool": "mcu",
    "character": "Annihilus",
@@ -12222,6 +12237,175 @@
     "community"
    ],
    "source": "https://rickandmorty.fandom.com/wiki/Morty_Smith"
+  },
+  {
+   "id": "toons:Cosmo",
+   "pool": "toons",
+   "character": "Cosmo",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://fairlyoddparents.fandom.com/wiki/Fairy_Magic"
+  },
+  {
+   "id": "toons:Cosmo",
+   "pool": "toons",
+   "character": "Cosmo",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://fairlyoddparents.fandom.com/wiki/Fairy_Magic"
+  },
+  {
+   "id": "toons:Cosmo",
+   "pool": "toons",
+   "character": "Cosmo",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://fairlyoddparents.fandom.com/wiki/Fairy_Magic"
+  },
+  {
+   "id": "toons:Cosmo",
+   "pool": "toons",
+   "character": "Cosmo",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://fairlyoddparents.fandom.com/wiki/Fairy_Magic"
+  },
+  {
+   "id": "toons:Wanda",
+   "pool": "toons",
+   "character": "Wanda",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://fairlyoddparents.fandom.com/wiki/Fairy_Magic"
+  },
+  {
+   "id": "toons:Wanda",
+   "pool": "toons",
+   "character": "Wanda",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://fairlyoddparents.fandom.com/wiki/Fairy_Magic"
+  },
+  {
+   "id": "toons:Wanda",
+   "pool": "toons",
+   "character": "Wanda",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://fairlyoddparents.fandom.com/wiki/Fairy_Magic"
+  },
+  {
+   "id": "toons:Wanda",
+   "pool": "toons",
+   "character": "Wanda",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://fairlyoddparents.fandom.com/wiki/Fairy_Magic"
+  },
+  {
+   "id": "toons:The Crimson Chin",
+   "pool": "toons",
+   "character": "The Crimson Chin",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://featuredanimation.com/crimson-chin"
+  },
+  {
+   "id": "toons:The Crimson Chin",
+   "pool": "toons",
+   "character": "The Crimson Chin",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://featuredanimation.com/crimson-chin"
+  },
+  {
+   "id": "toons:Mermaid Man",
+   "pool": "toons",
+   "character": "Mermaid Man",
+   "tag": "aquatic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mermaid_Man_and_Barnacle_Boy"
+  },
+  {
+   "id": "toons:Mermaid Man",
+   "pool": "toons",
+   "character": "Mermaid Man",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mermaid_Man_and_Barnacle_Boy"
+  },
+  {
+   "id": "toons:Barnacle Boy",
+   "pool": "toons",
+   "character": "Barnacle Boy",
+   "tag": "aquatic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mermaid_Man_and_Barnacle_Boy"
   },
   {
    "id": "toons:Ben Tennyson",
@@ -17889,6 +18073,97 @@
    "source": "https://www.cbr.com/spawn-overpowered-90s-icon/"
   },
   {
+   "id": "games:Ice Climbers",
+   "pool": "games",
+   "character": "Ice Climbers",
+   "tag": "ice",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.ssbwiki.com/Ice_Climbers"
+  },
+  {
+   "id": "games:Roy",
+   "pool": "games",
+   "character": "Roy",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://fireemblemwiki.org/wiki/Binding_Blade"
+  },
+  {
+   "id": "games:Roy",
+   "pool": "games",
+   "character": "Roy",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://fireemblemwiki.org/wiki/Binding_Blade"
+  },
+  {
+   "id": "games:Slippy Toad",
+   "pool": "games",
+   "character": "Slippy Toad",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/List_of_Star_Fox_characters"
+  },
+  {
+   "id": "games:Slippy Toad",
+   "pool": "games",
+   "character": "Slippy Toad",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/List_of_Star_Fox_characters"
+  },
+  {
+   "id": "games:Peppy Hare",
+   "pool": "games",
+   "character": "Peppy Hare",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/List_of_Star_Fox_characters"
+  },
+  {
+   "id": "games:Peppy Hare",
+   "pool": "games",
+   "character": "Peppy Hare",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/List_of_Star_Fox_characters"
+  },
+  {
    "id": "games:Sun Wukong",
    "pool": "games",
    "character": "Sun Wukong",
@@ -23535,6 +23810,45 @@
     "community"
    ],
    "source": "https://starwars.fandom.com/wiki/Snoke"
+  },
+  {
+   "id": "starwars:Dash Rendar",
+   "pool": "starwars",
+   "character": "Dash Rendar",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Star_Wars:_Shadows_of_the_Empire_(video_game)"
+  },
+  {
+   "id": "starwars:Dash Rendar",
+   "pool": "starwars",
+   "character": "Dash Rendar",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Star_Wars:_Shadows_of_the_Empire_(video_game)"
+  },
+  {
+   "id": "starwars:Dash Rendar",
+   "pool": "starwars",
+   "character": "Dash Rendar",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Star_Wars:_Shadows_of_the_Empire_(video_game)"
   },
   {
    "id": "starwars:Han Solo",

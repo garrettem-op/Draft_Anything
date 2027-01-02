@@ -35,6 +35,7 @@
         "Tefral the Surveyor", "Magneto", "Mystique", "Sabretooth", "Apocalypse", "Juggernaut", "Mister Sinister",
         "Bullseye", "Vulcan", "Surtur", "Knull", "Carnage", "Mephisto", "Ebony Maw", "Proxima Midnight",
         "Corvus Glaive", "Cull Obsidian", "Dweller-in-Darkness", "Dormammu", "Annihilus",
+        "Aldrich Killian",
       ],
       dc: [
         "Joker", "Lex Luthor", "Darkseid", "Doomsday", "Brainiac", "General Zod", "Bizarro", "Deathstroke",
@@ -113,6 +114,7 @@
       starwars: [
         "Asajj Ventress", "Saw Gerrera", "Boba Fett", "The Mandalorian", "Fennec Shand", "Cara Dune", "Migs Mayfeld",
         "Crosshair", "Qi'ra", "Tobias Beckett", "Enfys Nest", "Darth Revan", "Starkiller", "Greef Karga", "Han Solo",
+        "Dash Rendar",
       ],
       toons: [
         "Shrek", "Zuko", "Rick Sanchez", "Megamind", "The Mask", "Flame Princess", "Lapis Lazuli",

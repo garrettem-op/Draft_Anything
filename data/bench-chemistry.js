@@ -73,6 +73,10 @@ const SIDEKICK_ROSTER = Object.freeze({
     'H.E.R.B.I.E.': [['Mister Fantastic'], 'Reed Richards\' robot helper.'],
   },
   toons: {
+    'Timmy Turner': [['The Crimson Chin'], 'Cleft, the Crimson Chin\'s sidekick.'],
+    'Wanda': [['Timmy Turner', 'Cosmo'], 'Timmy\'s fairy godmother and Cosmo\'s wife.'],
+    'Cosmo': [['Timmy Turner', 'Wanda'], 'Timmy\'s fairy godfather and Wanda\'s husband.'],
+    'Barnacle Boy': [['Mermaid Man'], 'Mermaid Man\'s sidekick for a whole career.'],
     'Goofy': [['Mickey Mouse'], 'Mickey\'s loyal pal.'],
     'Pluto': [['Mickey Mouse'], 'Mickey\'s dog.'],
     'Porky Pig': [['Daffy Duck'], 'Daffy\'s eager young space cadet in Duck Dodgers.'],
@@ -101,6 +105,9 @@ const SIDEKICK_ROSTER = Object.freeze({
     'Sprocket': [['Doc'], 'Doc\'s dog in Fraggle Rock.'],
   },
   games: {
+    'Roy': [['Marth'], 'Came to the Super Smash Bros. at Marth\'s side.'],
+    'Peppy Hare': [['Fox McCloud'], 'Mentor of Fox and teammate of his father.'],
+    'Slippy Toad': [['Fox McCloud'], 'Fox\'s mechanic and friend from the academy.'],
     'Luigi': [['Mario'], 'Mario\'s brother and Player 2.'],
     'Yoshi': [['Mario'], 'Mario\'s dinosaur companion.'],
     'Toad': [['Princess Peach', 'Mario'], 'Peach\'s attendant who helps Mario.'],
@@ -122,6 +129,7 @@ const SIDEKICK_ROSTER = Object.freeze({
     'Pikachu': [[], 'The anime\'s partner Pokémon.'],
   },
   starwars: {
+    'Dash Rendar': [['Luke Skywalker', 'Leia Organa'], 'Hired to keep them safe in Shadows of the Empire.'],
     'Chewbacca': [['Han Solo'], 'Han\'s co-pilot and first mate.'],
     'R2-D2': [['Luke Skywalker', 'Anakin Skywalker'], 'Astromech who saved Anakin and Luke over and over.'],
     'C-3PO': [['Luke Skywalker', 'Anakin Skywalker'], 'Protocol droid built by Anakin who served Luke.'],

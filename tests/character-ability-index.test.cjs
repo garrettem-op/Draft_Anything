@@ -17,7 +17,7 @@ const accepts = (id, tag) => game.allowed(get(id), tag);
 const grounded = (c, rule) => rule === 'flight' && !!game.ctx.campaignNotFlyerReason?.(c);
 
 test('index lists every roster character in every pool exactly once, and nobody else', () => {
-  assert.equal(game.roster.filter(c => LEGACY_POOL_IDS.includes(c.pool)).length, 973);
+  assert.equal(game.roster.filter(c => LEGACY_POOL_IDS.includes(c.pool)).length, 985);
   let listed = 0;
   for (const pool of POOL_IDS) {
     const names = Object.keys(game.tagIndex[pool] || {});

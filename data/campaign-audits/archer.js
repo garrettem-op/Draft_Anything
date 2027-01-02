@@ -1880,6 +1880,21 @@
  "toons:Ben Tennyson|Ripjaws": ["no", "There is no bow in his webbed hands, on land or at any depth."],
  "toons:Ben Tennyson|Upgrade": ["no", "Fires his beam from the eye and has never bent a bow to do it."],
  "toons:Ben Tennyson|Ghostfreak": ["no", "An arrow would fall through his hands, and he has never held one."],
- "toons:Ben Tennyson|Alien X": ["no", "Would have to put an arrow to the vote first, and has never used a bow."]
+ "toons:Ben Tennyson|Alien X": ["no", "Would have to put an arrow to the vote first, and has never used a bow."],
+ "toons:Timmy Turner": ["no", "His toy of choice is a slingshot or a water balloon, never a bow."],
+ "toons:Timmy Turner|Cleft the Boy Chin Wonder": ["no", "Fires a grappling line instead of arrows and carries no bow."],
+ "toons:Cosmo": ["no", "His wand does the work that arrows do for others, and he is never seen as an archer."],
+ "toons:Wanda": ["no", "Points a wand and never a bow in all the seasons of the series."],
+ "toons:The Crimson Chin": ["no", "Shoots beams from his eyes and leaves bows and arrows to other heroes."],
+ "toons:Mermaid Man": ["no", "Throws water by hand and has no bow in his room at the rest home."],
+ "toons:Barnacle Boy": ["no", "Shoots straight from the eyes and has no need of a bow or a quiver."],
+ "toons:Barnacle Boy|Barnacle Man": ["no", "His aim lives in his eyes, and a bow would only get in front of them."],
+ "games:Ice Climbers": ["no", "What they send across the ground is a block of ice hit with a mallet, not an arrow."],
+ "games:Roy": ["no", "Lords of his line fight with the sword, and bows are for Wolt and the others behind him."],
+ "games:Slippy Toad": ["no", "Aims with a targeting computer, and his century left bows far behind."],
+ "games:Peppy Hare": ["no", "Corneria's army gave up bows some centuries before he joined it."],
+ "starwars:Dash Rendar": ["no", "Everything he fires needs a power pack, and a bow never comes into it."],
+ "mcu:Aldrich Killian": ["no", "Deals in biology and business, and the bow belongs to another Avengers film."],
+ "mcu:Aldrich Killian|Extremis Killian": ["no", "Close combat is all he wants, and he never looks for a weapon to shoot."]
 };
 })(typeof window!=='undefined'?window:globalThis);

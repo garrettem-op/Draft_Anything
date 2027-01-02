@@ -1880,6 +1880,21 @@
  "toons:Ben Tennyson|Ripjaws": ["yes", "Ben 10 Wiki: a Piscciss Volann is a fish-like alien, part anglerfish and part shark in looks.", "https://ben10.fandom.com/wiki/Ripjaws_(Classic)"],
  "toons:Ben Tennyson|Upgrade": ["no", "Shapeless black nanotech with an eye is no animal by any stretch."],
  "toons:Ben Tennyson|Ghostfreak": ["no", "Looks like a phantom and resembles no beast of this or any world."],
- "toons:Ben Tennyson|Alien X": ["no", "A humanoid full of stars has no animal in him, horns or not."]
+ "toons:Ben Tennyson|Alien X": ["no", "A humanoid full of stars has no animal in him, horns or not."],
+ "toons:Timmy Turner": ["no", "Human from his pink hat down to his shoes, with the buck teeth included."],
+ "toons:Timmy Turner|Cleft the Boy Chin Wonder": ["no", "A human boy in a mask whose chin is the only thing borrowed."],
+ "toons:Cosmo": ["no", "A fairy with wings, whose goldfish shape is a disguise he puts on."],
+ "toons:Wanda": ["no", "A winged fairy whose animal shapes are costumes made of magic."],
+ "toons:The Crimson Chin": ["no", "A man through and through, with a jaw that no animal would want."],
+ "toons:Mermaid Man": ["no", "A human living under the sea; the starfish on his face is a mask."],
+ "toons:Barnacle Boy": ["no", "A human under the sea, and the barnacle is only part of his stage name."],
+ "toons:Barnacle Boy|Barnacle Man": ["no", "As human as the sidekick he used to be, sailor hat or no sailor hat."],
+ "games:Ice Climbers": ["no", "The animals of the game, condor and Topi, are the ones they fight."],
+ "games:Roy": ["no", "Young Lion is a title he earned, and the lion in it is his courage."],
+ "games:Slippy Toad": ["yes", "Star Fox's frog: green skin, wide mouth and big eyes under a pilot's cap.", "https://en.wikipedia.org/wiki/List_of_Star_Fox_characters"],
+ "games:Peppy Hare": ["yes", "Star Fox's hare, with fur, whiskers and a pair of very long ears.", "https://en.wikipedia.org/wiki/List_of_Star_Fox_characters"],
+ "starwars:Dash Rendar": ["no", "A man from Corellia, and the animals in his story are the ones biting him."],
+ "mcu:Aldrich Killian": ["no", "Human before and after his makeover, without an animal in the formula."],
+ "mcu:Aldrich Killian|Extremis Killian": ["no", "Dragons are inked on him, and what is under the ink is human."]
 };
 })(typeof window!=='undefined'?window:globalThis);

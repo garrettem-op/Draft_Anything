@@ -945,6 +945,22 @@
   "toons:Ben Tennyson|Alien X": {
    "grade": "extreme",
    "mechanism": "Nearly impossible to harm; survived the end of the universe"
+  },
+  "toons:Cosmo": {
+   "grade": "superhuman",
+   "mechanism": "Heals himself and re-forms after any accident"
+  },
+  "toons:Wanda": {
+   "grade": "superhuman",
+   "mechanism": "Heals herself and mends what is broken"
+  },
+  "toons:The Crimson Chin": {
+   "grade": "superhuman",
+   "mechanism": "Invulnerable skin and a chin of steel"
+  },
+  "mcu:Aldrich Killian|Extremis Killian": {
+   "grade": "superhuman",
+   "mechanism": "Extremis body that heals and regrows limbs"
   }
  },
  "noDurability": {

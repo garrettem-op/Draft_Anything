@@ -312,6 +312,8 @@ mcu:Dweller-in-Darkness | beast | Soul consumption = drain #ff9a3c pose:roar | T
 mcu:Great Protector | water #6fd8f4 pose:roar | Water constructs = water #6fd8f4 rain sky | Coil and crush = whip #f1ece4
 mcu:Dormammu | fire #ff7a24 | Dark Dimension magic = beam #c03cff pose:roar | Flames of the Faltine = fire #ff7a24
 mcu:Annihilus | cosmic #ffd86a | Cosmic Control Rod = beam #ffd86a | Annihilation Wave = swarm #8e5bd0 sky
+mcu:Aldrich Killian | hand
+mcu:Aldrich Killian|Extremis Killian | fire | Extremis heat = flame #ff7a1e fin:hook | Fire breath = flame #ff5a0a
 // Cartoons (every identity, 2026-12-27)
 toons:Bugs Bunny | fists | Cartoon physics manipulation => Duck Season! Fire! = backfire @ https://en.wikipedia.org/wiki/Rabbit_Fire
 toons:Bugs Bunny|Big Chungus (Bugs Bunny) | brute | Body-slam crushing = smash fin:slam
@@ -477,6 +479,14 @@ toons:Pink Diamond | fists | Shattering scream = sonic #ff8fd8 | Healing tears =
 toons:Lapis Lazuli | water | Water fist = construct #5fb4ff | Water clone = water
 toons:Amethyst | whip #b06cff | Whip lash = whip #b06cff | Spin dash = spin #b06cff
 toons:The Iron Giant | brute | Defensive ray = beam #ff5a5a pose:gaze | Iron fist = smash #dfe7f2 fin:hook
+toons:Timmy Turner | hand
+toons:Timmy Turner|Cleft the Boy Chin Wonder | hand | Utility cleft = throw #f2c81e | Grappling-line kick = blitz #c9282d
+toons:Cosmo | rune #7fe08a | Wand mishap = rune #7fe08a | Poofed into something silly = reality #7fe08a
+toons:Wanda | rune #ff8ad0 | Wish granted = rune #ff8ad0 | Poof into a lawn flamingo = reality #ff8ad0
+toons:The Crimson Chin | fists | Chin strike = smash #ff4b4b fin:hook | Laser vision = eyebeam #ff4b4b
+toons:Mermaid Man | hand | Shrink ray = beam #b06cff | Raging whirlpool = water #4fc3f7
+toons:Barnacle Boy | hand | Sulfur vision = eyebeam #d8d020 | Water ball = water #4fc3f7
+toons:Barnacle Boy|Barnacle Man | hand | Sulfur vision at full blast = eyebeam #c8c010 | E.V.I.L. gang-up = blitz #6a5ab0
 toons:Ben Tennyson | hand | Omnitrix quick change = orb #5fd94a | Alien haymaker = smash #5fd94a fin:hook
 toons:Ben Tennyson|Heatblast | fire #ff8a24 | Pyronite fire blast = fire #ff8a24 | Fire tornado = fire #ffb52e pose:swirl
 toons:Ben Tennyson|Wildmutt | beast | Vulpimancer pounce = claw #e8792a | Quill volley = throw #ffb066 rain as:needle
@@ -549,6 +559,10 @@ games:Ash Ketchum | throw #ff5a5a
 games:Professor Oak | throw #ff5a5a
 games:Jigglypuff | fists | Sing = notes #ff8fd8
 games:Fox McCloud | beam #ff5a5a pose:aim
+games:Ice Climbers | blade | Blizzard = ice #bfe9ff | Squall Hammer = smash #9fd4ff
+games:Roy | blade | Flare Blade = flame #ff7a2a fin:cutDown | Double-Edge Dance = blade #ff9a4a
+games:Slippy Toad | beam #8fe08a pose:aim
+games:Peppy Hare | beam #8fe08a pose:aim
 games:Falco Lombardi | beam #6fa0ff pose:aim
 games:Captain Falcon | hand | Falcon Punch = smash #ff8a2a fin:cross
 games:Ness | blade | PSI Fire => PK Fire = fire pose:palm @ https://www.ssbwiki.com/Neutral_special | Lifeup = beam #7dff9a
@@ -740,6 +754,7 @@ starwars:Grand Inquisitor | saber #ff4b4b | Spinning double-bladed lightsaber co
 starwars:Reva | saber #ff4b4b | Inquisitor double-bladed spinning… => Reckless Sweep = spin #ff4b4b @ https://forums.galaxy-of-heroes.starwars.ea.com/discussion/comment/2395087
 starwars:Supreme Leader Snoke | grip #b79bff | Force lightning and electrokinesis => Force lightning = lightning #9fc4ff pose:palm @ https://starwars.fandom.com/wiki/Force_lightning
 starwars:Han Solo | gun #ff5a5a
+starwars:Dash Rendar | beam #8fe08a pose:aim
 starwars:Chewbacca | gun #7dff6a
 starwars:Lando Calrissian | gun #ff5a5a
 starwars:Wedge Antilles | gun #ff5a5a

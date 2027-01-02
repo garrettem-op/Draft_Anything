@@ -1880,6 +1880,21 @@
  "toons:Ben Tennyson|Ripjaws": ["no", "Rules no undersea kingdom; he is a visitor with a time limit."],
  "toons:Ben Tennyson|Upgrade": ["no", "Mechamorphs take orders from Azmuth's design and have no king to speak of."],
  "toons:Ben Tennyson|Ghostfreak": ["no", "Zs'Skayr calls himself a High Ecto-Lord, but that is the other mind in the DNA and not Ben."],
- "toons:Ben Tennyson|Alien X": ["no", "Celestialsapiens have a court and judges, and Ben stood before it as the accused, not as a ruler."]
+ "toons:Ben Tennyson|Alien X": ["no", "Celestialsapiens have a court and judges, and Ben stood before it as the accused, not as a ruler."],
+ "toons:Timmy Turner": ["no", "The son of an ordinary couple in Dimmsdale, with no title beyond the ones he gives himself."],
+ "toons:Timmy Turner|Cleft the Boy Chin Wonder": ["no", "Sidekick is the whole of his title, and no crown comes with that job."],
+ "toons:Cosmo": ["no", "Fairy World has a Jorgen Von Strangle in charge, and Cosmo holds no rank in it."],
+ "toons:Wanda": ["no", "A working godmother who answers to Jorgen and the Fairy Council."],
+ "toons:The Crimson Chin": ["no", "Champion of Chincinnati by popular demand and not by right of birth."],
+ "toons:Mermaid Man": ["no", "The sea calls him its protector; nobody there ever called him a king."],
+ "toons:Barnacle Boy": ["no", "Mermaid Man will not even promote him to grown-up, let alone make him a prince."],
+ "toons:Barnacle Boy|Barnacle Man": ["no", "Head of a league of villains for one episode, and a crown did not come with it."],
+ "games:Ice Climbers": ["no", "Mountaineers after stolen vegetables, without a title between them."],
+ "games:Roy": ["yes", "Son of the Marquess of Pherae, and in time the ruler who unites the Lycian territories.", "https://fireemblemwiki.org/wiki/Roy"],
+ "games:Slippy Toad": ["no", "Son of Beltino Toad, head of research, which is a job and not a throne."],
+ "games:Peppy Hare": ["no", "General is an appointment, and he earned it after decades of service."],
+ "starwars:Dash Rendar": ["no", "His family had a shipping line, and the Empire took it; there was no crown in the stock."],
+ "mcu:Aldrich Killian": ["no", "Owns a company and a vice president, which is money and no crown."],
+ "mcu:Aldrich Killian|Extremis Killian": ["no", "Shouts that he is the Mandarin, a name he invented, with no throne behind it."]
 };
 })(typeof window!=='undefined'?window:globalThis);

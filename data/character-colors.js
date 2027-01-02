@@ -1877,6 +1877,21 @@
     "toons:Ben Tennyson|Ripjaws": ["gray", "Pale grey scales; the suit is black"],
     "toons:Ben Tennyson|Upgrade": ["black", "Black body with green circuit lines"],
     "toons:Ben Tennyson|Ghostfreak": ["gray", "Pale grey skin with black lines"],
-    "toons:Ben Tennyson|Alien X": ["black", "Body as black as space, sprinkled with white stars"]
+    "toons:Ben Tennyson|Alien X": ["black", "Body as black as space, sprinkled with white stars"],
+    "toons:Timmy Turner": ["pink", "Pink cap and T-shirt with blue trousers"],
+    "toons:Timmy Turner|Cleft the Boy Chin Wonder": ["red", "Red suit and hat with a yellow cape"],
+    "toons:Cosmo": ["green", "Green hair and eyes, and green in every disguise; the shirt is white"],
+    "toons:Wanda": ["pink", "Pink swirl of hair and pink disguises; the shirt is yellow"],
+    "toons:The Crimson Chin": ["red", "Crimson suit from head to toe"],
+    "toons:Mermaid Man": ["orange", "Orange shirt; purple shells and belt and green gloves come second"],
+    "toons:Barnacle Boy": ["red", "Red shirt with blue scarf and shorts; some shops sell it in blue"],
+    "toons:Barnacle Boy|Barnacle Man": ["blue", "Dark blue villain colours; no page describes the outfit in full"],
+    "games:Ice Climbers": ["blue", "Popo's blue parka leads; Nana beside him is in pink"],
+    "games:Roy": ["blue", "Blue clothes, armour and cape; only his hair is red"],
+    "games:Slippy Toad": ["green", "Green skin; the suit is white and blue with a yellow vest"],
+    "games:Peppy Hare": ["red", "Red flight suit under a white coat"],
+    "starwars:Dash Rendar": ["gray", "Grey and brown flight outfit with broad shoulder pads"],
+    "mcu:Aldrich Killian": ["gray", "Grey and light suits"],
+    "mcu:Aldrich Killian|Extremis Killian": ["orange", "The orange glow under his skin; only dark trousers are left of the suit"]
   };
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -1840,6 +1840,16 @@
       "comics": "Insect warlord of the Negative Zone who led the Annihilation Wave and captured Galactus",
       "suggestedPrimary": "film",
       "primary": null
+    },
+    {
+      "id": "mcu:aldrich-killian",
+      "name": "Aldrich Killian",
+      "gap": 1,
+      "direction": "down",
+      "film": "Founder of A.I.M. who invents the Mandarin and takes Extremis himself (Iron Man 3)",
+      "comics": "A scientist who steals the Extremis formula and dies in his first issue",
+      "suggestedPrimary": "film",
+      "primary": null
     }
   ],
   "ownerDecision": {

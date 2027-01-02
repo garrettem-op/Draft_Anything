@@ -12,9 +12,9 @@ and need no record.
 
 | | Count |
 | --- | ---: |
-| Catalog forms | 348 |
-| Forms with at least one reviewed decision | 348 |
-| Reviewed form decisions | 4336 |
+| Catalog forms | 351 |
+| Forms with at least one reviewed decision | 351 |
+| Reviewed form decisions | 4381 |
 | Forms with no reviewed decision (follow-up) | 0 |
 | Forms whose base is missing from the live roster | 0 |
 | Research records that match no catalog form | 0 |
@@ -203,6 +203,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | lotr:Sauron → Annatar, Lord of Gifts | stealth, magic, psychic | mortal, flight, aquatic, fire, ice, electric, tech, teleport, healing, giants, red, kids |
 | lotr:Sauron → Sauron with the One Ring | magic, psychic, fire | mortal, flight, aquatic, ice, electric, tech, stealth, teleport, healing, giants, red, kids |
 | mcu:Adam Warlock → Magus (Corrupted Warlock) | flight, magic, healing | mortal, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, giants, red, kids |
+| mcu:Aldrich Killian → Extremis Killian | fire, healing | flight, magic, psychic, aquatic, ice, electric, tech, stealth, teleport, giants, red, kids, mortal |
 | mcu:Beast → Cat-Beast | flight, tech, healing | mortal, magic, psychic, aquatic, fire, ice, electric, stealth, teleport, giants, red, kids |
 | mcu:Black Panther → Black Panther with Infinity Gauntlet | teleport, tech, flight, stealth, healing | magic, psychic, aquatic, fire, ice, electric, giants, red, kids, mortal |
 | mcu:Black Panther → Damnation Ghost Rider | fire, healing, red | stealth, flight, magic, psychic, aquatic, ice, electric, teleport, giants, kids, mortal |
@@ -358,6 +359,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | theboys:Hughie Campbell → Temp V Hughie | teleport | red, kids, mortal |
 | theboys:Kimiko → Irradiated Kimiko | healing | red, kids, mortal |
 | toons:Aang → Avatar State Aang | aquatic, ice, flight, fire, giants, kids | magic, psychic, electric, tech, stealth, teleport, healing, red, mortal |
+| toons:Barnacle Boy → Barnacle Man | aquatic | flight, magic, psychic, fire, ice, electric, tech, stealth, teleport, healing, giants, red, kids, mortal |
 | toons:Ben Tennyson → Alien X | flight, psychic, tech, teleport, healing, giants, kids | magic, aquatic, fire, ice, electric, stealth, red, mortal |
 | toons:Ben Tennyson → Diamondhead | tech, healing, kids | flight, magic, psychic, aquatic, fire, ice, electric, stealth, teleport, giants, red, mortal |
 | toons:Ben Tennyson → Four Arms | tech, giants, red, kids | flight, magic, psychic, aquatic, fire, ice, electric, stealth, teleport, healing, mortal |
@@ -380,6 +382,7 @@ Proposed during PR #679 but not granted, because no source settled them. These f
 | toons:Simba → Adult King Simba | — | kids, flight, magic, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, healing, giants, red, mortal |
 | toons:SpongeBob SquarePants → Invincibubble SpongeBob | flight, aquatic, healing | mortal, magic, psychic, fire, ice, electric, tech, stealth, teleport, giants, red, kids |
 | toons:Stitch → Experiment 626 Unrestrained | flight, tech | aquatic, giants, mortal, magic, psychic, fire, ice, electric, stealth, teleport, healing, red, kids |
+| toons:Timmy Turner → Cleft the Boy Chin Wonder | tech, red, kids | flight, magic, psychic, aquatic, fire, ice, electric, stealth, teleport, healing, giants, mortal |
 | toons:Zuko → Blue Spirit Zuko | stealth, kids | fire, flight, magic, psychic, aquatic, ice, electric, tech, teleport, healing, giants, red, mortal |
 
 ## Forms with no reviewed decision (0)

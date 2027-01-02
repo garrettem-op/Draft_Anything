@@ -1880,6 +1880,21 @@
  "toons:Ben Tennyson|Ripjaws": ["no", "Webbed claws and water-filled barrels do not go together, and he has never used a gun."],
  "toons:Ben Tennyson|Upgrade": ["no", "Becomes the gun when he needs one, which is merging with a machine and not gunfighting."],
  "toons:Ben Tennyson|Ghostfreak": ["no", "Guns are for people who can be shot back at; he uses none of them."],
- "toons:Ben Tennyson|Alien X": ["no", "Erases a threat outright when the vote passes, without a gun."]
+ "toons:Ben Tennyson|Alien X": ["no", "Erases a threat outright when the vote passes, without a gun."],
+ "toons:Timmy Turner": ["no", "A ten-year-old with toys in his room; real firearms have no place in his life."],
+ "toons:Timmy Turner|Cleft the Boy Chin Wonder": ["no", "Gadgets, not guns; the Crimson Chin's comic keeps its heroes away from firearms."],
+ "toons:Cosmo": ["no", "No guns in his hands; what he points at people is a wand with a star."],
+ "toons:Wanda": ["no", "Firearms would break several of Da Rules, and she can quote which."],
+ "toons:The Crimson Chin": ["no", "Bullets bounce off him; firing them is what the villains do."],
+ "toons:Mermaid Man": ["no", "The one thing he fires is a shrinking beam out of his belt buckle, which is no gun."],
+ "toons:Barnacle Boy": ["no", "No firearm ever formed part of a costume with short trousers and a sailor hat."],
+ "toons:Barnacle Boy|Barnacle Man": ["no", "The crime spree is run without a gun: sulfur does the persuading."],
+ "games:Ice Climbers": ["no", "Nothing on the mountain or in Smash has them pull a trigger."],
+ "games:Roy": ["no", "Elibe has no firearms, and the fire that he sends out comes off a blade."],
+ "games:Slippy Toad": ["yes", "Star Fox carries blasters, and Slippy both builds them and fires one when a mission goes on foot.", "https://en.wikipedia.org/wiki/List_of_Star_Fox_characters"],
+ "games:Peppy Hare": ["yes", "Star Fox carries blasters, and Peppy has carried his through two wars.", "https://en.wikipedia.org/wiki/List_of_Star_Fox_characters"],
+ "starwars:Dash Rendar": ["yes", "Star Wars: fights the whole game with a blaster in his hand and is among the best shots in the trade.", "https://en.wikipedia.org/wiki/Star_Wars:_Shadows_of_the_Empire_(video_game)"],
+ "mcu:Aldrich Killian": ["no", "Has guards to carry the guns; his own weapons are contracts."],
+ "mcu:Aldrich Killian|Extremis Killian": ["no", "Has no more use for guards or guns once the serum is in his blood."]
 };
 })(typeof window!=='undefined'?window:globalThis);

@@ -151,6 +151,9 @@
  ["anime:Doraemon", "Air Cannon", "tech", 2, 0.18, ["tech"], 3, "https://en.wikipedia.org/wiki/Doraemon_(character)", "Every power is a gadget that can break or be stolen."],
 // Sun Wukong, Godzilla, Maturin and Kurama (2026-12-31): sourced from research/option-c/batches/claude-*-20261231-beasts.json.
  ["games:Sun Wukong", "Pillar Slam", "magic", 4, 0.36, ["melee", "magic"], 3, "https://en.wikipedia.org/wiki/Black_Myth:_Wukong", "His golden circlet tightens and disables him; True Samadhi Fire and deep water also trouble him."],
+// Ice Climbers, Roy, Slippy Toad, Peppy Hare (2027-01-02): sourced from research/option-c/batches/claude-games-20270102-chin.json.
+ ["games:Ice Climbers", "Blizzard", "elemental", 2, 0.18, ["elemental"], 3, "https://en.wikipedia.org/wiki/Ice_Climber", "Much weaker once the two are separated."],
+ ["games:Roy", "Flare Blade", "elemental", 2, 0.24, ["elemental", "melee"], 3, "https://fireemblemwiki.org/wiki/Roy", "Weak at the tip of the blade, and charging it leaves him open."],
  ["games:Sun Wukong|Law of Heaven and Earth", "Pillar of Heaven", "magic", 4, 0.4, ["melee", "magic"], 3, "https://journeytothewestresearch.com/tag/vishnu/", "Far too large to hide, dodge or turn quickly."],
  ["lotr:Helm Hammerhand|Wraith of the Hornburg", "Blow out of the snow", "melee", 2, 0.22, ["melee"], 3, "https://tolkiengateway.net/wiki/Helm", "He is a mortal man, starved and wounded; the cold kills him in the end."],
  ["actionmovies:Godzilla", "Atomic Breath", "energy", 4, 0.36, ["melee", "energy"], 3, "https://wikizilla.org/wiki/Godzilla_(GVK)", "Tires after heavy use; the Oxygen Destroyer nearly killed him."],
@@ -218,6 +221,8 @@
 // Dormammu and Annihilus (2027-01-01): sourced from research/option-c/batches/claude-mcu-20270101-dormammu-annihilus.json.
  ["mcu:Dormammu", "Dark Dimension magic", "magic", 5, 0.36, ["magic", "cosmic"], 4, "https://marvelcinematicuniverse.fandom.com/wiki/Dormammu", "Weaker outside the Dark Dimension; a time loop he could not break made him give in, and his pride lets weaker enemies trick him."],
  ["mcu:Annihilus", "Cosmic Control Rod", "cosmic", 3, 0.34, ["cosmic", "melee"], 3, "https://en.wikipedia.org/wiki/Annihilus", "Without the Rod he ages and weakens, and he has to stand still while his force field is up."],
+// Aldrich Killian (2027-01-02): sourced from research/option-c/batches/claude-mcu-20270102-chin.json.
+ ["mcu:Aldrich Killian|Extremis Killian", "Extremis heat", "elemental", 3, 0.28, ["elemental", "melee"], 3, "https://marvelcinematicuniverse.fandom.com/wiki/Aldrich_Killian", "Can overheat, and a body with the same serum can beat him."],
 // Toons top-45 batch (2026-12-14): sourced from research/option-c/batches/claude-toons-20261214-top45-*.json.
  ["toons:Twilight Sparkle", "Magic beam and teleport", "magic", 3, 0.26, ["magic"], 3, "https://en.wikipedia.org/wiki/Twilight_Sparkle", "Her strongest spells need preparation or her friends."],
  ["toons:Rainbow Dash", "Sonic Rainboom dive", "melee", 2, 0.22, ["melee"], 3, "https://en.wikipedia.org/wiki/Rainbow_Dash", "Overconfident; grounded without her wings."],
@@ -236,6 +241,14 @@
  ["toons:Lapis Lazuli", "Water fist", "elemental", 4, 0.3, ["elemental"], 3, "https://steven-universe.fandom.com/wiki/Lapis_Lazuli", "Needs water to work with."],
  ["toons:Amethyst", "Whip lash", "melee", 2, 0.24, ["melee"], 3, "https://steven-universe.fandom.com/wiki/Amethyst", "Smaller than other Quartzes."],
  ["toons:The Iron Giant", "Defensive ray", "tech", 4, 0.3, ["tech", "energy"], 4, "https://en.wikipedia.org/wiki/The_Iron_Giant", "His weapons activate when he is attacked."],
+// Timmy Turner, Cosmo, Wanda, The Crimson Chin, Mermaid Man, Barnacle Boy (2027-01-02): sourced from research/option-c/batches/claude-toons-20270102-chin.json.
+ ["toons:Timmy Turner|Cleft the Boy Chin Wonder", "Utility cleft", "tech", 2, 0.16, ["tech"], 3, "https://jimmyneutron.fandom.com/wiki/Cleft_the_Boy_Chin_Wonder", "Runs out of gadgets, and he is a ten-year-old once the false chin is off."],
+ ["toons:Cosmo", "Wand mishap", "magic", 3, 0.24, ["magic", "energy"], 4, "https://fairlyoddparents.fandom.com/wiki/Fairy_Magic", "Needs his wand, must obey Da Rules, and often hears the wrong wish."],
+ ["toons:Wanda", "Wish granted", "magic", 3, 0.22, ["magic", "energy"], 3, "https://fairlyoddparents.fandom.com/wiki/Fairy_Magic", "Needs her wand and will not break Da Rules."],
+ ["toons:The Crimson Chin", "Chin strike", "melee", 3, 0.28, ["melee", "energy"], 3, "https://featuredanimation.com/crimson-chin", "Chintonite and magic get through his invulnerability."],
+ ["toons:Mermaid Man", "Shrink ray", "tech", 2, 0.18, ["tech", "energy"], 3, "https://en.wikipedia.org/wiki/Mermaid_Man_and_Barnacle_Boy", "Forgets how the belt works, and it can be taken or turned against him."],
+ ["toons:Barnacle Boy", "Sulfur vision", "energy", 2, 0.16, ["energy"], 3, "https://en.wikipedia.org/wiki/Mermaid_Man_and_Barnacle_Boy", "He is old, and the smell reaches his own side too."],
+ ["toons:Barnacle Boy|Barnacle Man", "Sulfur vision at full blast", "energy", 2, 0.22, ["energy"], 3, "https://spongebob.fandom.com/wiki/EVIL", "Give him the respect he wants and he stops."],
 // Ben Tennyson and his aliens (2027-01-02): sourced from research/option-c/batches/claude-toons-20270102-ben10.json.
  ["toons:Ben Tennyson", "Omnitrix quick change", "tech", 2, 0.2, ["tech"], 3, "https://ben10.fandom.com/wiki/Ben_Tennyson_(Classic)", "The watch times out after about ten minutes and often gives him the wrong alien."],
  ["toons:Ben Tennyson|Heatblast", "Pyronite fire blast", "elemental", 3, 0.3, ["energy"], 3, "https://ben10.fandom.com/wiki/Heatblast_(Classic)", "Water, cold and fire extinguishers put him out."],

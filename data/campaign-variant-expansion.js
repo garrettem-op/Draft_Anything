@@ -3554,6 +3554,33 @@
       "continuity": "Ben 10 (2005) and its sequels",
       "source": "https://ben10.fandom.com/wiki/Alien_X_(Classic)"
     }
+  ],
+  "toons:Timmy Turner": [
+    {
+      "name": "Cleft the Boy Chin Wonder",
+      "changes": {"spd": 8, "agi": 12, "str": 14, "lep": 14, "end": 12, "tch": 14, "acc": 15, "ref": 8, "clu": 2, "ldr": -4},
+      "origin": "The Crimson Chin's sidekick, The Fairly OddParents (2001)",
+      "continuity": "The Fairly OddParents (2001)",
+      "source": "https://jimmyneutron.fandom.com/wiki/Cleft_the_Boy_Chin_Wonder"
+    }
+  ],
+  "toons:Barnacle Boy": [
+    {
+      "name": "Barnacle Man",
+      "changes": {"spd": 2, "str": 6, "end": 4, "acc": 6, "iq": 3, "clu": 12, "ldr": 14},
+      "origin": "SpongeBob SquarePants, \"Mermaid Man and Barnacle Boy V\" (2002)",
+      "continuity": "SpongeBob SquarePants (1999)",
+      "source": "https://spongebob.fandom.com/wiki/EVIL"
+    }
+  ],
+  "mcu:Aldrich Killian": [
+    {
+      "name": "Extremis Killian",
+      "changes": {"spd": 14, "agi": 15, "str": 15, "siz": 1, "lep": 14, "end": 15, "tch": -5, "acc": 8, "ref": 15, "clu": 8, "ldr": 1},
+      "origin": "Iron Man 3 (2013), the fight on the Norco",
+      "continuity": "Iron Man 3 (2013)",
+      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Aldrich_Killian"
+    }
   ]
 };
   for (const [key, forms] of Object.entries(root.DA_RANGERS?.forms || {})) DATA[key] = forms;

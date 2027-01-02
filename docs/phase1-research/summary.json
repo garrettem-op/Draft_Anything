@@ -21,25 +21,25 @@
   ],
   "policy": "No-knowledge means needs-review; a no decision requires concrete negative evidence or NBA class review.",
   "summary": {
-    "base": 1513,
-    "forms": 348,
-    "cells": 29776,
-    "yes": 5021,
-    "no": 24689,
+    "base": 1525,
+    "forms": 351,
+    "cells": 30016,
+    "yes": 5062,
+    "no": 24888,
     "needsReview": 66,
-    "existingSourceYes": 2350,
+    "existingSourceYes": 2374,
     "existingCarryoverYes": 255,
-    "existingTraitYes": 977,
-    "individualFormYes": 1235,
-    "individualFormNo": 3242,
+    "existingTraitYes": 988,
+    "individualFormYes": 1241,
+    "individualFormNo": 3284,
     "explicitDisputeNo": 29,
     "formIdentityYes": 33,
     "formIdentityNo": 174,
     "classReviewNBA": 2010,
-    "positiveEvidenceDerivedNo": 425,
+    "positiveEvidenceDerivedNo": 427,
     "formHolds": 0,
-    "ledgerYes": 5012,
-    "ledgerNo": 24684,
+    "ledgerYes": 5053,
+    "ledgerNo": 24883,
     "ledgerUnresolved": 0,
     "individualTraitYes": 6,
     "individualTraitNo": 936,
@@ -52,17 +52,17 @@
         "needsReview": 0
       },
       "mcu": {
-        "characters": 188,
-        "forms": 101,
-        "yes": 1188,
-        "no": 3370,
+        "characters": 189,
+        "forms": 102,
+        "yes": 1192,
+        "no": 3398,
         "needsReview": 66
       },
       "toons": {
-        "characters": 153,
-        "forms": 24,
-        "yes": 405,
-        "no": 2427,
+        "characters": 159,
+        "forms": 26,
+        "yes": 427,
+        "no": 2533,
         "needsReview": 0
       },
       "muppets": {
@@ -73,10 +73,10 @@
         "needsReview": 0
       },
       "games": {
-        "characters": 138,
+        "characters": 142,
         "forms": 72,
-        "yes": 751,
-        "no": 2609,
+        "yes": 762,
+        "no": 2662,
         "needsReview": 0
       },
       "pokemon": {
@@ -87,10 +87,10 @@
         "needsReview": 0
       },
       "starwars": {
-        "characters": 108,
+        "characters": 109,
         "forms": 8,
-        "yes": 279,
-        "no": 1577,
+        "yes": 283,
+        "no": 1589,
         "needsReview": 0
       },
       "dc": {

@@ -78,7 +78,7 @@ const fight=`(seed,items,pool='toons',armies=['rebel-troopers','gungan-grand-arm
     moves:g.combat.sides.map(s=>s.fighters.map(f=>[f.id,f.powerMove,f.item||''])),army:g.combat.army.states.map(s=>s.casualties)};
 }`;
 test('seeded fight: Mulan with the Power Stone turns a loss into a win, and the report says how',()=>{
-  const seed='v3-item-flip-544'; // re-picked 2027-01-02: Ben Tennyson joined the pool, so the seeded draft dealt other teams; 2026-12-30: breakthrough troops and new army sizes changed the old seed's fight (before: 2026-12-27, fight chemistry)
+  const seed='v3-item-flip-22'; // re-picked 2027-01-02: Ben Tennyson and then the Fairly OddParents batch joined the pool, so the seeded draft dealt other teams; 2026-12-30: breakthrough troops and new army sizes changed the old seed's fight (before: 2026-12-27, fight chemistry)
   const base=app.run(`(${fight})(${JSON.stringify(seed)},[null,null])`);
   const hero='toons:mulan';
   assert.ok(base.ids[0].includes(hero));
