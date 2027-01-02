@@ -14,6 +14,7 @@ Version 2 is live on `main` (since 2026-12-04), and `main` is the game: merging 
 - Campaign challenges and who qualifies: `docs/campaign-audited-challenges.md`.
 - Fight results, ratings or research powers: `docs/option-c/FIGHT_RULES.md` and `docs/option-c/COMBAT_PROFILES.md`.
 - Items: `docs/V3_ITEMS.md`. Armies: `army-beta/SCORING.md`.
+- V3 battle engine pilot (simulated clock, moves that can be lost; the game does not load it): `v3-engine/README.md`.
 - Battle animations, figures, sounds, finishers, open battle: `battle-viewer/README.md`.
 - Changes saved from the owner's editing hub: `docs/EDITING_HUB.md`.
 - Gauntlet: `docs/GAUNTLET.md`. Research pipeline: `docs/V2_RESEARCH_AUTOMATION.md`.
