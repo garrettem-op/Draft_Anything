@@ -67,7 +67,7 @@ const VAGUE_LONG = 'He has the power to fly through the sky at will.';
 // Moved 2027-01-01: the Dweller-in-Darkness and the Great Protector added.
 // Moved 2027-01-02: Ben Tennyson added, then the twelve of the Fairly OddParents batch.
 // Moved 2027-01-02: Space Racer added.
-const PINNED_INDEX_DIGEST = '9dc3ff1cad0ac3df842e95bb739865d8d012c026fff0ab40a5c270ccc1e826e0';
+const PINNED_INDEX_DIGEST = '56fe43ed241ba75316f34bfa381215a8c7deae8eacc3561ac7b48d685aefddbb';
 
 test('every host cited by an evidence record has a source type', () => {
   const types = new Set(CHARACTER_ABILITY_SOURCE_TYPES);

@@ -1896,6 +1896,7 @@
  "starwars:Dash Rendar": ["no", "An adult man drawn as tall as Han and Luke beside him, above the limit."],
  "mcu:Aldrich Killian": ["no", "Estimate: played by a man of ordinary adult height, well above the limit."],
  "mcu:Aldrich Killian|Extremis Killian": ["no", "Estimate: the same adult height as before the serum, above the limit."],
- "invincible:Space Racer": ["no", "He is drawn taller than most of the cast and is estimated at about 6'6\", far above the 5'3\" line of this challenge."]
+ "invincible:Space Racer": ["no", "He is drawn taller than most of the cast and is estimated at about 6'6\", far above the 5'3\" line of this challenge."],
+ "lotr:Lurtz": ["no", "Lurtz stands about 6'4\" (1.93 m), far above the 5'3\" line of this challenge."]
 };
 })(typeof window!=='undefined'?window:globalThis);

@@ -78,7 +78,7 @@
       ],
       lotr: [
         "Saruman", "Gríma Wormtongue", "Sauron", "Witch-king of Angmar", "Khamûl the Easterling", "Mouth of Sauron",
-        "Shelob", "Durin's Bane", "Smaug", "Azog", "Bolg", "Uglúk", "Shagrat", "Gorbag", "Troll Chieftain",
+        "Shelob", "Durin's Bane", "Smaug", "Azog", "Bolg", "Uglúk", "Lurtz", "Shagrat", "Gorbag", "Troll Chieftain",
         "Morgoth (Melkor)", "Ungoliant", "Carcharoth", "Glaurung", "Ancalagon the Black", "Gothmog (Lord of Balrogs)",
         "Ar-Pharazôn",
         "Wulf", "Freca", "General Targg", "Lord Thorne", "Shank", "Wrot",

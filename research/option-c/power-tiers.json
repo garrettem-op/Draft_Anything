@@ -3161,6 +3161,10 @@
   "invincible:Space Racer": {
    "level": "expert",
    "technique": "Expert marksman with the Infinity Ray, a gun whose shots pass through anything"
+  },
+  "lotr:Lurtz": {
+   "level": "expert",
+   "technique": "Skilled archer who put three arrows into Boromir from a distance"
   }
  },
  "noProficiency": {

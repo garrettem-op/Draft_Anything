@@ -1102,6 +1102,7 @@
     "lotr:Azog": ["white", "Pale white skin"],
     "lotr:Bolg": ["gray", "Gray-white scarred skin"],
     "lotr:Uglúk": ["black", "Black Uruk-hai armor with White Hand"],
+    "lotr:Lurtz": ["black", "Dark Uruk-hai armor and long black hair (The Fellowship of the Ring, 2001)"],
     "lotr:Shagrat": ["black", "Black Mordor orc armor"],
     "lotr:Gorbag": ["black", "Black Mordor orc armor"],
     "lotr:Troll Chieftain": ["gray", "Gray stony troll hide"],

@@ -24,7 +24,7 @@ const src=(id,ref,url,supports,verified='search')=>({id,ref,url:V+url,supports,v
 const PHYSICAL=['physical','melee','tech','toxin'];
 // Powers that need no aim (the resolver's own list): a wearer who cannot be seen can still be hit by them.
 const UNAIMED=['reality','cosmic','magic','psychic','control','time'];
-const ORCS_AND_SPIDERS=['lotr:azog','lotr:bolg','lotr:ugluk','lotr:shagrat','lotr:gorbag','lotr:shelob','lotr:ungoliant'];
+const ORCS_AND_SPIDERS=['lotr:azog','lotr:bolg','lotr:ugluk','lotr:lurtz','lotr:shagrat','lotr:gorbag','lotr:shelob','lotr:ungoliant'];
 const KRYPTONIANS=['dc:superman','dc:supergirl-kara-zor-el','dc:power-girl','dc:general-zod','dc:superboy-conner-kent','dc:krypto','dc:bizarro','dc:doomsday'];
 
 const STONE_NOTE='One of six Infinity Stones. A drafted form that already holds it, or a Gauntlet that contains it, reserves it before the roll.';
