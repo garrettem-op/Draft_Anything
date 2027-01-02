@@ -1077,7 +1077,7 @@
  "mcu:Wong": ["no","Wong does not fight with a bow or crossbow."],
  "mcu:Xu Wenwu": ["no","Xu Wenwu does not fight with a bow or crossbow."],
  "mcu:Yelena Belova": ["no","Yelena Belova does not fight with a bow or crossbow."],
- "mcu:Yondu": ["no","Kills with his Yaka arrow, steered by whistling; he never fires it from a bow."],
+ "mcu:Yondu": ["yes", "Marvel Super-Heroes #18 (1969) onward: the original comics Yondu's signature weapons are his bow and sound-steered Yaka arrows.", "https://en.wikipedia.org/wiki/Yondu"],
  "mcu:Zemo": ["no","Zemo does not fight with a bow or crossbow."],
  "mcu:Zeus": ["no","Zeus does not fight with a bow or crossbow."],
  "mcu:Ziran the Tester": ["no","Ziran the Tester does not fight with a bow or crossbow."],
