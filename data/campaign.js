@@ -44,7 +44,7 @@ const CAMPAIGN_EXTRA = [
   // Standards: docs/campaign-audited-challenges.md. Records: data/campaign-audits/<tag>.js.
   {name:'The Swordsmen',rule:'sword',criteria:{auditedTag:'sword'},blurb:'Every pick must fight with a sword. Lightsabers and energy blades count; knives, axes, spears and claws do not.',rival:'The Blademasters'},
   {name:'Here Be Dragons',rule:'dragon',criteria:{auditedTag:'dragon'},blurb:'Every pick must be a dragon, be able to turn into one, or be Dragonborn. Riding or slaying a dragon does not count.',rival:'The Hoard'},
-  {name:'Bullseye',rule:'archer',criteria:{auditedTag:'archer'},blurb:'Every pick must fight with a bow or crossbow.',rival:'The Quiver'},
+  {name:'Bullseye',rule:'archer',criteria:{auditedTag:'archer'},blurb:'Every pick needs a bow or crossbow as a signature weapon. Occasional use does not count.',rival:'The Quiver'},
   {name:'Quick Draw',rule:'gunslinger',criteria:{auditedTag:'gunslinger'},blurb:'Every pick must fire a handheld gun or blaster in combat. Vehicle and ship weapons do not count.',rival:'The Outlaws'},
   {name:'Dojo Masters',rule:'martial-arts',criteria:{auditedTag:'martial-arts'},blurb:'Every pick must be trained in a martial art or formal hand-to-hand combat and use it in a fight.',rival:'The Black Belts'},
   {name:'Shifting Shapes',rule:'shapeshifter',criteria:{auditedTag:'shapeshifter'},blurb:'Every pick must be able to change into other people, creatures or objects. Growing or shrinking alone, or one fixed transformation, does not count.',rival:'The Mimics'},
@@ -747,7 +747,7 @@ function campaignCriteriaResult(c,criteria,rule,side='player',v=S.campaign){
   if(criteria.auditedTag){
     const rec=campaignAuditRecord(criteria.auditedTag,c.pool+':'+c.n);
     if(!rec)return fail('This character has not been audited for this challenge yet.','missing-audit');
-    if(rec[0]==='no')return fail('Reviewed: '+rec[1],'reviewed-audit');
+    if(rec[0]==='no')return fail('Reviewed: '+(criteria.auditedTag==='archer'?'Only signature bow users count. ':'')+rec[1],'reviewed-audit');
     return {allowed:true,reason:'Audited: '+rec[1],source:'campaign-audit'};
   }
   if(criteria.colorWheel)return campaignColorCheck(c,null,side,v);
