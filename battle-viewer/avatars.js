@@ -894,6 +894,13 @@
     // face
     // A monkey's pale face: round the eyes and down over the mouth.
     if (s.face === 'monkey') { c.fillStyle = s.belly || shade(skin, 1.4); for (const d of [-9, 9]) { circ(d, HY + 1, 11); c.fill(); } c.beginPath(); c.ellipse(0, HY + 11, 16, 11, 0, 0, 7); c.fill(); }
+    // A hand painted flat across the face: the heel on the chin side, four fingers up over the brow, a thumb on the cheek.
+    if (s.palm && !mask) {
+      c.save(); rr(-26, HY - 24, 52, 47, 20); c.clip(); c.fillStyle = s.palm; c.strokeStyle = s.palm; c.lineCap = 'round'; c.globalAlpha *= .92;
+      c.beginPath(); c.ellipse(3, HY + 9, 12.5, 10.5, -.15, 0, 7); c.fill(); c.lineWidth = 6.2;
+      for (const [x0, x1, y1] of [[-6, -12, -13], [0, -3, -18], [6, 6, -18], [12, 14, -13]]) { c.beginPath(); c.moveTo(x0, HY + 5); c.lineTo(x1, HY + y1); c.stroke(); }
+      c.beginPath(); c.moveTo(-6, HY + 12); c.lineTo(-19, HY + 5); c.stroke(); c.restore();
+    }
     const eye = (px, py, r, col) => { if (s.eyes && !col) { c.beginPath(); c.ellipse(px, py, r * 1.9, r * 1.9, 0, 0, 7); c.fillStyle = s.eyes + '55'; c.fill(); c.beginPath(); c.ellipse(px, py, r * .95, r * .8, 0, 0, 7); c.fillStyle = s.eyes; c.fill(); return; } c.beginPath(); c.ellipse(px, py, r * .86, r, 0, 0, 7); c.fillStyle = col || INK; c.fill(); if (!col || col === INK) { c.fillStyle = '#fff'; circ(px - r * .3, py - r * .35, r * .3); c.fill(); } };
     const f = s.face, ey = HY + 3, white = (hg === 'fullmask' || hg === 'cowl' || f === 'domino') && !s.eyes;
     if (hg === 'helmet') {

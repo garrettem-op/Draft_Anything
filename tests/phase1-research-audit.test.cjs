@@ -10,7 +10,7 @@ const form=(pool,key,tag)=>load().pools[pool].forms[key].decisions[tag];
 
 test('all source characters and forms have exactly 16 decisions',()=>{
  const r=load();
- assert.equal(r.summary.base,1526);
+ assert.equal(r.summary.base,1527);
  assert.equal(r.summary.forms,351); // 348 -> 351 on 2027-01-02: Cleft the Boy Chin Wonder, Barnacle Man, Extremis Killian
  // 337 -> 348 on 2027-01-02: the eleven aliens of Ben Tennyson
  // 336 -> 337 on 2026-12-31: Wraith of the Hornburg (Helm Hammerhand)
@@ -18,7 +18,7 @@ test('all source characters and forms have exactly 16 decisions',()=>{
  // 327 -> 330 on 2026-12-31: Law of Heaven and Earth (Sun Wukong), Thermonuclear and Evolved Godzilla
  //  318 -> 327 on 2026-12-24: Goliath (Clint Barton), Hobgoblin (Ned Leeds), Angrir, Breaker of Souls, Fist of the Beast, War Machine Armor (Frank Castle), Overkill, Red Onslaught, Phoenix (Maya Lopez), Batman (Superheavy)
  // 317 -> 318 on 2026-12-24: The Outsider (Alfred Pennyworth)
- assert.equal(r.summary.cells,(1526+351)*16);
+ assert.equal(r.summary.cells,(1527+351)*16);
  assert.equal(Object.keys(r.pools).length,14);
  for(const [pool,items] of Object.entries(r.pools)){
    for(const [name,c] of Object.entries(items.base))

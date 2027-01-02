@@ -93,11 +93,11 @@ test('nobody borrows somebody else\'s words', () => {
   const own = (who, foe) => pick(who, foe).opts;
   for (const r of finishers.ROWS) if (/avada/i.test(r.opts.say || '')) assert.ok(r.who.startsWith('harrypotter:'), r.who + ' is no Death Eater');
   assert.match(own('harrypotter:Bellatrix Lestrange').after, /^I killed \$foe! I killed \$foe!$/); assert.equal(pick('mcu:Ziran the Tester').opts.say, 'You have failed the test.');
-  // Pools that have been gone through: everybody speaks, and no two say the same unless the line says it is shared.
+  // Pools that have been gone through: everybody speaks (unless the owner asked for silence), and no two say the same unless the line says it is shared.
   const said = new Map();
   for (const r of finishers.ROWS) if (!r.foes && r.opts.say && !r.opts.shared) { const q = [r.opts.say, r.opts.after].join(' ').toLowerCase(), b = r.who.split('|')[0]; if (!said.has(q)) said.set(q, new Set()); said.get(q).add(b); }
   const DONE = [...new Set(Object.keys(everyone).map(k => k.split(':')[0]))];
-  for (const who of Object.keys(everyone)) if (DONE.includes(who.split(':')[0])) assert.ok(pick(who).opts.say, who + ' has nothing to say');
+  for (const who of Object.keys(everyone)) if (DONE.includes(who.split(':')[0])) assert.ok(pick(who).opts.say || pick(who).opts.silent, who + ' has nothing to say');
   for (const [q, s] of said) { const l = [...s].filter(w => DONE.includes(w.split(':')[0])); if (l.length) assert.equal(s.size, 1, q + ': ' + [...s].join(', ')); }
 });
 

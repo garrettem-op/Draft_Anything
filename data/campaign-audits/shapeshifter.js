@@ -1896,6 +1896,7 @@
  "starwars:Dash Rendar": ["no", "Pretends to be dead for a while, and never to be anyone else."],
  "mcu:Aldrich Killian": ["no", "Looks better groomed after thirteen years, by medicine and not by changing shape."],
  "mcu:Aldrich Killian|Extremis Killian": ["no", "Heals and glows, and keeps one face and one body through all of it."],
- "invincible:Space Racer": ["no", "He has one alien body from first appearance to last and never takes the shape of another person, creature or object."]
+ "invincible:Space Racer": ["no", "He has one alien body from first appearance to last and never takes the shape of another person, creature or object."],
+ "lotr:Lurtz": ["no", "Lurtz has one body from the breeding pit to his death and never takes another shape."]
 };
 })(typeof window!=='undefined'?window:globalThis);

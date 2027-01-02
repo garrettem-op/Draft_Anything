@@ -62,7 +62,7 @@
  },
  mortal:{
    muppets:"Baby Bear|Bert|Curly Bear|Ernie|Forgetful Jones|Gladys the Cow|Guy Smiley|Ji-Young|Lefty the Salesman|Mr. Johnson|Prairie Dawn|Roosevelt Franklin|Sherlock Hemlock|Annie Sue|Beaker|Bean Bunny|Bobo the Bear|Clifford|Constantine|Crazy Harry|Dr. Bunsen Honeydew|Dr. Julius Strangepork|Dr. Teeth|Emmet Otter|Floyd Pepper|Fozzie Bear|Hilda|Janice|Johnny Fiama|Kermit the Frog|Lew Zealand|Link Hogthrob|Lips|Ma Otter|Mahna Mahna|Marvin Suggs|Pops|Rizzo the Rat|Robin the Frog|Rowlf the Dog|Sal Minella|Scooter|Seymour|Spa'am|Statler|Swedish Chef|The Newsman|Waldorf|Walter|Zoot|Bruno the Trashman|Cotterpin Doozer|Doc",
-   lotr:"Tar-Aldarion|Tar-Míriel|Tar-Palantir|Tuor|Azog|Bolg|Gorbag|Shagrat|Uglúk|Helm Hammerhand|Héra|Wulf|Fréaláf Hildeson|Olwyn|Haleth|Háma|Freca|General Targg|Lord Thorne|Shank|Wrot",
+   lotr:"Tar-Aldarion|Tar-Míriel|Tar-Palantir|Tuor|Azog|Bolg|Gorbag|Shagrat|Uglúk|Lurtz|Helm Hammerhand|Héra|Wulf|Fréaláf Hildeson|Olwyn|Haleth|Háma|Freca|General Targg|Lord Thorne|Shank|Wrot",
    mcu:"Ant-Man|Ayo|Bullseye|Doc Ock|Erik Selvig|Hank Pym|Iron Man|Ironheart|Kang the Conqueror|Mole Man|Mysterio|Obadiah Stane|Okoye|The Wasp|Valentina Allegra de Fontaine|Vulture|War Machine|Whiplash|Aldrich Killian",
    dc:"Black Manta|Booster Gold|The Atom (Ray Palmer)",
    games:"Nathan Drake|Sully|Joel Miller|Ellie|Lara Croft|Sam Fisher|Ezio Auditore|Altaïr|Leon S. Kennedy|Jill Valentine|Aloy|Chell|Alyx Vance|Zangief|Ash Ketchum|Big Boss|Dr. Eggman|Dr. Light|Dr. Neo Cortex|Dr. Wily|Duke Nukem|Falco Lombardi|Fox McCloud|Garrus Vakarian|Gordon Freeman|Isabelle|Jim Raynor|Jinx|Marcus Fenix|Marth|Professor Oak|Reinhardt|Solid Snake|Tifa Lockhart|Tom Nook|Sonya Blade|Slippy Toad|Peppy Hare",
@@ -189,6 +189,7 @@
    "mortal:lotr:Lord Thorne":{reason:"Lord Thorne is a mortal human who fights with treachery and hired men and has no special power.",url:"https://warhammer-community.com/en-us/articles/t7mylyut/lord-thorne-of-the-woldtm-defies-his-liege-helm-hammerhand-in-the-middle-earthtm-strategy-battle-game"},
    "mortal:lotr:Shank":{reason:"Shank is a mortal orc who fights with a knife and a snow troll at his call and has no special power.",url:"https://warhammer-community.com/en-gb/articles/n1jde2dn/shanktm-wrottm-and-the-snow-troll-scavengers-from-the-white-mountains"},
    "mortal:lotr:Wrot":{reason:"Wrot is a mortal orc who fights with brute strength and has no special power.",url:"https://warhammer-community.com/en-gb/articles/n1jde2dn/shanktm-wrottm-and-the-snow-troll-scavengers-from-the-white-mountains"},
+   "mortal:lotr:Lurtz":{reason:"He is a strong Uruk soldier with no special power, who bleeds, loses an arm and dies by an ordinary sword.",url:"https://en.wikipedia.org/wiki/Lurtz"},
    "mortal:lotr:Uglúk":{reason:"Uglúk is an Uruk captain who marches hard and fights well, and he is killed sword to sword by Éomer; he has no special power.",url:"https://en.wikipedia.org/wiki/Ugl%C3%BAk"},
    "kids:harrypotter:Percy Weasley":{reason:"He is a Hogwarts prefect and then Head Boy in the first three books.",url:"https://harrypotter.fandom.com/wiki/Percy_Weasley"},
    "kids:harrypotter:Fleur Delacour":{reason:"She is a student of Beauxbatons and its school champion when she arrives.",url:"https://en.wikipedia.org/wiki/Harry_Potter_and_the_Goblet_of_Fire"},

@@ -1896,6 +1896,7 @@
  "starwars:Dash Rendar": ["no", "His family had a shipping line, and the Empire took it; there was no crown in the stock."],
  "mcu:Aldrich Killian": ["no", "Owns a company and a vice president, which is money and no crown."],
  "mcu:Aldrich Killian|Extremis Killian": ["no", "Shouts that he is the Mandarin, a name he invented, with no throne behind it."],
- "invincible:Space Racer": ["no", "He is an officer of the Coalition of Planets, a rank he earned by joining; no throne, crown or noble birth is his."]
+ "invincible:Space Racer": ["no", "He is an officer of the Coalition of Planets, a rank he earned by joining; no throne, crown or noble birth is his."],
+ "lotr:Lurtz": ["no", "Lurtz is a captain in Saruman's service; he holds no throne, crown or noble birth."]
 };
 })(typeof window!=='undefined'?window:globalThis);
