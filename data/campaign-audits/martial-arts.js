@@ -785,6 +785,7 @@
  "lotr:Tuor": ["no","Tuor does not fight with a trained martial art or formal hand-to-hand combat."],
  "lotr:Turgon": ["no","Turgon does not fight with a trained martial art or formal hand-to-hand combat."],
  "lotr:Túrin Turambar": ["no","Túrin Turambar does not fight with a trained martial art or formal hand-to-hand combat."],
+ "lotr:Lurtz": ["no", "Lurtz fights with brute force and weapons, not a trained martial art."],
  "lotr:Uglúk": ["no","Uglúk does not fight with a trained martial art or formal hand-to-hand combat."],
  "lotr:Uinen": ["no","Uinen does not fight with a trained martial art or formal hand-to-hand combat."],
  "lotr:Ulmo": ["no","Ulmo does not fight with a trained martial art or formal hand-to-hand combat."],

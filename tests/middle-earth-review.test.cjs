@@ -19,7 +19,7 @@ test('every reviewed Middle-earth character matches the review table, with a rea
   vm.runInContext(read('data/new-pool-core.js'), cx);
   vm.runInContext(read('data/pools-middle-earth.js'), cx);
   const entries = cx.window.DA_ADDED_POOLS.lotr.entries;
-  assert.equal(entries.length, 127);
+  assert.equal(entries.length, 128);
   const a = (n) => { const e = entries.find((x) => x[0] === n); assert.ok(e, 'no Middle-earth character ' + n); return e[3]; };
   const rows = [...read('docs/middle-earth-attribute-review.md').matchAll(/^\| ([^|]+) \| `([^`]+)` \| ([^|]+) \| (https:\/\/\S+) \|$/gm)];
   assert.ok(rows.length >= 20, 'expected the full review table, got ' + rows.length);

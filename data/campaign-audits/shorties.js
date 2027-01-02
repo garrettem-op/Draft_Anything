@@ -803,6 +803,7 @@
  "lotr:Tuor": ["no","Tuor stands over 5'3\"."],
  "lotr:Turgon": ["no","Turgon stands over 5'3\"."],
  "lotr:Túrin Turambar": ["no","Túrin Turambar stands over 5'3\"."],
+ "lotr:Lurtz": ["no", "Lurtz stands well over 5'3\"."],
  "lotr:Uglúk": ["no","Uglúk stands over 5'3\"."],
  "lotr:Uinen": ["no","Uinen stands over 5'3\"."],
  "lotr:Ulmo": ["no","Ulmo stands over 5'3\"."],

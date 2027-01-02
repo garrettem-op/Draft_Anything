@@ -785,6 +785,7 @@
  "lotr:Tuor": ["no","Tuor holds no royal title by birth, marriage or reign."],
  "lotr:Turgon": ["yes","The Silmarillion: Turgon is King of Gondolin and later High King of the Noldor.","https://tolkiengateway.net/wiki/Turgon"],
  "lotr:Túrin Turambar": ["no","Túrin Turambar holds no royal title by birth, marriage or reign."],
+ "lotr:Lurtz": ["no", "Lurtz holds no royal title by birth, marriage or reign."],
  "lotr:Uglúk": ["no","Uglúk holds no royal title by birth, marriage or reign."],
  "lotr:Uinen": ["no","Uinen holds no royal title by birth, marriage or reign."],
  "lotr:Ulmo": ["no","Ulmo holds no royal title by birth, marriage or reign."],

@@ -785,6 +785,7 @@
  "lotr:Tuor": ["no","Tuor does not control earth, stone or sand and has no body of rock."],
  "lotr:Turgon": ["no","Turgon does not control earth, stone or sand and has no body of rock."],
  "lotr:Túrin Turambar": ["no","Túrin Turambar does not control earth, stone or sand and has no body of rock."],
+ "lotr:Lurtz": ["no", "Lurtz does not control earth, stone or sand and has no body of rock."],
  "lotr:Uglúk": ["no","Uglúk does not control earth, stone or sand and has no body of rock."],
  "lotr:Uinen": ["no","Uinen does not control earth, stone or sand and has no body of rock."],
  "lotr:Ulmo": ["no","Ulmo does not control earth, stone or sand and has no body of rock."],

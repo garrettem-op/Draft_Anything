@@ -705,6 +705,7 @@
  "lotr:Tuor": ["no", "Fights with the great axe Dramborleg."],
  "lotr:Turgon": ["no", "Turgon (Founder and hidden king of Gondolin, guided by Ulmo) does not fight with a sword."],
  "lotr:Túrin Turambar": ["yes", "The Children of Húrin: Túrin fights with the black sword Gurthang and kills Glaurung with it.", "https://en.wikipedia.org/wiki/T%C3%BArin_Turambar"],
+ "lotr:Lurtz": ["yes", "The Lord of the Rings: The Fellowship of the Ring (2001): Lurtz takes up a sword and shield and duels Aragorn.", "https://en.wikipedia.org/wiki/List_of_original_characters_in_The_Lord_of_the_Rings_film_series"],
  "lotr:Uglúk": ["yes", "The Two Towers (1954): Uglúk fights the Riders of Rohan until Éomer kills him in a sword fight.", "https://en.wikipedia.org/wiki/Ugl%C3%BAk"],
  "lotr:Uinen": ["no", "Uinen (Lady of the Seas who calms the waves for mariners) does not fight with a sword."],
  "lotr:Ulmo": ["no", "Ulmo (Lord of Waters, who speaks through every stream and sea) does not fight with a sword."],

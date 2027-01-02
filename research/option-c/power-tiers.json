@@ -3114,6 +3114,10 @@
    "level": "expert",
    "technique": "Swordsmanship"
   },
+  "lotr:Lurtz": {
+   "level": "expert",
+   "technique": "Archery"
+  },
   "lotr:Wulf": {
    "level": "expert",
    "technique": "Swordsmanship"

@@ -785,6 +785,7 @@
  "lotr:Tuor": ["no","Tuor does not fight with a bow or crossbow."],
  "lotr:Turgon": ["no","Turgon does not fight with a bow or crossbow."],
  "lotr:Túrin Turambar": ["no","Túrin Turambar does not fight with a bow or crossbow."],
+ "lotr:Lurtz": ["yes", "The Lord of the Rings: The Fellowship of the Ring (2001): his bow is his signature weapon; he brings down Boromir with three arrows at Amon Hen.", "https://en.wikipedia.org/wiki/List_of_original_characters_in_The_Lord_of_the_Rings_film_series"],
  "lotr:Uglúk": ["no","Uglúk does not fight with a bow or crossbow."],
  "lotr:Uinen": ["no","Uinen does not fight with a bow or crossbow."],
  "lotr:Ulmo": ["no","Ulmo does not fight with a bow or crossbow."],

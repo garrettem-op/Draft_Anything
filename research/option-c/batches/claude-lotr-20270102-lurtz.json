@@ -1,0 +1,102 @@
+{
+ "batchId": "Claude manual-research batch lotr-20270102-lurtz",
+ "schemaVersion": 1,
+ "pool": "lotr",
+ "researchedBy": "Claude (claude-sonnet-5-6), 2027-01-02",
+ "method": "Wikipedia, Tolkien Gateway and the LOTR wiki.",
+ "characters": [
+  {
+   "id": "lotr:Lurtz",
+   "continuity": "The Peter Jackson film and the video games that continue it",
+   "summary": "First of Saruman's Uruk-hai, who leads the attack on the Fellowship at Amon Hen and is killed by Aragorn.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Archery",
+     "Swordsmanship",
+     "Shield fighting"
+    ],
+    "range": "bow / melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Uruk-hai armor",
+     "Shield",
+     "Very high pain tolerance"
+    ]
+   },
+   "weaknesses": [
+    "Closes to melee in a rage",
+    "No powers; ordinary weapons kill him"
+   ],
+   "depictionScope": "all",
+   "depictions": [
+    {
+     "title": "The Lord of the Rings: The Fellowship of the Ring (2001)",
+     "kind": "source"
+    },
+    {
+     "title": "The Battle for Middle-earth games",
+     "kind": "sequel"
+    }
+   ],
+   "mobility": [
+    "on foot"
+   ],
+   "limitations": [
+    "A mortal with no powers."
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/List_of_original_characters_in_The_Lord_of_the_Rings_film_series",
+     "supports": "Leads the Uruk-hai, hits Boromir with three arrows, fights Aragorn and is beheaded."
+    },
+    {
+     "url": "https://tolkiengateway.net/wiki/Lurtz",
+     "supports": "Film-only character whose weapons are sword and bow; playable in The Battle for Middle-earth."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Hit Boromir with three arrows at Amon Hen.",
+     "citation": "The Lord of the Rings: The Fellowship of the Ring (2001)",
+     "depiction": "The Lord of the Rings: The Fellowship of the Ring (2001)",
+     "source": 0
+    },
+    {
+     "claim": "Fought Aragorn at close quarters and kept fighting through heavy wounds.",
+     "citation": "The Lord of the Rings: The Fellowship of the Ring (2001)",
+     "depiction": "The Lord of the Rings: The Fellowship of the Ring (2001)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Boromir",
+     "result": "win",
+     "citation": "The Lord of the Rings: The Fellowship of the Ring (2001)",
+     "note": "Shot him down.",
+     "depiction": "The Lord of the Rings: The Fellowship of the Ring (2001)",
+     "source": 0
+    },
+    {
+     "opponent": "Aragorn",
+     "result": "loss",
+     "citation": "The Lord of the Rings: The Fellowship of the Ring (2001)",
+     "note": "Beheaded in single combat.",
+     "depiction": "The Lord of the Rings: The Fellowship of the Ring (2001)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Weapons and fights are taken from written summaries."
+   ],
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-sonnet-5-6), 2027-01-02",
+   "reviewNotes": "Feats and results checked against the cited pages on 2027-01-02."
+  }
+ ]
+}

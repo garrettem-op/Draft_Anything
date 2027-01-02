@@ -1264,6 +1264,7 @@
     ["lotr:Khamûl the Easterling",[],[],null,["trained","Morgul blade stabbing"],"https://en.wikipedia.org/wiki/Nazg%C3%BBl",null],
     ["lotr:Landroval",[],[],null,null,"https://en.wikipedia.org/wiki/Eagle_(Middle-earth)",null,["hardy","Avian agility and thick plumage/hide",1],null],
     ["lotr:Legolas",[],[],null,["master","Master archer with the bow of Galadriel",1],"https://en.wikipedia.org/wiki/Legolas",["light","Light elven mail and swift evasive movement"]],
+    ["lotr:Lurtz",[],[],null,["expert","Archery",1],"https://en.wikipedia.org/wiki/List_of_original_characters_in_The_Lord_of_the_Rings_film_series",["standard","Shield"],["hardy","Very high pain tolerance"],null],
     ["lotr:Lúthien Tinúviel",[],[],["magical","Maid of Valar heritage and powerful protective spells"],null,"https://en.wikipedia.org/wiki/L%C3%BAthien",null],
     ["lotr:Mablung",[],[],null,["expert","Swordsmanship",1],"https://lotr.fandom.com/wiki/Mablung",["standard","Elven armor and shield"]],
     ["lotr:Maedhros",[],[],null,["master","Left-handed swordplay",1],"https://en.wikipedia.org/wiki/F%C3%ABanor#Sons_of_F%C3%A9anor",["standard","Noldorin plate and mail armor"],["hardy","Exceptional pain tolerance and willpower"],null],

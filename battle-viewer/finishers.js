@@ -1033,6 +1033,7 @@ lotr:Beorn | Bear Hug | pieces word=CRUNCH! drift=flies say="You are trespassing
 lotr:Beorn|Beorn (Bear Form) | Bear With Me | flail drift=leaves say="GRRRRAAAUUGH!" | @ The Hobbit
 lotr:Azog | Pale Orc | whirl color=#d8dee8 word=AZOG! drift=snow say="I will wipe out the line of $foe!" | @ The Hobbit: The Battle of the Five Armies (2014)
 lotr:Bolg | Mace | plant color=#5a616e word=WHAM! drift=bones say="Father sends his regards." | @ The Hobbit: The Battle of the Five Armies (2014)
+lotr:Lurtz | Three Arrows | threearrows color=#3a2a1a say="Your horn will not save you." | @ The Lord of the Rings: The Fellowship of the Ring (2001)
 lotr:Uglúk | Back on the Menu | chomp kind=plain color=#4a4a3a say="Meat's back on the menu, boys!" | @ The Two Towers (2002)
 lotr:Shagrat | Tower Guard | flurry color=#ff8a4b say="Nobody gets past the tower guard. Nobody!" | @ The Return of the King
 lotr:Gorbag | Bag Snatched | vanish color=#8dff6a say="Mine now." | @ The Return of the King

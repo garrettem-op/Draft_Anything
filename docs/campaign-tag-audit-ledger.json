@@ -937,13 +937,13 @@
     "needsIndividualReview": "no sufficient independent yes/no decision yet"
   },
   "totals": {
-    "characters": 1526,
+    "characters": 1527,
     "forms": 351,
     "abilityGranted": 2631,
-    "abilityMissing": 15681,
-    "traitGranted": 1128,
+    "abilityMissing": 15693,
+    "traitGranted": 1129,
     "traitRejected": 168,
-    "traitUnreviewed": 4808,
+    "traitUnreviewed": 4811,
     "formTagsPending": 5616
   },
   "byPool": {
@@ -42578,6 +42578,42 @@
             "decision": "yes",
             "basis": "https://en.wikipedia.org/wiki/Ugl%C3%BAk",
             "reason": "Uglúk is an Uruk captain who marches hard and fights well, and he is killed sword to sword by Éomer; he has no special power."
+          }
+        }
+      },
+      "Lurtz": {
+        "abilities": {
+          "granted": [],
+          "notGranted": [
+            "flight",
+            "magic",
+            "psychic",
+            "aquatic",
+            "fire",
+            "ice",
+            "electric",
+            "tech",
+            "stealth",
+            "teleport",
+            "healing",
+            "giants"
+          ],
+          "reviewStatus": "existing-index; confirm positive and negative decisions individually"
+        },
+        "traits": {
+          "women": {
+            "decision": "needs-individual-review"
+          },
+          "red": {
+            "decision": "needs-individual-review"
+          },
+          "kids": {
+            "decision": "needs-individual-review"
+          },
+          "mortal": {
+            "decision": "yes",
+            "basis": "https://tolkiengateway.net/wiki/Lurtz",
+            "reason": "Lurtz is a mortal Uruk-hai who fights with bow, sword and shield and has no special power."
           }
         }
       },

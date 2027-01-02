@@ -62,7 +62,7 @@
  },
  mortal:{
    muppets:"Baby Bear|Bert|Curly Bear|Ernie|Forgetful Jones|Gladys the Cow|Guy Smiley|Ji-Young|Lefty the Salesman|Mr. Johnson|Prairie Dawn|Roosevelt Franklin|Sherlock Hemlock|Annie Sue|Beaker|Bean Bunny|Bobo the Bear|Clifford|Constantine|Crazy Harry|Dr. Bunsen Honeydew|Dr. Julius Strangepork|Dr. Teeth|Emmet Otter|Floyd Pepper|Fozzie Bear|Hilda|Janice|Johnny Fiama|Kermit the Frog|Lew Zealand|Link Hogthrob|Lips|Ma Otter|Mahna Mahna|Marvin Suggs|Pops|Rizzo the Rat|Robin the Frog|Rowlf the Dog|Sal Minella|Scooter|Seymour|Spa'am|Statler|Swedish Chef|The Newsman|Waldorf|Walter|Zoot|Bruno the Trashman|Cotterpin Doozer|Doc",
-   lotr:"Tar-Aldarion|Tar-Míriel|Tar-Palantir|Tuor|Azog|Bolg|Gorbag|Shagrat|Uglúk|Helm Hammerhand|Héra|Wulf|Fréaláf Hildeson|Olwyn|Haleth|Háma|Freca|General Targg|Lord Thorne|Shank|Wrot",
+   lotr:"Tar-Aldarion|Tar-Míriel|Tar-Palantir|Tuor|Azog|Bolg|Gorbag|Shagrat|Uglúk|Lurtz|Helm Hammerhand|Héra|Wulf|Fréaláf Hildeson|Olwyn|Haleth|Háma|Freca|General Targg|Lord Thorne|Shank|Wrot",
    mcu:"Ant-Man|Ayo|Bullseye|Doc Ock|Erik Selvig|Hank Pym|Iron Man|Ironheart|Kang the Conqueror|Mole Man|Mysterio|Obadiah Stane|Okoye|The Wasp|Valentina Allegra de Fontaine|Vulture|War Machine|Whiplash|Aldrich Killian",
    dc:"Black Manta|Booster Gold|The Atom (Ray Palmer)",
    games:"Nathan Drake|Sully|Joel Miller|Ellie|Lara Croft|Sam Fisher|Ezio Auditore|Altaïr|Leon S. Kennedy|Jill Valentine|Aloy|Chell|Alyx Vance|Zangief|Ash Ketchum|Big Boss|Dr. Eggman|Dr. Light|Dr. Neo Cortex|Dr. Wily|Duke Nukem|Falco Lombardi|Fox McCloud|Garrus Vakarian|Gordon Freeman|Isabelle|Jim Raynor|Jinx|Marcus Fenix|Marth|Professor Oak|Reinhardt|Solid Snake|Tifa Lockhart|Tom Nook|Sonya Blade|Slippy Toad|Peppy Hare",
@@ -178,6 +178,7 @@
    "mortal:lotr:Helm Hammerhand":{reason:"Helm Hammerhand is a mortal human who fights with bare fists and a war hammer and has no special power.",url:"https://tolkiengateway.net/wiki/Helm"},
    "mortal:lotr:Héra":{reason:"Héra is a mortal human who fights with sword, borrowed shield and a fast horse and has no special power.",url:"https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim"},
    "women:lotr:Héra":{reason:"Héra is a woman, written and voiced as she throughout the film.",url:"https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim"},
+   "mortal:lotr:Lurtz":{reason:"Lurtz is a mortal Uruk-hai who fights with bow, sword and shield and has no special power.",url:"https://tolkiengateway.net/wiki/Lurtz"},
    "mortal:lotr:Wulf":{reason:"Wulf is a mortal human who fights with sword, bow and dagger and has no special power.",url:"https://tolkiengateway.net/wiki/Wulf"},
    "mortal:lotr:Fréaláf Hildeson":{reason:"Fréaláf Hildeson is a mortal human who fights with sword, bow and cavalry charges and has no special power.",url:"https://tolkiengateway.net/wiki/Fr%C3%A9al%C3%A1f"},
    "mortal:lotr:Olwyn":{reason:"Olwyn is a mortal human who fights with shield and dagger and has no special power.",url:"https://tolkiengateway.net/wiki/Olwyn"},

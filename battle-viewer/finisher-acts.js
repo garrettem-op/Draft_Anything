@@ -1858,6 +1858,19 @@
       for (let j = 0; j < 54; j++) { const v = (S.s * (.55 + .5 * S.hash(j)) + S.hash(j * 7)) % 1; S.dot(290 - v * 580 + 30 * Math.sin(j), -250 + S.hash(j * 3) * 250 + v * 40, 1.4 + 2.2 * S.hash(j * 9), '#ffffff', .85 * S.e(.15, .7) * (1 - S.e(4, 4.6))); }
       S.burst(G + 8, chest(S), 104, S.q(3, 3.4), '#ffffff', 16); S.flash(3, .18, '#e8f6ff', .7);
     } },
+    /* Three drawn shots, each one driving the target further down. */
+    threearrows: { dur: 3.9, ko: 2.35, hits: [[.75, 'hit', 'blade', 'star'], [1.45, 'hit', 'blade', 'star'], [2.35, 'hit', 'blade', 'star'], [3.6, 'fall']], draw(S, p) {
+      const col = p.color || '#3a2a1a', y = chest(S), shots = [.75, 1.45, 2.35], ax = -G - 10;
+      S.fill('#1a1408', .35 * S.e(.1, .5) * (1 - S.e(2.9, 3.3)));
+      if (S.s < 3.05) S.def({ x: G + 10 * S.q(.75, .85) + 14 * S.q(1.45, 1.55), pose: S.pose([[0, 'dazed'], [.75, 'reel', 'snap'], [1.1, 'dazed'], [1.45, 'reel', 'snap'], [1.8, 'dazed'], [2.35, 'star', 'snap'], [2.7, 'dazed']]) }); else S.fall(G, S.q(3.05, 3.55));
+      S.att({ x: ax, pose: S.pose([[0, 'guard'], [.35, 'windup'], [.55, 'cross', 'snap'], [1, 'windup'], [1.25, 'cross', 'snap'], [1.7, 'windup'], [2.15, 'cross', 'snap'], [2.9, 'stand']]) });
+      shots.forEach((t, i) => {
+        const fly = S.q(t - .18, t), x = lerp(ax + 30, G + 4 + 12 * i, fly), yy = y + (i - 1) * 16;
+        if (S.s >= t - .18 && S.s < 3.05) { S.line([[x - 44, yy], [x, yy]], 3, col, 1); S.line([[x - 44, yy], [x - 54, yy - 6]], 2, '#c8d2dc', 1); S.line([[x - 44, yy], [x - 54, yy + 6]], 2, '#c8d2dc', 1); }
+        S.burst(G, yy, 46 + 18 * i, S.q(t, t + .3), '#c8d2dc', 8);
+      });
+      S.flash(2.35, .18); S.word(p.word || 'THWACK!', G - 6, -S.HB - 34, 2.38, '#f0a82e', 28, .8); if (p.say) S.say('A', p.say, 2.7, .95);
+    } },
     /* Two cuts that cross: down through from either side, a still beat, and the X lights up. */
     crosscut: { dur: 3.5, ko: 2.05, hits: [[.55, 'cast', 'blade'], [.95, 'cast', 'blade'], [2.05, 'hit', 'blade', 'star'], [3.3, 'fall']], draw(S, p) {
       const col = p.color || '#c8d2dc', first = S.e(.35, .6), second = S.e(.75, 1), ax = lerp(-G, G + 58, first) - 116 * second - (G - (G - 58) + 14) * S.e(2.6, 3.1), y = chest(S), lit = S.q(1.75, 2.05), gone = 1 - S.q(2.2, 2.7);

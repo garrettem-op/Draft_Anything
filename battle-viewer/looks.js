@@ -497,6 +497,7 @@
       // The War of the Rohirrim (2024). fur= is a ragged fur mantle over the shoulders; prop=knife is a short blade.
       'helm-hammerhand': 'hair=white hs=long hg=crown face=beard out=cream sleeveless=1 fur=white legs=brown belt=gold gloves=brown boots=dkbrown bulk=1.4 h=1.15',
       'hera': 'hair=ginger hs=long hg=tiara helm=gold out=dkgreen sleeves=cream chest=bronze belt=brown gloves=brown boots=brown prop=sword h=0.97',
+      'lurtz': 'skin=#5a3a2c hair=black hs=long face=angry eyes=amber out=dkbrown sleeves=#5a3a2c belt=black gloves=black boots=black emblem=circle acc=white prop=bow bulk=1.35 h=1.08',
       'wulf': 'hair=black hs=long face=scar out=dark fur=dkbrown belt=brown gloves=dark boots=black prop=sword h=1.07',
       'frealaf-hildeson': 'hair=blond hs=ponytail face=beard out=green chest=bronze cape=dkgreen back=cape belt=brown gloves=brown boots=brown prop=sword bulk=1.1 h=1.06',
       'olwyn': 'hair=grey hs=bun out=brown sleeves=tan belt=dkbrown gloves=dkbrown boots=dkbrown acc=bronze prop=shield knife h=0.96',

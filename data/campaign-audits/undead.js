@@ -785,6 +785,7 @@
  "lotr:Tuor": ["no","Tuor is not undead, a ghost or a spirit of the dead."],
  "lotr:Turgon": ["no","Turgon is not undead, a ghost or a spirit of the dead."],
  "lotr:Túrin Turambar": ["no","Túrin Turambar is not undead, a ghost or a spirit of the dead."],
+ "lotr:Lurtz": ["no", "Lurtz is a living Uruk-hai, not undead, a ghost or a spirit."],
  "lotr:Uglúk": ["no","Uglúk is not undead, a ghost or a spirit of the dead."],
  "lotr:Uinen": ["no","Uinen is not undead, a ghost or a spirit of the dead."],
  "lotr:Ulmo": ["no","Ulmo is not undead, a ghost or a spirit of the dead."],

@@ -785,6 +785,7 @@
  "lotr:Tuor": ["no","Tuor cannot change into other people, creatures or objects."],
  "lotr:Turgon": ["no","Turgon cannot change into other people, creatures or objects."],
  "lotr:Túrin Turambar": ["no","Túrin Turambar cannot change into other people, creatures or objects."],
+ "lotr:Lurtz": ["no", "Lurtz cannot change into other people, creatures or objects."],
  "lotr:Uglúk": ["no","Uglúk cannot change into other people, creatures or objects."],
  "lotr:Uinen": ["no","Uinen cannot change into other people, creatures or objects."],
  "lotr:Ulmo": ["no","Ulmo cannot change into other people, creatures or objects."],

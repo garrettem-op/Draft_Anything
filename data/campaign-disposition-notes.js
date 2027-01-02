@@ -41239,6 +41239,68 @@ const notes={
    "Lord Thorne is a grown man who takes a full part in the war, not a child or a student hero."
   ]
  },
+ "lotr:Lurtz": {
+  "flight": [
+   "no",
+   "Lurtz travels only on foot; he has no wings, no power of flight and no flying machine anywhere in the film or games."
+  ],
+  "magic": [
+   "no",
+   "Lurtz fights with bow, sword and shield; he casts no spell and carries no enchanted weapon or item of any kind."
+  ],
+  "psychic": [
+   "no",
+   "Lurtz beats enemies with weapons and brute force; he reads no minds, controls nobody and moves nothing by thought."
+  ],
+  "aquatic": [
+   "no",
+   "Lurtz fights on the wooded slopes of Amon Hen; he neither fights under water nor breathes or commands it."
+  ],
+  "fire": [
+   "no",
+   "Lurtz attacks with arrows, a sword and a shield; none of them is flame and he does not command fire."
+  ],
+  "ice": [
+   "no",
+   "Lurtz attacks with arrows, a sword and a shield; none of them freezes a target and he does not command cold."
+  ],
+  "electric": [
+   "no",
+   "Lurtz attacks with arrows, a sword and a shield; he has no lightning or shock weapon of any kind."
+  ],
+  "tech": [
+   "no",
+   "Lurtz belongs to a world of bows and iron blades; he uses no gadgets, powered armor, robots or electronics."
+  ],
+  "stealth": [
+   "no",
+   "Lurtz charges the Fellowship openly at the head of his war band and has no signature sneaking or hiding feat."
+  ],
+  "teleport": [
+   "no",
+   "Lurtz crosses every distance by running on foot; he never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "Lurtz endures heavy wounds through toughness but does not close them; he heals neither himself nor others."
+  ],
+  "giants": [
+   "no",
+   "Lurtz is a large Uruk-hai of about six foot four, far below the roughly eight-foot giants line, and never grows."
+  ],
+  "women": [
+   "no",
+   "Lurtz is male and is written as he in the film and the games, so the women challenge does not apply to him."
+  ],
+  "red": [
+   "no",
+   "Lurtz wears black leather over dark skin with a white hand mark; red is not the main color of his look."
+  ],
+  "kids": [
+   "no",
+   "Lurtz is a fully grown Uruk-hai war captain, not a child, a teenager or a student hero of any kind."
+  ]
+ },
  "lotr:Lúthien Tinúviel": {
   "flight": [
    "no",

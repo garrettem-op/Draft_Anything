@@ -785,6 +785,7 @@
  "lotr:Tuor": ["no","Tuor is not an animal or creature and cannot turn into one."],
  "lotr:Turgon": ["no","Turgon is not an animal or creature and cannot turn into one."],
  "lotr:Túrin Turambar": ["no","Túrin Turambar is not an animal or creature and cannot turn into one."],
+ "lotr:Lurtz": ["no", "Lurtz is an Uruk-hai soldier, not an animal or creature form."],
  "lotr:Uglúk": ["no","Uglúk is not an animal or creature and cannot turn into one."],
  "lotr:Uinen": ["no","Uinen is not an animal or creature and cannot turn into one."],
  "lotr:Ulmo": ["no","Ulmo is not an animal or creature and cannot turn into one."],

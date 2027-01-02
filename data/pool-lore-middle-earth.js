@@ -860,6 +860,13 @@ add('Héra',
  ['Lured a rabid mûmak to a lake where a larger beast devoured it (The War of the Rohirrim (2024)).','Defeated Wulf in single combat and ended the war (The War of the Rohirrim (2024)).','Led the people of Edoras to safety in the Hornburg (The War of the Rohirrim (2024)).'],
  ['Outmatched in raw strength by grown warriors','Captured once by Targg'],
  ['https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim']);
+add('Lurtz',
+ 'First of Saruman\'s Uruk-hai, the archer who brought down Boromir',
+ 'Lurtz is the first Uruk-hai bred by Saruman. He leads the hunt for the Fellowship, brings down Boromir with his bow at Amon Hen and dies fighting Aragorn.',
+ ['Archery','Swordsmanship','Shrugging off wounds','Leading a war band'],
+ ['Hit Boromir with three arrows at Amon Hen (The Lord of the Rings: The Fellowship of the Ring (2001)).','Fought Aragorn at close quarters after losing his bow (The Lord of the Rings: The Fellowship of the Ring (2001)).'],
+ ['Rage drives him into close fights','Beheaded by Aragorn'],
+ ['https://en.wikipedia.org/wiki/List_of_original_characters_in_The_Lord_of_the_Rings_film_series']);
 add('Wulf',
  'Son of Freca, who seized Edoras and besieged the Hornburg',
  'Wulf is the son of Freca. Outlawed after his father\'s death, he returns with an army of Dunlendings, seizes Edoras, calls himself king and besieges Helm through the winter.',

@@ -1101,6 +1101,7 @@
     "lotr:Beorn": ["brown", "Brown bear form and fur"],
     "lotr:Azog": ["white", "Pale white skin"],
     "lotr:Bolg": ["gray", "Gray-white scarred skin"],
+    "lotr:Lurtz": ["black", "Dark Uruk-hai skin and black leather, marked with a white hand"],
     "lotr:Uglúk": ["black", "Black Uruk-hai armor with White Hand"],
     "lotr:Shagrat": ["black", "Black Mordor orc armor"],
     "lotr:Gorbag": ["black", "Black Mordor orc armor"],

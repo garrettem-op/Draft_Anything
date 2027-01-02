@@ -705,6 +705,7 @@
  "lotr:Tuor": ["no", "Tuor (Mortal warrior who carried Ulmo's warning to Gondolin) is not a dragon and never becomes one."],
  "lotr:Turgon": ["no", "Turgon (Founder and hidden king of Gondolin, guided by Ulmo) is not a dragon and never becomes one."],
  "lotr:Túrin Turambar": ["no", "A mortal man who slays Glaurung; not a dragon."],
+ "lotr:Lurtz": ["no", "Lurtz is an Uruk-hai captain, not a dragon, and never becomes one."],
  "lotr:Uglúk": ["no", "Uglúk (Uruk-hai captain who seized Merry and Pippin for Saruman) is not a dragon and never becomes one."],
  "lotr:Uinen": ["no", "Uinen (Lady of the Seas who calms the waves for mariners) is not a dragon and never becomes one."],
  "lotr:Ulmo": ["no", "Ulmo (Lord of Waters, who speaks through every stream and sea) is not a dragon and never becomes one."],

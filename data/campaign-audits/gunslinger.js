@@ -785,6 +785,7 @@
  "lotr:Tuor": ["no","Tuor does not fire a handheld firearm or blaster in combat."],
  "lotr:Turgon": ["no","Turgon does not fire a handheld firearm or blaster in combat."],
  "lotr:Túrin Turambar": ["no","Túrin Turambar does not fire a handheld firearm or blaster in combat."],
+ "lotr:Lurtz": ["no", "Lurtz uses a bow and blades and never fires a handheld gun or blaster."],
  "lotr:Uglúk": ["no","Uglúk does not fire a handheld firearm or blaster in combat."],
  "lotr:Uinen": ["no","Uinen does not fire a handheld firearm or blaster in combat."],
  "lotr:Ulmo": ["no","Ulmo does not fire a handheld firearm or blaster in combat."],
