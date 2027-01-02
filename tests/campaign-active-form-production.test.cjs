@@ -404,7 +404,8 @@ test('CPU deciding whether to gamble never rolls: eligibility and odds only',()=
   assert.equal(rolls,0);
   const chance=c=>run('campaignFormQualifyChance(__c,"giants",__p,"cpu",__v)',{__c:c,__p:pos,__v:v});
   assert.equal(chance(get('mcu','Odin')),0.25,'Odin qualifies only through Destroyer Armor (25%)');
-  assert.equal(chance(get('pokemon','Charizard')),0.55);
+  // 55% until 2027-01-02, when his strongest form went from 10% to 20% and the others gave up their share.
+  assert.ok(Math.abs(chance(get('pokemon','Charizard'))-.55*.8/.9)<1e-9);
   assert.equal(chance(get('dc','Batman')),0,'no reviewed giant form');
   assert.equal(run('campaignCpuCanAttempt(__c,"giants",__p,__v)',{__c:get('dc','Batman'),__p:pos,__v:v}),false);
 });
