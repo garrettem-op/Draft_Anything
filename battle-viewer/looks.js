@@ -1139,7 +1139,7 @@
       'sprocket': 'sp=c body=hound skin=#c8a878 ears=floppy belly=cream tuft=cream patch=#a07a4a eyes=white h=0.8',
       'doc': 'hair=white hs=short face=beard out=#c84a3a lapels=cream legs=blue belt=brown boots=brown',
       'junior-gorg': 'sp=c skin=#b88a5a ears=floppy face=nose nose=#e08a8a hair=#7a4a2a hs=mane hg=cap helm=crimson out=#5a7ac0 belt=dkbrown boots=dkbrown tail bulk=1.7 h=1.45',
-      'pa-gorg': 'sp=c skin=#a87a50 ears=floppy face=longbeard hair=grey hs=long hg=crown helm=gold out=crimson cape=purple back=cape collar=white belt=gold boots=dkbrown bulk=1.75 h=1.5',
+      'pa-gorg': 'sp=c skin=#a87a50 ears=floppy face=longbeard hair=grey hs=long hg=crown helm=gold out=crimson cape=purple back=cape collar=white belt=gold boots=dkbrown bulk=1.7 h=1.45',
       'ma-gorg': 'sp=c skin=#c89a70 ears=floppy face=smile hair=#b85a3a hs=long hg=crown helm=gold out=violet robe=violet collar=white belt=gold bulk=1.6 h=1.45',
       'cotterpin-doozer': 'sp=c skin=#8ac05a ears=antenna earTip=orange face=smile hg=helmetopen helm=yellow out=orange belt=brown boots=brown gloves=brown h=0.6',
       'philo-and-gunge': 'sp=c skin=#9a7a5a ears=round face=longmuzzle out=#7a6a8a tail twin=#5a8a6a h=0.62',
