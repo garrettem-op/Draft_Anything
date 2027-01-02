@@ -31,6 +31,8 @@ jobs:
           npx playwright install chromium webkit --with-deps
       - name: Verify real mobile Campaign flow
         run: node tests/browser-smoke.cjs
+      - name: Verify draft settings in every mode
+        run: node tests/draft-settings-browser.cjs
       - name: Verify opt-in Army Battle on mobile Chromium and WebKit
         run: node tests/army-beta-browser.cjs
   knowledge-edge-typecheck:

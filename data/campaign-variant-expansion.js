@@ -2511,6 +2511,15 @@
       "continuity": "Tolkien books"
     }
   ],
+  "lotr:Helm Hammerhand": [
+    {
+      "name": "Wraith of the Hornburg",
+      "changes": {"str": 3, "end": 3, "agi": 6, "spd": 3, "ref": 6, "acc": 6, "clu": 4, "iq": 8, "ldr": -12},
+      "origin": "The Long Winter siege: Helm hunts Wulf's camp alone at night until the Dunlendings take him for a wraith (Appendix A; The War of the Rohirrim, 2024)",
+      "continuity": "The War of the Rohirrim (2024) and The Lord of the Rings, Appendix A",
+      "source": "https://tolkiengateway.net/wiki/Helm"
+    }
+  ],
   "lotr:Beorn": [
     {
       "name": "Beorn (Bear Form)",
@@ -3388,6 +3397,189 @@
       "origin": "MAX Power muscle form, first used to destroy the moon (Dragon Ball ch. 52)",
       "continuity": "Akira Toriyama and Toyotarou canon",
       "source": "https://dragonball.fandom.com/wiki/Master_Roshi"
+    }
+  ],
+  "games:Sun Wukong": [
+    {
+      "name": "Law of Heaven and Earth",
+      "changes": {"siz": 15, "str": 4, "end": 2, "agi": -8},
+      "origin": "Fatian Xiangdi, the cosmic body he takes against Erlang Shen and the Bull Demon King in Journey to the West (chapters 3, 6 and 61)",
+      "continuity": "Journey to the West (16th-century novel the game continues)",
+      "source": "https://journeytothewestresearch.com/tag/vishnu/"
+    }
+  ],
+  "actionmovies:Godzilla": [
+    {
+      "name": "Thermonuclear Godzilla",
+      "changes": {"acc": 3, "clu": 3, "spd": 2, "agi": -4, "str": 1},
+      "origin": "Burning state in the Battle of Boston, Godzilla: King of the Monsters (2019)",
+      "continuity": "Godzilla (2014 film)",
+      "source": "https://wikizilla.org/wiki/Godzilla_(GVK)"
+    },
+    {
+      "name": "Evolved Godzilla",
+      "changes": {"spd": 8, "agi": 12, "ref": 6, "lep": 8, "str": 1},
+      "origin": "Evolved in Tiamat's Arctic lair, Godzilla x Kong: The New Empire (2024)",
+      "continuity": "Godzilla (2014 film)",
+      "source": "https://wikizilla.org/wiki/Godzilla_(GVK)"
+    }
+  ],
+  "theboys:Homelander": [
+    {
+      "name": "V-One Homelander",
+      "changes": {"spd": 4, "str": 4, "end": 3, "acc": 5, "ref": 4, "clu": 4},
+      "origin": "The Boys S5E6-8 (2026): Homelander takes the original V-One serum",
+      "continuity": "The Boys and Gen V (Prime Video)",
+      "source": "https://en.wikipedia.org/wiki/The_Boys_season_5"
+    }
+  ],
+  "theboys:Billy Butcher": [
+    {
+      "name": "Temp V Butcher",
+      "changes": {"spd": 12, "agi": 8, "str": 15, "end": 12, "lep": 14, "acc": 5},
+      "origin": "The Boys season 3 (2022): Butcher takes V24, 24 hours of powers at a time",
+      "continuity": "The Boys and Gen V (Prime Video)",
+      "source": "https://the-boys.fandom.com/wiki/Billy_Butcher"
+    },
+    {
+      "name": "Compound V Butcher",
+      "changes": {"spd": 10, "agi": 7, "str": 15, "end": 14, "lep": 8, "tch": 3, "iq": 1},
+      "origin": "The Boys S4E8 to S5 (2024-2026): permanent Compound V turns his tumor into tentacles",
+      "continuity": "The Boys and Gen V (Prime Video)",
+      "source": "https://www.looper.com/2143005/the-boys-season-5-how-powerful-billy-butcher"
+    }
+  ],
+  "theboys:Hughie Campbell": [
+    {
+      "name": "Temp V Hughie",
+      "changes": {"spd": 15, "agi": 12, "str": 15, "end": 12, "lep": 10, "clu": 3},
+      "origin": "The Boys season 3 (2022): Hughie takes V24",
+      "continuity": "The Boys and Gen V (Prime Video)",
+      "source": "https://en.wikipedia.org/wiki/The_Boys_season_3"
+    }
+  ],
+  "theboys:Kimiko": [
+    {
+      "name": "Irradiated Kimiko",
+      "changes": {"str": 3, "lep": 3, "acc": 14, "end": 2, "clu": 5, "tch": 3},
+      "origin": "The Boys S5E7-8 (2026): Kimiko undergoes Soldier Boy's uranium treatment",
+      "continuity": "The Boys and Gen V (Prime Video)",
+      "source": "https://nerdist.com/article/the-boys-plan-to-defeat-homelander-series-finale-chest-blast-radiation-kimiko/"
+    }
+  ],
+  "theboys:Emma Meyer": [
+    {
+      "name": "Giant Emma",
+      "changes": {"str": 15, "siz": 15, "end": 15, "spd": -6, "agi": -12, "lep": 8, "clu": 2, "tch": 3},
+      "origin": "Gen V seasons 1-2 (2023-2025): Emma grows to the size of a two-story house",
+      "continuity": "The Boys and Gen V (Prime Video)",
+      "source": "https://the-boys.fandom.com/wiki/Emma_Meyer"
+    }
+  ],
+  "toons:Ben Tennyson": [
+    {
+      "name": "Heatblast",
+      "changes": {"acc": 10, "end": 4, "lep": 12, "siz": 4, "agi": 2, "spd": 2, "iq": -6, "tch": 2, "ldr": -4},
+      "origin": "One of the first ten aliens in the Omnitrix, Ben 10 (2005)",
+      "continuity": "Ben 10 (2005) and its sequels",
+      "source": "https://ben10.fandom.com/wiki/Heatblast_(Classic)"
+    },
+    {
+      "name": "Wildmutt",
+      "changes": {"agi": 10, "spd": 4, "str": 4, "ref": 14, "lep": 8, "acc": -10, "iq": -15, "ldr": -15, "tch": -12, "end": 2},
+      "origin": "One of the first ten aliens in the Omnitrix, Ben 10 (2005)",
+      "continuity": "Ben 10 (2005) and its sequels",
+      "source": "https://ben10.fandom.com/wiki/Wildmutt"
+    },
+    {
+      "name": "Diamondhead",
+      "changes": {"str": 12, "end": 15, "acc": 6, "siz": 6, "spd": -10, "agi": -8, "lep": -10, "ref": -2, "tch": 2},
+      "origin": "One of the first ten aliens in the Omnitrix, Ben 10 (2005)",
+      "continuity": "Ben 10 (2005) and its sequels",
+      "source": "https://ben10.fandom.com/wiki/Diamondhead_(Classic)"
+    },
+    {
+      "name": "XLR8",
+      "changes": {"spd": 15, "agi": 14, "ref": 14, "str": -12, "end": -10, "lep": 4, "acc": -4, "iq": -2},
+      "origin": "One of the first ten aliens in the Omnitrix, Ben 10 (2005)",
+      "continuity": "Ben 10 (2005) and its sequels",
+      "source": "https://ben10.fandom.com/wiki/XLR8_(Classic)"
+    },
+    {
+      "name": "Grey Matter",
+      "changes": {"iq": 15, "tch": 12, "siz": -15, "str": -15, "spd": -15, "end": -15, "lep": -12, "agi": 4, "acc": -4},
+      "origin": "One of the first ten aliens in the Omnitrix, Ben 10 (2005)",
+      "continuity": "Ben 10 (2005) and its sequels",
+      "source": "https://ben10.fandom.com/wiki/Grey_Matter_(Classic)"
+    },
+    {
+      "name": "Four Arms",
+      "changes": {"str": 15, "siz": 15, "end": 13, "lep": 6, "spd": -12, "agi": -12, "acc": -6, "iq": -6},
+      "origin": "One of the first ten aliens in the Omnitrix, Ben 10 (2005)",
+      "continuity": "Ben 10 (2005) and its sequels",
+      "source": "https://ben10.fandom.com/wiki/Four_Arms_(Classic)"
+    },
+    {
+      "name": "Stinkfly",
+      "changes": {"lep": 15, "agi": 8, "spd": 4, "acc": 6, "str": -6, "end": -8, "iq": -2, "tch": -4},
+      "origin": "One of the first ten aliens in the Omnitrix, Ben 10 (2005)",
+      "continuity": "Ben 10 (2005) and its sequels",
+      "source": "https://ben10.fandom.com/wiki/Stinkfly_(Classic)"
+    },
+    {
+      "name": "Ripjaws",
+      "changes": {"str": 8, "end": 4, "siz": 10, "ref": 4, "spd": -6, "agi": -4, "lep": -8, "tch": -6, "iq": -6},
+      "origin": "One of the first ten aliens in the Omnitrix, Ben 10 (2005)",
+      "continuity": "Ben 10 (2005) and its sequels",
+      "source": "https://ben10.fandom.com/wiki/Ripjaws_(Classic)"
+    },
+    {
+      "name": "Upgrade",
+      "changes": {"iq": 10, "tch": 15, "end": 8, "acc": 8, "str": 4, "siz": 6, "agi": 4, "spd": -6},
+      "origin": "One of the first ten aliens in the Omnitrix, Ben 10 (2005)",
+      "continuity": "Ben 10 (2005) and its sequels",
+      "source": "https://ben10.fandom.com/wiki/Upgrade_(Classic)"
+    },
+    {
+      "name": "Ghostfreak",
+      "changes": {"lep": 15, "end": 8, "agi": 10, "ref": 6, "str": -8, "tch": 6, "clu": 2, "iq": 4, "ldr": -8, "siz": 2},
+      "origin": "One of the first ten aliens in the Omnitrix, Ben 10 (2005)",
+      "continuity": "Ben 10 (2005) and its sequels",
+      "source": "https://ben10.fandom.com/wiki/Ghostfreak"
+    },
+    {
+      "name": "Alien X",
+      "changes": {"spd": 15, "agi": 10, "str": 15, "siz": 15, "lep": 15, "end": 15, "tch": 15, "acc": 15, "iq": 15, "ref": -15, "clu": -15, "ldr": -4},
+      "origin": "The Celestialsapien, first used in \"X = Ben + 2\", Ben 10: Alien Force (2008)",
+      "continuity": "Ben 10 (2005) and its sequels",
+      "source": "https://ben10.fandom.com/wiki/Alien_X_(Classic)"
+    }
+  ],
+  "toons:Timmy Turner": [
+    {
+      "name": "Cleft the Boy Chin Wonder",
+      "changes": {"spd": 8, "agi": 12, "str": 14, "lep": 14, "end": 12, "tch": 14, "acc": 15, "ref": 8, "clu": 2, "ldr": -4},
+      "origin": "The Crimson Chin's sidekick, The Fairly OddParents (2001)",
+      "continuity": "The Fairly OddParents (2001)",
+      "source": "https://jimmyneutron.fandom.com/wiki/Cleft_the_Boy_Chin_Wonder"
+    }
+  ],
+  "toons:Barnacle Boy": [
+    {
+      "name": "Barnacle Man",
+      "changes": {"spd": 2, "str": 6, "end": 4, "acc": 6, "iq": 3, "clu": 12, "ldr": 14},
+      "origin": "SpongeBob SquarePants, \"Mermaid Man and Barnacle Boy V\" (2002)",
+      "continuity": "SpongeBob SquarePants (1999)",
+      "source": "https://spongebob.fandom.com/wiki/EVIL"
+    }
+  ],
+  "mcu:Aldrich Killian": [
+    {
+      "name": "Extremis Killian",
+      "changes": {"spd": 14, "agi": 15, "str": 15, "siz": 1, "lep": 14, "end": 15, "tch": -5, "acc": 8, "ref": 15, "clu": 8, "ldr": 1},
+      "origin": "Iron Man 3 (2013), the fight on the Norco",
+      "continuity": "Iron Man 3 (2013)",
+      "source": "https://marvelcinematicuniverse.fandom.com/wiki/Aldrich_Killian"
     }
   ]
 };

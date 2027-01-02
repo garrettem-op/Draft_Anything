@@ -22,6 +22,7 @@ All 12 attributes are scored with their existing position weight/floor rules, th
 - **Battle Royale:** `×[1 + 0.32×(score/99) + 0.14×(weighted combat facets/99)]`. Combat facets weight recovery, environment, Rule of Funny, body control and fourth-wall awareness. Maximum theoretical lift **×1.46**, well above MuppetForce's **×1.30** individual limit.
 - **Basketball:** `×[1 + 0.28×(score/99) + 0.17×(weighted sport facets/99)]`, theoretical maximum **×1.45**. Basketball gets special consideration because the *Space Jam* films depict Looney Tunes using cartoon physics against enhanced players.
 - **Other sports:** the basketball formula's bonus is multiplied by **0.84**, for a maximum theoretical **×1.378**. The same idea transfers to the relevant sport (elastic catch, improbable save or dribble), but never assumes the character is a real professional athlete or can violate every rule of competition.
+- **Sports ceiling (owner ruling 2026-12-31):** outside Battle Royale, a position fit stops at **99** for every character after ToonForce or MuppetForce is applied (`capSportFit` in `index.html`; batting fits included). Before this, a boosted cartoon reached 126 at a soccer wing and raised the strength of every rival in a season. The Muppet team-wide bonus and the conditional match events are unchanged.
 - Coach and bench slots get **no individual ToonForce multiplier**. ToonForce does not grant a shared team aura.
 
 ### Conditional ToonForce match events

@@ -1,0 +1,360 @@
+{
+ "batchId": "Claude manual-research batch mcu-20270101-dormammu-annihilus (Dormammu, Annihilus)",
+ "schemaVersion": 1,
+ "pool": "mcu",
+ "researchedBy": "Claude (claude-opus-5-6), 2027-01-01",
+ "method": "Wikipedia, the MCU Wiki, the Marvel Database, Marvel.com, Comic Vine and editorial profiles, read page by page.",
+ "characters": [
+  {
+   "id": "mcu:Dormammu",
+   "continuity": "Dormammu of Doctor Strange (2016 film), ruler of the Dark Dimension, and his Marvel Comics Earth-616 self (Strange Tales #126, 1964, onward), counted equally; he is rated as he fights when he comes for another world",
+   "summary": "Dormammu is the ruler of the Dark Dimension, an ancient being of mystic flame who swallows other worlds into his own. In the film he grants power to Kaecilius, comes for Earth and kills Doctor Strange again and again until the time loop wears him down and he agrees to leave. In the comics he is a Faltine with a head of fire who has beaten Strange, the Hulk and Namor, overthrown Eternity for a time, possessed the Hood and the living planet Ego, and been thrown back each time by his pride, his sister Umar or a clever sorcerer.",
+   "offense": {
+    "domains": [
+     "magic",
+     "energy",
+     "psychic"
+    ],
+    "techniques": [
+     "Dark Dimension magic: absolute command of his own realm",
+     "Mystic flame and energy blasts",
+     "Possession of other bodies",
+     "Grants mystic power to followers",
+     "Changes his size and shape",
+     "Telekinesis: throws planetoids"
+    ],
+    "range": "melee / dimension-wide magic"
+   },
+   "defense": {
+    "mechanisms": [
+     "Immortal and nearly invulnerable body of mystic energy",
+     "Re-forms after his body is destroyed",
+     "Mystic shields"
+    ]
+   },
+   "weaknesses": [
+    "Weaker outside the Dark Dimension",
+    "Worn down by a time loop he could not break",
+    "His pride lets weaker enemies trick him"
+   ],
+   "depictions": [
+    {
+     "title": "Doctor Strange (2016)",
+     "kind": "source"
+    },
+    {
+     "title": "Marvel Comics Earth-616: Strange Tales #126 (1964) on",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Flies at supersonic speed",
+    "Teleports between dimensions"
+   ],
+   "limitations": [
+    "Has to break the barriers round Earth before he can enter it"
+   ],
+   "sources": [
+    {
+     "url": "https://marvelcinematicuniverse.fandom.com/wiki/Dormammu",
+     "supports": "MCU Wiki: absolute ruler of the Dark Dimension, strength and size, immortality, energy blasts, telekinesis, power for Kaecilius and the zealots, the time loop."
+    },
+    {
+     "url": "https://marvel.fandom.com/wiki/Dormammu_(Earth-616)",
+     "supports": "Marvel Database: size change, shapeshifting, telepathy and telekinesis, possession, supersonic flight, teleportation, near-invulnerability, weaknesses."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dormammu",
+     "supports": "Wikipedia: comics history, his rule of the Dark Dimension, possession, the fights with Strange and Eternity, and the film version."
+    },
+    {
+     "url": "https://www.marvel.com/articles/comics/last-annihilation-history-dormammu-guardians-of-the-galaxy-16",
+     "supports": "Marvel.com: history of his attacks on Earth, his win over Strange, the Hulk, Namor and Eternity, and his merger with Ego."
+    },
+    {
+     "url": "https://www.denofgeek.com/comics/doctor-strange-who-is-dormammu/",
+     "supports": "Den of Geek: his flaming head, his first fights with Doctor Strange, the chess game with Odin and his defeats."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Killed Doctor Strange again and again inside the time loop, with blasts, spikes and sheer force.",
+     "citation": "Doctor Strange (2016) (MCU Wiki: Dormammu)",
+     "depiction": "Doctor Strange (2016)",
+     "source": 0
+    },
+    {
+     "claim": "Gave Kaecilius and his zealots the power of the Dark Dimension, then turned them into Mindless Ones.",
+     "citation": "Doctor Strange (2016) (MCU Wiki: Dormammu)",
+     "depiction": "Doctor Strange (2016)",
+     "source": 0
+    },
+    {
+     "claim": "Beat Doctor Strange, the Hulk and Namor, then overcame Eternity and rewrote the universe with Umar at his side.",
+     "citation": "Defenders (2005) (Marvel.com: history of Dormammu)",
+     "depiction": "Marvel Comics Earth-616: Strange Tales #126 (1964) on",
+     "source": 3
+    },
+    {
+     "claim": "Nearly defeated the Avengers and the Defenders together with the Evil Eye.",
+     "citation": "Avengers/Defenders War (Marvel.com: history of Dormammu)",
+     "depiction": "Marvel Comics Earth-616: Strange Tales #126 (1964) on",
+     "source": 3
+    },
+    {
+     "claim": "Merged with Ego the Living Planet to attack the galaxy.",
+     "citation": "Guardians of the Galaxy #16 (2021) (Marvel.com: history of Dormammu)",
+     "depiction": "Marvel Comics Earth-616: Strange Tales #126 (1964) on",
+     "source": 3
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Doctor Strange",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Forced to bargain by an endless time loop after killing him in every round of it",
+     "depiction": "Doctor Strange (2016)",
+     "source": 0
+    },
+    {
+     "opponent": "Doctor Strange",
+     "result": "win",
+     "citation": "See source",
+     "note": "Struck him down in Amazing Spider-Man #500 and again in Defenders (2005)",
+     "depiction": "Marvel Comics Earth-616: Strange Tales #126 (1964) on",
+     "source": 3
+    },
+    {
+     "opponent": "Hulk",
+     "result": "win",
+     "citation": "See source",
+     "note": "Defenders (2005), at the height of his power",
+     "depiction": "Marvel Comics Earth-616: Strange Tales #126 (1964) on",
+     "source": 3
+    },
+    {
+     "opponent": "Eternity",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Destroyed for a time after challenging him in Strange Tales #146",
+     "depiction": "Marvel Comics Earth-616: Strange Tales #126 (1964) on",
+     "source": 3
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies under his own power at supersonic speed in the comics, and hangs in the open void of the Dark Dimension in the film.",
+     "source": 1
+    },
+    {
+     "tag": "magic",
+     "claim": "Commands all the magic of the Dark Dimension and lends it to followers such as Kaecilius and Baron Mordo.",
+     "source": 0
+    },
+    {
+     "tag": "psychic",
+     "claim": "Has telepathic and telekinetic powers, takes over the bodies of others (Strange, the Hood, Ego) and hurls a moon-like ball at Strange by thought.",
+     "source": 1
+    },
+    {
+     "tag": "fire",
+     "claim": "A Faltine whose head and hands burn with mystic flame; he merged with the Flames of Regency, and losing his flame weakens him.",
+     "source": 2
+    },
+    {
+     "tag": "teleport",
+     "claim": "Teleports himself and others between dimensions whenever no barrier holds him out.",
+     "source": 1
+    },
+    {
+     "tag": "healing",
+     "claim": "Immortal: when his body is destroyed, as it was by Eternity, he re-forms and returns.",
+     "source": 3
+    },
+    {
+     "tag": "giants",
+     "claim": "A colossal face that fills the sky over Doctor Strange in the film, and able to grow to enormous size in the comics.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The film gives no figure for his size."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2027-01-01",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2027-01-01. Campaign rulings are in data/campaign-dispositions/mcu-dormammu-annihilus.cjs."
+  },
+  {
+   "id": "mcu:Annihilus",
+   "continuity": "Annihilus of Marvel Comics Earth-616 (Fantastic Four Annual #6, 1968, onward), with the Cosmic Control Rod he always carries; the Quantum Bands and the strength he stole from the Hulk are brief prizes and do not raise his ratings",
+   "summary": "Annihilus is the insect warlord of the Negative Zone, a creature so afraid of death that he wants to end every other life first. The Cosmic Control Rod at his throat keeps him young and gives him command of energy and matter. He has fought the Fantastic Four since 1968, and in Annihilation he led a fleet of billions out of the Negative Zone, destroyed Xandar, killed Quasar and captured Galactus before Nova killed him. He was reborn, as he always is.",
+   "offense": {
+    "domains": [
+     "cosmic",
+     "physical",
+     "technology"
+    ],
+    "techniques": [
+     "Cosmic Control Rod: beams that disintegrate, and control of energy and matter",
+     "Annihilation Wave: a hive-minded swarm of warriors and ships",
+     "Claws and superhuman strength",
+     "Force fields from the Rod"
+    ],
+    "range": "melee / long-range energy"
+   },
+   "defense": {
+    "mechanisms": [
+     "Armored insect exoskeleton that resists heavy blows, heat and vacuum",
+     "Force field from the Cosmic Control Rod",
+     "Reborn with his memories after death"
+    ]
+   },
+   "weaknesses": [
+    "Ages and weakens without the Cosmic Control Rod",
+    "His fear of death and of thieves makes him easy to bait"
+   ],
+   "depictions": [
+    {
+     "title": "Marvel Comics Earth-616: Fantastic Four Annual #6 (1968) on, and Annihilation (2006)",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "Flies on his own wings at about 150 mph",
+    "Teleports with the Cosmic Control Rod"
+   ],
+   "limitations": [
+    "Has to stand still while his personal force field is up"
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Annihilus",
+     "supports": "Wikipedia: history, exoskeleton, flight, the Cosmic Control Rod, rebirth, the Annihilation Wave, wins over the Thing, Thor, Nova and Quasar, and his defeats."
+    },
+    {
+     "url": "https://www.writeups.org/annihilus-marvel-comics-fantastic-four/",
+     "supports": "WRITEUPS: height, strength, look and armor, force field, technology and his dependence on the Rod."
+    },
+    {
+     "url": "https://comicvine.gamespot.com/annihilus/29-10964/",
+     "supports": "Comic Vine: beams and force fields, teleporting with the Rod, hive-minded army, rebirth, Quasar and Nova."
+    },
+    {
+     "url": "https://screenrant.com/annihilus-things-to-know/",
+     "supports": "Screen Rant: the Annihilation Wave, the death of Quasar, the Quantum Bands and his rebirth."
+    },
+    {
+     "url": "https://www.cbr.com/thanos-vs-annihilus-who-wins/",
+     "supports": "CBR: Galactus and his heralds taken down, the strength stolen from the Hulk, and the mental and physical fight with Thanos."
+    },
+    {
+     "url": "https://marveldirectory.com/individuals/a/annihilus.htm",
+     "supports": "Marvel Directory: height, weight, 50-ton strength, flight speed, origin on Arthros."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Led the Annihilation Wave out of the Negative Zone and destroyed the Kyln and Xandar.",
+     "citation": "Annihilation (2006) (Wikipedia: Annihilus)",
+     "depiction": "Marvel Comics Earth-616: Fantastic Four Annual #6 (1968) on, and Annihilation (2006)",
+     "source": 0
+    },
+    {
+     "claim": "Killed Quasar and took the Quantum Bands.",
+     "citation": "Annihilation (2006) (Screen Rant)",
+     "depiction": "Marvel Comics Earth-616: Fantastic Four Annual #6 (1968) on, and Annihilation (2006)",
+     "source": 3
+    },
+    {
+     "claim": "Brought down Galactus and his heralds to power a bomb meant to end the universe.",
+     "citation": "Annihilation (2006) (CBR)",
+     "depiction": "Marvel Comics Earth-616: Fantastic Four Annual #6 (1968) on, and Annihilation (2006)",
+     "source": 4
+    },
+    {
+     "claim": "Beat the Thing, Thor, Nova, Quasar and Blastaar in single fights.",
+     "citation": "Marvel Comics (Wikipedia: Annihilus)",
+     "depiction": "Marvel Comics Earth-616: Fantastic Four Annual #6 (1968) on, and Annihilation (2006)",
+     "source": 0
+    },
+    {
+     "claim": "Died and came back as an infant who kept all his memories.",
+     "citation": "Annihilation #6 and after (Wikipedia: Annihilus)",
+     "depiction": "Marvel Comics Earth-616: Fantastic Four Annual #6 (1968) on, and Annihilation (2006)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Thor",
+     "result": "win",
+     "citation": "See source",
+     "note": "Among those he has beaten one on one",
+     "depiction": "Marvel Comics Earth-616: Fantastic Four Annual #6 (1968) on, and Annihilation (2006)",
+     "source": 0
+    },
+    {
+     "opponent": "The Thing",
+     "result": "win",
+     "citation": "See source",
+     "note": "Among those he has beaten one on one",
+     "depiction": "Marvel Comics Earth-616: Fantastic Four Annual #6 (1968) on, and Annihilation (2006)",
+     "source": 0
+    },
+    {
+     "opponent": "Nova",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Killed by him at the end of Annihilation",
+     "depiction": "Marvel Comics Earth-616: Fantastic Four Annual #6 (1968) on, and Annihilation (2006)",
+     "source": 0
+    },
+    {
+     "opponent": "Thanos",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Adam Warlock turned him into a small insect and Thanos stepped on him",
+     "depiction": "Marvel Comics Earth-616: Fantastic Four Annual #6 (1968) on, and Annihilation (2006)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies under his own power on insect wings, at about 150 mph in air and also through space.",
+     "source": 0
+    },
+    {
+     "tag": "psychic",
+     "claim": "Struck at Thanos with a mental attack before they came to blows, and commands his soldiers through a hive mind.",
+     "source": 4
+    },
+    {
+     "tag": "tech",
+     "claim": "Masters Tyannan technology, fights with the Cosmic Control Rod and armor, and builds warships and doomsday weapons.",
+     "source": 1
+    },
+    {
+     "tag": "teleport",
+     "claim": "Has used the Cosmic Control Rod to teleport himself, and opened wormholes while he held the Quantum Bands.",
+     "source": 2
+    },
+    {
+     "tag": "healing",
+     "claim": "Reborn whenever he is killed: his body releases a new self that keeps all his memories.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Sources disagree on his height: 5 ft 11 in (Marvel Directory, WRITEUPS) or 6 ft 8 in (Comic Vine)."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2027-01-01",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2027-01-01. Campaign rulings are in data/campaign-dispositions/mcu-dormammu-annihilus.cjs."
+  }
+ ]
+}

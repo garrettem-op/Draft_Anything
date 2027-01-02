@@ -1,0 +1,1165 @@
+{
+ "batchId": "Claude manual-research batch lotr-20261231-rohirrim",
+ "schemaVersion": 1,
+ "pool": "lotr",
+ "researchedBy": "Claude (claude-opus-5-6), 2026-12-31",
+ "method": "Wikipedia, Tolkien Gateway, the LOTR and List of Deaths wikis, Warhammer Community and film write-ups. Each feat names its film or book.",
+ "characters": [
+  {
+   "id": "lotr:Helm Hammerhand",
+   "continuity": "The War of the Rohirrim (2024), a prequel to the Peter Jackson films, and The Lord of the Rings, Appendix A, counted the same",
+   "summary": "Helm was the ninth King of Rohan. He held the Hornburg through a winter siege, going out alone at night against the enemy camp, and the valley was named after him.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Bare-fisted fighting",
+     "War hammer blows",
+     "Night sorties against a siege camp",
+     "Military command"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Mail and royal armor",
+     "Endured cold, hunger and wounds through a winter siege"
+    ]
+   },
+   "weaknesses": [
+    "Pride and temper cost him allies",
+    "Froze to death on his last sortie"
+   ],
+   "depictionScope": "all",
+   "depictions": [
+    {
+     "title": "The War of the Rohirrim (2024)",
+     "kind": "source"
+    },
+    {
+     "title": "The Lord of the Rings, Appendix A",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "on foot or on horseback"
+   ],
+   "limitations": [
+    "A mortal with no powers; ordinary weapons can kill him."
+   ],
+   "sources": [
+    {
+     "url": "https://tolkiengateway.net/wiki/Helm",
+     "supports": "Reign, the single blow that killed Freca, the night sorties in the Long Winter and his death standing in the snow."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim",
+     "supports": "Kills Freca with one blow, raids through a secret passage with only his fists, defeats a troll with Héra and dies holding the gate."
+    },
+    {
+     "url": "https://listofdeaths.fandom.com/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim",
+     "supports": "Lists the enemies he kills, including Shank and Wrot, and his war hammer."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Killed Freca with a single blow of his fist.",
+     "citation": "The Lord of the Rings, Appendix A",
+     "depiction": "The Lord of the Rings, Appendix A",
+     "source": 0
+    },
+    {
+     "claim": "Went out alone at night and killed besiegers with his bare hands.",
+     "citation": "The Lord of the Rings, Appendix A",
+     "depiction": "The Lord of the Rings, Appendix A",
+     "source": 0
+    },
+    {
+     "claim": "Defeated a troll together with his daughter.",
+     "citation": "The War of the Rohirrim (2024)",
+     "depiction": "The War of the Rohirrim (2024)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Freca",
+     "result": "win",
+     "citation": "The War of the Rohirrim (2024)",
+     "note": "One blow ended the fist-fight.",
+     "depiction": "The War of the Rohirrim (2024)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "stealth",
+     "claim": "He slips out of the besieged Hornburg by a hidden way at night, stalks the enemy camp unseen and kills before the alarm is raised.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Weapons and fights are taken from written summaries of the film, not from watching it."
+   ],
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page on 2026-12-31."
+  },
+  {
+   "id": "lotr:Helm Hammerhand|Wraith of the Hornburg",
+   "continuity": "The War of the Rohirrim (2024), a prequel to the Peter Jackson films, and The Lord of the Rings, Appendix A, counted the same; form: Wraith of the Hornburg (his night hunts in the Long Winter)",
+   "summary": "Wounded, starving and mad with grief for his sons, Helm goes out alone at night, clad in white, and kills Wulf's men with his bare hands. They come to believe a wraith hunts them and that no weapon can hurt him. He is no ghost, only a man.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Blow out of the snow: one blow of the fist, struck before the man knows he is there",
+     "Silent stalk past the pickets"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "His enemies' fear: they believe no weapon will bite on him",
+     "Darkness, snow and hidden passages"
+    ]
+   },
+   "weaknesses": [
+    "Wounded and starving",
+    "The cold kills him",
+    "Hunts alone, without an army"
+   ],
+   "depictions": [
+    {
+     "title": "The War of the Rohirrim (2024)",
+     "kind": "source"
+    },
+    {
+     "title": "The Lord of the Rings, Appendix A",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "on foot through the snow and by secret passages"
+   ],
+   "limitations": [
+    "He is a mortal man, starved and wounded; the cold kills him in the end."
+   ],
+   "sources": [
+    {
+     "url": "https://tolkiengateway.net/wiki/Helm",
+     "supports": "Clad in white, he stalks like a snow-troll into the enemy camps and kills with his bare hands; found frozen, still standing; the tale of his wraith."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim",
+     "supports": "Wounded and grieving, he slips out at night by a secret passage and kills Wulf's men with only his fists; kills a troll; dies fighting, frozen standing."
+    },
+    {
+     "url": "https://www.slashfilm.com/1734490/lord-of-the-rings-war-of-the-rohirrim-helm-hammerhand-batman/",
+     "supports": "The Dunlendings spread rumors of a wraith; he uses secret passages, kills one man at a time, breaks a troll's horn with one blow; he was no wraith."
+    },
+    {
+     "url": "https://scrapsfromtheloft.com/movies/the-lord-of-the-rings-the-war-of-the-rohirrim-transcript/",
+     "supports": "Narration and the soldiers' lines: they call him the wraith, no living man, who bore no weapon and whom no weapon could smite."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Stalked into the enemy camps like a snow-troll, clad in white, and killed many men with his hands.",
+     "citation": "The Lord of the Rings, Appendix A",
+     "depiction": "The Lord of the Rings, Appendix A",
+     "source": 0
+    },
+    {
+     "claim": "Broke a troll's horn with one blow.",
+     "citation": "The War of the Rohirrim (2024)",
+     "depiction": "The War of the Rohirrim (2024)",
+     "source": 2
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "stealth",
+     "claim": "He leaves the besieged Hornburg by secret passages, stalks the enemy camp unseen in white and kills men one at a time.",
+     "source": 2
+    }
+   ],
+   "unknowns": [
+    "The film is known here from its transcript and write-ups, not from watching it."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat was checked against the cited page on 2026-12-31. Campaign rulings are in data/campaign-dispositions/lotr-rohirrim.cjs.",
+   "formDifferences": "The same living man, seen as his enemies see him: gaunt, clad in white, alone in the snow at night. He gains stealth, speed of attack and a fear that breaks their nerve, and gives up command, since he hunts without his men."
+  },
+  {
+   "id": "lotr:Héra",
+   "continuity": "The War of the Rohirrim (2024), a prequel to the Peter Jackson films, and The Lord of the Rings, Appendix A, counted the same",
+   "summary": "Héra is the daughter of Helm Hammerhand, a gifted rider who grew up on tales of shieldmaidens. When the war takes her father and brothers she leads Rohan's people through the siege.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Horsemanship",
+     "Swordsmanship",
+     "Quick-witted tactics",
+     "Siege leadership"
+    ],
+    "range": "melee / bow"
+   },
+   "defense": {
+    "mechanisms": [
+     "Shield",
+     "Speed and evasion in the saddle"
+    ]
+   },
+   "weaknesses": [
+    "Outmatched in raw strength by grown warriors",
+    "Captured once by Targg"
+   ],
+   "depictionScope": "all",
+   "depictions": [
+    {
+     "title": "The War of the Rohirrim (2024)",
+     "kind": "source"
+    },
+    {
+     "title": "The Lord of the Rings, Appendix A",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "on her horse Ashere"
+   ],
+   "limitations": [
+    "A mortal with no powers; ordinary weapons can kill her."
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim",
+     "supports": "Lures the mûmak to the lake, leads the people to the Hornburg, kills Thorne and defeats Wulf in single combat."
+    },
+    {
+     "url": "https://tolkiengateway.net/wiki/Helm%27s_daughter",
+     "supports": "Leads the resistance at the Hornburg, defeats Wulf and declines the crown."
+    },
+    {
+     "url": "https://themoviespoiler.com/?p=4420",
+     "supports": "Shoots an arrow to rouse the Watcher in the Water; loses her sword in the duel and wins with a shield."
+    },
+    {
+     "url": "https://www.sideshow.com/blog/hera-lotr-war-of-the-rohirrim",
+     "supports": "Fires a ballista at a mûmak and outwits stronger foes."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Lured a rabid mûmak to a lake where a larger beast devoured it.",
+     "citation": "The War of the Rohirrim (2024)",
+     "depiction": "The War of the Rohirrim (2024)",
+     "source": 0
+    },
+    {
+     "claim": "Defeated Wulf in single combat and ended the war.",
+     "citation": "The War of the Rohirrim (2024)",
+     "depiction": "The War of the Rohirrim (2024)",
+     "source": 0
+    },
+    {
+     "claim": "Led the people of Edoras to safety in the Hornburg.",
+     "citation": "The War of the Rohirrim (2024)",
+     "depiction": "The War of the Rohirrim (2024)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Wulf",
+     "result": "win",
+     "citation": "The War of the Rohirrim (2024)",
+     "note": "Won the duel after losing her sword.",
+     "depiction": "The War of the Rohirrim (2024)",
+     "source": 0
+    },
+    {
+     "opponent": "Lord Thorne",
+     "result": "win",
+     "citation": "The War of the Rohirrim (2024)",
+     "note": "Killed him with her horse's help.",
+     "depiction": "The War of the Rohirrim (2024)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Weapons and fights are taken from written summaries of the film, not from watching it."
+   ],
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page on 2026-12-31."
+  },
+  {
+   "id": "lotr:Wulf",
+   "continuity": "The War of the Rohirrim (2024), a prequel to the Peter Jackson films, and The Lord of the Rings, Appendix A, counted the same",
+   "summary": "Wulf is the son of Freca. Outlawed after his father's death, he returns with an army of Dunlendings, seizes Edoras, calls himself king and besieges Helm through the winter.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Swordsmanship",
+     "Long-range archery",
+     "Raising and leading a war host"
+    ],
+    "range": "melee / bow"
+   },
+   "defense": {
+    "mechanisms": [
+     "Leather and mail armor"
+    ]
+   },
+   "weaknesses": [
+    "Obsession with revenge clouds his judgement",
+    "Lost the duel with Héra after being disarmed"
+   ],
+   "depictionScope": "all",
+   "depictions": [
+    {
+     "title": "The War of the Rohirrim (2024)",
+     "kind": "source"
+    },
+    {
+     "title": "The Lord of the Rings, Appendix A",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "on foot or on horseback"
+   ],
+   "limitations": [
+    "A mortal with no powers; ordinary weapons can kill him."
+   ],
+   "sources": [
+    {
+     "url": "https://tolkiengateway.net/wiki/Wulf",
+     "supports": "Takes Edoras, calls himself King of Rohan, besieges the Hornburg."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim",
+     "supports": "Kills Haleth in battle, murders Háma and Targg, loses the duel to Héra."
+    },
+    {
+     "url": "https://listofdeaths.fandom.com/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim",
+     "supports": "Names his weapons: a bow against one prince, a sword against the other and a dagger against Targg."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Defeated the army of Rohan and took Edoras.",
+     "citation": "The Lord of the Rings, Appendix A",
+     "depiction": "The Lord of the Rings, Appendix A",
+     "source": 0
+    },
+    {
+     "claim": "Shot Prince Haleth from a distance during the fall of Edoras.",
+     "citation": "The War of the Rohirrim (2024)",
+     "depiction": "The War of the Rohirrim (2024)",
+     "source": 2
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Héra",
+     "result": "loss",
+     "citation": "The War of the Rohirrim (2024)",
+     "note": "Disarmed and beaten in single combat.",
+     "depiction": "The War of the Rohirrim (2024)",
+     "source": 1
+    },
+    {
+     "opponent": "Haleth",
+     "result": "win",
+     "citation": "The War of the Rohirrim (2024)",
+     "note": "Shot him with a bow in the battle for Edoras.",
+     "depiction": "The War of the Rohirrim (2024)",
+     "source": 2
+    },
+    {
+     "opponent": "General Targg",
+     "result": "win",
+     "citation": "The War of the Rohirrim (2024)",
+     "note": "Stabbed his own general.",
+     "depiction": "The War of the Rohirrim (2024)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Weapons and fights are taken from written summaries of the film, not from watching it."
+   ],
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page on 2026-12-31."
+  },
+  {
+   "id": "lotr:Fréaláf Hildeson",
+   "continuity": "The War of the Rohirrim (2024), a prequel to the Peter Jackson films, and The Lord of the Rings, Appendix A, counted the same",
+   "summary": "Fréaláf is the son of Helm's sister Hild. Banished for urging caution, he comes back with fresh riders, breaks the siege and becomes the tenth King of Rohan.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Cavalry command",
+     "Swordsmanship",
+     "Archery",
+     "Surprise attack"
+    ],
+    "range": "melee / bow"
+   },
+   "defense": {
+    "mechanisms": [
+     "Mail armor and shield"
+    ]
+   },
+   "weaknesses": [
+    "Banished and short of men until the end of winter"
+   ],
+   "depictionScope": "all",
+   "depictions": [
+    {
+     "title": "The War of the Rohirrim (2024)",
+     "kind": "source"
+    },
+    {
+     "title": "The Lord of the Rings, Appendix A",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "on horseback"
+   ],
+   "limitations": [
+    "A mortal with no powers; ordinary weapons can kill him."
+   ],
+   "sources": [
+    {
+     "url": "https://tolkiengateway.net/wiki/Fr%C3%A9al%C3%A1f",
+     "supports": "Surprise raid that retook Edoras, the war that freed Rohan, reign as tenth king."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim",
+     "supports": "Rescues Héra, returns with men and puts the Dunlendings to flight."
+    },
+    {
+     "url": "https://listofdeaths.fandom.com/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim",
+     "supports": "Uses a sword and a bow against four Dunlendings."
+    },
+    {
+     "url": "https://www.warhammer-community.com/en-gb/articles/jdaeerrz/frealaf-hildeson-and-olwyn-arrive-in-middle-earthtm-strategy-battle-game/",
+     "supports": "First Marshal of the Riddermark and Lord of Harrowdale."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Retook Edoras from Wulf in a daring surprise raid.",
+     "citation": "The Lord of the Rings, Appendix A",
+     "depiction": "The Lord of the Rings, Appendix A",
+     "source": 0
+    },
+    {
+     "claim": "Rescued Héra from captivity with Olwyn.",
+     "citation": "The War of the Rohirrim (2024)",
+     "depiction": "The War of the Rohirrim (2024)",
+     "source": 1
+    },
+    {
+     "claim": "Broke the siege of the Hornburg.",
+     "citation": "The War of the Rohirrim (2024)",
+     "depiction": "The War of the Rohirrim (2024)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Wulf",
+     "result": "win",
+     "citation": "The Lord of the Rings, Appendix A",
+     "note": "In the book Fréaláf, not Héra, kills Wulf at Edoras.",
+     "depiction": "The Lord of the Rings, Appendix A",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "stealth",
+     "claim": "He comes down from Dunharrow with a small band in the snow, enters Edoras unlooked-for and takes the hall by surprise.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "Weapons and fights are taken from written summaries of the film, not from watching it."
+   ],
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page on 2026-12-31."
+  },
+  {
+   "id": "lotr:Olwyn",
+   "continuity": "The War of the Rohirrim (2024), a prequel to the Peter Jackson films, and The Lord of the Rings, Appendix A, counted the same",
+   "summary": "Olwyn serves as Héra's lady-in-waiting, but she was trained as a shieldmaiden of Rohan and never lost the skill. She guards Héra in the war and rides with Fréaláf to rescue her.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Shield and dagger fighting",
+     "Horsemanship",
+     "Mentoring"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Shield"
+    ]
+   },
+   "weaknesses": [
+    "Past her prime as a fighter"
+   ],
+   "depictionScope": "all",
+   "depictions": [
+    {
+     "title": "The War of the Rohirrim (2024)",
+     "kind": "source"
+    },
+    {
+     "title": "The Lord of the Rings, Appendix A",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "on horseback"
+   ],
+   "limitations": [
+    "A mortal with no powers; ordinary weapons can kill her."
+   ],
+   "sources": [
+    {
+     "url": "https://tolkiengateway.net/wiki/Olwyn",
+     "supports": "Lady-in-waiting to Héra."
+    },
+    {
+     "url": "https://www.warhammer-community.com/en-gb/articles/jdaeerrz/frealaf-hildeson-and-olwyn-arrive-in-middle-earthtm-strategy-battle-game/",
+     "supports": "A warrior who keeps the training of the Shieldmaidens of Rohan."
+    },
+    {
+     "url": "https://listofdeaths.fandom.com/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim",
+     "supports": "Cuts down several Dunlendings with a dagger."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim",
+     "supports": "Rescues Héra with Fréaláf."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Rode with Fréaláf to free Héra from captivity.",
+     "citation": "The War of the Rohirrim (2024)",
+     "depiction": "The War of the Rohirrim (2024)",
+     "source": 3
+    },
+    {
+     "claim": "Cut down several Dunlendings with a dagger.",
+     "citation": "The War of the Rohirrim (2024)",
+     "depiction": "The War of the Rohirrim (2024)",
+     "source": 2
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [],
+   "unknowns": [
+    "Weapons and fights are taken from written summaries of the film, not from watching it."
+   ],
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page on 2026-12-31."
+  },
+  {
+   "id": "lotr:Haleth",
+   "continuity": "The War of the Rohirrim (2024), a prequel to the Peter Jackson films, and The Lord of the Rings, Appendix A, counted the same",
+   "summary": "Haleth is Helm's eldest child and heir. When Edoras falls he stays to hold the enemy back and dies as the last defender of the golden hall.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Battle-axe fighting",
+     "Horsemanship",
+     "Great strength"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Heavy mail armor"
+    ]
+   },
+   "weaknesses": [
+    "Killed by an arrow from a distance"
+   ],
+   "depictionScope": "all",
+   "depictions": [
+    {
+     "title": "The War of the Rohirrim (2024)",
+     "kind": "source"
+    },
+    {
+     "title": "The Lord of the Rings, Appendix A",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "on horseback"
+   ],
+   "limitations": [
+    "A mortal with no powers; ordinary weapons can kill him."
+   ],
+   "sources": [
+    {
+     "url": "https://tolkiengateway.net/wiki/Haleth_(son_of_Helm)",
+     "supports": "Eldest son of Helm, killed at the doors of Meduseld as its last defender."
+    },
+    {
+     "url": "https://listofdeaths.fandom.com/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim",
+     "supports": "Uses an axe against Dunlendings, Haradrim and a mûmak."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim",
+     "supports": "Killed by Wulf in battle."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Held the doors of Meduseld as its last defender.",
+     "citation": "The Lord of the Rings, Appendix A",
+     "depiction": "The Lord of the Rings, Appendix A",
+     "source": 0
+    },
+    {
+     "claim": "Brought down a mûmak with an axe.",
+     "citation": "The War of the Rohirrim (2024)",
+     "depiction": "The War of the Rohirrim (2024)",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Wulf",
+     "result": "loss",
+     "citation": "The War of the Rohirrim (2024)",
+     "note": "Shot from a distance in the battle for Edoras.",
+     "depiction": "The War of the Rohirrim (2024)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Weapons and fights are taken from written summaries of the film, not from watching it."
+   ],
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page on 2026-12-31."
+  },
+  {
+   "id": "lotr:Háma",
+   "continuity": "The War of the Rohirrim (2024), a prequel to the Peter Jackson films, and The Lord of the Rings, Appendix A, counted the same",
+   "summary": "Háma is Helm's second son. In the book he leads a desperate search for food out of the Hornburg and is lost in the snow; in the film he falls into Wulf's hands.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Swordsmanship",
+     "Archery",
+     "Horsemanship"
+    ],
+    "range": "melee / bow"
+   },
+   "defense": {
+    "mechanisms": [
+     "Mail armor"
+    ]
+   },
+   "weaknesses": [
+    "Captured by Wulf",
+    "Less battle-hardened than his brother"
+   ],
+   "depictionScope": "all",
+   "depictions": [
+    {
+     "title": "The War of the Rohirrim (2024)",
+     "kind": "source"
+    },
+    {
+     "title": "The Lord of the Rings, Appendix A",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "on horseback"
+   ],
+   "limitations": [
+    "A mortal with no powers; ordinary weapons can kill him."
+   ],
+   "sources": [
+    {
+     "url": "https://tolkiengateway.net/wiki/H%C3%A1ma_(son_of_Helm)",
+     "supports": "Second son of Helm, lost leading a sortie for food in the Long Winter."
+    },
+    {
+     "url": "https://listofdeaths.fandom.com/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim",
+     "supports": "Uses a bow, dagger and sword against Dunlendings."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim",
+     "supports": "Captured and killed by Wulf."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Led a sortie out of the besieged Hornburg to find food.",
+     "citation": "The Lord of the Rings, Appendix A",
+     "depiction": "The Lord of the Rings, Appendix A",
+     "source": 0
+    },
+    {
+     "claim": "Held off Dunlendings with bow, sword and dagger.",
+     "citation": "The War of the Rohirrim (2024)",
+     "depiction": "The War of the Rohirrim (2024)",
+     "source": 1
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [],
+   "unknowns": [
+    "Weapons and fights are taken from written summaries of the film, not from watching it."
+   ],
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page on 2026-12-31."
+  },
+  {
+   "id": "lotr:Freca",
+   "continuity": "The War of the Rohirrim (2024), a prequel to the Peter Jackson films, and The Lord of the Rings, Appendix A, counted the same",
+   "summary": "Freca is a powerful lord of the western marches who claims descent from an old king of Rohan. He demands Helm's daughter as a bride for his son Wulf and dies in the quarrel.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Brawling",
+     "Political scheming",
+     "Commanding a private following"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Great bulk"
+    ]
+   },
+   "weaknesses": [
+    "Fell to a single blow from Helm",
+    "Arrogant and easily provoked"
+   ],
+   "depictionScope": "all",
+   "depictions": [
+    {
+     "title": "The War of the Rohirrim (2024)",
+     "kind": "source"
+    },
+    {
+     "title": "The Lord of the Rings, Appendix A",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "on horseback"
+   ],
+   "limitations": [
+    "A mortal with no powers; ordinary weapons can kill him."
+   ],
+   "sources": [
+    {
+     "url": "https://tolkiengateway.net/wiki/Freca",
+     "supports": "Lord of lands on the Adorn, his claim of descent, the quarrel and the blow that killed him."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim",
+     "supports": "Killed by Helm in a fist-fight."
+    },
+    {
+     "url": "https://themoviespoiler.com/?p=4420",
+     "supports": "Lands three hits on Helm before the punch that kills him."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Landed three blows on Helm Hammerhand in a fist-fight.",
+     "citation": "The War of the Rohirrim (2024)",
+     "depiction": "The War of the Rohirrim (2024)",
+     "source": 2
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Helm Hammerhand",
+     "result": "loss",
+     "citation": "The War of the Rohirrim (2024)",
+     "note": "Killed by one blow.",
+     "depiction": "The War of the Rohirrim (2024)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Weapons and fights are taken from written summaries of the film, not from watching it."
+   ],
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page on 2026-12-31."
+  },
+  {
+   "id": "lotr:General Targg",
+   "continuity": "The War of the Rohirrim (2024), a prequel to the Peter Jackson films, and The Lord of the Rings, Appendix A, counted the same",
+   "summary": "Targg commands Freca's men and then Wulf's. He gathers the hill tribes and their allies and runs the siege, and he alone tells Wulf when the war has gone too far.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Siege command",
+     "Close combat",
+     "Strategy"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Leather and mail armor"
+    ]
+   },
+   "weaknesses": [
+    "Bound to a lord who stopped listening"
+   ],
+   "depictionScope": "all",
+   "depictions": [
+    {
+     "title": "The War of the Rohirrim (2024)",
+     "kind": "source"
+    },
+    {
+     "title": "The Lord of the Rings, Appendix A",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "on horseback"
+   ],
+   "limitations": [
+    "A mortal with no powers; ordinary weapons can kill him."
+   ],
+   "sources": [
+    {
+     "url": "https://lotr.fandom.com/wiki/Targg",
+     "supports": "Ruthless commander and fearsome fighter who gathers allies, captures Héra and keeps the siege going until Wulf stabs him."
+    },
+    {
+     "url": "https://tolkiengateway.net/wiki/General_Targg",
+     "supports": "Military commander serving Freca and later Wulf."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim",
+     "supports": "Kidnaps Héra; urges Wulf to end the siege and is murdered."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Captured Héra after the mûmak attack.",
+     "citation": "The War of the Rohirrim (2024)",
+     "depiction": "The War of the Rohirrim (2024)",
+     "source": 2
+    },
+    {
+     "claim": "Organized the hill tribes and their allies into one army.",
+     "citation": "The War of the Rohirrim (2024)",
+     "depiction": "The War of the Rohirrim (2024)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Wulf",
+     "result": "loss",
+     "citation": "The War of the Rohirrim (2024)",
+     "note": "Stabbed by his own lord.",
+     "depiction": "The War of the Rohirrim (2024)",
+     "source": 2
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Weapons and fights are taken from written summaries of the film, not from watching it."
+   ],
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page on 2026-12-31."
+  },
+  {
+   "id": "lotr:Lord Thorne",
+   "continuity": "The War of the Rohirrim (2024), a prequel to the Peter Jackson films, and The Lord of the Rings, Appendix A, counted the same",
+   "summary": "Thorne rules the Wold and sits in Helm's council. Hungry for power, he promises men for the defence of Edoras and brings them over to Wulf instead.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Political intrigue",
+     "Leading traitor riders"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Lordly armor"
+    ]
+   },
+   "weaknesses": [
+    "Beaten by Héra and her horse",
+    "Ambition outruns courage"
+   ],
+   "depictionScope": "all",
+   "depictions": [
+    {
+     "title": "The War of the Rohirrim (2024)",
+     "kind": "source"
+    },
+    {
+     "title": "The Lord of the Rings, Appendix A",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "on horseback"
+   ],
+   "limitations": [
+    "A mortal with no powers; ordinary weapons can kill him."
+   ],
+   "sources": [
+    {
+     "url": "https://warhammer-community.com/en-us/articles/t7mylyut/lord-thorne-of-the-woldtm-defies-his-liege-helm-hammerhand-in-the-middle-earthtm-strategy-battle-game",
+     "supports": "Lord of the Wold and trusted advisor who sides with Wulf and leads his followers against Edoras."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim",
+     "supports": "Promises men, turns traitor, tries to kill Héra and dies."
+    },
+    {
+     "url": "https://tolkiengateway.net/wiki/Lord_Thorne",
+     "supports": "Nobleman who betrayed Helm."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Led his followers against Edoras after winning Helm's trust.",
+     "citation": "The War of the Rohirrim (2024)",
+     "depiction": "The War of the Rohirrim (2024)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Héra",
+     "result": "loss",
+     "citation": "The War of the Rohirrim (2024)",
+     "note": "Killed by Héra with her horse's help.",
+     "depiction": "The War of the Rohirrim (2024)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Weapons and fights are taken from written summaries of the film, not from watching it."
+   ],
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page on 2026-12-31."
+  },
+  {
+   "id": "lotr:Shank",
+   "continuity": "The War of the Rohirrim (2024), a prequel to the Peter Jackson films, and The Lord of the Rings, Appendix A, counted the same",
+   "summary": "Shank is an orc sent out in the Long Winter to gather rings from the dead for Mordor. He is the clever one of the two and has a snow troll that answers his call.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Scavenging",
+     "Calling a snow troll",
+     "Knife fighting"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Thick orc hide"
+    ]
+   },
+   "weaknesses": [
+    "Beaten to death by Helm"
+   ],
+   "depictionScope": "all",
+   "depictions": [
+    {
+     "title": "The War of the Rohirrim (2024)",
+     "kind": "source"
+    },
+    {
+     "title": "The Lord of the Rings, Appendix A",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "on foot through the snow"
+   ],
+   "limitations": [
+    "A mortal with no powers; ordinary weapons can kill him."
+   ],
+   "sources": [
+    {
+     "url": "https://warhammer-community.com/en-gb/articles/n1jde2dn/shanktm-wrottm-and-the-snow-troll-scavengers-from-the-white-mountains",
+     "supports": "Captain of the pair, slender and conniving, who summons the Snow Troll with a call."
+    },
+    {
+     "url": "https://listofdeaths.fandom.com/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim",
+     "supports": "Beaten to death by Helm."
+    },
+    {
+     "url": "https://www.slashfilm.com/1732898/billy-boyd-dominic-monaghan-lord-of-the-rings-war-of-the-rohirrim-cameos",
+     "supports": "Loots rings from corpses with Wrot near the Hornburg."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Gathered rings from the dead for Mordor in the middle of a war.",
+     "citation": "The War of the Rohirrim (2024)",
+     "depiction": "The War of the Rohirrim (2024)",
+     "source": 2
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Helm Hammerhand",
+     "result": "loss",
+     "citation": "The War of the Rohirrim (2024)",
+     "note": "Killed by Helm in the snow.",
+     "depiction": "The War of the Rohirrim (2024)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Weapons and fights are taken from written summaries of the film, not from watching it."
+   ],
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page on 2026-12-31."
+  },
+  {
+   "id": "lotr:Wrot",
+   "continuity": "The War of the Rohirrim (2024), a prequel to the Peter Jackson films, and The Lord of the Rings, Appendix A, counted the same",
+   "summary": "Wrot is the big, dull partner of the orc Shank. He carries the bag of rings they take from the dead and wonders aloud what Mordor could want with them.",
+   "offense": {
+    "domains": [
+     "physical"
+    ],
+    "techniques": [
+     "Brute strength",
+     "Brawling"
+    ],
+    "range": "melee"
+   },
+   "defense": {
+    "mechanisms": [
+     "Thick orc hide and heavy build"
+    ]
+   },
+   "weaknesses": [
+    "Dim-witted",
+    "Beaten to death by Helm"
+   ],
+   "depictionScope": "all",
+   "depictions": [
+    {
+     "title": "The War of the Rohirrim (2024)",
+     "kind": "source"
+    },
+    {
+     "title": "The Lord of the Rings, Appendix A",
+     "kind": "source"
+    }
+   ],
+   "mobility": [
+    "on foot through the snow"
+   ],
+   "limitations": [
+    "A mortal with no powers; ordinary weapons can kill him."
+   ],
+   "sources": [
+    {
+     "url": "https://warhammer-community.com/en-gb/articles/n1jde2dn/shanktm-wrottm-and-the-snow-troll-scavengers-from-the-white-mountains",
+     "supports": "Thick-set, dim-witted and particularly tough in a fight."
+    },
+    {
+     "url": "https://listofdeaths.fandom.com/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim",
+     "supports": "Beaten to death by Helm."
+    },
+    {
+     "url": "https://www.slashfilm.com/1732898/billy-boyd-dominic-monaghan-lord-of-the-rings-war-of-the-rohirrim-cameos",
+     "supports": "Collects rings from the dead in a bag."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Collected a bag of rings from the dead for Mordor.",
+     "citation": "The War of the Rohirrim (2024)",
+     "depiction": "The War of the Rohirrim (2024)",
+     "source": 2
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Helm Hammerhand",
+     "result": "loss",
+     "citation": "The War of the Rohirrim (2024)",
+     "note": "Killed by Helm in the snow.",
+     "depiction": "The War of the Rohirrim (2024)",
+     "source": 1
+    }
+   ],
+   "campaignTags": [],
+   "unknowns": [
+    "Weapons and fights are taken from written summaries of the film, not from watching it."
+   ],
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2026-12-31",
+   "reviewNotes": "Each feat and result was checked against the cited page on 2026-12-31."
+  }
+ ]
+}

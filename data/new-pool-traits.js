@@ -5,6 +5,7 @@
 (function(g){
  const raw={
   women:{
+    theboys:"Starlight|Kimiko|Queen Maeve|Stormfront|Victoria Neuman|Firecracker|Sister Sage|Crimson Countess|Marie Moreau|Jordan Li|Emma Meyer|Cate Dunlap|Grace Mallory",
     anime:'Android 18',
     invincible:'Anissa|Atom Eve|Dupli-Kate|Monster Girl|War Woman',
     dc:'Wonder Woman|Mera|Black Canary|Hawkgirl|Zatanna|Big Barda|Vixen|Supergirl (Kara Zor-El)|Power Girl|Starfire|Raven|Batgirl (Barbara Gordon)|Batwoman|Cassandra Cain|Catwoman|Harley Quinn|Huntress|Amanda Waller|Cheetah|Circe|Giganta|Poison Ivy|Killer Frost|Death of the Endless|Perpetua',
@@ -12,18 +13,21 @@
     harrypotter:'Hermione Granger|Minerva McGonagall|Lily Potter|Luna Lovegood|Ginny Weasley|Molly Weasley|Narcissa Malfoy|Bellatrix Lestrange|Dolores Umbridge|Nymphadora Tonks|Tina Goldstein|Queenie Goldstein|Leta Lestrange|Seraphina Picquery|Nagini|Winky|Pomona Sprout|Sybill Trelawney|Madam Poppy Pomfrey|Madam Hooch|Rita Skeeter|Amelia Bones|Cho Chang|Fleur Delacour|Madame Maxime|Lavender Brown|Parvati Patil|Padma Patil|Pansy Parkinson|Rowena Ravenclaw|Helga Hufflepuff|The Grey Lady (Helena Ravenclaw)|Moaning Myrtle'
   },
   kids:{
+    theboys:"Ryan Butcher",
     invincible:'Invincible|Kid Omni-Man|Atom Eve|Rex Splode',
     anime:'Ichigo Kurosaki',
     dc:'Shazam|Robin (Damian Wayne)|Red Robin (Tim Drake)|Blue Beetle (Jaime Reyes)|Superboy (Conner Kent)|Jon Kent|Static|Beast Boy|Raven|Supergirl (Kara Zor-El)',
     harrypotter:'Harry Potter|Hermione Granger|Ron Weasley|Neville Longbottom|Luna Lovegood|Ginny Weasley|Fred Weasley|George Weasley|Draco Malfoy|Regulus Black|Cho Chang|Cedric Diggory|Seamus Finnigan|Dean Thomas|Lavender Brown|Parvati Patil|Padma Patil|Lee Jordan|Pansy Parkinson|Vincent Crabbe|Gregory Goyle|Oliver Wood'
   },
   mortal:{
+    theboys:"Billy Butcher|Hughie Campbell|Mother's Milk|Frenchie|Stan Edgar|Grace Mallory",
     invincible:'Robot|Darkwing|Cecil Stedman',
     dc:'Batman|Green Arrow|Nightwing|Robin (Damian Wayne)|Red Robin (Tim Drake)|Red Hood|Batgirl (Barbara Gordon)|Batwoman|Cassandra Cain|Catwoman|Harley Quinn|Huntress|Alfred Pennyworth|Lucius Fox|Commissioner James Gordon|Joker|Lex Luthor|Riddler|Penguin|Talia al Ghul|Scarecrow|Two-Face|Deadshot|Peacemaker|Amanda Waller',
     lotr:'Frodo Baggins|Samwise Gamgee|Meriadoc Brandybuck|Peregrin Took|Bilbo Baggins|Aragorn|Boromir|Faramir|Denethor II|Théoden|Éowyn|Éomer|Gríma Wormtongue|Gimli|Thorin Oakenshield|Balin|Dwalin|Dáin II Ironfoot|Glóin|Bard the Bowman|Beren Erchamion|Húrin Thalion|Túrin Turambar|Nienor Níniel|Ar-Pharazôn|Elendil|Isildur|Anárion|Amandil',
     harrypotter:'Jacob Kowalski|Argus Filch'
   },
   red:{
+    theboys:"Homelander|Queen Maeve|Firecracker|Crimson Countess",
     anime:'Jiren',
     invincible:'Omni-Man|Kid Omni-Man|War Woman|Dinosaurus|Red Rush',
     dc:'Superman|Supergirl (Kara Zor-El)|The Flash (Barry Allen)|The Flash (Wally West)|Shazam|Robin (Damian Wayne)|Red Hood|Atrocitus|Harley Quinn',
@@ -38,12 +42,12 @@
  const expanded={
  women:{
    dc:"Talia al Ghul",
-   mcu:"Cosmo the Spacedog|Proxima Midnight|Cassandra Nova|Katy|Kitty Pryde|Miek|Mystique|Rogue|Storm|The Ancient One|Valentina Allegra de Fontaine",
+   mcu:"Cosmo the Spacedog|Proxima Midnight|Cassandra Nova|Katy|Kitty Pryde|Miek|Mystique|Rogue|Storm|The Ancient One|Valentina Allegra de Fontaine|Great Protector",
    harrypotter:"Hedwig|Norbert (Norberta)|Hungarian Horntail",
-   lotr:"Shelob",
+   lotr:"Shelob|Héra|Olwyn",
    muppets:"Miss Piggy|Camilla the Chicken|Janice|Hilda|Annie Sue|Gladys the Cow|Abby Cadabby|Zoe|Rosita|Prairie Dawn|Curly Bear|Bernice|Ji-Young|Grundgetta|Mokey Fraggle|Red Fraggle|Ma Gorg|Cotterpin Doozer|Ma Otter|Marjory the Trash Heap",
    games:"Princess Peach|Zelda|Samus Aran|Amy Rose|Cortana|Ellie|Aloy|Lara Croft|Yennefer|Ciri|Jill Valentine|Tifa Lockhart|Aerith Gainsborough|Chun-Li|Cammy|Sakura Kasugano|Kitana|Sonya Blade|Ms. Pac-Man|Bayonetta|Isabelle|Jinx|Tracer|Widowmaker|Sarah Kerrigan|Chell|Alyx Vance|GLaDOS",
-   toons:"Lola Bunny|Minnie Mouse|Mulan|Moana|Elsa|Anna|Ariel|Ursula|Belle|Esmeralda|Lilo|Snow White|Cinderella|Maleficent|Jasmine|Violet|Elastigirl|Edna Mode|Tigress|Sandy Cheeks|Marge Simpson|Lisa Simpson|Velma|Katara|Toph Beifong|Blossom|Bubbles|Buttercup|Lucy van Pelt|Peppermint Patty|Bluey|Twilight Sparkle|Rainbow Dash|Pinkie Pie|Flame Princess|Light Fury|Dragon (Shrek)|Princess Bubblegum|White Diamond|Pink Diamond|Lapis Lazuli|Amethyst",
+   toons:"Lola Bunny|Minnie Mouse|Mulan|Moana|Elsa|Anna|Ariel|Ursula|Belle|Esmeralda|Lilo|Snow White|Cinderella|Maleficent|Jasmine|Violet|Elastigirl|Edna Mode|Tigress|Sandy Cheeks|Marge Simpson|Lisa Simpson|Velma|Katara|Toph Beifong|Blossom|Bubbles|Buttercup|Lucy van Pelt|Peppermint Patty|Bluey|Twilight Sparkle|Rainbow Dash|Pinkie Pie|Flame Princess|Light Fury|Dragon (Shrek)|Princess Bubblegum|White Diamond|Pink Diamond|Lapis Lazuli|Amethyst|Wanda",
    pokemon:"Nidoran♀|Nidorina|Nidoqueen|Kangaskhan|Jynx|Chansey",
    starwars:"Leia Organa|Padmé Amidala|Rey|Ahsoka Tano|Aayla Secura|Asajj Ventress|Reva|Jyn Erso|Mon Mothma|Hera Syndulla|Sabine Wren|Rose Tico|Admiral Holdo|Maz Kanata|Bo-Katan Kryze|Fennec Shand|Aurra Sing|Cara Dune|Captain Phasma|Omega|Qi'ra|Enfys Nest|Abeloth|The Daughter"
  },
@@ -52,24 +56,24 @@
    dc:"Starfire",
    mcu:"Miles Morales|Groot|Kitty Pryde",
    muppets:"Elmo|Abby Cadabby|Zoe|Baby Bear|Robin the Frog|Curly Bear|Ji-Young|Little Bird|Big Bird|Grover|Mr. Snuffleupagus|Prairie Dawn|Roosevelt Franklin|Rosita|Telly Monster|Bean Bunny|Cotterpin Doozer",
-   games:"Atreus|Ellie|Ness|Ash Ketchum|Link|Amy Rose|Chrono|Kirby|Knuckles|Mega Man|Sonic the Hedgehog|Sora|Spyro|Tails|Sakura Kasugano",
-   toons:"Dash|Violet|Bluey|Bart Simpson|Lisa Simpson|Morty|Blossom|Bubbles|Buttercup|Aang|Katara|Toph Beifong|Sokka|Zuko|Lilo|Charlie Brown|Lucy van Pelt|Peppermint Patty|Peter Pan|Dexter|Flame Princess|Donatello|Fred Jones|Leonardo|Michelangelo|Moana|Mulan|Raphael|Shaggy|Simba|Snow White|Velma",
+   games:"Atreus|Ellie|Ness|Ash Ketchum|Link|Amy Rose|Chrono|Kirby|Knuckles|Mega Man|Sonic the Hedgehog|Sora|Spyro|Tails|Sakura Kasugano|Ice Climbers",
+   toons:"Dash|Violet|Bluey|Bart Simpson|Lisa Simpson|Morty|Blossom|Bubbles|Buttercup|Aang|Katara|Toph Beifong|Sokka|Zuko|Lilo|Charlie Brown|Lucy van Pelt|Peppermint Patty|Peter Pan|Dexter|Flame Princess|Donatello|Fred Jones|Leonardo|Michelangelo|Moana|Mulan|Raphael|Shaggy|Simba|Snow White|Velma|Ben Tennyson|Timmy Turner",
    starwars:"Grogu|Omega|Ezra Bridger|Wicket"
  },
  mortal:{
    muppets:"Baby Bear|Bert|Curly Bear|Ernie|Forgetful Jones|Gladys the Cow|Guy Smiley|Ji-Young|Lefty the Salesman|Mr. Johnson|Prairie Dawn|Roosevelt Franklin|Sherlock Hemlock|Annie Sue|Beaker|Bean Bunny|Bobo the Bear|Clifford|Constantine|Crazy Harry|Dr. Bunsen Honeydew|Dr. Julius Strangepork|Dr. Teeth|Emmet Otter|Floyd Pepper|Fozzie Bear|Hilda|Janice|Johnny Fiama|Kermit the Frog|Lew Zealand|Link Hogthrob|Lips|Ma Otter|Mahna Mahna|Marvin Suggs|Pops|Rizzo the Rat|Robin the Frog|Rowlf the Dog|Sal Minella|Scooter|Seymour|Spa'am|Statler|Swedish Chef|The Newsman|Waldorf|Walter|Zoot|Bruno the Trashman|Cotterpin Doozer|Doc",
-   lotr:"Tar-Aldarion|Tar-Míriel|Tar-Palantir|Tuor|Azog|Bolg|Gorbag|Shagrat|Uglúk",
-   mcu:"Ant-Man|Ayo|Bullseye|Doc Ock|Erik Selvig|Hank Pym|Iron Man|Ironheart|Kang the Conqueror|Mole Man|Mysterio|Obadiah Stane|Okoye|The Wasp|Valentina Allegra de Fontaine|Vulture|War Machine|Whiplash",
+   lotr:"Tar-Aldarion|Tar-Míriel|Tar-Palantir|Tuor|Azog|Bolg|Gorbag|Shagrat|Uglúk|Helm Hammerhand|Héra|Wulf|Fréaláf Hildeson|Olwyn|Haleth|Háma|Freca|General Targg|Lord Thorne|Shank|Wrot",
+   mcu:"Ant-Man|Ayo|Bullseye|Doc Ock|Erik Selvig|Hank Pym|Iron Man|Ironheart|Kang the Conqueror|Mole Man|Mysterio|Obadiah Stane|Okoye|The Wasp|Valentina Allegra de Fontaine|Vulture|War Machine|Whiplash|Aldrich Killian",
    dc:"Black Manta|Booster Gold|The Atom (Ray Palmer)",
-   games:"Nathan Drake|Sully|Joel Miller|Ellie|Lara Croft|Sam Fisher|Ezio Auditore|Altaïr|Leon S. Kennedy|Jill Valentine|Aloy|Chell|Alyx Vance|Zangief|Ash Ketchum|Big Boss|Dr. Eggman|Dr. Light|Dr. Neo Cortex|Dr. Wily|Duke Nukem|Falco Lombardi|Fox McCloud|Garrus Vakarian|Gordon Freeman|Isabelle|Jim Raynor|Jinx|Marcus Fenix|Marth|Professor Oak|Reinhardt|Solid Snake|Tifa Lockhart|Tom Nook|Sonya Blade",
-   toons:"Mulan|Moana|Phil|Tarzan|Shaggy|Velma|Fred Jones|Hank Hill|Bob Belcher|Sokka|Marge Simpson|Lisa Simpson|Bart Simpson|Charlie Brown|Peppermint Patty|Anna|Lilo|Aladdin|Jasmine|Belle|Gaston|Frollo|Phoebus|Cinderella|Snow White|Captain Hook|Bandit|Barney Rubble|Bluey|Elmer Fudd|Foghorn Leghorn|Fred Flintstone|Homer Simpson|Johnny Bravo|Lucy van Pelt|Master Shifu|Morty|Professor Utonium|Puss in Boots|Sandy Cheeks|Tigress|Yosemite Sam",
-   starwars:"Han Solo|Lando Calrissian|Wedge Antilles|Nien Nunb|Admiral Ackbar|Mon Mothma|Bail Organa|Padmé Amidala|Jyn Erso|Cassian Andor|Saw Gerrera|Baze Malbus|Hera Syndulla|Sabine Wren|Poe Dameron|Finn|Rose Tico|Admiral Holdo|Grand Moff Tarkin|Grand Admiral Thrawn|Director Krennic|Moff Gideon|Stormtrooper|Death Trooper|Captain Phasma|General Hux|Boba Fett|Jango Fett|The Mandalorian|Bo-Katan Kryze|Cad Bane|Fennec Shand|Aurra Sing|Greedo|Cara Dune|Cobb Vanth|Greef Karga|Kuiil|Migs Mayfeld|Captain Rex|Commander Cody|Qi'ra|Tobias Beckett|Enfys Nest|Dryden Vos|Omega|Wicket|Jar Jar Binks"
+   games:"Nathan Drake|Sully|Joel Miller|Ellie|Lara Croft|Sam Fisher|Ezio Auditore|Altaïr|Leon S. Kennedy|Jill Valentine|Aloy|Chell|Alyx Vance|Zangief|Ash Ketchum|Big Boss|Dr. Eggman|Dr. Light|Dr. Neo Cortex|Dr. Wily|Duke Nukem|Falco Lombardi|Fox McCloud|Garrus Vakarian|Gordon Freeman|Isabelle|Jim Raynor|Jinx|Marcus Fenix|Marth|Professor Oak|Reinhardt|Solid Snake|Tifa Lockhart|Tom Nook|Sonya Blade|Slippy Toad|Peppy Hare",
+   toons:"Mulan|Moana|Phil|Tarzan|Shaggy|Velma|Fred Jones|Hank Hill|Bob Belcher|Sokka|Marge Simpson|Lisa Simpson|Bart Simpson|Charlie Brown|Peppermint Patty|Anna|Lilo|Aladdin|Jasmine|Belle|Gaston|Frollo|Phoebus|Cinderella|Snow White|Captain Hook|Bandit|Barney Rubble|Bluey|Elmer Fudd|Foghorn Leghorn|Fred Flintstone|Homer Simpson|Johnny Bravo|Lucy van Pelt|Master Shifu|Morty|Professor Utonium|Puss in Boots|Sandy Cheeks|Tigress|Yosemite Sam|Timmy Turner",
+   starwars:"Han Solo|Lando Calrissian|Wedge Antilles|Nien Nunb|Admiral Ackbar|Mon Mothma|Bail Organa|Padmé Amidala|Jyn Erso|Cassian Andor|Saw Gerrera|Baze Malbus|Hera Syndulla|Sabine Wren|Poe Dameron|Finn|Rose Tico|Admiral Holdo|Grand Moff Tarkin|Grand Admiral Thrawn|Director Krennic|Moff Gideon|Stormtrooper|Death Trooper|Captain Phasma|General Hux|Boba Fett|Jango Fett|The Mandalorian|Bo-Katan Kryze|Cad Bane|Fennec Shand|Aurra Sing|Greedo|Cara Dune|Cobb Vanth|Greef Karga|Kuiil|Migs Mayfeld|Captain Rex|Commander Cody|Qi'ra|Tobias Beckett|Enfys Nest|Dryden Vos|Omega|Wicket|Jar Jar Binks|Dash Rendar"
  },
  red:{
-   mcu:"Iron Man|Spider-Man|Scarlet Witch|Vision|Red Guardian|Red Skull|Daredevil|Deadpool|Human Torch|Star-Lord|Arishem the Judge|Ghost Rider (Johnny Blaze)|Vulcan|Surtur|Gladiator (Marvel)|Wonder Man|Carnage|Red Hulk|Mephisto|Miles Morales|Magneto|Captain Marvel|Hank Pym|Taserface|Okoye|Ayo|Ironheart|Shang-Chi|Elektra|Juggernaut|Adam Warlock|Nightcrawler|Yondu",
-   toons:"Lightning McQueen|Mr. Incredible|Elastigirl|Blossom|Optimus Prime|Raphael|Mickey Mouse|Minnie Mouse|Yosemite Sam|Mr. Krabs|Mushu|Sebastian|Ariel|Lisa Simpson|Moana|Gaston|Lilo|Dash|Violet|Bart Simpson|Uncle Iroh",
+   mcu:"Iron Man|Spider-Man|Scarlet Witch|Vision|Red Guardian|Red Skull|Daredevil|Deadpool|Human Torch|Star-Lord|Arishem the Judge|Ghost Rider (Johnny Blaze)|Vulcan|Surtur|Gladiator (Marvel)|Wonder Man|Carnage|Red Hulk|Mephisto|Miles Morales|Magneto|Captain Marvel|Hank Pym|Taserface|Okoye|Ayo|Ironheart|Shang-Chi|Elektra|Juggernaut|Adam Warlock|Nightcrawler|Yondu|Dormammu",
+   toons:"Lightning McQueen|Mr. Incredible|Elastigirl|Blossom|Optimus Prime|Raphael|Mickey Mouse|Minnie Mouse|Yosemite Sam|Mr. Krabs|Mushu|Sebastian|Ariel|Lisa Simpson|Moana|Gaston|Lilo|Dash|Violet|Bart Simpson|Uncle Iroh|The Crimson Chin|Barnacle Boy",
    muppets:"Animal|Elmo|Red Fraggle",
-   games:"Mario|Knuckles|Diddy Kong|Amy Rose|Blinky|Dante|M. Bison|Shao Kahn|Wreck-It Ralph|Ken Masters|Shang Tsung|Zangief|Spawn|Dr. Eggman|Liu Kang|Sora|Pyramid Head",
+   games:"Mario|Knuckles|Diddy Kong|Amy Rose|Blinky|Dante|M. Bison|Shao Kahn|Wreck-It Ralph|Ken Masters|Shang Tsung|Zangief|Spawn|Dr. Eggman|Liu Kang|Sora|Pyramid Head|Peppy Hare",
    pokemon:"Charmeleon|Krabby|Kingler|Magmar|Voltorb|Electrode|Paras|Parasect|Vileplume|Jynx|Flareon|Magikarp",
    starwars:"Darth Maul",
    dc:"Red Robin (Tim Drake)|Batwoman|Wonder Woman|The Atom (Ray Palmer)|Firestorm|Plastic Man|Mister Miracle|Red Tornado|Deadshot|Trigon"
@@ -171,6 +175,20 @@
    "mortal:lotr:Bolg":{reason:"Bolg is an ordinary Orc soldier who bleeds and dies like any trooper and has no special power.",url:"https://en.wikipedia.org/wiki/Bolg"},
    "mortal:lotr:Gorbag":{reason:"Gorbag is an ordinary Orc soldier who bleeds and dies like any trooper and has no special power.",url:"https://en.wikipedia.org/wiki/Gorbag"},
    "mortal:lotr:Shagrat":{reason:"Shagrat is an ordinary Orc soldier who bleeds and dies like any trooper and has no special power.",url:"https://en.wikipedia.org/wiki/Shagrat"},
+   "mortal:lotr:Helm Hammerhand":{reason:"Helm Hammerhand is a mortal human who fights with bare fists and a war hammer and has no special power.",url:"https://tolkiengateway.net/wiki/Helm"},
+   "mortal:lotr:Héra":{reason:"Héra is a mortal human who fights with sword, borrowed shield and a fast horse and has no special power.",url:"https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim"},
+   "women:lotr:Héra":{reason:"Héra is a woman, written and voiced as she throughout the film.",url:"https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_War_of_the_Rohirrim"},
+   "mortal:lotr:Wulf":{reason:"Wulf is a mortal human who fights with sword, bow and dagger and has no special power.",url:"https://tolkiengateway.net/wiki/Wulf"},
+   "mortal:lotr:Fréaláf Hildeson":{reason:"Fréaláf Hildeson is a mortal human who fights with sword, bow and cavalry charges and has no special power.",url:"https://tolkiengateway.net/wiki/Fr%C3%A9al%C3%A1f"},
+   "mortal:lotr:Olwyn":{reason:"Olwyn is a mortal human who fights with shield and dagger and has no special power.",url:"https://tolkiengateway.net/wiki/Olwyn"},
+   "women:lotr:Olwyn":{reason:"Olwyn is a woman, written and voiced as she throughout the film.",url:"https://tolkiengateway.net/wiki/Olwyn"},
+   "mortal:lotr:Haleth":{reason:"Haleth is a mortal human who fights with a battle axe and has no special power.",url:"https://tolkiengateway.net/wiki/Haleth_(son_of_Helm)"},
+   "mortal:lotr:Háma":{reason:"Háma is a mortal human who fights with sword, bow and dagger and has no special power.",url:"https://tolkiengateway.net/wiki/H%C3%A1ma_(son_of_Helm)"},
+   "mortal:lotr:Freca":{reason:"Freca is a mortal human who fights with his fists and his weight and has no special power.",url:"https://tolkiengateway.net/wiki/Freca"},
+   "mortal:lotr:General Targg":{reason:"General Targg is a mortal human who fights with close combat and disciplined troops and has no special power.",url:"https://lotr.fandom.com/wiki/Targg"},
+   "mortal:lotr:Lord Thorne":{reason:"Lord Thorne is a mortal human who fights with treachery and hired men and has no special power.",url:"https://warhammer-community.com/en-us/articles/t7mylyut/lord-thorne-of-the-woldtm-defies-his-liege-helm-hammerhand-in-the-middle-earthtm-strategy-battle-game"},
+   "mortal:lotr:Shank":{reason:"Shank is a mortal orc who fights with a knife and a snow troll at his call and has no special power.",url:"https://warhammer-community.com/en-gb/articles/n1jde2dn/shanktm-wrottm-and-the-snow-troll-scavengers-from-the-white-mountains"},
+   "mortal:lotr:Wrot":{reason:"Wrot is a mortal orc who fights with brute strength and has no special power.",url:"https://warhammer-community.com/en-gb/articles/n1jde2dn/shanktm-wrottm-and-the-snow-troll-scavengers-from-the-white-mountains"},
    "mortal:lotr:Uglúk":{reason:"Uglúk is an Uruk captain who marches hard and fights well, and he is killed sword to sword by Éomer; he has no special power.",url:"https://en.wikipedia.org/wiki/Ugl%C3%BAk"},
    "kids:harrypotter:Percy Weasley":{reason:"He is a Hogwarts prefect and then Head Boy in the first three books.",url:"https://harrypotter.fandom.com/wiki/Percy_Weasley"},
    "kids:harrypotter:Fleur Delacour":{reason:"She is a student of Beauxbatons and its school champion when she arrives.",url:"https://en.wikipedia.org/wiki/Harry_Potter_and_the_Goblet_of_Fire"},
@@ -182,6 +200,8 @@
    "kids:toons:Michelangelo":{reason:"He is the youngest of the four teenage brothers in every version.",url:"https://en.wikipedia.org/wiki/Michelangelo_(Teenage_Mutant_Ninja_Turtles)"},
    "kids:toons:Moana":{reason:"She is sixteen years old in the first film, still a teenager.",url:"https://en.wikipedia.org/wiki/Moana_(character)"},
    "mortal:toons:Morty":{reason:"He is an ordinary human boy, and everything he does beyond that comes from gadgets.",url:"https://en.wikipedia.org/wiki/Morty_Smith"},
+   "kids:toons:Timmy Turner":{reason:"Ten years old, in fifth grade, and the smallest person in most rooms he walks into.",url:"https://thefairlyoddparents.fandom.com/wiki/Timmy_Turner"},
+   "mortal:toons:Timmy Turner":{reason:"An average kid whom no one understands, as the title song has it, with no power of his own at all.",url:"https://thefairlyoddparents.fandom.com/wiki/Timmy_Turner"},
    "kids:toons:Mulan":{reason:"She is sixteen years old in the animated film and so still a teenager.",url:"https://screenrant.com/disney-princesses-ages-how-old"},
    "mortal:toons:Professor Utonium":{reason:"He is a human scientist and a caring father without powers of his own.",url:"https://en.wikipedia.org/wiki/Professor_Utonium"},
    "mortal:toons:Puss in Boots":{reason:"He is a swordsman who wins by skill and boldness, and his nine lives run out like a joke.",url:"https://en.wikipedia.org/wiki/Puss_in_Boots_(franchise)"},
@@ -220,6 +240,7 @@
    "mortal:games:Professor Oak":{reason:"He is a human professor who studies Pokémon and has no powers of his own.",url:"https://bulbapedia.bulbagarden.net/wiki/Professor_Oak"},
    "women:mcu:Storm":{reason:"Ororo Munroe is a woman and one of the leaders of the X-Men.",url:"https://en.wikipedia.org/wiki/Storm_(Marvel_Comics)"},
    "women:mcu:The Ancient One":{reason:"The Ancient One of the films is a woman, played by Tilda Swinton.",url:"https://marvelcinematicuniverse.fandom.com/wiki/Ancient_One"},
+   "women:mcu:Great Protector":{reason:"The film and its makers call the dragon she; her eyes were modeled on Fala Chen, who plays Ying Li.",url:"https://www.cgw.com/Press-Center/In-Focus/2021/Shang-Chi-Dragon-Beast-and-Demons.aspx"},
    "mortal:mcu:The Wasp":{reason:"Hope van Dyne is an ordinary human; her powers come from the suit.",url:"https://en.wikipedia.org/wiki/Ant-Man_and_the_Wasp"},
    "women:mcu:Valentina Allegra de Fontaine":{reason:"Valentina Allegra de Fontaine is a woman, played by Julia Louis-Dreyfus.",url:"https://en.wikipedia.org/wiki/Valentina_Allegra_de_Fontaine"},
    "mortal:mcu:Valentina Allegra de Fontaine":{reason:"She is an ordinary human whose strength is influence, planning and training.",url:"https://en.wikipedia.org/wiki/Valentina_Allegra_de_Fontaine"},
@@ -227,6 +248,7 @@
    "mortal:mcu:War Machine":{reason:"James Rhodes has no superpowers; he is a trained officer in a suit.",url:"https://tvtropes.org/pmwiki/pmwiki.php/Characters/MCUWarMachine"},
    "mortal:mcu:Whiplash":{reason:"Ivan Vanko is an ordinary human, a strong man and a brilliant physicist.",url:"https://en.wikipedia.org/wiki/Whiplash_(Marvel_Comics)"},
    "red:mcu:Yondu":{reason:"He wears a long burgundy red leather Ravager coat in the films.",url:"https://www.sideshow.com/collectibles/marvel-yondu-hot-toys-903168"},
+   "red:mcu:Dormammu":{reason:"His head and hands are living red-orange mystic flame over a dark red costume; the owner ruled that a burning head counts as red for Johnny Blaze.",url:"https://www.denofgeek.com/comics/doctor-strange-who-is-dormammu/"},
    "mortal:mcu:Mole Man":{reason:"He has no true superhuman abilities; monsters and machines do the heavy work.",url:"https://en.wikipedia.org/wiki/Mole_Man"},
    "mortal:mcu:Mysterio":{reason:"Quentin Beck has no superhuman abilities; everything he does is a trick or a machine.",url:"https://en.wikipedia.org/wiki/Mysterio"},
    "women:mcu:Mystique":{reason:"Mystique is a woman in the comics and in all of the X-Men films.",url:"https://en.wikipedia.org/wiki/Mystique_(character)"},
@@ -503,6 +525,9 @@
    "mortal:games:Duke Nukem":{"reason": "An ordinary human action hero who relies on guns, explosives and a jetpack, with no superpowers.", "url": "https://en.wikipedia.org/wiki/Duke_Nukem"},
    "mortal:games:Falco Lombardi":{"reason": "An ordinary pilot, an anthropomorphic falcon with no superpowers, who fights with his Arwing and blaster.", "url": "https://en.wikipedia.org/wiki/Star_Fox_64"},
    "mortal:games:Fox McCloud":{"reason": "An ordinary pilot, an anthropomorphic fox with no superpowers, who fights with the Arwing, Landmaster and a blaster.", "url": "https://en.wikipedia.org/wiki/Star_Fox_64"},
+   "kids:games:Ice Climbers":{reason:"Two little climbers drawn and written as children, out to get their vegetables back.",url:"https://en.wikipedia.org/wiki/Ice_Climber"},
+   "mortal:games:Slippy Toad":{reason:"A frog with a toolbox and no power of any kind; all he can do comes out of a workshop.",url:"https://www.starfox-online.net/characters/star-fox/slippy.html"},
+   "mortal:games:Peppy Hare":{reason:"An ageing pilot without a single power, who gets by on what he has learned.",url:"https://www.starfox-online.net/characters/star-fox/peppy.html"},
    "mortal:games:Garrus Vakarian":{"reason": "An ordinary turian soldier with no biotics or superhuman powers, whose edge is marksmanship and tech gear.", "url": "https://masseffect2.wiki.fextralife.com/Garrus+Vakarian"},
    "mortal:games:Gordon Freeman":{"reason": "An ordinary human physicist whose protection is the HEV suit and whose weapons are a crowbar, guns and the Gravity Gun.", "url": "https://en.wikipedia.org/wiki/Gordon_Freeman"},
    "mortal:games:Isabelle":{"reason": "A shih tzu town secretary with no superpowers, who fights in Smash with everyday tools.", "url": "https://en.wikipedia.org/wiki/Isabelle_(Animal_Crossing)"},

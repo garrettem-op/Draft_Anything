@@ -1582,9 +1582,54 @@
   "toons:Timon": "Disguises, pranks and slapstick are cartoon comedy that ToonForce models; the record names no power that harms.",
   "toons:Velma": "Building a trap is a scheme, not an arena attack.",
   "toons:Woody": "Disguises, pranks and slapstick are cartoon comedy that ToonForce models; the record names no power that harms.",
-  "toons:Yogi Bear": "Disguises, pranks and slapstick are cartoon comedy that ToonForce models; the record names no power that harms."
+  "toons:Yogi Bear": "Disguises, pranks and slapstick are cartoon comedy that ToonForce models; the record names no power that harms.",
+  "toons:Timmy Turner": "His wishes are granted by Cosmo and Wanda, who are roster characters of their own; pranks and quick wits are not an arena attack.",
+  "games:Slippy Toad": "He flies and builds the team's machines, which are not available in a personal fight, and a blaster is an ordinary sidearm.",
+  "games:Peppy Hare": "A starfighter's lasers are not available in a personal fight, and a blaster is an ordinary sidearm.",
+  "starwars:Dash Rendar": "The Outrider's guns are not available in a personal fight, and his blaster is an ordinary sidearm, whatever setting is on it.",
+  "mcu:Aldrich Killian": "Before Extremis he is a businessman with guards; the fire and the strength belong to his Extremis form."
  },
  "proficiency": {
+  "theboys:Billy Butcher": {
+   "level": "expert",
+   "technique": "Special-forces close combat"
+  },
+  "theboys:Mother's Milk": {
+   "level": "expert",
+   "technique": "Trained hand-to-hand combat"
+  },
+  "theboys:Frenchie": {
+   "level": "trained",
+   "technique": "Marksmanship"
+  },
+  "theboys:Kimiko": {
+   "level": "expert",
+   "technique": "Bare-handed combat"
+  },
+  "theboys:Queen Maeve": {
+   "level": "master",
+   "technique": "Master martial arts"
+  },
+  "theboys:Black Noir": {
+   "level": "master",
+   "technique": "Expert martial arts"
+  },
+  "theboys:Soldier Boy": {
+   "level": "expert",
+   "technique": "Marksmanship"
+  },
+  "theboys:Gunpowder": {
+   "level": "expert",
+   "technique": "Superhuman aim"
+  },
+  "theboys:Grace Mallory": {
+   "level": "trained",
+   "technique": "Marksmanship"
+  },
+  "theboys:Jordan Li": {
+   "level": "trained",
+   "technique": "Quick, trained footwork"
+  },
   "actionmovies:Achilles": {
    "level": "master",
    "technique": "Spear thrusts and sweeps"
@@ -3056,6 +3101,66 @@
   "toons:Zuko|Blue Spirit Zuko": {
    "level": "expert",
    "technique": "Throwing knives"
+  },
+  "games:Sun Wukong": {
+   "level": "master",
+   "technique": "Ruyi Jingu Bang staff forms: smash, pillar and thrust stances"
+  },
+  "lotr:Helm Hammerhand": {
+   "level": "master",
+   "technique": "Bare-fisted fighting"
+  },
+  "lotr:Héra": {
+   "level": "expert",
+   "technique": "Swordsmanship"
+  },
+  "lotr:Wulf": {
+   "level": "expert",
+   "technique": "Swordsmanship"
+  },
+  "lotr:Fréaláf Hildeson": {
+   "level": "expert",
+   "technique": "Swordsmanship"
+  },
+  "lotr:Olwyn": {
+   "level": "expert",
+   "technique": "Shield and dagger fighting"
+  },
+  "lotr:Haleth": {
+   "level": "expert",
+   "technique": "Battle-axe fighting"
+  },
+  "lotr:Háma": {
+   "level": "trained",
+   "technique": "Swordsmanship"
+  },
+  "lotr:Freca": {
+   "level": "trained",
+   "technique": "Brawling"
+  },
+  "lotr:General Targg": {
+   "level": "expert",
+   "technique": "Close combat"
+  },
+  "lotr:Wrot": {
+   "level": "trained",
+   "technique": "Brawling"
+  },
+  "games:Slippy Toad": {
+   "level": "trained",
+   "technique": "Blaster"
+  },
+  "games:Peppy Hare": {
+   "level": "expert",
+   "technique": "Blaster"
+  },
+  "starwars:Dash Rendar": {
+   "level": "expert",
+   "technique": "Quick and accurate blaster shooting"
+  },
+  "invincible:Space Racer": {
+   "level": "expert",
+   "technique": "Expert marksman with the Infinity Ray, a gun whose shots pass through anything"
   }
  },
  "noProficiency": {
@@ -3124,7 +3229,11 @@
   "anime:Ichigo Kurosaki|Vasto Lorde Ichigo": "Read on review: this form has no hands or no mind for the regular character's fighting skill, so it does not inherit it.",
   "games:Link|Wolf Link": "Read on review: this form has no hands or no mind for the regular character's fighting skill, so it does not inherit it.",
   "games:Ganondorf|Demon Dragon Ganondorf": "Read on review: this form has no hands or no mind for the regular character's fighting skill, so it does not inherit it.",
-  "harrypotter:Minerva McGonagall|McGonagall (Animagus Cat)": "Read on review: this form has no hands or no mind for the regular character's fighting skill, so it does not inherit it."
+  "harrypotter:Minerva McGonagall|McGonagall (Animagus Cat)": "Read on review: this form has no hands or no mind for the regular character's fighting skill, so it does not inherit it.",
+  "lotr:Lord Thorne": "Read on review: the record names no trained fighting skill of this character.",
+  "lotr:Shank": "Read on review: the record names no trained fighting skill of this character.",
+  "toons:Timmy Turner": "Read on review: the record describes wits and luck, and the kung fu of one episode sits in a magic belt.",
+  "mcu:Aldrich Killian": "Read on review: a planner and a scientist with no combat training of his own before Extremis."
  },
  "proficiencyReviewedPools": [
   "actionmovies",

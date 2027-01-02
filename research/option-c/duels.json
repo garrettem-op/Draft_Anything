@@ -946,6 +946,166 @@
      "Vegeta"
     ]
    ]
+  },
+  {
+   "favours": "lotr:Héra",
+   "over": "lotr:Wulf",
+   "kind": "win",
+   "target": [
+    0.55,
+    0.8
+   ],
+   "edge": 1.15,
+   "basis": [
+    [
+     "lotr:Héra",
+     "Wulf"
+    ]
+   ]
+  },
+  {
+   "favours": "theboys:Kimiko",
+   "over": "theboys:A-Train",
+   "kind": "win",
+   "target": [
+    0.5,
+    0.75
+   ],
+   "edge": 1.6,
+   "basis": [
+    [
+     "theboys:Kimiko",
+     "A-Train"
+    ]
+   ]
+  },
+  {
+   "favours": "theboys:Black Noir",
+   "over": "theboys:Kimiko",
+   "kind": "win",
+   "target": [
+    0.6,
+    0.8
+   ],
+   "edge": 1.15,
+   "basis": [
+    [
+     "theboys:Black Noir",
+     "Kimiko"
+    ]
+   ]
+  },
+  {
+   "favours": "theboys:Oh Father",
+   "over": "theboys:Starlight",
+   "kind": "win",
+   "target": [
+    0.5,
+    0.7
+   ],
+   "edge": 1.4,
+   "basis": [
+    [
+     "theboys:Oh Father",
+     "Starlight"
+    ]
+   ]
+  },
+  {
+   "favours": "theboys:Stormfront",
+   "over": "theboys:Kimiko",
+   "kind": "win",
+   "target": [
+    0.55,
+    0.75
+   ],
+   "edge": 1.2,
+   "basis": [
+    [
+     "theboys:Stormfront",
+     "Kimiko"
+    ]
+   ]
+  },
+  {
+   "favours": "theboys:The Deep",
+   "over": "theboys:Black Noir II",
+   "kind": "win",
+   "target": [
+    0.55,
+    0.75
+   ],
+   "edge": 1.15,
+   "basis": [
+    [
+     "theboys:The Deep",
+     "Black Noir II"
+    ]
+   ]
+  },
+  {
+   "favours": "theboys:Marie Moreau",
+   "over": "theboys:Jordan Li",
+   "kind": "win",
+   "target": [
+    0.55,
+    0.75
+   ],
+   "edge": 1.1,
+   "basis": [
+    [
+     "theboys:Marie Moreau",
+     "Jordan Li"
+    ]
+   ]
+  },
+  {
+   "favours": "theboys:Homelander|V-One Homelander",
+   "over": "theboys:Soldier Boy",
+   "kind": "win",
+   "target": [
+    0.6,
+    0.85
+   ],
+   "edge": 1.2,
+   "basis": [
+    [
+     "theboys:Homelander|V-One Homelander",
+     "Soldier Boy"
+    ]
+   ]
+  },
+  {
+   "favours": "theboys:Emma Meyer|Giant Emma",
+   "over": "theboys:Sam Riordan",
+   "kind": "win",
+   "target": [
+    0.5,
+    0.75
+   ],
+   "edge": 2.5,
+   "basis": [
+    [
+     "theboys:Emma Meyer|Giant Emma",
+     "Sam Riordan"
+    ]
+   ]
+  },
+  {
+   "favours": "theboys:Billy Butcher|Compound V Butcher",
+   "over": "theboys:Victoria Neuman",
+   "kind": "win",
+   "target": [
+    0.6,
+    0.8
+   ],
+   "edge": 1.05,
+   "basis": [
+    [
+     "theboys:Billy Butcher|Compound V Butcher",
+     "Victoria Neuman"
+    ]
+   ]
   }
  ]
 }

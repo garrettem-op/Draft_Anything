@@ -1,0 +1,293 @@
+{
+ "batchId": "Claude manual-research batch mcu-20270101-shang-chi (Dweller-in-Darkness, Great Protector)",
+ "schemaVersion": 1,
+ "pool": "mcu",
+ "researchedBy": "Claude (claude-opus-5-6), 2027-01-01",
+ "method": "MCU Wiki, Wikipedia, Marvel Codex and interviews with the visual effects teams of the film.",
+ "characters": [
+  {
+   "id": "mcu:Dweller-in-Darkness",
+   "continuity": "The Dweller-in-Darkness of Shang-Chi and the Legend of the Ten Rings (2021 film), with the Marvel Comics Fear Lord of the same name (Doctor Strange, 1978) as background; the film's body and powers decide every rating",
+   "summary": "The Dweller-in-Darkness is the leader of the Soul Eaters, a winged, tentacled giant who ravaged Ta Lo until its people and the Great Protector sealed him inside a mountain behind the Dark Gate. He called to Xu Wenwu in the voice of his dead wife until Wenwu broke the gate open, then killed him, took his soul and nearly drained the Great Protector before Shang-Chi and the dragon destroyed him with the Ten Rings. In the comics he is a Fear Lord who feeds on terror and fights Doctor Strange.",
+   "offense": {
+    "domains": [
+     "physical",
+     "psychic"
+    ],
+    "techniques": [
+     "Soul consumption: pulls the soul out of a victim and swallows it",
+     "Calls to people in the voices of loved ones they have lost",
+     "Nine grasping tentacles",
+     "Crushing bite and claws",
+     "Winged charge"
+    ],
+    "range": "melee / medium-range soul drain"
+   },
+   "defense": {
+    "mechanisms": [
+     "Thick hide that shrugs off ordinary weapons",
+     "Heals easily from normal wounds",
+     "Grows stronger with every soul he swallows"
+    ]
+   },
+   "weaknesses": [
+    "His throat: an arrow there broke his hold on the Great Protector",
+    "Was destroyed from within when the Ten Rings were driven down his throat"
+   ],
+   "depictions": [
+    {
+     "title": "Shang-Chi and the Legend of the Ten Rings (2021)",
+     "kind": "source"
+    },
+    {
+     "title": "Marvel Comics Earth-616: Doctor Strange vol. 2 #30 (1978) on, the Fear Lord",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Flies on massive bat-like wings"
+   ],
+   "limitations": [
+    "Needs souls to grow; was starved behind the Dark Gate for thousands of years"
+   ],
+   "sources": [
+    {
+     "url": "https://marvelcinematicuniverse.fandom.com/wiki/Dweller-in-Darkness",
+     "supports": "MCU Wiki: leader of the Soul Eaters, soul consumption, voices of loved ones, healing, flight, size, Wenwu's death, the fight with the Great Protector and his destruction."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dweller-in-Darkness",
+     "supports": "Wikipedia: the comics Fear Lord, his fights with Doctor Strange and Nightmare, and the film version as a wyvern-like, soul-consuming demon."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Shang-Chi_and_the_Legend_of_the_Ten_Rings",
+     "supports": "Wikipedia: the plot of the film: Wenwu lured to the gate, his death, and the battle in Ta Lo."
+    },
+    {
+     "url": "https://www.cgw.com/Press-Center/In-Focus/2021/Shang-Chi-Dragon-Beast-and-Demons.aspx",
+     "supports": "Computer Graphics World: the visual effects team on his size (about 250 metres), nine tentacles, wings, arms, hide and teeth."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Convinced Xu Wenwu from behind the Dark Gate that his dead wife was calling to him, until Wenwu broke the seal.",
+     "citation": "Shang-Chi and the Legend of the Ten Rings (2021) (MCU Wiki: Dweller-in-Darkness)",
+     "depiction": "Shang-Chi and the Legend of the Ten Rings (2021)",
+     "source": 0
+    },
+    {
+     "claim": "Caught Xu Wenwu, drew out his soul and killed him, in spite of the Ten Rings.",
+     "citation": "Shang-Chi and the Legend of the Ten Rings (2021) (MCU Wiki: Dweller-in-Darkness)",
+     "depiction": "Shang-Chi and the Legend of the Ten Rings (2021)",
+     "source": 0
+    },
+    {
+     "claim": "Overpowered the Great Protector and drained most of her soul before Katy shot him in the throat.",
+     "citation": "Shang-Chi and the Legend of the Ten Rings (2021) (MCU Wiki: Dweller-in-Darkness)",
+     "depiction": "Shang-Chi and the Legend of the Ten Rings (2021)",
+     "source": 0
+    },
+    {
+     "claim": "Fought Doctor Strange again and again as one of the Fear Lords.",
+     "citation": "Doctor Strange vol. 2 #30 (1978) on (Wikipedia: Dweller-in-Darkness)",
+     "depiction": "Marvel Comics Earth-616: Doctor Strange vol. 2 #30 (1978) on, the Fear Lord",
+     "source": 1
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Xu Wenwu",
+     "result": "win",
+     "citation": "See source",
+     "note": "Took his soul at the Dark Gate",
+     "depiction": "Shang-Chi and the Legend of the Ten Rings (2021)",
+     "source": 0
+    },
+    {
+     "opponent": "Great Protector",
+     "result": "win",
+     "citation": "See source",
+     "note": "Held and drained her until Katy's arrow freed her",
+     "depiction": "Shang-Chi and the Legend of the Ten Rings (2021)",
+     "source": 0
+    },
+    {
+     "opponent": "Shang-Chi",
+     "result": "loss",
+     "citation": "See source",
+     "note": "Destroyed by the Ten Rings, with the Great Protector and Katy helping",
+     "depiction": "Shang-Chi and the Legend of the Ten Rings (2021)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies on massive bat-like wings, out of the mountain and across the lake of Ta Lo in the final battle of the film.",
+     "source": 0
+    },
+    {
+     "tag": "psychic",
+     "claim": "Speaks inside the minds of people far away in the voices of lost loved ones, which is how he lured Xu Wenwu to the Dark Gate as Ying Li.",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Heals easily from ordinary wounds and restores himself with every soul he swallows, growing bigger and stronger as he feeds.",
+     "source": 0
+    },
+    {
+     "tag": "giants",
+     "claim": "About 250 metres from the head to the tips of his tentacles, larger than the Great Protector herself.",
+     "source": 3
+    }
+   ],
+   "unknowns": [
+    "The film never says how strong he was before he was starved behind the gate."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2027-01-01",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2027-01-01. Campaign rulings are in data/campaign-dispositions/mcu-shang-chi.cjs."
+  },
+  {
+   "id": "mcu:Great Protector",
+   "continuity": "The Great Protector of Shang-Chi and the Legend of the Ten Rings (2021 film), with her Marvel Comics counterpart (Shang-Chi vol. 2) as background; the film's body and powers decide every rating",
+   "summary": "The Great Protector is the ancient water dragon who guards the hidden village of Ta Lo. Thousands of years ago she helped its people to seal the Dweller-in-Darkness in a mountain, and she gave them scales for armor and a share of her power, which passed through Ying Li to Shang-Chi. When the Dweller broke free she saved Shang-Chi from drowning, carried him into battle, held the Dweller with water and helped to destroy him.",
+   "offense": {
+    "domains": [
+     "elemental",
+     "physical",
+     "magic"
+    ],
+    "techniques": [
+     "Water constructs: turns water into solid columns and ropes",
+     "Water vortex",
+     "Coil and crush",
+     "Bestows part of her mystic power on others",
+     "Scales that can harm Soul Eaters"
+    ],
+    "range": "melee / long-range water"
+   },
+   "defense": {
+    "mechanisms": [
+     "Scales that armor the warriors of Ta Lo",
+     "Heals and regenerates with great speed",
+     "Resists having her soul taken"
+    ]
+   },
+   "weaknesses": [
+    "The Dweller-in-Darkness drained most of her soul once he had hold of her"
+   ],
+   "depictions": [
+    {
+     "title": "Shang-Chi and the Legend of the Ten Rings (2021)",
+     "kind": "source"
+    },
+    {
+     "title": "Marvel Comics: Shang-Chi vol. 2 #3 on, the guardian of Ta Lo",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Flies without wings, faster than the Dweller-in-Darkness",
+    "Swims at any depth"
+   ],
+   "limitations": [
+    "Her constructs need water at hand"
+   ],
+   "sources": [
+    {
+     "url": "https://marvelcinematicuniverse.fandom.com/wiki/Great_Protector",
+     "supports": "MCU Wiki: water control and solid water constructs, flight, healing, giving power to others, saving Shang-Chi and both battles with the Dweller."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Shang-Chi_and_the_Legend_of_the_Ten_Rings",
+     "supports": "Wikipedia: the plot of the film: she revives Shang-Chi, carries him out of the lake and helps to kill the Dweller."
+    },
+    {
+     "url": "https://www.cgw.com/Press-Center/In-Focus/2021/Shang-Chi-Dragon-Beast-and-Demons.aspx",
+     "supports": "Computer Graphics World: the visual effects team on her length (about 130 metres), 8,000 scales, hair and water."
+    },
+    {
+     "url": "https://beforesandafters.com/2021/09/21/the-monumental-vfx-behind-the-monumental-final-shang-chi-battles/",
+     "supports": "befores & afters: the final battle, her body length and the ropes of water that hold the Dweller down."
+    },
+    {
+     "url": "https://marvelcodex.com/the_great_protector",
+     "supports": "Marvel Codex: her white and red scales, her lack of wings and her comics history."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Helped the people of Ta Lo to seal the Dweller-in-Darkness inside a mountain.",
+     "citation": "Shang-Chi and the Legend of the Ten Rings (2021) (MCU Wiki: Great Protector)",
+     "depiction": "Shang-Chi and the Legend of the Ten Rings (2021)",
+     "source": 0
+    },
+    {
+     "claim": "Sent air to the drowning Shang-Chi at the bottom of the lake, then carried him out of the water and into the sky.",
+     "citation": "Shang-Chi and the Legend of the Ten Rings (2021) (MCU Wiki: Great Protector)",
+     "depiction": "Shang-Chi and the Legend of the Ten Rings (2021)",
+     "source": 0
+    },
+    {
+     "claim": "Held the Dweller-in-Darkness with solid ropes and columns of water while Shang-Chi struck.",
+     "citation": "Shang-Chi and the Legend of the Ten Rings (2021) (befores & afters)",
+     "depiction": "Shang-Chi and the Legend of the Ten Rings (2021)",
+     "source": 3
+    },
+    {
+     "claim": "Survived having most of her soul drained and came back to help destroy the Dweller.",
+     "citation": "Shang-Chi and the Legend of the Ten Rings (2021) (MCU Wiki: Great Protector)",
+     "depiction": "Shang-Chi and the Legend of the Ten Rings (2021)",
+     "source": 0
+    }
+   ],
+   "notableResults": [
+    {
+     "opponent": "Dweller-in-Darkness",
+     "result": "win",
+     "citation": "See source",
+     "note": "Ancient war: sealed him in the mountain together with Ta Lo; in 2021 he had the better of her until Katy and Shang-Chi joined in",
+     "depiction": "Shang-Chi and the Legend of the Ten Rings (2021)",
+     "source": 0
+    }
+   ],
+   "campaignTags": [
+    {
+     "tag": "flight",
+     "claim": "Flies without wings, faster than the Dweller-in-Darkness, and carries Shang-Chi on her head through the final battle.",
+     "source": 0
+    },
+    {
+     "tag": "magic",
+     "claim": "A mystical guardian who gives part of her own power to others: Ying Li, Ying Nan and through them Shang-Chi fight with it.",
+     "source": 0
+    },
+    {
+     "tag": "aquatic",
+     "claim": "Lives at the bottom of Ta Lo's lake, swims at any depth and turns water into solid ropes and columns to hold the Dweller.",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "Heals and regenerates with great speed, and brings the drowning Shang-Chi back at the bottom of the lake.",
+     "source": 0
+    },
+    {
+     "tag": "giants",
+     "claim": "About 130 metres long by the film's visual effects team, big enough for Shang-Chi to stand on her head.",
+     "source": 2
+    }
+   ],
+   "unknowns": [
+    "The film never says how old she is or whether there are others of her kind in Ta Lo."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2027-01-01",
+   "reviewNotes": "Each feat and result was checked against the cited reference page on 2027-01-01. Campaign rulings are in data/campaign-dispositions/mcu-shang-chi.cjs."
+  }
+ ]
+}

@@ -26,7 +26,7 @@ function harness(){
       {id:'commander',coach:true}
     ]}}
   });
-  for(const file of ['data/mcu-profiles.js','data/mcu-celestials-profiles.js','data/mcu-xmen-profiles.js','data/mcu-knull-profiles.js','data/mcu-ghost-rider-profiles.js','data/mcu-top45-profiles.js','data/mcu-black-order-profiles.js','data/toons-profiles.js','data/toons-top45-profiles.js','data/games-profiles.js','data/mixed-top45-profiles.js','data/games-spawn-profiles.js','data/action-movies-profiles.js','data/games-catchup-1-profiles.js','data/games-catchup-2-profiles.js','data/muppets-profiles.js','data/pokemon-guides-part1.js',
+  for(const file of ['data/mcu-profiles.js','data/mcu-celestials-profiles.js','data/mcu-xmen-profiles.js','data/mcu-knull-profiles.js','data/mcu-ghost-rider-profiles.js','data/mcu-top45-profiles.js','data/mcu-black-order-profiles.js','data/mcu-shang-chi-profiles.js','data/mcu-dormammu-annihilus-profiles.js','data/toons-profiles.js','data/toons-top45-profiles.js','data/games-profiles.js','data/mixed-top45-profiles.js','data/screenshot-beasts-profiles.js','data/chin-profiles.js','data/games-spawn-profiles.js','data/action-movies-profiles.js','data/games-catchup-1-profiles.js','data/games-catchup-2-profiles.js','data/muppets-profiles.js','data/pokemon-guides-part1.js',
                      'data/character-abilities.js','data/campaign-eligibility.js','data/campaign.js']){
     vm.runInContext(read(file),ctx,{filename:file});
   }
@@ -53,9 +53,9 @@ function harness(){
   return {ctx,calls,pools,find,allows,html};
 }
 
-test('All 967 roster records and seven talent pools participate in the local audit',()=>{
+test('All 985 roster records and seven talent pools participate in the local audit',()=>{
   const h=harness();
-  assert.equal(poolIds.reduce((sum,id)=>sum+h.pools[id].entries.length,0),967);
+  assert.equal(poolIds.reduce((sum,id)=>sum+h.pools[id].entries.length,0),985);
   assert.ok(h.html.indexOf('data/campaign-eligibility.js')>0);
   assert.ok(h.html.indexOf('data/campaign-eligibility.js')<h.html.indexOf('data/campaign.js'));
   assert.match(h.html,/taxonomy: Array\.isArray\(e\[4\]\)/);
@@ -149,7 +149,7 @@ test('Other campaign constraints and Commander-only exceptions stay strict',()=>
   assert.equal(h.calls.paid,0);
 });
 
-test('Scanning all 967 character descriptions against all 12 themes never calls paid AI',()=>{
+test('Scanning all 985 character descriptions against all 12 themes never calls paid AI',()=>{
   const h=harness();
   for(const pool of poolIds){
     for(const e of h.pools[pool].entries){

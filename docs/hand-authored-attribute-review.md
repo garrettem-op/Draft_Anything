@@ -268,3 +268,328 @@ Order: spd agi str siz lep end tch acc ref iq clu ldr = `66,58,97,94,70,97,55,62
 | Game IQ | 45 | The Order's blunt instrument. | https://www.marvel.com/characters/cull-obsidian/on-screen |
 | Clutch | 70 | Fights on after losing a hand. | https://www.marvel.com/characters/cull-obsidian/on-screen |
 | Leadership | 50 | A follower, never a leader. | https://www.marvel.com/characters/cull-obsidian/on-screen |
+
+## New character: Dweller-in-Darkness (MCU pool, added 2027-01-01)
+
+Order: spd agi str siz lep end tch acc ref iq clu ldr = `76,64,97,99,78,97,72,80,72,82,86,90`. Research record: `research/option-c/batches/claude-mcu-20270101-shang-chi.json`.
+
+| Attribute | Rating | Why | Source |
+| --- | --- | --- | --- |
+| Speed | 76 | Crosses the lake of Ta Lo on the wing, but the Great Protector is faster (MCU Wiki). | https://marvelcinematicuniverse.fandom.com/wiki/Dweller-in-Darkness |
+| Agility | 64 | A 250-metre body with nine trailing tentacles turns slowly. | https://marvelcinematicuniverse.fandom.com/wiki/Dweller-in-Darkness |
+| Strength | 97 | Overpowers the Great Protector and holds her while he drains her (MCU Wiki). | https://marvelcinematicuniverse.fandom.com/wiki/Dweller-in-Darkness |
+| Size | 99 | About 250 metres from head to tentacle tip (Computer Graphics World). | https://www.cgw.com/Press-Center/In-Focus/2021/Shang-Chi-Dragon-Beast-and-Demons.aspx |
+| Leap | 78 | Massive wings carry him out of the mountain and over the lake. | https://marvelcinematicuniverse.fandom.com/wiki/Dweller-in-Darkness |
+| Endurance | 97 | Shrugs off attacks and heals ordinary wounds easily (MCU Wiki). | https://marvelcinematicuniverse.fandom.com/wiki/Dweller-in-Darkness |
+| Touch | 72 | Fights with claws, tentacles and hunger, not with technique. | https://marvelcinematicuniverse.fandom.com/wiki/Dweller-in-Darkness |
+| Accuracy | 80 | Snatches single people and the Protector with his tentacles and claws. | https://marvelcinematicuniverse.fandom.com/wiki/Dweller-in-Darkness |
+| Reflexes | 72 | Katy's arrow reached his throat before he could react. | https://marvelcinematicuniverse.fandom.com/wiki/Dweller-in-Darkness |
+| Game IQ | 82 | Lured Xu Wenwu to the gate for years by speaking as his dead wife (MCU Wiki). | https://marvelcinematicuniverse.fandom.com/wiki/Dweller-in-Darkness |
+| Clutch | 86 | Grows stronger with every soul, but loses his prey when struck in the throat. | https://marvelcinematicuniverse.fandom.com/wiki/Dweller-in-Darkness |
+| Leadership | 90 | Leads the Soul Eaters, who bring him what they take (MCU Wiki). | https://marvelcinematicuniverse.fandom.com/wiki/Dweller-in-Darkness |
+
+## New character: Great Protector (MCU pool, added 2027-01-01)
+
+Order: spd agi str siz lep end tch acc ref iq clu ldr = `86,88,93,99,90,93,80,86,86,86,90,84`. Research record: `research/option-c/batches/claude-mcu-20270101-shang-chi.json`.
+
+| Attribute | Rating | Why | Source |
+| --- | --- | --- | --- |
+| Speed | 86 | Faster in the air than the Dweller-in-Darkness (MCU Wiki). | https://marvelcinematicuniverse.fandom.com/wiki/Great_Protector |
+| Agility | 88 | A long, wingless body that winds through air and water alike. | https://marvelcinematicuniverse.fandom.com/wiki/Great_Protector |
+| Strength | 93 | Wrestles the Dweller with her coils and pins him with columns of water (MCU Wiki; befores & afters). | https://marvelcinematicuniverse.fandom.com/wiki/Great_Protector |
+| Size | 99 | About 130 metres long with some 8,000 scales (Computer Graphics World). | https://www.cgw.com/Press-Center/In-Focus/2021/Shang-Chi-Dragon-Beast-and-Demons.aspx |
+| Leap | 90 | Rises from the bottom of the lake straight into the sky. | https://marvelcinematicuniverse.fandom.com/wiki/Great_Protector |
+| Endurance | 93 | Survives having most of her soul drained and fights on (MCU Wiki). | https://marvelcinematicuniverse.fandom.com/wiki/Great_Protector |
+| Touch | 80 | Shapes water into solid constructs and fine bubbles of air. | https://marvelcinematicuniverse.fandom.com/wiki/Great_Protector |
+| Accuracy | 86 | Guided an air bubble to the face of the drowning Shang-Chi (MCU Wiki). | https://marvelcinematicuniverse.fandom.com/wiki/Great_Protector |
+| Reflexes | 86 | Quick enough to catch and carry Shang-Chi in the middle of the battle. | https://marvelcinematicuniverse.fandom.com/wiki/Great_Protector |
+| Game IQ | 86 | An ancient guardian who chooses whom to trust with her power. | https://marvelcinematicuniverse.fandom.com/wiki/Great_Protector |
+| Clutch | 90 | Returns to the fight after being nearly drained and helps to finish it. | https://marvelcinematicuniverse.fandom.com/wiki/Great_Protector |
+| Leadership | 84 | Ta Lo has followed and honored her for thousands of years. | https://marvelcinematicuniverse.fandom.com/wiki/Great_Protector |
+
+## New character: Dormammu (MCU pool, added 2027-01-01)
+
+Order: spd agi str siz lep end tch acc ref iq clu ldr = `90,78,96,99,94,99,92,90,86,92,78,92`. Research record: `research/option-c/batches/claude-mcu-20270101-dormammu-annihilus.json`.
+
+| Attribute | Rating | Why | Source |
+| --- | --- | --- | --- |
+| Speed | 90 | Flies at supersonic speed and jumps between dimensions (Marvel Database). | https://marvel.fandom.com/wiki/Dormammu_(Earth-616) |
+| Agility | 78 | Strange outfought him hand to hand, so he is no acrobat (Den of Geek). | https://www.denofgeek.com/comics/doctor-strange-who-is-dormammu/ |
+| Strength | 96 | Lifts well over 100 tons when he adds magic to his strength (Marvel Database). | https://marvel.fandom.com/wiki/Dormammu_(Earth-616) |
+| Size | 99 | Fills the sky of the Dark Dimension in the film and grows at will in the comics. | https://marvel.fandom.com/wiki/Dormammu_(Earth-616) |
+| Leap | 94 | Flies, and crosses dimensions without needing a doorway. | https://marvelcinematicuniverse.fandom.com/wiki/Dormammu |
+| Endurance | 99 | Immortal and nearly invulnerable; his body re-forms after it is destroyed. | https://marvelcinematicuniverse.fandom.com/wiki/Dormammu |
+| Touch | 92 | Commands the magic of a whole dimension and hands shares of it to others. | https://marvelcinematicuniverse.fandom.com/wiki/Dormammu |
+| Accuracy | 90 | Killed Doctor Strange time after time in the loop, with a different attack each time. | https://marvelcinematicuniverse.fandom.com/wiki/Dormammu |
+| Reflexes | 86 | Caught Strange in every loop, but was surprised by the loop itself. | https://marvelcinematicuniverse.fandom.com/wiki/Dormammu |
+| Game IQ | 92 | Ruled and schemed for ages, and played Odin to a draw at cosmic chess (Den of Geek). | https://www.denofgeek.com/comics/doctor-strange-who-is-dormammu/ |
+| Clutch | 78 | Gives in to the time loop, and his pride has cost him fights he was winning. | https://marvelcinematicuniverse.fandom.com/wiki/Dormammu |
+| Leadership | 92 | Absolute ruler of the Dark Dimension, its Mindless Ones and his zealots. | https://marvelcinematicuniverse.fandom.com/wiki/Dormammu |
+
+## New character: Annihilus (MCU pool, added 2027-01-01)
+
+Order: spd agi str siz lep end tch acc ref iq clu ldr = `84,84,92,66,92,93,84,88,86,88,84,94`. Research record: `research/option-c/batches/claude-mcu-20270101-dormammu-annihilus.json`.
+
+| Attribute | Rating | Why | Source |
+| --- | --- | --- | --- |
+| Speed | 84 | Flies at about 150 mph on his own wings (Marvel Directory). | https://marveldirectory.com/individuals/a/annihilus.htm |
+| Agility | 84 | Superhuman agility and reflexes (Wikipedia). | https://en.wikipedia.org/wiki/Annihilus |
+| Strength | 92 | Presses about 50 tons at his best (Marvel Directory), more with the Rod. | https://marveldirectory.com/individuals/a/annihilus.htm |
+| Size | 66 | 5 ft 11 in and 200 lb (Marvel Directory; WRITEUPS). | https://marveldirectory.com/individuals/a/annihilus.htm |
+| Leap | 92 | Wings that carry him through air and space. | https://en.wikipedia.org/wiki/Annihilus |
+| Endurance | 93 | An armored exoskeleton that withstands vacuum and heavy blows, and a life that restarts after death. | https://en.wikipedia.org/wiki/Annihilus |
+| Touch | 84 | Shapes energy and matter with the Cosmic Control Rod. | https://en.wikipedia.org/wiki/Annihilus |
+| Accuracy | 88 | Long-range bolts from the Rod that disintegrate what they hit. | https://en.wikipedia.org/wiki/Annihilus |
+| Reflexes | 86 | Superhuman reflexes, yet Nova reached him at the end of Annihilation. | https://en.wikipedia.org/wiki/Annihilus |
+| Game IQ | 88 | Mastered the technology of the Tyannans and built an empire with it. | https://en.wikipedia.org/wiki/Annihilus |
+| Clutch | 84 | Held Galactus and the Silver Surfer captive, but lost everything to Nova at the last moment. | https://en.wikipedia.org/wiki/Annihilus |
+| Leadership | 94 | Leads the Annihilation Wave, a hive-minded fleet that overran whole star systems. | https://en.wikipedia.org/wiki/Annihilus |
+
+## New character: Ben Tennyson (Toons pool, added 2027-01-02)
+
+Order: spd agi str siz lep end tch acc ref iq clu ldr = `84,80,80,58,80,80,78,80,82,72,90,86`. Research record: `research/option-c/batches/claude-toons-20270102-ben10.json`.
+
+A form may move a rating by 15 at most, so Ben is rated as he fights: with the Omnitrix on his wrist and ten aliens to call on, not as an unarmed ten-year-old. Each alien then moves from there.
+
+| Attribute | Rating | Why | Source |
+| --- | --- | --- | --- |
+| Speed | 84 | Rated with the Omnitrix on his wrist: XLR8 runs 500 mph, the boy himself is an ordinary runner. | https://ben10.fandom.com/wiki/Ben_Tennyson_(Classic) |
+| Agility | 80 | A nimble ten-year-old who can become a wall-climber or a flyer when he needs one. | https://ben10.fandom.com/wiki/Ben_Tennyson_(Classic) |
+| Strength | 80 | Borrowed from Four Arms and Diamondhead; without the watch he is as strong as any boy his age. | https://ben10.fandom.com/wiki/Ben_Tennyson_(Classic) |
+| Size | 58 | About 1.42 m himself, with shapes from a few inches up to twelve feet. | https://comicvine.gamespot.com/profile/denezo/lists/ben-10-characters-heights/105622/ |
+| Leap | 80 | Stinkfly, Ghostfreak and Heatblast fly, and Four Arms leaps over buildings. | https://ben10.fandom.com/wiki/Ben_Tennyson_(Classic) |
+| Endurance | 80 | Takes hits well in alien form, but the watch times out and leaves him as himself. | https://ben10.fandom.com/wiki/Ben_Tennyson_(Classic) |
+| Touch | 78 | Learns each new body fast and mixes them, though he often gets a different alien from the one he dialled. | https://ben10.fandom.com/wiki/Ben_Tennyson_(Classic) |
+| Accuracy | 80 | Plays baseball and goalkeeper, and aims fire, crystal and slime as the aliens. | https://ben10.fandom.com/wiki/Ben_Tennyson_(Classic) |
+| Reflexes | 82 | Years of fights that start without warning. | https://ben10.fandom.com/wiki/Ben_Tennyson_(Classic) |
+| Game IQ | 72 | A B-plus student who wins by improvising; he is rated below the planners. | https://ben10.fandom.com/wiki/Ben_Tennyson_(Classic) |
+| Clutch | 90 | Beat Vilgax several times with the watch about to run out. | https://ben10.fandom.com/wiki/Ben_Tennyson_(Classic) |
+| Leadership | 86 | Led a whole alliance against the Highbreed in Alien Force. | https://ben10.fandom.com/wiki/Ben_Tennyson_(Classic) |
+
+## New character: Timmy Turner (Toons pool, added 2027-01-02)
+
+Order: spd agi str siz lep end tch acc ref iq clu ldr = `56,66,30,34,50,64,56,52,68,64,86,76`. Research record: `research/option-c/batches/claude-toons-20270102-chin.json`.
+
+| Attribute | Rating | Why | Source |
+| --- | --- | --- | --- |
+| Speed | 56 | Runs from Vicky and Francis for a living, and is still ten years old. | https://thefairlyoddparents.fandom.com/wiki/Timmy_Turner |
+| Agility | 66 | Skateboards, dodges and squirms out of trouble. | https://thefairlyoddparents.fandom.com/wiki/Timmy_Turner |
+| Strength | 30 | Weak for his age; the bullies of Dimmsdale prove it weekly. | https://thefairlyoddparents.fandom.com/wiki/Timmy_Turner |
+| Size | 34 | 4 ft 2 in and 60 pounds. | https://thefairlyoddparents.fandom.com/wiki/Timmy_Turner |
+| Leap | 50 | An ordinary jump; anything higher is a wish. | https://thefairlyoddparents.fandom.com/wiki/Timmy_Turner |
+| Endurance | 64 | Keeps going after every punishment the show can think of. | https://thefairlyoddparents.fandom.com/wiki/Timmy_Turner |
+| Touch | 56 | Good with game pads and comic books, clumsy with the rest. | https://thefairlyoddparents.fandom.com/wiki/Timmy_Turner |
+| Accuracy | 52 | Average aim. | https://thefairlyoddparents.fandom.com/wiki/Timmy_Turner |
+| Reflexes | 68 | Years of ambushes by Vicky and Francis. | https://thefairlyoddparents.fandom.com/wiki/Timmy_Turner |
+| Game IQ | 64 | Poor marks, but he talks his way out of the wishes he got wrong. | https://thefairlyoddparents.fandom.com/wiki/Timmy_Turner |
+| Clutch | 86 | Plays the song that turns the Darkness, with the world at stake (Wishology). | https://thefairlyoddparents.fandom.com/wiki/Timmy_Turner |
+| Leadership | 76 | Leads fairies, friends and a whole resistance when he has to. | https://thefairlyoddparents.fandom.com/wiki/Timmy_Turner |
+
+## New character: Cosmo (Toons pool, added 2027-01-02)
+
+Order: spd agi str siz lep end tch acc ref iq clu ldr = `80,76,76,30,92,92,84,58,60,14,72,32`. Research record: `research/option-c/batches/claude-toons-20270102-chin.json`.
+
+| Attribute | Rating | Why | Source |
+| --- | --- | --- | --- |
+| Speed | 80 | Poofs anywhere in an instant, planets included. | https://fairlyoddparents.fandom.com/wiki/Fairy_Magic |
+| Agility | 76 | Floats and turns into anything small. | https://fairlyoddparents.fandom.com/wiki/Fairy_Magic |
+| Strength | 76 | Came back buff to beat up Mr. Crocker; without magic he is puny. | https://fairlyoddparents.fandom.com/wiki/Fairy_Magic |
+| Size | 30 | About as tall as a human child. | https://fairlyoddparents.fandom.com/wiki/Fairy_Magic |
+| Leap | 92 | Floats, with or without his wand. | https://fairlyoddparents.fandom.com/wiki/Fairy_Magic |
+| Endurance | 92 | Blown up, flattened and stretched in most episodes, and heals himself. | https://fairlyoddparents.fandom.com/wiki/Fairy_Magic |
+| Touch | 84 | Wishes of planet size from one flick of the wand. | https://fairlyoddparents.fandom.com/wiki/Fairy_Magic |
+| Accuracy | 58 | Misses, mishears and hits the wrong thing. | https://fairlyoddparents.fandom.com/wiki/Fairy_Magic |
+| Reflexes | 60 | Notices trouble once it has arrived. | https://fairlyoddparents.fandom.com/wiki/Fairy_Magic |
+| Game IQ | 14 | The dimmest fairy in Fairy World. | https://fairlyoddparents.fandom.com/wiki/Fairy_Magic |
+| Clutch | 72 | Luck carries him when it matters. | https://fairlyoddparents.fandom.com/wiki/Fairy_Magic |
+| Leadership | 32 | Nobody should follow him, and Wanda says so. | https://fairlyoddparents.fandom.com/wiki/Fairy_Magic |
+
+## New character: Wanda (Toons pool, added 2027-01-02)
+
+Order: spd agi str siz lep end tch acc ref iq clu ldr = `80,76,74,30,92,88,90,86,80,90,86,80`. Research record: `research/option-c/batches/claude-toons-20270102-chin.json`.
+
+| Attribute | Rating | Why | Source |
+| --- | --- | --- | --- |
+| Speed | 80 | Poofs anywhere in an instant. | https://fairlyoddparents.fandom.com/wiki/Fairy_Magic |
+| Agility | 76 | Floats and turns into anything small. | https://fairlyoddparents.fandom.com/wiki/Fairy_Magic |
+| Strength | 74 | Magic lifts what her arms do not; she helped pull the metal casing off Earth. | https://fairlyoddparents.fandom.com/wiki/Fairy_Magic |
+| Size | 30 | About as tall as a human child. | https://fairlyoddparents.fandom.com/wiki/Fairy_Magic |
+| Leap | 92 | Floats, with or without her wand. | https://fairlyoddparents.fandom.com/wiki/Fairy_Magic |
+| Endurance | 88 | Survives the same accidents as Cosmo and heals herself. | https://fairlyoddparents.fandom.com/wiki/Fairy_Magic |
+| Touch | 90 | Exact with her magic. | https://fairlyoddparents.fandom.com/wiki/Fairy_Magic |
+| Accuracy | 86 | Hits what she means to hit. | https://fairlyoddparents.fandom.com/wiki/Fairy_Magic |
+| Reflexes | 80 | Sees the disaster coming and says so. | https://fairlyoddparents.fandom.com/wiki/Fairy_Magic |
+| Game IQ | 90 | The brains of the family, who tricks even Jorgen. | https://fairlyoddparents.fandom.com/wiki/Fairy_Magic |
+| Clutch | 86 | Keeps her head when a wish goes wrong. | https://fairlyoddparents.fandom.com/wiki/Fairy_Magic |
+| Leadership | 80 | Keeps both Timmy and Cosmo more or less in line. | https://fairlyoddparents.fandom.com/wiki/Fairy_Magic |
+
+## New character: The Crimson Chin (Toons pool, added 2027-01-02)
+
+Order: spd agi str siz lep end tch acc ref iq clu ldr = `88,84,98,76,94,94,72,84,84,60,84,84`. Research record: `research/option-c/batches/claude-toons-20270102-chin.json`.
+
+| Attribute | Rating | Why | Source |
+| --- | --- | --- | --- |
+| Speed | 88 | Flies across Chincinnati faster than its trains. | https://featuredanimation.com/crimson-chin |
+| Agility | 84 | Quick for a man built round a chin. | https://featuredanimation.com/crimson-chin |
+| Strength | 98 | Lifts cars, boats, planes and trains. | https://featuredanimation.com/crimson-chin |
+| Size | 76 | A head taller than the people he saves, chin not counted. | https://featuredanimation.com/crimson-chin |
+| Leap | 94 | Flies. | https://featuredanimation.com/crimson-chin |
+| Endurance | 94 | Bullets and buildings bounce off him. | https://featuredanimation.com/crimson-chin |
+| Touch | 72 | Everything is solved with the chin. | https://featuredanimation.com/crimson-chin |
+| Accuracy | 84 | Laser eyes that hit what he looks at. | https://featuredanimation.com/crimson-chin |
+| Reflexes | 84 | Hears trouble across the city. | https://featuredanimation.com/crimson-chin |
+| Game IQ | 60 | Brave, loud and not quick on the uptake. | https://featuredanimation.com/crimson-chin |
+| Clutch | 84 | Comes back from every cliffhanger. | https://featuredanimation.com/crimson-chin |
+| Leadership | 84 | The hero the whole city and his sidekick look up to. | https://featuredanimation.com/crimson-chin |
+
+## New character: Mermaid Man (Toons pool, added 2027-01-02)
+
+Order: spd agi str siz lep end tch acc ref iq clu ldr = `42,44,72,66,40,76,68,60,46,26,76,70`. Research record: `research/option-c/batches/claude-toons-20270102-chin.json`.
+
+| Attribute | Rating | Why | Source |
+| --- | --- | --- | --- |
+| Speed | 42 | Shuffles along in slippers between naps. | https://en.wikipedia.org/wiki/Mermaid_Man_and_Barnacle_Boy |
+| Agility | 44 | Stiff from decades in a retirement home. | https://en.wikipedia.org/wiki/Mermaid_Man_and_Barnacle_Boy |
+| Strength | 72 | Still strong when he remembers that he is a hero. | https://en.wikipedia.org/wiki/Mermaid_Man_and_Barnacle_Boy |
+| Size | 66 | 5 ft 9 in and heavy round the middle. | https://en.wikipedia.org/wiki/Mermaid_Man_and_Barnacle_Boy |
+| Leap | 40 | Hard to get out of his chair. | https://en.wikipedia.org/wiki/Mermaid_Man_and_Barnacle_Boy |
+| Endurance | 76 | Old, and has outlasted every villain he ever fought. | https://en.wikipedia.org/wiki/Mermaid_Man_and_Barnacle_Boy |
+| Touch | 68 | The belt has a small dial and he has large fingers. | https://en.wikipedia.org/wiki/Mermaid_Man_and_Barnacle_Boy |
+| Accuracy | 60 | Hits things, not always the right ones. | https://en.wikipedia.org/wiki/Mermaid_Man_and_Barnacle_Boy |
+| Reflexes | 46 | Needs a moment to work out where he is. | https://en.wikipedia.org/wiki/Mermaid_Man_and_Barnacle_Boy |
+| Game IQ | 26 | Forgets what he was doing in the middle of doing it. | https://en.wikipedia.org/wiki/Mermaid_Man_and_Barnacle_Boy |
+| Clutch | 76 | The word "evil" wakes him up every time. | https://en.wikipedia.org/wiki/Mermaid_Man_and_Barnacle_Boy |
+| Leadership | 70 | Leader of a whole league, and SpongeBob's idol. | https://en.wikipedia.org/wiki/Mermaid_Man_and_Barnacle_Boy |
+
+## New character: Barnacle Boy (Toons pool, added 2027-01-02)
+
+Order: spd agi str siz lep end tch acc ref iq clu ldr = `52,54,60,56,46,70,68,74,60,68,68,46`. Research record: `research/option-c/batches/claude-toons-20270102-chin.json`.
+
+| Attribute | Rating | Why | Source |
+| --- | --- | --- | --- |
+| Speed | 52 | Faster than Mermaid Man, which is not saying much. | https://en.wikipedia.org/wiki/Mermaid_Man_and_Barnacle_Boy |
+| Agility | 54 | Stiff, but still a trained hero. | https://en.wikipedia.org/wiki/Mermaid_Man_and_Barnacle_Boy |
+| Strength | 60 | Can carry his partner out of trouble. | https://en.wikipedia.org/wiki/Mermaid_Man_and_Barnacle_Boy |
+| Size | 56 | 5 ft 6 in and wiry. | https://en.wikipedia.org/wiki/Mermaid_Man_and_Barnacle_Boy |
+| Leap | 46 | Old knees. | https://en.wikipedia.org/wiki/Mermaid_Man_and_Barnacle_Boy |
+| Endurance | 70 | Has survived a career as the one who gets hit first. | https://en.wikipedia.org/wiki/Mermaid_Man_and_Barnacle_Boy |
+| Touch | 68 | Steady hands for driving and dials. | https://en.wikipedia.org/wiki/Mermaid_Man_and_Barnacle_Boy |
+| Accuracy | 74 | Aims with his eyes, literally. | https://en.wikipedia.org/wiki/Mermaid_Man_and_Barnacle_Boy |
+| Reflexes | 60 | Awake, unlike his partner. | https://en.wikipedia.org/wiki/Mermaid_Man_and_Barnacle_Boy |
+| Game IQ | 68 | The one of the two who knows what is going on. | https://en.wikipedia.org/wiki/Mermaid_Man_and_Barnacle_Boy |
+| Clutch | 68 | Loses heart, and his temper, when nobody takes him seriously. | https://en.wikipedia.org/wiki/Mermaid_Man_and_Barnacle_Boy |
+| Leadership | 46 | A sidekick all his life, and bitter about it. | https://en.wikipedia.org/wiki/Mermaid_Man_and_Barnacle_Boy |
+
+## New character: Ice Climbers (Games pool, added 2027-01-02)
+
+Order: spd agi str siz lep end tch acc ref iq clu ldr = `66,80,66,36,92,76,76,66,78,62,82,64`. Research record: `research/option-c/batches/claude-games-20270102-chin.json`.
+
+| Attribute | Rating | Why | Source |
+| --- | --- | --- | --- |
+| Speed | 66 | Quick on ice and loose snow. | https://en.wikipedia.org/wiki/Ice_Climber |
+| Agility | 80 | Climb thirty-two mountains by jumping from ledge to ledge. | https://en.wikipedia.org/wiki/Ice_Climber |
+| Strength | 66 | One small mallet each, swung in time. | https://en.wikipedia.org/wiki/Ice_Climber |
+| Size | 36 | Two children-sized climbers. | https://en.wikipedia.org/wiki/Ice_Climber |
+| Leap | 92 | Jumping is the whole of their game. | https://en.wikipedia.org/wiki/Ice_Climber |
+| Endurance | 76 | Climb mountain after mountain without rest. | https://en.wikipedia.org/wiki/Ice_Climber |
+| Touch | 76 | The mallets do fine work on ice blocks. | https://en.wikipedia.org/wiki/Ice_Climber |
+| Accuracy | 66 | Ice shots slide where the ground takes them. | https://en.wikipedia.org/wiki/Ice_Climber |
+| Reflexes | 78 | Swing together to the frame. | https://en.wikipedia.org/wiki/Ice_Climber |
+| Game IQ | 62 | Simple plan, perfectly carried out. | https://en.wikipedia.org/wiki/Ice_Climber |
+| Clutch | 82 | The last jump to the condor is their best. | https://en.wikipedia.org/wiki/Ice_Climber |
+| Leadership | 64 | Popo leads and Nana is half a step behind. | https://en.wikipedia.org/wiki/Ice_Climber |
+
+## New character: Roy (Games pool, added 2027-01-02)
+
+Order: spd agi str siz lep end tch acc ref iq clu ldr = `72,82,76,56,72,82,80,84,86,86,92,93`. Research record: `research/option-c/batches/claude-games-20270102-chin.json`.
+
+| Attribute | Rating | Why | Source |
+| --- | --- | --- | --- |
+| Speed | 72 | Runs faster than Marth in Smash. | https://fireemblemwiki.org/wiki/Roy |
+| Agility | 82 | Light on his feet with a blade in hand. | https://fireemblemwiki.org/wiki/Roy |
+| Strength | 76 | Hits hardest close to the hilt. | https://fireemblemwiki.org/wiki/Roy |
+| Size | 56 | About 1.60 m and fifteen years old. | https://fireemblemwiki.org/wiki/Roy |
+| Leap | 72 | Good jump, nothing special. | https://fireemblemwiki.org/wiki/Roy |
+| Endurance | 82 | Fights through a continental war at fifteen. | https://fireemblemwiki.org/wiki/Roy |
+| Touch | 80 | Fine sword control. | https://fireemblemwiki.org/wiki/Roy |
+| Accuracy | 84 | Lands the sweet spot. | https://fireemblemwiki.org/wiki/Roy |
+| Reflexes | 86 | Counters attacks before they land. | https://fireemblemwiki.org/wiki/Roy |
+| Game IQ | 86 | Trained by the strategist Cecilia, and plans the campaign. | https://fireemblemwiki.org/wiki/Roy |
+| Clutch | 92 | Holds the Flare Blade until the last moment. | https://fireemblemwiki.org/wiki/Roy |
+| Leadership | 93 | General of the Lycian army at fifteen, and later of Etruria's. | https://fireemblemwiki.org/wiki/Roy |
+
+## New character: Slippy Toad (Games pool, added 2027-01-02)
+
+Order: spd agi str siz lep end tch acc ref iq clu ldr = `58,66,50,48,78,70,92,62,62,93,64,56`. Research record: `research/option-c/batches/claude-games-20270102-chin.json`.
+
+| Attribute | Rating | Why | Source |
+| --- | --- | --- | --- |
+| Speed | 58 | Short legs, quick hands. | https://www.starfox-online.net/characters/star-fox/slippy.html |
+| Agility | 66 | A frog's build, a mechanic's habits. | https://www.starfox-online.net/characters/star-fox/slippy.html |
+| Strength | 50 | Lifts engines with a crane. | https://www.starfox-online.net/characters/star-fox/slippy.html |
+| Size | 48 | 1.67 m and 65 kg. | https://www.starfox-online.net/characters/star-fox/slippy.html |
+| Leap | 78 | A frog, after all. | https://www.starfox-online.net/characters/star-fox/slippy.html |
+| Endurance | 70 | Shot down often and always back. | https://www.starfox-online.net/characters/star-fox/slippy.html |
+| Touch | 92 | Builds tanks and submarines by himself. | https://www.starfox-online.net/characters/star-fox/slippy.html |
+| Accuracy | 62 | Hits targets, then asks Fox for help. | https://www.starfox-online.net/characters/star-fox/slippy.html |
+| Reflexes | 62 | Notices the enemy once he is being chased. | https://www.starfox-online.net/characters/star-fox/slippy.html |
+| Game IQ | 93 | Designs the Landmaster, the Blue-Marine and the team's gear. | https://www.starfox-online.net/characters/star-fox/slippy.html |
+| Clutch | 64 | Panics, then repairs the ship. | https://www.starfox-online.net/characters/star-fox/slippy.html |
+| Leadership | 56 | Follows Fox and gives advice nobody asked for. | https://www.starfox-online.net/characters/star-fox/slippy.html |
+
+## New character: Peppy Hare (Games pool, added 2027-01-02)
+
+Order: spd agi str siz lep end tch acc ref iq clu ldr = `64,70,54,52,78,76,82,86,82,90,90,87`. Research record: `research/option-c/batches/claude-games-20270102-chin.json`.
+
+| Attribute | Rating | Why | Source |
+| --- | --- | --- | --- |
+| Speed | 64 | Forty-one, and still quick. | https://www.starfox-online.net/characters/star-fox/peppy.html |
+| Agility | 70 | A hare with decades of training. | https://www.starfox-online.net/characters/star-fox/peppy.html |
+| Strength | 54 | Not a brawler. | https://www.starfox-online.net/characters/star-fox/peppy.html |
+| Size | 52 | 1.70 m and 71 kg. | https://www.starfox-online.net/characters/star-fox/peppy.html |
+| Leap | 78 | Long hare legs. | https://www.starfox-online.net/characters/star-fox/peppy.html |
+| Endurance | 76 | Came home from Venom alone. | https://www.starfox-online.net/characters/star-fox/peppy.html |
+| Touch | 82 | Steady hands on a stick. | https://www.starfox-online.net/characters/star-fox/peppy.html |
+| Accuracy | 86 | Ace pilot of the first team. | https://www.starfox-online.net/characters/star-fox/peppy.html |
+| Reflexes | 82 | Sees the shot before Fox does. | https://www.starfox-online.net/characters/star-fox/peppy.html |
+| Game IQ | 90 | Knows every trick in the book because he wrote it. | https://www.starfox-online.net/characters/star-fox/peppy.html |
+| Clutch | 90 | Put the Great Fox between the galaxy and its end. | https://www.starfox-online.net/characters/star-fox/peppy.html |
+| Leadership | 87 | Mentor of the team and later General of Corneria. | https://www.starfox-online.net/characters/star-fox/peppy.html |
+
+## New character: Dash Rendar (Star Wars pool, added 2027-01-02)
+
+Order: spd agi str siz lep end tch acc ref iq clu ldr = `76,82,67,66,78,84,86,92,90,84,91,64`. Research record: `research/option-c/batches/claude-starwars-20270102-chin.json`.
+
+| Attribute | Rating | Why | Source |
+| --- | --- | --- | --- |
+| Speed | 76 | Runs, rolls and strafes through ten missions. | https://en.wikipedia.org/wiki/Star_Wars:_Shadows_of_the_Empire_(video_game) |
+| Agility | 82 | Jetpack or not, always moving. | https://en.wikipedia.org/wiki/Star_Wars:_Shadows_of_the_Empire_(video_game) |
+| Strength | 67 | Strong enough for a fist fight. | https://en.wikipedia.org/wiki/Star_Wars:_Shadows_of_the_Empire_(video_game) |
+| Size | 66 | Tall and lean. | https://en.wikipedia.org/wiki/Star_Wars:_Shadows_of_the_Empire_(video_game) |
+| Leap | 78 | Jetpack and a good jump. | https://en.wikipedia.org/wiki/Star_Wars:_Shadows_of_the_Empire_(video_game) |
+| Endurance | 84 | Fights through sewers, scrapyards and a palace without a break. | https://en.wikipedia.org/wiki/Star_Wars:_Shadows_of_the_Empire_(video_game) |
+| Touch | 86 | Flies and repairs the Outrider himself. | https://en.wikipedia.org/wiki/Star_Wars:_Shadows_of_the_Empire_(video_game) |
+| Accuracy | 92 | Beats walkers and bounty hunters with a hand blaster. | https://en.wikipedia.org/wiki/Star_Wars:_Shadows_of_the_Empire_(video_game) |
+| Reflexes | 90 | Out-flies and out-draws the best. | https://en.wikipedia.org/wiki/Star_Wars:_Shadows_of_the_Empire_(video_game) |
+| Game IQ | 84 | Carida academy, before he was thrown out. | https://en.wikipedia.org/wiki/Star_Wars:_Shadows_of_the_Empire_(video_game) |
+| Clutch | 91 | Brings down the Skyhook's core and gets out. | https://en.wikipedia.org/wiki/Star_Wars:_Shadows_of_the_Empire_(video_game) |
+| Leadership | 64 | Works alone with a droid who insults him. | https://en.wikipedia.org/wiki/Star_Wars:_Shadows_of_the_Empire_(video_game) |
+
+## New character: Aldrich Killian (MCU pool, added 2027-01-02)
+
+Order: spd agi str siz lep end tch acc ref iq clu ldr = `56,60,58,60,54,64,80,62,62,95,72,86`. Research record: `research/option-c/batches/claude-mcu-20270102-chin.json`.
+
+| Attribute | Rating | Why | Source |
+| --- | --- | --- | --- |
+| Speed | 56 | An ordinary man in a suit. | https://marvelcinematicuniverse.fandom.com/wiki/Aldrich_Killian |
+| Agility | 60 | Walked with a cane for years. | https://marvelcinematicuniverse.fandom.com/wiki/Aldrich_Killian |
+| Strength | 58 | Average. | https://marvelcinematicuniverse.fandom.com/wiki/Aldrich_Killian |
+| Size | 60 | A man of average build. | https://marvelcinematicuniverse.fandom.com/wiki/Aldrich_Killian |
+| Leap | 54 | An ordinary jump. | https://marvelcinematicuniverse.fandom.com/wiki/Aldrich_Killian |
+| Endurance | 64 | Came through years of illness and one night on a roof. | https://marvelcinematicuniverse.fandom.com/wiki/Aldrich_Killian |
+| Touch | 80 | Careful scientist's hands. | https://marvelcinematicuniverse.fandom.com/wiki/Aldrich_Killian |
+| Accuracy | 62 | Average shot. | https://marvelcinematicuniverse.fandom.com/wiki/Aldrich_Killian |
+| Reflexes | 62 | Average. | https://marvelcinematicuniverse.fandom.com/wiki/Aldrich_Killian |
+| Game IQ | 95 | Founder of a think tank and the brain of a worldwide deception. | https://marvelcinematicuniverse.fandom.com/wiki/Aldrich_Killian |
+| Clutch | 72 | Waits thirteen years for his moment. | https://marvelcinematicuniverse.fandom.com/wiki/Aldrich_Killian |
+| Leadership | 86 | Runs A.I.M., an army of soldiers and a false terrorist. | https://marvelcinematicuniverse.fandom.com/wiki/Aldrich_Killian |

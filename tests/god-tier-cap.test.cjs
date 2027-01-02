@@ -150,8 +150,9 @@ test('Campaign: on by default, locked with the rules, and enforced for the playe
     const st = campaignStageById(0);
     const cpu = campaignDraftLegalRoster(v.sport, st.rule, getCands('mashup'), () => 0.5, 0, 'cpu', { ...v, roster: {} });
     const cpuOff = campaignDraftLegalRoster(v.sport, st.rule, getCands('mashup'), () => 0.5, 0, 'cpu', { ...v, roster: {}, godCap: false });
+    v.stageOrder = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9];
     const set = campaignSetGodCap(v, false);
-    return { def: campaignDefault().godCap, legacy, reason, cpu: godsOf(cpu), cpuOff: godsOf(cpuOff), set, after: v.godCap, cleared: Object.keys(v.roster).length };
+    return { def: campaignDefault().godCap, legacy, reason, cpu: godsOf(cpu), cpuOff: godsOf(cpuOff), set, after: v.godCap, cleared: Object.keys(v.roster).length, order: v.stageOrder };
   `);
   assert.equal(r.def, true);
   assert.equal(r.legacy, true);
@@ -161,6 +162,7 @@ test('Campaign: on by default, locked with the rules, and enforced for the playe
   assert.equal(r.set, true);
   assert.equal(r.after, false);
   assert.equal(r.cleared, 0, 'changing the rule restarts the round-one draft');
+  assert.equal(r.order, null, 'and redraws the challenges, since the limit decides which can fill two lineups');
 });
 
 test('the switch sits under the power tiers (next to the Campaign Draft Board) and hides when God tier is off', () => {
@@ -198,7 +200,7 @@ test('power surges cannot take a lineup past the limit', () => {
   assert.ok(!r.rolls.includes('King Thor'), 'rolled ' + r.rolls.join(', '));
 });
 
-test('the shared daily modes and Tap One never apply the limit', () => {
+test('modes without lineups never apply the lineup limit (Tap One and the custom grid use draftGodCap)', () => {
   const r = json(`
     const out = {};
     for (const m of ['grid', 'gauntlet', 'tapone', 'champ']) { S.mode = m; out[m] = activeGodCap(); }

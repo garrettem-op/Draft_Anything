@@ -53,9 +53,11 @@ const CAMPAIGN_EXTRA = [
   {name:'Earthshakers',rule:'earth',criteria:{auditedTag:'earth'},blurb:'Every pick must control earth, stone or sand, or have a body of rock.',rival:'The Landslide'},
   {name:'Animal Instincts',rule:'animal',criteria:{auditedTag:'animal'},blurb:'Every pick must be an animal or creature, an animal hybrid, or able to turn into an animal.',rival:'The Pack'},
   // Color Wheel (owner request 2026-12-17). Each side drafts only its own main color
-  // (data/character-colors.js, "Primary Color"). Seeing Red stays a separate challenge. Keep this entry last:
-  // saved stage orders and the rotation history refer to challenges by position.
-  {name:'Color Wheel',rule:'color-wheel',criteria:{colorWheel:true},blurb:'Spin the wheel. Every pick must have the main color it lands on, coach included. The CPU drafts a different color.',rival:'The Other Side of the Wheel'}
+  // (data/character-colors.js, "Primary Color"). Seeing Red stays a separate challenge.
+  // Add new challenges at the end: saved stage orders and the rotation history refer to challenges by position.
+  {name:'Color Wheel',rule:'color-wheel',criteria:{colorWheel:true},blurb:'Spin the wheel. Every pick must have the main color it lands on, coach included. The CPU drafts a different color.',rival:'The Other Side of the Wheel'},
+  // The Shorties (owner request 2026-12-28): audited like the ten above, standard in docs/campaign-audited-challenges.md.
+  {name:'The Shorties',rule:'shorties',criteria:{auditedTag:'shorties'},blurb:'Every pick must stand 5 foot 3 or shorter at their normal size. Shrinking powers do not count.',rival:'The Small Fries'}
 ];
 // Challenge data is the sole source of accepted tags and numeric constraints.
 // Broad tags remain accepted while Claude adds granular ability sub-tags.
@@ -391,7 +393,8 @@ function campaignAuditRecord(tag,id){
 function campaignAuditMissing(tag){
   const ids=(typeof getCands==='function'?getCands('mashup'):[]).map(c=>c.pool+':'+c.n);
   const variants=typeof CAMPAIGN_VARIANTS!=='undefined'?CAMPAIGN_VARIANTS:null;
-  if(variants)for(const id of [...ids])for(const f of variants[id]||[])ids.push(id+'|'+f.name);
+  // Power Rangers forms are other wearers of the same suit and follow their base's record.
+  if(variants)for(const id of [...ids])if(!id.startsWith('rangers:'))for(const f of variants[id]||[])ids.push(id+'|'+f.name);
   return ids.filter(id=>!campaignAuditRecord(tag,id));
 }
 // An audited challenge joins the rotation only once nobody in the roster is unaudited.
@@ -403,7 +406,13 @@ function campaignEligibleStageIds(sport){
   return [...CAMPAIGN_STAGES.slice(0,-1).map((_,i)=>i),
     ...CAMPAIGN_EXTRA.map((_,i)=>CAMPAIGN_STAGES.length+i)]
     .filter(i=>{const tag=campaignStageById(i).criteria?.auditedTag;return !tag||campaignAuditLive(tag);})
-    .filter(i=>campaignCandidates(campaignStageById(i).rule).length>=2*campaignLimit(sport,campaignStageById(i).rule));
+    .filter(i=>campaignUsableCount(campaignCandidates(campaignStageById(i).rule))>=2*campaignLimit(sport,campaignStageById(i).rule));
+}
+// With the God-tier limit on, both lineups together can only use so many God-tier characters.
+function campaignUsableCount(cands,v=S.campaign){
+  if(v?.godCap===false||typeof DA_TIER_FILTER==='undefined'||DA_TIER_FILTER.godOnly(v?.tiers||'all'))return cands.length;
+  const gods=cands.filter(DA_TIER_FILTER.isGod).length;
+  return cands.length-gods+Math.min(gods,2*DA_TIER_FILTER.GOD_CAP);
 }
 function campaignStages(){
   return S.campaign?.stageOrder?.map(campaignStageById).filter(Boolean)||CAMPAIGN_STAGES;
@@ -437,7 +446,7 @@ for (const n of ['Leia Organa','Padmé Amidala','Rey','Ahsoka Tano','Aayla Secur
 for (const n of ['Darth Maul','Charmeleon','Krabby','Kingler','Magmar','Voltorb','Electrode','Paras','Parasect','Vileplume','Jynx','Flareon']) CAMPAIGN_RED.add(n);
 for (const n of ['Grogu','Omega','Ezra Bridger']) CAMPAIGN_KIDS.add(n);
 for (const n of ['Han Solo','Lando Calrissian','Wedge Antilles','Nien Nunb','Admiral Ackbar','Mon Mothma','Bail Organa','Padmé Amidala','Jyn Erso','Cassian Andor','Saw Gerrera','Baze Malbus','Hera Syndulla','Sabine Wren','Poe Dameron','Finn','Rose Tico','Admiral Holdo','Grand Moff Tarkin','Grand Admiral Thrawn','Director Krennic','Moff Gideon','Stormtrooper','Death Trooper','Captain Phasma','General Hux','Boba Fett','Jango Fett','The Mandalorian','Bo-Katan Kryze','Cad Bane','Fennec Shand','Aurra Sing','Greedo','Cara Dune','Cobb Vanth','Greef Karga','Kuiil','Migs Mayfeld','Captain Rex','Commander Cody',"Qi'ra",'Tobias Beckett','Enfys Nest']) CAMPAIGN_MORTAL.add(n);
-function campaignDefault(){return {status:'setup',defeat:null,step:0,sport:'basketball',teamName:'The Challengers',roster:{},selected:null,query:'',infoId:null,history:[],result:null,stageOrder:null,seed:Date.now().toString(36)+':'+Math.random().toString(36).slice(2),opponents:{},attempts:{},singleUse:false,rotatingBoard:false,godCap:true,board:null,snake:null,stageUsage:null,surge:null,variantTarget:null,validation:'',validationOpen:false,disputeSlot:null,disputeClaim:'',disputeSource:'',disputeBusy:false,disputeResult:null,disputeError:''};}
+function campaignDefault(){return {status:'setup',defeat:null,step:0,sport:'basketball',teamName:'The Challengers',roster:{},selected:null,query:'',infoId:null,history:[],result:null,stageOrder:null,seed:Date.now().toString(36)+':'+Math.random().toString(36).slice(2),opponents:{},attempts:{},singleUse:false,rotatingBoard:false,godCap:true,armies:true,board:null,snake:null,stageUsage:null,surge:null,variantTarget:null,validation:'',validationOpen:false,disputeSlot:null,disputeClaim:'',disputeSource:'',disputeBusy:false,disputeResult:null,disputeError:''};}
 // The Campaign's own log for the highlight screens (data/campaign-highlights.js). It only watches.
 function campaignStats(){return typeof DA_CAMPAIGN_STATS==='undefined'?null:DA_CAMPAIGN_STATS;}
 function campaignClock(){
@@ -459,7 +468,9 @@ function loadCampaign(){
   v.singleUse=v.singleUse===true;
   v.rotatingBoard=v.rotatingBoard===true;
   v.godCap=v.godCap!==false;
+  v.armies=v.armies!==false;
   v.tiers=campaignTierSetting(v.tiers);
+  v.pools=campaignPoolSetting(v.pools);
   if(!v.rotatingBoard||v.board?.step!==v.step||!Array.isArray(v.board?.ids))v.board=null;
   campaignStats()?.ensure(v);
   campaignRecoverHistory(v);
@@ -473,7 +484,7 @@ function loadCampaign(){
 }
 function saveCampaign(){
   const v=S.campaign;
-  lsSet('da.campaign.v1',{status:v.status,defeat:v.defeat||null,step:v.step,sport:v.sport,teamName:v.teamName,roster:Object.fromEntries(Object.entries(v.roster||{}).map(([p,c])=>[p,c.id])),history:v.history,result:v.result,stageOrder:v.stageOrder,seed:v.seed,opponents:v.opponents||{},attempts:v.attempts||{},singleUse:!!v.singleUse,rotatingBoard:!!v.rotatingBoard,godCap:v.godCap!==false,tiers:v.tiers||null,board:v.board||null,snake:v.snake||null,stageUsage:v.stageUsage||null,surge:v.surge||null,itemRolls:v.itemRolls||{},stats:v.stats||null,colorWheel:v.colorWheel||null,...(v.itemCarry!==undefined?{itemCarry:v.itemCarry}:{})});
+  lsSet('da.campaign.v1',{status:v.status,defeat:v.defeat||null,step:v.step,sport:v.sport,teamName:v.teamName,roster:Object.fromEntries(Object.entries(v.roster||{}).map(([p,c])=>[p,c.id])),history:v.history,result:v.result,stageOrder:v.stageOrder,seed:v.seed,opponents:v.opponents||{},attempts:v.attempts||{},singleUse:!!v.singleUse,rotatingBoard:!!v.rotatingBoard,godCap:v.godCap!==false,armies:v.armies!==false,tiers:v.tiers||null,pools:v.pools||null,board:v.board||null,snake:v.snake||null,stageUsage:v.stageUsage||null,surge:v.surge||null,itemRolls:v.itemRolls||{},stats:v.stats||null,colorWheel:v.colorWheel||null,...(v.itemCarry!==undefined?{itemCarry:v.itemCarry}:{})});
 }
 function campaignStage(){return campaignStages()[Math.min(9,S.campaign.step)];}
 function campaignSlots(sport,rule){
@@ -568,7 +579,7 @@ function campaignTraitEvidence(c,trait){
   if(!c?.n||!c?.pool)return null;
   const ranger=campaignRanger(c);
   if(ranger){
-    if(Object.hasOwn(ranger.eligibility,trait))return {allowed:ranger.eligibility[trait],source:'ranger-incarnation',reason:ranger.wearer+' in Mighty Morphin Power Rangers.'};
+    if(Object.hasOwn(ranger.eligibility,trait))return {allowed:ranger.eligibility[trait],source:'ranger-incarnation',reason:ranger.wearer+' in '+(ranger.work||'Mighty Morphin Power Rangers')+'.'};
   }
   if(trait==='mortal'&&c.pool==='nba')
     return {allowed:true,source:'nba-pool',reason:'Basketball participants have ordinary human bodies.'};
@@ -639,9 +650,9 @@ const CAMPAIGN_FLYERS=new Set([
   'games:Kitana','games:Dhalsim','harrypotter:The Grey Lady (Helena Ravenclaw)','harrypotter:Nearly Headless Nick',
   'harrypotter:Bloody Baron','harrypotter:Moaning Myrtle',
   // Kept until the owner rules: known for piloting, for gliding on their own wings or gear, or for a flying mount.
-  'mcu:Kang the Conqueror','mcu:Rocket','toons:Baloo','toons:Snoopy','toons:Marvin the Martian','games:Fox McCloud','games:Falco Lombardi','games:Dr. Eggman',
+  'mcu:Kang the Conqueror','mcu:Rocket','toons:Baloo','toons:Snoopy','toons:Marvin the Martian','games:Fox McCloud','games:Falco Lombardi','games:Slippy Toad','games:Peppy Hare','games:Dr. Eggman',
   'starwars:Luke Skywalker','starwars:Obi-Wan Kenobi','starwars:Anakin Skywalker','starwars:Ahsoka Tano','starwars:Plo Koon',
-  'starwars:Rey','starwars:Kylo Ren','starwars:Darth Vader','starwars:Han Solo','starwars:Chewbacca','starwars:Lando Calrissian',
+  'starwars:Rey','starwars:Kylo Ren','starwars:Darth Vader','starwars:Han Solo','starwars:Dash Rendar','starwars:Chewbacca','starwars:Lando Calrissian',
   'starwars:Wedge Antilles','starwars:Nien Nunb','starwars:Hera Syndulla','starwars:Poe Dameron','starwars:Tech',
   'dc:Lobo','lotr:Eärendil','lotr:Arien','lotr:Tilion',
   'toons:Aang','toons:Buzz Lightyear','muppets:Rosita','games:Spyro','games:Knuckles','games:Rayman','games:Steve',
@@ -651,6 +662,7 @@ const CAMPAIGN_FLYERS=new Set([
 const CAMPAIGN_FLYER_FORMS=new Set([
   'mcu:Spider-Man|Cosmic Spider-Man (Captain Universe)','mcu:Ned Leeds|Hobgoblin (Ned Leeds)','mcu:Echo|Phoenix (Maya Lopez)',
   'mcu:Juggernaut|Trion Juggernaut','mcu:Venom|King in Black','mcu:The Punisher|Fist of the Beast','mcu:The Punisher|War Machine Armor (Frank Castle)',
+  'toons:Ben Tennyson|Heatblast','toons:Ben Tennyson|Stinkfly','toons:Ben Tennyson|Ghostfreak','toons:Ben Tennyson|Alien X',
   'toons:Jafar|Genie Jafar','toons:SpongeBob SquarePants|Invincibubble SpongeBob',
   'games:Sonic the Hedgehog|Super Sonic','games:Sonic the Hedgehog|Hyper Sonic','games:Sonic the Hedgehog|Darkspine Sonic',
   'games:Jin Kazama|Devil Jin','games:Jin Kazama|Angel Jin','games:Dante|Devil Trigger Dante','games:Dante|Sin Devil Trigger Dante','games:Mario|Tanooki Mario',
@@ -760,7 +772,7 @@ function campaignCharacterColor(c,form=null){
 const campaignWheelMemo=new Map();
 function campaignWheelColors(v=S.campaign){
   const sport=v?.sport||'basketball',list=campaignTierPool(typeof getCands==='function'?getCands('mashup'):[],v);
-  const need=2*campaignLimit(sport,'color-wheel'),key=sport+'|'+String(v?.tiers||'all')+'|'+list.length;
+  const need=2*campaignLimit(sport,'color-wheel'),key=sport+'|'+String(v?.tiers||'all')+'|'+String(v?.pools||'all')+'|'+list.length;
   if(campaignWheelMemo.has(key))return campaignWheelMemo.get(key);
   const counts=Object.fromEntries(CAMPAIGN_WHEEL_COLORS.map(x=>[x,0]));
   for(const c of list){const color=campaignCharacterColor(c);if(Object.hasOwn(counts,color))counts[color]++;}
@@ -898,13 +910,13 @@ function campaignCpuRoll(c,pos,v,index=0){
 // CPU surge policy, decided before any roll from eligibility and odds alone:
 //  'qualify' - the base character does not qualify; it is drafted only by attempting a surge,
 //  'boost'   - a legal pick surges only when no possible form can disqualify it and the expected
-//              power gain is positive (the CPU does not gamble a locked legal pick),
+//              power gain is positive, or the character was only offered for the form (the CPU does not gamble a locked legal pick),
 //  'none'    - no surge.
 function campaignCpuSurgePlan(c,rule,pos,v){
   if(!c||pos?.coach||typeof variantOptions!=='function'||typeof useVariantSurge!=='function'||!variantOptions(c).length)return 'none';
   if(!campaignPickAllowed(c,rule,pos,'cpu',v))return campaignFormQualifyChance(c,rule,pos,'cpu',v)>0?'qualify':'none';
   if(campaignFormQualifyChance(c,rule,pos,'cpu',v)<1)return 'none';
-  return variantOdds(c).reduce((n,x)=>n+x.power*x.percent/100,0)>0?'boost':'none';
+  return surgeWorthTaking(c)?'boost':'none';
 }
 // Rolls the CPU has already made this round: {id: form name}. Successful gambles are in snake.forms,
 // failed ones in snake.failed. Like the player's v.surge records, a recorded roll is final.
@@ -1115,13 +1127,49 @@ function campaignTierSetting(tiers){
   return api&&Array.isArray(tiers)&&!api.isAll(tiers)?api.normalize(tiers):null;
 }
 function campaignTierPool(list,v=typeof S!=='undefined'?S.campaign:null){
-  return v?.tiers&&typeof DA_TIER_FILTER!=='undefined'?DA_TIER_FILTER.filter(list,v.tiers):list;
+  const open=campaignInPools(list,v?.pools);
+  return v?.tiers&&typeof DA_TIER_FILTER!=='undefined'?DA_TIER_FILTER.filter(open,v.tiers):open;
+}
+// Talent pools (owner request 2027-01-02). null means the whole Mashup. Characters keep their Mashup ids, so the
+// setting only narrows who can be drafted and old saves, history and replays still resolve.
+function campaignPoolSetting(pools){
+  if(!Array.isArray(pools)||typeof MASHUP_SOURCES==='undefined')return null;
+  const on=MASHUP_SOURCES.filter(id=>pools.includes(id));
+  return on.length===MASHUP_SOURCES.length?null:on;
+}
+const campaignPoolCache=new WeakMap();
+function campaignInPools(list,pools){
+  if(!Array.isArray(pools)||!Array.isArray(list))return list;
+  const key=pools.join(),by=campaignPoolCache.get(list)||new Map();
+  campaignPoolCache.set(list,by);
+  if(!by.has(key)){
+    const on=new Set(pools);
+    // The Mashup lists a Pokémon that is also in Video Games once, under Video Games. It belongs to both pools.
+    const shared=on.has('pokemon')&&!on.has('games')?new Set(getCands('pokemon').map(c=>c.n)):null;
+    by.set(key,list.filter(c=>on.has(c.pool)||(shared&&c.pool==='games'&&shared.has(c.n))));
+  }
+  return by.get(key);
+}
+function campaignSetPools(v,pools){
+  const next=campaignPoolSetting(pools);
+  if(!campaignSettingsOpen(v)||String(next)===String(v.pools??null))return false;
+  v.pools=next;
+  campaignClearDraft(v);
+  return true;
+}
+// A setting that changes who qualifies restarts the round-one draft and redraws the challenges.
+function campaignClearDraft(v){
+  v.roster={};v.snake=null;v.board=null;v.stageUsage=null;v.surge=null;v.variantTarget=null;v.selected=null;v.validation='';v.validationOpen=false;v.stageOrder=null;v.opponents={};
+}
+// The rules a player chose, carried into a restarted campaign or another sport.
+function campaignKeptRules(v){
+  return {teamName:v.teamName,singleUse:v.singleUse,rotatingBoard:v.rotatingBoard,godCap:v.godCap!==false,armies:v.armies!==false,tiers:v.tiers||null,pools:v.pools||null};
 }
 function campaignSetTiers(v,tiers){
   const next=campaignTierSetting(tiers);
   if(!campaignSettingsOpen(v)||String(next)===String(v.tiers))return false;
   v.tiers=next;
-  v.roster={};v.snake=null;v.board=null;v.stageUsage=null;v.surge=null;v.variantTarget=null;v.selected=null;v.validation='';v.validationOpen=false;v.stageOrder=null;v.opponents={};
+  campaignClearDraft(v);
   return true;
 }
 // God-tier limit (data/power-tier-filter.js): at most 2 God-tier characters in the player's lineup and in the CPU's,
@@ -1134,7 +1182,14 @@ function campaignGodCapBlocks(c,v=S.campaign,slot=v?.selected){
 function campaignSetGodCap(v,on){
   if(!campaignSettingsOpen(v)||(v.godCap!==false)===!!on)return false;
   v.godCap=!!on;
-  v.roster={};v.snake=null;v.board=null;v.stageUsage=null;v.surge=null;v.variantTarget=null;v.selected=null;v.validation='';v.validationOpen=false;
+  // The limit decides which challenges can fill two lineups, so the challenges are redrawn too.
+  campaignClearDraft(v);
+  return true;
+}
+// Battle Royale armies for both sides. On by default; locked with the other campaign rules. No pick depends on it.
+function campaignSetArmies(v,on){
+  if(!campaignSettingsOpen(v)||(v.armies!==false)===!!on)return false;
+  v.armies=!!on;
   return true;
 }
 function campaignSetSingleUse(v,on){
@@ -1147,6 +1202,9 @@ function campaignSetSingleUse(v,on){
 function renderCampaignSetup(){
   const v=S.campaign,existing=v.step>0||v.status!=='setup',open=campaignSettingsOpen(v),picks=Object.keys(v.roster||{}).length;
   const sw=(act,on,labels)=>`<div class="seg">${labels.map((label,i)=>`<button data-act="${act}" data-v="${i}" aria-pressed="${!!on===!!i}" ${open?'':'disabled'}>${label}</button>`).join('')}</div>`;
+  const playable=existing||campaignSportValid(v.sport),offered=campaignTierPool(getCands('mashup'),v).length;
+  // The CPU never repeats a character, so ten drafts need about this many different ones.
+  const thin=playable&&!existing&&offered<12*campaignLimit(v.sport,'final');
   const lockNote=open?'':'<p class="note camp-locked">Locked once a campaign is under way. Restart from challenge 1 to change these.</p>';
   return `<section class="setup camp-lobby">
     <div class="camp-hero">
@@ -1158,13 +1216,17 @@ function renderCampaignSetup(){
     ${campaignProgress()}
     <div class="camp-block"><h2 class="camp-h">Pick a sport</h2>
       <div class="sports camp-sports">${SPORT_ORDER.map(k=>`<button class="sport" data-act="camp-sport" data-sport="${k}" aria-pressed="${v.sport===k}" ${campaignSportValid(k)?'':'disabled title="Not enough eligible characters for all ten challenges"'}><span class="glyph">${sportGlyph(k)}</span><b>${esc(SPORTS[k].name)}</b>${campaignSportValid(k)?'':'<span>Not enough eligible characters</span>'}</button>`).join('')}</div>
-      <p class="note">Every campaign drafts from the All-Star Mashup. Changing sports starts a new campaign.</p>
+      <p class="note">Every campaign drafts from the talent pools chosen below. Changing sports starts a new campaign.</p>
     </div>
     <div class="camp-block"><h2 class="camp-h">Campaign rules</h2>
       <div class="camp-rule"><div class="camp-rule-head"><b>Single Use</b>${sw('camp-single-use',v.singleUse,['Off','On'])}</div><p class="note">On: once either side uses a character in a finished challenge, nobody can draft them again. Variants count as the same character.</p></div>
       <div class="camp-rule"><div class="camp-rule-head"><b>Draft Board</b>${sw('camp-board',v.rotatingBoard,['Classic','Rotating Board'])}</div><p class="note">Rotating Board: both teams draft from the same randomized board each challenge.${open&&picks?' Switching boards restarts your challenge 1 draft.':''}</p></div>
+      ${typeof poolMixPanel==='function'?poolMixPanel({selected:v.pools||MASHUP_SOURCES,scope:'camp',available:offered,disabled:!open,title:'Talent pools',note:'Choose which universes can appear in this campaign, for you and the CPU.'}):''}
       ${typeof tierFilterPanel==='function'?tierFilterPanel('mashup','camp',v.sport):''}
+      ${typeof armySwitch==='function'?armySwitch('camp',v.sport):''}
       ${lockNote}
+      ${playable?'':'<p class="err">Too few characters for ten challenges with these settings. Add a talent pool or a power tier, or pick another sport.</p>'}
+      ${thin?'<p class="note">This is a small group of characters. Both sides may run out of legal picks before challenge 10, which ends the campaign.</p>':''}
     </div>
     <details class="panel da-aux camp-how"><summary>How Campaign works</summary>
       <p>Every new campaign draws nine themed challenges from the eligible pool, prioritizing ones you have not seen recently, then finishes with the two-boss Multiverse Siege. Win ten different challenges in order to claim the campaign crown.</p>
@@ -1173,7 +1235,7 @@ function renderCampaignSetup(){
       <p>Retries use fresh combat randomness against the same drafted opponent. If no legal lineup remains, the campaign ends. You can also concede a campaign. Completed wins remain saved on this device.</p>
     </details>
     ${renderCampaignDefeatHistory()}
-    <div class="cta-row camp-cta"><button class="btn primary big hero-lock" data-act="camp-start">${existing?'Resume campaign':'Begin the campaign'}</button>${existing?'<button class="btn" data-act="camp-reset">Restart from challenge 1</button>':''}</div>
+    <div class="cta-row camp-cta"><button class="btn primary big hero-lock" data-act="camp-start" ${playable?'':'disabled'}>${existing?'Resume campaign':'Begin the campaign'}</button>${existing?'<button class="btn" data-act="camp-reset">Restart from challenge 1</button>':''}</div>
   </section>`;
 }
 // Search state is local to the picker; the campaign roster and eligibility are unchanged.
@@ -1312,7 +1374,7 @@ function campaignPlay(armyId,field,cpuArmyId,itemDecision){
     if(!second)return toast('No legal second opponent is available for this challenge.');
     encounters.push({name:'The Nexus Champion',opponent:second});
   }
-  if(v.sport==='brawl'&&!armyId){
+  if(v.sport==='brawl'&&!armyId&&v.armies!==false){
     const attempt=(Number(v.attempts?.[v.step])||0)+1;
     const rng=rngFrom(campaignCombatSeed(v,0,attempt));
     const field=campaignArmyField(st,rng);
@@ -1369,8 +1431,10 @@ function campaignPlay(armyId,field,cpuArmyId,itemDecision){
     score.rating+=tactics.yourPoints;
     oppScore.rating+=tactics.rivalPoints;
     if(v.sport==='brawl'){
-      score.armyId=armyId;score.armyField=index===0?field:campaignArmyField(st,rngFrom(gameSeed+':field'));
-      oppScore.armyId=index===0&&cpuArmyId?cpuArmyId:armyCpu(oppScore,score.armyField,[armyId]);
+      if(armyId){
+        score.armyId=armyId;score.armyField=index===0?field:campaignArmyField(st,rngFrom(gameSeed+':field'));
+        oppScore.armyId=index===0&&cpuArmyId?cpuArmyId:armyCpu(oppScore,score.armyField,[armyId]);
+      }
       if(itemRoll){
         // The player's item and decision carry through both fights of a two-fight finale; each rival rolls its own.
         score.item={id:itemRoll.mine,hero:itemRoll.decision.slot?rivalRoster[itemRoll.decision.slot]?.id||null:itemRoll.decision.hero};
@@ -1635,11 +1699,11 @@ function renderCampaign(){
   return S.campaign.defeat||status==='defeated'?renderCampaignDefeat():status==='draft'?renderCampaignDraft():status==='results'?renderCampaignResults():status==='complete'?renderCampaignComplete():renderCampaignSetup();
 }
 function campaignReset(){
-  const {sport,teamName,singleUse,rotatingBoard}=S.campaign,old=S.campaign;
+  const {sport}=S.campaign,old=S.campaign;
   // No rerolls: an item revealed for the first challenge before any fight was played comes along to the new run.
   const shown=old.step===0&&!old.attempts?.[0]?old.itemRolls?.['0:1']:null;
   const itemCarry=shown?shown.mine:old.step===0&&!old.attempts?.[0]?old.itemCarry:undefined;
-  S.campaign={...campaignDefault(),sport,teamName,singleUse,rotatingBoard};
+  S.campaign={...campaignDefault(),sport,...campaignKeptRules(old)};
   if(itemCarry!==undefined)S.campaign.itemCarry=itemCarry;
   S.campaign.stageOrder=campaignNewOrder(sport);saveCampaign();
 }

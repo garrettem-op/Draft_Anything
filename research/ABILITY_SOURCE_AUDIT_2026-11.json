@@ -1,19 +1,19 @@
 {
  "audited": "2026-11-10",
  "standard": "accuracy-first (owner, 2026-11-10)",
- "indexDigest": "8015d4ba30062f106674d367b31806657f5eeab877aef0f42468f5b77fbc833b",
- "grants": 2535,
+ "indexDigest": "9dc3ff1cad0ac3df842e95bb739865d8d012c026fff0ab40a5c270ccc1e826e0",
+ "grants": 2631,
  "totals": {
   "owner-ruling": 38,
   "corroborated": 11,
-  "credible": 1476,
+  "credible": 1572,
   "needs-review": 755,
   "investigate": 0,
   "unsourced": 255
  },
  "checkedBy": {
   "owner": 38,
-  "review": 449,
+  "review": 545,
   "automated": 1793,
   "none": 255
  },
@@ -29,7 +29,7 @@
   "mcu": {
    "owner-ruling": 4,
    "corroborated": 0,
-   "credible": 219,
+   "credible": 241,
    "needs-review": 284,
    "investigate": 0,
    "unsourced": 91
@@ -37,7 +37,7 @@
   "toons": {
    "owner-ruling": 9,
    "corroborated": 11,
-   "credible": 106,
+   "credible": 120,
    "needs-review": 29,
    "investigate": 0,
    "unsourced": 25
@@ -53,7 +53,7 @@
   "games": {
    "owner-ruling": 2,
    "corroborated": 0,
-   "credible": 254,
+   "credible": 267,
    "needs-review": 79,
    "investigate": 0,
    "unsourced": 17
@@ -69,7 +69,7 @@
   "starwars": {
    "owner-ruling": 1,
    "corroborated": 0,
-   "credible": 144,
+   "credible": 147,
    "needs-review": 10,
    "investigate": 0,
    "unsourced": 22
@@ -85,7 +85,7 @@
   "lotr": {
    "owner-ruling": 5,
    "corroborated": 0,
-   "credible": 83,
+   "credible": 85,
    "needs-review": 30,
    "investigate": 0,
    "unsourced": 0
@@ -101,7 +101,7 @@
   "anime": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 49,
+   "credible": 53,
    "needs-review": 0,
    "investigate": 0,
    "unsourced": 0
@@ -109,7 +109,15 @@
   "invincible": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 53,
+   "credible": 55,
+   "needs-review": 0,
+   "investigate": 0,
+   "unsourced": 0
+  },
+  "theboys": {
+   "owner-ruling": 0,
+   "corroborated": 0,
+   "credible": 31,
    "needs-review": 0,
    "investigate": 0,
    "unsourced": 0
@@ -117,7 +125,7 @@
   "actionmovies": {
    "owner-ruling": 1,
    "corroborated": 0,
-   "credible": 63,
+   "credible": 68,
    "needs-review": 0,
    "investigate": 0,
    "unsourced": 0
@@ -127,7 +135,7 @@
   "flight": {
    "owner-ruling": 6,
    "corroborated": 0,
-   "credible": 237,
+   "credible": 257,
    "needs-review": 125,
    "investigate": 0,
    "unsourced": 73
@@ -135,7 +143,7 @@
   "magic": {
    "owner-ruling": 5,
    "corroborated": 2,
-   "credible": 180,
+   "credible": 185,
    "needs-review": 50,
    "investigate": 0,
    "unsourced": 14
@@ -143,7 +151,7 @@
   "psychic": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 131,
+   "credible": 140,
    "needs-review": 68,
    "investigate": 0,
    "unsourced": 21
@@ -151,7 +159,7 @@
   "aquatic": {
    "owner-ruling": 1,
    "corroborated": 4,
-   "credible": 40,
+   "credible": 46,
    "needs-review": 32,
    "investigate": 0,
    "unsourced": 38
@@ -159,7 +167,7 @@
   "fire": {
    "owner-ruling": 1,
    "corroborated": 3,
-   "credible": 114,
+   "credible": 121,
    "needs-review": 30,
    "investigate": 0,
    "unsourced": 15
@@ -167,7 +175,7 @@
   "ice": {
    "owner-ruling": 1,
    "corroborated": 0,
-   "credible": 81,
+   "credible": 82,
    "needs-review": 18,
    "investigate": 0,
    "unsourced": 9
@@ -175,7 +183,7 @@
   "electric": {
    "owner-ruling": 2,
    "corroborated": 0,
-   "credible": 101,
+   "credible": 103,
    "needs-review": 47,
    "investigate": 0,
    "unsourced": 17
@@ -183,7 +191,7 @@
   "tech": {
    "owner-ruling": 0,
    "corroborated": 0,
-   "credible": 125,
+   "credible": 135,
    "needs-review": 92,
    "investigate": 0,
    "unsourced": 32
@@ -191,7 +199,7 @@
   "stealth": {
    "owner-ruling": 8,
    "corroborated": 0,
-   "credible": 147,
+   "credible": 154,
    "needs-review": 94,
    "investigate": 0,
    "unsourced": 4
@@ -199,7 +207,7 @@
   "teleport": {
    "owner-ruling": 7,
    "corroborated": 0,
-   "credible": 146,
+   "credible": 150,
    "needs-review": 49,
    "investigate": 0,
    "unsourced": 13
@@ -207,7 +215,7 @@
   "healing": {
    "owner-ruling": 1,
    "corroborated": 0,
-   "credible": 104,
+   "credible": 123,
    "needs-review": 122,
    "investigate": 0,
    "unsourced": 12
@@ -215,7 +223,7 @@
   "giants": {
    "owner-ruling": 6,
    "corroborated": 2,
-   "credible": 70,
+   "credible": 76,
    "needs-review": 28,
    "investigate": 0,
    "unsourced": 7
@@ -224,18 +232,18 @@
  "communityOnly": {
   "owner-ruling": 31,
   "corroborated": 1,
-  "credible": 1179,
+  "credible": 1262,
   "needs-review": 693,
   "investigate": 0,
   "unsourced": 0
  },
  "hosts": {
   "community\tminecraft.wiki": 7,
-  "community\ten.wikipedia.org": 673,
+  "community\ten.wikipedia.org": 699,
   "official\ttombraider.com": 1,
-  "community\t*.fandom.com": 1001,
+  "community\t*.fandom.com": 1046,
   "official\tstarwars.com": 33,
-  "official\tmarvel.com": 13,
+  "official\tmarvel.com": 14,
   "community\tvimeo.com": 1,
   "community\tsilmarillionwritersguild.org": 2,
   "official\tin.portal-pokemon.com": 3,
@@ -247,7 +255,7 @@
   "community\tzeldawiki.wiki": 12,
   "official\td23.com": 8,
   "official\tpixar.com": 1,
-  "editorial\tsyfy.com": 1,
+  "editorial\tsyfy.com": 2,
   "editorial\tsideshow.com": 1,
   "editorial\tthemarysue.com": 1,
   "editorial\tfxguide.com": 1,
@@ -255,7 +263,7 @@
   "editorial\tthewrap.com": 1,
   "community\tcomicbasics.com": 1,
   "community\tfortressofsolitude.co.za": 1,
-  "community\tcomicvine.gamespot.com": 25,
+  "community\tcomicvine.gamespot.com": 26,
   "community\tmarvelcodex.com": 1,
   "community\tautoassembly.org.uk": 1,
   "community\tseibertron.com": 1,
@@ -276,11 +284,11 @@
   "editorial\tgiantbomb.com": 7,
   "community\tassassinscreedwiki.accesstheanimus.com": 1,
   "community\twiki.leagueoflegends.com": 3,
-  "community\tssbwiki.com": 5,
+  "community\tssbwiki.com": 6,
   "community\tthewitcher3.wiki.fextralife.com": 2,
   "community\twikirby.com": 13,
   "community\tgame8.co": 1,
-  "community\tgamerguides.com": 1,
+  "community\tgamerguides.com": 2,
   "community\twikibound.info": 2,
   "community\traymanpc.com": 2,
   "official\tcsassets.nintendo.com": 1,
@@ -289,7 +297,7 @@
   "community\tranker.com": 3,
   "community\tcomics.org": 1,
   "official\tnetflix.com": 1,
-  "community\ttolkiengateway.net": 25,
+  "community\ttolkiengateway.net": 27,
   "community\tmartijn.coppoolse.com": 1,
   "community\thp-lexicon.org": 4,
   "editorial\tsparknotes.com": 3,
@@ -311,14 +319,23 @@
   "community\tvengeanceunbound.blogspot.com": 2,
   "community\tmightyavengers.net": 2,
   "editorial\tcatalog.afi.com": 1,
-  "editorial\tgamesradar.com": 2,
+  "editorial\tgamesradar.com": 3,
   "community\tcomicbookrealm.com": 1,
-  "editorial\tcbr.com": 4,
+  "editorial\tcbr.com": 6,
   "community\tmasseffect2.wiki.fextralife.com": 1,
   "editorial\tfilmsite.org": 6,
   "dialogue\tthinkmovies.it": 1,
   "editorial\tgamerant.com": 3,
-  "community\tamericanliterature.com": 1
+  "community\tamericanliterature.com": 1,
+  "editorial\tpcgamer.com": 1,
+  "community\twikizilla.org": 2,
+  "editorial\ttvline.com": 1,
+  "editorial\tlooper.com": 3,
+  "editorial\tnerdist.com": 1,
+  "editorial\tcgw.com": 2,
+  "community\twriteups.org": 1,
+  "community\tfeaturedanimation.com": 2,
+  "community\tfireemblemwiki.org": 2
  },
  "conditions": [
   {
@@ -1904,6 +1921,36 @@
    "continuity": "Every film, series, short, game and comic in the Harry Potter series, counted the same",
    "dependencyType": "equipment",
    "dependency": "Needs a broom",
+   "typed": false,
+   "handling": "count-base",
+   "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
+   "proposedHandling": "count-base",
+   "handlingBasis": "Signature gear the character carries in normal play; follows the ruling that armor counts for tech.",
+   "eligibility": "granted: owner ruling 2026-11-10"
+  },
+  {
+   "conditionId": "condition:theboys:Lamplighter:fire",
+   "id": "theboys:Lamplighter",
+   "character": "Lamplighter",
+   "tag": "fire",
+   "continuity": "Lamplighter of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+   "dependencyType": "equipment",
+   "dependency": "Cannot make fire: he needs a flame to start from",
+   "typed": false,
+   "handling": "count-base",
+   "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
+   "proposedHandling": "count-base",
+   "handlingBasis": "Signature gear the character carries in normal play; follows the ruling that armor counts for tech.",
+   "eligibility": "granted: owner ruling 2026-11-10"
+  },
+  {
+   "conditionId": "condition:theboys:Crimson Countess:fire",
+   "id": "theboys:Crimson Countess",
+   "character": "Crimson Countess",
+   "tag": "fire",
+   "continuity": "Crimson Countess of The Boys television universe (Prime Video: The Boys S1-5, Gen V S1-2)",
+   "dependencyType": "equipment",
+   "dependency": "Needs a hand gesture to throw",
    "typed": false,
    "handling": "count-base",
    "ruling": "Owner ruling (Garrett, 2026-11-10): a power that depends on a form, power-up or item counts for the base character, including wish-granted forms and stolen items.",
@@ -10014,6 +10061,292 @@
    "source": "https://en.wikipedia.org/wiki/Corvus_Glaive"
   },
   {
+   "id": "mcu:Dweller-in-Darkness",
+   "pool": "mcu",
+   "character": "Dweller-in-Darkness",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/Dweller-in-Darkness"
+  },
+  {
+   "id": "mcu:Dweller-in-Darkness",
+   "pool": "mcu",
+   "character": "Dweller-in-Darkness",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/Dweller-in-Darkness"
+  },
+  {
+   "id": "mcu:Dweller-in-Darkness",
+   "pool": "mcu",
+   "character": "Dweller-in-Darkness",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/Dweller-in-Darkness"
+  },
+  {
+   "id": "mcu:Dweller-in-Darkness",
+   "pool": "mcu",
+   "character": "Dweller-in-Darkness",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://www.cgw.com/Press-Center/In-Focus/2021/Shang-Chi-Dragon-Beast-and-Demons.aspx"
+  },
+  {
+   "id": "mcu:Great Protector",
+   "pool": "mcu",
+   "character": "Great Protector",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/Great_Protector"
+  },
+  {
+   "id": "mcu:Great Protector",
+   "pool": "mcu",
+   "character": "Great Protector",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/Great_Protector"
+  },
+  {
+   "id": "mcu:Great Protector",
+   "pool": "mcu",
+   "character": "Great Protector",
+   "tag": "aquatic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/Great_Protector"
+  },
+  {
+   "id": "mcu:Great Protector",
+   "pool": "mcu",
+   "character": "Great Protector",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/Great_Protector"
+  },
+  {
+   "id": "mcu:Great Protector",
+   "pool": "mcu",
+   "character": "Great Protector",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://www.cgw.com/Press-Center/In-Focus/2021/Shang-Chi-Dragon-Beast-and-Demons.aspx"
+  },
+  {
+   "id": "mcu:Dormammu",
+   "pool": "mcu",
+   "character": "Dormammu",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Dormammu_(Earth-616)"
+  },
+  {
+   "id": "mcu:Dormammu",
+   "pool": "mcu",
+   "character": "Dormammu",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/Dormammu"
+  },
+  {
+   "id": "mcu:Dormammu",
+   "pool": "mcu",
+   "character": "Dormammu",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Dormammu_(Earth-616)"
+  },
+  {
+   "id": "mcu:Dormammu",
+   "pool": "mcu",
+   "character": "Dormammu",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Dormammu"
+  },
+  {
+   "id": "mcu:Dormammu",
+   "pool": "mcu",
+   "character": "Dormammu",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvel.fandom.com/wiki/Dormammu_(Earth-616)"
+  },
+  {
+   "id": "mcu:Dormammu",
+   "pool": "mcu",
+   "character": "Dormammu",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "official"
+   ],
+   "source": "https://www.marvel.com/articles/comics/last-annihilation-history-dormammu-guardians-of-the-galaxy-16"
+  },
+  {
+   "id": "mcu:Dormammu",
+   "pool": "mcu",
+   "character": "Dormammu",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://marvelcinematicuniverse.fandom.com/wiki/Dormammu"
+  },
+  {
+   "id": "mcu:Aldrich Killian",
+   "pool": "mcu",
+   "character": "Aldrich Killian",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Aldrich_Killian"
+  },
+  {
+   "id": "mcu:Annihilus",
+   "pool": "mcu",
+   "character": "Annihilus",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Annihilus"
+  },
+  {
+   "id": "mcu:Annihilus",
+   "pool": "mcu",
+   "character": "Annihilus",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://www.cbr.com/thanos-vs-annihilus-who-wins/"
+  },
+  {
+   "id": "mcu:Annihilus",
+   "pool": "mcu",
+   "character": "Annihilus",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.writeups.org/annihilus-marvel-comics-fantastic-four/"
+  },
+  {
+   "id": "mcu:Annihilus",
+   "pool": "mcu",
+   "character": "Annihilus",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://comicvine.gamespot.com/annihilus/29-10964/"
+  },
+  {
+   "id": "mcu:Annihilus",
+   "pool": "mcu",
+   "character": "Annihilus",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Annihilus"
+  },
+  {
    "id": "toons:Bugs Bunny",
    "pool": "toons",
    "character": "Bugs Bunny",
@@ -11904,6 +12237,188 @@
     "community"
    ],
    "source": "https://rickandmorty.fandom.com/wiki/Morty_Smith"
+  },
+  {
+   "id": "toons:Cosmo",
+   "pool": "toons",
+   "character": "Cosmo",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://fairlyoddparents.fandom.com/wiki/Fairy_Magic"
+  },
+  {
+   "id": "toons:Cosmo",
+   "pool": "toons",
+   "character": "Cosmo",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://fairlyoddparents.fandom.com/wiki/Fairy_Magic"
+  },
+  {
+   "id": "toons:Cosmo",
+   "pool": "toons",
+   "character": "Cosmo",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://fairlyoddparents.fandom.com/wiki/Fairy_Magic"
+  },
+  {
+   "id": "toons:Cosmo",
+   "pool": "toons",
+   "character": "Cosmo",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://fairlyoddparents.fandom.com/wiki/Fairy_Magic"
+  },
+  {
+   "id": "toons:Wanda",
+   "pool": "toons",
+   "character": "Wanda",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://fairlyoddparents.fandom.com/wiki/Fairy_Magic"
+  },
+  {
+   "id": "toons:Wanda",
+   "pool": "toons",
+   "character": "Wanda",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://fairlyoddparents.fandom.com/wiki/Fairy_Magic"
+  },
+  {
+   "id": "toons:Wanda",
+   "pool": "toons",
+   "character": "Wanda",
+   "tag": "teleport",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://fairlyoddparents.fandom.com/wiki/Fairy_Magic"
+  },
+  {
+   "id": "toons:Wanda",
+   "pool": "toons",
+   "character": "Wanda",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://fairlyoddparents.fandom.com/wiki/Fairy_Magic"
+  },
+  {
+   "id": "toons:The Crimson Chin",
+   "pool": "toons",
+   "character": "The Crimson Chin",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://featuredanimation.com/crimson-chin"
+  },
+  {
+   "id": "toons:The Crimson Chin",
+   "pool": "toons",
+   "character": "The Crimson Chin",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://featuredanimation.com/crimson-chin"
+  },
+  {
+   "id": "toons:Mermaid Man",
+   "pool": "toons",
+   "character": "Mermaid Man",
+   "tag": "aquatic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mermaid_Man_and_Barnacle_Boy"
+  },
+  {
+   "id": "toons:Mermaid Man",
+   "pool": "toons",
+   "character": "Mermaid Man",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mermaid_Man_and_Barnacle_Boy"
+  },
+  {
+   "id": "toons:Barnacle Boy",
+   "pool": "toons",
+   "character": "Barnacle Boy",
+   "tag": "aquatic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Mermaid_Man_and_Barnacle_Boy"
+  },
+  {
+   "id": "toons:Ben Tennyson",
+   "pool": "toons",
+   "character": "Ben Tennyson",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://ben10.fandom.com/wiki/Ben_Tennyson_(Classic)"
   },
   {
    "id": "toons:Twilight Sparkle",
@@ -17558,6 +18073,175 @@
    "source": "https://www.cbr.com/spawn-overpowered-90s-icon/"
   },
   {
+   "id": "games:Ice Climbers",
+   "pool": "games",
+   "character": "Ice Climbers",
+   "tag": "ice",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://www.ssbwiki.com/Ice_Climbers"
+  },
+  {
+   "id": "games:Roy",
+   "pool": "games",
+   "character": "Roy",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://fireemblemwiki.org/wiki/Binding_Blade"
+  },
+  {
+   "id": "games:Roy",
+   "pool": "games",
+   "character": "Roy",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://fireemblemwiki.org/wiki/Binding_Blade"
+  },
+  {
+   "id": "games:Slippy Toad",
+   "pool": "games",
+   "character": "Slippy Toad",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/List_of_Star_Fox_characters"
+  },
+  {
+   "id": "games:Slippy Toad",
+   "pool": "games",
+   "character": "Slippy Toad",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/List_of_Star_Fox_characters"
+  },
+  {
+   "id": "games:Peppy Hare",
+   "pool": "games",
+   "character": "Peppy Hare",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/List_of_Star_Fox_characters"
+  },
+  {
+   "id": "games:Peppy Hare",
+   "pool": "games",
+   "character": "Peppy Hare",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/List_of_Star_Fox_characters"
+  },
+  {
+   "id": "games:Sun Wukong",
+   "pool": "games",
+   "character": "Sun Wukong",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://www.pcgamer.com/au/games/action/black-myth-wukong-has-the-most-bombastic-action-game-opening-since-2010s-greats-god-of-war-3-and-asuras-wrath/"
+  },
+  {
+   "id": "games:Sun Wukong",
+   "pool": "games",
+   "character": "Sun Wukong",
+   "tag": "magic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Sun_Wukong"
+  },
+  {
+   "id": "games:Sun Wukong",
+   "pool": "games",
+   "character": "Sun Wukong",
+   "tag": "aquatic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Sun_Wukong"
+  },
+  {
+   "id": "games:Sun Wukong",
+   "pool": "games",
+   "character": "Sun Wukong",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://gamerguides.com/black-myth-wukong/guide/walkthrough/chapter-6/the-great-sage-s-broken-shell-boss-guide"
+  },
+  {
+   "id": "games:Sun Wukong",
+   "pool": "games",
+   "character": "Sun Wukong",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Sun_Wukong"
+  },
+  {
+   "id": "games:Sun Wukong",
+   "pool": "games",
+   "character": "Sun Wukong",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Sun_Wukong"
+  },
+  {
    "id": "pokemon:Bulbasaur",
    "pool": "pokemon",
    "character": "Bulbasaur",
@@ -23126,6 +23810,45 @@
     "community"
    ],
    "source": "https://starwars.fandom.com/wiki/Snoke"
+  },
+  {
+   "id": "starwars:Dash Rendar",
+   "pool": "starwars",
+   "character": "Dash Rendar",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Star_Wars:_Shadows_of_the_Empire_(video_game)"
+  },
+  {
+   "id": "starwars:Dash Rendar",
+   "pool": "starwars",
+   "character": "Dash Rendar",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Star_Wars:_Shadows_of_the_Empire_(video_game)"
+  },
+  {
+   "id": "starwars:Dash Rendar",
+   "pool": "starwars",
+   "character": "Dash Rendar",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Star_Wars:_Shadows_of_the_Empire_(video_game)"
   },
   {
    "id": "starwars:Han Solo",
@@ -30221,6 +30944,32 @@
    "source": "https://lotr.fandom.com/wiki/Tilion"
   },
   {
+   "id": "lotr:Helm Hammerhand",
+   "pool": "lotr",
+   "character": "Helm Hammerhand",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://tolkiengateway.net/wiki/Helm"
+  },
+  {
+   "id": "lotr:Fréaláf Hildeson",
+   "pool": "lotr",
+   "character": "Fréaláf Hildeson",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://tolkiengateway.net/wiki/Fr%C3%A9al%C3%A1f"
+  },
+  {
    "id": "harrypotter:Harry Potter",
    "pool": "harrypotter",
    "character": "Harry Potter",
@@ -34328,6 +35077,58 @@
    "source": "https://dragonball.fandom.com/wiki/Krillin"
   },
   {
+   "id": "anime:Kurama",
+   "pool": "anime",
+   "character": "Kurama",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://naruto.fandom.com/wiki/Kurama"
+  },
+  {
+   "id": "anime:Kurama",
+   "pool": "anime",
+   "character": "Kurama",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://naruto.fandom.com/wiki/Kurama"
+  },
+  {
+   "id": "anime:Kurama",
+   "pool": "anime",
+   "character": "Kurama",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://naruto.fandom.com/wiki/Kurama"
+  },
+  {
+   "id": "anime:Kurama",
+   "pool": "anime",
+   "character": "Kurama",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://naruto.fandom.com/wiki/Kurama"
+  },
+  {
    "id": "invincible:Invincible",
    "pool": "invincible",
    "character": "Invincible",
@@ -34521,6 +35322,32 @@
     "community"
    ],
    "source": "https://imagecomics.fandom.com/wiki/Thokk"
+  },
+  {
+   "id": "invincible:Space Racer",
+   "pool": "invincible",
+   "character": "Space Racer",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Space_Racer"
+  },
+  {
+   "id": "invincible:Space Racer",
+   "pool": "invincible",
+   "character": "Space Racer",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://imagecomics.fandom.com/wiki/Space_Racer"
   },
   {
    "id": "invincible:The Immortal",
@@ -35015,6 +35842,413 @@
     "community"
    ],
    "source": "https://imagecomics.fandom.com/wiki/Mauler"
+  },
+  {
+   "id": "theboys:Homelander",
+   "pool": "theboys",
+   "character": "Homelander",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://www.cbr.com/the-boys-best-powers-ranked/"
+  },
+  {
+   "id": "theboys:Homelander",
+   "pool": "theboys",
+   "character": "Homelander",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://the-boys.fandom.com/wiki/Homelander"
+  },
+  {
+   "id": "theboys:Starlight",
+   "pool": "theboys",
+   "character": "Starlight",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Starlight_(The_Boys)"
+  },
+  {
+   "id": "theboys:Starlight",
+   "pool": "theboys",
+   "character": "Starlight",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Starlight_(The_Boys)"
+  },
+  {
+   "id": "theboys:Frenchie",
+   "pool": "theboys",
+   "character": "Frenchie",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://the-boys.fandom.com/wiki/Frenchie"
+  },
+  {
+   "id": "theboys:Kimiko",
+   "pool": "theboys",
+   "character": "Kimiko",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://the-boys.fandom.com/wiki/Kimiko_Miyashiro"
+  },
+  {
+   "id": "theboys:A-Train",
+   "pool": "theboys",
+   "character": "A-Train",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://the-boys.fandom.com/wiki/A-Train"
+  },
+  {
+   "id": "theboys:The Deep",
+   "pool": "theboys",
+   "character": "The Deep",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Deep_(The_Boys)"
+  },
+  {
+   "id": "theboys:The Deep",
+   "pool": "theboys",
+   "character": "The Deep",
+   "tag": "aquatic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/The_Deep_(The_Boys)"
+  },
+  {
+   "id": "theboys:Black Noir",
+   "pool": "theboys",
+   "character": "Black Noir",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Black_Noir"
+  },
+  {
+   "id": "theboys:Black Noir",
+   "pool": "theboys",
+   "character": "Black Noir",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Black_Noir"
+  },
+  {
+   "id": "theboys:Black Noir II",
+   "pool": "theboys",
+   "character": "Black Noir II",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://the-boys.fandom.com/wiki/Black_Noir_II"
+  },
+  {
+   "id": "theboys:Soldier Boy",
+   "pool": "theboys",
+   "character": "Soldier Boy",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://the-boys.fandom.com/wiki/Soldier_Boy"
+  },
+  {
+   "id": "theboys:Stormfront",
+   "pool": "theboys",
+   "character": "Stormfront",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Stormfront_(The_Boys)"
+  },
+  {
+   "id": "theboys:Stormfront",
+   "pool": "theboys",
+   "character": "Stormfront",
+   "tag": "electric",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Stormfront_(The_Boys)"
+  },
+  {
+   "id": "theboys:Ryan Butcher",
+   "pool": "theboys",
+   "character": "Ryan Butcher",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://www.looper.com/2149335/the-boys-season-5-ryan-butcher-power-explained/"
+  },
+  {
+   "id": "theboys:Firecracker",
+   "pool": "theboys",
+   "character": "Firecracker",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://the-boys.fandom.com/wiki/Firecracker"
+  },
+  {
+   "id": "theboys:Sister Sage",
+   "pool": "theboys",
+   "character": "Sister Sage",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://the-boys.fandom.com/wiki/Sister_Sage"
+  },
+  {
+   "id": "theboys:Lamplighter",
+   "pool": "theboys",
+   "character": "Lamplighter",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://the-boys.fandom.com/wiki/Lamplighter",
+   "gate": "candidate",
+   "gateNote": "Cannot make fire: he needs a flame to start from"
+  },
+  {
+   "id": "theboys:Translucent",
+   "pool": "theboys",
+   "character": "Translucent",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://the-boys.fandom.com/wiki/Translucent"
+  },
+  {
+   "id": "theboys:Crimson Countess",
+   "pool": "theboys",
+   "character": "Crimson Countess",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://the-boys.fandom.com/wiki/Crimson_Countess",
+   "gate": "candidate",
+   "gateNote": "Needs a hand gesture to throw"
+  },
+  {
+   "id": "theboys:Mindstorm",
+   "pool": "theboys",
+   "character": "Mindstorm",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://the-boys.fandom.com/wiki/Mindstorm"
+  },
+  {
+   "id": "theboys:Tek Knight",
+   "pool": "theboys",
+   "character": "Tek Knight",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://looper.com/1425813/gen-v-how-tek-knight-really-look-according-the-boys-comic"
+  },
+  {
+   "id": "theboys:Tek Knight",
+   "pool": "theboys",
+   "character": "Tek Knight",
+   "tag": "tech",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://looper.com/1425813/gen-v-how-tek-knight-really-look-according-the-boys-comic"
+  },
+  {
+   "id": "theboys:Bombsight",
+   "pool": "theboys",
+   "character": "Bombsight",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://nerdist.com/article/the-boys-vought-rising-supe-character-bombsight-explained/"
+  },
+  {
+   "id": "theboys:Marie Moreau",
+   "pool": "theboys",
+   "character": "Marie Moreau",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://the-boys.fandom.com/wiki/Marie_Moreau"
+  },
+  {
+   "id": "theboys:Emma Meyer",
+   "pool": "theboys",
+   "character": "Emma Meyer",
+   "tag": "stealth",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://the-boys.fandom.com/wiki/Emma_Meyer"
+  },
+  {
+   "id": "theboys:Cate Dunlap",
+   "pool": "theboys",
+   "character": "Cate Dunlap",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://the-boys.fandom.com/wiki/Cate_Dunlap"
+  },
+  {
+   "id": "theboys:Golden Boy",
+   "pool": "theboys",
+   "character": "Golden Boy",
+   "tag": "flight",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://the-boys.fandom.com/wiki/Golden_Boy"
+  },
+  {
+   "id": "theboys:Golden Boy",
+   "pool": "theboys",
+   "character": "Golden Boy",
+   "tag": "fire",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://the-boys.fandom.com/wiki/Golden_Boy"
+  },
+  {
+   "id": "theboys:Cipher",
+   "pool": "theboys",
+   "character": "Cipher",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://www.gamesradar.com/entertainment/superhero-shows/gen-v-season-2-episode-4-explained-who-wins-the-fight-what-is-ciphers-power/"
   },
   {
    "id": "actionmovies:Xerxes",
@@ -35847,6 +37081,71 @@
     "community"
    ],
    "source": "https://en.wikipedia.org/wiki/Storm_Shadow_(G.I._Joe)"
+  },
+  {
+   "id": "actionmovies:Godzilla",
+   "pool": "actionmovies",
+   "character": "Godzilla",
+   "tag": "aquatic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 2,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://hero.fandom.com/wiki/Godzilla_(MonsterVerse)"
+  },
+  {
+   "id": "actionmovies:Godzilla",
+   "pool": "actionmovies",
+   "character": "Godzilla",
+   "tag": "healing",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://wikizilla.org/wiki/Godzilla_(GVK)"
+  },
+  {
+   "id": "actionmovies:Godzilla",
+   "pool": "actionmovies",
+   "character": "Godzilla",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "community"
+   ],
+   "source": "https://wikizilla.org/wiki/Godzilla_(GVK)"
+  },
+  {
+   "id": "actionmovies:Maturin",
+   "pool": "actionmovies",
+   "character": "Maturin",
+   "tag": "psychic",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://www.tvline.com/2305038/it-welcome-to-derry-halloween-special-episode-recap-ending-explained/"
+  },
+  {
+   "id": "actionmovies:Maturin",
+   "pool": "actionmovies",
+   "character": "Maturin",
+   "tag": "giants",
+   "status": "credible",
+   "checkedBy": "review",
+   "priority": 1,
+   "sourceTypes": [
+    "editorial"
+   ],
+   "source": "https://www.syfy.com/syfy-wire/it-welcome-to-derry-bonus-episode-shows-pennywise-mortal-enemy-maturin"
   }
  ]
 }

@@ -17,13 +17,14 @@ Code: `data/items.js` (catalog, pool rules, combat layer). Tests: `tests/v3-item
 
 ## Catalog
 
-37 items. The first 23: the six Infinity Stones, Ten Rings, Pym Particles, the One Ring, mithril coat, Sting, Darksaber, beskar armour, Elder Wand, Sword of Gryffindor, Felix Felicis, Helmet of Fate, kryptonite, Super Star, Chaos Emerald, energy sword, Green Destiny, spinach.
+38 items. The first 23: the six Infinity Stones, Ten Rings, Pym Particles, the One Ring, mithril coat, Sting, Darksaber, beskar armour, Elder Wand, Sword of Gryffindor, Felix Felicis, Helmet of Fate, kryptonite, Super Star, Chaos Emerald, energy sword, Green Destiny, spinach.
 
 The owner's second list (2026-12-11), all 14 added: Green Lantern power ring, a Silmaril (now all three Silmarils, at the owner's request), Light of the Evenstar, super-soldier serum, Wakandan heart-shaped herb, Palantír, Super Mushroom, Poison Mushroom, Pandora's Box, Mjolnir, Infinity Gauntlet, lightsaber, the Noisy Cricket, Aku Aku mask.
 
 - **Mjolnir and the Infinity Gauntlet** were excluded in the first pass (Mjolnir by the owner's own earlier ruling) and are in the pool by his later instruction. Anyone can lift Mjolnir here: there are no worthiness checks. The Gauntlet contains all six Stones, so it is never rolled when any Stone is on the field and no Stone is rolled beside it; it is rare (weight 0.2) and burns its wearer hard.
 - **Poison Mushroom** is the one item used on the other team (`target:'enemy'`): the player picks one opposing hero, who enters with less health and lands lighter blows. In a two-fight finale it is used on whoever stands in the same roster spot for the second rival.
 - New effect kinds for this batch: `vigor` (more health on entry), `regen` (mends a little each round), `sap` and `weaken` (the Poison Mushroom).
+- **Infinity Ray** (owner request 2027-01-02, with Space Racer): signature gear that the owner asked for by name, so it is in the pool. Every third blow gets past items (`strike.pierce`). On a Tank it also answers each new attacker; on the Commander it removes the enemy support piece. Its drawing is our own design.
 
 Each entry records: stable `id`, `artifacts` (identity of the unique object), `universe`, `continuity`, `basis` (`unbound`, or `shared` with at least two documented users), `users`, `evidence` (reference, URL, what it supports), `effect`, `effectText`, `limits`, `intrinsic` (how it sits beside gear a hero already has) and `weight`.
 
@@ -71,7 +72,7 @@ Where the build is simpler than the tracker's wording (same intent, plainer rule
 | Kryptonite on the Commander weakens Kryptonians near the troops | weakens Kryptonians who reach the Commander |
 | Super Star on a Damage dealer: blows cannot be blocked | blows hit harder for three rounds |
 
-Measured over 60 seeded mixed-universe battles with a Commander item on one side only (`node` script in the PR): the win rate moved from 57% to 65% with the Silmarils, to 60 to 62% with the defensive army items, and by about one point with the attack-only ones. Army damage changes troop losses much more than it changes who wins; that is how the army layer works today, not something these items can fix alone.
+_(2026-12-30: `ARMY_SCALE` went from 2.5 to 3.5 and troops can now hurt heroes, so an army item on the Commander is worth about 6 points on average instead of about 2. The rest of this paragraph is the 2026-12-11 measurement.)_ Measured over 60 seeded mixed-universe battles with a Commander item on one side only (`node` script in the PR): the win rate moved from 57% to 65% with the Silmarils, to 60 to 62% with the defensive army items, and by about one point with the attack-only ones. Army damage changes troop losses much more than it changes who wins; that is how the army layer works today, not something these items can fix alone.
 
 ### In the battle viewer
 
@@ -103,7 +104,7 @@ Measured over 60 seeded mixed-universe battles with a Commander item on one side
 
 | What | How to reproduce |
 |---|---|
-| Item changes the winner | `tests/v3-items.test.cjs`, seed `v3-item-flip-24`: Cartoons teams, Rebel troopers against the Gungan Grand Army on Endor. Without an item side 2 wins; with the Power Stone on SpongeBob side 1 wins |
+| Item changes the winner | `tests/v3-items.test.cjs`, seed `v3-item-flip-481`: Cartoons teams, Rebel troopers against the Gungan Grand Army on Endor. Without an item side 2 wins; with the Power Stone on Mulan side 1 wins |
 | Decline changes nothing | seed `v3-item-decline` |
 | Duplicate, reserved, other team's hero refused | seed `v3-item-illegal` |
 | Each effect family | seed `v3-item-families`; Time Stone rescue `v3-item-save-*`; late Commander `v3-item-late-*` |

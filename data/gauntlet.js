@@ -492,8 +492,11 @@ const Gauntlet = (function gauntletFactory() {
     const ids = poolIds(), first = ids[0] || 'nba';
     return { stage: 'setup', poolA: first, poolB: first, current: null, lean: false, ctx: loadLocal(), sampleSeed: hashSeed(newSession()), draws: 0, flash: '', armedClear: false, sync: loadSync(), syncBusy: false };
   }
+  // The power tiers chosen at setup decide who can be dealt; votes, ids and the ladder always see the whole roster.
+  const dealCands = pool => typeof draftCands === 'function' ? draftCands(pool) : getCands(pool);
+  const canDeal = state => dealCands(state.poolA).length > 1 && dealCands(state.poolB).length > 1;
   function sides(state) {
-    const toList = pool => getCands(pool).map(c => ({ id: c.id, n: c.n }));
+    const toList = pool => dealCands(pool).map(c => ({ id: c.id, n: c.n }));
     return [toList(state.poolA), toList(state.poolB)];
   }
   // Optional presentation layer (see data/gauntlet-feed.js). It never changes what a vote is or how it is stored:
@@ -503,7 +506,7 @@ const Gauntlet = (function gauntletFactory() {
   function setFeed(f) { feed = f && typeof f === 'object' ? f : null; }
   function hostApi() {
     return {
-      poolIds: poolIds(), candsOf: pool => getCands(pool).map(c => ({ id: c.id, n: c.n })), cardById, poolTitle, cardHTML,
+      poolIds: poolIds(), candsOf: pool => dealCands(pool).map(c => ({ id: c.id, n: c.n })), allowed: id => dealCands(poolOf(id)).some(c => c.id === id), cardById, poolTitle, cardHTML,
       esc: typeof esc === 'function' ? esc : s => String(s).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch])),
       now: () => Date.now(), tzOffsetMinutes: () => new Date().getTimezoneOffset()
     };
@@ -567,8 +570,10 @@ const Gauntlet = (function gauntletFactory() {
       + '<div class="gt-field"><b>Left pool</b><div class="row gt-chips">' + chips('A', state.poolA) + '</div></div>'
       + '<div class="gt-field"><b>Right pool</b><div class="row gt-chips">' + chips('B', state.poolB) + '</div></div>'
       + '<p class="note">' + (same ? 'Matchups: ' + esc(poolTitle(state.poolA)) + ' vs ' + esc(poolTitle(state.poolA)) + '.' : 'Matchups: ' + esc(poolTitle(state.poolA)) + ' vs ' + esc(poolTitle(state.poolB)) + ' (cross-pool).') + '</p>'
+      + (typeof tierFilterPanel === 'function' ? tierFilterPanel(null, 'gaunt') : '')
+      + (canDeal(state) ? '' : '<p class="err">Too few characters in these pools with the power tiers you chose. Switch a tier back on.</p>')
       + (syncConfigured() ? '<div class="gt-field"><button type="button" class="chip" data-act="gaunt-share" aria-pressed="' + state.sync.share + '">' + (state.sync.share ? 'Sharing votes anonymously \u2713' : 'Share my votes anonymously') + '</button><p class="note">Sends only your picks and a random session code to the shared ladder, including votes already saved here. No name, email or location. You can switch it off any time; votes already sent stay.</p></div>' : '')
-      + '<div class="row"><button class="btn primary" data-act="gaunt-start">Start voting</button><button class="btn" data-act="gaunt-ladder">View ladder</button></div></div>';
+      + '<div class="row"><button class="btn primary" data-act="gaunt-start"' + (canDeal(state) ? '' : ' disabled') + '>Start voting</button><button class="btn" data-act="gaunt-ladder">View ladder</button></div></div>';
   }
   function voteHTML(state) {
     const c = state.current;
@@ -580,7 +585,7 @@ const Gauntlet = (function gauntletFactory() {
       + '<div class="gt-pair">' + cardHTML(cardById(c.left), 'left') + '<span class="gt-vs" aria-hidden="true">VS</span>' + cardHTML(cardById(c.right), 'right') + '</div>'
       + '<div class="row gt-actions"><button class="btn" data-act="gaunt-tie">Too close to call</button><button class="btn" data-act="gaunt-skip">Skip / don’t know</button>'
       + '<button class="btn" data-act="gaunt-lean" aria-pressed="' + state.lean + '">' + (state.lean ? 'Next pick is a lean ✓' : 'Mark next pick as a lean') + '</button></div>'
-      + '<div class="row gt-actions"><button class="btn small" data-act="gaunt-undo"' + (n ? '' : ' disabled') + '>Undo last</button><button class="btn small" data-act="gaunt-ladder">Ladder</button><button class="btn small" data-act="gaunt-setup">Change pools</button></div>'
+      + '<div class="row gt-actions"><button class="btn small" data-act="gaunt-undo"' + (n ? '' : ' disabled') + '>Undo last</button><button class="btn small" data-act="gaunt-ladder">Ladder</button><button class="btn small" data-act="gaunt-setup">Change pools or tiers</button></div>'
       + '<p class="note">The game’s own prediction is hidden on purpose. ' + (state.sync && state.sync.share ? 'Votes are saved here and shared anonymously.' : 'Votes are saved on this device only.') + '</p></div>';
   }
   function ladderHTML(state) {

@@ -60,8 +60,12 @@
     'invincible:Red Rush':[2,'Speedster who perceives the world as frozen, yet was caught by Omni-Man',W+'Invincible_(comics)'],
     'invincible:Kid Omni-Man':[2,'Half-Viltrumite child with Viltrumite flight',W+'Invincible_(comics)'],
     'anime:Koro-sensei':[2,'Flies at Mach 20',W+'Koro-sensei'],
+    'games:Sun Wukong':[2,'Cloud Somersault: 108,000 li in a single leap (Journey to the West)',W+'Sun_Wukong'],
     'anime:Hit':[2,'Time-skip assassin whose blows land in stopped time',W+'List_of_Dragon_Ball_characters'],
     'invincible:Atom Eve':[2,'Flies beside Invincible at his speeds and fights him evenly in the show',W+'Atom_Eve'],
+    "theboys:Homelander":[2,"Flies at about 1,200 mph, faster than sound","https://www.cbr.com/the-boys-best-powers-ranked/"],
+    "theboys:A-Train":[2,"Runs faster than 1,000 mph, faster than sound","https://the-boys.fandom.com/wiki/A-Train"],
+    "theboys:Ryan Butcher":[2,"Flew from Russia to the United States in moments","https://www.looper.com/2149335/the-boys-season-5-ryan-butcher-power-explained/"],
     'mcu:Iron Man':[2,'His armours fly faster than sound and fight in the air at those speeds',W+'Iron_Man'],
     'actionmovies:Neo':[2,'Dodges bullets and moves faster than Agents inside the Matrix',W+'Neo_(The_Matrix)']
   });

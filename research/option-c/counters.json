@@ -103,6 +103,38 @@
    "targets": [
     "actionmovies:Jungle Hunter Predator"
    ]
+  },
+  {
+   "name": "Sharingan",
+   "term": "Sharingan",
+   "chance": 0.3,
+   "kind": "finish",
+   "verb": "brought under control by",
+   "pools": [
+    "anime"
+   ],
+   "targets": [
+    "anime:Kurama"
+   ]
+  },
+  {
+   "name": "Infinity Ray",
+   "term": "Infinity Ray",
+   "chance": 0.3,
+   "kind": "finish",
+   "verb": "shot through by",
+   "pools": [
+    "invincible"
+   ],
+   "targets": [
+    "invincible:Invincible",
+    "invincible:Omni-Man",
+    "invincible:Conquest",
+    "invincible:Anissa",
+    "invincible:Thaedus",
+    "invincible:Kregg",
+    "invincible:Kid Omni-Man"
+   ]
   }
  ]
 }

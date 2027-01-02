@@ -37,7 +37,7 @@ Each op is `{ t, k, f, key?, from, to, why? }`:
 | --- | --- | --- | --- |
 | `char` | `pool:Name` | `t` (blurb), `attr`/key, `from`, `desc`, `group`/group id | script |
 | `char` | | `emoji` | script for built-in pools; registered pools take the archetype icon |
-| `char` | | `camp`/one of the ten audited tags (sword … animal) | script (record in `data/campaign-audits/<tag>.js`, ruling logged) |
+| `char` | | `camp`/one of the eleven audited tags (sword … shorties) | script (record in `data/campaign-audits/<tag>.js`, ruling logged) |
 | `char` | | `camp`/one of the 16 core tags, `abilities` | by hand (below). A camp op from a ruling challenge also carries `src` (first https source) and `challenge` (dispute ids). |
 | `form` | `pool:Name\|Form` | `attr`/key (the form's change from the base) | script |
 | `group` | group id | `name`, `strength` (0–100) | script (built-in pool tags; label tags rename every member row) |

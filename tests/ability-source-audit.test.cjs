@@ -61,7 +61,13 @@ const VAGUE_LONG = 'He has the power to fly through the sky at will.';
 // Moved 2026-12-22: owner ruling: Doctor Strange healing (Gorgerell self-healing spell).
 // Moved 2026-12-23: Mind Games rulings: Lucifer Morningstar, Mister Mxyzptlk and Anti-Monitor psychic.
 // Moved 2026-12-24: owner ruling: the Obscurus counts as magic.
-const PINNED_INDEX_DIGEST = '8015d4ba30062f106674d367b31806657f5eeab877aef0f42468f5b77fbc833b';
+// Moved 2026-12-31: The War of the Rohirrim characters added (stealth grants for Helm Hammerhand and Fréaláf Hildeson; CHARACTER_ABILITY_RECORDS_ROHIRRIM).
+// Moved 2026-12-31: Sun Wukong, Godzilla, Maturin and Kurama added with their forms (CHARACTER_ABILITY_RECORDS_BEASTS).
+// Moved 2026-12-31: The Boys pool, 36 characters and six forms.
+// Moved 2027-01-01: the Dweller-in-Darkness and the Great Protector added.
+// Moved 2027-01-02: Ben Tennyson added, then the twelve of the Fairly OddParents batch.
+// Moved 2027-01-02: Space Racer added.
+const PINNED_INDEX_DIGEST = '9dc3ff1cad0ac3df842e95bb739865d8d012c026fff0ab40a5c270ccc1e826e0';
 
 test('every host cited by an evidence record has a source type', () => {
   const types = new Set(CHARACTER_ABILITY_SOURCE_TYPES);

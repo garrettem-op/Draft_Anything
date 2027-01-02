@@ -158,7 +158,9 @@ test('every army has a fighting style, and the style shows up in how its exchang
   assert.ok(pass['riposte:1']>0,'the phalanx cuts down attackers who strike it: '+JSON.stringify(pass));
   assert.ok(!pass['warded:0']&&!pass['riposte:0'],'a swarm has no shield line');
   const hoth=seen('imperial-stormtroopers','rebel-troopers','Hoth');
-  assert.ok(hoth['walker:0']>hoth['walker:1'],'the Empire\'s walkers fire more than the Rebels\' snowspeeders: '+JSON.stringify(hoth));
+  // By the troops they bring down: how often each side fires also depends on whose troops are still standing.
+  const kills=(id,shots)=>shots*walkerFor(force(id),field('Hoth')).kills;
+  assert.ok(kills('imperial-stormtroopers',hoth['walker:0'])>kills('rebel-troopers',hoth['walker:1']),'the Empire\'s walkers do more than the Rebels\' snowspeeders: '+JSON.stringify(hoth));
   assert.ok(hoth['flank:1']>0&&!hoth['flank:0'],'the rebels flank: '+JSON.stringify(hoth));
   const narrow=seen('imperial-stormtroopers','rebel-troopers','Thermopylae');
   assert.ok(!narrow['walker:0'],'no walkers in close quarters');

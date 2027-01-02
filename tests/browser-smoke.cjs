@@ -55,8 +55,8 @@ const server=http.createServer((req,res)=>{
   });
   assert.equal(forces.n,101);
   assert.deepEqual(forces.missing,[],'Every Muppet must have a rated force profile');
-  assert.ok(Math.abs(forces.fit-forces.normal*forces.mult)<1e-7,'Muppet force not multiplicative');
-  assert.ok(Math.abs(forces.toonfit-forces.normalBugs*forces.tf)<1e-7,'Toon force not multiplicative');
+  assert.ok(Math.abs(forces.fit-Math.min(99,forces.normal*forces.mult))<1e-7,'Muppet force not multiplicative');
+  assert.ok(Math.abs(forces.toonfit-Math.min(99,forces.normalBugs*forces.tf))<1e-7,'Toon force not multiplicative');
   assert.ok(forces.aiGonzo>forces.normal,'AI draft does not see Muppet multiplier');
   assert.ok(forces.team.points>0&&forces.team.percent<=22,'Mixed team not receiving capped Muppet camaraderie');
   assert.ok(Math.abs(forces.total-forces.reconstructed)<1e-7,'Final team rating is missing camaraderie');
@@ -195,6 +195,8 @@ const server=http.createServer((req,res)=>{
   });
   assert.ok(styles.good.pts>0.15&&styles.good.match==='Good fit','Expected compatible roster to get a positive style fit');
   assert.ok(styles.poor.pts<-.15&&styles.poor.match==='Poor fit','Expected mismatched roster to be penalized');
+  // The page holds forms the Node harness does not load, so the audited challenges are checked here too.
+  assert.deepEqual(await page.evaluate(()=>CAMPAIGN_EXTRA.filter(s=>s.criteria.auditedTag&&!campaignAuditLive(s.criteria.auditedTag)).map(s=>s.rule)),[],'Every audited Campaign challenge must be live');
   await page.locator('button[data-act="c-kind"][data-v="campaign"]').click();
   await page.locator('button[data-act="camp-start"]').click();
   // A Color Wheel round opens on its wheel: spin, then draft (tests/campaign-color-wheel.test.cjs covers the rules).

@@ -1,5 +1,6 @@
 // The battle itself: every hero and soldier decides for itself what to do. No drawing in here.
 import {HX,HZ,BASE,FRONTS,ROADS,BLOCK,height,wet,mulberry} from './map.js';
+import {createSupport} from './support.js';
 const TAU=6.28318,G=20;
 // Predestination: the game's battle engine has already decided who falls, in what order, to whom and with which move, and how fast each army shrinks.
 // Free will: everything else (paths, targets, duels, rescues, retreats, special moves) is decided here, live, and differs every time.
@@ -155,11 +156,13 @@ export function createBattle(book,no,seed,emit=()=>{},opt={}){
   if(u.help){if(u.help.dead||S.t>u.helpT||steer(u,u.help.x,u.help.z)<5)u.help=null;return}
   const[sx,sz]=u.solo||S.stand&&u.hero?(()=>{let b=null,bd=1e9;for(const h of S.units)if(h.team!==u.team&&!h.dead&&(h.hero||bd>1e8)){const q=Math.hypot(h.x-u.x,h.z-u.z)+(h.flee?60:0);if(q<bd){bd=q;b=h}}return b?[b.x,b.z]:[u.x,u.z]})():slotAt(g,u);
   const q=Math.hypot(sx-u.x,sz-u.z);if(q>.35)steer(u,sx,sz,Math.min(1.18,.35+q*.45))}
+ // walkers, tanks, beasts and flyers: they have their own dice, so a battle without them runs as it always did
+ const support=createSupport(S,B,{near,foes,knock,hurt,later,fx,R:mulberry(seed^0x5a17)});
  // ---- one tick
  S.step=dt=>{S.t+=dt;for(let i=todo.length-1;i>=0;i--)if(todo[i][0]<=S.t){const f=todo[i][1];todo.splice(i,1);f()}
   for(const c of grid)c.length=0;for(const u of S.units){if(!u.dead)grid[cz(u.z)*NX+cx(u.x)].push(u);u.crowd=u.crowd>0?u.crowd*.9:0}
   for(let i=S.zones.length-1;i>=0;i--){const z=S.zones[i];if(S.t>=z.end){z.stop&&z.stop();S.zones.splice(i,1)}else z.step(dt)}
-  think-=dt;if(think<=0){think=.6;strategy()}destiny();attrition(dt);
+  think-=dt;if(think<=0){think=.6;strategy()}destiny();attrition(dt);support(dt);
   for(const g of S.squads)if(!g.camp&&!g.fight&&g.way.length){const w=g.way[0],dx=w[0]-g.ax,dz=w[1]-g.az,d=Math.hypot(dx,dz)||.01;if(d<(g.way.length>1?3:1.6)){g.way.shift();continue}const lag=g.x==null?0:Math.hypot(g.ax-g.x,g.az-g.z),k=Math.min(1,dt*1.6);g.dx+=(dx/d-g.dx)*k;g.dz+=(dz/d-g.dz)*k;const n=Math.hypot(g.dx,g.dz)||1;g.dx/=n;g.dz/=n;const v=(g.fresh?3.5:2.9)*(lag>5.5?.25:1);g.ax+=dx/d*v*dt;g.az+=dz/d*v*dt}
   for(const u of S.units){u.px=u.x;u.pz=u.z;u.flash=Math.max(0,u.flash-dt*6);if(u.dead){if(u.y>height(u.x,u.z)||u.vy>0){u.vy-=G*dt;u.y+=u.vy*dt;const h=height(u.x,u.z);if(u.y<h){u.y=h;u.vy=0}}else u.y=height(u.x,u.z);u.x+=u.kx*dt;u.z+=u.kz*dt;const f=Math.exp(-4*dt);u.kx*=f;u.kz*=f;continue}
    if(u.cd>0)u.cd-=dt;const held=u.stun>S.t||u.air;

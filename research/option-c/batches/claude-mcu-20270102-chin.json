@@ -1,0 +1,184 @@
+{
+ "batchId": "Claude manual-research batch mcu-20270102-chin (Aldrich Killian)",
+ "schemaVersion": 1,
+ "pool": "mcu",
+ "researchedBy": "Claude (claude-opus-5-6), 2027-01-02",
+ "method": "The Marvel Cinematic Universe Wiki and Wikipedia, read page by page.",
+ "characters": [
+  {
+   "id": "mcu:Aldrich Killian",
+   "continuity": "Aldrich Killian of Iron Man 3 (2013), before he takes Extremis; the comics' Killian, a scientist who steals the formula and dies in his first issue, is counted for what little he does",
+   "summary": "Aldrich Killian is a scientist whom Tony Stark left waiting on a roof in Bern on New Year's Eve 1999. He waited, thought about it, and built A.I.M. into an empire: the Extremis serum, soldiers who can regrow their limbs, and a bearded actor called the Mandarin to take the blame when one of them explodes.",
+   "offense": {
+    "domains": [
+     "control",
+     "tech"
+    ],
+    "techniques": [
+     "Plans years ahead and lets others take the blame",
+     "Commands A.I.M. and its Extremis soldiers",
+     "Persuades investors, scientists and a vice president"
+    ],
+    "range": "none"
+   },
+   "defense": {
+    "mechanisms": [
+     "Bodyguards and a good cover story"
+    ]
+   },
+   "weaknesses": [
+    "No powers before Extremis",
+    "Wants Stark and Pepper Potts to admire him"
+   ],
+   "depictions": [
+    {
+     "title": "Iron Man 3 (2013)",
+     "kind": "source"
+    },
+    {
+     "title": "Iron Man vol. 4, \"Extremis\" (2005)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "On foot"
+   ],
+   "limitations": [
+    "His Extremis body is the separate form \"Extremis Killian\""
+   ],
+   "sources": [
+    {
+     "url": "https://marvelcinematicuniverse.fandom.com/wiki/Aldrich_Killian",
+     "supports": "MCU Wiki, Aldrich Killian: the night in Bern, the cane, A.I.M., the Mandarin plan, Extremis and his death."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Aldrich_Killian",
+     "supports": "Wikipedia, Aldrich Killian: film and comics versions."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Invented the Mandarin and had the whole world looking for an actor.",
+     "citation": "Iron Man 3 (2013) (Wikipedia)",
+     "depiction": "Iron Man 3 (2013)",
+     "source": 1
+    },
+    {
+     "claim": "Built A.I.M. and the Extremis programme after Stark turned him away.",
+     "citation": "Iron Man 3 (2013) (MCU Wiki)",
+     "depiction": "Iron Man 3 (2013)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "tech",
+     "claim": "Founder of A.I.M., whose laboratories turn the Extremis formula into soldiers and refit a captured suit of armour.",
+     "source": 1
+    }
+   ],
+   "unknowns": [
+    "His height is not given in the pages read; 1.80 m is an estimate."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2027-01-02",
+   "reviewNotes": "Each feat was checked against the cited reference page on 2027-01-02. Campaign rulings are in data/campaign-dispositions/mcu-chin.cjs."
+  },
+  {
+   "id": "mcu:Aldrich Killian|Extremis Killian",
+   "continuity": "Aldrich Killian of Iron Man 3 (2013), before he takes Extremis; the comics' Killian, a scientist who steals the formula and dies in his first issue, is counted for what little he does; this record covers the Extremis Killian form (Iron Man 3 (2013), the fight on the Norco)",
+   "summary": "With Extremis in his blood Killian no longer needs the Mandarin. On the Norco he walks through Iron Man's suits one after another, cutting them open with glowing hands, breathing fire and growing back the arm that Stark cuts off. He survives the explosion of a suit wrapped around him, and it takes Pepper Potts, with the same serum, to finish him.",
+   "offense": {
+    "domains": [
+     "energy"
+    ],
+    "techniques": [
+     "Extremis heat: glowing hands that cut through armour",
+     "Fire breath",
+     "Superhuman strength and speed",
+     "Regrows lost limbs"
+    ],
+    "range": "melee / ranged"
+   },
+   "defense": {
+    "mechanisms": [
+     "Extremis body that heals and regrows limbs"
+    ]
+   },
+   "weaknesses": [
+    "Extremis can overheat",
+    "A strong enough blast at the right moment",
+    "Another Extremis body"
+   ],
+   "depictions": [
+    {
+     "title": "Iron Man 3 (2013)",
+     "kind": "source"
+    },
+    {
+     "title": "Iron Man vol. 4, \"Extremis\" (2005)",
+     "kind": "comic"
+    }
+   ],
+   "mobility": [
+    "Superhuman leaps"
+   ],
+   "limitations": [
+    "The serum has to be kept stable or the body burns up"
+   ],
+   "sources": [
+    {
+     "url": "https://marvelcinematicuniverse.fandom.com/wiki/Aldrich_Killian",
+     "supports": "MCU Wiki, Aldrich Killian: fire breath, heat, regrown arm, suits destroyed, the explosion of Mark 42, death by Pepper Potts."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Aldrich_Killian",
+     "supports": "Wikipedia, Aldrich Killian: Extremis powers in the film."
+    }
+   ],
+   "feats": [
+    {
+     "claim": "Tore several Iron Man suits apart with his bare, glowing hands.",
+     "citation": "Iron Man 3 (2013) (MCU Wiki)",
+     "depiction": "Iron Man 3 (2013)",
+     "source": 0
+    },
+    {
+     "claim": "Regrew an arm that Iron Man had cut off.",
+     "citation": "Iron Man 3 (2013) (MCU Wiki)",
+     "depiction": "Iron Man 3 (2013)",
+     "source": 0
+    },
+    {
+     "claim": "Walked out of the explosion of a suit that was locked around him.",
+     "citation": "Iron Man 3 (2013) (MCU Wiki)",
+     "depiction": "Iron Man 3 (2013)",
+     "source": 0
+    }
+   ],
+   "notableResults": [],
+   "campaignTags": [
+    {
+     "tag": "fire",
+     "claim": "Glows from within, melts through armour with his hands and breathes fire at Rhodey and Stark.",
+     "source": 0
+    },
+    {
+     "tag": "healing",
+     "claim": "The serum heals him in seconds and grew back the arm that Iron Man cut off.",
+     "source": 0
+    }
+   ],
+   "unknowns": [
+    "The height is the one given for the regular character."
+   ],
+   "depictionScope": "all",
+   "researchStatus": "reviewed",
+   "reviewedBy": "Claude (claude-opus-5-6), 2027-01-02",
+   "reviewNotes": "Each feat was checked against the cited reference page on 2027-01-02. Campaign rulings are in data/campaign-dispositions/mcu-chin.cjs.",
+   "formDifferences": "Killian puts the Extremis serum into his own body. He can heat himself until metal melts, breathe fire, regrow an arm and tear armour apart. The mind, the grudge and the company are the same."
+  }
+ ]
+}

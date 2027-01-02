@@ -36,7 +36,7 @@ test('evidence indexes must point at real sources and supports must not echo the
 test('Action Movies identities are in the research manifest and queue first',()=>{
  const a=pipe.audit();
  const am=a.ids.filter(id=>id.startsWith('actionmovies:'));
- assert.equal(am.length,111);
+ assert.equal(am.length,115);
  assert.ok(am.includes('actionmovies:Achilles'));
  const next=pipe.nextBatch(a,10);
  if(!am.every(id=>a.records.has(id)))assert.equal(next.pool,'actionmovies');
@@ -50,7 +50,7 @@ test('Action Movies identities are in the research manifest and queue first',()=
 test('film-pool records must name the roster film, say it is the film, and give its year',()=>{
  const {loadGame,RESEARCH_EXTRA_POOL_IDS}=require('../tools/ability-audit-lib.cjs');
  const films=pipe.filmAnchors(loadGame({extraPools:RESEARCH_EXTRA_POOL_IDS}));
- assert.equal(films.size,108);
+ assert.equal(films.size,110);
  for(const id of ['actionmovies:Achilles','actionmovies:Conan','actionmovies:The Bride (Beatrix Kiddo)','actionmovies:Rama'])assert.ok(films.has(id),id+' must be a real roster id so the checks below are not vacuous');
  const roster=new Set(['actionmovies:Achilles','actionmovies:Conan','actionmovies:The Bride (Beatrix Kiddo)','actionmovies:Rama','mcu:Iron Man']);
  const rec=(id,continuity)=>({id,continuity,summary:'A documented fighter whose combat record comes from one film.',offense:{domains:['melee']},defense:{mechanisms:['armor']},weaknesses:['not established'],sources:[{url:'https://en.wikipedia.org/wiki/Troy_(film)',supports:'Plot summary of the film describing the character'}],researchStatus:'provisional'});

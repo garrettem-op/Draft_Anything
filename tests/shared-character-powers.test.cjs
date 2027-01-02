@@ -136,7 +136,9 @@ test('signatures are retained and visible during selection across free, campaign
 test('H2H saves both players’ Surge choices and does not skip the ability-lock step',()=>{
   assert.match(html,/surges: \{\}, powerReady: \{\}/);
   assert.match(html,/status: done \? 'powers' : 'drafting'/);
-  assert.match(html,/status:ready\.host&&ready\.guest\?\(d\.sport==='brawl'\?'armies':'complete'\):'powers'/);
+  // Both players must lock in first; the room then goes to armies (or straight to items with armies switched off).
+  assert.match(html,/const locked=ready\.host&&ready\.guest;/);
+  assert.match(html,/const next=!locked\?\{status:'powers'\}:d\.sport!=='brawl'\?\{status:'complete'\}:d\.rules\?\.armies===false\?h2hItemStage\(d\):\{status:'armies'\}/);
   assert.match(html,/h2hRoster\(d, 'host'\)/);
   assert.match(html,/h2hRoster\(d, 'guest'\)/);
   assert.match(html,/if \(d\.status === 'powers'\) return head\(''\) \+ renderH2HPowers\(d\)/);

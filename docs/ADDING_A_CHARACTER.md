@@ -47,20 +47,22 @@ The rest are process and must be answered in the PR description.
 
 - 16 decisions (4 traits: women, red, kids, mortal; 12 power families), each yes/no/needs-review with a concrete reason (`WHOLE_ROSTER_AUDIT_PROTOCOL.md`). **[test]** (`phase1-research-audit`)
 - **Campaign tag disposition (required, enforced).** Every new base character and every new variant form needs a record in `data/campaign-dispositions/*.cjs` with a documented decision for **all 16 tags**: women, red, kids, mortal, flight, magic, psychic, aquatic, fire, ice, electric, tech, stealth, teleport, healing, giants. **[test]** (`campaign-tag-completeness`, runs in CI on every PR)
-- **Audited challenge records (required once a challenge is live).** The ten audited challenges (sword, dragon, archer, gunslinger, martial-arts, shapeshifter, royalty, undead, earth, animal) read only `data/campaign-audits/<tag>.js`. A new base or form with no record takes every live audited challenge out of the rotation, so add a sourced yes or reasoned no to each file. Check with `node tools/campaign-audited-challenges.cjs`. Standards: `docs/campaign-audited-challenges.md`.
+- **Audited challenge records (required once a challenge is live).** The eleven audited challenges (sword, dragon, archer, gunslinger, martial-arts, shapeshifter, royalty, undead, earth, animal, shorties) read only `data/campaign-audits/<tag>.js`. A new base or form with no record takes every live audited challenge out of the rotation, so add a sourced yes or reasoned no to each file. Check with `node tools/campaign-audited-challenges.cjs`. Standards: `docs/campaign-audited-challenges.md`.
   - Each record names the exact roster identity (`pool:Name` or `pool:Base|Form`), the continuity, and sources with a precise locator (page section, issue, scene or timestamp). Each tag is `d('yes'|'no', why, sources)` with a specific rationale of at least 60 characters, unique within the record. No placeholder text, and a "no" may not rest on absence of evidence.
   - A form record also states `formDelta.changes` and `formDelta.carriesOver`. Do not copy the base matrix: check what the form changes (design, powers, size, age) and what carries over.
   - A genuinely unresolved case uses `open(why, disputed, needed, sources)`: it names the disputed fact and the evidence that would settle it. It stays visibly open in the game ("Open research question") and in `docs/campaign-tag-retro-open.json`, and it counts as NOT eligible. Missing evidence is never recorded as a researched "no". A new character cannot ship with an open tag unless an owner ruling resolves it.
   - The gate fails on 16 placeholder entries, on a form with only one reviewed tag, and on any record missing the fields above. Older identities not in the retro scope stay in the frozen backlog (`docs/campaign-tag-backlog-baseline.json`, which may only shrink); future PRs are not required to clear it.
   - After editing records, regenerate (never hand-edit): `node tools/ability-audit.cjs --write-index`, `node tools/phase1-research-audit.cjs --write`, `node tools/full-campaign-tag-audit.cjs --write`, `node tools/variant-eligibility-coverage.cjs --write`, `node tools/campaign-tag-completeness.cjs --write-open`, `node tools/campaign-disposition-runtime.cjs --write`. The disposition decides what the game does: a ledger yes needs a runtime grant (ability record, trait list or form research) and a no or open tag must have none. `phase1-research-audit` throws on a contradiction, and `campaign-tag-disposition-behavior` checks the production evaluator for both the base and the surged form.
 - **Main color (required, owner request 2026-12-12).** Every base and every form needs a record in `data/character-colors.js`: `[color, basis]` or `[color, basis, https source]`. The color is one of red, orange, yellow, green, blue, purple, pink, brown, black, white, gray; the basis names the depiction and what carries the color (costume, skin, fur, armor, team jersey). Pokémon use their Pokédex color; NBA players and coaches use the primary color of their signature team; a form whose look keeps the base color says so. Check with `node tools/character-colors.cjs` (`--red` lists where main color and the Seeing Red trait disagree; they are separate rulings, except NBA picks, whose Seeing Red ruling follows their jersey main color (owner ruling 2026-12-23)). **[test]** (`character-colors`)
+- **Height (required, owner request 2026-12-31).** Every new character needs its height in metres in `battle-viewer/open/sizes.js` (a form that changes size goes in `FORMS` there), and an `h=` in its `battle-viewer/looks.js` line that agrees with it. Use the published height, or a close estimate and say so in the PR.
 - **Where they are from (required, owner request 2026-12-17).** Every base needs a record in `data/character-sources.js`: `[from, description]` or `[from, description, https source]`. `from` is the specific work with its year, as the character info card shows it (Achilles: "Troy (2004)", not "Action Movies"): the roster's own film, show or game depiction; Marvel's MCU debut, or the comic debut for comics-only and X-Men entries; DC's comic debut; the Tolkien or Harry Potter book of first appearance; for NBA players the career span and signature team. `description` is one or two sentences on who they are and where they come from (at least 30 characters, under 320). Forms show their base's record. Check with `node tools/character-sources.cjs`. **[test]** (`character-sources`)
-- Ability tags in `data/character-abilities.js` with evidence; follow the Campaign power rulings (giants about 8 ft+, stealth needs a feat, Skyborne needs real flight: pilots, gliders and riders are tagged but do not qualify, unless the owner kept them, see `CAMPAIGN_FLYERS` in `data/campaign.js`, and so on).
+- Ability tags in `data/character-abilities.js` with evidence; follow the Campaign power rulings (giants about 8 ft+, stealth needs a feat, Skyborne needs real flight: pilots, gliders and riders are tagged but do not qualify, unless the owner kept them, see `CAMPAIGN_FLYERS` in `data/campaign.js`; a form that gains real flight goes in `CAMPAIGN_FLYER_FORMS` there; and so on).
 - Numeric challenges (Speed, Game IQ, Strength, averages) come from the ratings; no separate tag.
 
 ## 5. Combat and power research
 - **Attack profile (required).** Every non-NBA character, and every variant form, needs one. Accounted for means one of: an individual sourced entry in `data/brawl-attack-profiles.js` (move, domain, tier, pierce, guards, source, limit); a research move in `data/option-c/research-moves-data.js` (regenerate with `node tools/build-research-moves.cjs`, reviewed tier in `research/option-c/power-tiers.json`); a combat extra (proficiency, durability, guards); or a recorded review saying the record was read and documents no attack. A power with no profile does nothing in a fight. **[test]** NBA players use the combat-transfer record instead.
 - Power tier only with a feat or technique cited in the record (`docs/option-c/POWER_TIERS.md`); combat profile, signature, guards, weaknesses and counters where documented (`COMBAT_PROFILES.md`, `FIGHT_RULES.md`).
+- A character (or form) with no powers who acts as a hero, like Batman, goes in `UNPOWERED_HEROES` (or `UNPOWERED_HERO_FORMS`) in `data/power-tier-filter.js`. Everyone else the engine finds no power for shows under "No powers" (owner ruling 2027-01-01).
 - Do not equate power tags with combat proficiency. Add regression duels for anything extreme.
 
 ## 6. Tags and synergies
@@ -80,10 +82,32 @@ The rest are process and must be answered in the PR description.
    - 16 Phase 1 decisions for the form **[test]**.
 4. Regenerate `docs/variant-eligibility-coverage.md` (`node tools/variant-eligibility-coverage.cjs --write`).
 
+### Height
+
+Owner rule 2026-12-31: every new character has a height, so they are animated at the right size and judged fairly in size-based
+Campaign challenges. Add their metres to `battle-viewer/open/sizes.js` (and to `FORMS` there for a form that changes size), a
+matching `h=` (metres / 1.78) in `battle-viewer/looks.js`, and check the `giants` ruling against it: about eight feet or more is a yes.
+
+### Figure and finisher
+
+Owner rule 2027-01-02: every new character, and every form, ships with an original figure design and a finisher made for it, in the
+same PR. Neither may be left on the derived figure or a shared animation.
+
+Owner rule 2027-01-02: never change how a character already in the game looks unless the owner has explicitly asked for that change. An
+add PR touches only the looks of the characters and forms it adds.
+- **Figure:** its own line in `battle-viewer/looks.js`. Design it from the character's role, powers and personality.
+- **Finisher:** its own animation in `battle-viewer/finisher-acts.js`, used by nobody else, with its line in `battle-viewer/finishers.js` and a
+  `say=` written for the game. Build it on what the character can do.
+- Look at both before the PR: the figure in 2D and 3D, and stills of the finisher from start to end. Attach or describe them in the PR.
+- `node tools/figure-finisher-completeness.cjs` must exit 0 **[test]**. Older characters still waiting are in
+  `docs/figure-finisher-baseline.json`. Never add a name there; run the tool with `--write` after finishing one.
+
 ## 8. Before opening the PR
 - `node tools/character-completeness.cjs` lists nothing under NEW.
 - `node tools/campaign-tag-completeness.cjs` reports `incomplete 0` and no OPEN (new) tags, and the PR description carries the 16-tag Campaign eligibility table for the base and every form (section 4).
 - `node tools/character-colors.cjs` exits 0 (every base and form has a main color).
+- Real height: every new base, and every form that changes size, is in `battle-viewer/open/sizes.js` in metres (owner ruling 2026-12-31). Use the figure its source gives, or a close estimate and say in the PR that it is one. Building-sized giants also need `h=1.45` in `battle-viewer/looks.js`, so that they tower over the others in the 2D viewer.
+- `node tools/figure-finisher-completeness.cjs` exits 0 (an original figure and an own finisher for every new base and form).
 - `node tools/character-sources.cjs` exits 0 (every draftable character names where they are from).
 - `node --test tests/*.test.cjs`, `node tests/browser-smoke.cjs`, and regenerate the roster explorer data.
 - Roster additions made later by ChatGPT or Gemini batches follow the same list. The PR states what was and was not tested.

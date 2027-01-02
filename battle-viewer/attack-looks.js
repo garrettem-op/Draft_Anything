@@ -308,6 +308,12 @@ mcu:Ebony Maw | grip #9fb4d0 | Telekinetic debris binding = grip #9fb4d0 | Scrap
 mcu:Proxima Midnight | blade | Star-forged spear volley = beam #6fc4ff pose:toss rain | Recalled spear throw = throw #6fc4ff
 mcu:Corvus Glaive | blade | Vibranium-piercing glaive = blade #ffcf4a | Ambush from behind = blade
 mcu:Cull Obsidian | brute | Chain-hammer smash = whip #c9a36a | Hammer snare = grip #c9a36a
+mcu:Dweller-in-Darkness | beast | Soul consumption = drain #ff9a3c pose:roar | Tentacle grab = whip #565362
+mcu:Great Protector | water #6fd8f4 pose:roar | Water constructs = water #6fd8f4 rain sky | Coil and crush = whip #f1ece4
+mcu:Dormammu | fire #ff7a24 | Dark Dimension magic = beam #c03cff pose:roar | Flames of the Faltine = fire #ff7a24
+mcu:Annihilus | cosmic #ffd86a | Cosmic Control Rod = beam #ffd86a | Annihilation Wave = swarm #8e5bd0 sky
+mcu:Aldrich Killian | hand
+mcu:Aldrich Killian|Extremis Killian | fire | Extremis heat = flame #ff7a1e fin:hook | Fire breath = flame #ff5a0a
 // Cartoons (every identity, 2026-12-27)
 toons:Bugs Bunny | fists | Cartoon physics manipulation => Duck Season! Fire! = backfire @ https://en.wikipedia.org/wiki/Rabbit_Fire
 toons:Bugs Bunny|Big Chungus (Bugs Bunny) | brute | Body-slam crushing = smash fin:slam
@@ -473,6 +479,26 @@ toons:Pink Diamond | fists | Shattering scream = sonic #ff8fd8 | Healing tears =
 toons:Lapis Lazuli | water | Water fist = construct #5fb4ff | Water clone = water
 toons:Amethyst | whip #b06cff | Whip lash = whip #b06cff | Spin dash = spin #b06cff
 toons:The Iron Giant | brute | Defensive ray = beam #ff5a5a pose:gaze | Iron fist = smash #dfe7f2 fin:hook
+toons:Timmy Turner | hand
+toons:Timmy Turner|Cleft the Boy Chin Wonder | hand | Utility cleft = throw #f2c81e | Grappling-line kick = blitz #c9282d
+toons:Cosmo | rune #7fe08a | Wand mishap = rune #7fe08a | Poofed into something silly = reality #7fe08a
+toons:Wanda | rune #ff8ad0 | Wish granted = rune #ff8ad0 | Poof into a lawn flamingo = reality #ff8ad0
+toons:The Crimson Chin | fists | Chin strike = smash #ff4b4b fin:hook | Laser vision = eyebeam #ff4b4b
+toons:Mermaid Man | hand | Shrink ray = beam #b06cff | Raging whirlpool = water #4fc3f7
+toons:Barnacle Boy | hand | Sulfur vision = eyebeam #d8d020 | Water ball = water #4fc3f7
+toons:Barnacle Boy|Barnacle Man | hand | Sulfur vision at full blast = eyebeam #c8c010 | E.V.I.L. gang-up = blitz #6a5ab0
+toons:Ben Tennyson | hand | Omnitrix quick change = orb #5fd94a | Alien haymaker = smash #5fd94a fin:hook
+toons:Ben Tennyson|Heatblast | fire #ff8a24 | Pyronite fire blast = fire #ff8a24 | Fire tornado = fire #ffb52e pose:swirl
+toons:Ben Tennyson|Wildmutt | beast | Vulpimancer pounce = claw #e8792a | Quill volley = throw #ffb066 rain as:needle
+toons:Ben Tennyson|Diamondhead | ice #9fe0c4 | Petrosapien crystal spikes = ice #9fe0c4 rain | Crystal wall = quake #9fe0c4
+toons:Ben Tennyson|XLR8 | hand | Kineceleran blitz = blitz #4fb4f0 | Whirlwind run = wind #9fd4ff pose:swirl
+toons:Ben Tennyson|Grey Matter | hand | Galvan nerve pinch = grip #7fd84a | Machine sabotage = lightning #9fe0ff
+toons:Ben Tennyson|Four Arms | brute | Tetramand four-fist pummel = smash #ff7a5a fin:hook | Four-handed thunderclap = sonic #ffd0a0 pose:both
+toons:Ben Tennyson|Stinkfly | swoop | Lepidopterran slime spray = toxin #b8d83a | Tail-blade dive = blade #d8f07a sky
+toons:Ben Tennyson|Ripjaws | beast | Piscciss Volann jaw crush = claw #c8ff7a | Tail-fin sweep = wave #58b8ff
+toons:Ben Tennyson|Upgrade | beam #5fe04a | Mechamorph plasma beam = beam #5fe04a pose:gaze | Machine takeover = lightning #5fe04a pose:both
+toons:Ben Tennyson|Ghostfreak | shadow #a65cff | Ectonurite possession = shadow #a65cff pose:both | Phantom claws = claw #c9cdd2
+toons:Ben Tennyson|Alien X | cosmic #cfe0ff | Motion carried = reality #5fe04a pose:both | Cosmic standstill = cosmic #cfe0ff pose:both
 toons:Captain Planet | fists | Elemental fist = smash #7dff9a fin:hook | Element shift = fire pose:both
 // Video games (every identity, 2026-12-27). Whoever has been in Super Smash Bros. uses a special move from there where the
 // engine only has a label. Final Smashes are finishers, not special attacks.
@@ -533,6 +559,10 @@ games:Ash Ketchum | throw #ff5a5a
 games:Professor Oak | throw #ff5a5a
 games:Jigglypuff | fists | Sing = notes #ff8fd8
 games:Fox McCloud | beam #ff5a5a pose:aim
+games:Ice Climbers | blade | Blizzard = ice #bfe9ff | Squall Hammer = smash #9fd4ff
+games:Roy | blade | Flare Blade = flame #ff7a2a fin:cutDown | Double-Edge Dance = blade #ff9a4a
+games:Slippy Toad | beam #8fe08a pose:aim
+games:Peppy Hare | beam #8fe08a pose:aim
 games:Falco Lombardi | beam #6fa0ff pose:aim
 games:Captain Falcon | hand | Falcon Punch = smash #ff8a2a fin:cross
 games:Ness | blade | PSI Fire => PK Fire = fire pose:palm @ https://www.ssbwiki.com/Neutral_special | Lifeup = beam #7dff9a
@@ -684,6 +714,8 @@ games:Motaro|Minotaur Motaro | brute | Tail Projectile = orb #ff8a2a pose:toss |
 games:Wario | brute
 games:Spawn | whip #7dff6a | Necroplasm blast and Hell chains = whip #7dff6a | Cape glide strike = smash #ff5a5a
 games:Spawn|Angel Form (Armageddon) | whip #7dff6a | Limitless necroplasm of the Mother = beam #7dff6a pose:both | Earth swallows the damned = quake
+games:Sun Wukong | blade | Pillar Slam = smash #ffcf4a fin:slam | Immobilize = rune #ffcf4a pose:palm
+games:Sun Wukong|Law of Heaven and Earth | stomp | Pillar of Heaven = quake #ffcf4a pose:pound | Mountain-crushing stomp = stomp
 // Star Wars (every identity, 2026-12-27). The Force is not a spell: pushes, chokes and lifts are grip or sonic.
 starwars:Luke Skywalker | saber #5dff7a | Force and lightsaber => Saber Rush = saber #5dff7a @ https://segmentnext.com/star-wars-battlefront-2-heroes-guide
 starwars:Luke Skywalker|Grand Master Luke Skywalker | saber #5dff7a | Grand Master Force Command = grip #9fd0ff
@@ -722,6 +754,7 @@ starwars:Grand Inquisitor | saber #ff4b4b | Spinning double-bladed lightsaber co
 starwars:Reva | saber #ff4b4b | Inquisitor double-bladed spinning… => Reckless Sweep = spin #ff4b4b @ https://forums.galaxy-of-heroes.starwars.ea.com/discussion/comment/2395087
 starwars:Supreme Leader Snoke | grip #b79bff | Force lightning and electrokinesis => Force lightning = lightning #9fc4ff pose:palm @ https://starwars.fandom.com/wiki/Force_lightning
 starwars:Han Solo | gun #ff5a5a
+starwars:Dash Rendar | beam #8fe08a pose:aim
 starwars:Chewbacca | gun #7dff6a
 starwars:Lando Calrissian | gun #ff5a5a
 starwars:Wedge Antilles | gun #ff5a5a
@@ -985,6 +1018,19 @@ lotr:Anárion | blade
 lotr:Théoden | blade
 lotr:Éowyn | blade
 lotr:Éomer | blade
+lotr:Helm Hammerhand | fists
+lotr:Helm Hammerhand|Wraith of the Hornburg | fists | Blow out of the snow = smash #e8f4ff fin:hook | Silent stalk past the pickets = shadow #dfefff
+lotr:Héra | blade
+lotr:Wulf | blade
+lotr:Fréaláf Hildeson | blade
+lotr:Olwyn | blade
+lotr:Haleth | blade
+lotr:Háma | blade
+lotr:Freca | fists
+lotr:General Targg | fists
+lotr:Lord Thorne | blade
+lotr:Shank | blade
+lotr:Wrot | fists
 lotr:Gríma Wormtongue | fists
 lotr:Treebeard | brute | Arboreal crushing and smashing = smash #a5d36a fin:slam | Hurled masonry = quake pose:lift rain
 lotr:Quickbeam | brute | Rending masonry and metal with giant… => Breaking of Isengard = quake pose:lift rain @ https://irc.tolkiengateway.net/wiki/Battle_of_Isengard
@@ -1425,6 +1471,7 @@ anime:Majin Buu | brute | Candy Beam = beam #ff8fd8 pose:aim | Rubber body slam 
 anime:Majin Buu|Super Buu | brute | Human Extinction Attack = beam #ff8fd8 rain sky | Absorption = grip #ff8fd8
 anime:Majin Buu|Kid Buu | brute | Planet Burst = orb #ff8fd8 pose:lift | Vanishing teleport = blitz #ff8fd8
 anime:Beerus | hand | Hakai = grip #b06cff pose:palm | Sphere of Destruction = orb #ff9a3c pose:lift
+anime:Kurama | beast | Tailed Beast Ball = orb #9a4ae0 pose:roar | Nine-tail sweep = whip #e8702a
 anime:Broly | brute | Gigantic Roar = sonic #7aff8a pose:roar | Vampa brawling = combo fin:slam
 anime:Broly|Legendary Super Saiyan (Full Power) | brute | Eraser Cannon = orb #7aff5a pose:palm | Berserk rush = combo #7aff5a fin:slam
 anime:Jiren | fists | Power Impact = orb #ff5a5a pose:palm | Invisible Eye Pressure = grip #ff8a8a pose:gaze
@@ -1450,6 +1497,7 @@ invincible:Kid Omni-Man | fists | Half-Viltrumite flurry = combo fin:jab | Flyin
 invincible:Atom Eve | beam #ff8fd8 | Matter-reshaping energy blast = beam #ff8fd8 pose:palm | Force-field bubble = orb #ff8fd8 pose:both
 invincible:Allen the Alien | fists | Unopan champion haymakers = combo fin:hook | Coalition battle rush = blitz #ffb04a
 invincible:Battle Beast | blade | Dornian mace and claw onslaught => Mace to the gut = smash fin:cutDown @ https://fictionhorizon.com/thragg-vs-battle-beast-who-won-the-fight-and-how/ | Fang bite = claw fin:pounce
+invincible:Space Racer | gun #8fe8e0 | Infinity Ray = beam #8fe8e0 pose:aim | Hoverbike grapple line = blitz #ffb04a
 invincible:The Immortal | fists | Centuries-trained strikes = combo fin:cross | Aerial tackle = blitz #ffe04a
 invincible:Robot | beam #ffb04a pose:palm | Combat drone barrage = missile rain | Link-breaker pulse = beam #7dd8ff pose:palm
 invincible:Rex Splode | throw #ff8a5a | Charged-object explosion = throw #ff8a5a | Thrown charged card = throw #ff8a5a rain
@@ -1470,6 +1518,49 @@ invincible:Martian Man | whip #7ad86a | Gorilla-form smash = smash #7ad86a fin:s
 invincible:Green Ghost | hand | Phasing scramble = reality #7aff9a | Green cloud constructs = toxin #7aff9a
 invincible:Darkwing II | throw | Shadowverse ambush = shadow | Explosive bolarang = throw #ff8a5a
 invincible:Mauler Twins | brute | Twin energy-weapon volley = beam #7dff9a pose:aim rain | Mauler backhand = smash fin:hook
+// The Boys
+theboys:Homelander | fists | Heat vision = eyebeam #ff3b2a | Supersonic flying tackle = blitz #dfe7ff
+theboys:Homelander|V-One Homelander | fists | V-One heat vision = eyebeam #ff5a2a | Living god's chokehold = grip #ffd23f
+theboys:Billy Butcher | blade
+theboys:Billy Butcher|Temp V Butcher | fists | Gold heat vision = eyebeam #ffc83a | Temp V haymaker = smash #ffc83a fin:cross
+theboys:Billy Butcher|Compound V Butcher | fists | Tentacle lash = whip #2a2230 pose:lash | Tentacle-thrown car = throw #8d95a2
+theboys:Hughie Campbell | hand
+theboys:Hughie Campbell|Temp V Hughie | fists | Teleporting punch = portal #ffb347 fin:cross | Blink and grab = grip #ffb347
+theboys:Starlight | fists | Light blast = beam #ffe9a0 pose:palm | Blinding glow = orb #fff6d8 pose:both
+theboys:Mother's Milk | fists
+theboys:Frenchie | gun | Homemade explosives = missile #ff8a2a pose:toss | Trick-trap grenade = missile #7de0ff pose:toss
+theboys:Kimiko | fists | Bare-handed dismantling = combo fin:slam | Leaping takedown = blitz #e8e8f0
+theboys:Kimiko|Irradiated Kimiko | fists | Radioactive chest blast = beam #ff9a4a pose:roar | Bare-handed dismantling = combo fin:slam
+theboys:A-Train | fists | Thousand-mile-an-hour run-through = blitz #58b8ff | Blur of punches = combo #58b8ff fin:cross
+theboys:The Deep | fists | Call of the sea creatures = water #3f9ae0 pose:call | Rip-tide punch = smash #3f9ae0 fin:cross
+theboys:Queen Maeve | blade | Short sword flurry = blade #d8dee8 fin:cutDown | Leaping tackle = blitz #d8543a
+theboys:Black Noir | blade | Silent knife work = blade #d8dee8 fin:cutUp | Neck lock from behind = grip #6a6f7c
+theboys:Black Noir II | fists | Masked flying charge = blitz #6a6f7c | Dramatic pause and punch = smash fin:cross
+theboys:Soldier Boy | brute | Radioactive chest blast = beam #ffb03a pose:roar | Shield bash = smash #8fb06a fin:hook
+theboys:Stormfront | fists | Purple lightning = lightning #a35cff pose:both | Lightning-charged throw = lightning #a35cff pose:toss
+theboys:Ryan Butcher | hand | Untrained heat vision = eyebeam #ff5a3a | Panicked shove = smash #dfe7ff
+theboys:Victoria Neuman | hand | Hemokinetic burst = mind #d63a4a pose:gaze | Blood-pressure drop = drain #d63a4a pose:grip
+theboys:Firecracker | gun | Finger-snap sparks = fire #ff8a3a pose:palm | Pistol volley = gun rain
+theboys:Sister Sage | hand
+theboys:Lamplighter | hand | Lamp-staff blaze = fire #ff9a3c pose:swirl | Wall of flame = fire #ff9a3c pose:lift
+theboys:Translucent | fists | Unseen beating = combo #cfe4ee fin:hook | Invisible chokehold = grip #cfe4ee
+theboys:Crimson Countess | hand | Crimson fireball = fire #ff3b2a pose:palm | Twin fireball toss = fire #ff3b2a pose:both rain
+theboys:Gunpowder | gun | Ricochet trick shot = gun | Quick-draw volley = gun rain
+theboys:Mindstorm | hand | Nightmare trance = mind #9a7ae0 pose:gaze | Thought static = mind #9a7ae0 pose:temple
+theboys:Tek Knight | fists | Battle-suit gadget barrage = missile #8fb8ff rain | Jet-pack charge = blitz #ffb347
+theboys:Oh Father | hand | Sonic sermon = sonic #ffe07a pose:roar | Amen shockwave = sonic #ffe07a pose:call
+theboys:Bombsight | swoop | Dive-bomb landing = quake #58a8ff | Flying haymaker = blitz #58a8ff
+theboys:Marie Moreau | fists | Blood whips = whip #a81a2a pose:lash | Blood grip = grip #d63a4a
+theboys:Jordan Li | fists | Shifting energy blast = beam #8fdcff pose:palm | Unbreakable shoulder charge = blitz #b8c0c8
+theboys:Emma Meyer | hand | Bug-sized ambush = swarm #ff8fc8 | Ear-canal shout = sonic #ff8fc8 pose:call
+theboys:Emma Meyer|Giant Emma | stomp | Giant stomp = quake #ff8fc8 | Giant hand grab = grip #ff8fc8
+theboys:Cate Dunlap | hand | Commanding touch = mind #f0a8e0 pose:palm | Forget everything = mind #f0a8e0 pose:temple
+theboys:Sam Riordan | brute | Puppet-show rampage = combo #e0589a fin:slam | Leaping body slam = quake
+theboys:Golden Boy | fists | Golden inferno = fire #ffb02a pose:both | Burning grip = grip #ffb02a
+theboys:Andre Anderson | hand | Magnetic metal storm = throw #b8c8ff pose:lift rain | Steel shield wall = smash #b8c8ff
+theboys:Cipher | hand | Body puppetry = mind #c0a8e8 pose:grip | Turn friend on friend = mind #c0a8e8 pose:swirl
+theboys:Stan Edgar | hand
+theboys:Grace Mallory | gun
 // Action Movies (every identity, 2026-12-27)
 actionmovies:Achilles | blade
 actionmovies:Hector | blade
@@ -1579,6 +1670,10 @@ actionmovies:Connor MacLeod|Winner of the Prize | blade #8ad8ff | Swordsmanship 
 actionmovies:Connor MacLeod|Sorcerer’s Quickening | blade | Nakano’s illusion feint = mind #b08aff
 actionmovies:Hellboy | gun | Right Hand of Doom = smash #ff5a4a fin:cross | Samaritan round = gun
 actionmovies:Pennywise | beast | Deadlights = mind #ffb04a pose:gaze | Fear bite = claw fin:pounce
+actionmovies:Godzilla | stomp | Atomic Breath = beam #7fd0ff pose:roar | Tail swipe = smash #7fd0ff
+actionmovies:Godzilla|Thermonuclear Godzilla | stomp | Thermonuclear Pulse = fire #ff8a2a pose:roar | Meltdown stomp = stomp #ff8a2a
+actionmovies:Godzilla|Evolved Godzilla | beast | Evolved Atomic Breath = beam #ff5ad0 pose:roar | Charging tackle = smash #ff5ad0
+actionmovies:Maturin | brute | Cage of the Falling Star = cosmic #fff3b0 pose:call | Voice of the Turtle = mind #c9a8ff pose:gaze
 actionmovies:Frankenstein's Monster | brute | Crushing grip = smash fin:slam | Hurl = smash fin:uppercut
 actionmovies:RoboCop | gun | Auto-9 burst = gun rain | Data spike = blade
 actionmovies:Neytiri | arrow | Na'vi longbow = arrow | Ikran dive = swoop
@@ -1818,6 +1913,20 @@ rangers:White Ranger|Trent Fernandez-Mercer · Dino Thunder · White Dino Ranger
 rangers:White Ranger|Udonna · Mystic Force · White Mystic Ranger | ice pose:aim | Snow Staff = ice pose:aim
 rangers:White Ranger|Dominick Hargan · Jungle Fury · White Rhino Ranger | combo | Rhino Morpher = smash #eef4ff fin:cross
 rangers:White Ranger|Hayley Foster · Ninja Steel · White Ninja Steel Ranger | blade #eef4ff | Ninja Star Blade = blade #eef4ff
+rangers:Rita Repulsa | hand | Magic wand bolts = spell #c9a2ff | Growth spell = quake
+rangers:Rita Repulsa|Mistress Vile | hand | Mistress of darkness blast = shadow
+rangers:Rita Repulsa|Mystic Mother | hand | Empress of good magic = beam #ffffff pose:both
+rangers:Lord Zedd | hand | Staff lightning = lightning pose:aim | Monster-making curse = spell #ff5a4a
+rangers:Goldar | blade #ffd23f | Golden sword = blade #ffd23f | Eye fireballs = fire pose:gaze
+rangers:Goldar|Goldar Maximus | blade #ffd23f | Lightning broadsword = blade #ffd23f
+rangers:Scorpina | blade #ffcf5a | Crescent blade = blade #ffcf5a | Bouncing energy ball = orb #ffcf5a
+rangers:Scorpina|Scorpion Form | blade #ffcf5a | Electrified stinger = lightning pose:aim
+rangers:Ivan Ooze | hand | Ooze lightning = lightning #b46aff pose:both | Hypnotic slime = toxin
+rangers:Ivan Ooze|Ivan-Ecto Morphicon | hand | War-machine rampage = smash #b46aff fin:cutDown
+rangers:King Mondo | smash #ffc24a | Royal war staff = smash #ffc24a fin:cutDown | Damocles Sword = blade #ffe27a
+rangers:Divatox | beam #ff7ad0 pose:aim | Detonator barrage = missile | Laser blast = beam #ff7ad0 pose:aim
+rangers:Zordon | beam #7fb8ff pose:palm | Wave of light = beam #7fb8ff pose:both | Morphing Grid shield = orb #7fb8ff pose:palm
+rangers:Alpha 5 | throw #ffd23f | Freeze device = ice | Emergency barrier = orb #ffd23f pose:palm
 // NBA (every player, 2026-12-27): the ball; the great shooters rain ten
 nba:Michael Jordan | ball
 nba:LeBron James | ball

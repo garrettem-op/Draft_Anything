@@ -33,8 +33,13 @@ add('mcu','male','Ghost Rider (Johnny Blaze)','Damnation (2018) and Ghost Rider 
 add('mcu','male','Venom','King in Black #5 (2021): Eddie Brock as the King in Black');
 // Al Simmons is the same man in the Armageddon Angel Form (Spawn #150-164).
 add('games','male','Spawn','Spawn #150-164 (Armageddon): Al Simmons in his Angel Form');
+add('games','male','Sun Wukong','Screenshot adds research, research/option-c/batches/claude-games-20261231-beasts.json');
+add('actionmovies','male','Godzilla','Screenshot adds research, research/option-c/batches/claude-actionmovies-20261231-beasts.json');
 // Mark Grayson is the same man as Emperor Mark (Invincible #141-144).
 add('invincible','male','Invincible','Invincible #141-144: Mark Grayson as Emperor of the Viltrum Empire');
+// The Boys (2026-12-31): the same people as their regular versions.
+add('theboys','male','Homelander|Billy Butcher|Hughie Campbell','The Boys seasons 3-5: the same man with new powers');
+add('theboys','female','Kimiko|Emma Meyer','The Boys season 5 and Gen V: the same woman with new powers');
 // Ghost Rider forms of existing characters (2026-12-12): Frank Castle (Cosmic Ghost Rider), Phil Coulson and Clint Barton are men.
 add('mcu','male','The Punisher|Phil Coulson|Hawkeye','Thanos (vol. 2) #13 (Frank Castle), Agents of S.H.I.E.L.D. 4x22 (Phil Coulson), Doctor Strange: Damnation (2018) (Clint Barton)');
 
@@ -75,6 +80,10 @@ add('toons','male','Bugs Bunny|Popeye|Mickey Mouse|Shrek|Simba|Aang|Zuko|Optimus
  'The corresponding animated films and television episodes portray these same characters in their altered forms');
 // Genie Jafar (2026-12-23): Jafar is a man in Aladdin (1992) and The Return of Jafar (1994).
 add('toons','male','Jafar','Aladdin (1992); The Return of Jafar (1994)');
+add('toons','male','Ben Tennyson','Ben 10 (2005): the same boy in an alien body, research/option-c/batches/claude-toons-20270102-ben10.json');
+add('toons','male','Timmy Turner','The Crimson Chin\'s sidekick, The Fairly OddParents (2001), research/option-c/batches/claude-toons-20270102-chin.json');
+add('toons','male','Barnacle Boy','SpongeBob SquarePants, "Mermaid Man and Barnacle Boy V" (2002), research/option-c/batches/claude-toons-20270102-chin.json');
+add('mcu','male','Aldrich Killian','Iron Man 3 (2013), the fight on the Norco, research/option-c/batches/claude-mcu-20270102-chin.json');
 /** Form-specific decision, not inherited power eligibility. */
 function formIdentityFinding(base,form){
  const record=identities[base?.id||base?.pool+':'+base?.n];

@@ -33,6 +33,7 @@
   const AV = (root && root.DA_AVATARS) || (typeof require === 'function' ? require('./avatars.js') : null);
   const FX = (root && root.DA_BATTLE_FX) || (typeof require === 'function' ? require('./effects.js') : null);
   const MOVES = (root && root.DA_BATTLE_MOVES) || (typeof require === 'function' ? require('./moves.js') : null);
+  const SUP = (root && root.DA_SUPPORT_ART) || (typeof require === 'function' ? require('./support-art.js') : null);
   const ART = (root && root.DA_ITEM_ART) || (typeof require === 'function' ? require('./item-art.js') : null);
   const ITEM_FALLBACK = ['gem', '#f2c81e', '#8a5a12', '#fff0a8'];
 
@@ -165,16 +166,18 @@
 
     const fighters = [], byKey = new Map();
     replay.sides.forEach((s, side) => s.fighters.forEach(f => {
-      const giant = f.tags.includes('giants') || f.tags.includes('giant-sized');
+      const giant = f.tags.includes('giants') || f.tags.includes('giant-sized'), figure = f.look && AV ? AV.spec(f.look) : null;
+      // Giants stand over everyone; the building-sized ones (h=1.45 or more in looks.js) over the other giants too, and Ancalagon (vast) over those.
+      const tower = giant && !!figure && figure.height >= 1.45;
       const o = {
         ...f, key: side + '|' + f.id, side,
         // The Reinforcement and the Commander stand behind the five from the start.
         early: f.role !== 'troops',
         home: slotPos(f.slot !== 'reserve' ? f.slot : f.role === 'commander' ? 'rearCommander' : f.role === 'reinforcement' ? 'rearReinforcement' : f.role, side),
-        giant, flyer: f.tags.some(t => FLY.includes(t)), blink: f.tags.includes('teleport') || f.tags.includes('self-teleport'),
-        r: f.role === 'troops' ? 24 : Math.round((21 + clamp(f.size, 20, 100) / 100 * 9) * (giant ? 1.5 : 1)),
+        giant, vast: tower && !!figure.vast, flyer: f.tags.some(t => FLY.includes(t)), blink: f.tags.includes('teleport') || f.tags.includes('self-teleport'),
+        r: f.role === 'troops' ? 24 : Math.round((21 + clamp(f.size, 20, 100) / 100 * 9) * (tower && figure.vast ? 2.6 : tower ? 2.2 : giant ? 1.5 : 1)),
         who: f.look && f.look.who || '',
-        figure: f.look && AV ? AV.spec(f.look) : null,
+        figure,
         jointed: !!(f.look && AV && MOVES),
         figureOut: f.look && AV ? greyed(AV.spec(f.look)) : null,
         enterT: f.role === 'hero' ? 0 : Infinity, showT: 0, koT: Infinity, hp: [[0, f.maxHp]], duels: [], moves: [], attacks: [], hitsTaken: [], scales: [], rage: [], item: null, curse: null,
@@ -288,7 +291,9 @@
     // ------------------------------------------------------------ armies
     const armies = replay.armyStart ? [0, 1].map(side => buildArmy(replay, side, events, byKey, { laneGap, slotPos })) : null;
     // The line of contact leans toward the side that is losing troops faster.
-    const push = armies ? t => clamp(armies[0].ratio(t) - armies[1].ratio(t), -1, 1) * 70 : () => 0;
+    // It glides over about half a second: troops lost in one blow would otherwise make everybody hop sideways at once.
+    const LEAN = .06, leans = new Map(), lean = i => { let v = leans.get(i); if (v === undefined) leans.set(i, v = clamp(armies[0].ratio(i * LEAN) - armies[1].ratio(i * LEAN), -1, 1)); return v; };
+    const push = armies ? t => { const i = Math.floor(t / LEAN); let sum = lerp(lean(i - 7), lean(i + 1), t / LEAN - i); for (let j = 0; j < 7; j++) sum += lean(i - j); return sum / 8 * 70; } : () => 0;
     // How the armies fought each exchange (a flank, a volley, a warded blow, walker fire...), as the engine reported it.
     const tactics = [];
     if (armies) {
@@ -326,7 +331,7 @@
       if (!kinds.length) continue;
       // One label per exchange keeps the field readable: the rarest thing that happened wins.
       const label = ['walker', 'shielded', 'flank', 'charge', 'riposte', 'warded', 'guarded', 'guard', 'volley', 'surround'].find(k => kinds.includes(k));
-      tactics.push({ t: e.ti, side: e.side, from, to, kinds, label, walker: e.tactic.walker || '', supportKind: e.tactic.supportKind || '', shieldName: e.tactic.shieldName || '', seed: e.i });
+      tactics.push({ t: e.ti, side: e.side, from, to, kinds, label, walker: e.tactic.walker || '', supportKind: e.tactic.supportKind || '', event: e, shieldName: e.tactic.shieldName || '', seed: e.i });
     }
 
     const tl = { replay, fighters, byKey, events, rounds, armies, push, tactics, duels, tEnd, duration, spread, midY, fieldH, laneGap, slotPos, marks: [], holds: [], cues: [] };
@@ -366,6 +371,7 @@
       if (kind && ground && (e.sig || e.ko || e.style === 'stomp')) tl.marks.push({ kind, t: e.ti, x: b.x, y: b.y + feet(e.T), R: 34 + 44 * heavy, seed: e.i * 23 + 5, dir: e.dir });
       if (e.style === 'gun' && !fin && !medium) tl.marks.push({ kind: 'shells', t: e.t + e.d * REL, x: a.x, y: a.y + feet(e.A), R: 20, seed: e.i * 23 + 5, dir: e.dir });
     }
+    stageSupport(tl);
     tl.holds.sort((p, q) => p[0] - q[0]); tl.cues.sort((p, q) => p.t - q.t);
     return tl;
   }
@@ -457,13 +463,19 @@
     }
     for (const b of blocks.values()) { b.cx = b.ring ? b.ring.x : b.front - dir * b.cols * b.spx / 2; b.edge = b.ring ? b.ring.x + dir * 60 : b.front; }
     const unitsAt = t => at(alive, t)[1];
+    // The share still standing, sliding to each new count over half a second: the whole line leans on it, and must not hop when troops fall.
+    const ratio = t => {
+      if (!total) return 0;
+      let n = alive[0][1]; for (let i = 1; i < alive.length && alive[i][0] < t; i++) n += (alive[i][1] - alive[i - 1][1]) * clamp((t - alive[i][0]) / .5, 0, 1);
+      return n / total;
+    };
     // Style decides what the soldiers do. Offensive armies are not tied to a hero: waves of them cross the
     // centre line and fight the enemy's heroes and line. Flankers swing round the ENEMY front and hit from
     // behind. Defensive armies hold their ground with shields up or weapons levelled.
     const foe = 1 - side, targets = ['d1', 'd2', 'd3', 'tk1', 'tk2'].map(sl => geo.slotPos(sl, foe));
     const sortie = ({ charge: { frac: .55, period: 7, mode: 'cross' }, swarm: { frac: .7, period: 6, mode: 'cross' }, guerrilla: { frac: .65, period: 8.5, mode: 'flank' }, armour: { frac: .3, period: 9, mode: 'cross' } })[style] || null;
     const stance = { phalanx: 'brace', bodyguard: 'brace', gunline: 'aim' }[style] || null;
-    return { side, dir, total, scale, dots, alive, unitsAt, sortie, stance, targets, foeLine: VW / 2 + dir * 46, midY: geo.slotPos('d2', side).y, ratio: t => total ? unitsAt(t) / total : 0, IND, blocks, style, look, walker: info.walker || null, support: info.support || null, kit: info.kit || null };
+    return { side, dir, total, scale, dots, alive, unitsAt, sortie, stance, targets, foeLine: VW / 2 + dir * 46, midY: geo.slotPos('d2', side).y, ratio, IND, blocks, style, look, walker: info.walker || null, support: info.support || null, kit: info.kit || null };
   }
 
   // ---------------------------------------------------------------- staging (pure functions of time)
@@ -595,7 +607,9 @@
     switch (e.type) {
       case 'hit': if (e.friendlyFire) return e.controller + ' turns ' + a + ' against ' + b + ' for ' + e.absorbed;
         if (e.guardLoss) return a + ' cuts down ' + e.guardLoss + ' of ' + e.guarded.name + '’s guard';
-        return e.ko ? a + ' knocks out ' + b + (e.sig ? ' with ' + e.move : '') : a + (e.sig ? ' lands ' + e.move + ' on ' : ' hits ') + b + ' for ' + e.absorbed;
+        // Soldiers who broke through the hero's own company add to the blow; when it falls, they may be why.
+        if (e.ko && e.troops && e.troops >= e.absorbed / 2) return a + '’s troops break through and bring down ' + b;
+        return (e.ko ? a + ' knocks out ' + b + (e.sig ? ' with ' + e.move : '') : a + (e.sig ? ' lands ' + e.move + ' on ' : ' hits ') + b + ' for ' + e.absorbed) + (e.troops ? (e.ko ? ', with troops breaking through' : ' (' + e.troops + ' from troops breaking through)') : '');
       case 'miss': return a + ' misses ' + b;
       case 'rebound': return b + ' is hurt by ' + a + '’s ' + (e.by || 'protection') + ' (' + e.amount + ')';
       case 'heal': return e.by + ' heals ' + x + ' for ' + e.amount;
@@ -854,6 +868,12 @@
     }
     return null;
   }
+  // The field lies in Ancalagon's shadow while he is up: 0 before he is there, 1 while he stands, 0 once he has fallen.
+  function drawShade(c, f, t) {
+    if (t < f.showT) return;
+    c.save(); c.globalAlpha = .22 * clamp((t - Math.max(f.showT, f.enterT)) / .8 + (f.enterT ? 0 : 1), 0, 1) * (1 - clamp((t - f.koT) / .7, 0, 1));
+    c.fillStyle = '#05060e'; c.fillRect(-60, -60, VW + 120, VH + 120); c.restore();
+  }
   function drawFighter(c, tl, f, t, images, see = 1) {
     if (t < f.showT || f.role === 'troops') return;
     const p = fighterPos(tl, f, t); p.alpha *= see; const team = TEAM[f.side], dead = t >= f.koT, since = t - f.koT;
@@ -939,7 +959,7 @@
   // Each item floats beside its holder in its own drawing (battle-viewer/item-art.js) and every time it comes
   // into play it gets an animation in its own colours: the kind of item sets the move (a blade slashes, a
   // hammer drops, a stone fires a beam), the kind of effect sets the rest (shield, dodge, rewind, burn...).
-  const STRIKE_STYLE = { blade: 'slash', saber: 'slash', prongs: 'slash', beam: 'slash', hammer: 'smash', pistol: 'blast', wand: 'bolt', orb: 'bolt', helm: 'bolt',
+  const STRIKE_STYLE = { blade: 'slash', saber: 'slash', prongs: 'slash', beam: 'slash', hammer: 'smash', pistol: 'blast', coilgun: 'beam', wand: 'bolt', orb: 'bolt', helm: 'bolt',
     stone: 'beam', gem: 'beam', cut: 'beam', radiant: 'beam', triad: 'beam', band: 'beam', gauntlet: 'rainbow', rings: 'volley', signet: 'fist', shard: 'spikes', box: 'wisps' };
   const STONES = ['#9b4dff', '#3f8cff', '#ff3b3b', '#ff9a2e', '#2fd35a', '#ffd92e'];
   const ITEM_LABEL = { once: 'SINGLE USE!', bane: 'BANE!', lunge: 'LUNGE!', burst: 'POWER UP!', stun: 'STUNNED', sunder: 'WEAKENED', trophy: 'STRONGER', vigor: 'BIGGER', sap: 'SHRUNK', evade: 'DODGE', save: 'SAVED', ward: 'SHIELD', armor: 'DEFLECT' };
@@ -1398,70 +1418,73 @@
     // a helmet glint
     if (gear !== 'bot' && gear !== 'rider') { c.fillStyle = trim; c.beginPath(); for (const p of pts) { c.moveTo(p.x - dir * r * .1 + r * .42, p.y - r * .1); c.arc(p.x - dir * r * .1, p.y - r * .1, r * .42, 0, 7); } c.fill(); }
   }
-  // Support stands behind its army where the ground allows: walkers and tanks (generic machines, not
-  // anyone's design), flyers circling overhead, beasts, a bursting swarm, or a shield bubble.
+  // Support pieces (walkers, tanks, flyers, beasts, the shield): support-art.js draws and moves them. Here
+  // they get their places and the strikes the engine reported; nothing is added that it did not report.
+  const supportShift = (tl, side) => t => introShift(side, t) * 1.1 + tl.push(t) * .3;
   function supportSpots(tl, side) {
     const army = tl.armies[side], sp = army.support; if (!sp) return [];
-    const dir = army.dir, x = VW / 2 - dir * VW * .405, y0 = tl.midY, g = tl.laneGap, heavy = !!sp.heavy, kind = sp.kind, name = sp.name;
-    const at = (xx, yy) => ({ x: xx, y: yy, kind, heavy, name });
-    if (kind === 'walker') return heavy ? [at(x, y0 - g * 1.7)] : [-1, 1].map(k => at(x + dir * 30, y0 + k * g * 1.85));
-    if (kind === 'tank') return heavy ? [-1, 1].map(k => at(x + dir * 12, y0 + k * g * 1.5)) : [at(x, y0 - g * 1.7)];
-    if (kind === 'air') return (heavy ? [-1, 0, 1] : [-1, 1]).map(k => at(x + dir * 80, y0 + k * g * 1.7));
-    if (kind === 'beast') return (heavy ? [-1, 1] : [-1, 0, 1]).map(k => at(x + dir * 70, y0 + k * g * 1.45));
-    if (kind === 'burst') return [-2, -1, 0, 1, 2].map(k => at(x + dir * 120, y0 + k * g * .85));
-    return [at(VW / 2 - dir * VW * .30, y0)];
+    const dir = army.dir, heavy = !!sp.heavy, kind = sp.kind, name = sp.name;
+    // Behind the heroes: above the Commander, and below the Reinforcement.
+    const at = (x, y) => ({ x: side ? VW - x : x, y: HUD + y * (VH - HUD), kind, heavy, name, dir });
+    if (kind === 'walker') return heavy ? [at(122, .345)] : [at(105, .335), at(120, .81)];
+    if (kind === 'tank') return [at(118, .335), at(132, .81)];
+    if (kind === 'air') return heavy ? [at(130, .36), at(215, .86), at(70, .66)] : [at(130, .36), at(215, .86)];
+    if (kind === 'beast') return heavy ? [at(130, .335), at(150, .82)] : [at(130, .3), at(215, .87), at(72, .72)];
+    if (kind === 'burst') return [.14, .33, .5, .68, .87].map((y, i) => at(i === 2 ? 215 : 265, y));
+    return [at(120, .82)];
   }
-  // Beasts and flyers are offensive: they keep charging the enemy line, strike, and wheel back.
-  function runnerRun(tl, side, w, i, t) {
-    if (w.kind !== 'beast' && w.kind !== 'air') return { dx: 0, e: 0, phase: 0 };
-    const dir = tl.armies[side].dir, P = w.kind === 'air' ? 3.2 : 3.8, ph = (((t + i * 1.15 + side * .6) % P) + P) % P / P;
-    const far = (VW / 2 + dir * VW * .12) - w.x;
-    const e = ph < .4 ? Math.sin(ph / .4 * Math.PI / 2) : ph < .5 ? 1 : ph < .86 ? 1 - Math.sin((ph - .5) / .36 * Math.PI / 2) : 0;
-    return { dx: far * e, e, phase: ph, out: ph < .5 };
-  }
-  function drawSupport(c, tl, t) {
+  function stageSupport(tl) {
+    tl.supports = [[], []]; tl.strikes = [];
+    if (!tl.armies || !SUP) return;
     for (const side of [0, 1]) {
-      const army = tl.armies[side], team = TEAM[side], dir = army.dir;
-      for (const [i, w] of supportSpots(tl, side).entries()) {
-        const run = runnerRun(tl, side, w, i, t), x = w.x + introShift(side, t) * 1.1 + tl.push(t) * (run.e ? .9 : .3) + run.dx, step = Math.sin(t * 1.6 + i * 2), k = w.heavy ? 1.55 : 1;
-        const fired = tl.tactics.find(f => f.side === side && f.walker && t >= f.t - .25 && t < f.t + .2);
-        c.save(); c.lineJoin = 'round'; c.strokeStyle = '#14161d'; c.lineWidth = 2.5;
-        if (w.kind === 'shield') {
-          // A great energy bubble over the army's rear, brightest when it turns a shot.
-          const hit = tl.tactics.find(f => f.side !== side && f.kinds.includes('shielded') && t >= f.t - .2 && t < f.t + .6);
-          c.globalAlpha = (hit ? .5 : .16) + Math.sin(t * 2) * .03; c.fillStyle = '#7fd0ff'; c.strokeStyle = '#d6f1ff'; c.lineWidth = 3;
-          c.beginPath(); c.ellipse(x - dir * 100 + tl.push(t) * .2, w.y, 190, tl.laneGap * 3.4, 0, 0, 7); c.fill(); c.stroke();
-          c.restore(); continue;
-        }
-        const bob = w.kind === 'air' ? -34 + Math.sin(t * 1.8 + i * 1.7) * 6 - Math.sin(run.e * Math.PI) * 26 + (run.out && run.e > .9 ? 26 : 0) : w.kind === 'walker' ? Math.abs(step) * -2.5 : 0;
-        c.translate(x - (fired ? dir * 5 : 0), w.y + bob); c.scale(k, k);
-        c.fillStyle = 'rgba(0,0,0,.3)'; c.beginPath(); c.ellipse(4, 30 - bob / k * (w.kind === 'air' ? -1 : 0) * 0, 44 * (w.kind === 'burst' ? .3 : 1), 12 * (w.kind === 'burst' ? .3 : 1), 0, 0, 7); c.fill();
-        c.fillStyle = '#8b929e'; c.strokeStyle = '#14161d'; c.lineWidth = 2.5;
-        if (w.kind === 'tank') {
-          c.beginPath(); c.roundRect(-36, 2, 72, 24, 10); c.fill(); c.stroke(); c.fillStyle = '#a7aeb9'; c.beginPath(); c.roundRect(-16, -12, 34, 20, 7); c.fill(); c.stroke();
-          c.beginPath(); c.moveTo(dir * 14, -3); c.lineTo(dir * 46, -3); c.lineWidth = 5; c.stroke();
-        } else if (w.kind === 'air') {
-          c.beginPath(); c.moveTo(dir * 28, 0); c.lineTo(-dir * 12, -22); c.lineTo(-dir * 4, 0); c.lineTo(-dir * 12, 22); c.closePath(); c.fillStyle = w.heavy ? '#b89b5a' : '#9aa7b8'; c.fill(); c.stroke();
-          c.beginPath(); c.arc(dir * 8, 0, 5, 0, 7); c.fillStyle = team.main; c.fill();
-        } else if (w.kind === 'beast') {
-          const gal = Math.sin(t * (run.e > 0 && run.e < 1 ? 14 : 4) + i) * (run.e > 0 && run.e < 1 ? 6 : 3), lean = run.e > 0 && run.e < 1 ? run.out ? -.1 : .08 : 0; c.rotate(lean * dir);
-          c.fillStyle = w.heavy ? '#7d7466' : '#5b5b66';
-          for (const lx of [-20, -8, 10, 22]) { c.beginPath(); c.roundRect(lx - 4, 12, 8, 16 + (lx > 0 ? gal : -gal), 3); c.fill(); c.stroke(); }
-          c.beginPath(); c.ellipse(0, 4, 34, 17, 0, 0, 7); c.fill(); c.stroke();
-          c.beginPath(); c.ellipse(dir * 34, -2, 14, 11, 0, 0, 7); c.fill(); c.stroke();
-          c.beginPath(); c.moveTo(dir * 44, -6); c.lineTo(dir * 58, -16); c.lineTo(dir * 48, 0); c.closePath(); c.fillStyle = '#e8e0c8'; c.fill(); c.stroke();
-        } else if (w.kind === 'burst') {
-          c.fillStyle = '#7fd04a'; c.beginPath(); c.arc(0, 8, 9, 0, 7); c.fill(); c.stroke(); c.fillStyle = '#d6f08a'; c.beginPath(); c.arc(-2, 5, 3, 0, 7); c.fill();
-        } else {
-          const legs = w.heavy ? [-24, -9, 9, 24] : [-9, 9];
-          legs.forEach((lx, j) => { const sw = (j % 2 ? step : -step) * 5; c.beginPath(); c.moveTo(lx, 4); c.lineTo(lx + sw * .4, 17); c.lineTo(lx + sw, 30); c.lineWidth = 5; c.stroke(); c.beginPath(); c.roundRect(lx + sw - 6, 28, 12, 5, 2); c.fill(); c.lineWidth = 2; c.stroke(); });
-          c.lineWidth = 2.5; c.beginPath(); c.roundRect(w.heavy ? -32 : -15, -18, w.heavy ? 64 : 30, 24, 6); c.fill(); c.stroke();
-          c.fillStyle = '#a7aeb9'; c.beginPath(); c.roundRect(dir * (w.heavy ? 34 : 6) - 11, w.heavy ? -12 : -30, 22, 15, 5); c.fill(); c.stroke();
-          c.beginPath(); c.moveTo(dir * (w.heavy ? 44 : 16), w.heavy ? -3 : -21); c.lineTo(dir * (w.heavy ? 58 : 30), w.heavy ? -3 : -21); c.lineWidth = 3.5; c.stroke();
-        }
-        if (w.kind !== 'burst' && w.kind !== 'air') { c.fillStyle = team.main; c.beginPath(); c.roundRect(-8, w.kind === 'tank' ? 8 : -12, 16, 6, 2); c.fill(); }
-        c.restore();
+      const army = tl.armies[side], spots = supportSpots(tl, side); if (!spots.length) continue;
+      const field = { t0: INTRO, tEnd: tl.tEnd, line: VW / 2 + army.dir * VW * .1 }, shift = supportShift(tl, side), foe = tl.armies[1 - side];
+      const strikes = tl.tactics.filter(f => f.side === side && f.kinds.includes('walker')).map(f => {
+        // The blow lands among soldiers the engine counted out in this very exchange; they are the ones thrown.
+        const fell = foe.dots.filter(d => d.dieT === f.t).map(d => ({ d, p: dotBase(tl, d, f.t) })).filter(q => q.p.s.b === f.to);
+        const c = fell.length ? fell[Math.floor(hash(f.seed * 5 + 1) * fell.length)].p : { x: f.to.cx + tl.push(f.t), y: f.to.cy }, k = { t: f.t, x: c.x, y: c.y, seed: f.seed, side, f };
+        fell.sort((a, b) => Math.hypot(a.p.x - c.x, a.p.y - c.y) - Math.hypot(b.p.x - c.x, b.p.y - c.y)).slice(0, Math.max(1, army.support.kills || 1)).forEach(({ d, p }, j) => {
+          const a = hash(d.id * 7 + f.seed) - .5; d.flung = { x: army.dir * (46 + 46 * hash(d.id + 3)) + (p.x - c.x) * .6, y: a * 66, high: 52 + 34 * hash(d.id + 9), spin: (j % 2 ? -1 : 1) * (1 + hash(d.id)) };
+        });
+        return k;
+      }).sort((a, b) => a.t - b.t);
+      const units = SUP.plan(spots, strikes, field, shift); units.field = field; units.shift = shift; tl.supports[side] = units;
+      for (const k of strikes) {
+        k.piece = units[0].piece; k.f.strike = k; tl.strikes.push(k);
+        const [cast, style, impact] = SUPPORT_SOUND[k.piece.hit] || SUPPORT_SOUND.gore, pan = x => x / VW * 2 - 1;
+        if (k.unit) tl.cues.push({ t: k.t - Math.max(.12, SUP.strikeTime(k.unit)), kind: 'cast', style: cast, impact, power: .35, pan: pan(units[0].x), seed: k.seed * 9 + 4 });
+        tl.cues.push({ t: k.t, kind: 'hit', style, impact, power: k.piece.big ? .6 : .4, pan: pan(k.x), seed: k.seed * 9 + 5 });
+        const mark = { blast: 'scorch', plasma: 'scorch', strafe: 'scorch', slam: 'crack' }[k.piece.hit];
+        if (mark && !(tl.replay.field && /air|water/.test(tl.replay.field.medium))) tl.marks.push({ kind: mark, t: k.t, x: k.x, y: k.y + 4, R: k.piece.big ? 52 : 36, seed: k.seed * 23 + 11, dir: army.dir > 0 ? 0 : Math.PI });
       }
+    }
+    tl.marks.sort((a, b) => a.t - b.t);
+  }
+  // [the sound as it is let go, the sound and kind of the landing] by what the piece does (sounds.js).
+  const SUPPORT_SOUND = { blast: ['beam', 'fire', 'explosion'], strafe: ['beam', 'gun', 'explosion'], plasma: ['beam', 'lightning', 'zap'], acid: ['toxin', 'toxin', 'splash'], slam: ['stomp', 'quake', 'rocks'], gore: ['stomp', 'fists', 'burst'], rake: ['claw', 'claw', 'burst'] };
+  const supportState = (units, u, t) => { const s = SUP.state(u, t, units.field, units.shift); s.dug = clamp((t - INTRO + .5) / .9, 0, 1); return s; };
+  // One piece with whatever it is doing. Those on the ground are drawn among the soldiers, back to front.
+  function drawSupport(c, tl, t, side, u) { SUP.draw(c, u, supportState(tl.supports[side], u, t), t, TEAM[side]); }
+  function drawSupportFire(c, tl, t) {
+    for (const side of [0, 1]) {
+      const units = tl.supports[side]; if (!units.length) continue;
+      if (units[0].piece.art === 'bearer') {
+        const hits = tl.tactics.filter(f => f.side !== side && f.kinds.includes('shielded') && Math.abs(f.t - t) < 1).map(f => ({ t: f.t, y: f.to.cy })), dir = tl.armies[side].dir;
+        SUP.drawDome(c, VW / 2 - dir * 496 + units.shift(t), tl.midY, 440, 378, t, hits, dir);
+      }
+      for (const u of units) if (u.piece.move === 'fly') drawSupport(c, tl, t, side, u);
+      for (const u of units) SUP.drawShots(c, u, t, q => supportState(units, u, q));
+    }
+    for (const k of tl.strikes) if (t >= k.t && t < k.t + 1.3) SUP.drawImpact(c, k, t, k.piece, tl.armies[k.side].dir);
+  }
+  // The call-out rides over the piece that struck, in front of the fighters.
+  function drawSupportCalls(c, tl, t) {
+    for (const k of tl.strikes) {
+      const v = t - k.t; if (!k.unit || v < -.45 || v > .85) continue;
+      const s = supportState(tl.supports[k.side], k.unit, Math.min(t, k.t - .01)), p = k.unit.piece, f = k.f;
+      c.save(); c.globalAlpha = clamp((v + .45) / .2, 0, 1) * clamp((.85 - v) / .25, 0, 1);
+      pill(c, f.walker.replace(/ walker| battle tank/, '') + ({ walker: ' fires', tank: ' fires', air: /s$/.test(f.walker) ? ' strike' : ' strikes', beast: /s$/.test(f.walker) ? ' charge' : ' charges', burst: ' bursts' }[f.supportKind] || ' strikes'), clamp(s.x, 96, VW - 96), clamp(s.y - s.alt - p.h - 14, HUD + 18, VH - 20), 15, TEAM[k.side].dark, TEAM[k.side].light);
+      c.restore();
     }
   }
   // The armies' tactics on screen. Each one is an exchange the engine resolved that way.
@@ -1499,19 +1522,10 @@
         } else if (kind === 'shielded') {
           c.strokeStyle = '#bfe8ff'; c.lineWidth = 6; c.globalAlpha = Math.sin(clamp(hit * 1.4, 0, 1) * Math.PI);
           c.beginPath(); c.arc(bx - dir * 20, by, tl.laneGap * 1.6, dir > 0 ? Math.PI * .65 : -Math.PI * .35, dir > 0 ? Math.PI * 1.35 : Math.PI * .35); c.stroke();
-        } else if (kind === 'walker') {
-          const spots = supportSpots(tl, f.side), w = spots[f.seed % Math.max(1, spots.length)];
-          if (w) {
-            const heavy = w.heavy, shoots = w.kind === 'walker' || w.kind === 'tank', runner = w.kind === 'beast' || w.kind === 'air';
-            const k = clamp((t - f.t + .25) / .25, 0, 1), sx = w.x + dir * (heavy ? 80 : 30) + introShift(f.side, t) * 1.1, sy = w.y - (w.kind === 'air' ? 34 : heavy ? 6 : 22), tx = f.to.cx + shift;
-            if (shoots && k > 0 && k < 1) { c.globalAlpha = 1; c.strokeStyle = '#ff5b4a'; c.lineWidth = heavy ? 7 : 4.5; c.beginPath(); c.moveTo(lerp(sx, tx, Math.max(0, k - .3)), lerp(sy, by, Math.max(0, k - .3))); c.lineTo(lerp(sx, tx, k), lerp(sy, by, k)); c.stroke(); }
-            if (!shoots && !runner && k > 0 && k < 1) { c.globalAlpha = .9; c.fillStyle = w.kind === 'burst' ? '#7fd04a' : '#d9cfb8'; c.beginPath(); c.arc(lerp(sx, tx, k), lerp(sy + 18, by, k), w.kind === 'burst' ? 9 : 14, 0, 7); c.fill(); }
-            if (hit > 0 && hit < 1) { c.globalAlpha = 1 - hit; c.fillStyle = w.kind === 'burst' ? '#9be05a' : '#ffb347'; c.beginPath(); c.arc(tx, by, (heavy ? 26 : 16) + hit * (heavy ? 60 : 36), 0, 7); c.fill(); c.strokeStyle = '#fff3c4'; c.lineWidth = 3; c.beginPath(); c.arc(tx, by, (heavy ? 34 : 22) + hit * (heavy ? 80 : 48), 0, 7); c.stroke(); }
-          }
         }
       }
       // The call-out, by the company it belongs to.
-      if (f.label) {
+      if (f.label && !(f.label === 'walker' && f.strike && f.strike.unit)) {
         const own = ['warded', 'guarded', 'guard', 'surround', 'shielded'].includes(f.label) ? f.to : f.from;
         const lx = clamp(own.cx + shift, 120, VW - 120), ly = clamp(own.cy - tl.laneGap * .48 - hit * 14, HUD + 22, VH - 20);
         c.globalAlpha = hit < .1 ? clamp((t - f.t + .3) / .3, 0, 1) : 1 - clamp((hit - .55) / .45, 0, 1);
@@ -1524,7 +1538,7 @@
 
   function drawArmies(c, tl, t) {
     if (!tl.armies) return;
-    const live = [[], []];
+    const live = [[], []], air = [];
     for (const army of tl.armies) {
       const team = TEAM[army.side];
       for (const d of army.dots) {
@@ -1532,6 +1546,11 @@
         p.d = d; p.side = army.side;
         if (t >= d.dieT) {
           const age = t - d.dieT; c.globalAlpha = lerp(.85, .4, clamp(age / 6, 0, 1));
+          if (d.flung) {
+            // Thrown by a support piece's blow: up, over, and down where he lands.
+            const q = clamp(age / .75, 0, 1), F = d.flung; p.x += F.x * q; p.y += F.y * q;
+            if (q < 1) { c.globalAlpha = 1; air.push({ d, side: army.side, x: p.x, y: p.y, z: Math.sin(q * Math.PI) * F.high, a: q * Math.PI * 2 * F.spin }); continue; }
+          }
           // a fallen soldier lies where he dropped
           c.fillStyle = team.dark; c.strokeStyle = '#14161d'; c.lineWidth = 1; c.beginPath(); c.roundRect(p.x - 7, p.y - 2.5, 11, 5, 2); c.fill(); c.stroke();
           c.fillStyle = '#d9b99a'; c.beginPath(); c.arc(p.x + 7, p.y, 2.8, 0, 7); c.fill(); c.stroke();
@@ -1540,9 +1559,11 @@
       }
     }
     c.globalAlpha = 1;
-    const all = live[0].concat(live[1]).sort((a, b) => a.y - b.y);
-    for (const p of all) drawSoldier(c, p, tl.armies[p.side].look || GENERIC_LOOK, TEAM[p.side], t, tl.armies[p.side].kit);
-    drawSupport(c, tl, t);
+    const machines = tl.supports.flatMap((units, side) => units.filter(u => u.piece.move !== 'fly').map(u => ({ u, side, y: supportState(units, u, t).y })));
+    const all = live[0].concat(live[1], machines).sort((a, b) => a.y - b.y);
+    for (const p of all) if (p.u) drawSupport(c, tl, t, p.side, p.u); else drawSoldier(c, p, tl.armies[p.side].look || GENERIC_LOOK, TEAM[p.side], t, tl.armies[p.side].kit);
+    for (const p of air) { c.save(); c.translate(p.x, p.y - p.z - 8); c.rotate(p.a); drawSoldier(c, { d: p.d, x: 0, y: 8, face: tl.armies[p.side].dir, act: 'run', mv: 20 }, tl.armies[p.side].look || GENERIC_LOOK, TEAM[p.side], t, null); c.restore(); }
+    drawSupportFire(c, tl, t);
     // Ambient skirmish: tracers and sparks along the line while both armies still stand.
     if (t > INTRO && t < tl.tEnd && live[0].length && live[1].length) {
       const range = tl.replay.field ? tl.replay.field.range : .3, tick = Math.floor(t * 14);
@@ -1636,6 +1657,7 @@
       const v = t - e.ti; if (v > .35) continue;
       amp = Math.max(amp, Math.min(16, (e.absorbed || 0) / 22) * (e.ko ? 1.8 : 1) * (e.sig ? 1.3 : .6) * (1 - v / .35));
     }
+    for (const k of tl.strikes || []) { const v = t - k.t; if (v >= 0 && v < .3 && /blast|slam/.test(k.piece.hit)) amp = Math.max(amp, (k.piece.big ? 6 : 3.5) * (1 - v / .3)); }
     return amp ? { x: Math.sin(t * 90) * amp, y: Math.cos(t * 77) * amp } : { x: 0, y: 0 };
   }
 
@@ -1685,9 +1707,10 @@
     // The latest marks are enough: a long fight does not have to redraw all of them.
     let shown = 0;
     for (let i = tl.marks.length - 1; i >= 0 && shown < 36; i--) if (tl.marks[i].t <= t) { part(c, cache, 'a ground mark', () => FX.drawMark(c, tl.marks[i], t)); shown++; }
+    for (const f of tl.fighters) if (f.vast) part(c, cache, 'the shadow over the field', () => drawShade(c, f, t));
     part(c, cache, 'the armies', () => drawArmies(c, tl, t));
     part(c, cache, 'the army tactics', () => drawTactics(c, tl, t));
-    const order = [...tl.fighters].sort((a, b) => (t >= a.koT ? 0 : 1) - (t >= b.koT ? 0 : 1) || a.home.y - b.home.y);
+    const order = [...tl.fighters].sort((a, b) => (t >= a.koT ? 0 : 1) - (t >= b.koT ? 0 : 1) || (b.vast ? 1 : 0) - (a.vast ? 1 : 0) || a.home.y - b.home.y); // the vast one stands behind the rest
     // The two in a close-up fight stand in front of everyone else, who fall into shadow.
     const pair = f => cam.k > 0 && tl.duels.some(D => (f === D.att || f === D.def) && t >= D.t0 && t < D.end + .4);
     for (const f of order) if (!pair(f)) part(c, cache, f.name, () => drawFighter(c, tl, f, t, cache.images));
@@ -1700,6 +1723,7 @@
       if (e.t > t) break;
       part(c, cache, e.style || e.type, () => { if (e.A) drawStrike(c, tl, e, t); else drawEventFx(c, tl, e, t, cache.images); });
     }
+    if (!(cam.k > .5)) part(c, cache, 'the support call-outs', () => drawSupportCalls(c, tl, t));
     part(c, cache, 'the air or water', () => drawMedium(c, tl, t));
     c.restore();
     if (cam.k > 0) part(c, cache, 'the speed lines', () => drawRush(c, tl, t, cam));

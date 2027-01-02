@@ -10,9 +10,9 @@ const newly=['dc','lotr','harrypotter'];
 const old=['nba','mcu','toons','muppets','games','pokemon','starwars'];
 const modules=[
   'data/new-pool-core.js',
-  'data/pools-dc.js','data/pools-middle-earth.js','data/pools-harry-potter.js','data/pools-action-movies.js','data/pools-anime.js','data/pools-invincible.js',
+  'data/pools-dc.js','data/pools-middle-earth.js','data/pools-harry-potter.js','data/pools-action-movies.js','data/pools-anime.js','data/pools-invincible.js','data/pools-theboys.js',
   'data/new-pool-traits.js','data/new-pool-powers.js',
-  'data/pool-lore-dc.js','data/pool-lore-middle-earth.js','data/pool-lore-harry-potter.js','data/pool-lore-anime.js','data/pool-lore-invincible.js'
+  'data/pool-lore-dc.js','data/pool-lore-middle-earth.js','data/pool-lore-harry-potter.js','data/pool-lore-anime.js','data/pool-lore-invincible.js','data/pool-lore-theboys.js'
 ];
 
 function harness(){
@@ -65,7 +65,7 @@ function harness(){
 test('new pools are seeded, have 64+ entries, and use all twelve attribute slots',()=>{
   const h=harness();
   assert.equal(h.evaluate("getCands('dc').length"),105);
-  assert.equal(h.evaluate("getCands('lotr').length"),115);
+  assert.equal(h.evaluate("getCands('lotr').length"),127);
   assert.equal(h.evaluate("getCands('harrypotter').length"),106);
   for(const pool of newly){
     const roster=h.evaluate('getCands('+JSON.stringify(pool)+')');
@@ -87,7 +87,7 @@ test('the new pools participate in the picker and Mashup without deleting past p
   const builtin=h.evaluate('BUILTIN');
   for(const pool of [...old,...newly,'mashup'])assert.ok(builtin.includes(pool),pool);
   const mashup=h.evaluate("getCands('mashup')");
-  assert.equal(mashup.length,1452); // includes all seven new fighters, no name collisions
+  assert.equal(mashup.length,1522); // includes all seven new fighters, no name collisions
   for(const pool of [...old,...newly])assert.ok(mashup.some(c=>c.pool===pool),pool);
   for(const pool of newly){
     const candidates=h.evaluate('getCands('+JSON.stringify(pool)+')');
@@ -148,7 +148,7 @@ test('all new pool characters can be evaluated against twelve offline power them
       }
     }
   }
-  assert.equal(checks,326*12);
+  assert.equal(checks,338*12);
   assert.equal(h.paid(),0);
 });
 
@@ -224,7 +224,7 @@ test('Commanders may qualify through concrete team support, without personal cha
 });
 
 
-test('every roster member is evaluated by all 45 Campaign challenges with explainable outcomes',()=>{
+test('every roster member is evaluated by all 46 Campaign challenges with explainable outcomes',()=>{
   const h=harness();
   const report=h.evaluate(`(()=>{
     const characters=getCands('mashup');
@@ -243,11 +243,11 @@ test('every roster member is evaluated by all 45 Campaign challenges with explai
     }
     return {count:characters.length,ruleCount:stages.length,errors,coverage};
   })()`);
-  assert.equal(report.count,1452);
-  assert.equal(report.ruleCount,45);
+  assert.equal(report.count,1522);
+  assert.equal(report.ruleCount,46);
   assert.deepEqual([...report.errors],[],'Every rule and character must produce one consistent explanation');
   for(const [rule,counts] of Object.entries(report.coverage))
-    assert.equal(counts.eligible+counts.rejected,1452,rule+' missed characters');
+    assert.equal(counts.eligible+counts.rejected,1522,rule+' missed characters');
   assert.equal(h.paid(),0,'Full audit must not initiate paid AI research');
 });
 
@@ -434,6 +434,25 @@ test('Animal Instincts is fully audited, live, and keeps animal codenames out',(
   for(const id of ['mcu:Rocket','toons:Bugs Bunny','muppets:Kermit the Frog','pokemon:Bulbasaur','games:Sonic the Hedgehog','lotr:Smaug'])
     assert.ok(r.ok.includes(id),id);
   for(const id of ['mcu:Black Panther','dc:Batman','dc:Catwoman','mcu:Spider-Man','muppets:Animal'])
+    assert.ok(!r.ok.includes(id),id);
+  assert.equal(h.paid(),0);
+});
+
+test('The Shorties is fully audited, live, and keeps shrinkers and near misses out',()=>{
+  const h=harness();
+  h.evaluate(read('data/campaign-audits/shorties.js'));
+  const r=h.evaluate(`(()=>{
+    const ok=getCands('mashup').filter(c=>campaignAllowed(c,'shorties')).map(c=>c.pool+':'+c.n);
+    const stage=CAMPAIGN_STAGES.length+CAMPAIGN_EXTRA.findIndex(s=>s.rule==='shorties');
+    return {ok,missing:campaignAuditMissing('shorties'),live:campaignAuditLive('shorties'),inRotation:campaignEligibleStageIds('brawl').includes(stage),limit:campaignLimit('brawl','shorties')};
+  })()`);
+  assert.deepEqual([...r.missing],[]);
+  assert.equal(r.live,true);
+  assert.equal(r.inRotation,true);
+  assert.ok(r.ok.length>=2*r.limit,r.ok.length+' shorties for a limit of '+r.limit);
+  for(const id of ['starwars:Yoda','mcu:Rocket','lotr:Gimli','toons:Plankton','games:Mario','harrypotter:Dobby','anime:Krillin','mcu:Wolverine','starwars:Leia Organa','anime:Frieza','dc:Penguin'])
+    assert.ok(r.ok.includes(id),id);
+  for(const id of ['mcu:Ant-Man','dc:The Atom (Ray Palmer)','dc:Robin (Damian Wayne)','anime:Vegeta','games:Luigi'])
     assert.ok(!r.ok.includes(id),id);
   assert.equal(h.paid(),0);
 });

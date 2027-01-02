@@ -108,7 +108,7 @@ test('Muppet camaraderie improves other roster members without infinite bonus st
 });
 test('MuppetForce is a post-attribute multiplier, mirrored in AI and the actual game score',()=>{
   const html=require('node:fs').readFileSync(require('node:path').join(__dirname,'../index.html'),'utf8');
-  assert.match(html,/return \(b \+ expertAdj\(sportKey, c, pos, b\)\)\*characterForceMultiplier\(sportKey,c,pos\)/);
+  assert.match(html,/return capSportFit\(sportKey, \(b \+ expertAdj\(sportKey, c, pos, b\)\)\*characterForceMultiplier\(sportKey,c,pos\)/);
   assert.match(html,/const muppetTeam=muppetForceTeamwork\(roster,sp\.pos,baseRating\)/);
   assert.match(html,/baseRating\+muppetForceTeamwork\(roster,sp\.pos,baseRating\)\.points/);
   assert.match(html,/function batFitAI\(c\).*characterForceMultiplier\('baseball',c,BAT_POS\)/);

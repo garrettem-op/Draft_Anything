@@ -12,7 +12,7 @@ const TIERS = require('../research/option-c/power-tiers.json');
 
 const NAMES = ['Goku', 'Saitama', 'Satoru Gojo', 'Frieza', 'Ichigo Kurosaki', 'Piccolo', 'Tobi (Obito Uchiha)', 'Hit', 'Jinbe', 'Shenron', 'Koro-sensei', 'Doraemon',
   // Batch 2A (2026-12-17): twelve Dragon Ball characters.
-  'Vegeta', 'Gohan', 'Cell', 'Majin Buu', 'Beerus', 'Broly', 'Jiren', 'Future Trunks', 'Goku Black', 'Android 18', 'Krillin', 'Master Roshi'];
+  'Vegeta', 'Gohan', 'Cell', 'Majin Buu', 'Beerus', 'Broly', 'Jiren', 'Future Trunks', 'Goku Black', 'Android 18', 'Krillin', 'Master Roshi', 'Kurama'];
 const app = loadApp();
 const DUEL = `const pos = SPORTS.brawl.pos.find(p => p.id === 'd1'), find = (p, n) => { const c = getCands(p).find(c => c.n === n); if (!c) throw new Error('no ' + n); return c; };
   const T = (c) => ({ rating: 80, rows: [{ pos, cand: c, fit: fitIn('brawl', c, pos) }] });

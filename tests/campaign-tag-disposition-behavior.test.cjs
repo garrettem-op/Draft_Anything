@@ -59,12 +59,29 @@ const EXPECTED_BASE=[
   ['invincible:Omni-Man','flight',true],['invincible:Omni-Man','red',true],['invincible:Thragg','healing',false],['invincible:Allen the Alien','psychic',true],
   ['invincible:Atom Eve','healing',true],['invincible:Atom Eve','kids',true],['invincible:Cecil Stedman','teleport',true],['invincible:Cecil Stedman','mortal',true],
   ['invincible:Monster Girl','giants',true],['invincible:Monster Girl','kids',false],['invincible:Robot','mortal',true],['invincible:Aquarus','aquatic',true],
+  // The Boys pool (2026-12-31): Homelander's flight, unpowered Butcher, Kimiko heals, The Deep's telepathy with fish, Marie heals.
+  ['theboys:Homelander','flight',true],['theboys:Homelander','red',true],['theboys:Homelander','fire',false],['theboys:Homelander','mortal',false],
+  ['theboys:Billy Butcher','mortal',true],['theboys:Billy Butcher','flight',false],['theboys:Kimiko','healing',true],['theboys:Kimiko','women',true],
+  ['theboys:The Deep','aquatic',true],['theboys:The Deep','psychic',true],['theboys:Stormfront','electric',true],['theboys:Lamplighter','flight',false],
+  ['theboys:Marie Moreau','healing',true],['theboys:Marie Moreau','red',false],['theboys:Ryan Butcher','kids',true],['theboys:Translucent','stealth',true],
   ['anime:Goku','teleport',true],['anime:Goku','magic',false],['anime:Satoru Gojo','healing',true],['anime:Satoru Gojo','teleport',true],
   ['anime:Ichigo Kurosaki','kids',true],['anime:Ichigo Kurosaki','magic',false],['anime:Tobi (Obito Uchiha)','teleport',true],
   ['anime:Saitama','flight',false],['anime:Saitama','mortal',false],['anime:Jinbe','aquatic',true],['anime:Doraemon','tech',true],
   // Spawn (2026-12-17)
   ['games:Spawn','flight',true],['games:Spawn','teleport',true],['games:Spawn','healing',true],['games:Spawn','red',true],['games:Spawn','mortal',false],['games:Spawn','ice',false],['games:Spawn','giants',false],
   // Thanos's Black Order (2026-12-16)
+  // Space Racer (2027-01-02). He rides; he does not fly himself, so Skyborne turns him down.
+  ["invincible:Space Racer","tech",true],["invincible:Space Racer","psychic",false],["invincible:Space Racer","flight",false],
+  // The Fairly OddParents, Mermaid Man and Barnacle Boy, and seven more (2027-01-02).
+  ["toons:Timmy Turner","kids",true],["toons:Cosmo","magic",true],["toons:Mermaid Man","aquatic",true],["games:Roy","fire",true],["mcu:Aldrich Killian","fire",false],
+  // Ben Tennyson and his first ten aliens plus Alien X (2027-01-02).
+  ["toons:Ben Tennyson","tech",true],["toons:Ben Tennyson","kids",true],["toons:Ben Tennyson","fire",false],["toons:Ben Tennyson","flight",false],
+  // Dormammu and Annihilus (2027-01-01).
+  ["mcu:Dormammu","magic",true],["mcu:Dormammu","red",true],["mcu:Dormammu","giants",true],["mcu:Dormammu","healing",true],["mcu:Dormammu","stealth",false],
+  ["mcu:Annihilus","tech",true],["mcu:Annihilus","healing",true],["mcu:Annihilus","psychic",true],["mcu:Annihilus","magic",false],["mcu:Annihilus","giants",false],
+  // The Dweller-in-Darkness and the Great Protector (2027-01-01).
+  ["mcu:Dweller-in-Darkness","psychic",true],["mcu:Dweller-in-Darkness","magic",false],["mcu:Dweller-in-Darkness","healing",true],["mcu:Dweller-in-Darkness","giants",true],
+  ["mcu:Great Protector","aquatic",true],["mcu:Great Protector","women",true],["mcu:Great Protector","fire",false],["mcu:Great Protector","red",false],
   ['mcu:Ebony Maw','psychic',true],['mcu:Ebony Maw','teleport',true],['mcu:Ebony Maw','magic',false],['mcu:Proxima Midnight','women',true],['mcu:Proxima Midnight','flight',false],['mcu:Corvus Glaive','stealth',true],['mcu:Corvus Glaive','healing',true],['mcu:Cull Obsidian','giants',false],['mcu:Cull Obsidian','mortal',false],
   // Marvel top-45 batch (2026-12-14)
   ['mcu:Venom','stealth',true],['mcu:Venom','flight',false],['mcu:Carnage','red',true],['mcu:Carnage','magic',true],['mcu:Red Hulk','fire',true],['mcu:Red Hulk','giants',false],
@@ -80,6 +97,7 @@ const EXPECTED_BASE=[
 const EXPECTED_FORM=[
   ['mcu:Venom','King in Black','flight',true],['mcu:Venom','King in Black','psychic',true],['mcu:Venom','King in Black','stealth',true],
   ['invincible:Invincible','Emperor Mark','kids',false],['invincible:Invincible','Emperor Mark','flight',true],['invincible:Invincible','Emperor Mark','red',false],
+  ['theboys:Billy Butcher','Temp V Butcher','mortal',false],['theboys:Hughie Campbell','Temp V Hughie','teleport',true],['theboys:Emma Meyer','Giant Emma','giants',true],
   ['anime:Goku','Super Saiyan 4','red',true],['anime:Goku','Great Ape','giants',true],['anime:Goku','Great Ape','teleport',false],
   ['anime:Goku','Ultra Instinct','teleport',true],['anime:Ichigo Kurosaki','Vasto Lorde Ichigo','healing',true],
   ['anime:Tobi (Obito Uchiha)','Ten-Tails Jinchūriki Obito','flight',true],['anime:Tobi (Obito Uchiha)','Ten-Tails Jinchūriki Obito','teleport',false],
@@ -150,8 +168,8 @@ test('sweep: every ledger decision (196 bases x 16 tags, 47 forms x 16 tags, Inv
       cells++;
     }
   }
-  assert.equal([...grounded].filter(k=>!k.includes('|')).length,99);assert.equal([...grounded].filter(k=>k.includes('|')).length,31);
-  assert.equal(bases,1454);assert.equal(forms,324);assert.equal(cells,1778*16);
+  assert.equal([...grounded].filter(k=>!k.includes('|')).length,100);assert.equal([...grounded].filter(k=>k.includes('|')).length,31);
+  assert.equal(bases,1524);assert.equal(forms,348);assert.equal(cells,1872*16);
 });
 
 test('Ghost Protocol: Black Panther and all three of his forms qualify for stealth (Sambisa ambush, Civil War)',()=>{

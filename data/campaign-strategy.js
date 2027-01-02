@@ -365,6 +365,28 @@ const VARIANT_ODDS_TABLE=[
   [],[100],[75,25],[55,35,10],[45,30,20,5],[35,30,20,12,3],
   [30,25,20,15,8,2],[28,24,19,14,9,5,1],[25,22,18,14,10,6,4,1]
 ];
+// Owner request 2027-01-02 (GMAN): "all strongest forms in the game should have better odds. Like 20%".
+// The strongest form still available comes up in at least this percentage of surges, for every character;
+// one that already had better odds keeps them. The other forms give up their share in proportion.
+// Near-equal strongest forms (see variantOdds) share it, so "a strongest form" has the 20% between them.
+const STRONGEST_FORM_MIN=20;
+// Owner request 2027-01-02 (GMAN): surge odds follow the power tiers chosen at setup. "If we are playing only god
+// tier characters, anyone with a god tier variant should surge to it 100% of the time."
+// A form is a long shot because it towers over the field. The fewer of the tiers below it are in play, the less it
+// does: with all of them on the normal odds stand, with none of them on it is certain, and in between the chance
+// climbs along a square curve (a God tier form at 20% goes 20, 29, 56, 100 as the tiers below it are switched off).
+const SURGE_TIERS=['god','super','powered','normal'];
+function surgeTierPressure(tier){
+  if(typeof DA_TIER_FILTER==='undefined')return 0;
+  const on=DA_TIER_FILTER.getActive();
+  if(DA_TIER_FILTER.isAll(on))return 0;
+  // Heroes without powers and No powers are one step here: both stand at the same height under everybody else.
+  const inPlay=t=>t==='normal'?on.includes('hero')||on.includes('plain'):on.includes(t);
+  if(SURGE_TIERS.every(t=>t===tier||!inPlay(t)))return 1;
+  const below=SURGE_TIERS.slice(SURGE_TIERS.indexOf(tier)+1);
+  return below.length?(below.filter(t=>!inPlay(t)).length/below.length)**2:0;
+}
+const surgeTierScaled=(percent,tier)=>percent+(100-percent)*surgeTierPressure(tier);
 // Owner settings from the editing hub (docs/EDITING_HUB.md), one line per character, keyed
 // 'pool:Name'. `pick` replaces the computed Variant Surge pick chances (percent per form name;
 // renormalized over the forms still allowed in the lineup). `lands` replaces the single-form
@@ -400,12 +422,28 @@ function variantOdds(base,lineup=null){
   const total=fallback.reduce((a,b)=>a+b,0);
   const weights=VARIANT_ODDS_TABLE[n]?.slice()||fallback.map(x=>100*x/total);
   // Near-equal forms share probability; do not invent large differences for ties.
+  let strongest=0;
   for(let i=0;i<n;){
     let j=i+1;
+    strongest=i;
     while(j<n&&ranked[j].power-ranked[i].power<=0.5)j++;
     const mean=weights.slice(i,j).reduce((a,b)=>a+b,0)/(j-i);
     for(let k=i;k<j;k++)weights[k]=mean;
     i=j;
+  }
+  // Move a group of forms to a share of the roll; the rest give up theirs in proportion.
+  const raise=(inGroup,to)=>{
+    const has=weights.reduce((n,w,i)=>n+(inGroup(i)?w:0),0);
+    if(has<to&&has>0&&has<100-1e-9)for(let i=0;i<n;i++)weights[i]*=inGroup(i)?to/has:(100-to)/(100-has);
+  };
+  const isStrongest=i=>i>=strongest;
+  raise(isStrongest,STRONGEST_FORM_MIN);
+  if(n>1&&typeof DA_TIER_FILTER!=='undefined'&&!DA_TIER_FILTER.isAll(DA_TIER_FILTER.getActive())){
+    // The highest power tier this character can reach, as a group.
+    const tiers=ranked.map(e=>DA_TIER_FILTER.tierOf(surgeFormCandidate(base,e.form)));
+    const top=SURGE_TIERS.find(t=>tiers.includes(t));
+    raise(i=>tiers[i]===top,surgeTierScaled(weights.reduce((sum,w,i)=>sum+(tiers[i]===top?w:0),0),top));
+    raise(isStrongest,STRONGEST_FORM_MIN);
   }
   const pick=variantOddsOverride(base)?.pick;
   if(pick&&n>1&&ranked.every(e=>Number.isFinite(pick[e.form.name]))){
@@ -425,7 +463,8 @@ function variantOdds(base,lineup=null){
 // Multi-form characters already risk a weaker form, so they always transform. A lone form that
 // is not an upgrade (variantPowerEstimate <= 0.5: Lateral or Depowered) always lands, because a
 // fizzle there would be a free escape from a downgrade.
-// Ranges are [weakest in tier, strongest in tier], in percent.
+// Ranges are [weakest in tier, strongest in tier], in percent. A lone form is also its character's strongest,
+// so it never lands less often than STRONGEST_FORM_MIN (this lifts the strongest God tier forms, 10-19% before).
 const SINGLE_FORM_SURGE_RANGES=Object.freeze({god:[30,10],super:[55,30],powered:[80,55],normal:[95,80]});
 let SURGE_TIER_LADDER=null;
 function surgeStrength(c){
@@ -462,7 +501,8 @@ function singleFormSurgeDetail(base,entry){
   const form=surgeFormCandidate(base,entry.form);
   const tier=DA_TIER_FILTER.tierOf(form),range=SINGLE_FORM_SURGE_RANGES[tier]||SINGLE_FORM_SURGE_RANGES.normal;
   const rank=surgeTierRank(surgeTierLadder()[tier]||[],surgeStrength(form));
-  return {chance:Math.round(range[0]-rank*(range[0]-range[1])),tier,rank,reason:'tier range'};
+  const normal=Math.max(STRONGEST_FORM_MIN,Math.round(range[0]-rank*(range[0]-range[1])));
+  return {chance:Math.round(surgeTierScaled(normal,tier)),tier,rank,reason:'tier range'};
 }
 function variantSurgeSuccessChance(base,odds=variantOdds(base)){
   if(odds.length!==1)return odds.length?100:0;
@@ -521,11 +561,18 @@ function variantRoster(v){
   return roster;
 }
 // CPU can make the same risk/reward choice, with independent reproducible odds.
+// A CPU surges when it gains on average, and always when the character was only offered for the form: in a God tier only
+// game Hulk is there to become a God tier Hulk (DA_TIER_FILTER.allows), whatever the form does to the ratings.
+function surgeWorthTaking(c,odds=variantOdds(c)){
+  if(!odds.length)return false;
+  if(typeof DA_TIER_FILTER!=='undefined'&&DA_TIER_FILTER.godOnly()&&!DA_TIER_FILTER.isGod(c))return true;
+  return odds.reduce((n,x)=>n+x.power*x.percent/100,0)>0;
+}
 function cpuVariantRoster(sport,roster,seed){
   const v={sport,roster,surge:null,status:'draft'};
   for(const c of variantSurgeCandidates(v)){
     const odds=variantOdds(c,variantRoster(v));
-    if(odds.reduce((n,x)=>n+x.power*x.percent/100,0)>0)useVariantSurge(v,c.id,seed);
+    if(surgeWorthTaking(c,odds))useVariantSurge(v,c.id,seed);
   }
   return variantRoster(v);
 }

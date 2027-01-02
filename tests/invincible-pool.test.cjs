@@ -9,7 +9,7 @@ const { CORE } = require('../data/brawl-attack-profiles.js');
 const { VARIANT_ABILITY_PROFILES } = require('../data/variant-abilities.js');
 const CATALOG = require('../data/campaign-variant-expansion.js');
 
-const NAMES = ['Invincible', 'Omni-Man', 'Thragg', 'Conquest', 'Anissa', 'Thaedus', 'Kregg', 'Kid Omni-Man', 'Atom Eve', 'Allen the Alien', 'Battle Beast',
+const NAMES = ['Invincible', 'Omni-Man', 'Thragg', 'Conquest', 'Anissa', 'Thaedus', 'Kregg', 'Kid Omni-Man', 'Atom Eve', 'Allen the Alien', 'Battle Beast', 'Space Racer',
   'The Immortal', 'Robot', 'Rex Splode', 'Dupli-Kate', 'Monster Girl', 'Shrinking Ray', 'Black Samson', 'Bulletproof', 'Darkwing', 'War Woman', 'Cecil Stedman',
   'Angstrom Levy', 'Dinosaurus', 'Powerplex', 'Red Rush', 'Aquarus', 'Martian Man', 'Green Ghost', 'Darkwing II', 'Mauler Twins'];
 const UNPOWERED = ['Darkwing', 'Cecil Stedman'];
@@ -19,7 +19,7 @@ const DUEL = `const pos = SPORTS.brawl.pos.find(p => p.id === 'd1'), find = (p, 
   const duel = (a, b, n = 200) => { const ta = T(find('invincible', a)), tb = T(find('invincible', b)); let w = 0; for (let s = 0; s < n; s++) if (DA_BRAWL_COMBAT.resolveBrawlCombat(ta, tb, [80, 80], rngFrom('inv|' + s)).winner === 0) w++; return w / n; };`;
 const run = (body) => JSON.parse(app.run(`JSON.stringify((() => { ${DUEL} ${body} })())`));
 
-test('the Invincible pool is a built-in, Mashup-selectable pool with all 31 researched characters', () => {
+test('the Invincible pool is a built-in, Mashup-selectable pool with all 32 researched characters', () => {
   const r = JSON.parse(app.run(`JSON.stringify({ builtin: BUILTIN.includes('invincible'), names: getCands('invincible').map(c => c.n), mashup: getCands('mashup').filter(c => c.pool === 'invincible').length, label: UNIVERSE_LABEL.invincible })`));
   assert.equal(r.builtin, true);
   assert.deepEqual(r.names, NAMES);
@@ -52,4 +52,12 @@ test('documented results hold: Thragg over Omni-Man (#76), Omni-Man over Mark (#
   assert.ok(r.beast >= 0.65, 'Battle Beast vs Invincible ' + r.beast);
   assert.ok(r.kid >= 0.65, 'Kid Omni-Man vs Mauler Twins ' + r.kid);
   assert.ok(r.eve > 0.2 && r.eve < 0.6, 'Atom Eve vs Invincible stays a contest ' + r.eve);
+});
+
+test('Space Racer: his gun can end a fight with a Viltrumite, but Omni-Man still usually beats him', () => {
+  const r = run(`return { nolan: duel('Space Racer', 'Omni-Man'), anissa: duel('Space Racer', 'Anissa'), thragg: duel('Space Racer', 'Thragg'), samson: duel('Space Racer', 'Black Samson') };`);
+  assert.ok(r.nolan >= 0.08 && r.nolan <= 0.4, 'vs Omni-Man ' + r.nolan);
+  assert.ok(r.anissa >= 0.08 && r.anissa <= 0.5, 'vs Anissa ' + r.anissa);
+  assert.ok(r.thragg <= 0.1, 'Thragg dodges the shot: ' + r.thragg);
+  assert.ok(r.samson >= 0.4, 'vs Black Samson ' + r.samson);
 });

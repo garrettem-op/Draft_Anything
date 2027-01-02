@@ -45,9 +45,10 @@ test('a conditional formation is not counted twice',()=>{
   const bare=profile('spartans-300-film');bare.abilities=[];
   const withWall=casualties(attackers,wall),withoutAbility=casualties(attackers,bare);
   assert.equal(withWall,withoutAbility);
-  // And the ward itself is applied: the same men without the Phalanx doctrine lose more.
-  const loose=profile('spartans-300-film');loose.id='crazy-88';
-  assert.ok(casualties(attackers,loose)>withWall);
+  // And the ward itself is applied: the same men without the Phalanx doctrine lose more. (Achaeans and
+  // Rohirrim, because one soldier counts the same in both armies: WORTH in army-beta/battle.js.)
+  const loose=profile('achaeans');loose.id='rohirrim';
+  assert.ok(casualties(attackers,loose)>casualties(attackers,profile('achaeans')));
 });
 test('no rating can confer penetration: troop losses from a company volley are zero whenever penetration is below resistance, for every force pair',()=>{
   const bad=app.run(`(()=>{
