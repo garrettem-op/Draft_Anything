@@ -561,11 +561,18 @@ function variantRoster(v){
   return roster;
 }
 // CPU can make the same risk/reward choice, with independent reproducible odds.
+// A CPU surges when it gains on average, and always when the character was only offered for the form: in a God tier only
+// game Hulk is there to become a God tier Hulk (DA_TIER_FILTER.allows), whatever the form does to the ratings.
+function surgeWorthTaking(c,odds=variantOdds(c)){
+  if(!odds.length)return false;
+  if(typeof DA_TIER_FILTER!=='undefined'&&DA_TIER_FILTER.godOnly()&&!DA_TIER_FILTER.isGod(c))return true;
+  return odds.reduce((n,x)=>n+x.power*x.percent/100,0)>0;
+}
 function cpuVariantRoster(sport,roster,seed){
   const v={sport,roster,surge:null,status:'draft'};
   for(const c of variantSurgeCandidates(v)){
     const odds=variantOdds(c,variantRoster(v));
-    if(odds.reduce((n,x)=>n+x.power*x.percent/100,0)>0)useVariantSurge(v,c.id,seed);
+    if(surgeWorthTaking(c,odds))useVariantSurge(v,c.id,seed);
   }
   return variantRoster(v);
 }

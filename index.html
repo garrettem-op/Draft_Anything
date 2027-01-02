@@ -1591,7 +1591,7 @@ html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; heig
 <script src="data/rage.js?v=20261227-rage1"></script>
 <script src="data/regeneration.js?v=20261231-theboys"></script>
 <script src="data/brawl-combat.js?v=20261231-wraith4"></script>
-<script src="data/power-tier-filter.js?v=20270102-all-modes"></script>
+<script src="data/power-tier-filter.js?v=20270102-god-surgers"></script>
 <script src="data/knowledge-engine.js"></script>
 <script src="data/variant-form-research.js?v=20261231-wraith4"></script>
 <script src="data/campaign-disposition-notes.js?v=20261231-wraith4"></script>
@@ -1609,7 +1609,7 @@ html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; heig
 <script src="data/campaign-audits/animal.js?v=20261231-wraith4"></script>
 <script src="data/campaign-audits/shorties.js?v=20261231-wraith4"></script>
 <script src="data/campaign-highlights.js?v=20261227"></script>
-<script src="data/campaign.js?v=20270102-all-modes"></script>
+<script src="data/campaign.js?v=20270102-god-surgers"></script>
 <!-- Stand-in figures, the battle viewer and the hero-select lobby. Presentation only. -->
 <script src="battle-viewer/looks.js?v=20270102-chin1"></script>
 <script src="battle-viewer/avatars.js?v=20270102-chin1"></script>
@@ -1633,7 +1633,7 @@ html.draft-active .hero-field .side-node .side-hex .hero-fig { width: 25px; heig
 <script src="data/form-names.js?v=20261231-wraith4"></script>
 <script src="data/campaign-variant-expansion.js?v=20261231-wraith4"></script>
 <script src="data/variant-abilities.js?v=20261231-wraith4"></script>
-<script src="data/campaign-strategy.js?v=20270102-surge-scale"></script>
+<script src="data/campaign-strategy.js?v=20270102-god-surgers"></script>
 <script src="data/after-action.js?v=20261229-names1"></script>
 <!-- Option C (Version 2) shadow evaluator. Default OFF; read-only; see docs/OPTION_C_SHADOW_EVALUATOR.md -->
 <script src="data/option-c/runtime.js?v=20261130-v2"></script>
@@ -4754,7 +4754,7 @@ function tierFilterPanel(poolId, scope, sportKey) {
   const tiers = scope === 'camp' ? S.campaign.tiers : S.tiers, n = poolId ? (scope === 'camp' ? campaignTierPool(getCands(poolId)) : draftCands(poolId, tiers)).length : null;
   const need = sportKey && SPORTS[sportKey] ? SPORTS[sportKey].pos.length * 2 : 0;
   const cap = scope === 'gaunt' ? undefined : scope === 'camp' ? S.campaign.godCap !== false : S.godCap !== false;
-  return DA_TIER_FILTER.panelHTML({ tiers, scope, count: n ?? undefined, short: n != null && need && n < need, cap,
+  return DA_TIER_FILTER.panelHTML({ tiers, scope, count: n ?? undefined, short: n != null && need && n < need, cap, surges: !['tap', 'grid', 'gaunt'].includes(scope),
     capRule: scope === 'tap' ? 'each hand of four holds at most ' + DA_TIER_FILTER.GOD_CAP + ' God-tier characters.' : scope === 'grid' ? 'a custom grid takes at most ' + DA_TIER_FILTER.GOD_CAP + ' God-tier answers.' : undefined,
     capWho: scope === 'camp' ? 'you and the CPU' : scope === 'h' ? 'both players in this contest' : 'you and every rival team',
     disabled: scope === 'camp' && !campaignSettingsOpen(), note: scope === 'camp' ? 'Choose which kinds of characters can appear in this campaign, for you and the CPU.'

@@ -186,9 +186,14 @@
     const tier = tierOf(c);
     return tier !== 'normal' ? tier : c && isUnpoweredHero(c) ? 'hero' : 'plain';
   }
+  // God tier alone (owner ruling 2027-01-02: "Yes they should offer those characters"): a character who only becomes
+  // God tier through a Variant Surge (Hulk, Ben Tennyson) is offered too, in every mode. With God tier as the only tier
+  // that surge never fails (surgeTierPressure in data/campaign-strategy.js). Other settings go by the base tier alone.
+  const formsOf = c => (typeof CAMPAIGN_VARIANTS !== 'undefined' && !c.variantBase && CAMPAIGN_VARIANTS[c.pool + ':' + c.n]) || [];
+  const surgesToGod = c => formsOf(c).some(f => tierOf(formCandidate(c, f)) === 'god');
   function allows(c, tiers) {
     if (!c || !CLASSIFIED.has(c.pool)) return true;
-    return normalize(tiers).includes(groupOf(c));
+    return normalize(tiers).includes(groupOf(c)) || (godOnly(tiers) && surgesToGod(c));
   }
 
   // filter(list, tiers): the list itself when every tier is on, else a cached filtered copy.
@@ -329,12 +334,13 @@
       return '<button class="mashup-option tier-option" type="button" data-act="tier-toggle" data-scope="' + esc(scope) + '" data-tier="' + t.id + '" aria-pressed="' + on + '"' + dis + '>'
         + '<span class="mashup-check">' + (on ? '✓' : '＋') + '</span><span><b>' + esc(t.label) + '</b><small>' + esc(t.hint) + '</small></span></button>';
     }).join('');
+    const surgeNote = godOnly(cur) ? '<p class="note tier-surge-note">Includes characters with a God-tier form, like Hulk.' + (o.surges === false ? '' : ' Their Variant Surge always reaches it.') + '</p>' : '';
     const count = Number.isFinite(o.count) ? '<div class="note mashup-status">' + o.count + ' characters available' + (o.short ? ' · Too few for this sport, switch a tier back on' : '') + '</div>' : '';
     return '<div class="panel mashup-config tier-config" role="group" aria-label="Choose character power tiers">'
       + '<div class="sec"><div><h3 class="h">Power tiers</h3><span class="note">' + esc(o.note || 'Choose which kinds of characters can appear across your selected pools, for you and every opponent.') + '</span></div>'
       + '<span class="num">' + cur.length + '/' + ALL.length + ' on</span></div>'
       + (isAll(cur) ? '' : '<div class="mashup-tools"><button class="btn small" data-act="tier-all" data-scope="' + esc(scope) + '"' + dis + '>Allow all tiers</button></div>')
-      + '<div class="mashup-options">' + buttons + '</div>' + count + capHTML(o, cur, esc, dis) + '</div>';
+      + '<div class="mashup-options">' + buttons + '</div>' + surgeNote + count + capHTML(o, cur, esc, dis) + '</div>';
   }
 
   const api = Object.freeze({ TIERS, ALL, STORE_KEY, normalize, isAll, signature, tierOf, groupOf, UNPOWERED_HEROES, UNPOWERED_HERO_FORMS, allows, filter, filterForms,
