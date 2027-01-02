@@ -58,7 +58,7 @@ The bow is out of play for about five seconds, the example the owner gave in #72
 
 ## Measured
 
-4,000 seeded duels per row, stats from main at 7e84751. The live engine's column is 400 duels.
+4,000 seeded duels per row, stats from main at 2ddb5fa. The live engine's column is 400 duels.
 
 | Fight | First wins, live | First wins, pilot | Pilot without the disarm | Draws | Median length | Tries that work |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -83,6 +83,6 @@ The bow is out of play for about five seconds, the example the owner gave in #72
 
 - Form on the day, combat ranks, chemistry, items, rage, healing, finishers, counters, commanders, taunts, interceptions and support. The live rules for these are not contradicted, only absent, so the win rates are not comparable one for one.
 - Healing and shield timing, a Reinforcement's entry, and environmental dependencies.
-- Armies. An actor can stand for a company of troops (`troops`) and runs on the same clock, which a fixture test shows. Whether troops should threaten heroes is still open with the owner.
+- Armies. An actor can stand for a company of troops (`troops`) and runs on the same clock, which a fixture test shows. In the live game, troops who break through now hurt heroes (#933); the pilot does not model that yet.
 - Any roster-wide data. Eight characters have kits. All times, powers and cooldowns are first-pass tuning.
 - Speed classes change movement and first reaction only. Rule 13's extra action and dodge are not carried over.
