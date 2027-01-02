@@ -1896,6 +1896,7 @@
  "starwars:Dash Rendar": ["no", "Canyons and trenches are for flying through; rock does not listen to him."],
  "mcu:Aldrich Killian": ["no", "Buys buildings and land with A.I.M. money and has no power over either."],
  "mcu:Aldrich Killian|Extremis Killian": ["no", "Melts steel decks by heat, and the earth itself does nothing for him."],
- "invincible:Space Racer": ["no", "He was trapped beneath a heap of boulders and could not shift them by any power; stone obeys nothing that he does."]
+ "invincible:Space Racer": ["no", "He was trapped beneath a heap of boulders and could not shift them by any power; stone obeys nothing that he does."],
+ "lotr:Lurtz": ["no", "Lurtz is dug out of the mud at his birth, but he commands neither earth nor stone."]
 };
 })(typeof window!=='undefined'?window:globalThis);

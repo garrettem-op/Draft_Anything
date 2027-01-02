@@ -405,6 +405,13 @@ add('Uglúk',
  ['Captured Merry and Pippin at Amon Hen and marched them toward Isengard (TT III.3).'],
  ['Slain by Éomer when the Rohirrim surrounded his band'],
  ['Uglúk']);
+add('Lurtz',
+ 'First Uruk-hai captain of Isengard, who shot down Boromir',
+ 'Lurtz is the first of the Uruk-hai that Saruman breeds at Isengard. He leads the band that attacks the Fellowship at Amon Hen, shoots Boromir down with three arrows and dies in a duel with Aragorn.',
+ ['Archery','Brutal swordplay','Uruk-hai strength and endurance','Battlefield leadership'],
+ ['Shot Boromir with three arrows and left him mortally wounded (The Fellowship of the Ring (2001), Amon Hen).','Choked an Orc to death within moments of being born (The Fellowship of the Ring (2001), Isengard).','Held an early advantage over Aragorn in single combat through brute strength, and drew blood (The Fellowship of the Ring (2001), Amon Hen).','Run through the stomach, he drove the sword deeper into himself to get at Aragorn (The Fellowship of the Ring (2001), Amon Hen).','Fights as a hero of Isengard whose arrow pins an enemy hero to the spot (The Battle for Middle-earth (2004)).'],
+ ['Less skilled with a sword than a master like Aragorn','Blindly loyal and quick to rage','A mortal Uruk with no powers; ordinary weapons kill him'],
+ ['https://lotr.fandom.com/wiki/Lurtz','https://en.wikipedia.org/wiki/Lurtz']);
 add('Shagrat',
  'Orc captain of the Tower of Cirith Ungol on Mordor\'s border',
  'Shagrat commanded the Tower of Cirith Ungol, guarding the pass above Shelob\'s lair. His quarrel with Gorbag over Frodo\'s mithril coat emptied the tower of guards.',

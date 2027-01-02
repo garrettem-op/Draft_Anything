@@ -97,7 +97,7 @@ Owner rule 2027-01-02: never change how a character already in the game looks un
 add PR touches only the looks of the characters and forms it adds.
 - **Figure:** its own line in `battle-viewer/looks.js`. Design it from the character's role, powers and personality.
 - **Finisher:** its own animation in `battle-viewer/finisher-acts.js`, used by nobody else, with its line in `battle-viewer/finishers.js` and a
-  `say=` written for the game. Build it on what the character can do.
+  `say=` written for the game (`silent` instead only when the owner asks for no line). Build it on what the character can do.
 - Look at both before the PR: the figure in 2D and 3D, and stills of the finisher from start to end. Attach or describe them in the PR.
 - `node tools/figure-finisher-completeness.cjs` must exit 0 **[test]**. Older characters still waiting are in
   `docs/figure-finisher-baseline.json`. Never add a name there; run the tool with `--write` after finishing one.

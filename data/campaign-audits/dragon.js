@@ -1896,6 +1896,7 @@
  "starwars:Dash Rendar": ["no", "Corellian and human, though he meets a few scaly things in the sewers."],
  "mcu:Aldrich Killian": ["no", "Has dragons tattooed on his chest as part of the Mandarin act, which makes nobody a dragon."],
  "mcu:Aldrich Killian|Extremis Killian": ["no", "Dragon tattoos and fire breath belong to the show he puts on; the body is a man's full of serum."],
- "invincible:Space Racer": ["no", "He is a humanoid alien who travels space on a hoverbike, with no dragon blood, shape or kin anywhere in his story."]
+ "invincible:Space Racer": ["no", "He is a humanoid alien who travels space on a hoverbike, with no dragon blood, shape or kin anywhere in his story."],
+ "lotr:Lurtz": ["no", "Lurtz is an Uruk-hai, a breed of Orc, with no dragon blood, shape or kin."]
 };
 })(typeof window!=='undefined'?window:globalThis);

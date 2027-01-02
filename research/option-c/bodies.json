@@ -965,6 +965,10 @@
   "invincible:Space Racer": {
    "grade": "superhuman",
    "mechanism": "Survived a century buried under rock without food"
+  },
+  "lotr:Lurtz": {
+   "grade": "hardy",
+   "mechanism": "Very high pain tolerance: pulled himself further onto the sword that had run him through"
   }
  },
  "noDurability": {

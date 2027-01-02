@@ -41239,6 +41239,68 @@ const notes={
    "Lord Thorne is a grown man who takes a full part in the war, not a child or a student hero."
   ]
  },
+ "lotr:Lurtz": {
+  "flight": [
+   "no",
+   "He marches and runs on foot through the woods of Amon Hen; he has no wings, no mount that flies and no flying machine."
+  ],
+  "magic": [
+   "no",
+   "Saruman's craft bred him, but he casts no spells himself and carries no enchanted object; he fights with a bow, a heavy sword and his bare hands."
+  ],
+  "psychic": [
+   "no",
+   "He beats enemies with arrows, steel and brute strength; he reads no minds, controls nobody and moves nothing by thought."
+  ],
+  "aquatic": [
+   "no",
+   "He fights on the wooded slopes above the river; he does not swim into battle, breathe water or command it."
+  ],
+  "fire": [
+   "no",
+   "He came out of the mud of the Isengard pits, not out of flame, and none of his weapons burns; he commands no fire."
+  ],
+  "ice": [
+   "no",
+   "Nothing in his way of fighting chills or freezes anyone; he shoots, hacks and grapples with ordinary strength."
+  ],
+  "electric": [
+   "no",
+   "He carries a bow and a sword in a world without electricity, and he neither makes nor channels lightning."
+  ],
+  "tech": [
+   "no",
+   "His gear is forged armor, a sword and a bow; he has no gadgets, powered suit or electronics of any kind."
+  ],
+  "stealth": [
+   "no",
+   "He leads an open charge through the trees and walks straight up to a wounded enemy; he does not hide, disguise himself or vanish."
+  ],
+  "teleport": [
+   "no",
+   "He covers ground by running with his band; he never vanishes from one place to appear in another."
+  ],
+  "healing": [
+   "no",
+   "He ignores wounds but does not close them: a lost arm stays lost, and the next stroke of the sword kills him."
+  ],
+  "giants": [
+   "no",
+   "The largest of the first Uruk-hai still stands about 6'4\", far under the roughly eight-foot giants line, and he never grows."
+  ],
+  "women": [
+   "no",
+   "He is male, called he in every account of the film, and Lawrence Makoare plays him."
+  ],
+  "red": [
+   "no",
+   "He is a dark-skinned Uruk in dark armor marked with the White Hand of Saruman; red does not carry his look."
+  ],
+  "kids": [
+   "no",
+   "He is newly bred, but he comes out of the pit as a full-grown warrior and captain, never a child or a student."
+  ]
+ },
  "lotr:Lúthien Tinúviel": {
   "flight": [
    "no",
