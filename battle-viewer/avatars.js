@@ -196,7 +196,7 @@
       const kind = look.species || 'human';
       Object.assign(s, { species: kind, skin: TOY, ears: kind === 'human' ? 'human' : 'none', face: 'plain', back: null, aura: null, prop: null, headgear: null, helm: null, bare: kind === 'human' ? 0 : 1,
         tail: 0, scarf: null, emblem: null, ghostly: 0, claws: 0, number: '', sleeveless: 0, shell: 0, tentacles: 0, comb: 0, spikes: 0, horn: 0, crest: null, visor: null, stripe: null, cape: null,
-        eyes: null, cracks: 0, legs: null, belt: null, gloves: null, boots: null, mask: null, patch: null, chest: null, visorShape: null, arms4: 0, sleeves: null, collar: null, belly: null, earTip: null, lapels: null, top: null, trim: null, robe: null, drape: null, shoulders: null, tails: 0, dorsal: null, crackCol: null, fur: null, ruff: null, gown: 0, bell: 0, moon: null, hatCol: null, knife: 0, serpent: 0, soft: 0, mane: null, orb: null, tuft: null, whisk: null, horns: null, brow: null, noArms: 0, tailFire: null, wing: null, watch: null, badge: null, circuit: null, facets: null, seams: null, starry: null, lure: null, tailBands: null, stinger: null, placket: null });
+        eyes: null, cracks: 0, legs: null, belt: null, gloves: null, boots: null, mask: null, patch: null, chest: null, visorShape: null, arms4: 0, sleeves: null, collar: null, belly: null, earTip: null, lapels: null, top: null, trim: null, robe: null, drape: null, shoulders: null, tails: 0, dorsal: null, crackCol: null, fur: null, ruff: null, gown: 0, bell: 0, moon: null, hatCol: null, knife: 0, serpent: 0, soft: 0, mane: null, orb: null, tuft: null, whisk: null, horns: null, brow: null, noArms: 0, tailFire: null, wing: null, watch: null, badge: null, circuit: null, facets: null, seams: null, starry: null, lure: null, tailBands: null, stinger: null, placket: null, twin: null, hoodRim: null });
       if (kind !== 'human') s.hairStyle = 'none';
       Object.assign(s, look);
       if (kind !== 'human') { if (look.outfit) s.bare = look.bare || 0; else s.outfit = s.skin; }
@@ -658,7 +658,12 @@
     }
     // headgear
     const hg = s.headgear, helm = s.helm;
-    if (hg === 'hood') { c.beginPath(); c.moveTo(-30, HY + 22); c.quadraticCurveTo(-36, HY - 34, 0, HY - 33); c.quadraticCurveTo(36, HY - 34, 30, HY + 22); c.quadraticCurveTo(22, HY - 16, 0, HY - 17); c.quadraticCurveTo(-22, HY - 16, -30, HY + 22); fs(helm); }
+    // A parka hood, closed all round the face with a padded rim: hoodRim=<colour>.
+    if (hg === 'hood' && s.hoodRim) {
+      c.beginPath(); c.moveTo(0, HY + 31); c.bezierCurveTo(-26, HY + 31, -36, HY + 18, -35, HY - 4); c.bezierCurveTo(-34, HY - 28, -16, HY - 36, 0, HY - 42); c.bezierCurveTo(16, HY - 36, 34, HY - 28, 35, HY - 4); c.bezierCurveTo(36, HY + 18, 26, HY + 31, 0, HY + 31);
+      c.closePath(); c.moveTo(22, HY + 3); c.ellipse(0, HY + 3, 22, 20, 0, 0, Math.PI * 2, true); c.closePath(); fs(helm);
+      c.beginPath(); c.ellipse(0, HY + 3, 23, 21, 0, 0, Math.PI * 2); c.lineWidth = 6; c.strokeStyle = vis(s.hoodRim); c.stroke();
+    } else if (hg === 'hood') { c.beginPath(); c.moveTo(-30, HY + 22); c.quadraticCurveTo(-36, HY - 34, 0, HY - 33); c.quadraticCurveTo(36, HY - 34, 30, HY + 22); c.quadraticCurveTo(22, HY - 16, 0, HY - 17); c.quadraticCurveTo(-22, HY - 16, -30, HY + 22); fs(helm); }
     if (hg === 'wizard') { poly([[-17, HY - 22], [4, HY - 66], [17, HY - 22]]); fs(helm); c.beginPath(); c.ellipse(0, HY - 21, 34, 7, 0, 0, 7); fs(helm); }
     // A soft cap whose two sides sweep out into wide points, with a dark band: hg=twopoint, hatCol=<band>, trim=<tips>.
     if (hg === 'twopoint') { for (const d of [-1, 1]) { c.beginPath(); c.moveTo(d * 6, HY - 36); c.quadraticCurveTo(d * 30, HY - 38, d * 52, HY - 34); c.quadraticCurveTo(d * 44, HY - 20, d * 25, HY - 7); c.closePath(); fs(helm); c.beginPath(); c.moveTo(d * 44, HY - 36); c.quadraticCurveTo(d * 55, HY - 35, d * 58, HY - 45); c.quadraticCurveTo(d * 62, HY - 30, d * 47, HY - 25); c.closePath(); fs(s.trim || '#c4c9d2'); } c.beginPath(); c.moveTo(-28, HY - 8); c.quadraticCurveTo(-26, HY - 38, 0, HY - 37); c.quadraticCurveTo(26, HY - 38, 28, HY - 8); c.quadraticCurveTo(0, HY - 18, -28, HY - 8); c.closePath(); fs(helm); c.beginPath(); c.moveTo(-28, HY - 6); c.quadraticCurveTo(0, HY - 17, 28, HY - 6); c.lineTo(27, HY - 13); c.quadraticCurveTo(0, HY - 25, -27, HY - 13); c.closePath(); fs(s.hatCol || shade(vis(helm), .6)); }

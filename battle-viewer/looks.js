@@ -17,7 +17,7 @@
     dark: '#2a2a32', black: '#1c1c24', bone: '#e8e0d0', rust: '#a8492b', blond: '#d9b25a', ginger: '#c8642a', auburn: '#8a3a2a', toy: '#f6cf57', bronze: '#b08a3c', felt: '#56b947' };
   const KEY = { sp: 'species', hs: 'hairStyle', out: 'outfit', acc: 'accent', hg: 'headgear', h: 'height', vs: 'visorShape' };
   const SPECIES = { h: 'human', c: 'creature', r: 'robot' };
-  const COLOUR = new Set(['skin', 'hair', 'outfit', 'accent', 'helm', 'visor', 'cape', 'saber', 'sleeves', 'legs', 'belt', 'gloves', 'boots', 'mask', 'patch', 'eyes', 'chest', 'stripe', 'earTip', 'belly', 'nose', 'crest', 'collar', 'propCol', 'shellCol', 'trim', 'hornCol', 'robe', 'drape', 'shoulders', 'lapels', 'fur', 'dorsal', 'crackCol', 'mane', 'orb', 'tuft', 'whisk', 'brow', 'tailFire', 'wing', 'ruff', 'moon', 'hatCol', 'rod', 'watch', 'badge', 'circuit', 'facets', 'seams', 'starry', 'lure', 'tailBands', 'stinger', 'placket', 'twin']);
+  const COLOUR = new Set(['skin', 'hair', 'outfit', 'accent', 'helm', 'visor', 'cape', 'saber', 'sleeves', 'legs', 'belt', 'gloves', 'boots', 'mask', 'patch', 'eyes', 'chest', 'stripe', 'earTip', 'belly', 'nose', 'crest', 'collar', 'propCol', 'shellCol', 'trim', 'hornCol', 'robe', 'drape', 'shoulders', 'lapels', 'fur', 'dorsal', 'crackCol', 'mane', 'orb', 'tuft', 'whisk', 'brow', 'tailFire', 'wing', 'ruff', 'moon', 'hatCol', 'rod', 'watch', 'badge', 'circuit', 'facets', 'seams', 'starry', 'lure', 'tailBands', 'stinger', 'placket', 'twin', 'hoodRim']);
   function parse(line) {
     const o = {};
     for (const tok of line.trim().split(/\s+/)) {
@@ -629,7 +629,7 @@
       'peppy-hare': 'sp=c skin=#9a9aa2 face=muzzle ears=long belly=#e8e4dc brow=white out=olive lapels=orange legs=olive belt=orange gloves=dark boots=dark prop=gun h=0.96 bulk=1.05',
       'slippy-toad': 'sp=c skin=#8a9a4a face=frog ears=frog belly=#d8d8a0 out=olive lapels=orange legs=olive belt=orange gloves=dark boots=dark prop=hammer propCol=silver h=0.94 bulk=1.25',
       'roy': 'skin=#d8a078 hair=black hs=spiky out=crimson chest=bronze legs=cream gloves=dkbrown boots=dkbrown belt=gold cape=crimson back=cape prop=sword propCol=#ff8a2a aura=fire h=0.90 bulk=1.02',
-      'ice-climbers': 'skin=#c98a5e hg=hood helm=orange face=smile out=orange legs=dark gloves=dark boots=dark belt=dark fur=white prop=axe propCol=silver twin=teal h=0.67 bulk=1.1',
+      'ice-climbers': 'skin=#c98a5e hg=hood helm=orange face=smile out=orange legs=dark gloves=dark boots=dark belt=dark fur=white ears=none hoodRim=dark prop=axe propCol=silver twin=teal h=0.67 bulk=1.1',
       'mordin-solus': 'skin=#b08a7a bald ears=horns hornCol=#b08a7a eyes=dark out=white belt=dark boots=dark prop=gun h=1.05 bulk=0.9',
       'dr-neo-cortex': 'skin=yellow hair=black hs=side face=beard out=white gloves=black boots=black prop=gun h=0.8',
       'chrono': 'hair=red hs=spiky hg=headband helm=white out=teal belt=brown boots=brown prop=sword',
